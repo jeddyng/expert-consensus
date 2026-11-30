@@ -29,7 +29,7 @@
       },
       {
         "label": "Question B",
-        "text": "Germany’s solar-energy subsidies to date have produced net social benefits for Germany.",
+        "text": "Germany\u2019s solar-energy subsidies to date have produced net social benefits for Germany.",
         "consensus": {
           "sa": 1,
           "a": 7,
@@ -80,7 +80,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "The average European is better off if Europe’s competition authorities let firms merge into European champions in their sectors, even it weakens competition.",
+        "text": "The average European is better off if Europe\u2019s competition authorities let firms merge into European champions in their sectors, even it weakens competition.",
         "consensus": {
           "sa": 0,
           "a": 3,
@@ -174,7 +174,7 @@
     ]
   },
   {
-    "title": "France’s Labor Market",
+    "title": "France\u2019s Labor Market",
     "url": "https://kentclarkcenter.org/surveys/frances-labor-market/",
     "date": "May 17, 2017",
     "panel": "Europe",
@@ -182,7 +182,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "Revising France’s labor market policies — by reducing employment protection, decentralizing labor negotiations to the firm level, and making training programs more accessible and responsive to labor demands — would, all else equal, increase productivity in France’s economy.",
+        "text": "Revising France\u2019s labor market policies \u2014 by reducing employment protection, decentralizing labor negotiations to the firm level, and making training programs more accessible and responsive to labor demands \u2014 would, all else equal, increase productivity in France\u2019s economy.",
         "consensus": {
           "sa": 10,
           "a": 23,
@@ -335,7 +335,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "The European Commission has proposednew rulesto ensure that “digital business activities are taxed in a fair and growth-friendly way in the EU”. Consider two statements regarding this proposal:An EU-wide 3% tax on revenue from digital activities would, on balance, be a good idea.",
+        "text": "The European Commission has proposednew rulesto ensure that \u201cdigital business activities are taxed in a fair and growth-friendly way in the EU\u201d. Consider two statements regarding this proposal:An EU-wide 3% tax on revenue from digital activities would, on balance, be a good idea.",
         "consensus": {
           "sa": 2,
           "a": 12,
@@ -356,7 +356,7 @@
       },
       {
         "label": "Question B",
-        "text": "If the EU decides to tax digital service providers, it would be better — given the difficulties of measuring and verifying digital activity — to tax them on the revenue, rather than the profits, that they generate locally.",
+        "text": "If the EU decides to tax digital service providers, it would be better \u2014 given the difficulties of measuring and verifying digital activity \u2014 to tax them on the revenue, rather than the profits, that they generate locally.",
         "consensus": {
           "sa": 2,
           "a": 14,
@@ -479,7 +479,7 @@
       },
       {
         "label": "Question C",
-        "text": "If the EU followed the new US steel tariffs by imposing similar EU tariffs on steel from China, it would improve Europeans’ welfare.",
+        "text": "If the EU followed the new US steel tariffs by imposing similar EU tariffs on steel from China, it would improve Europeans\u2019 welfare.",
         "consensus": {
           "sa": 0,
           "a": 0,
@@ -573,7 +573,7 @@
     ]
   },
   {
-    "title": "Italy’s Banks",
+    "title": "Italy\u2019s Banks",
     "url": "https://kentclarkcenter.org/surveys/italys-banks/",
     "date": "December 21, 2016",
     "panel": "Europe",
@@ -581,7 +581,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "Setting the EU rules aside, and assuming it would take 2.5% of Italy’s GDP to recapitalize its banks, the Italian government would improve financial stability in Europe if it injected this amount of public funds into its banks.",
+        "text": "Setting the EU rules aside, and assuming it would take 2.5% of Italy\u2019s GDP to recapitalize its banks, the Italian government would improve financial stability in Europe if it injected this amount of public funds into its banks.",
         "consensus": {
           "sa": 5,
           "a": 21,
@@ -734,7 +734,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "Europeans would benefit more from an extra €1 billion of public R&D spent through existing (public) channels than from an extra €1 billion of private R&D spent through existing (private) channels, all else equal.",
+        "text": "Europeans would benefit more from an extra \u20ac1 billion of public R&D spent through existing (public) channels than from an extra \u20ac1 billion of private R&D spent through existing (private) channels, all else equal.",
         "consensus": {
           "sa": 2,
           "a": 15,
@@ -755,7 +755,7 @@
       },
       {
         "label": "Question B",
-        "text": "Europeans would benefit more from an extra €1 billion of public medical research spent through existing (public) channels than from an extra €1 billion of private medical research spent through existing (private) channels, all else equal.",
+        "text": "Europeans would benefit more from an extra \u20ac1 billion of public medical research spent through existing (public) channels than from an extra \u20ac1 billion of private medical research spent through existing (private) channels, all else equal.",
         "consensus": {
           "sa": 4,
           "a": 17,
@@ -806,7 +806,7 @@
       },
       {
         "label": "Question B",
-        "text": "To the extent thatNorway’s global government pension fundmakes investments forsocial and environmental objectives— apart from investments that would bring the highest expected risk-adjusted returns — it improves the welfare of Norwegians.",
+        "text": "To the extent thatNorway\u2019s global government pension fundmakes investments forsocial and environmental objectives\u2014 apart from investments that would bring the highest expected risk-adjusted returns \u2014 it improves the welfare of Norwegians.",
         "consensus": {
           "sa": 5,
           "a": 24,
@@ -857,7 +857,7 @@
       },
       {
         "label": "Question B",
-        "text": "Assuming that taxi and ride-sharing companies were treated as substantively similar — including requirements that they operate on an equal footing regarding safety, insurance and taxation — letting ride-sharing services compete without restrictions on prices or routes would raise consumer welfare.",
+        "text": "Assuming that taxi and ride-sharing companies were treated as substantively similar \u2014 including requirements that they operate on an equal footing regarding safety, insurance and taxation \u2014 letting ride-sharing services compete without restrictions on prices or routes would raise consumer welfare.",
         "consensus": {
           "sa": 15,
           "a": 25,
@@ -1103,7 +1103,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "Severe lockdowns – including closing non-essential businesses and strict limitations on people’s movement – are likely to be better for the economy in the medium term than less aggressive measures.",
+        "text": "Severe lockdowns \u2013 including closing non-essential businesses and strict limitations on people\u2019s movement \u2013 are likely to be better for the economy in the medium term than less aggressive measures.",
         "consensus": {
           "sa": 16,
           "a": 14,
@@ -1145,7 +1145,7 @@
       },
       {
         "label": "Question C",
-        "text": "Given the willingness of the European Central Bank to buy sovereign bonds, including Italian bonds, without limits, there is no need for ‘coronabonds’.",
+        "text": "Given the willingness of the European Central Bank to buy sovereign bonds, including Italian bonds, without limits, there is no need for \u2018coronabonds\u2019.",
         "consensus": {
           "sa": 3,
           "a": 6,
@@ -1218,7 +1218,7 @@
     ]
   },
   {
-    "title": "‘Getting Brexit Done’",
+    "title": "\u2018Getting Brexit Done\u2019",
     "url": "https://kentclarkcenter.org/surveys/getting-brexit-done/",
     "date": "December 20, 2019",
     "panel": "Europe",
@@ -1298,7 +1298,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "The US economy would be substantially stronger today if the state and local ‘stay-at-home’ orders had been more uniform and lasted longer in the first half of the year.",
+        "text": "The US economy would be substantially stronger today if the state and local \u2018stay-at-home\u2019 orders had been more uniform and lasted longer in the first half of the year.",
         "consensus": {
           "sa": 2,
           "a": 18,
@@ -1616,7 +1616,7 @@
       },
       {
         "label": "Question B",
-        "text": "The Netherlands restrictions on “soft drugs” combined with a moderate tax\naimed at deterring their consumption would have lower social costs than\ncontinuing to prohibit use of those drugs as in the US.(Click here for a\nsummary of the Netherlands restrictions.)",
+        "text": "The Netherlands restrictions on \u201csoft drugs\u201d combined with a moderate tax\naimed at deterring their consumption would have lower social costs than\ncontinuing to prohibit use of those drugs as in the US.(Click here for a\nsummary of the Netherlands restrictions.)",
         "consensus": {
           "sa": 9,
           "a": 15,
@@ -1638,7 +1638,7 @@
     ]
   },
   {
-    "title": "Italy’s Debt",
+    "title": "Italy\u2019s Debt",
     "url": "https://kentclarkcenter.org/surveys/italys-debt/",
     "date": "December 5, 2011",
     "panel": "US",
@@ -1871,7 +1871,7 @@
       },
       {
         "label": "Question B",
-        "text": "Taking into account all of the ARRA’s economic consequences — including the economic costs of raising taxes to pay for the spending, its effects on future spending, and any other likely future effects — the benefits of the stimulus will end up exceeding its costs.",
+        "text": "Taking into account all of the ARRA\u2019s economic consequences \u2014 including the economic costs of raising taxes to pay for the spending, its effects on future spending, and any other likely future effects \u2014 the benefits of the stimulus will end up exceeding its costs.",
         "consensus": {
           "sa": 5,
           "a": 14,
@@ -1922,7 +1922,7 @@
       },
       {
         "label": "Question B",
-        "text": "If Germany fails to bail out the southern tier of Europe, its own economy will be hurt more — because of output and asset losses — than it would be by an unconditional bailout.",
+        "text": "If Germany fails to bail out the southern tier of Europe, its own economy will be hurt more \u2014 because of output and asset losses \u2014 than it would be by an unconditional bailout.",
         "consensus": {
           "sa": 0,
           "a": 12,
@@ -1994,7 +1994,7 @@
       },
       {
         "label": "Question B",
-        "text": "France’s overall employment is higher today because of the 35 hour work week than it would be without a limit on weekly hours.",
+        "text": "France\u2019s overall employment is higher today because of the 35 hour work week than it would be without a limit on weekly hours.",
         "consensus": {
           "sa": 0,
           "a": 5,
@@ -2423,7 +2423,7 @@
       },
       {
         "label": "Question B",
-        "text": "Taking into account all of the ARRA’s economic consequences — including the economic costs of raising taxes to pay for the spending, its effects on future spending, and any other likely future effects — the benefits of the stimulus will end up exceeding its costs. (The experts panel previously voted on this question on February 15, 2012. Those earlier results can be found here.)",
+        "text": "Taking into account all of the ARRA\u2019s economic consequences \u2014 including the economic costs of raising taxes to pay for the spending, its effects on future spending, and any other likely future effects \u2014 the benefits of the stimulus will end up exceeding its costs. (The experts panel previously voted on this question on February 15, 2012. Those earlier results can be found here.)",
         "consensus": {
           "sa": 9,
           "a": 16,
@@ -2648,7 +2648,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "US share prices have risen since Donald Trump’s election victory at least partly because the policies he seems poised to implement are likely to increase US after-tax corporate profits.",
+        "text": "US share prices have risen since Donald Trump\u2019s election victory at least partly because the policies he seems poised to implement are likely to increase US after-tax corporate profits.",
         "consensus": {
           "sa": 7,
           "a": 19,
@@ -2669,7 +2669,7 @@
       },
       {
         "label": "Question B",
-        "text": "US share prices have risen since Donald Trump’s election victory at least partly because the policies he seems poised to implement are likely to increase US real GDP growth.",
+        "text": "US share prices have risen since Donald Trump\u2019s election victory at least partly because the policies he seems poised to implement are likely to increase US real GDP growth.",
         "consensus": {
           "sa": 0,
           "a": 4,
@@ -2771,7 +2771,7 @@
       },
       {
         "label": "Question B",
-        "text": "Implementing a “destination based cash flow tax (includingborder adjustment)” of the type advocated by Speaker Ryan would substantially raise prices for US consumers.",
+        "text": "Implementing a \u201cdestination based cash flow tax (includingborder adjustment)\u201d of the type advocated by Speaker Ryan would substantially raise prices for US consumers.",
         "consensus": {
           "sa": 1,
           "a": 9,
@@ -3056,7 +3056,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "Considering a broad range of costs and benefits is a better tool for guiding climate policy than setting temperature limits (such as 1.5 °C , eg) based on expected links between temperature increases and the extent of environmental harm.",
+        "text": "Considering a broad range of costs and benefits is a better tool for guiding climate policy than setting temperature limits (such as 1.5 \u00b0C , eg) based on expected links between temperature increases and the extent of environmental harm.",
         "consensus": {
           "sa": 7,
           "a": 15,
@@ -3107,7 +3107,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "If the US enacts a tax bill similar to those currently moving through theHouseandSenate— and assuming no other changes in tax or spending policy — US GDP will be substantially higher a decade from now than under the status quo.",
+        "text": "If the US enacts a tax bill similar to those currently moving through theHouseandSenate\u2014 and assuming no other changes in tax or spending policy \u2014 US GDP will be substantially higher a decade from now than under the status quo.",
         "consensus": {
           "sa": 0,
           "a": 1,
@@ -3128,7 +3128,7 @@
       },
       {
         "label": "Question B",
-        "text": "If the US enacts a tax bill similar to those currently moving through theHouseandSenate— and assuming no other changes in tax or spending policy — the US debt-to-GDP ratio will be substantially higher a decade from now than under the status quo.",
+        "text": "If the US enacts a tax bill similar to those currently moving through theHouseandSenate\u2014 and assuming no other changes in tax or spending policy \u2014 the US debt-to-GDP ratio will be substantially higher a decade from now than under the status quo.",
         "consensus": {
           "sa": 19,
           "a": 18,
@@ -3158,7 +3158,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "The concept of “maximum sustainable employment” is well defined enough to be used beneficially in economic policymaking.",
+        "text": "The concept of \u201cmaximum sustainable employment\u201d is well defined enough to be used beneficially in economic policymaking.",
         "consensus": {
           "sa": 1,
           "a": 16,
@@ -3332,7 +3332,7 @@
       },
       {
         "label": "Question B",
-        "text": "Acquisitions by large tech platforms where there are risks of anti-competitive effects like those posed by Amazon’s acquisition of Whole Foods should not be permitted.",
+        "text": "Acquisitions by large tech platforms where there are risks of anti-competitive effects like those posed by Amazon\u2019s acquisition of Whole Foods should not be permitted.",
         "consensus": {
           "sa": 0,
           "a": 8,
@@ -3353,7 +3353,7 @@
       },
       {
         "label": "Question C",
-        "text": "Large tech platforms, such as Amazon Marketplace and Google Search, should be designated as ‘platform utilities' and broken apart from any participant on that platform.",
+        "text": "Large tech platforms, such as Amazon Marketplace and Google Search, should be designated as \u2018platform utilities' and broken apart from any participant on that platform.",
         "consensus": {
           "sa": 1,
           "a": 9,
@@ -3455,7 +3455,7 @@
       },
       {
         "label": "Question B",
-        "text": "The impact of the tariffs – and any Chinese countermeasures – on US prices and employment is likely to be felt most heavily by lower income groups and regions.",
+        "text": "The impact of the tariffs \u2013 and any Chinese countermeasures \u2013 on US prices and employment is likely to be felt most heavily by lower income groups and regions.",
         "consensus": {
           "sa": 4,
           "a": 21,
@@ -3608,7 +3608,7 @@
       },
       {
         "label": "Question B",
-        "text": "The near certainty that the UK will leave the European Union’s customs union and single market in 2020 offers a sizeable export market opportunity for American business.",
+        "text": "The near certainty that the UK will leave the European Union\u2019s customs union and single market in 2020 offers a sizeable export market opportunity for American business.",
         "consensus": {
           "sa": 0,
           "a": 6,
@@ -3638,7 +3638,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "In a case like the US women’s national soccer team where the revenues that they generate and their on-field performance both exceed those of the men’s team, there is no justification for lower pay.",
+        "text": "In a case like the US women\u2019s national soccer team where the revenues that they generate and their on-field performance both exceed those of the men\u2019s team, there is no justification for lower pay.",
         "consensus": {
           "sa": 16,
           "a": 19,
@@ -3689,7 +3689,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "Replacing the current US health insurance system (including employer-based health insurance, ACA exchange policies, and Medicaid) with universal ‘Medicare for All’ (mandatory enrollment in a modified version of the existing traditional Medicare program with drug coverage and no cost-sharing of any form, and current Medicare reimbursement rates) funded by federal taxes would lead to improved access to healthcare for a meaningful subset of the population.",
+        "text": "Replacing the current US health insurance system (including employer-based health insurance, ACA exchange policies, and Medicaid) with universal \u2018Medicare for All\u2019 (mandatory enrollment in a modified version of the existing traditional Medicare program with drug coverage and no cost-sharing of any form, and current Medicare reimbursement rates) funded by federal taxes would lead to improved access to healthcare for a meaningful subset of the population.",
         "consensus": {
           "sa": 11,
           "a": 26,
@@ -3740,7 +3740,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "Replacing the current US health insurance system (including employer-based health insurance, ACA exchange policies, and Medicaid) with universal ‘Medicare for All’ (mandatory enrollment in a modified version of the existing traditional Medicare program with drug coverage and no cost-sharing of any form, and current Medicare reimbursement rates) funded by federal taxes would lead to lower aggregate medical debt among patients.",
+        "text": "Replacing the current US health insurance system (including employer-based health insurance, ACA exchange policies, and Medicaid) with universal \u2018Medicare for All\u2019 (mandatory enrollment in a modified version of the existing traditional Medicare program with drug coverage and no cost-sharing of any form, and current Medicare reimbursement rates) funded by federal taxes would lead to lower aggregate medical debt among patients.",
         "consensus": {
           "sa": 14,
           "a": 21,
@@ -3833,7 +3833,7 @@
       },
       {
         "label": "Question B",
-        "text": "Required elements for an economic ‘restart’ after lockdowns include a massive increase in testing capacity (for infections and antibodies) along with a coherent strategy for preventing new outbreaks and reintroducing low-risk/no-risk individuals into public activities.",
+        "text": "Required elements for an economic \u2018restart\u2019 after lockdowns include a massive increase in testing capacity (for infections and antibodies) along with a coherent strategy for preventing new outbreaks and reintroducing low-risk/no-risk individuals into public activities.",
         "consensus": {
           "sa": 31,
           "a": 10,
@@ -4283,7 +4283,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "Employment growth is currently constrained more by firms' lack of interest in hiring than people’s willingness to work at prevailing wages.",
+        "text": "Employment growth is currently constrained more by firms' lack of interest in hiring than people\u2019s willingness to work at prevailing wages.",
         "consensus": {
           "sa": 8,
           "a": 23,
@@ -4325,7 +4325,7 @@
       },
       {
         "label": "Question C",
-        "text": "A well-designed unemployment insurance system would tie federal contributions to states on the basis of each state’s economic and public health conditions.",
+        "text": "A well-designed unemployment insurance system would tie federal contributions to states on the basis of each state\u2019s economic and public health conditions.",
         "consensus": {
           "sa": 6,
           "a": 22,
@@ -4406,7 +4406,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "Consider one of two proposals for restraining future Medicare spending, each by the same amount: The method that President Obama enacted in the Affordable Care Act — reducing Medicare-related payments to private insurers and altering the payment system for doctors and hospitals — imposes risks on future Medicare patients because over time the supply of doctors, hospitals and insurers willing to offer them health services may decline in response to restrained payments.",
+        "text": "Consider one of two proposals for restraining future Medicare spending, each by the same amount: The method that President Obama enacted in the Affordable Care Act \u2014 reducing Medicare-related payments to private insurers and altering the payment system for doctors and hospitals \u2014 imposes risks on future Medicare patients because over time the supply of doctors, hospitals and insurers willing to offer them health services may decline in response to restrained payments.",
         "consensus": {
           "sa": 1,
           "a": 19,
@@ -4427,7 +4427,7 @@
       },
       {
         "label": "Question B",
-        "text": "Consider the other of two proposals for restraining future Medicare spending, each by the same amount: The method that Governor Romney advocates — giving future seniors a fixed payment for premiums and letting private insurers compete with Medicare — imposes risks on future Medicare patients because competition may not be powerful to enough to offer future seniors the same quality of care that is\ncurrently promised without supplementing their premium support.",
+        "text": "Consider the other of two proposals for restraining future Medicare spending, each by the same amount: The method that Governor Romney advocates \u2014 giving future seniors a fixed payment for premiums and letting private insurers compete with Medicare \u2014 imposes risks on future Medicare patients because competition may not be powerful to enough to offer future seniors the same quality of care that is\ncurrently promised without supplementing their premium support.",
         "consensus": {
           "sa": 11,
           "a": 16,
@@ -4865,7 +4865,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "All else equal, Patent Assertion Entities — which specialize in acquiring and asserting patents and are popularly known as “patent trolls\" — promote innovation in the U.S.",
+        "text": "All else equal, Patent Assertion Entities \u2014 which specialize in acquiring and asserting patents and are popularly known as \u201cpatent trolls\" \u2014 promote innovation in the U.S.",
         "consensus": {
           "sa": 0,
           "a": 1,
@@ -4916,7 +4916,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "The U.S government should make further efforts to shrink the size of the country's largest banks — such as by capping the size of their liabilities or penalizing large banks more heavily through taxes or other means — because the existing regulations do not require the biggest banks to internalize enough of the \"too-big-to-fail\" risks that they pose.",
+        "text": "The U.S government should make further efforts to shrink the size of the country's largest banks \u2014 such as by capping the size of their liabilities or penalizing large banks more heavily through taxes or other means \u2014 because the existing regulations do not require the biggest banks to internalize enough of the \"too-big-to-fail\" risks that they pose.",
         "consensus": {
           "sa": 5,
           "a": 16,
@@ -4967,7 +4967,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "Taking into account all of the economic consequences — including the incentives of banks to ensure their own liquidity and solvency in the future — the benefits of bailing out U.S. banks in 2008 will end up exceeding the costs.",
+        "text": "Taking into account all of the economic consequences \u2014 including the incentives of banks to ensure their own liquidity and solvency in the future \u2014 the benefits of bailing out U.S. banks in 2008 will end up exceeding the costs.",
         "consensus": {
           "sa": 4,
           "a": 19,
@@ -5009,7 +5009,7 @@
       },
       {
         "label": "Question C",
-        "text": "Taking into account all of the economic consequences — including effects on corporate managers' incentives and on creditors' expectations of how their claims will be treated in future bankruptcies — the benefits of bailing out GM and Chrysler will end up exceeding the costs.",
+        "text": "Taking into account all of the economic consequences \u2014 including effects on corporate managers' incentives and on creditors' expectations of how their claims will be treated in future bankruptcies \u2014 the benefits of bailing out GM and Chrysler will end up exceeding the costs.",
         "consensus": {
           "sa": 2,
           "a": 17,
@@ -5060,7 +5060,7 @@
       },
       {
         "label": "Question B",
-        "text": "Rising market wages are an important reason — over and above any changes in medical technology, social norms or preferences — why family sizes have fallen over the past century in rich countries.",
+        "text": "Rising market wages are an important reason \u2014 over and above any changes in medical technology, social norms or preferences \u2014 why family sizes have fallen over the past century in rich countries.",
         "consensus": {
           "sa": 5,
           "a": 21,
@@ -5090,7 +5090,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "There is no perfect\nvoting system. That is, no voting system can ensure that the winner will be the\nperson who best represents voters’ wishes, including how intensely they favor\nor disfavor each candidate.",
+        "text": "There is no perfect\nvoting system. That is, no voting system can ensure that the winner will be the\nperson who best represents voters\u2019 wishes, including how intensely they favor\nor disfavor each candidate.",
         "consensus": {
           "sa": 24,
           "a": 15,
@@ -5417,7 +5417,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "Lowering the effective marginal tax rate on US corporations’ repatriated profits for a year would boost US capital investment significantly.",
+        "text": "Lowering the effective marginal tax rate on US corporations\u2019 repatriated profits for a year would boost US capital investment significantly.",
         "consensus": {
           "sa": 0,
           "a": 4,
@@ -5438,7 +5438,7 @@
       },
       {
         "label": "Question B",
-        "text": "Permanently lowering the effective marginal tax rate on US corporations’ repatriated profits, such as by moving to a territorial-based tax system, would boost US capital investment significantly.",
+        "text": "Permanently lowering the effective marginal tax rate on US corporations\u2019 repatriated profits, such as by moving to a territorial-based tax system, would boost US capital investment significantly.",
         "consensus": {
           "sa": 0,
           "a": 6,
@@ -5570,7 +5570,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "Changing federal income tax rates, or the income bases to which those rates apply, can affect federal tax revenues partly by altering people’s behavior, and thus their actual or reported incomes.",
+        "text": "Changing federal income tax rates, or the income bases to which those rates apply, can affect federal tax revenues partly by altering people\u2019s behavior, and thus their actual or reported incomes.",
         "consensus": {
           "sa": 28,
           "a": 10,
@@ -5714,7 +5714,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "Economic analysis can identify whether countries are using their exchange rates to benefit their own people at the expense of their trading partners’ welfare.",
+        "text": "Economic analysis can identify whether countries are using their exchange rates to benefit their own people at the expense of their trading partners\u2019 welfare.",
         "consensus": {
           "sa": 0,
           "a": 8,
@@ -5816,7 +5816,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "Expanding health insurance to more people through the ACA’s public subsidies and Medicaid expansion will reduce total healthcare spending in the economy.",
+        "text": "Expanding health insurance to more people through the ACA\u2019s public subsidies and Medicaid expansion will reduce total healthcare spending in the economy.",
         "consensus": {
           "sa": 0,
           "a": 3,
@@ -5837,7 +5837,7 @@
       },
       {
         "label": "Question B",
-        "text": "Expanding health insurance to more people through the ACA’s public subsidies and Medicaid expansion will generate gains in the health and well-being of the newly insured that exceed the costs.",
+        "text": "Expanding health insurance to more people through the ACA\u2019s public subsidies and Medicaid expansion will generate gains in the health and well-being of the newly insured that exceed the costs.",
         "consensus": {
           "sa": 6,
           "a": 23,
@@ -6542,7 +6542,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "The Bank for International Settlements defines a central bank digital currency as follows: ‘In simple terms, a central bank digital currency (CBDC) would be a digital banknote. It could be used by individuals to pay businesses, shops or each other (a 'retail CBDC'), or between financial institutions to settle trades in financial markets (a ‘wholesale CBDC').For developed countries, a central bank digital currency that is available to the public at large would offer social benefits that exceed the associated costs or risks.",
+        "text": "The Bank for International Settlements defines a central bank digital currency as follows: \u2018In simple terms, a central bank digital currency (CBDC) would be a digital banknote. It could be used by individuals to pay businesses, shops or each other (a 'retail CBDC'), or between financial institutions to settle trades in financial markets (a \u2018wholesale CBDC').For developed countries, a central bank digital currency that is available to the public at large would offer social benefits that exceed the associated costs or risks.",
         "consensus": {
           "sa": 3,
           "a": 15,
@@ -6656,7 +6656,7 @@
       },
       {
         "label": "Question C",
-        "text": "Without an international agreement that facilitates vaccine trade, countries’ incentives to limit exports of vaccines and/or key production inputs are likely to prolong the adverse effects of the pandemic in advanced countries.",
+        "text": "Without an international agreement that facilitates vaccine trade, countries\u2019 incentives to limit exports of vaccines and/or key production inputs are likely to prolong the adverse effects of the pandemic in advanced countries.",
         "consensus": {
           "sa": 7,
           "a": 28,
@@ -6686,7 +6686,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "The Bank for International Settlements defines a central bank digital currency as follows: ‘In simple terms, a central bank digital currency (CBDC) would be a digital banknote. It could be used by individuals to pay businesses, shops or each other (a 'retail CBDC'), or between financial institutions to settle trades in financial markets (a ‘wholesale CBDC').’For developed countries, a central bank digital currency that is available to the public at large would offer social benefits that exceed the associated costs or risks.",
+        "text": "The Bank for International Settlements defines a central bank digital currency as follows: \u2018In simple terms, a central bank digital currency (CBDC) would be a digital banknote. It could be used by individuals to pay businesses, shops or each other (a 'retail CBDC'), or between financial institutions to settle trades in financial markets (a \u2018wholesale CBDC').\u2019For developed countries, a central bank digital currency that is available to the public at large would offer social benefits that exceed the associated costs or risks.",
         "consensus": {
           "sa": 4,
           "a": 14,
@@ -6800,7 +6800,7 @@
       },
       {
         "label": "Question C",
-        "text": "Without an international agreement that facilitates vaccine trade, countries’ incentives to limit exports of vaccines and/or key production inputs are likely to prolong the adverse effects of the pandemic in advanced countries.",
+        "text": "Without an international agreement that facilitates vaccine trade, countries\u2019 incentives to limit exports of vaccines and/or key production inputs are likely to prolong the adverse effects of the pandemic in advanced countries.",
         "consensus": {
           "sa": 6,
           "a": 24,
@@ -7178,7 +7178,7 @@
       },
       {
         "label": "Question B",
-        "text": "Appropriately managed corporations could create significantly greater value than they currently do for a range of stakeholders – including workers, suppliers, customers and community members – with small impacts on shareholder value.",
+        "text": "Appropriately managed corporations could create significantly greater value than they currently do for a range of stakeholders \u2013 including workers, suppliers, customers and community members \u2013 with small impacts on shareholder value.",
         "consensus": {
           "sa": 1,
           "a": 21,
@@ -7250,7 +7250,7 @@
       },
       {
         "label": "Question B",
-        "text": "Appropriately managed corporations could create significantly greater value than they currently do for a range of stakeholders – including workers, suppliers, customers and community members – with negligible impacts on shareholder value.",
+        "text": "Appropriately managed corporations could create significantly greater value than they currently do for a range of stakeholders \u2013 including workers, suppliers, customers and community members \u2013 with negligible impacts on shareholder value.",
         "consensus": {
           "sa": 1,
           "a": 14,
@@ -7967,7 +7967,7 @@
       },
       {
         "label": "Question B",
-        "text": "Large salaries for senior business executives are less a reflection of an individual’s current contribution to a firm’s overall performance than a ‘prize’ for those who put in the effort to achieve one of the top positions.",
+        "text": "Large salaries for senior business executives are less a reflection of an individual\u2019s current contribution to a firm\u2019s overall performance than a \u2018prize\u2019 for those who put in the effort to achieve one of the top positions.",
         "consensus": {
           "sa": 1,
           "a": 20,
@@ -8018,7 +8018,7 @@
       },
       {
         "label": "Question B",
-        "text": "Large salaries for senior business executives are less a reflection of an individual’s current contribution to a firm’s overall performance than a ‘prize’ for those who put\nin the effort to achieve one of the top positions.",
+        "text": "Large salaries for senior business executives are less a reflection of an individual\u2019s current contribution to a firm\u2019s overall performance than a \u2018prize\u2019 for those who put\nin the effort to achieve one of the top positions.",
         "consensus": {
           "sa": 2,
           "a": 16,
@@ -8069,7 +8069,7 @@
       },
       {
         "label": "Question B",
-        "text": "A wealth tax in a form discussed in the UK (where individuals could be taxed a percentage of their net worth over £750,000, excluding any personal pension savings and their main home) would be an effective way to improve public finances after the Covid-19 crisis.",
+        "text": "A wealth tax in a form discussed in the UK (where individuals could be taxed a percentage of their net worth over \u00a3750,000, excluding any personal pension savings and their main home) would be an effective way to improve public finances after the Covid-19 crisis.",
         "consensus": {
           "sa": 0,
           "a": 18,
@@ -8141,7 +8141,7 @@
       },
       {
         "label": "Question B",
-        "text": "In light of Google’s dominance, its current operating practices could have a substantial negative effect on social welfare in the long run.",
+        "text": "In light of Google\u2019s dominance, its current operating practices could have a substantial negative effect on social welfare in the long run.",
         "consensus": {
           "sa": 4,
           "a": 19,
@@ -8213,7 +8213,7 @@
       },
       {
         "label": "Question B",
-        "text": "In light of Google’s dominance, its current operating practices could have a substantial negative effect on social welfare in the long run.",
+        "text": "In light of Google\u2019s dominance, its current operating practices could have a substantial negative effect on social welfare in the long run.",
         "consensus": {
           "sa": 0,
           "a": 20,
@@ -9515,7 +9515,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "The way in which money market funds normally trade – at one dollar per share, even though the per-share value of the assets backing them varies over time – made them vulnerable to a run in 2008 before they received taxpayer guarantees.",
+        "text": "The way in which money market funds normally trade \u2013 at one dollar per share, even though the per-share value of the assets backing them varies over time \u2013 made them vulnerable to a run in 2008 before they received taxpayer guarantees.",
         "consensus": {
           "sa": 11,
           "a": 11,
@@ -9608,7 +9608,7 @@
       },
       {
         "label": "Question B",
-        "text": "The Italian budget for 2019 that the European Commission rejected in October would have increased Italy’s risk of fiscal insolvency substantially.",
+        "text": "The Italian budget for 2019 that the European Commission rejected in October would have increased Italy\u2019s risk of fiscal insolvency substantially.",
         "consensus": {
           "sa": 6,
           "a": 20,
@@ -9629,7 +9629,7 @@
       },
       {
         "label": "Question C",
-        "text": "If France runs a 2019 budget deficit of around 3.4% of GDP, as announced by President Macron’s government, France’s risk of fiscal insolvency will increase substantially.",
+        "text": "If France runs a 2019 budget deficit of around 3.4% of GDP, as announced by President Macron\u2019s government, France\u2019s risk of fiscal insolvency will increase substantially.",
         "consensus": {
           "sa": 0,
           "a": 4,
@@ -10058,7 +10058,7 @@
       },
       {
         "label": "Question B",
-        "text": "The ‘credibility revolution’ in empirical economics has improved our understanding of a number of public policy issues, including education, immigration and the minimum wage.",
+        "text": "The \u2018credibility revolution\u2019 in empirical economics has improved our understanding of a number of public policy issues, including education, immigration and the minimum wage.",
         "consensus": {
           "sa": 17,
           "a": 22,
@@ -10109,7 +10109,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "The supply bottlenecks that are currently contributing to rising prices can be reasonably expected to abate without causing inflation over the longer term to be above the Fed’s target.",
+        "text": "The supply bottlenecks that are currently contributing to rising prices can be reasonably expected to abate without causing inflation over the longer term to be above the Fed\u2019s target.",
         "consensus": {
           "sa": 0,
           "a": 21,
@@ -10304,7 +10304,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "All else equal, there are substantial advantages to having much of\nEurope’s human capital and infrastructure for international financial activity\nclustered in a single city, as they are at present in London.",
+        "text": "All else equal, there are substantial advantages to having much of\nEurope\u2019s human capital and infrastructure for international financial activity\nclustered in a single city, as they are at present in London.",
         "consensus": {
           "sa": 5,
           "a": 23,
@@ -10325,7 +10325,7 @@
       },
       {
         "label": "Question B",
-        "text": "All else equal, Britain’s rules on hiring, firing and working hours are significantly more conducive to financial activity than those in other large European countries.",
+        "text": "All else equal, Britain\u2019s rules on hiring, firing and working hours are significantly more conducive to financial activity than those in other large European countries.",
         "consensus": {
           "sa": 5,
           "a": 22,
@@ -10376,7 +10376,7 @@
       },
       {
         "label": "Question B",
-        "text": "The ‘credibility revolution’ in empirical economics has improved our understanding of a number of public policy issues, including education, immigration and the minimum wage.",
+        "text": "The \u2018credibility revolution\u2019 in empirical economics has improved our understanding of a number of public policy issues, including education, immigration and the minimum wage.",
         "consensus": {
           "sa": 21,
           "a": 15,
@@ -10520,7 +10520,7 @@
       },
       {
         "label": "Question B",
-        "text": "Europe’s small role in global semiconductor production is a direct result of insufficient private investment in high-tech innovation.",
+        "text": "Europe\u2019s small role in global semiconductor production is a direct result of insufficient private investment in high-tech innovation.",
         "consensus": {
           "sa": 1,
           "a": 13,
@@ -10685,7 +10685,7 @@
       },
       {
         "label": "Question C",
-        "text": "Having the opportunity to work two to three days a week from home is, on average, like to be more beneficial for women’s career progression than for that of their male colleagues.",
+        "text": "Having the opportunity to work two to three days a week from home is, on average, like to be more beneficial for women\u2019s career progression than for that of their male colleagues.",
         "consensus": {
           "sa": 0,
           "a": 9,
@@ -10715,7 +10715,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "Firms’ incentives to reduce costs by sourcing inputs and products abroad have caused many European industries to become more vulnerable to supply chain disruptions.",
+        "text": "Firms\u2019 incentives to reduce costs by sourcing inputs and products abroad have caused many European industries to become more vulnerable to supply chain disruptions.",
         "consensus": {
           "sa": 6,
           "a": 22,
@@ -10859,7 +10859,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "A significant factor behind today’s higher US inflation is dominant corporations in uncompetitive markets taking advantage of their market power to raise prices in order to increase their profit margins.",
+        "text": "A significant factor behind today\u2019s higher US inflation is dominant corporations in uncompetitive markets taking advantage of their market power to raise prices in order to increase their profit margins.",
         "consensus": {
           "sa": 1,
           "a": 2,
@@ -10931,7 +10931,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "A windfall tax on the profits of large oil companies – with the revenue rebated to households – would provide an efficient means to protect the average US household from rising energy costs.",
+        "text": "A windfall tax on the profits of large oil companies \u2013 with the revenue rebated to households \u2013 would provide an efficient means to protect the average US household from rising energy costs.",
         "consensus": {
           "sa": 1,
           "a": 14,
@@ -11261,7 +11261,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "It would serve the US economy well to make it unlawful for companies with revenues over $1 billion to offer goods or services for sale at an “unconscionably excessive price” during an exceptional market shock.",
+        "text": "It would serve the US economy well to make it unlawful for companies with revenues over $1 billion to offer goods or services for sale at an \u201cunconscionably excessive price\u201d during an exceptional market shock.",
         "consensus": {
           "sa": 0,
           "a": 2,
@@ -11651,7 +11651,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "A windfall tax on the excess profits of large oil and gas companies – with the revenue rebated to households – would be an efficient way to provide temporary relief for the average household in European countries from rising energy costs.",
+        "text": "A windfall tax on the excess profits of large oil and gas companies \u2013 with the revenue rebated to households \u2013 would be an efficient way to provide temporary relief for the average household in European countries from rising energy costs.",
         "consensus": {
           "sa": 1,
           "a": 15,
@@ -11855,7 +11855,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "In the aftermath of Hurricane Ian, the level of Florida’s GDP in five years will be substantially lower than it otherwise would.",
+        "text": "In the aftermath of Hurricane Ian, the level of Florida\u2019s GDP in five years will be substantially lower than it otherwise would.",
         "consensus": {
           "sa": 0,
           "a": 5,
@@ -11919,7 +11919,7 @@
     ]
   },
   {
-    "title": "Bankers’ Bonus Cap",
+    "title": "Bankers\u2019 Bonus Cap",
     "url": "https://kentclarkcenter.org/surveys/bankers-bonus-cap/",
     "date": "October 4, 2022",
     "panel": "Europe",
@@ -11927,7 +11927,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "The UK’s removal of the cap on bankers' bonuses (introduced by the EU in 2014 and which limits payouts to two times annual base salary) will provide a measurable boost to the country’s economic growth.",
+        "text": "The UK\u2019s removal of the cap on bankers' bonuses (introduced by the EU in 2014 and which limits payouts to two times annual base salary) will provide a measurable boost to the country\u2019s economic growth.",
         "consensus": {
           "sa": 0,
           "a": 0,
@@ -11948,7 +11948,7 @@
       },
       {
         "label": "Question B",
-        "text": "Removing the cap on bankers' bonuses will measurably enhance the global competitiveness of the UK’s financial services sector.",
+        "text": "Removing the cap on bankers' bonuses will measurably enhance the global competitiveness of the UK\u2019s financial services sector.",
         "consensus": {
           "sa": 1,
           "a": 8,
@@ -11999,7 +11999,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "The administration’s loan relief plan will not have a substantial impact on inflation in either direction.",
+        "text": "The administration\u2019s loan relief plan will not have a substantial impact on inflation in either direction.",
         "consensus": {
           "sa": 4,
           "a": 22,
@@ -12020,7 +12020,7 @@
       },
       {
         "label": "Question B",
-        "text": "A longer-term impact of the administration’s loan relief plan is likely to be substantially higher tuition fees at some universities.",
+        "text": "A longer-term impact of the administration\u2019s loan relief plan is likely to be substantially higher tuition fees at some universities.",
         "consensus": {
           "sa": 0,
           "a": 14,
@@ -12041,7 +12041,7 @@
       },
       {
         "label": "Question C",
-        "text": "A longer-term impact of the administration’s loan relief plan is likely to be measurably higher student debt burdens in anticipation of future forgiveness.",
+        "text": "A longer-term impact of the administration\u2019s loan relief plan is likely to be measurably higher student debt burdens in anticipation of future forgiveness.",
         "consensus": {
           "sa": 2,
           "a": 14,
@@ -12173,7 +12173,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "The carbon border adjustment mechanism will ensure that the European Union’s green objectives are not undermined by the relocation of EU production in the sectors under the mechanism to non-EU countries with less ambitious climate policies (‘carbon leakage').",
+        "text": "The carbon border adjustment mechanism will ensure that the European Union\u2019s green objectives are not undermined by the relocation of EU production in the sectors under the mechanism to non-EU countries with less ambitious climate policies (\u2018carbon leakage').",
         "consensus": {
           "sa": 4,
           "a": 22,
@@ -12245,7 +12245,7 @@
       },
       {
         "label": "Question B",
-        "text": "Appropriately managed corporations could create significantly greater value than they currently do for a range of stakeholders – including workers, suppliers, customers and community members – with negligible impacts on shareholder value.",
+        "text": "Appropriately managed corporations could create significantly greater value than they currently do for a range of stakeholders \u2013 including workers, suppliers, customers and community members \u2013 with negligible impacts on shareholder value.",
         "consensus": {
           "sa": 1,
           "a": 7,
@@ -12572,7 +12572,7 @@
       },
       {
         "label": "Question B",
-        "text": "As of now, there needs to be more government regulation around Twitter’s content moderation and personal data protection.",
+        "text": "As of now, there needs to be more government regulation around Twitter\u2019s content moderation and personal data protection.",
         "consensus": {
           "sa": 3,
           "a": 13,
@@ -12839,7 +12839,7 @@
       },
       {
         "label": "Question C",
-        "text": "A ban on non-compete clauses would lead to a measurable reduction in firms’ investment in staff training.",
+        "text": "A ban on non-compete clauses would lead to a measurable reduction in firms\u2019 investment in staff training.",
         "consensus": {
           "sa": 0,
           "a": 14,
@@ -12869,7 +12869,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "Loosening regulations on state aid to allow targeted incentives for companies in certain sectors will substantially improve the EU’s relative attractiveness for corporate investment.",
+        "text": "Loosening regulations on state aid to allow targeted incentives for companies in certain sectors will substantially improve the EU\u2019s relative attractiveness for corporate investment.",
         "consensus": {
           "sa": 0,
           "a": 9,
@@ -12911,7 +12911,7 @@
       },
       {
         "label": "Question C",
-        "text": "Even if looser regulations on state aid are temporary, they risk permanent damage to the EU’s longstanding competition policy regime.",
+        "text": "Even if looser regulations on state aid are temporary, they risk permanent damage to the EU\u2019s longstanding competition policy regime.",
         "consensus": {
           "sa": 6,
           "a": 23,
@@ -12941,7 +12941,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "The SEC’s proposed new rule for stock orders from individual investors is likely to be effective in giving those investors better prices on their trades on average.",
+        "text": "The SEC\u2019s proposed new rule for stock orders from individual investors is likely to be effective in giving those investors better prices on their trades on average.",
         "consensus": {
           "sa": 0,
           "a": 9,
@@ -13064,7 +13064,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "Adam Smith’s metaphor of the invisible hand has been foundational to the development of modern economic theory.",
+        "text": "Adam Smith\u2019s metaphor of the invisible hand has been foundational to the development of modern economic theory.",
         "consensus": {
           "sa": 18,
           "a": 16,
@@ -13085,7 +13085,7 @@
       },
       {
         "label": "Question B",
-        "text": "Adam Smith’s metaphor of the invisible hand has been commonly misinterpreted as advocacy for pure laissez-faire capitalism.",
+        "text": "Adam Smith\u2019s metaphor of the invisible hand has been commonly misinterpreted as advocacy for pure laissez-faire capitalism.",
         "consensus": {
           "sa": 8,
           "a": 24,
@@ -13217,7 +13217,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "Adam Smith’s metaphor of the invisible hand has been foundational to the development of modern economic theory.",
+        "text": "Adam Smith\u2019s metaphor of the invisible hand has been foundational to the development of modern economic theory.",
         "consensus": {
           "sa": 20,
           "a": 16,
@@ -13238,7 +13238,7 @@
       },
       {
         "label": "Question B",
-        "text": "Adam Smith’s metaphor of the invisible hand has been commonly misinterpreted as advocacy for pure laissez-faire capitalism.",
+        "text": "Adam Smith\u2019s metaphor of the invisible hand has been commonly misinterpreted as advocacy for pure laissez-faire capitalism.",
         "consensus": {
           "sa": 6,
           "a": 25,
@@ -13535,7 +13535,7 @@
       },
       {
         "label": "Question B",
-        "text": "Imposing stronger legal liability on online platforms for content posted by users would substantially damage those platforms’ advertising businesses.",
+        "text": "Imposing stronger legal liability on online platforms for content posted by users would substantially damage those platforms\u2019 advertising businesses.",
         "consensus": {
           "sa": 0,
           "a": 9,
@@ -13628,7 +13628,7 @@
       },
       {
         "label": "Question C",
-        "text": "Fully guaranteeing uninsured deposits at Silicon Valley Bank substantially increases banks’ incentives to engage in excessive risk-taking.",
+        "text": "Fully guaranteeing uninsured deposits at Silicon Valley Bank substantially increases banks\u2019 incentives to engage in excessive risk-taking.",
         "consensus": {
           "sa": 4,
           "a": 13,
@@ -13700,7 +13700,7 @@
       },
       {
         "label": "Question C",
-        "text": "Fully guaranteeing uninsured deposits at Silicon Valley Bank substantially increases banks’ incentives to engage in excessive risk-taking.",
+        "text": "Fully guaranteeing uninsured deposits at Silicon Valley Bank substantially increases banks\u2019 incentives to engage in excessive risk-taking.",
         "consensus": {
           "sa": 6,
           "a": 19,
@@ -13730,7 +13730,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "Firms’ incentives to reduce costs by sourcing inputs and products abroad have caused many American industries to become more vulnerable to supply chain disruptions.",
+        "text": "Firms\u2019 incentives to reduce costs by sourcing inputs and products abroad have caused many American industries to become more vulnerable to supply chain disruptions.",
         "consensus": {
           "sa": 1,
           "a": 32,
@@ -13844,7 +13844,7 @@
       },
       {
         "label": "Question C",
-        "text": "Fully guaranteeing uninsured deposits at Silicon Valley Bank substantially increases banks’ incentives to engage in excessive risk-taking.",
+        "text": "Fully guaranteeing uninsured deposits at Silicon Valley Bank substantially increases banks\u2019 incentives to engage in excessive risk-taking.",
         "consensus": {
           "sa": 5,
           "a": 18,
@@ -14018,7 +14018,7 @@
       },
       {
         "label": "Question C",
-        "text": "Having the opportunity to work two to three days a week from home is, on average, like to be more beneficial for women’s career progression than for that of their male colleagues.",
+        "text": "Having the opportunity to work two to three days a week from home is, on average, like to be more beneficial for women\u2019s career progression than for that of their male colleagues.",
         "consensus": {
           "sa": 1,
           "a": 12,
@@ -14048,7 +14048,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "Senator Warren’sproposedwealth tax would be much more difficult to enforce than existing federal taxes because of difficulties of valuation and the ways by which the wealthy can under-report their true wealth.",
+        "text": "Senator Warren\u2019sproposedwealth tax would be much more difficult to enforce than existing federal taxes because of difficulties of valuation and the ways by which the wealthy can under-report their true wealth.",
         "consensus": {
           "sa": 9,
           "a": 21,
@@ -14069,7 +14069,7 @@
       },
       {
         "label": "Question B",
-        "text": "If successfully enforced, Senator Warren’s proposed wealth tax would substantially decrease the share of wealth going to the top 0.1% of wealth-holders after 20 years.",
+        "text": "If successfully enforced, Senator Warren\u2019s proposed wealth tax would substantially decrease the share of wealth going to the top 0.1% of wealth-holders after 20 years.",
         "consensus": {
           "sa": 4,
           "a": 19,
@@ -14090,7 +14090,7 @@
       },
       {
         "label": "Question C",
-        "text": "A public policy goal that could be accomplished with a well-enforced wealth tax could be equally accomplished with modifications to existing federal taxes – for example, revising the estate tax and/or capital gains tax.",
+        "text": "A public policy goal that could be accomplished with a well-enforced wealth tax could be equally accomplished with modifications to existing federal taxes \u2013 for example, revising the estate tax and/or capital gains tax.",
         "consensus": {
           "sa": 4,
           "a": 14,
@@ -14192,7 +14192,7 @@
       },
       {
         "label": "Question B",
-        "text": "As of now, there needs to be more government regulation around Twitter’s content moderation and personal data protection.",
+        "text": "As of now, there needs to be more government regulation around Twitter\u2019s content moderation and personal data protection.",
         "consensus": {
           "sa": 9,
           "a": 21,
@@ -14265,7 +14265,7 @@
     ]
   },
   {
-    "title": "France’s Retirement Age",
+    "title": "France\u2019s Retirement Age",
     "url": "https://kentclarkcenter.org/surveys/frances-retirement-age/",
     "date": "April 20, 2023",
     "panel": "Europe",
@@ -14447,7 +14447,7 @@
       },
       {
         "label": "Question B",
-        "text": "Regardless of whether advances in AI spur productivity growth, they are likely to create deep challenges for society – in areas from labor markets to politics, and including disinformation, privacy, crime, and warfare – that will be difficult to anticipate, plan for, and contain.",
+        "text": "Regardless of whether advances in AI spur productivity growth, they are likely to create deep challenges for society \u2013 in areas from labor markets to politics, and including disinformation, privacy, crime, and warfare \u2013 that will be difficult to anticipate, plan for, and contain.",
         "consensus": {
           "sa": 14,
           "a": 21,
@@ -14570,7 +14570,7 @@
       },
       {
         "label": "Question C",
-        "text": "Consumers would be measurably better off if efforts to reduce the impact of so-called ‘junk fees’ across the economy concentrated on making fees more transparent than on capping specific types of fees.",
+        "text": "Consumers would be measurably better off if efforts to reduce the impact of so-called \u2018junk fees\u2019 across the economy concentrated on making fees more transparent than on capping specific types of fees.",
         "consensus": {
           "sa": 2,
           "a": 11,
@@ -14592,7 +14592,7 @@
     ]
   },
   {
-    "title": "Banks’ Business Model",
+    "title": "Banks\u2019 Business Model",
     "url": "https://kentclarkcenter.org/surveys/banks-business-model/",
     "date": "May 17, 2023",
     "panel": "Finance",
@@ -14795,7 +14795,7 @@
       },
       {
         "label": "Question C",
-        "text": "Economic research has established that the welfare consequences of differences in countries’ growth and level of development are substantially higher than the welfare costs of business cycles.",
+        "text": "Economic research has established that the welfare consequences of differences in countries\u2019 growth and level of development are substantially higher than the welfare costs of business cycles.",
         "consensus": {
           "sa": 12,
           "a": 17,
@@ -15012,7 +15012,7 @@
     ]
   },
   {
-    "title": "Europe’s Environmental Taxonomy",
+    "title": "Europe\u2019s Environmental Taxonomy",
     "url": "https://kentclarkcenter.org/surveys/europes-environmental-taxonomy/",
     "date": "September 7, 2023",
     "panel": "Europe",
@@ -15092,7 +15092,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "A significant factor behind today’s inflation in Europe is dominant corporations in uncompetitive markets taking advantage of their market power to raise prices in order to increase their profit margins.",
+        "text": "A significant factor behind today\u2019s inflation in Europe is dominant corporations in uncompetitive markets taking advantage of their market power to raise prices in order to increase their profit margins.",
         "consensus": {
           "sa": 0,
           "a": 7,
@@ -15113,7 +15113,7 @@
       },
       {
         "label": "Question B",
-        "text": "A significant factor behind today’s inflation in some sectors of the European economy is dominant corporations in uncompetitive markets taking advantage of their market power to raise prices in order to increase their profit margins.",
+        "text": "A significant factor behind today\u2019s inflation in some sectors of the European economy is dominant corporations in uncompetitive markets taking advantage of their market power to raise prices in order to increase their profit margins.",
         "consensus": {
           "sa": 1,
           "a": 11,
@@ -15134,7 +15134,7 @@
       },
       {
         "label": "Question C",
-        "text": "A significant factor behind today’s inflation in some sectors of the European economy (both competitive and concentrated) is distortions in the aggregate economy where supply does not meet demand.",
+        "text": "A significant factor behind today\u2019s inflation in some sectors of the European economy (both competitive and concentrated) is distortions in the aggregate economy where supply does not meet demand.",
         "consensus": {
           "sa": 2,
           "a": 18,
@@ -15228,7 +15228,7 @@
     ]
   },
   {
-    "title": "Doom Loops and Europe’s Financial System",
+    "title": "Doom Loops and Europe\u2019s Financial System",
     "url": "https://kentclarkcenter.org/surveys/doom-loops-and-europes-financial-system/",
     "date": "May 22, 2019",
     "panel": "Europe",
@@ -15236,7 +15236,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "Breaking the “doom loop” — a negative spiral that can result when banks hold sovereign bonds and governments bail out banks — would increase the stability of European economies in the event of another financial crisis.",
+        "text": "Breaking the \u201cdoom loop\u201d \u2014 a negative spiral that can result when banks hold sovereign bonds and governments bail out banks \u2014 would increase the stability of European economies in the event of another financial crisis.",
         "consensus": {
           "sa": 18,
           "a": 16,
@@ -15257,7 +15257,7 @@
       },
       {
         "label": "Question B",
-        "text": "Regulators should try to break the doom loop by assigning positive risk weights — in calculating banks’ capital requirements — to banks’ holdings of domestic and other Eurozone sovereign bonds.",
+        "text": "Regulators should try to break the doom loop by assigning positive risk weights \u2014 in calculating banks\u2019 capital requirements \u2014 to banks\u2019 holdings of domestic and other Eurozone sovereign bonds.",
         "consensus": {
           "sa": 8,
           "a": 17,
@@ -15452,7 +15452,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "Debt SustainabilityDebt sustainability analysis – for example, as practiced currently by the International Monetary Fund – substantially improves the ability to predict future sovereign debt crises.Details on IMF debt sustainability analysis are here:https://www.imf.org/en/About/Factsheets/Sheets/2023/imf-world-bank-debt-sustainability-framework-for-low-income-countries",
+        "text": "Debt SustainabilityDebt sustainability analysis \u2013 for example, as practiced currently by the International Monetary Fund \u2013 substantially improves the ability to predict future sovereign debt crises.Details on IMF debt sustainability analysis are here:https://www.imf.org/en/About/Factsheets/Sheets/2023/imf-world-bank-debt-sustainability-framework-for-low-income-countries",
         "consensus": {
           "sa": 2,
           "a": 16,
@@ -15473,7 +15473,7 @@
       },
       {
         "label": "Question B",
-        "text": "The European Commission’s proposed move from the existing EU fiscal rules to ones based on debt sustainability analysis would be a measurable improvement.Details on the EU’s propose fiscal rules are here:https://ec.europa.eu/commission/presscorner/detail/en/ip_23_2393",
+        "text": "The European Commission\u2019s proposed move from the existing EU fiscal rules to ones based on debt sustainability analysis would be a measurable improvement.Details on the EU\u2019s propose fiscal rules are here:https://ec.europa.eu/commission/presscorner/detail/en/ip_23_2393",
         "consensus": {
           "sa": 2,
           "a": 19,
@@ -15494,7 +15494,7 @@
       },
       {
         "label": "Question C",
-        "text": "A move from the existing fiscal rules to independent fiscal councils would be more effective than a move to rules based on debt sustainability.Details on the EU’s propose fiscal rules are here:https://ec.europa.eu/commission/presscorner/detail/en/ip_23_2393",
+        "text": "A move from the existing fiscal rules to independent fiscal councils would be more effective than a move to rules based on debt sustainability.Details on the EU\u2019s propose fiscal rules are here:https://ec.europa.eu/commission/presscorner/detail/en/ip_23_2393",
         "consensus": {
           "sa": 3,
           "a": 11,
@@ -15524,7 +15524,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "Policy Responses to Recent Bank FailuresThe response to recent bank failures should be to:Expand central banks’ lender of last resort facilities for banks.",
+        "text": "Policy Responses to Recent Bank FailuresThe response to recent bank failures should be to:Expand central banks\u2019 lender of last resort facilities for banks.",
         "consensus": {
           "sa": 0,
           "a": 12,
@@ -15587,7 +15587,7 @@
       },
       {
         "label": "Question D",
-        "text": "The response to recent bank failures should be to:Use market values of all traded assets to compute banks’ regulatory capital.",
+        "text": "The response to recent bank failures should be to:Use market values of all traded assets to compute banks\u2019 regulatory capital.",
         "consensus": {
           "sa": 4,
           "a": 7,
@@ -15617,7 +15617,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "Debt SustainabilityDebt sustainability analysis – for example, as practiced currently by the International Monetary Fund – substantially improves the ability to predict future sovereign debt crises.Details on IMF debt sustainability analysis are here:https://www.imf.org/en/About/Factsheets/Sheets/2023/imf-world-bank-debt-sustainability-framework-for-low-income-countries",
+        "text": "Debt SustainabilityDebt sustainability analysis \u2013 for example, as practiced currently by the International Monetary Fund \u2013 substantially improves the ability to predict future sovereign debt crises.Details on IMF debt sustainability analysis are here:https://www.imf.org/en/About/Factsheets/Sheets/2023/imf-world-bank-debt-sustainability-framework-for-low-income-countries",
         "consensus": {
           "sa": 0,
           "a": 12,
@@ -15638,7 +15638,7 @@
       },
       {
         "label": "Question B",
-        "text": "The European Commission’s proposed move from the existing EU fiscal rules to ones based on debt sustainability analysis would be a measurable improvement.Details on the EU’s propose fiscal rules are here:https://ec.europa.eu/commission/presscorner/detail/en/ip_23_2393",
+        "text": "The European Commission\u2019s proposed move from the existing EU fiscal rules to ones based on debt sustainability analysis would be a measurable improvement.Details on the EU\u2019s propose fiscal rules are here:https://ec.europa.eu/commission/presscorner/detail/en/ip_23_2393",
         "consensus": {
           "sa": 0,
           "a": 14,
@@ -15659,7 +15659,7 @@
       },
       {
         "label": "Question C",
-        "text": "A move from the existing fiscal rules to independent fiscal councils would be more effective than a move to rules based on debt sustainability.Details on the EU’s propose fiscal rules are here:https://ec.europa.eu/commission/presscorner/detail/en/ip_23_2393",
+        "text": "A move from the existing fiscal rules to independent fiscal councils would be more effective than a move to rules based on debt sustainability.Details on the EU\u2019s propose fiscal rules are here:https://ec.europa.eu/commission/presscorner/detail/en/ip_23_2393",
         "consensus": {
           "sa": 1,
           "a": 6,
@@ -15761,7 +15761,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "The response to recent bank failures should be to:Expand central banks’ lender of last resort facilities for banks.",
+        "text": "The response to recent bank failures should be to:Expand central banks\u2019 lender of last resort facilities for banks.",
         "consensus": {
           "sa": 0,
           "a": 8,
@@ -15824,7 +15824,7 @@
       },
       {
         "label": "Question D",
-        "text": "The response to recent bank failures should be to:Use market values of all traded assets to compute banks’ regulatory capital.",
+        "text": "The response to recent bank failures should be to:Use market values of all traded assets to compute banks\u2019 regulatory capital.",
         "consensus": {
           "sa": 2,
           "a": 11,
@@ -16346,7 +16346,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "By enabling women’s life choices about education, work and family, the contraceptive pill made a substantial contribution to closing gender gaps in the labor market for professionals.",
+        "text": "By enabling women\u2019s life choices about education, work and family, the contraceptive pill made a substantial contribution to closing gender gaps in the labor market for professionals.",
         "consensus": {
           "sa": 15,
           "a": 21,
@@ -16367,7 +16367,7 @@
       },
       {
         "label": "Question B",
-        "text": "Gender gaps in today’s labor market arise less from differences in educational and occupational choices than from the differential career impact of parenthood and social norms around men's and women’s roles in childrearing.",
+        "text": "Gender gaps in today\u2019s labor market arise less from differences in educational and occupational choices than from the differential career impact of parenthood and social norms around men's and women\u2019s roles in childrearing.",
         "consensus": {
           "sa": 5,
           "a": 25,
@@ -16655,7 +16655,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "By enabling women’s life choices about education, work and family, the contraceptive pill made a substantial contribution to closing gender gaps in the labor market for professionals.",
+        "text": "By enabling women\u2019s life choices about education, work and family, the contraceptive pill made a substantial contribution to closing gender gaps in the labor market for professionals.",
         "consensus": {
           "sa": 14,
           "a": 26,
@@ -16676,7 +16676,7 @@
       },
       {
         "label": "Question B",
-        "text": "Gender gaps in today’s labor market arise less from differences in educational and occupational choices than from the differential career impact of parenthood and social norms around men's and women’s roles in childrearing.",
+        "text": "Gender gaps in today\u2019s labor market arise less from differences in educational and occupational choices than from the differential career impact of parenthood and social norms around men's and women\u2019s roles in childrearing.",
         "consensus": {
           "sa": 5,
           "a": 29,
@@ -16727,7 +16727,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "The fundamental cause of Argentina’s high inflation is unfunded fiscal commitments that are being financed by the central bank.",
+        "text": "The fundamental cause of Argentina\u2019s high inflation is unfunded fiscal commitments that are being financed by the central bank.",
         "consensus": {
           "sa": 7,
           "a": 19,
@@ -16778,7 +16778,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "The fundamental cause of Argentina’s high inflation is unfunded fiscal commitments that are being financed by the central bank.",
+        "text": "The fundamental cause of Argentina\u2019s high inflation is unfunded fiscal commitments that are being financed by the central bank.",
         "consensus": {
           "sa": 10,
           "a": 25,
@@ -16872,7 +16872,7 @@
     ]
   },
   {
-    "title": "Germany’s Debt Brake",
+    "title": "Germany\u2019s Debt Brake",
     "url": "https://kentclarkcenter.org/surveys/germanys-debt-brake/",
     "date": "January 26, 2024",
     "panel": "Europe",
@@ -16880,7 +16880,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "A constitutional rule that limits the size of budget deficits that governments can run as a share of GDP is an effective way to impose discipline on a country’s public finances.",
+        "text": "A constitutional rule that limits the size of budget deficits that governments can run as a share of GDP is an effective way to impose discipline on a country\u2019s public finances.",
         "consensus": {
           "sa": 3,
           "a": 21,
@@ -16901,7 +16901,7 @@
       },
       {
         "label": "Question B",
-        "text": "Germany’s debt brake is a substantial constraint on vital public investment in physical/digital infrastructure and the green transition.",
+        "text": "Germany\u2019s debt brake is a substantial constraint on vital public investment in physical/digital infrastructure and the green transition.",
         "consensus": {
           "sa": 7,
           "a": 20,
@@ -16931,7 +16931,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "Nippon Steel’s proposed acquisition of US Steel would lead to substantially less employment in the US steel industry than in the absence of such a deal.",
+        "text": "Nippon Steel\u2019s proposed acquisition of US Steel would lead to substantially less employment in the US steel industry than in the absence of such a deal.",
         "consensus": {
           "sa": 0,
           "a": 1,
@@ -16952,7 +16952,7 @@
       },
       {
         "label": "Question B",
-        "text": "Nippon Steel’s proposed acquisition of US Steel would cause no measurable damage to the American economy.",
+        "text": "Nippon Steel\u2019s proposed acquisition of US Steel would cause no measurable damage to the American economy.",
         "consensus": {
           "sa": 2,
           "a": 21,
@@ -17084,7 +17084,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "Europe’s economic growth performance over the last 25 years has been measurably better than it would have been in the absence of the single currency.",
+        "text": "Europe\u2019s economic growth performance over the last 25 years has been measurably better than it would have been in the absence of the single currency.",
         "consensus": {
           "sa": 6,
           "a": 19,
@@ -17237,7 +17237,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "The FTC is opposed toKroger’s proposed acquisitionof Albertsons. Critics argue thatwith sufficient divestitures, the deal would be consistent with past FTC policies.Kroger’s proposed acquisition of Albertsons would lead to substantially higher grocery prices and/or lower product quality/services for customers of the two companies in locations where both are present.",
+        "text": "The FTC is opposed toKroger\u2019s proposed acquisitionof Albertsons. Critics argue thatwith sufficient divestitures, the deal would be consistent with past FTC policies.Kroger\u2019s proposed acquisition of Albertsons would lead to substantially higher grocery prices and/or lower product quality/services for customers of the two companies in locations where both are present.",
         "consensus": {
           "sa": 2,
           "a": 16,
@@ -17258,7 +17258,7 @@
       },
       {
         "label": "Question B",
-        "text": "Kroger’s proposed acquisition of Albertsons would have a substantially negative effect on workers at the two companies in locations where both are present.",
+        "text": "Kroger\u2019s proposed acquisition of Albertsons would have a substantially negative effect on workers at the two companies in locations where both are present.",
         "consensus": {
           "sa": 1,
           "a": 7,
@@ -17411,7 +17411,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "Creation of a more unified capital market in Europe - with a common pool of capital, a single rule book and a strengthened European Securities and Markets Authority, comparable to the US Securities and Exchange Commission – would lead to a substantial shift in the balance of companies listing their shares in the EU vis-a-vis the US.",
+        "text": "Creation of a more unified capital market in Europe - with a common pool of capital, a single rule book and a strengthened European Securities and Markets Authority, comparable to the US Securities and Exchange Commission \u2013 would lead to a substantial shift in the balance of companies listing their shares in the EU vis-a-vis the US.",
         "consensus": {
           "sa": 3,
           "a": 19,
@@ -17432,7 +17432,7 @@
       },
       {
         "label": "Question B",
-        "text": "Creation of a more unified capital market in Europe - with a common pool of capital, a single rule book and a strengthened European Securities and Markets Authority, comparable to the US Securities and Exchange Commission – would substantially increase the availability of funding for start-ups and growing companies across the EU.",
+        "text": "Creation of a more unified capital market in Europe - with a common pool of capital, a single rule book and a strengthened European Securities and Markets Authority, comparable to the US Securities and Exchange Commission \u2013 would substantially increase the availability of funding for start-ups and growing companies across the EU.",
         "consensus": {
           "sa": 9,
           "a": 19,
@@ -17598,7 +17598,7 @@
     ]
   },
   {
-    "title": "Europe’s Single Market",
+    "title": "Europe\u2019s Single Market",
     "url": "https://kentclarkcenter.org/surveys/europes-single-market/",
     "date": "May 16, 2024",
     "panel": "Europe",
@@ -17606,7 +17606,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "Greater integration of national markets for financial services, energy and telecommunications would give a measurable boost to Europe’s GDP over the next ten years.",
+        "text": "Greater integration of national markets for financial services, energy and telecommunications would give a measurable boost to Europe\u2019s GDP over the next ten years.",
         "consensus": {
           "sa": 14,
           "a": 22,
@@ -17729,7 +17729,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "It seems likely that Japanese authorities intervened in the foreign exchange market recently to prop up the yen – see, for example:https://www.ft.com/content/455784ec-0465-46ee-8c73-fc5ce3e31c37. In such circumstances, intervention refers to purchases or sales of domestic or foreign currency without changing the monetary policy stance.Large-scale intervention by public authorities in currency markets can move exchange rates substantially.",
+        "text": "It seems likely that Japanese authorities intervened in the foreign exchange market recently to prop up the yen \u2013 see, for example:https://www.ft.com/content/455784ec-0465-46ee-8c73-fc5ce3e31c37. In such circumstances, intervention refers to purchases or sales of domestic or foreign currency without changing the monetary policy stance.Large-scale intervention by public authorities in currency markets can move exchange rates substantially.",
         "consensus": {
           "sa": 3,
           "a": 15,
@@ -19341,7 +19341,7 @@
     ]
   },
   {
-    "title": "Europe’s Defense Sector",
+    "title": "Europe\u2019s Defense Sector",
     "url": "https://kentclarkcenter.org/surveys/europes-defense-sector/",
     "date": "December 19, 2024",
     "panel": "Europe",
@@ -19697,7 +19697,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "The new administration has issued three executive orders related to energy and climate:Declaring a National Energy Emergency:https://www.whitehouse.gov/presidential-actions/2025/01/declaring-a-national-energy-emergency/'The United States’ insufficient energy production, transportation, refining, and generation constitutes an unusual and extraordinary threat to our Nation’s economy, national security, and foreign policy. In light of these findings, I hereby declare a national emergency.'Insufficient energy production, transportation, refining, and generation constitute a substantial threat to the US economy.",
+        "text": "The new administration has issued three executive orders related to energy and climate:Declaring a National Energy Emergency:https://www.whitehouse.gov/presidential-actions/2025/01/declaring-a-national-energy-emergency/'The United States\u2019 insufficient energy production, transportation, refining, and generation constitutes an unusual and extraordinary threat to our Nation\u2019s economy, national security, and foreign policy. In light of these findings, I hereby declare a national emergency.'Insufficient energy production, transportation, refining, and generation constitute a substantial threat to the US economy.",
         "consensus": {
           "sa": 1,
           "a": 4,
@@ -19718,7 +19718,7 @@
       },
       {
         "label": "Question B",
-        "text": "Unleashing American Energy:https://www.whitehouse.gov/presidential-actions/2025/01/unleashing-american-energy/'The calculation of the “social cost of carbon” is marked by logical deficiencies, a poor basis in empirical science, politicization, and the absence of a foundation in legislation… rendering the United States economy internationally uncompetitive… the Administrator of the EPA shall issue guidance to address these harmful and detrimental inadequacies, including consideration of eliminating the “social cost of carbon” calculation from any Federal permitting or regulatory decision.'Eliminating the ‘social cost of carbon’ calculation from any Federal permitting or regulatory decision would substantially improve the international competitiveness of the US economy.",
+        "text": "Unleashing American Energy:https://www.whitehouse.gov/presidential-actions/2025/01/unleashing-american-energy/'The calculation of the \u201csocial cost of carbon\u201d is marked by logical deficiencies, a poor basis in empirical science, politicization, and the absence of a foundation in legislation\u2026 rendering the United States economy internationally uncompetitive\u2026 the Administrator of the EPA shall issue guidance to address these harmful and detrimental inadequacies, including consideration of eliminating the \u201csocial cost of carbon\u201d calculation from any Federal permitting or regulatory decision.'Eliminating the \u2018social cost of carbon\u2019 calculation from any Federal permitting or regulatory decision would substantially improve the international competitiveness of the US economy.",
         "consensus": {
           "sa": 0,
           "a": 1,
@@ -19739,7 +19739,7 @@
       },
       {
         "label": "Question C",
-        "text": "Putting America First in International Environmental Agreements:https://www.whitehouse.gov/presidential-actions/2025/01/putting-america-first-in-international-environmental-agreements/'In recent years, the United States has purported to join international agreements and initiatives that do not reflect our country’s values or our contributions to the pursuit of economic and environmental objectives… The United States Ambassador to the United Nations shall immediately submit formal written notification of the United States’ withdrawal from the Paris Agreement under the United Nations Framework Convention on Climate Change.'Withdrawal from the Paris climate agreement will deliver a measurable boost to US economic growth over the next four years.",
+        "text": "Putting America First in International Environmental Agreements:https://www.whitehouse.gov/presidential-actions/2025/01/putting-america-first-in-international-environmental-agreements/'In recent years, the United States has purported to join international agreements and initiatives that do not reflect our country\u2019s values or our contributions to the pursuit of economic and environmental objectives\u2026 The United States Ambassador to the United Nations shall immediately submit formal written notification of the United States\u2019 withdrawal from the Paris Agreement under the United Nations Framework Convention on Climate Change.'Withdrawal from the Paris climate agreement will deliver a measurable boost to US economic growth over the next four years.",
         "consensus": {
           "sa": 0,
           "a": 3,
@@ -20303,7 +20303,7 @@
       },
       {
         "label": "Question B",
-        "text": "Background on the Digital Markets Act:https://digital-markets-act.ec.europa.eu/index_enDigital markets would work better if, in a manner broadly similar to the European Union’s Digital Markets Act, criteria were established to designate some large firms as 'gatekeepers' and a regulatory body was established to govern the business practices of those gatekeepers.",
+        "text": "Background on the Digital Markets Act:https://digital-markets-act.ec.europa.eu/index_enDigital markets would work better if, in a manner broadly similar to the European Union\u2019s Digital Markets Act, criteria were established to designate some large firms as 'gatekeepers' and a regulatory body was established to govern the business practices of those gatekeepers.",
         "consensus": {
           "sa": 1,
           "a": 11,
@@ -20558,7 +20558,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "The potential for consumers to be harmed by digital platforms’ use of their personal data is sufficient that they would benefit from laws assigning them some kind of default control rights over their data.",
+        "text": "The potential for consumers to be harmed by digital platforms\u2019 use of their personal data is sufficient that they would benefit from laws assigning them some kind of default control rights over their data.",
         "consensus": {
           "sa": 11,
           "a": 22,
@@ -20609,7 +20609,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "Creating a ‘28th regime’ - an optional, EU-wide code of corporate, securities and insolvency law that firms could adopt and which would pre-empt the application of any of the 27 national rulebooks - would be substantially more effective in building a European capital market than continuing efforts to achieve harmonisation of the national rulebooks.",
+        "text": "Creating a \u201828th regime\u2019 - an optional, EU-wide code of corporate, securities and insolvency law that firms could adopt and which would pre-empt the application of any of the 27 national rulebooks - would be substantially more effective in building a European capital market than continuing efforts to achieve harmonisation of the national rulebooks.",
         "consensus": {
           "sa": 10,
           "a": 16,
@@ -20702,7 +20702,7 @@
       },
       {
         "label": "Question B",
-        "text": "The threat of retaliation against the imposition of higher tariffs on a country’s exports substantially lowers the probability of a trade war.",
+        "text": "The threat of retaliation against the imposition of higher tariffs on a country\u2019s exports substantially lowers the probability of a trade war.",
         "consensus": {
           "sa": 1,
           "a": 12,
@@ -20774,7 +20774,7 @@
       },
       {
         "label": "Question B",
-        "text": "The threat of retaliation against the imposition of higher tariffs on a country’s exports substantially lowers the probability of a trade war.",
+        "text": "The threat of retaliation against the imposition of higher tariffs on a country\u2019s exports substantially lowers the probability of a trade war.",
         "consensus": {
           "sa": 1,
           "a": 14,
@@ -21062,7 +21062,7 @@
       },
       {
         "label": "Question B",
-        "text": "The Fed’s revised strategy announced in 2020 - focusing on employment shortfalls and with a more flexible interpretation of the inflation target - has made little practical difference to monetary policy outcomes in the past five years.",
+        "text": "The Fed\u2019s revised strategy announced in 2020 - focusing on employment shortfalls and with a more flexible interpretation of the inflation target - has made little practical difference to monetary policy outcomes in the past five years.",
         "consensus": {
           "sa": 0,
           "a": 6,
@@ -21092,7 +21092,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "Western countries have used interest earned on frozen Russian state assets to finance around $50 billion in loans to the government of Ukraine. There have also been calls to seize the assets in full, currently estimated at around $300 billion.Seizing frozen Russian state assets and using them to support Ukraine’s defense, economy and reconstruction would substantially accelerate the ending of the war.",
+        "text": "Western countries have used interest earned on frozen Russian state assets to finance around $50 billion in loans to the government of Ukraine. There have also been calls to seize the assets in full, currently estimated at around $300 billion.Seizing frozen Russian state assets and using them to support Ukraine\u2019s defense, economy and reconstruction would substantially accelerate the ending of the war.",
         "consensus": {
           "sa": 3,
           "a": 9,
@@ -21113,7 +21113,7 @@
       },
       {
         "label": "Question B",
-        "text": "Seizing frozen Russian state assets and using them to support Ukraine’s defense, economy and reconstruction would, by reducing the burden on Western taxpayers, substantially increase Western voters’ political approval for supporting Ukraine.",
+        "text": "Seizing frozen Russian state assets and using them to support Ukraine\u2019s defense, economy and reconstruction would, by reducing the burden on Western taxpayers, substantially increase Western voters\u2019 political approval for supporting Ukraine.",
         "consensus": {
           "sa": 2,
           "a": 19,
@@ -21134,7 +21134,7 @@
       },
       {
         "label": "Question C",
-        "text": "Seizing frozen Russian state assets and using them to support Ukraine’s defense, economy and reconstruction would substantially reduce investment in assets denominated in Western currencies and/or increase the likelihood of another country seizing Western sovereign assets in a future conflict.",
+        "text": "Seizing frozen Russian state assets and using them to support Ukraine\u2019s defense, economy and reconstruction would substantially reduce investment in assets denominated in Western currencies and/or increase the likelihood of another country seizing Western sovereign assets in a future conflict.",
         "consensus": {
           "sa": 0,
           "a": 9,
@@ -21266,7 +21266,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "The OECD’s projected cumulative emissions of greenhouse gases from today until the year 2100 is 616.2 billion metric tons of CO2e, compared to 2,734 billion metric tons for the rest of the world - 82% of the total. (Larsen et al, Rhodium Group, 2024:https://climateoutlook.rhg.com/reports/rhodium-climate-outlook-2024-probabilistic-global-emissions-and-energy-projections)The domestic net benefits of emissions reductions vary substantially across countries because of differences in income levels and exposure to climate risk.",
+        "text": "The OECD\u2019s projected cumulative emissions of greenhouse gases from today until the year 2100 is 616.2 billion metric tons of CO2e, compared to 2,734 billion metric tons for the rest of the world - 82% of the total. (Larsen et al, Rhodium Group, 2024:https://climateoutlook.rhg.com/reports/rhodium-climate-outlook-2024-probabilistic-global-emissions-and-energy-projections)The domestic net benefits of emissions reductions vary substantially across countries because of differences in income levels and exposure to climate risk.",
         "consensus": {
           "sa": 10,
           "a": 22,
@@ -21389,7 +21389,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "The OECD’s projected cumulative emissions of greenhouse gases from today until the year 2100 is 616.2 billion metric tons of CO2e, compared to 2,734 billion metric tons for the rest of the world - 82% of the total. (Larsen et al, Rhodium Group, 2024:https://climateoutlook.rhg.com/reports/rhodium-climate-outlook-2024-probabilistic-global-emissions-and-energy-projections)The domestic net benefits of emissions reductions vary substantially across countries because of differences in income levels and exposure to climate risk.",
+        "text": "The OECD\u2019s projected cumulative emissions of greenhouse gases from today until the year 2100 is 616.2 billion metric tons of CO2e, compared to 2,734 billion metric tons for the rest of the world - 82% of the total. (Larsen et al, Rhodium Group, 2024:https://climateoutlook.rhg.com/reports/rhodium-climate-outlook-2024-probabilistic-global-emissions-and-energy-projections)The domestic net benefits of emissions reductions vary substantially across countries because of differences in income levels and exposure to climate risk.",
         "consensus": {
           "sa": 15,
           "a": 24,
@@ -21512,7 +21512,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "Germany’s chancellor Friedrich Merz has recently called for the Russian central bank’s assets that are frozen in Europe to be made available for the defense of Ukraine:https://www.ft.com/content/3aacc930-9f5e-4558-90f1-62bf47a31cd5Making use of frozen Russian state assets to support Ukraine’s defense would substantially accelerate the ending of the war.",
+        "text": "Germany\u2019s chancellor Friedrich Merz has recently called for the Russian central bank\u2019s assets that are frozen in Europe to be made available for the defense of Ukraine:https://www.ft.com/content/3aacc930-9f5e-4558-90f1-62bf47a31cd5Making use of frozen Russian state assets to support Ukraine\u2019s defense would substantially accelerate the ending of the war.",
         "consensus": {
           "sa": 3,
           "a": 15,
@@ -21533,7 +21533,7 @@
       },
       {
         "label": "Question B",
-        "text": "Making use of frozen Russian state assets to support Ukraine’s defense would substantially reduce investment in assets issued by European economies.",
+        "text": "Making use of frozen Russian state assets to support Ukraine\u2019s defense would substantially reduce investment in assets issued by European economies.",
         "consensus": {
           "sa": 0,
           "a": 5,
@@ -21554,7 +21554,7 @@
       },
       {
         "label": "Question C",
-        "text": "Making use of frozen Russian state assets to support Ukraine’s defense would substantially increase the likelihood of another country seizing Western sovereign assets in a future conflict.",
+        "text": "Making use of frozen Russian state assets to support Ukraine\u2019s defense would substantially increase the likelihood of another country seizing Western sovereign assets in a future conflict.",
         "consensus": {
           "sa": 0,
           "a": 12,
@@ -21677,7 +21677,7 @@
       },
       {
         "label": "Question C",
-        "text": "In ten years, historians will judge that the US’s current use of sanctions, export restrictions and tariffs in critical sectors substantially improved the median American citizen’s welfare.",
+        "text": "In ten years, historians will judge that the US\u2019s current use of sanctions, export restrictions and tariffs in critical sectors substantially improved the median American citizen\u2019s welfare.",
         "consensus": {
           "sa": 1,
           "a": 1,
@@ -21779,7 +21779,7 @@
       },
       {
         "label": "Question B",
-        "text": "The process of creative destruction – in which innovation continually leads to the disruptive displacement of existing jobs, products, firms, and industries – has been a substantial contributor to sustained economic growth.",
+        "text": "The process of creative destruction \u2013 in which innovation continually leads to the disruptive displacement of existing jobs, products, firms, and industries \u2013 has been a substantial contributor to sustained economic growth.",
         "consensus": {
           "sa": 16,
           "a": 17,
@@ -21851,7 +21851,7 @@
       },
       {
         "label": "Question C",
-        "text": "The fact that the Eurozone encompasses 20 countries – and thus the European Central Bank has 20 masters rather than one like the US Federal Reserve – eliminates the risk of fiscal dominance.",
+        "text": "The fact that the Eurozone encompasses 20 countries \u2013 and thus the European Central Bank has 20 masters rather than one like the US Federal Reserve \u2013 eliminates the risk of fiscal dominance.",
         "consensus": {
           "sa": 2,
           "a": 8,
@@ -21983,7 +21983,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "The two major proxy advisory firms – Glass Lewis and Institutional Shareholder Services – have announced their intention to offer multiple perspectives to clients rather than single voting recommendations – see, for example:https://www.ft.com/content/7860f94c-7b1c-49c9-9f4c-a561ee39ee31Proxy advisory firms that provide general guidance on corporate governance, diversity and environmental practices will create measurably more shareholder value for investor clients than proxy advisory firms that provide specific voting recommendations.",
+        "text": "The two major proxy advisory firms \u2013 Glass Lewis and Institutional Shareholder Services \u2013 have announced their intention to offer multiple perspectives to clients rather than single voting recommendations \u2013 see, for example:https://www.ft.com/content/7860f94c-7b1c-49c9-9f4c-a561ee39ee31Proxy advisory firms that provide general guidance on corporate governance, diversity and environmental practices will create measurably more shareholder value for investor clients than proxy advisory firms that provide specific voting recommendations.",
         "consensus": {
           "sa": 1,
           "a": 5,
@@ -22055,7 +22055,7 @@
       },
       {
         "label": "Question B",
-        "text": "The process of creative destruction – in which innovation continually leads to the disruptive displacement of existing jobs, products, firms, and industries – has been a substantial contributor to sustained economic growth.",
+        "text": "The process of creative destruction \u2013 in which innovation continually leads to the disruptive displacement of existing jobs, products, firms, and industries \u2013 has been a substantial contributor to sustained economic growth.",
         "consensus": {
           "sa": 21,
           "a": 20,
@@ -22259,7 +22259,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "The potential for consumer privacy to be compromised by digital platforms’ use of personal data is sufficient to justify regulations that assign consumers some kind of default control rights over their data.",
+        "text": "The potential for consumer privacy to be compromised by digital platforms\u2019 use of personal data is sufficient to justify regulations that assign consumers some kind of default control rights over their data.",
         "consensus": {
           "sa": 20,
           "a": 23,
@@ -22352,7 +22352,7 @@
       },
       {
         "label": "Question B",
-        "text": "Pursuing economic interdependence without complementary diplomacy (including credible guarantees of Ukraine’s future security) is unlikely to end the conflict and subsequently preserve peace.",
+        "text": "Pursuing economic interdependence without complementary diplomacy (including credible guarantees of Ukraine\u2019s future security) is unlikely to end the conflict and subsequently preserve peace.",
         "consensus": {
           "sa": 15,
           "a": 19,
@@ -22577,7 +22577,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "US regulation of greenhouse gases – including carbon dioxide from motor vehicles and power plants, and methane from oil and gas wells – rests on the Clean Air Act. The Environmental Protection Agency (EPA) recently announced its rescission of the greenhouse gas endangerment finding and motor vehicle greenhouse gas emission standards:https://www.epa.gov/regulations-emissions-vehicles-and-engines/final-rule-rescission-greenhouse-gas-endangerment. The President of the National Academy of Sciences subsequently wrote to the organization's members, noting that 'the EPA justified its decision on legal, economic, and regulatory opinions, and not on the science’.The weight of economic analysis and evidence supports the conclusion that some form of regulation of greenhouse gas emissions is warranted.",
+        "text": "US regulation of greenhouse gases \u2013 including carbon dioxide from motor vehicles and power plants, and methane from oil and gas wells \u2013 rests on the Clean Air Act. The Environmental Protection Agency (EPA) recently announced its rescission of the greenhouse gas endangerment finding and motor vehicle greenhouse gas emission standards:https://www.epa.gov/regulations-emissions-vehicles-and-engines/final-rule-rescission-greenhouse-gas-endangerment. The President of the National Academy of Sciences subsequently wrote to the organization's members, noting that 'the EPA justified its decision on legal, economic, and regulatory opinions, and not on the science\u2019.The weight of economic analysis and evidence supports the conclusion that some form of regulation of greenhouse gas emissions is warranted.",
         "consensus": {
           "sa": 34,
           "a": 4,
@@ -22916,7 +22916,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "US regulation of greenhouse gases – including carbon dioxide from motor vehicles and power plants, and methane from oil and gas wells – rests on the Clean Air Act. The Environmental Protection Agency (EPA) recently announced its rescission of the greenhouse gas endangerment finding and motor vehicle greenhouse gas emission standards:https://www.epa.gov/regulations-emissions-vehicles-and-engines/final-rule-rescission-greenhouse-gas-endangerment. The President of the National Academy of Sciences subsequently wrote to the organization's members, noting that 'the EPA justified its decision on legal, economic, and regulatory opinions, and not on the science’.The weight of economic analysis and evidence supports the conclusion that some form of regulation of greenhouse gas emissions is warranted.",
+        "text": "US regulation of greenhouse gases \u2013 including carbon dioxide from motor vehicles and power plants, and methane from oil and gas wells \u2013 rests on the Clean Air Act. The Environmental Protection Agency (EPA) recently announced its rescission of the greenhouse gas endangerment finding and motor vehicle greenhouse gas emission standards:https://www.epa.gov/regulations-emissions-vehicles-and-engines/final-rule-rescission-greenhouse-gas-endangerment. The President of the National Academy of Sciences subsequently wrote to the organization's members, noting that 'the EPA justified its decision on legal, economic, and regulatory opinions, and not on the science\u2019.The weight of economic analysis and evidence supports the conclusion that some form of regulation of greenhouse gas emissions is warranted.",
         "consensus": {
           "sa": 30,
           "a": 5,
@@ -23696,7 +23696,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "If all of the “Seven actions to protect American workers” in President-elect Trump’s 100-day plan(see link)are enacted, it will more likely than not improve the economic prospects of middle-class Americans over the next decade.",
+        "text": "If all of the \u201cSeven actions to protect American workers\u201d in President-elect Trump\u2019s 100-day plan(see link)are enacted, it will more likely than not improve the economic prospects of middle-class Americans over the next decade.",
         "consensus": {
           "sa": 0,
           "a": 0,
@@ -23717,7 +23717,7 @@
       },
       {
         "label": "Question B",
-        "text": "If all of the “Seven actions to protect American workers” in President-elect Trump’s100-day planare enacted, it will more likely than not improve the economic prospects of low-skilled Americans over the next decade.",
+        "text": "If all of the \u201cSeven actions to protect American workers\u201d in President-elect Trump\u2019s100-day planare enacted, it will more likely than not improve the economic prospects of low-skilled Americans over the next decade.",
         "consensus": {
           "sa": 0,
           "a": 1,
@@ -23829,7 +23829,7 @@
     ]
   },
   {
-    "title": "Baumol’s Cost Disease",
+    "title": "Baumol\u2019s Cost Disease",
     "url": "https://kentclarkcenter.org/surveys/baumols-cost-disease/",
     "date": "May 16, 2017",
     "panel": "US",
@@ -23837,7 +23837,7 @@
     "questions": [
       {
         "label": "",
-        "text": "Because labor markets across different sectors are connected, rising productivity in manufacturing leads the cost of labor-intensive services — such as education and health care — to rise.",
+        "text": "Because labor markets across different sectors are connected, rising productivity in manufacturing leads the cost of labor-intensive services \u2014 such as education and health care \u2014 to rise.",
         "consensus": {
           "sa": 9,
           "a": 16,
@@ -23867,7 +23867,7 @@
     "questions": [
       {
         "label": "",
-        "text": "Insights from psychology about individual behavior – examples of which include limited rationality, low self-control, or a taste for fairness – predict several important types of observed market outcomes that fully-rational economic models do not.",
+        "text": "Insights from psychology about individual behavior \u2013 examples of which include limited rationality, low self-control, or a taste for fairness \u2013 predict several important types of observed market outcomes that fully-rational economic models do not.",
         "consensus": {
           "sa": 9,
           "a": 17,
@@ -23927,7 +23927,7 @@
     "questions": [
       {
         "label": "",
-        "text": "Insights from psychology about individual behavior – examples of which include limited rationality, low self-control, or a taste for fairness – predict several important types of observed market outcomes that fully-rational economic models do not.",
+        "text": "Insights from psychology about individual behavior \u2013 examples of which include limited rationality, low self-control, or a taste for fairness \u2013 predict several important types of observed market outcomes that fully-rational economic models do not.",
         "consensus": {
           "sa": 25,
           "a": 14,
@@ -23957,7 +23957,7 @@
     "questions": [
       {
         "label": "",
-        "text": "Federal mandates that\ngovernment purchases should be “buy American” unless there are exceptional\ncircumstances,\nsuch as in the American Recovery and Reinvestment Act of 2009, have a significant positive impact on U.S. manufacturing employment.",
+        "text": "Federal mandates that\ngovernment purchases should be \u201cbuy American\u201d unless there are exceptional\ncircumstances,\nsuch as in the American Recovery and Reinvestment Act of 2009, have a significant positive impact on U.S. manufacturing employment.",
         "consensus": {
           "sa": 0,
           "a": 4,
@@ -24017,7 +24017,7 @@
     "questions": [
       {
         "label": "",
-        "text": "The “Cadillac tax” on expensive employer-provided health insurance plans will reduce costly distortions in US health care if it is allowed to take effect as scheduled in 2018.",
+        "text": "The \u201cCadillac tax\u201d on expensive employer-provided health insurance plans will reduce costly distortions in US health care if it is allowed to take effect as scheduled in 2018.",
         "consensus": {
           "sa": 2,
           "a": 25,
@@ -24077,7 +24077,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "By providing important measures of US economic performance — including employment, consumer prices, wages, job openings, time allocation in households, and productivity — the Bureau of Labor Statistics creates social benefits that exceed its annual cost of roughly $610 million.",
+        "text": "By providing important measures of US economic performance \u2014 including employment, consumer prices, wages, job openings, time allocation in households, and productivity \u2014 the Bureau of Labor Statistics creates social benefits that exceed its annual cost of roughly $610 million.",
         "consensus": {
           "sa": 25,
           "a": 10,
@@ -24128,7 +24128,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "The four largest domestic US banks currently have around 40% of the industry’s domestic assets (an average of 10% each).  In early 1998, before Glass-Steagall ended and before Citicorp merged with Travelers, they held 13.2% (an average of 3.3% each). Thirty years ago, before interstate branching was fully permitted, that combined share was around 8% (an average of 2% each).Capping US banks’ size so that no single bank could be larger than 4% of the sector's domestic assets would lower systemic risk in the US.",
+        "text": "The four largest domestic US banks currently have around 40% of the industry\u2019s domestic assets (an average of 10% each).  In early 1998, before Glass-Steagall ended and before Citicorp merged with Travelers, they held 13.2% (an average of 3.3% each). Thirty years ago, before interstate branching was fully permitted, that combined share was around 8% (an average of 2% each).Capping US banks\u2019 size so that no single bank could be larger than 4% of the sector's domestic assets would lower systemic risk in the US.",
         "consensus": {
           "sa": 0,
           "a": 14,
@@ -24261,7 +24261,7 @@
     ]
   },
   {
-    "title": "California’s Drought",
+    "title": "California\u2019s Drought",
     "url": "https://kentclarkcenter.org/surveys/californias-drought/",
     "date": "April 21, 2015",
     "panel": "US",
@@ -24269,7 +24269,7 @@
     "questions": [
       {
         "label": "",
-        "text": "Californians would be better off on average if all final users in the state paid the same price for water — adjusted for quality, place and time — even if, as a result, some food prices rose sharply and some farms failed.",
+        "text": "Californians would be better off on average if all final users in the state paid the same price for water \u2014 adjusted for quality, place and time \u2014 even if, as a result, some food prices rose sharply and some farms failed.",
         "consensus": {
           "sa": 13,
           "a": 16,
@@ -24359,7 +24359,7 @@
     "questions": [
       {
         "label": "",
-        "text": "A tax on the carbon content of fuels would be a less expensive way to reduce carbon-dioxide emissions than would a collection of policies such as “corporate average fuel economy” requirements for automobiles.",
+        "text": "A tax on the carbon content of fuels would be a less expensive way to reduce carbon-dioxide emissions than would a collection of policies such as \u201ccorporate average fuel economy\u201d requirements for automobiles.",
         "consensus": {
           "sa": 21,
           "a": 15,
@@ -24389,7 +24389,7 @@
     "questions": [
       {
         "label": "",
-        "text": "Informed postmortems of Ben Bernanke’s Fed chairmanship will\njudge favorably the Fed's creative and aggressive policy initiatives\nfrom autumn 2008 through early 2009.",
+        "text": "Informed postmortems of Ben Bernanke\u2019s Fed chairmanship will\njudge favorably the Fed's creative and aggressive policy initiatives\nfrom autumn 2008 through early 2009.",
         "consensus": {
           "sa": 19,
           "a": 17,
@@ -24449,7 +24449,7 @@
     "questions": [
       {
         "label": "",
-        "text": "An important reason why private college and university tuition has risen faster than the CPI during the past few decades is because competition for faculty members — whose potential earnings in other sectors have steadily improved — has driven up their pay faster than their productivity.",
+        "text": "An important reason why private college and university tuition has risen faster than the CPI during the past few decades is because competition for faculty members \u2014 whose potential earnings in other sectors have steadily improved \u2014 has driven up their pay faster than their productivity.",
         "consensus": {
           "sa": 2,
           "a": 13,
@@ -24479,7 +24479,7 @@
     "questions": [
       {
         "label": "",
-        "text": "If the NCAA let colleges pay athletes with more than scholarships (which currently may cover tuition, books, room and board), then top colleges in men’s basketball and football would pay most athletes substantial sums beyond full scholarships.",
+        "text": "If the NCAA let colleges pay athletes with more than scholarships (which currently may cover tuition, books, room and board), then top colleges in men\u2019s basketball and football would pay most athletes substantial sums beyond full scholarships.",
         "consensus": {
           "sa": 17,
           "a": 21,
@@ -24509,7 +24509,7 @@
     "questions": [
       {
         "label": "",
-        "text": "In general, using more congestion charges in crowded transportation networks — such as higher tolls during peak travel times in cities, and peak fees for airplane takeoff and landing slots — and using the proceeds to lower other taxes would make citizens on average better off.",
+        "text": "In general, using more congestion charges in crowded transportation networks \u2014 such as higher tolls during peak travel times in cities, and peak fees for airplane takeoff and landing slots \u2014 and using the proceeds to lower other taxes would make citizens on average better off.",
         "consensus": {
           "sa": 26,
           "a": 16,
@@ -24539,7 +24539,7 @@
     "questions": [
       {
         "label": "",
-        "text": "In general,\nusing more congestion charges in crowded transportation\nnetworks — such as higher tolls during peak travel times in cities, and peak\nfees for airplane takeoff and landing slots — and using the proceeds\nto lower other taxes would make citizens on average better off.",
+        "text": "In general,\nusing more congestion charges in crowded transportation\nnetworks \u2014 such as higher tolls during peak travel times in cities, and peak\nfees for airplane takeoff and landing slots \u2014 and using the proceeds\nto lower other taxes would make citizens on average better off.",
         "consensus": {
           "sa": 26,
           "a": 11,
@@ -24569,7 +24569,7 @@
     "questions": [
       {
         "label": "",
-        "text": "Legislationintroducedin Congress would require the Federal Reserve to \"submit to the appropriate congressional committees…a Directive Policy Rule\", which shall \"describe the strategy or rule of the Federal Open Market Committee for the systematic quantitative adjustment of the Policy Instrument Target to respond to a change in the Intermediate Policy Inputs.\" Should the Fed deviate from the rule, the Fed Chair would have to \"testify before the appropriate congressional committees as to why the [rule]…is not in compliance.\"Enactingthis provision would improve monetary policy outcomes in the U.S.",
+        "text": "Legislationintroducedin Congress would require the Federal Reserve to \"submit to the appropriate congressional committees\u2026a Directive Policy Rule\", which shall \"describe the strategy or rule of the Federal Open Market Committee for the systematic quantitative adjustment of the Policy Instrument Target to respond to a change in the Intermediate Policy Inputs.\" Should the Fed deviate from the rule, the Fed Chair would have to \"testify before the appropriate congressional committees as to why the [rule]\u2026is not in compliance.\"Enactingthis provision would improve monetary policy outcomes in the U.S.",
         "consensus": {
           "sa": 0,
           "a": 0,
@@ -24741,7 +24741,7 @@
     ]
   },
   {
-    "title": "Cuba’s Economy",
+    "title": "Cuba\u2019s Economy",
     "url": "https://kentclarkcenter.org/surveys/cubas-economy/",
     "date": "May 15, 2012",
     "panel": "US",
@@ -24749,7 +24749,7 @@
     "questions": [
       {
         "label": "",
-        "text": "Cuba’s low per-capita income growth — 1.2 percent per year since 1960 —has more to do with Cuba’s own economic policies than with the U.S. embargo on trade and tourism.",
+        "text": "Cuba\u2019s low per-capita income growth \u2014 1.2 percent per year since 1960 \u2014has more to do with Cuba\u2019s own economic policies than with the U.S. embargo on trade and tourism.",
         "consensus": {
           "sa": 12,
           "a": 19,
@@ -25049,7 +25049,7 @@
     "questions": [
       {
         "label": "",
-        "text": "A US city hosting a big convention will enjoy a higher boost to incremental spending — holding the number of visitors and their average incomes fixed — if those visitors are auto dealers rather than economists.",
+        "text": "A US city hosting a big convention will enjoy a higher boost to incremental spending \u2014 holding the number of visitors and their average incomes fixed \u2014 if those visitors are auto dealers rather than economists.",
         "consensus": {
           "sa": 5,
           "a": 21,
@@ -25169,7 +25169,7 @@
     "questions": [
       {
         "label": "",
-        "text": "On bids for infrastructure projects, the average European would be better off if Europe’s governments favored European firms over Chinese firms (or firms from any other country with non-profit-related geopolitical strategies) — even if it means sometimes choosing a higher-cost bidder.",
+        "text": "On bids for infrastructure projects, the average European would be better off if Europe\u2019s governments favored European firms over Chinese firms (or firms from any other country with non-profit-related geopolitical strategies) \u2014 even if it means sometimes choosing a higher-cost bidder.",
         "consensus": {
           "sa": 0,
           "a": 8,
@@ -25199,7 +25199,7 @@
     "questions": [
       {
         "label": "",
-        "text": "The Chinese government\npursues policies that keep the renminbi's exchange rate vis à vis the dollar\nlower than it would be if the currency floated without those policies.",
+        "text": "The Chinese government\npursues policies that keep the renminbi's exchange rate vis \u00e0 vis the dollar\nlower than it would be if the currency floated without those policies.",
         "consensus": {
           "sa": 12,
           "a": 21,
@@ -25319,7 +25319,7 @@
     "questions": [
       {
         "label": "",
-        "text": "The Fed’s revised strategy to focus on employment shortfalls and a more flexible interpretation of the inflation target will make little practical difference to monetary policy outcomes over the next decade.",
+        "text": "The Fed\u2019s revised strategy to focus on employment shortfalls and a more flexible interpretation of the inflation target will make little practical difference to monetary policy outcomes over the next decade.",
         "consensus": {
           "sa": 0,
           "a": 10,
@@ -25439,7 +25439,7 @@
     "questions": [
       {
         "label": "",
-        "text": "If the fiscal changes that are planned under current US law take place next year — including Bush era tax cuts expiring, Medicare payment rates to doctors being cut, the AMT applying to many more taxpayers, and automatic cuts in defense and non-defense discretionary spending kicking in — then US real GDP growth in 2013 will be lower than it would be under the CBO'salternative fiscal scenario, in which the above changes do not occur.",
+        "text": "If the fiscal changes that are planned under current US law take place next year \u2014 including Bush era tax cuts expiring, Medicare payment rates to doctors being cut, the AMT applying to many more taxpayers, and automatic cuts in defense and non-defense discretionary spending kicking in \u2014 then US real GDP growth in 2013 will be lower than it would be under the CBO'salternative fiscal scenario, in which the above changes do not occur.",
         "consensus": {
           "sa": 12,
           "a": 17,
@@ -25529,7 +25529,7 @@
     "questions": [
       {
         "label": "",
-        "text": "In 10 years, per capita purchasing power in Greece will be higher if — rather than continuing to service its debts over the next decade and complying with the budget rules currently in place — it refuses to accept a continuation of its current troika program and explicitly defaults on its debt held by the official sector.",
+        "text": "In 10 years, per capita purchasing power in Greece will be higher if \u2014 rather than continuing to service its debts over the next decade and complying with the budget rules currently in place \u2014 it refuses to accept a continuation of its current troika program and explicitly defaults on its debt held by the official sector.",
         "consensus": {
           "sa": 0,
           "a": 9,
@@ -25611,7 +25611,7 @@
     ]
   },
   {
-    "title": "Greece’s Referendum",
+    "title": "Greece\u2019s Referendum",
     "url": "https://kentclarkcenter.org/surveys/greeces-referendum/",
     "date": "July 4, 2015",
     "panel": "US",
@@ -25619,7 +25619,7 @@
     "questions": [
       {
         "label": "",
-        "text": "The median Greek citizen will be\nbetter off if there is a “yes” vote in the July 5 referendum on whether to\naccept the terms of the bailout package offered by Greece's creditors.",
+        "text": "The median Greek citizen will be\nbetter off if there is a \u201cyes\u201d vote in the July 5 referendum on whether to\naccept the terms of the bailout package offered by Greece's creditors.",
         "consensus": {
           "sa": 1,
           "a": 15,
@@ -25649,7 +25649,7 @@
     "questions": [
       {
         "label": "",
-        "text": "Voters overestimate the effect that current governments have on their economies’ concurrent economic performance.",
+        "text": "Voters overestimate the effect that current governments have on their economies\u2019 concurrent economic performance.",
         "consensus": {
           "sa": 13,
           "a": 19,
@@ -25829,7 +25829,7 @@
     "questions": [
       {
         "label": "",
-        "text": "People who migrated to Europe between 2015 and 2018 are likely — over the next two decades — to contribute more in taxes paid than they receive in benefits and public services.",
+        "text": "People who migrated to Europe between 2015 and 2018 are likely \u2014 over the next two decades \u2014 to contribute more in taxes paid than they receive in benefits and public services.",
         "consensus": {
           "sa": 6,
           "a": 17,
@@ -25949,7 +25949,7 @@
     "questions": [
       {
         "label": "",
-        "text": "Adding new or higher import duties on products such as air conditioners, cars, and cookies — to encourage producers to make them in the US — would be a good idea.",
+        "text": "Adding new or higher import duties on products such as air conditioners, cars, and cookies \u2014 to encourage producers to make them in the US \u2014 would be a good idea.",
         "consensus": {
           "sa": 0,
           "a": 0,
@@ -26211,7 +26211,7 @@
     ]
   },
   {
-    "title": "Japan’s Deflation",
+    "title": "Japan\u2019s Deflation",
     "url": "https://kentclarkcenter.org/surveys/japans-deflation/",
     "date": "January 29, 2013",
     "panel": "US",
@@ -26819,7 +26819,7 @@
     "questions": [
       {
         "label": "",
-        "text": "Regulator Probes BlackRock and Vanguard Over Huge Stakes in U.S. Banks– The WSJ reports that ‘The FDIC is scrutinizing whether the index-fund giants are sticking to passive roles when it comes to their investments in U.S. banks.’The exemption of passive asset managers from banking rules - such as needing permission when they acquire shares above the 10% threshold - generates measurable risks to the accomplishment of the FDIC's mission.",
+        "text": "Regulator Probes BlackRock and Vanguard Over Huge Stakes in U.S. Banks\u2013 The WSJ reports that \u2018The FDIC is scrutinizing whether the index-fund giants are sticking to passive roles when it comes to their investments in U.S. banks.\u2019The exemption of passive asset managers from banking rules - such as needing permission when they acquire shares above the 10% threshold - generates measurable risks to the accomplishment of the FDIC's mission.",
         "consensus": {
           "sa": 0,
           "a": 5,
@@ -26900,7 +26900,7 @@
     "questions": [
       {
         "label": "",
-        "text": "Connecticut should pass its Senate Bill 60,which statesthat during a “severe weather event emergency, no person within the chain of distribution of consumer goods and services shall sell or offer to sell consumer goods or services for a price that is unconscionably excessive.”",
+        "text": "Connecticut should pass its Senate Bill 60,which statesthat during a \u201csevere weather event emergency, no person within the chain of distribution of consumer goods and services shall sell or offer to sell consumer goods or services for a price that is unconscionably excessive.\u201d",
         "consensus": {
           "sa": 1,
           "a": 2,
@@ -26930,7 +26930,7 @@
     "questions": [
       {
         "label": "",
-        "text": "The Fed should wait until its preferred measure of inflation (Core PCE) is clearly rising — and not just forecast to rise — before it begins hiking interest rates.",
+        "text": "The Fed should wait until its preferred measure of inflation (Core PCE) is clearly rising \u2014 and not just forecast to rise \u2014 before it begins hiking interest rates.",
         "consensus": {
           "sa": 1,
           "a": 16,
@@ -27230,7 +27230,7 @@
     "questions": [
       {
         "label": "",
-        "text": "The former head of the Transportation Security Administration is correct in arguing that randomizing airport “security procedures encountered by passengers (additional upper-torso pat-downs, a thorough bag search, a swab test of carry-ons, etc.), while not subjecting everyone to the full gamut\" would make it \"much harder for terrorists to learn how to evade security procedures.\"",
+        "text": "The former head of the Transportation Security Administration is correct in arguing that randomizing airport \u201csecurity procedures encountered by passengers (additional upper-torso pat-downs, a thorough bag search, a swab test of carry-ons, etc.), while not subjecting everyone to the full gamut\" would make it \"much harder for terrorists to learn how to evade security procedures.\"",
         "consensus": {
           "sa": 4,
           "a": 11,
@@ -27320,7 +27320,7 @@
     "questions": [
       {
         "label": "",
-        "text": "Although there are many issues for Scotland’s voters to consider, one consequence of separating from the rest of the UK would be greater macroeconomic instability for Scotland for many years.",
+        "text": "Although there are many issues for Scotland\u2019s voters to consider, one consequence of separating from the rest of the UK would be greater macroeconomic instability for Scotland for many years.",
         "consensus": {
           "sa": 2,
           "a": 25,
@@ -27560,7 +27560,7 @@
     "questions": [
       {
         "label": "",
-        "text": "Comparing their students’ average gains on standardized tests over the school year makes it easier to predict which teachers — all else equal — are more likely to improve their student’s long-term life outcomes.",
+        "text": "Comparing their students\u2019 average gains on standardized tests over the school year makes it easier to predict which teachers \u2014 all else equal \u2014 are more likely to improve their student\u2019s long-term life outcomes.",
         "consensus": {
           "sa": 5,
           "a": 28,
@@ -27590,7 +27590,7 @@
     "questions": [
       {
         "label": "",
-        "text": "Imposing new US tariffs on steel and aluminum will improve Americans’ welfare.",
+        "text": "Imposing new US tariffs on steel and aluminum will improve Americans\u2019 welfare.",
         "consensus": {
           "sa": 0,
           "a": 0,
@@ -27680,7 +27680,7 @@
     "questions": [
       {
         "label": "",
-        "text": "Using surge pricing to allocate transportation services — such asUberdoes with its cars — raises consumer welfare through various potential channels, such as increasing the supply of those services, allocating them to people who desire them the most, and reducing search and queuing costs.",
+        "text": "Using surge pricing to allocate transportation services \u2014 such asUberdoes with its cars \u2014 raises consumer welfare through various potential channels, such as increasing the supply of those services, allocating them to people who desire them the most, and reducing search and queuing costs.",
         "consensus": {
           "sa": 18,
           "a": 19,
@@ -27890,7 +27890,7 @@
     "questions": [
       {
         "label": "",
-        "text": "NCAA Division I schools coordinate compensation for men’s basketball and football players (precluding actual pay and limiting non-monetary benefits), providing rents to member schools (which may be shared with others) at the expense of those players.",
+        "text": "NCAA Division I schools coordinate compensation for men\u2019s basketball and football players (precluding actual pay and limiting non-monetary benefits), providing rents to member schools (which may be shared with others) at the expense of those players.",
         "consensus": {
           "sa": 14,
           "a": 20,
@@ -28010,7 +28010,7 @@
     "questions": [
       {
         "label": "",
-        "text": "A typical country can increase its citizens’ welfare by enacting policies that would increase its trade surplus (or decrease its trade deficit).",
+        "text": "A typical country can increase its citizens\u2019 welfare by enacting policies that would increase its trade surplus (or decrease its trade deficit).",
         "consensus": {
           "sa": 0,
           "a": 2,
@@ -28190,7 +28190,7 @@
     "questions": [
       {
         "label": "",
-        "text": "Granting every American citizen over 21-years old auniversal basic income of $13,000 a year— financed by eliminating all transfer programs (including Social Security, Medicare, Medicaid, housing subsidies, household welfare payments, and farm and corporate subsidies) — would be a better policy than the status quo.",
+        "text": "Granting every American citizen over 21-years old auniversal basic income of $13,000 a year\u2014 financed by eliminating all transfer programs (including Social Security, Medicare, Medicaid, housing subsidies, household welfare payments, and farm and corporate subsidies) \u2014 would be a better policy than the status quo.",
         "consensus": {
           "sa": 0,
           "a": 1,
@@ -28339,7 +28339,7 @@
     "questions": [
       {
         "label": "",
-        "text": "China’s growth model, specifically the unusually high investment rate and low consumption rate, is unsustainable.",
+        "text": "China\u2019s growth model, specifically the unusually high investment rate and low consumption rate, is unsustainable.",
         "consensus": {
           "sa": 6,
           "a": 24,
@@ -28418,7 +28418,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "In a world in which most economic powers have programmes that give preference to their own strategic resources – for example, the Chinese have ‘Made in China’, and the Americans have ‘Buy American’ – the EU’s strategic independence would be substantially enhanced by establishing some form of European preference in public procurement in selected sectors.",
+        "text": "In a world in which most economic powers have programmes that give preference to their own strategic resources \u2013 for example, the Chinese have \u2018Made in China\u2019, and the Americans have \u2018Buy American\u2019 \u2013 the EU\u2019s strategic independence would be substantially enhanced by establishing some form of European preference in public procurement in selected sectors.",
         "consensus": {
           "sa": 5,
           "a": 15,
@@ -28439,7 +28439,7 @@
       },
       {
         "label": "Question B",
-        "text": "A ‘Buy European’ programme of public procurement in selected sectors could be implemented in a way that would deliver greater EU innovation and growth over the next five years than in the absence of such a programme.",
+        "text": "A \u2018Buy European\u2019 programme of public procurement in selected sectors could be implemented in a way that would deliver greater EU innovation and growth over the next five years than in the absence of such a programme.",
         "consensus": {
           "sa": 2,
           "a": 16,
@@ -28589,7 +28589,7 @@
       },
       {
         "label": "Question B",
-        "text": "Loosening the EU’s rules on corporate mergers would provide a substantial boost to the emergence of European champions able to compete effectively in the global economy.",
+        "text": "Loosening the EU\u2019s rules on corporate mergers would provide a substantial boost to the emergence of European champions able to compete effectively in the global economy.",
         "consensus": {
           "sa": 1,
           "a": 10,
@@ -28610,7 +28610,7 @@
       },
       {
         "label": "Question C",
-        "text": "In terms of promoting stronger European economic growth, looser merger rules would be substantially less effective than completing the single market, including the creation of a ‘28th regime’ of corporate rules.",
+        "text": "In terms of promoting stronger European economic growth, looser merger rules would be substantially less effective than completing the single market, including the creation of a \u201828th regime\u2019 of corporate rules.",
         "consensus": {
           "sa": 12,
           "a": 20,
@@ -28639,7 +28639,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "The New York governor has proposed a pied-à-terre tax to support the New York City mayor’s efforts to close the city’s budget gap:https://www.governor.ny.gov/news/governor-hochul-announces-pied-terre-tax-proposal-luxury-second-homes-valued-5-million-or-moreDetails are starting to emerge:https://www.nytimes.com/2026/04/17/nyregion/second-home-tax.htmlIn the meantime, consider a tax that starts at 0.5% of assessed value over $5 million and rises to 4% of assessed value over $25 million, as in this 2019 proposal:https://www.nysenate.gov/legislation/bills/2019/S44/amendment/originalAn annual property tax surcharge on second homes in New York City valued at $5 million or more would raise annual revenues of at least $500 million for the city over the next five years.",
+        "text": "The New York governor has proposed a pied-\u00e0-terre tax to support the New York City mayor\u2019s efforts to close the city\u2019s budget gap:https://www.governor.ny.gov/news/governor-hochul-announces-pied-terre-tax-proposal-luxury-second-homes-valued-5-million-or-moreDetails are starting to emerge:https://www.nytimes.com/2026/04/17/nyregion/second-home-tax.htmlIn the meantime, consider a tax that starts at 0.5% of assessed value over $5 million and rises to 4% of assessed value over $25 million, as in this 2019 proposal:https://www.nysenate.gov/legislation/bills/2019/S44/amendment/originalAn annual property tax surcharge on second homes in New York City valued at $5 million or more would raise annual revenues of at least $500 million for the city over the next five years.",
         "consensus": {
           "sa": 0,
           "a": 6,
@@ -29002,7 +29002,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "The European Commission recently presented the European Technological Sovereignty Package, a set of measures intended to strengthen Europe's capacity in semiconductors, artificial intelligence (AI), cloud and open source: https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1187 EU countries' current reliance on non-European digital infrastructure – including cloud computing, AI, microchips, software and data centres – carries substantial economic risks in the medium term.",
+        "text": "The European Commission recently presented the European Technological Sovereignty Package, a set of measures intended to strengthen Europe's capacity in semiconductors, artificial intelligence (AI), cloud and open source: https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1187 EU countries' current reliance on non-European digital infrastructure \u2013 including cloud computing, AI, microchips, software and data centres \u2013 carries substantial economic risks in the medium term.",
         "consensus": {
           "sa": 11,
           "a": 22,
@@ -29515,7 +29515,7 @@
       },
       {
         "label": "Question B",
-        "text": "Because current emissions reductions will have little effect on the climate experienced during today’s voters’ lifetimes, this summer’s extreme weather events in Europe are unlikely to persuade people to vote for more ambitious near-term climate policy.",
+        "text": "Because current emissions reductions will have little effect on the climate experienced during today\u2019s voters\u2019 lifetimes, this summer\u2019s extreme weather events in Europe are unlikely to persuade people to vote for more ambitious near-term climate policy.",
         "consensus": {
           "sa": 2,
           "a": 11,
@@ -29765,7 +29765,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "Economic insecurity is a more important driver of the recent rise of populist movements than voters’ concerns about national culture and identity.",
+        "text": "Economic insecurity is a more important driver of the recent rise of populist movements than voters\u2019 concerns about national culture and identity.",
         "consensus": {
           "sa": 3,
           "a": 12,
@@ -29836,7 +29836,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "Economic insecurity is a more important driver of the recent rise of populist movements than voters’ concerns about national culture and identity.",
+        "text": "Economic insecurity is a more important driver of the recent rise of populist movements than voters\u2019 concerns about national culture and identity.",
         "consensus": {
           "sa": 1,
           "a": 8,
@@ -30245,6 +30245,98 @@
           "p_sd": 0,
           "p_no": 2.3,
           "maj": "Mixed"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Funding Social Security",
+    "url": "https://kentclarkcenter.org/surveys/funding-social-security/",
+    "date": "November 12, 2026",
+    "panel": "US",
+    "questions": [
+      {
+        "label": "Question A",
+        "text": "A recent CRFB report is a reminder of concerns about the long-term financial sustainability of Social Security:https://www.crfb.org/press-releases/dont-let-social-securitys-91st-birthday-be-one-its-lastRemoving the cap on earnings subject to Social Security payroll taxes, without increasing benefits for earnings above the current cap, would substantially improve the program's long-term financial sustainability and make it more progressive.",
+        "consensus": {
+          "sa": 11,
+          "a": 24,
+          "u": 2,
+          "d": 0,
+          "sd": 0,
+          "no": 0,
+          "dna": 6,
+          "total": 43,
+          "p_sa": 29.7,
+          "p_a": 64.9,
+          "p_u": 5.4,
+          "p_d": 0.0,
+          "p_sd": 0.0,
+          "p_no": 0.0,
+          "maj": "Agree"
+        }
+      },
+      {
+        "label": "Question B",
+        "text": "Removing the cap on earnings subject to Social Security payroll taxes, without increasing benefits for earnings above the current cap, would substantially improve the long-term financial sustainability of the consolidated federal budget.",
+        "consensus": {
+          "sa": 6,
+          "a": 20,
+          "u": 7,
+          "d": 4,
+          "sd": 0,
+          "no": 0,
+          "dna": 6,
+          "total": 43,
+          "p_sa": 16.2,
+          "p_a": 54.1,
+          "p_u": 18.9,
+          "p_d": 10.8,
+          "p_sd": 0.0,
+          "p_no": 0.0,
+          "maj": "Agree"
+        }
+      },
+      {
+        "label": "Question C",
+        "text": "Replacing wage indexation with price indexation in the calculation of initial Social Security retirement benefits would substantially improve the program's long-term financial sustainability without undermining its social insurance function.",
+        "consensus": {
+          "sa": 2,
+          "a": 13,
+          "u": 18,
+          "d": 3,
+          "sd": 0,
+          "no": 1,
+          "dna": 6,
+          "total": 43,
+          "p_sa": 5.4,
+          "p_a": 35.1,
+          "p_u": 48.6,
+          "p_d": 8.1,
+          "p_sd": 0.0,
+          "p_no": 2.7,
+          "maj": "Uncertain"
+        }
+      },
+      {
+        "label": "Question D",
+        "text": "Automatically adjusting the Social Security full retirement age in line with increases in life expectancy would substantially improve the program's long-term financial sustainability.",
+        "consensus": {
+          "sa": 12,
+          "a": 21,
+          "u": 4,
+          "d": 0,
+          "sd": 0,
+          "no": 0,
+          "dna": 6,
+          "total": 43,
+          "p_sa": 32.4,
+          "p_a": 56.8,
+          "p_u": 10.8,
+          "p_d": 0.0,
+          "p_sd": 0.0,
+          "p_no": 0.0,
+          "maj": "Agree"
         }
       }
     ]
