@@ -29991,6 +29991,7 @@
     "url": "https://kentclarkcenter.org/surveys/defense-spending/",
     "date": "July 29, 2026",
     "panel": "Europe",
+    "source": "Clark Center",
     "questions": [
       {
         "label": "Question A",
@@ -30004,14 +30005,52 @@
           "no": 1,
           "dna": 9,
           "total": 49,
-          "p_sa": 5,
-          "p_a": 50,
+          "p_sa": 5.0,
+          "p_a": 50.0,
           "p_u": 37.5,
-          "p_d": 5,
-          "p_sd": 0,
+          "p_d": 5.0,
+          "p_sd": 0.0,
           "p_no": 2.5,
           "maj": "Agree"
-        }
+        },
+        "weighted": {
+          "p_sa": 8.0,
+          "p_a": 52.0,
+          "p_u": 33.0,
+          "p_d": 6.0,
+          "p_sd": 0.0,
+          "p_no": 0.0
+        },
+        "quotes": [
+          {
+            "author": "Patrick Honohan",
+            "vote": "Agree",
+            "text": "Especially if the borrowing is collective across the EU",
+            "affil": "Trinity College Dublin",
+            "conf": 7
+          },
+          {
+            "author": "Rafael Repullo",
+            "vote": "Agree",
+            "text": "However, if the increase in domestic spending translates into purchases to foreign defense suppliers, it will not do much to boost domestic economic growth.",
+            "affil": "CEMFI",
+            "conf": 6
+          },
+          {
+            "author": "John Van Reenen",
+            "vote": "Disagree",
+            "text": "Ultimately defence spending has to be met with tax increases -see background information here",
+            "affil": "LSE",
+            "conf": 8
+          },
+          {
+            "author": "Ricardo Reis",
+            "vote": "Disagree",
+            "text": "Depends on the composition of that spending. But, given recent proposals and the track record outside of armed conflict, I am pessimistic. -see background information here",
+            "affil": "London School of Economics",
+            "conf": 7
+          }
+        ]
       },
       {
         "label": "Question B",
@@ -30025,14 +30064,52 @@
           "no": 1,
           "dna": 9,
           "total": 49,
-          "p_sa": 20,
-          "p_a": 35,
+          "p_sa": 20.0,
+          "p_a": 35.0,
           "p_u": 42.5,
-          "p_d": 0,
-          "p_sd": 0,
+          "p_d": 0.0,
+          "p_sd": 0.0,
           "p_no": 2.5,
           "maj": "Agree"
-        }
+        },
+        "weighted": {
+          "p_sa": 27.0,
+          "p_a": 38.0,
+          "p_u": 34.0,
+          "p_d": 0.0,
+          "p_sd": 0.0,
+          "p_no": 0.0
+        },
+        "quotes": [
+          {
+            "author": "John Van Reenen",
+            "vote": "Agree",
+            "text": "Much empirical evidence that defence R&D can boost productivity growth and crowd in private innovation if crafted wisely. -see background information here -see background information here",
+            "affil": "LSE",
+            "conf": 10
+          },
+          {
+            "author": "Franklin Allen",
+            "vote": "Agree",
+            "text": "Yes, I think there is a fair chance this will happen. The way of fighting wars is changing significantly given what is happening in Ukraine and Iran. Innovation is critical factor so there may be significant spill over effects.",
+            "affil": "Imperial College London",
+            "conf": 4
+          },
+          {
+            "author": "Hans-Joachim Voth",
+            "vote": "Uncertain",
+            "text": "doubtful; Europe especially has not shown great talent for this",
+            "affil": "University of Zurich",
+            "conf": 8
+          },
+          {
+            "author": "Olivier Blanchard",
+            "vote": "Uncertain",
+            "text": "\"substantial\" is too strong (remember the remark that teflon was one of the main effects of NASA on the economy). More directly targeted investment would do more.",
+            "affil": "Peterson Institute",
+            "conf": 7
+          }
+        ]
       },
       {
         "label": "Question C",
@@ -30047,16 +30124,59 @@
           "dna": 9,
           "total": 49,
           "p_sa": 12.5,
-          "p_a": 50,
+          "p_a": 50.0,
           "p_u": 27.5,
           "p_d": 7.5,
-          "p_sd": 0,
+          "p_sd": 0.0,
           "p_no": 2.5,
           "maj": "Agree"
-        }
+        },
+        "weighted": {
+          "p_sa": 19.0,
+          "p_a": 55.0,
+          "p_u": 19.0,
+          "p_d": 7.0,
+          "p_sd": 0.0,
+          "p_no": 0.0
+        },
+        "quotes": [
+          {
+            "author": "John Van Reenen",
+            "vote": "Agree",
+            "text": "Defence procurement highly concentrated in primes which leads to higher prices, worse quality and lack of innovation (this has got worse in US over last 30 years) -see background information here",
+            "affil": "LSE",
+            "conf": 8
+          },
+          {
+            "author": "Pol Antras",
+            "vote": "Agree",
+            "text": "Provided that market power exists. I admit total ignorance about the market power of that sector.",
+            "affil": "Harvard",
+            "conf": 5
+          },
+          {
+            "author": "Antoinette Schoar",
+            "vote": "Uncertain",
+            "text": "This is an important point but depends on the execution and governance of the defense spending and investments.",
+            "affil": "MIT",
+            "conf": 8
+          },
+          {
+            "author": "Franklin Allen",
+            "vote": "Uncertain",
+            "text": "It's a very difficult issue whether monopoly or competition leads to more innovation. I think this issue is uncertain. It depends very much on the particular situation.",
+            "affil": "Imperial College London",
+            "conf": 5
+          }
+        ]
       }
     ],
-    "source": "Clark Center"
+    "topics": [
+      "Economic Growth Development Productivity",
+      "Regulation Competition Market Power",
+      "Science Technology Innovation",
+      "Taxes Public Spending"
+    ]
   },
   {
     "title": "Extreme Weather",
@@ -31243,6 +31363,7 @@
     "url": "https://kentclarkcenter.org/surveys/microfoundations-and-stabilization-policy-2/",
     "date": "October 20, 2026",
     "panel": "US",
+    "source": "Clark Center",
     "questions": [
       {
         "label": "",
@@ -31260,19 +31381,62 @@
           "p_a": 61.5,
           "p_u": 10.3,
           "p_d": 2.6,
-          "p_sd": 0,
+          "p_sd": 0.0,
           "p_no": 5.1,
           "maj": "Agree"
-        }
+        },
+        "weighted": {
+          "p_sa": 32.0,
+          "p_a": 61.0,
+          "p_u": 5.0,
+          "p_d": 3.0,
+          "p_sd": 0.0,
+          "p_no": 0.0
+        },
+        "quotes": [
+          {
+            "author": "Larry Samuelson",
+            "vote": "Agree",
+            "text": "The economy is an immensely complicated self-referential system, and stabilization remains difficult and elusive. The new macro models have improved our understanding and abilities, but remains to be done.",
+            "affil": "Yale",
+            "conf": 8
+          },
+          {
+            "author": "Pete Klenow",
+            "vote": "Strongly Agree",
+            "text": "Hall showed consumers look ahead, so temporary checks are mostly saved. Woodford showed monetary policy works through the expected rate path, so credibility is the instrument: forward guidance at the lower bound, anchored expectations after the 2021-2022...",
+            "affil": "Stanford",
+            "conf": 10
+          },
+          {
+            "author": "Kenneth Judd",
+            "vote": "Uncertain",
+            "text": "I take issue with the word \"substantially\". The Great Recession happened at a time when the New Keynesian framework was accepted by mainstream macro. I think that it was caused by bad policies related to factors that should be included in any macro theory.",
+            "affil": "Stanford",
+            "conf": 7
+          },
+          {
+            "author": "Darrell Duffie",
+            "vote": "Uncertain",
+            "text": "The \"Hall approach\" is more effective. I am just not knowledgeable enough to be aware of how much advantage the government has actually taken from this.",
+            "affil": "Stanford",
+            "conf": 1
+          }
+        ]
       }
     ],
-    "source": "Clark Center"
+    "topics": [
+      "Business Cycles Recessions Crises",
+      "Economists Economic Theory Economic Organizations",
+      "Monetary Policy Interest Rates Inflation"
+    ]
   },
   {
     "title": "Microfoundations and Stabilization Policy",
     "url": "https://kentclarkcenter.org/surveys/microfoundations-and-stabilization-policy/",
     "date": "October 20, 2026",
     "panel": "Europe",
+    "source": "Clark Center",
     "questions": [
       {
         "label": "",
@@ -31290,13 +31454,55 @@
           "p_a": 51.2,
           "p_u": 19.5,
           "p_d": 4.9,
-          "p_sd": 0,
-          "p_no": 0,
+          "p_sd": 0.0,
+          "p_no": 0.0,
           "maj": "Agree"
-        }
+        },
+        "weighted": {
+          "p_sa": 31.0,
+          "p_a": 46.0,
+          "p_u": 17.0,
+          "p_d": 6.0,
+          "p_sd": 0.0,
+          "p_no": 0.0
+        },
+        "quotes": [
+          {
+            "author": "Nicola Fuchs-Schündeln",
+            "vote": "Strongly Agree",
+            "text": "Just as one example: we know that the marginal propensity to consume varies widely in the population, depending on liquiditiy constraints, and that there are \"poor\" and \"wealthy\" hand-to-mouth. Modeling this improves the predictive power for policy effects.",
+            "affil": "Goethe-Universität Frankfurt",
+            "conf": 10
+          },
+          {
+            "author": "Rafael Repullo",
+            "vote": "Agree",
+            "text": "Better stabilization is a subproduct of better understanding.",
+            "affil": "CEMFI",
+            "conf": 6
+          },
+          {
+            "author": "Olivier Blanchard",
+            "vote": "Disagree",
+            "text": "false choice. you can work with aggregate, and have expectations explicitly on the right hand side.",
+            "affil": "Peterson Institute",
+            "conf": 9
+          },
+          {
+            "author": "Paul De Grauwe",
+            "vote": "Disagree",
+            "text": "There is absolutely no evidence that monetary policies have improved their capacity to stabilise the economy.",
+            "affil": "LSE",
+            "conf": 7
+          }
+        ]
       }
     ],
-    "source": "Clark Center"
+    "topics": [
+      "Business Cycles Recessions Crises",
+      "Economists Economic Theory Economic Organizations",
+      "Monetary Policy Interest Rates Inflation"
+    ]
   },
   {
     "title": "KPI Binary Options",
