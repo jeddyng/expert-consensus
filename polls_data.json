@@ -29715,6 +29715,7 @@
     "url": "https://kentclarkcenter.org/surveys/the-uk-and-europe-2/",
     "date": "June 30, 2026",
     "panel": "Europe",
+    "source": "Clark Center",
     "questions": [
       {
         "label": "Question A",
@@ -29731,11 +29732,49 @@
           "p_sa": 52.3,
           "p_a": 40.9,
           "p_u": 6.8,
-          "p_d": 0,
-          "p_sd": 0,
-          "p_no": 0,
+          "p_d": 0.0,
+          "p_sd": 0.0,
+          "p_no": 0.0,
           "maj": "Agree"
-        }
+        },
+        "weighted": {
+          "p_sa": 60.0,
+          "p_a": 35.0,
+          "p_u": 5.0,
+          "p_d": 0.0,
+          "p_sd": 0.0,
+          "p_no": 0.0
+        },
+        "quotes": [
+          {
+            "author": "Elias Papaioannou",
+            "vote": "Strongly Agree",
+            "text": "the empirical evidence is clear-cut; significantly lower output and business investment, lower real wages and higher inflation; also lower inward FDI and trade",
+            "affil": "London Business School",
+            "conf": 10
+          },
+          {
+            "author": "Ricardo Reis",
+            "vote": "Agree",
+            "text": "There have been many economic studies of this, and they almost all reached the same conclusion. -see background information here",
+            "affil": "London School of Economics",
+            "conf": 9
+          },
+          {
+            "author": "Olivier Blanchard",
+            "vote": "Uncertain",
+            "text": "growth is lower. but correlation does not establish causality. (France's growth is lower, but it is still in the EU)",
+            "affil": "Peterson Institute",
+            "conf": 6
+          },
+          {
+            "author": "Jan Pieter Krahnen",
+            "vote": "Uncertain",
+            "text": "The hostile mood that existed in much of the UK in 2016 might have led to hard-to-predict changes in macro policy, if the UK hadn't left the EU in that year. That is why I find it difficult to answer the question. History does not happen \"ceteris paribus\".",
+            "affil": "Goethe University Frankfurt",
+            "conf": 4
+          }
+        ]
       },
       {
         "label": "Question B",
@@ -29753,19 +29792,62 @@
           "p_a": 47.7,
           "p_u": 31.8,
           "p_d": 2.3,
-          "p_sd": 0,
-          "p_no": 0,
+          "p_sd": 0.0,
+          "p_no": 0.0,
           "maj": "Agree"
-        }
+        },
+        "weighted": {
+          "p_sa": 25.0,
+          "p_a": 49.0,
+          "p_u": 24.0,
+          "p_d": 1.0,
+          "p_sd": 0.0,
+          "p_no": 0.0
+        },
+        "quotes": [
+          {
+            "author": "Patrick Honohan",
+            "vote": "Agree",
+            "text": "Sort of agree: full re-entry to EU not the most practicable immediate aim.",
+            "affil": "Trinity College Dublin",
+            "conf": 10
+          },
+          {
+            "author": "Ricardo Reis",
+            "vote": "Agree",
+            "text": "It depends on the deal (it is unlikely to be on the same favorable terms as it was) and how long it takes to re-enter.",
+            "affil": "London School of Economics",
+            "conf": 6
+          },
+          {
+            "author": "Franklin Allen",
+            "vote": "Disagree",
+            "text": "As long as Reform is strong in the polls, I don’t think the EU will be willing to renegotiate much.",
+            "affil": "Imperial College London",
+            "conf": 3
+          },
+          {
+            "author": "Jan Pieter Krahnen",
+            "vote": "Uncertain",
+            "text": "Same reason as given in first question: Rejoining EU entails a shift in many areas of politics - too hard to tell in what direction GDP will head...",
+            "affil": "Goethe University Frankfurt",
+            "conf": 5
+          }
+        ]
       }
     ],
-    "source": "Clark Center"
+    "topics": [
+      "Democracy Government Public Policy",
+      "Economic Growth Development Productivity",
+      "International Trade Exchange Rates"
+    ]
   },
   {
     "title": "New Fed Chair",
     "url": "https://kentclarkcenter.org/surveys/new-fed-chair/",
     "date": "June 30, 2026",
     "panel": "Finance",
+    "source": "Clark Center",
     "questions": [
       {
         "label": "Question A",
@@ -29779,14 +29861,52 @@
           "no": 1,
           "dna": 6,
           "total": 43,
-          "p_sa": 0,
+          "p_sa": 0.0,
           "p_a": 21.6,
           "p_u": 32.4,
           "p_d": 37.8,
           "p_sd": 5.4,
           "p_no": 2.7,
           "maj": "Mixed"
-        }
+        },
+        "weighted": {
+          "p_sa": 0.0,
+          "p_a": 20.0,
+          "p_u": 30.0,
+          "p_d": 43.0,
+          "p_sd": 7.0,
+          "p_no": 0.0
+        },
+        "quotes": [
+          {
+            "author": "Viral Acharya",
+            "vote": "Agree",
+            "text": "It will no doubt depend on how the balance sheet is shrunk, and if not done right, interim liquidity risks could be difficult to manage... but broadly the idea should help remove private sector's addiction to surplus and always available liquidity, reducing...",
+            "affil": "NYU Stern",
+            "conf": 9
+          },
+          {
+            "author": "David Thesmar",
+            "vote": "Agree",
+            "text": "$1 tn is about 3% of total debt, so with conventional elasticities one expects bond prices to drop by some 3%, of course, depends on timing, announcement effects etc",
+            "affil": "MIT Sloan",
+            "conf": 3
+          },
+          {
+            "author": "Darrell Duffie",
+            "vote": "Disagree",
+            "text": "It would take longer than 12 months to reduce the demand for reserves by $1 trillion. Forcing this would therefore cause major turmoil in money markets. -see background information here",
+            "affil": "Stanford",
+            "conf": 10
+          },
+          {
+            "author": "John Cochrane",
+            "vote": "Strongly Disagree",
+            "text": "We are in the ample reserves regime, where reserves and treasurys are perfect substitutes. At most, if constraints start to bind, reducing the balance sheet deliberately throws sand in the wheels.",
+            "affil": "Hoover Institution Stanford",
+            "conf": 8
+          }
+        ]
       },
       {
         "label": "Question B",
@@ -29800,23 +29920,65 @@
           "no": 1,
           "dna": 6,
           "total": 43,
-          "p_sa": 0,
+          "p_sa": 0.0,
           "p_a": 10.8,
           "p_u": 32.4,
           "p_d": 51.4,
           "p_sd": 2.7,
           "p_no": 2.7,
           "maj": "Disagree"
-        }
+        },
+        "weighted": {
+          "p_sa": 0.0,
+          "p_a": 12.0,
+          "p_u": 31.0,
+          "p_d": 53.0,
+          "p_sd": 3.0,
+          "p_no": 0.0
+        },
+        "quotes": [
+          {
+            "author": "John Cochrane",
+            "vote": "Agree",
+            "text": "Agree mildly. While transparency is good, policy by talk and expectations management encourages too much focus on the Fed.",
+            "affil": "Hoover Institution Stanford",
+            "conf": 6
+          },
+          {
+            "author": "Viral Acharya",
+            "vote": "Agree",
+            "text": "More prudent leverage and risk-taking might restore valuations and financial fragility to levels that are healthier for the financial system in the long run... otherwise, the Fed put keeps getting larger and larger with each new accident in the markets. -see...",
+            "affil": "NYU Stern",
+            "conf": 9
+          },
+          {
+            "author": "Andrea Eisfeldt",
+            "vote": "Disagree",
+            "text": "Forward guidance is an additional tool. Not using it is a constraint on the Fed’s toolbox. Markets rely on forward guidance for planning.",
+            "affil": "UCLA Anderson",
+            "conf": 7
+          },
+          {
+            "author": "Campbell R. Harvey",
+            "vote": "Disagree",
+            "text": "The guidance is mainly for media consumption - and it creates the impression that the Fed has more influence than it does. More or less guidance would have little effect on the functioning of capital markets.",
+            "affil": "Duke Fuqua",
+            "conf": 7
+          }
+        ]
       }
     ],
-    "source": "Clark Center"
+    "topics": [
+      "Financial Markets Banking",
+      "Monetary Policy Interest Rates Inflation"
+    ]
   },
   {
     "title": "Tax Alpha Investment Strategies",
     "url": "https://kentclarkcenter.org/surveys/tax-alpha-investment-strategies/",
     "date": "July 29, 2026",
     "panel": "Finance",
+    "source": "Clark Center",
     "questions": [
       {
         "label": "Question A",
@@ -29831,13 +29993,51 @@
           "dna": 9,
           "total": 43,
           "p_sa": 11.8,
-          "p_a": 50,
+          "p_a": 50.0,
           "p_u": 23.5,
           "p_d": 2.9,
-          "p_sd": 0,
+          "p_sd": 0.0,
           "p_no": 11.8,
           "maj": "Agree"
-        }
+        },
+        "weighted": {
+          "p_sa": 19.0,
+          "p_a": 58.0,
+          "p_u": 21.0,
+          "p_d": 2.0,
+          "p_sd": 0.0,
+          "p_no": 0.0
+        },
+        "quotes": [
+          {
+            "author": "John Campbell",
+            "vote": "Strongly Agree",
+            "text": "I have studied these strategies and the tax advantages are clear.",
+            "affil": "Harvard",
+            "conf": 9
+          },
+          {
+            "author": "Anil Kashyap",
+            "vote": "Strongly Agree",
+            "text": "yes and look at the growth of assets under management for the firms that are offering these products, people have figured this out!",
+            "affil": "Chicago Booth",
+            "conf": 7
+          },
+          {
+            "author": "Stefan Nagel",
+            "vote": "Uncertain",
+            "text": "Higher financing and transaction costs, higher fees, and erosion of pre-tax alpha due to tax optimization may offset the tax benefits.",
+            "affil": "Chicago Booth",
+            "conf": 6
+          },
+          {
+            "author": "Haoxiang Zhu",
+            "vote": "Uncertain",
+            "text": "It really depends on the investment goal, i.e., whether the investor needs to realize the capital gains in the first place, before optimizing tax losses.",
+            "affil": "MIT Sloan",
+            "conf": 6
+          }
+        ]
       },
       {
         "label": "Question B",
@@ -29851,23 +30051,67 @@
           "no": 4,
           "dna": 9,
           "total": 43,
-          "p_sa": 0,
+          "p_sa": 0.0,
           "p_a": 32.4,
           "p_u": 47.1,
           "p_d": 5.9,
           "p_sd": 2.9,
           "p_no": 11.8,
           "maj": "Uncertain"
-        }
+        },
+        "weighted": {
+          "p_sa": 0.0,
+          "p_a": 38.0,
+          "p_u": 50.0,
+          "p_d": 6.0,
+          "p_sd": 6.0,
+          "p_no": 0.0
+        },
+        "quotes": [
+          {
+            "author": "John Campbell",
+            "vote": "Agree",
+            "text": "This will almost certainly be true in the future if no changes are made to tax law - and likely already true - but the current magnitude of the loss is hard to measure.",
+            "affil": "Harvard",
+            "conf": 7
+          },
+          {
+            "author": "Steven Kaplan",
+            "vote": "Agree",
+            "text": "It is legal, but not in the spirit of the law. Loophole should be closed.",
+            "affil": "Chicago Booth",
+            "conf": 6
+          },
+          {
+            "author": "Haoxiang Zhu",
+            "vote": "Disagree",
+            "text": "Capital gain taxes are a small fraction of total tax received by the government.",
+            "affil": "MIT Sloan",
+            "conf": 5
+          },
+          {
+            "author": "Sydney Ludvigson",
+            "vote": "Uncertain",
+            "text": "the more important question is how to close such loopholes in the tax system--tax alpha being only the latest example",
+            "affil": "NYU",
+            "conf": 9
+          }
+        ]
       }
     ],
-    "source": "Clark Center"
+    "topics": [
+      "Finance And The Economy",
+      "Investment Management",
+      "Investments",
+      "Taxes Public Spending"
+    ]
   },
   {
     "title": "Defense Spending",
     "url": "https://kentclarkcenter.org/surveys/defense-spending-2/",
     "date": "July 29, 2026",
     "panel": "US",
+    "source": "Clark Center",
     "questions": [
       {
         "label": "Question A",
@@ -29881,14 +30125,52 @@
           "no": 1,
           "dna": 6,
           "total": 44,
-          "p_sa": 0,
+          "p_sa": 0.0,
           "p_a": 26.3,
           "p_u": 31.6,
           "p_d": 36.8,
           "p_sd": 2.6,
           "p_no": 2.6,
           "maj": "Mixed"
-        }
+        },
+        "weighted": {
+          "p_sa": 0.0,
+          "p_a": 29.0,
+          "p_u": 25.0,
+          "p_d": 42.0,
+          "p_sd": 4.0,
+          "p_no": 0.0
+        },
+        "quotes": [
+          {
+            "author": "Kenneth Judd",
+            "vote": "Agree",
+            "text": "This seemed to work in the 1980's. One worry is that the total level of debt may make the bond market nervous about future inflation.",
+            "affil": "Stanford",
+            "conf": 6
+          },
+          {
+            "author": "Robert Shimer",
+            "vote": "Agree",
+            "text": "Higher government spending raises GDP, but the multiplier is almost surely less than 1. There would be substantial crowding out of consumption, investment, and net exports.",
+            "affil": "University of Chicago",
+            "conf": 4
+          },
+          {
+            "author": "Larry Samuelson",
+            "vote": "Disagree",
+            "text": "Spending the same amount on productive investments, such as in infrastructure or research, would better promote growth.",
+            "affil": "Yale",
+            "conf": 6
+          },
+          {
+            "author": "James Stock",
+            "vote": "Disagree",
+            "text": "The economy is at full employment so the unfunded increase in spending would be inflationary and displace other activity",
+            "affil": "Harvard",
+            "conf": 5
+          }
+        ]
       },
       {
         "label": "Question B",
@@ -29903,13 +30185,51 @@
           "dna": 6,
           "total": 44,
           "p_sa": 5.3,
-          "p_a": 50,
+          "p_a": 50.0,
           "p_u": 28.9,
           "p_d": 10.5,
-          "p_sd": 0,
+          "p_sd": 0.0,
           "p_no": 5.3,
           "maj": "Agree"
-        }
+        },
+        "weighted": {
+          "p_sa": 8.0,
+          "p_a": 52.0,
+          "p_u": 28.0,
+          "p_d": 12.0,
+          "p_sd": 0.0,
+          "p_no": 0.0
+        },
+        "quotes": [
+          {
+            "author": "Christopher Udry",
+            "vote": "Agree",
+            "text": "It's not an efficient way of generating technology change. But there are often significant spillovers from military innovation. Obviously, there are better ways to generate stronger spillovers.",
+            "affil": "Northwestern",
+            "conf": 9
+          },
+          {
+            "author": "Erik Hurst",
+            "vote": "Agree",
+            "text": "I agree - but, those benefits would accrue over a much larger time line than 5 years.",
+            "affil": "Chicago Booth",
+            "conf": 8
+          },
+          {
+            "author": "Larry Samuelson",
+            "vote": "Disagree",
+            "text": "Defense R&D would generate spillovers, but would not be as effective in increasing productivity as directly targeted R&D as well as basic research.",
+            "affil": "Yale",
+            "conf": 4
+          },
+          {
+            "author": "José Scheinkman",
+            "vote": "Uncertain",
+            "text": "It was true in the past (DARPA) but in this administration the decisions will be made by political appointees instead of science and engineering experts",
+            "affil": "Columbia University",
+            "conf": 7
+          }
+        ]
       },
       {
         "label": "Question C",
@@ -29926,20 +30246,64 @@
           "p_sa": 7.9,
           "p_a": 65.8,
           "p_u": 18.4,
-          "p_d": 0,
-          "p_sd": 0,
+          "p_d": 0.0,
+          "p_sd": 0.0,
           "p_no": 7.9,
           "maj": "Agree"
-        }
+        },
+        "weighted": {
+          "p_sa": 14.0,
+          "p_a": 69.0,
+          "p_u": 18.0,
+          "p_d": 0.0,
+          "p_sd": 0.0,
+          "p_no": 0.0
+        },
+        "quotes": [
+          {
+            "author": "David Autor",
+            "vote": "Agree",
+            "text": "This is not just a cost problem; it's a speed problem. Defense innovation is accelerating -- see Ukraine -- and slow, stodgy US contractors are a strategic problem for the US.",
+            "affil": "MIT",
+            "conf": 8
+          },
+          {
+            "author": "Markus Brunnermeier",
+            "vote": "Agree",
+            "text": "The depends on the amount of extra defense spending and the procurement procedures.",
+            "affil": "Princeton",
+            "conf": 6
+          },
+          {
+            "author": "Robert Shimer",
+            "vote": "Uncertain",
+            "text": "This question is incoherent. Market power doesn't exist in a vacuum. It exists in large part because advanced military capabilities are difficult to produce.",
+            "affil": "University of Chicago",
+            "conf": 10
+          },
+          {
+            "author": "Steven Kaplan",
+            "vote": "Uncertain",
+            "text": "Government has a lot of market power too. So, a function of how government manages the process.",
+            "affil": "Chicago Booth",
+            "conf": 7
+          }
+        ]
       }
     ],
-    "source": "Clark Center"
+    "topics": [
+      "Economic Growth Development Productivity",
+      "Regulation Competition Market Power",
+      "Science Technology Innovation",
+      "Taxes Public Spending"
+    ]
   },
   {
     "title": "Municipal Grocery Stores In New York City",
     "url": "https://kentclarkcenter.org/surveys/municipal-grocery-stores-in-new-york-city/",
     "date": "August 5, 2026",
     "panel": "US",
+    "source": "Clark Center",
     "questions": [
       {
         "label": "Question A",
@@ -29955,12 +30319,50 @@
           "total": 44,
           "p_sa": 22.5,
           "p_a": 52.5,
-          "p_u": 15,
-          "p_d": 5,
-          "p_sd": 0,
-          "p_no": 5,
+          "p_u": 15.0,
+          "p_d": 5.0,
+          "p_sd": 0.0,
+          "p_no": 5.0,
           "maj": "Agree"
-        }
+        },
+        "weighted": {
+          "p_sa": 32.0,
+          "p_a": 55.0,
+          "p_u": 7.0,
+          "p_d": 6.0,
+          "p_sd": 0.0,
+          "p_no": 0.0
+        },
+        "quotes": [
+          {
+            "author": "Anil Kashyap",
+            "vote": "Strongly Agree",
+            "text": "I hope Kalshi or Polymarket opens a contract on this so that economists can get rich off of the obvious point that this is going to be really costly for the taxpayers -- unless it gets shutdown fast.",
+            "affil": "Chicago Booth",
+            "conf": 10
+          },
+          {
+            "author": "Robert Shimer",
+            "vote": "Strongly Agree",
+            "text": "Net margins are currently 1-3%. More importantly, city-run grocery stores are likely to have higher costs due to higher wages, higher wholesale prices, and more spoilage. This will also have to be tax financed.",
+            "affil": "University of Chicago",
+            "conf": 8
+          },
+          {
+            "author": "Aaron Edlin",
+            "vote": "Uncertain",
+            "text": "I understand the plan is for subsidies. Not clear they wind up being small.",
+            "affil": "Berkeley",
+            "conf": 4
+          },
+          {
+            "author": "Christopher Udry",
+            "vote": "Uncertain",
+            "text": "I don't know the magnitudes to be able to judge \"vast majority\", but I wouldn't be surprised by this outcome.",
+            "affil": "Northwestern",
+            "conf": 4
+          }
+        ]
       },
       {
         "label": "Question B",
@@ -29974,17 +30376,58 @@
           "no": 0,
           "dna": 4,
           "total": 44,
-          "p_sa": 25,
-          "p_a": 55,
+          "p_sa": 25.0,
+          "p_a": 55.0,
           "p_u": 17.5,
           "p_d": 2.5,
-          "p_sd": 0,
-          "p_no": 0,
+          "p_sd": 0.0,
+          "p_no": 0.0,
           "maj": "Agree"
-        }
+        },
+        "weighted": {
+          "p_sa": 34.0,
+          "p_a": 50.0,
+          "p_u": 13.0,
+          "p_d": 3.0,
+          "p_sd": 0.0,
+          "p_no": 0.0
+        },
+        "quotes": [
+          {
+            "author": "Christopher Udry",
+            "vote": "Strongly Agree",
+            "text": "Government capacity is limited. Focus it on priorities that are best supplied by government. Grocery supply doesn't make the cut.",
+            "affil": "Northwestern",
+            "conf": 9
+          },
+          {
+            "author": "Ivan Werning",
+            "vote": "Agree",
+            "text": "The reach would be wider, so the total cost may be higher, but many reaons why it is more efficient per dollar spent.",
+            "affil": "MIT",
+            "conf": 6
+          },
+          {
+            "author": "Hilary Hoynes",
+            "vote": "Uncertain",
+            "text": "Generally I agree. BUT There are also significant burdens in SNAP! gaining and maintaining eligibility. Also right now SNAP is being dramatically cut back. So this is a hard time to argue for SNAP as the solution.",
+            "affil": "Berkeley",
+            "conf": 8
+          },
+          {
+            "author": "David Autor",
+            "vote": "Uncertain",
+            "text": "This seems like a novel and relatively innocuous idea that is worth a try. It would be nice however if there were a built in way to measure its efficacy.",
+            "affil": "MIT",
+            "conf": 5
+          }
+        ]
       }
     ],
-    "source": "Clark Center"
+    "topics": [
+      "Democracy Government Public Policy",
+      "Social Policy Society"
+    ]
   },
   {
     "title": "Defense Spending",
