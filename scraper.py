@@ -2,55 +2,167 @@
 """
 Incremental scraper for IGM/Clark Center economist expert polls.
 Only fetches new surveys not already in polls_data.json.
+
+Works both locally (direct access to kentclarkcenter.org) and on GitHub Actions
+(where direct requests return HTTP 403 from datacenter IPs, so it automatically
+falls back to crawling newest-first archive pages and surveys via r.jina.ai
+with rate-limit pacing).
 """
 
-import requests
-import re
 import json
-import time
 import os
-from bs4 import BeautifulSoup
+import re
+import time
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
-HEADERS = {
-    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
-    'Accept': 'text/html',
+import requests
+from bs4 import BeautifulSoup
+
+BASE_HEADERS = {
+    'User-Agent': (
+        'Mozilla/5.0 (Windows NT 10.0; Win64; x64) '
+        'AppleWebKit/537.36 (KHTML, like Gecko) '
+        'Chrome/131.0.0.0 Safari/537.36'
+    ),
+    'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
+}
+PROXY_HEADERS = {
+    **BASE_HEADERS,
     'X-Return-Format': 'html',
 }
 VALID_VOTES = {
     'Strongly Agree', 'Agree', 'Uncertain', 'Disagree',
     'Strongly Disagree', 'No Opinion', 'Did Not Answer',
 }
+PANEL_CLASS_MAP = {
+    'survey_group-us': 'US',
+    'survey_group-europe': 'Europe',
+    'survey_group-finance': 'Finance',
+}
+NON_SURVEY_SLUGS = {'page', 'feed'}
+
 DATA_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'polls_data.json')
 
-# Route through r.jina.ai when running on GitHub Actions (or anywhere
-# kentclarkcenter.org returns 403). Set USE_PROXY=0 to disable.
-USE_PROXY = os.environ.get('USE_PROXY', '1') != '0'
+# USE_PROXY:
+#   "auto" (default) -> try direct first; fall back to r.jina.ai if blocked (403)
+#   "1"              -> always use r.jina.ai
+#   "0"              -> always fetch directly (no proxy)
+USE_PROXY_MODE = os.environ.get('USE_PROXY', 'auto').strip().lower()
 PROXY_PREFIX = 'https://r.jina.ai/'
+PROXY_DELAY_SECONDS = float(os.environ.get('PROXY_DELAY_SECONDS', '3.5'))
+MAX_ARCHIVE_PAGES = int(os.environ.get('MAX_ARCHIVE_PAGES', '5'))
+
+SURVEY_URL_RE = re.compile(r'https://kentclarkcenter\.org/surveys/([A-Za-z0-9_\-]+)/')
+DATE_RE = re.compile(
+    r'((?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\s+\d{1,2},\s+\d{4})'
+)
 
 
-def proxied(url):
-    return PROXY_PREFIX + url if USE_PROXY else url
-
-
-def get_sitemap_urls():
-    """Fetch all survey URLs from the WordPress sitemap.
-
-    Fetched DIRECTLY (never via the proxy): the proxy renders the XML as
-    markdown and truncates long pages, which silently drops the newest
-    surveys (they sit at the bottom of the sitemap, sorted oldest-first).
-    """
-    r = requests.get(
-        'https://kentclarkcenter.org/survey-sitemap.xml',
-        headers=HEADERS, timeout=60,
-    )
-    r.raise_for_status()
-    urls = set(re.findall(
-        r'https://kentclarkcenter\.org/surveys/[A-Za-z0-9_\-]+/', r.text
-    ))
-    urls.discard('https://kentclarkcenter.org/surveys/')  # drop index page
+def extract_survey_urls(text):
+    urls = set()
+    for m in SURVEY_URL_RE.finditer(text):
+        slug = m.group(1)
+        if slug.lower() not in NON_SURVEY_SLUGS:
+            urls.add(m.group(0))
     return urls
+
+
+def fetch_html(url, use_proxy=False, max_retries=3):
+    """Fetch a URL directly or via r.jina.ai with retry/backoff for 429 & 5xx."""
+    target = (PROXY_PREFIX + url) if use_proxy else url
+    headers = PROXY_HEADERS if use_proxy else BASE_HEADERS
+
+    for attempt in range(1, max_retries + 1):
+        try:
+            r = requests.get(target, headers=headers, timeout=60)
+            if r.status_code == 200:
+                return r.text
+            if r.status_code in (429, 500, 502, 503, 504) and attempt < max_retries:
+                retry_after = r.headers.get('Retry-After')
+                wait = int(retry_after) if (retry_after and retry_after.isdigit()) else 20 * attempt
+                print(f'  HTTP {r.status_code} for {url}; retrying in {wait}s (attempt {attempt}/{max_retries})')
+                time.sleep(wait)
+                continue
+            print(f'  HTTP {r.status_code} for {target}')
+            return None
+        except requests.RequestException as e:
+            if attempt < max_retries:
+                wait = 10 * attempt
+                print(f'  Error fetching {url}: {e}; retrying in {wait}s')
+                time.sleep(wait)
+                continue
+            print(f'  Error fetching {url}: {e}')
+            return None
+    return None
+
+
+def try_direct_sitemap():
+    """Attempt to fetch the full WordPress sitemap directly. Returns set of URLs or None."""
+    try:
+        r = requests.get(
+            'https://kentclarkcenter.org/survey-sitemap.xml',
+            headers=BASE_HEADERS, timeout=60,
+        )
+        if r.status_code != 200:
+            print(f'Direct sitemap returned HTTP {r.status_code}')
+            return None
+        urls = extract_survey_urls(r.text)
+        if len(urls) < 500:
+            print(f'Direct sitemap truncated ({len(urls)} URLs); ignoring.')
+            return None
+        return urls
+    except requests.RequestException as e:
+        print(f'Direct sitemap failed: {e}')
+        return None
+
+
+def discover_new_urls_via_archive(existing_urls):
+    """Crawl newest-first /surveys/ archive pages via r.jina.ai until caught up."""
+    discovered_new = set()
+    for page in range(1, MAX_ARCHIVE_PAGES + 1):
+        archive_url = (
+            'https://kentclarkcenter.org/surveys/'
+            if page == 1
+            else f'https://kentclarkcenter.org/surveys/page/{page}/'
+        )
+        if page > 1:
+            time.sleep(PROXY_DELAY_SECONDS)
+        html = fetch_html(archive_url, use_proxy=True)
+        if not html:
+            if page == 1:
+                raise SystemExit('Failed to fetch /surveys/ archive page 1 via proxy — aborting.')
+            break
+
+        page_urls = extract_survey_urls(html)
+        print(f'Archive page {page} (proxy): {len(page_urls)} survey URLs found')
+        if page == 1 and len(page_urls) < 3:
+            raise SystemExit(
+                f'Only {len(page_urls)} survey URLs on archive page 1 — aborting '
+                f'(likely a blocked or broken proxy response).'
+            )
+
+        page_new = page_urls - existing_urls - discovered_new
+        discovered_new.update(page_new)
+        if not page_new and existing_urls:
+            break
+
+    return discovered_new
+
+
+def discover_new_urls(existing_urls):
+    """Return (new_urls_set, use_proxy_for_pages)."""
+    if USE_PROXY_MODE != '1':
+        sitemap_urls = try_direct_sitemap()
+        if sitemap_urls is not None:
+            print(f'Sitemap URLs (direct): {len(sitemap_urls)}')
+            return (sitemap_urls - existing_urls), False
+        if USE_PROXY_MODE == '0':
+            raise SystemExit('Direct sitemap fetch failed and USE_PROXY=0 — aborting.')
+        print('Falling back to r.jina.ai newest-first archive crawl...')
+
+    new_urls = discover_new_urls_via_archive(existing_urls)
+    return new_urls, True
 
 
 def compute_consensus(votes):
@@ -97,21 +209,30 @@ def extract_votes_from_table(table):
     return votes
 
 
-# Matches a real date like "February 26, 2026" anywhere in a string.
-DATE_RE = re.compile(
-    r'((?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\s+\d{1,2},\s+\d{4})'
-)
+def detect_panel(soup):
+    # Legacy markup: <a href=".../survey_group/...">Panel Name</a>
+    for a in soup.find_all('a', href=True):
+        if '/survey_group/' in a['href']:
+            text = a.get_text(strip=True)
+            if text:
+                return text
+
+    # Current markup: WordPress post container carries survey_group-{us|europe|finance}
+    for el in soup.find_all(class_=True):
+        classes = el.get('class') or []
+        for cls in classes:
+            if cls.lower() in PANEL_CLASS_MAP:
+                return PANEL_CLASS_MAP[cls.lower()]
+
+    return 'US'
 
 
-def parse_survey(url):
+def parse_survey(url, use_proxy=False):
     """Parse a single survey page. Returns dict or None."""
-    try:
-        r = requests.get(proxied(url), headers=HEADERS, timeout=60)
-        if r.status_code != 200:
-            return None
-        soup = BeautifulSoup(r.text, 'html.parser')
-    except Exception:
+    html = fetch_html(url, use_proxy=use_proxy)
+    if not html:
         return None
+    soup = BeautifulSoup(html, 'html.parser')
 
     h1 = soup.find('h1')
     title = h1.get_text(strip=True) if h1 else 'Unknown'
@@ -125,12 +246,7 @@ def parse_survey(url):
             date_text = m.group(1).strip()
             break
 
-    # Panel
-    panel = 'US'
-    for a in soup.find_all('a', href=True):
-        if '/survey_group/' in a['href']:
-            panel = a.get_text(strip=True)
-            break
+    panel = detect_panel(soup)
 
     # Question texts (multi-question polls)
     qtexts = {}
@@ -177,7 +293,6 @@ def parse_survey(url):
             continue
         votes = extract_votes_from_table(table)
         if votes:
-            # Find matching question text
             letter_match = re.match(r'Question\s+([A-Z])', m_label)
             qtext = ''
             if letter_match:
@@ -225,7 +340,6 @@ def parse_survey(url):
 
 
 def main():
-    # Load existing data
     if os.path.exists(DATA_FILE):
         with open(DATA_FILE) as f:
             existing = json.load(f)
@@ -234,46 +348,47 @@ def main():
 
     existing_urls = {d['url'] for d in existing}
     print(f'Existing surveys: {len(existing)}')
-    print(f'Proxy: {"on" if USE_PROXY else "off"}')
+    print(f'Proxy mode: {USE_PROXY_MODE}')
 
-    # Get all URLs from sitemap
-    all_urls = get_sitemap_urls()
-    print(f'Sitemap URLs: {len(all_urls)}')
-
-    # Guard: a healthy sitemap has 550+ survey URLs. Anything far below that
-    # means a truncated/failed fetch — abort loudly instead of silently
-    # reporting "up to date" and committing nothing.
-    if len(all_urls) < 500:
-        raise SystemExit(
-            f'Only {len(all_urls)} sitemap URLs found — aborting '
-            f'(likely a truncated or failed fetch).'
-        )
-
-    new_urls = all_urls - existing_urls
+    new_urls, use_proxy = discover_new_urls(existing_urls)
     if not new_urls:
         print('No new surveys found. Data is up to date.')
         return
 
-    print(f'New surveys to scrape: {len(new_urls)}')
+    print(f'New surveys to scrape: {len(new_urls)} (via {"r.jina.ai proxy" if use_proxy else "direct"})')
 
-    # Scrape new surveys — fewer workers when going through a proxy.
-    workers = 3 if USE_PROXY else 10
     results = []
-    with ThreadPoolExecutor(max_workers=workers) as ex:
-        futs = {ex.submit(parse_survey, u): u for u in new_urls}
-        for f in as_completed(futs):
-            r = f.result()
+    failed = []
+    if use_proxy:
+        # Pace sequentially to stay under r.jina.ai's 20 req/min rate limit
+        for i, url in enumerate(sorted(new_urls)):
+            if i > 0:
+                time.sleep(PROXY_DELAY_SECONDS)
+            r = parse_survey(url, use_proxy=True)
             if r:
                 results.append(r)
-                print(f'  ✓ {r["title"]}')
+                print(f'  ✓ [{r["panel"]}] {r["title"]}')
             else:
-                print(f'  ✗ Failed: {futs[f]}')
+                failed.append(url)
+                print(f'  ✗ Failed: {url}')
+    else:
+        with ThreadPoolExecutor(max_workers=8) as ex:
+            futs = {ex.submit(parse_survey, u, False): u for u in new_urls}
+            for f in as_completed(futs):
+                r = f.result()
+                if r:
+                    results.append(r)
+                    print(f'  ✓ [{r["panel"]}] {r["title"]}')
+                else:
+                    failed.append(futs[f])
+                    print(f'  ✗ Failed: {futs[f]}')
 
-    # Merge
+    if not results:
+        raise SystemExit(f'Failed to parse all {len(new_urls)} new surveys — aborting.')
+
     existing.extend(results)
-    print(f'Total surveys after merge: {len(existing)}')
+    print(f'Total surveys after merge: {len(existing)} (added {len(results)}, failed {len(failed)})')
 
-    # Save
     with open(DATA_FILE, 'w') as f:
         json.dump(existing, f, indent=2)
     print(f'Saved to {DATA_FILE}')
