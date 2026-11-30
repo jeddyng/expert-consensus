@@ -3,11 +3,9 @@
 Build the static HTML site from polls_data.json.
 Outputs to docs/index.html for GitHub Pages.
 
-Note: consensus labels (maj) are recomputed at page-load time by JS
-using an 8-tier system grounded in Delphi-method conventions
-(70% threshold for "Strong" consensus, per Diamond et al. 2014 systematic
-review; "Lean" tier captures clear directional plurality below 50%).
-The `maj` field stored in polls_data.json is ignored by the renderer.
+Consensus labels (maj) are recomputed at page-load time by JS using an 8-tier
+system grounded in Delphi-method conventions (70% threshold for "Strong"
+consensus; "Lean" tier captures directional plurality below 50%).
 """
 
 import json
@@ -19,26 +17,26 @@ OUT_DIR = os.path.join(SCRIPT_DIR, 'docs')
 
 
 def main():
-    with open(DATA_FILE) as f:
+    with open(DATA_FILE, 'r', encoding='utf-8') as f:
         data = json.load(f)
 
-    # Clean for embedding
+    # Normalize & trim unused fields before embedding
     for s in data:
-        for q in s['questions']:
-            if 'votes' in q:
-                del q['votes']
+        for q in s.get('questions', []):
+            q.pop('votes', None)
         if not s.get('topic'):
             s.pop('topic', None)
         if not s.get('panel'):
             s['panel'] = 'US'
+        if not s.get('source'):
+            s['source'] = 'Clark Center' if 'kentclarkcenter.org' in s.get('url', '') else 'Partner Panel'
 
-    data_json = json.dumps(data, separators=(',', ':'))
-
+    data_json = json.dumps(data, separators=(',', ':'), ensure_ascii=False)
     html = build_html(data_json)
 
     os.makedirs(OUT_DIR, exist_ok=True)
     out_path = os.path.join(OUT_DIR, 'index.html')
-    with open(out_path, 'w') as f:
+    with open(out_path, 'w', encoding='utf-8') as f:
         f.write(html)
     print(f'Built {out_path} ({len(html)} bytes, {len(data)} surveys)')
 
@@ -50,291 +48,959 @@ def build_html(data_json):
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>IGM Expert Polls — Economist Consensus Database</title>
+<title>Global Economist Consensus Database</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet">
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,300;8..60,400;8..60,600;8..60,700&family=DM+Sans:wght@400;500;600;700&display=swap');
-
 :root {
-  --bg: #f5f0eb; --card: #ffffff; --text: #1a1a1a; --text2: #555;
-  --border: #e0d8cf; --accent: #b8860b;
-  --sa: #1a5c2e; --a: #2d7d46; --u: #d4a017; --d: #c0392b; --sd: #8b1a1a; --no: #bbb;
-}
-* { margin:0; padding:0; box-sizing:border-box; }
-body { font-family:'DM Sans',sans-serif; background:var(--bg); color:var(--text); line-height:1.5; }
+  --bg: #f7f8fa;
+  --surface: #ffffff;
+  --surface-subtle: #f1f3f6;
+  --ink: #111827;
+  --ink-muted: #4b5563;
+  --border: #e2e6ec;
+  --border-strong: #c8d0db;
+  --accent: #1d4e89;
+  --accent-hover: #143a68;
+  --accent-tint: #eef4fb;
 
-.nav-tabs {
-  position:sticky; top:0; z-index:100; background:#1a1a1a;
-  display:flex; justify-content:center; gap:0; border-bottom:2px solid #333;
-}
-.nav-tab {
-  padding:0.75rem 2rem; color:#999; font-size:0.85rem; font-weight:600;
-  text-transform:uppercase; letter-spacing:0.06em; cursor:pointer;
-  border-bottom:3px solid transparent; transition:all 0.2s;
-}
-.nav-tab:hover { color:#ddd; }
-.nav-tab.active { color:var(--accent); border-bottom-color:var(--accent); }
+  --sa: #14532d;
+  --a: #2b7a4b;
+  --u: #b47808;
+  --d: #b91c1c;
+  --sd: #7f1d1d;
+  --no: #9ca3af;
 
-.page { display:none; }
-.page.active { display:block; }
+  --text-lg: 1.1875rem;
+  --text-base: 0.9375rem;
+  --text-sm: 0.8125rem;
 
-.hero {
-  background:#1a1a1a; color:#f5f0eb;
-  padding:2.5rem 2rem 2rem; text-align:center;
-}
-.hero h1 { font-family:'Source Serif 4',serif; font-size:2.2rem; font-weight:700; letter-spacing:-0.02em; margin-bottom:0.3rem; }
-.hero p { font-size:0.9rem; opacity:0.7; max-width:600px; margin:0 auto; }
-.hero .stats { display:flex; gap:2rem; justify-content:center; margin-top:1.2rem; flex-wrap:wrap; }
-.hero .stat .num { font-family:'Source Serif 4',serif; font-size:1.8rem; font-weight:700; color:var(--accent); }
-.hero .stat .lbl { font-size:0.7rem; text-transform:uppercase; letter-spacing:0.08em; opacity:0.6; }
-
-.controls {
-  max-width:1100px; margin:0 auto; padding:1.5rem 1.5rem 0;
-  display:flex; gap:0.75rem; flex-wrap:wrap; align-items:center;
-}
-.search-box { flex:1; min-width:200px; position:relative; }
-.search-box input {
-  width:100%; padding:0.7rem 1rem 0.7rem 2.5rem;
-  border:2px solid var(--border); border-radius:8px;
-  font-size:0.95rem; font-family:'DM Sans',sans-serif;
-  background:var(--card); transition:border-color 0.2s;
-}
-.search-box input:focus { outline:none; border-color:var(--accent); }
-.search-box::before { content:'\1F50D'; position:absolute; left:0.8rem; top:50%; transform:translateY(-50%); font-size:1rem; opacity:0.4; }
-
-.filter-btn {
-  padding:0.5rem 0.85rem; border:2px solid var(--border); border-radius:8px;
-  background:var(--card); font-family:'DM Sans',sans-serif;
-  font-size:0.8rem; font-weight:500; cursor:pointer;
-  transition:all 0.15s; color:var(--text2);
-}
-.filter-btn:hover { border-color:var(--accent); color:var(--text); }
-.filter-btn.active { background:var(--text); color:var(--bg); border-color:var(--text); }
-
-select.ctrl-select {
-  padding:0.5rem 0.7rem; border:2px solid var(--border); border-radius:8px;
-  background:var(--card); font-family:'DM Sans',sans-serif;
-  font-size:0.8rem; color:var(--text2); cursor:pointer; appearance:auto;
-}
-select.ctrl-select:focus { outline:none; border-color:var(--accent); }
-
-.per-page-wrap {
-  display:flex; align-items:center; gap:0.4rem; font-size:0.8rem; color:var(--text2);
-}
-.per-page-wrap select {
-  padding:0.4rem 0.5rem; border:2px solid var(--border); border-radius:6px;
-  background:var(--card); font-family:'DM Sans',sans-serif;
-  font-size:0.8rem; color:var(--text2); cursor:pointer;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.result-count { width:100%; padding:0.5rem 0 0; font-size:0.8rem; color:var(--text2); }
-
-.grid {
-  max-width:1100px; margin:1rem auto 1rem; padding:0 1.5rem;
-  display:flex; flex-direction:column; gap:1rem;
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
-.card {
-  background:var(--card); border-radius:10px; border:1px solid var(--border);
-  padding:1.5rem; transition:box-shadow 0.2s;
+
+html {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 16px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
 }
-.card:hover { box-shadow:0 4px 20px rgba(0,0,0,0.08); }
-.card-header { display:flex; justify-content:space-between; align-items:flex-start; gap:1rem; margin-bottom:0.5rem; }
-.card-title { font-family:'Source Serif 4',serif; font-size:1.2rem; font-weight:600; line-height:1.3; }
-.card-title a { color:inherit; text-decoration:none; }
-.card-title a:hover { color:var(--accent); }
-.card-meta { display:flex; gap:0.5rem; flex-shrink:0; align-items:center; flex-wrap:wrap; }
-.badge { padding:0.2rem 0.6rem; border-radius:4px; font-size:0.7rem; font-weight:600; text-transform:uppercase; letter-spacing:0.04em; }
-.badge-us { background:#e8f0fe; color:#1a56db; }
-.badge-europe { background:#fef3c7; color:#92400e; }
-.badge-finance { background:#ecfdf5; color:#065f46; }
-.badge-date { font-size:0.75rem; color:var(--text2); white-space:nowrap; }
 
-.archive-links { font-size:0.7rem; margin-bottom:0.75rem; }
-.archive-links a { color:var(--text2); text-decoration:none; margin-right:0.75rem; }
-.archive-links a:hover { color:var(--accent); text-decoration:underline; }
+body {
+  min-height: 100vh;
+  background: var(--bg);
+  font-variant-numeric: tabular-nums;
+}
 
-.question-block { margin-top:1rem; padding-top:1rem; border-top:1px solid #f0ece6; }
-.question-block:first-child { margin-top:0; border-top:none; padding-top:0; }
-.q-label { font-size:0.7rem; font-weight:700; text-transform:uppercase; letter-spacing:0.06em; color:var(--accent); margin-bottom:0.25rem; }
-.q-text { font-size:0.88rem; color:var(--text); margin-bottom:0.75rem; line-height:1.5; }
+a {
+  color: var(--accent);
+  text-decoration: none;
+  transition: color 160ms var(--ease);
+}
 
-.bar-row { display:flex; height:26px; border-radius:6px; overflow:hidden; margin-bottom:0.4rem; }
+a:hover {
+  color: var(--accent-hover);
+  text-decoration: underline;
+}
+
+/* Single-line editorial masthead */
+.masthead {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border);
+}
+
+.masthead-inner {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0.85rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.brand {
+  font-family: 'Source Serif 4', Georgia, serif;
+  font-size: 1.45rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: var(--ink);
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.brand:hover {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 1.75rem;
+}
+
+.nav-link {
+  background: none;
+  border: none;
+  padding: 0.35rem 0;
+  font-family: 'Inter', sans-serif;
+  font-size: var(--text-base);
+  font-weight: 500;
+  color: var(--ink-muted);
+  cursor: pointer;
+  position: relative;
+  transition: color 160ms var(--ease);
+  white-space: nowrap;
+}
+
+.nav-link:hover {
+  color: var(--ink);
+}
+
+.nav-link.active {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.nav-link.active::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -0.88rem;
+  height: 2px;
+  background: var(--accent);
+}
+
+.masthead-meta {
+  font-size: var(--text-sm);
+  color: var(--ink-muted);
+  white-space: nowrap;
+}
+
+/* Main sheet layout */
+.container {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 1.5rem 1.5rem 4rem;
+}
+
+.page {
+  display: none;
+}
+
+.page.active {
+  display: block;
+}
+
+/* Opening header line (compact, immediate content below) */
+.page-head {
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 1.25rem;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.page-head h1 {
+  font-family: 'Source Serif 4', Georgia, serif;
+  font-size: clamp(1.65rem, 2.8vw, 2.15rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+  color: var(--ink);
+}
+
+.page-head p {
+  font-size: var(--text-base);
+  color: var(--ink-muted);
+  max-width: 62ch;
+}
+
+/* Workspace toolbar (non-button controls: search, selects, segmented switch, checkbox) */
+.toolbar {
+  display: grid;
+  grid-template-columns: minmax(220px, 1.8fr) repeat(3, minmax(125px, auto)) auto;
+  gap: 0.75rem;
+  align-items: center;
+  margin-bottom: 0.9rem;
+}
+
+.search-wrap {
+  position: relative;
+}
+
+.search-input {
+  width: 100%;
+  height: 40px;
+  padding: 0 0.9rem;
+  border: 1px solid var(--border-strong);
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--ink);
+  font-family: 'Inter', sans-serif;
+  font-size: var(--text-base);
+  transition: border-color 160ms var(--ease), box-shadow 160ms var(--ease);
+}
+
+.search-input::placeholder {
+  color: #6b7280;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-tint);
+}
+
+.ctrl-select {
+  height: 40px;
+  padding: 0 0.75rem;
+  border: 1px solid var(--border-strong);
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--ink);
+  font-family: 'Inter', sans-serif;
+  font-size: var(--text-sm);
+  font-weight: 500;
+  cursor: pointer;
+  transition: border-color 160ms var(--ease);
+}
+
+.ctrl-select:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.segmented {
+  display: inline-flex;
+  height: 40px;
+  padding: 3px;
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+.seg-opt {
+  border: none;
+  background: transparent;
+  padding: 0 0.75rem;
+  border-radius: 4px;
+  font-family: 'Inter', sans-serif;
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--ink-muted);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 160ms var(--ease), color 160ms var(--ease);
+}
+
+.seg-opt.active {
+  background: var(--surface);
+  color: var(--ink);
+  font-weight: 600;
+  box-shadow: 0 1px 2px rgba(17, 24, 39, 0.08);
+}
+
+.toolbar-sub {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border);
+  font-size: var(--text-sm);
+  color: var(--ink-muted);
+}
+
+.toolbar-sub-right {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.check-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  cursor: pointer;
+  color: var(--ink-muted);
+  font-size: var(--text-sm);
+  user-select: none;
+}
+
+.check-label input {
+  width: 15px;
+  height: 15px;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+.per-page-inline {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.per-page-inline select {
+  height: 30px;
+  padding: 0 0.45rem;
+  border: 1px solid var(--border-strong);
+  border-radius: 5px;
+  background: var(--surface);
+  color: var(--ink);
+  font-family: 'Inter', sans-serif;
+  font-size: var(--text-sm);
+  cursor: pointer;
+}
+
+/* Editorial poll list sheet */
+.sheet {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  margin-top: 1.25rem;
+}
+
+.poll-row {
+  padding: 1.6rem 1.75rem;
+  border-bottom: 1px solid var(--border);
+  transition: background-color 180ms var(--ease);
+}
+
+.poll-row:last-child {
+  border-bottom: none;
+}
+
+.poll-row.highlighted {
+  background: var(--accent-tint);
+}
+
+.poll-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.35rem;
+}
+
+.poll-title {
+  font-family: 'Source Serif 4', Georgia, serif;
+  font-size: var(--text-lg);
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+
+.poll-title a {
+  color: var(--ink);
+}
+
+.poll-title a:hover {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.poll-meta {
+  font-size: var(--text-sm);
+  color: var(--ink-muted);
+  line-height: 1.45;
+}
+
+.panel-name {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.poll-links {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  font-size: var(--text-sm);
+  color: var(--ink-muted);
+  margin-bottom: 1rem;
+}
+
+.poll-links a {
+  color: var(--ink-muted);
+}
+
+.poll-links a:hover {
+  color: var(--accent);
+}
+
+.copy-link-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  font-family: 'Inter', sans-serif;
+  font-size: var(--text-sm);
+  color: var(--ink-muted);
+  cursor: pointer;
+  transition: color 160ms var(--ease);
+}
+
+.copy-link-btn:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.question-item {
+  padding-top: 1.1rem;
+  margin-top: 1.1rem;
+  border-top: 1px solid var(--surface-subtle);
+}
+
+.question-item:first-of-type {
+  padding-top: 0;
+  margin-top: 0;
+  border-top: none;
+}
+
+.q-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.35rem;
+  font-size: var(--text-sm);
+}
+
+.q-label {
+  font-weight: 600;
+  color: var(--ink-muted);
+}
+
+.verdict {
+  font-weight: 600;
+  font-size: var(--text-sm);
+}
+
+.verdict-strong-agree { color: var(--sa); }
+.verdict-agree { color: var(--a); }
+.verdict-lean-agree { color: var(--a); }
+.verdict-lean-disagree { color: var(--d); }
+.verdict-disagree { color: var(--d); }
+.verdict-strong-disagree { color: var(--sd); }
+.verdict-uncertain { color: var(--u); }
+.verdict-mixed { color: var(--ink-muted); }
+.verdict-na { color: var(--ink-muted); }
+
+.q-statement {
+  font-size: var(--text-base);
+  color: var(--ink);
+  line-height: 1.55;
+  max-width: 78ch;
+  margin-bottom: 0.75rem;
+  overflow-wrap: anywhere;
+}
+
+/* Stacked consensus bar */
+.bar-track {
+  display: flex;
+  height: 24px;
+  border-radius: 4px;
+  overflow: hidden;
+  background: var(--surface-subtle);
+  margin-bottom: 0.45rem;
+}
+
 .bar-seg {
-  display:flex; align-items:center; justify-content:center;
-  font-size:0.63rem; font-weight:700; color:white;
-  min-width:0; white-space:nowrap; overflow:hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: #ffffff;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
 }
-.bar-seg.sa { background:var(--sa); } .bar-seg.a { background:var(--a); }
-.bar-seg.u { background:var(--u); } .bar-seg.d { background:var(--d); }
-.bar-seg.sd { background:var(--sd); } .bar-seg.no { background:var(--no); }
 
-.bar-legend { display:flex; gap:0.6rem; flex-wrap:wrap; font-size:0.68rem; color:var(--text2); }
-.bar-legend span::before { content:''; display:inline-block; width:8px; height:8px; border-radius:2px; margin-right:3px; vertical-align:middle; }
-.bar-legend .l-sa::before { background:var(--sa); } .bar-legend .l-a::before { background:var(--a); }
-.bar-legend .l-u::before { background:var(--u); } .bar-legend .l-d::before { background:var(--d); }
-.bar-legend .l-sd::before { background:var(--sd); } .bar-legend .l-no::before { background:var(--no); }
+.bar-seg.sa { background: var(--sa); }
+.bar-seg.a { background: var(--a); }
+.bar-seg.u { background: var(--u); }
+.bar-seg.d { background: var(--d); }
+.bar-seg.sd { background: var(--sd); }
+.bar-seg.no { background: var(--no); color: #111827; }
 
-.consensus-tag {
-  display:inline-block; padding:0.15rem 0.5rem; border-radius:4px;
-  font-size:0.7rem; font-weight:700; margin-left:0.5rem; vertical-align:middle;
+.bar-footer {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  font-size: var(--text-sm);
+  color: var(--ink-muted);
 }
-.consensus-strong-agree { background:#1a5c2e; color:#fff; }
-.consensus-agree { background:#d4edda; color:#1a5c2e; }
-.consensus-lean-agree { background:#eaf6ed; color:#2d7d46; }
-.consensus-lean-disagree { background:#fdecea; color:#c0392b; }
-.consensus-disagree { background:#f8d7da; color:#8b1a1a; }
-.consensus-strong-disagree { background:#8b1a1a; color:#fff; }
-.consensus-uncertain { background:#fff3cd; color:#856404; }
-.consensus-mixed { background:#e2e8f0; color:#475569; }
-.consensus-na { background:#f0f0f0; color:#888; }
 
-.respondents { font-size:0.7rem; color:var(--text2); margin-top:0.3rem; }
-
-.load-more {
-  display:block; margin:1rem auto 3rem; padding:0.8rem 2.5rem;
-  background:var(--text); color:var(--bg); border:none; border-radius:8px;
-  font-family:'DM Sans',sans-serif; font-size:0.9rem; font-weight:600;
-  cursor:pointer; transition:opacity 0.2s;
+.bar-legend {
+  display: flex;
+  gap: 0.85rem;
+  flex-wrap: wrap;
 }
-.load-more:hover { opacity:0.85; }
 
-.section-load-more {
-  display:block; margin:0.75rem auto 2rem; padding:0.6rem 2rem;
-  background:transparent; color:var(--accent); border:2px solid var(--accent); border-radius:8px;
-  font-family:'DM Sans',sans-serif; font-size:0.82rem; font-weight:600;
-  cursor:pointer; transition:all 0.2s;
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
 }
-.section-load-more:hover { background:var(--accent); color:white; }
 
-/* INSIGHTS */
-.insights-wrap { max-width:1100px; margin:0 auto; padding:1.5rem; }
-.insights-wrap h2 {
-  font-family:'Source Serif 4',serif; font-size:1.6rem; font-weight:700;
-  margin:2rem 0 0.5rem; border-bottom:2px solid var(--border); padding-bottom:0.5rem;
+.legend-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  flex-shrink: 0;
 }
-.insights-wrap h2:first-child { margin-top:0; }
-.methodology-note {
-  background:var(--card); border:1px solid var(--border); border-radius:8px;
-  padding:1rem 1.25rem; margin:1rem 0 2rem; font-size:0.82rem; color:var(--text2);
-}
-.methodology-note strong { color:var(--text); }
 
-.insight-card {
-  background:var(--card); border-radius:10px; border:1px solid var(--border);
-  padding:1rem 1.25rem; margin-bottom:0.75rem;
-}
-.insight-card .ic-title { font-size:0.88rem; font-weight:500; margin-bottom:0.3rem; line-height:1.4; }
-.insight-card .ic-title a { color:inherit; text-decoration:none; }
-.insight-card .ic-title a:hover { color:var(--accent); }
-.insight-card .ic-meta { font-size:0.72rem; color:var(--text2); margin-bottom:0.4rem; }
-.insight-card .ic-bar { display:flex; height:20px; border-radius:5px; overflow:hidden; margin-bottom:0.3rem; }
-.insight-card .ic-pct { font-size:0.78rem; font-weight:700; margin-bottom:0.25rem; }
-.insight-card .ic-pct.green { color:var(--a); }
-.insight-card .ic-pct.red { color:var(--d); }
-.insight-card .ic-archive { font-size:0.65rem; margin-top:0.3rem; }
-.insight-card .ic-archive a { color:var(--text2); text-decoration:none; margin-right:0.6rem; }
-.insight-card .ic-archive a:hover { color:var(--accent); text-decoration:underline; }
+.legend-dot.sa { background: var(--sa); }
+.legend-dot.a { background: var(--a); }
+.legend-dot.u { background: var(--u); }
+.legend-dot.d { background: var(--d); }
+.legend-dot.sd { background: var(--sd); }
+.legend-dot.no { background: var(--no); }
 
-.summary-bars { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:1rem; margin:1rem 0; }
-.summary-bar-card {
-  background:var(--card); border-radius:10px; border:1px solid var(--border);
-  padding:1.25rem; text-align:center;
+/* Expert quotes disclosure (hairline split, no card-in-card cages) */
+.quotes-details {
+  margin-top: 0.75rem;
 }
-.summary-bar-card .sb-num { font-family:'Source Serif 4',serif; font-size:2.2rem; font-weight:700; }
-.summary-bar-card .sb-label { font-size:0.75rem; color:var(--text2); text-transform:uppercase; letter-spacing:0.06em; }
 
-@media (max-width:600px) {
-  .hero h1 { font-size:1.5rem; }
-  .controls { padding:1rem; }
-  .grid { padding:0 1rem; }
-  .card { padding:1rem; }
-  .card-header { flex-direction:column; gap:0.5rem; }
-  .nav-tab { padding:0.6rem 1rem; font-size:0.75rem; }
-  .insights-wrap { padding:1rem; }
+.quotes-summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--accent);
+  cursor: pointer;
+  list-style: none;
+  user-select: none;
+}
+
+.quotes-summary::-webkit-details-marker {
+  display: none;
+}
+
+.quotes-summary:hover {
+  color: var(--accent-hover);
+  text-decoration: underline;
+}
+
+.quotes-columns {
+  margin-top: 0.7rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.25rem;
+}
+
+.quote-col-head {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--ink);
+  margin-bottom: 0.5rem;
+}
+
+.quote-entry {
+  padding-left: 0.85rem;
+  border-left: 2px solid var(--border-strong);
+  margin-bottom: 0.75rem;
+}
+
+.quote-entry:last-child {
+  margin-bottom: 0;
+}
+
+.quote-entry.agree-side {
+  border-left-color: var(--a);
+}
+
+.quote-entry.other-side {
+  border-left-color: var(--d);
+}
+
+.quote-entry.uncertain-side {
+  border-left-color: var(--u);
+}
+
+.quote-text {
+  font-size: var(--text-base);
+  color: var(--ink);
+  line-height: 1.5;
+  margin-bottom: 0.25rem;
+  overflow-wrap: anywhere;
+}
+
+.quote-attr {
+  font-size: var(--text-sm);
+  color: var(--ink-muted);
+}
+
+/* Primary action button */
+.primary-btn {
+  display: block;
+  margin: 1.5rem auto 0;
+  padding: 0.7rem 1.75rem;
+  background: var(--accent);
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-family: 'Inter', sans-serif;
+  font-size: var(--text-base);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 160ms var(--ease);
+}
+
+.primary-btn:hover {
+  background: var(--accent-hover);
+}
+
+/* Insights & Compare sections */
+.section-block {
+  margin-top: 2.25rem;
+}
+
+.section-block:first-child {
+  margin-top: 0;
+}
+
+.section-heading {
+  font-family: 'Source Serif 4', Georgia, serif;
+  font-size: 1.45rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin-bottom: 0.3rem;
+}
+
+.section-desc {
+  font-size: var(--text-base);
+  color: var(--ink-muted);
+  margin-bottom: 1rem;
+  max-width: 65ch;
+}
+
+.metrics-strip {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 1.25rem;
+}
+
+.metric-cell {
+  padding: 1.1rem 1.25rem;
+  border-right: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.metric-num {
+  font-family: 'Source Serif 4', Georgia, serif;
+  font-size: 1.75rem;
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--ink);
+}
+
+.metric-lbl {
+  font-size: var(--text-sm);
+  color: var(--ink-muted);
+  margin-top: 0.2rem;
+}
+
+.methodology {
+  padding: 1rem 1.25rem;
+  background: var(--surface-subtle);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 6px 6px 0;
+  font-size: var(--text-sm);
+  color: var(--ink-muted);
+  margin-bottom: 1.5rem;
+}
+
+.methodology strong {
+  color: var(--ink);
+}
+
+/* Cross-panel side-by-side table */
+.compare-pair {
+  padding: 1.35rem 1.6rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.compare-pair:last-child {
+  border-bottom: none;
+}
+
+.compare-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-top: 0.75rem;
+}
+
+.compare-col-label {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--ink);
+  margin-bottom: 0.35rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.data-table-wrap {
+  overflow-x: auto;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--text-sm);
+}
+
+.data-table th,
+.data-table td {
+  padding: 0.85rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+
+.data-table th {
+  font-weight: 600;
+  color: var(--ink-muted);
+  background: var(--surface-subtle);
+}
+
+.data-table tr:last-child td {
+  border-bottom: none;
+}
+
+.data-table td.num,
+.data-table th.num {
+  text-align: right;
+}
+
+.empty-state {
+  padding: 2.5rem 1.5rem;
+  text-align: center;
+  color: var(--ink-muted);
+  font-size: var(--text-base);
+}
+
+@media (max-width: 860px) {
+  .toolbar {
+    grid-template-columns: 1fr 1fr;
+  }
+  .search-wrap {
+    grid-column: 1 / -1;
+  }
+  .segmented {
+    grid-column: 1 / -1;
+    justify-self: start;
+  }
+  .masthead-meta {
+    display: none;
+  }
+  .compare-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .masthead-inner {
+    padding: 0.7rem 1rem 0.65rem;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.45rem;
+  }
+  .brand {
+    font-size: 1.2rem;
+  }
+  .nav-links {
+    gap: 1.25rem;
+    width: 100%;
+  }
+  .nav-link.active::after {
+    bottom: -0.68rem;
+  }
+  .container {
+    padding: 1rem 1rem 3rem;
+  }
+  .toolbar {
+    grid-template-columns: 1fr;
+  }
+  .poll-row {
+    padding: 1.2rem 1rem;
+  }
+  .compare-pair {
+    padding: 1.15rem 1rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition: none !important;
+    animation: none !important;
+  }
 }
 </style>
 </head>
 <body>
 
-<div class="nav-tabs">
-  <div class="nav-tab active" data-page="polls">All Polls</div>
-  <div class="nav-tab" data-page="insights">Consensus Insights</div>
-</div>
-
-<div class="page active" id="page-polls">
-  <div class="hero">
-    <h1>Economist Expert Consensus</h1>
-    <p>Every IGM / Clark Center poll — what top economists actually think about policy</p>
-    <div class="stats">
-      <div class="stat"><div class="num" id="s-surveys">0</div><div class="lbl">Surveys</div></div>
-      <div class="stat"><div class="num" id="s-questions">0</div><div class="lbl">Questions</div></div>
-      <div class="stat"><div class="num" id="s-years">0</div><div class="lbl">Years Span</div></div>
-    </div>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a href="#top" class="brand" id="brand-home">Economist Consensus</a>
+    <nav class="nav-links" aria-label="Primary">
+      <button type="button" class="nav-link active" data-page="polls">Polls</button>
+      <button type="button" class="nav-link" data-page="compare">Compare panels</button>
+      <button type="button" class="nav-link" data-page="insights">Insights</button>
+    </nav>
+    <div class="masthead-meta" id="masthead-meta">Loading archive...</div>
   </div>
-  <div class="controls">
-    <div class="search-box"><input type="text" id="search" placeholder="Search polls... (e.g. minimum wage, tariffs, climate)"></div>
-    <button class="filter-btn active" data-filter="all">All</button>
-    <button class="filter-btn" data-filter="US">US</button>
-    <button class="filter-btn" data-filter="Europe">Europe</button>
-    <button class="filter-btn" data-filter="Finance">Finance</button>
-    <button class="filter-btn" data-filter="agree">✓ Agree</button>
-    <button class="filter-btn" data-filter="disagree">✗ Disagree</button>
-    <button class="filter-btn" data-filter="mixed">◎ Mixed</button>
-    <select class="ctrl-select" id="sort-select">
-      <option value="newest">Newest First</option>
-      <option value="oldest">Oldest First</option>
-      <option value="random">🎲 Random</option>
-    </select>
-    <div class="per-page-wrap">
-      Show
-      <select id="per-page">
-        <option value="10">10</option>
-        <option value="30" selected>30</option>
-        <option value="50">50</option>
-        <option value="100">100</option>
-        <option value="9999">All</option>
+</header>
+
+<main class="container" id="top">
+  <!-- POLLS WORKSPACE -->
+  <section class="page active" id="page-polls">
+    <div class="page-head">
+      <h1>Global economist consensus database</h1>
+      <p>Searchable archive of Clark Center (US, Europe, Finance) and ESA National Economic Panel (Australia) policy polls.</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="search-wrap">
+        <input type="search" class="search-input" id="search" aria-label="Search polls" placeholder="Search topics, statements, or quotes">
+      </div>
+      <select class="ctrl-select" id="panel-select" aria-label="Filter by panel">
+        <option value="all">All panels</option>
+        <option value="US">US (Clark Center)</option>
+        <option value="Europe">Europe (Clark Center)</option>
+        <option value="Finance">Finance (Clark Center)</option>
+        <option value="Australia">Australia (ESA Panel)</option>
       </select>
+      <select class="ctrl-select" id="consensus-select" aria-label="Filter by consensus">
+        <option value="all">Any consensus</option>
+        <option value="agree">Agreement</option>
+        <option value="disagree">Disagreement</option>
+        <option value="mixed">Uncertain or mixed</option>
+      </select>
+      <select class="ctrl-select" id="sort-select" aria-label="Sort polls">
+        <option value="newest">Newest first</option>
+        <option value="oldest">Oldest first</option>
+        <option value="random">Shuffle</option>
+      </select>
+      <div class="segmented" role="group" aria-label="Vote weighting">
+        <button type="button" class="seg-opt active" data-weight="raw">Unweighted</button>
+        <button type="button" class="seg-opt" data-weight="weighted">Confidence-weighted</button>
+      </div>
     </div>
-    <div class="result-count" id="result-count"></div>
-  </div>
-  <div class="grid" id="grid"></div>
-  <button class="load-more" id="load-more" style="display:none">Load More</button>
-</div>
 
-<div class="page" id="page-insights">
-  <div class="hero" style="padding-bottom:1.5rem">
-    <h1>Consensus Insights</h1>
-    <p>Where economists agree most, disagree most, and remain divided</p>
-  </div>
-  <div class="insights-wrap" id="insights-content"></div>
-</div>
+    <div class="toolbar-sub">
+      <div id="result-count">Showing polls</div>
+      <div class="toolbar-sub-right">
+        <label class="check-label">
+          <input type="checkbox" id="quotes-only">
+          <span>With expert quotes</span>
+        </label>
+        <div class="per-page-inline">
+          <label for="per-page">Show</label>
+          <select id="per-page">
+            <option value="15">15</option>
+            <option value="30" selected>30</option>
+            <option value="60">60</option>
+            <option value="9999">All</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <div class="sheet" id="grid"></div>
+    <button type="button" class="primary-btn" id="load-more" style="display:none">Load more polls</button>
+  </section>
+
+  <!-- COMPARE PANELS -->
+  <section class="page" id="page-compare">
+    <div class="page-head">
+      <h1>Cross-panel comparison</h1>
+      <p>How US, European, Finance, and Australian economist panels compare overall and on shared policy topics.</p>
+    </div>
+    <div id="compare-content"></div>
+  </section>
+
+  <!-- INSIGHTS -->
+  <section class="page" id="page-insights">
+    <div class="page-head">
+      <h1>Consensus insights</h1>
+      <p>Where senior economists agree most strongly, disagree most sharply, or shift once weighted by confidence.</p>
+    </div>
+    <div id="insights-content"></div>
+  </section>
+</main>
 
 <script>
 const DATA = '''
         + data_json
         + r''';
 
-// ============================================================
-// CONSENSUS LABELING (recomputed from raw counts)
-// ============================================================
-// Denominator excludes both "Did Not Answer" (DNA) and "No Opinion" (NO),
-// so percentages reflect economists who took a substantive position.
-//
-// 8-tier system, grounded in Delphi-method conventions:
-//   - Diamond et al. 2014 systematic review: 75% is the median consensus
-//     threshold across Delphi studies; range 50-97%.
-//   - Common tiering: ≥80% "consensus", ≥70% "majority".
-//   - "Lean" tier captures clear directional plurality below 50%
-//     (avoids dumping clear-lean polls into "Mixed").
-//
-// Rules (in priority order):
-//   ag ≥ 70                          -> "Strong Agree"
-//   ag ≥ 50                          -> "Agree"
-//   ag ≥ 40 AND (ag - dg) ≥ 20       -> "Lean Agree"
-//   dg ≥ 70                          -> "Strong Disagree"
-//   dg ≥ 50                          -> "Disagree"
-//   dg ≥ 40 AND (dg - ag) ≥ 20       -> "Lean Disagree"
-//   u ≥ 40 AND u > ag AND u > dg     -> "Uncertain"
-//   otherwise                        -> "Mixed"
+function slugify(d) {
+  const base = (d.panel + '-' + d.title).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  return base || 'poll';
+}
+
+function escapeHtml(s) {
+  return String(s || '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
+function computeMajFromPcts(p_sa, p_a, p_u, p_d, p_sd, p_no) {
+  const substantive = (p_sa || 0) + (p_a || 0) + (p_u || 0) + (p_d || 0) + (p_sd || 0);
+  if (substantive <= 0) return 'N/A';
+  const ag = 100 * ((p_sa || 0) + (p_a || 0)) / substantive;
+  const dg = 100 * ((p_sd || 0) + (p_d || 0)) / substantive;
+  const u = 100 * (p_u || 0) / substantive;
+  if (ag >= 70) return 'Strong Agree';
+  if (dg >= 70) return 'Strong Disagree';
+  if (ag >= 50) return 'Agree';
+  if (dg >= 50) return 'Disagree';
+  if (ag >= 40 && (ag - dg) >= 20) return 'Lean Agree';
+  if (dg >= 40 && (dg - ag) >= 20) return 'Lean Disagree';
+  if (u >= 40 && u > ag && u > dg) return 'Uncertain';
+  return 'Mixed';
+}
 
 function computeMaj(c) {
   if (!c || !c.total) return 'N/A';
@@ -342,79 +1008,79 @@ function computeMaj(c) {
   if (active <= 0) return 'N/A';
   const ag = 100 * ((c.sa || 0) + (c.a || 0)) / active;
   const dg = 100 * ((c.sd || 0) + (c.d || 0)) / active;
-  const u  = 100 * (c.u || 0) / active;
-
+  const u = 100 * (c.u || 0) / active;
   if (ag >= 70) return 'Strong Agree';
   if (dg >= 70) return 'Strong Disagree';
   if (ag >= 50) return 'Agree';
   if (dg >= 50) return 'Disagree';
   if (ag >= 40 && (ag - dg) >= 20) return 'Lean Agree';
   if (dg >= 40 && (dg - ag) >= 20) return 'Lean Disagree';
-  if (u  >= 40 && u > ag && u > dg) return 'Uncertain';
+  if (u >= 40 && u > ag && u > dg) return 'Uncertain';
   return 'Mixed';
 }
 
-// Recompute maj for every question on load.
-DATA.forEach(d => d.questions.forEach(q => {
-  if (q.consensus) q.consensus.maj = computeMaj(q.consensus);
-}));
-
-// ============================================================
-
 function parseDate(s) {
-  if (!s) return new Date(2000,0,1);
-  try { return new Date(s); } catch { return new Date(2000,0,1); }
+  if (!s) return new Date(2000, 0, 1);
+  const d = new Date(s);
+  return isNaN(d.getTime()) ? new Date(2000, 0, 1) : d;
 }
-DATA.sort((a,b) => parseDate(b.date) - parseDate(a.date));
 
-const totalQ = DATA.reduce((s,d)=>s+d.questions.length,0);
-document.getElementById('s-surveys').textContent = DATA.length;
-document.getElementById('s-questions').textContent = totalQ;
-const yrs = DATA.filter(d=>d.date).map(d=>parseDate(d.date).getFullYear()).filter(y=>y>2000);
-document.getElementById('s-years').textContent = yrs.length?(Math.max(...yrs)-Math.min(...yrs)+1):'?';
-
-// NAV
-document.querySelectorAll('.nav-tab').forEach(tab=>{
-  tab.addEventListener('click',()=>{
-    document.querySelectorAll('.nav-tab').forEach(t=>t.classList.remove('active'));
-    document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
-    tab.classList.add('active');
-    document.getElementById('page-'+tab.dataset.page).classList.add('active');
-    if (tab.dataset.page==='insights'&&!insightsBuilt) buildInsights();
+const usedSlugs = new Set();
+DATA.forEach(d => {
+  let sl = slugify(d);
+  let k = 2;
+  while (usedSlugs.has(sl)) { sl = slugify(d) + '-' + k++; }
+  usedSlugs.add(sl);
+  d._slug = sl;
+  d.questions.forEach(q => {
+    if (q.consensus) q.consensus.maj = computeMaj(q.consensus);
+    if (q.weighted) {
+      q.weighted.maj = computeMajFromPcts(
+        q.weighted.p_sa, q.weighted.p_a, q.weighted.p_u, q.weighted.p_d, q.weighted.p_sd, q.weighted.p_no
+      );
+    }
   });
 });
 
-// HELPERS
-function archiveLinks(url) {
-  const wa='https://web.archive.org/web/'+encodeURIComponent(url);
-  const ai='https://archive.is/newest/'+encodeURIComponent(url);
-  return `<div class="archive-links"><a href="${url}" target="_blank">Original</a><a href="${wa}" target="_blank">Web Archive</a><a href="${ai}" target="_blank">Archive.is</a></div>`;
-}
-function archiveLinksInline(url) {
-  const wa='https://web.archive.org/web/'+encodeURIComponent(url);
-  const ai='https://archive.is/newest/'+encodeURIComponent(url);
-  return `<div class="ic-archive"><a href="${url}" target="_blank">Original</a><a href="${wa}" target="_blank">Web Archive</a><a href="${ai}" target="_blank">Archive.is</a></div>`;
+DATA.sort((a, b) => parseDate(b.date) - parseDate(a.date));
+
+const totalQuestions = DATA.reduce((s, d) => s + d.questions.length, 0);
+const distinctPanels = new Set(DATA.map(d => d.panel)).size;
+document.getElementById('masthead-meta').textContent = `${DATA.length} surveys · ${totalQuestions} questions · ${distinctPanels} panels`;
+
+// Navigation
+let insightsBuilt = false;
+let compareBuilt = false;
+
+function activatePage(pageId) {
+  document.querySelectorAll('.nav-link').forEach(btn => btn.classList.toggle('active', btn.dataset.page === pageId));
+  document.querySelectorAll('.page').forEach(p => p.classList.toggle('active', p.id === 'page-' + pageId));
+  if (pageId === 'insights' && !insightsBuilt) buildInsights();
+  if (pageId === 'compare' && !compareBuilt) buildCompare();
 }
 
-const TAG_CLASS = {
-  'Strong Agree':'strong-agree', 'Agree':'agree', 'Lean Agree':'lean-agree',
-  'Lean Disagree':'lean-disagree', 'Disagree':'disagree', 'Strong Disagree':'strong-disagree',
-  'Uncertain':'uncertain', 'Mixed':'mixed', 'N/A':'na',
+document.querySelectorAll('.nav-link').forEach(btn => {
+  btn.addEventListener('click', () => activatePage(btn.dataset.page));
+});
+
+document.getElementById('brand-home').addEventListener('click', e => {
+  e.preventDefault();
+  activatePage('polls');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+const VERDICT_CLASS = {
+  'Strong Agree': 'verdict-strong-agree',
+  'Agree': 'verdict-agree',
+  'Lean Agree': 'verdict-lean-agree',
+  'Lean Disagree': 'verdict-lean-disagree',
+  'Disagree': 'verdict-disagree',
+  'Strong Disagree': 'verdict-strong-disagree',
+  'Uncertain': 'verdict-uncertain',
+  'Mixed': 'verdict-mixed',
+  'N/A': 'verdict-na',
 };
-const TAG_ICON = {
-  'Strong Agree':'✓✓', 'Agree':'✓', 'Lean Agree':'↗',
-  'Lean Disagree':'↘', 'Disagree':'✗', 'Strong Disagree':'✗✗',
-  'Uncertain':'?', 'Mixed':'◎', 'N/A':'—',
-};
 
-function consensusTag(maj) {
-  const cls = TAG_CLASS[maj] || 'mixed';
-  const icon = TAG_ICON[maj] || '?';
-  return `<span class="consensus-tag consensus-${cls}">${icon} ${maj}</span>`;
-}
-function badgeClass(p){return{US:'badge-us',Europe:'badge-europe',Finance:'badge-finance'}[p]||'badge-us';}
-
-// Bucket a question into one of: agree-side, disagree-side, mixed-side
 function majBucket(maj) {
   if (maj === 'Strong Agree' || maj === 'Agree' || maj === 'Lean Agree') return 'agree';
   if (maj === 'Strong Disagree' || maj === 'Disagree' || maj === 'Lean Disagree') return 'disagree';
@@ -422,227 +1088,487 @@ function majBucket(maj) {
   return 'other';
 }
 
-function renderBar(c) {
-  if(!c)return'';
-  const segs=[
-    {k:'sa',p:c.p_sa,l:'Str. Agree'},{k:'a',p:c.p_a,l:'Agree'},
-    {k:'u',p:c.p_u,l:'Uncertain'},{k:'d',p:c.p_d,l:'Disagree'},
-    {k:'sd',p:c.p_sd,l:'Str. Disagree'},{k:'no',p:c.p_no,l:'No Opinion'},
-  ].filter(s=>s.p>0);
-  const bar=segs.map(s=>`<div class="bar-seg ${s.k}" style="flex:${s.p}" title="${s.l}: ${s.p}%">${s.p>=8?s.p+'%':''}</div>`).join('');
-  const legend=segs.map(s=>`<span class="l-${s.k}">${s.l} ${s.p}%</span>`).join('');
-  return `<div class="bar-row">${bar}</div><div class="bar-legend">${legend}</div>`;
+function getDisplayStats(q, weightMode) {
+  if (weightMode === 'weighted' && q.weighted) {
+    return { stats: q.weighted, isWeighted: true };
+  }
+  return { stats: q.consensus, isWeighted: false };
 }
 
-function shuffle(arr){const a=[...arr];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function renderBar(stats, totalRespondents, isWeighted, hasWeighted) {
+  if (!stats) return '';
+  const segs = [
+    { k: 'sa', p: stats.p_sa || 0, l: 'Strongly agree' },
+    { k: 'a', p: stats.p_a || 0, l: 'Agree' },
+    { k: 'u', p: stats.p_u || 0, l: 'Uncertain' },
+    { k: 'd', p: stats.p_d || 0, l: 'Disagree' },
+    { k: 'sd', p: stats.p_sd || 0, l: 'Strongly disagree' },
+    { k: 'no', p: stats.p_no || 0, l: 'No opinion' },
+  ].filter(s => s.p > 0);
 
-// STATE
-let currentFilter='all', searchTerm='', sortMode='newest', perPage=30, showCount=30;
-let displayOrder=[...Array(DATA.length).keys()];
+  const bar = segs.map(s =>
+    `<div class="bar-seg ${s.k}" style="flex:${s.p}" title="${s.l}: ${s.p}%">${s.p >= 9 ? Math.round(s.p) + '%' : ''}</div>`
+  ).join('');
 
-function applySort(){
-  if(sortMode==='newest') displayOrder.sort((a,b)=>parseDate(DATA[b].date)-parseDate(DATA[a].date));
-  else if(sortMode==='oldest') displayOrder.sort((a,b)=>parseDate(DATA[a].date)-parseDate(DATA[b].date));
-  else if(sortMode==='random') displayOrder=shuffle(displayOrder);
+  const legend = segs.map(s =>
+    `<span class="legend-item"><span class="legend-dot ${s.k}"></span>${s.l} ${s.p}%</span>`
+  ).join('');
+
+  const suffix = isWeighted
+    ? 'Confidence-weighted'
+    : (weightMode === 'weighted' && !hasWeighted ? 'Unweighted only' : `${totalRespondents} respondents`);
+
+  return `<div class="bar-track">${bar}</div>
+    <div class="bar-footer"><div class="bar-legend">${legend}</div><span>${suffix}</span></div>`;
+}
+
+const openQuotes = new Set();
+
+function renderQuotes(quotes, qKey) {
+  if (!quotes || !quotes.length) return '';
+  const agreeQuotes = quotes.filter(q => q.vote === 'Strongly Agree' || q.vote === 'Agree');
+  const otherQuotes = quotes.filter(q => q.vote !== 'Strongly Agree' && q.vote !== 'Agree');
+
+  function renderQuoteCard(q) {
+    const sideClass = (q.vote === 'Strongly Agree' || q.vote === 'Agree')
+      ? 'agree-side'
+      : (q.vote === 'Uncertain' ? 'uncertain-side' : 'other-side');
+    const parts = [escapeHtml(q.author)];
+    if (q.affil) parts.push(escapeHtml(q.affil));
+    parts.push(escapeHtml(q.vote));
+    if (q.conf != null) parts.push(`Confidence ${q.conf}`);
+    return `<div class="quote-entry ${sideClass}">
+      <div class="quote-text">"${escapeHtml(q.text)}"</div>
+      <div class="quote-attr">${parts.join(' · ')}</div>
+    </div>`;
+  }
+
+  let cols = '';
+  if (agreeQuotes.length) {
+    cols += `<div><div class="quote-col-head">Agreeing perspectives</div>${agreeQuotes.map(renderQuoteCard).join('')}</div>`;
+  }
+  if (otherQuotes.length) {
+    cols += `<div><div class="quote-col-head">Disagreeing or uncertain</div>${otherQuotes.map(renderQuoteCard).join('')}</div>`;
+  }
+
+  const isOpen = openQuotes.has(qKey) ? ' open' : '';
+  return `<details class="quotes-details" data-qkey="${qKey}"${isOpen}>
+    <summary class="quotes-summary">Selected expert quotes (${quotes.length})</summary>
+    <div class="quotes-columns">${cols}</div>
+  </details>`;
+}
+
+function shuffle(arr) {
+  const a = [...arr];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+// State
+let panelFilter = 'all';
+let consensusFilter = 'all';
+let searchTerm = '';
+let sortMode = 'newest';
+let weightMode = 'raw';
+let quotesOnly = false;
+let perPage = 30;
+let showCount = 30;
+let displayOrder = [...Array(DATA.length).keys()];
+
+function applySort() {
+  if (sortMode === 'newest') displayOrder.sort((a, b) => parseDate(DATA[b].date) - parseDate(DATA[a].date));
+  else if (sortMode === 'oldest') displayOrder.sort((a, b) => parseDate(DATA[a].date) - parseDate(DATA[b].date));
+  else if (sortMode === 'random') displayOrder = shuffle(displayOrder);
 }
 applySort();
 
-function filtered(){
-  return displayOrder.map(i=>DATA[i]).filter(d=>{
-    if(searchTerm){const s=searchTerm.toLowerCase();const h=(d.title+' '+d.questions.map(q=>q.text).join(' ')).toLowerCase();if(!h.includes(s))return false;}
-    if(currentFilter==='all')return true;
-    if(['US','Europe','Finance'].includes(currentFilter))return d.panel===currentFilter;
-    if(currentFilter==='agree')   return d.questions.some(q=>q.consensus && majBucket(q.consensus.maj)==='agree');
-    if(currentFilter==='disagree')return d.questions.some(q=>q.consensus && majBucket(q.consensus.maj)==='disagree');
-    if(currentFilter==='mixed')   return d.questions.some(q=>q.consensus && majBucket(q.consensus.maj)==='mixed');
+function getFiltered() {
+  const qLower = searchTerm.trim().toLowerCase();
+  return displayOrder.map(i => DATA[i]).filter(d => {
+    if (panelFilter !== 'all' && d.panel !== panelFilter) return false;
+    if (quotesOnly && !d.questions.some(q => q.quotes && q.quotes.length > 0)) return false;
+    if (consensusFilter !== 'all') {
+      const ok = d.questions.some(q => {
+        const { stats } = getDisplayStats(q, weightMode);
+        return stats && majBucket(stats.maj) === consensusFilter;
+      });
+      if (!ok) return false;
+    }
+    if (qLower) {
+      const haystack = [
+        d.title,
+        d.panel,
+        d.source || '',
+        (d.topics || []).join(' '),
+        ...d.questions.map(q => q.text || ''),
+        ...d.questions.flatMap(q => (q.quotes || []).map(qt => qt.author + ' ' + (qt.affil || '') + ' ' + qt.text)),
+      ].join(' ').toLowerCase();
+      if (!haystack.includes(qLower)) return false;
+    }
     return true;
   });
 }
 
-function render(){
-  const items=filtered();
-  const showing=items.slice(0,showCount);
-  document.getElementById('result-count').textContent=`Showing ${Math.min(showCount,items.length)} of ${items.length} polls`;
-  document.getElementById('grid').innerHTML=showing.map(d=>{
-    const qs=d.questions.map(q=>{
-      const label=q.label?`<div class="q-label">${q.label} ${q.consensus?consensusTag(q.consensus.maj):''}</div>`:
-                          (q.consensus?`<div class="q-label">${consensusTag(q.consensus.maj)}</div>`:'');
-      return `<div class="question-block">${label}
-        <div class="q-text">${q.text||'<em>Question text not available</em>'}</div>
-        ${q.consensus?renderBar(q.consensus):''}
-        ${q.consensus?`<div class="respondents">${q.consensus.total} respondents</div>`:''}
+function renderPolls(highlightSlug = '') {
+  const items = getFiltered();
+  if (highlightSlug) {
+    const idx = items.findIndex(d => d._slug === highlightSlug);
+    if (idx >= showCount) showCount = idx + 1;
+  }
+  const showing = items.slice(0, showCount);
+  const quotesCount = items.filter(d => d.questions.some(q => q.quotes && q.quotes.length)).length;
+  document.getElementById('result-count').textContent =
+    `Showing ${showing.length} of ${items.length} matching polls (${quotesCount} with expert quotes)`;
+
+  const grid = document.getElementById('grid');
+  if (!showing.length) {
+    grid.innerHTML = '<div class="empty-state">No polls match the current filters. Try clearing your search or panel filter.</div>';
+    document.getElementById('load-more').style.display = 'none';
+    return;
+  }
+
+  grid.innerHTML = showing.map(d => {
+    const wa = 'https://web.archive.org/web/' + encodeURIComponent(d.url);
+    const topicsStr = (d.topics && d.topics.length) ? ' · ' + d.topics.slice(0, 2).join(', ') : '';
+    const qsHtml = d.questions.map((q, qIdx) => {
+      const { stats, isWeighted } = getDisplayStats(q, weightMode);
+      const verdict = stats ? stats.maj : 'N/A';
+      const vCls = VERDICT_CLASS[verdict] || 'verdict-mixed';
+      return `<div class="question-item">
+        <div class="q-head">
+          <span class="q-label">${escapeHtml(q.label || 'Statement')}</span>
+          <span class="verdict ${vCls}">${escapeHtml(verdict)}</span>
+        </div>
+        <div class="q-statement">${escapeHtml(q.text || 'Question text unavailable')}</div>
+        ${renderBar(stats, q.consensus ? q.consensus.total : 0, isWeighted, Boolean(q.weighted))}
+        ${renderQuotes(q.quotes, `${d._slug}-${qIdx}`)}
       </div>`;
     }).join('');
-    return `<div class="card">
-      <div class="card-header">
-        <div class="card-title"><a href="${d.url}" target="_blank">${d.title}</a></div>
-        <div class="card-meta"><span class="badge ${badgeClass(d.panel)}">${d.panel}</span><span class="badge-date">${d.date||''}</span></div>
+
+    return `<article class="poll-row${highlightSlug === d._slug ? ' highlighted' : ''}" id="${d._slug}">
+      <div class="poll-header">
+        <h2 class="poll-title"><a href="${d.url}" target="_blank" rel="noopener">${escapeHtml(d.title)}</a></h2>
+        <div class="poll-meta"><span class="panel-name">${escapeHtml(d.panel)}</span> · ${escapeHtml(d.date || 'Date unavailable')}${escapeHtml(topicsStr)}</div>
       </div>
-      ${archiveLinks(d.url)}
-      ${qs}
-    </div>`;
+      <div class="poll-links">
+        <a href="${d.url}" target="_blank" rel="noopener">Source (${escapeHtml(d.source || 'Panel')})</a>
+        <a href="${wa}" target="_blank" rel="noopener">Web Archive</a>
+        <button type="button" class="copy-link-btn" data-slug="${d._slug}">Copy link</button>
+      </div>
+      ${qsHtml}
+    </article>`;
   }).join('');
-  document.getElementById('load-more').style.display=showCount<items.length?'block':'none';
+
+  document.getElementById('load-more').style.display = showCount < items.length ? 'block' : 'none';
 }
 
-document.getElementById('search').addEventListener('input',e=>{searchTerm=e.target.value;showCount=perPage;render();});
-document.querySelectorAll('.filter-btn').forEach(btn=>{
-  btn.addEventListener('click',()=>{
-    document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));
-    btn.classList.add('active');currentFilter=btn.dataset.filter;showCount=perPage;render();
+document.getElementById('grid').addEventListener('toggle', e => {
+  const det = e.target;
+  if (det && det.matches && det.matches('details.quotes-details') && det.dataset.qkey) {
+    if (det.open) openQuotes.add(det.dataset.qkey);
+    else openQuotes.delete(det.dataset.qkey);
+  }
+}, true);
+
+document.getElementById('grid').addEventListener('click', e => {
+  const btn = e.target.closest('.copy-link-btn');
+  if (!btn) return;
+  const slug = btn.dataset.slug;
+  const link = `${location.origin}${location.pathname}#${slug}`;
+  history.replaceState(null, '', '#' + slug);
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(link).then(() => {
+      btn.textContent = 'Copied';
+      setTimeout(() => { btn.textContent = 'Copy link'; }, 1400);
+    }).catch(() => {});
+  }
+});
+
+document.getElementById('search').addEventListener('input', e => {
+  searchTerm = e.target.value; showCount = perPage; renderPolls();
+});
+document.getElementById('panel-select').addEventListener('change', e => {
+  panelFilter = e.target.value; showCount = perPage; renderPolls();
+});
+document.getElementById('consensus-select').addEventListener('change', e => {
+  consensusFilter = e.target.value; showCount = perPage; renderPolls();
+});
+document.getElementById('sort-select').addEventListener('change', e => {
+  sortMode = e.target.value; applySort(); showCount = perPage; renderPolls();
+});
+document.getElementById('per-page').addEventListener('change', e => {
+  perPage = parseInt(e.target.value, 10); showCount = perPage; renderPolls();
+});
+document.getElementById('quotes-only').addEventListener('change', e => {
+  quotesOnly = e.target.checked; showCount = perPage; renderPolls();
+});
+document.querySelectorAll('.seg-opt').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.seg-opt').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    weightMode = btn.dataset.weight;
+    renderPolls();
   });
 });
-document.getElementById('sort-select').addEventListener('change',e=>{sortMode=e.target.value;applySort();showCount=perPage;render();});
-document.getElementById('per-page').addEventListener('change',e=>{perPage=parseInt(e.target.value);showCount=perPage;render();});
-document.getElementById('load-more').addEventListener('click',()=>{showCount+=perPage;render();});
-render();
+document.getElementById('load-more').addEventListener('click', () => {
+  showCount += perPage; renderPolls();
+});
 
-// ==================== INSIGHTS PAGE ====================
-let insightsBuilt=false;
+// Permalink deep-link support
+const initialSlug = location.hash ? location.hash.slice(1) : '';
+renderPolls(initialSlug);
+if (initialSlug) {
+  const target = document.getElementById(initialSlug);
+  if (target) setTimeout(() => target.scrollIntoView({ behavior: 'smooth', block: 'start' }), 100);
+}
 
-function buildInsights(){
-  insightsBuilt=true;
+// ==================== COMPARE PANELS ====================
+function questionAgreePct(q) {
+  const c = q.consensus;
+  if (!c || !c.total) return 0;
+  const active = (c.total || 0) - (c.dna || 0) - (c.no || 0);
+  return active > 0 ? 100 * ((c.sa || 0) + (c.a || 0)) / active : 0;
+}
 
-  // Flatten all questions, recomputing percentages on the corrected
-  // denominator (active = total - DNA - NO).
-  const allQ=[];
-  DATA.forEach(d=>{
-    d.questions.forEach(q=>{
-      if(!q.consensus)return;
-      const c=q.consensus;
-      const active = (c.total||0) - (c.dna||0) - (c.no||0);
-      const agPct = active > 0 ? 100*((c.sa||0)+(c.a||0))/active : 0;
-      const dgPct = active > 0 ? 100*((c.sd||0)+(c.d||0))/active : 0;
-      const uPct  = active > 0 ? 100*(c.u||0)/active : 0;
+function buildCompare() {
+  compareBuilt = true;
+  const panels = ['US', 'Europe', 'Finance', 'Australia'];
+  const summaryRows = panels.map(p => {
+    const surveys = DATA.filter(d => d.panel === p);
+    const qs = surveys.flatMap(d => d.questions).filter(q => q.consensus);
+    const agreeCount = qs.filter(q => majBucket(q.consensus.maj) === 'agree').length;
+    const disagreeCount = qs.filter(q => majBucket(q.consensus.maj) === 'disagree').length;
+    const mixedCount = qs.filter(q => majBucket(q.consensus.maj) === 'mixed').length;
+    const pct = n => qs.length ? (100 * n / qs.length).toFixed(1) + '%' : '0%';
+    return `<tr>
+      <td><strong>${p}</strong></td>
+      <td class="num">${surveys.length}</td>
+      <td class="num">${qs.length}</td>
+      <td class="num">${pct(agreeCount)}</td>
+      <td class="num">${pct(disagreeCount)}</td>
+      <td class="num">${pct(mixedCount)}</td>
+    </tr>`;
+  }).join('');
+
+  // Auto-pair twin US & Europe surveys sharing the same normalized title
+  const byTitle = new Map();
+  DATA.forEach(d => {
+    if (d.panel !== 'US' && d.panel !== 'Europe') return;
+    const key = d.title.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+    if (!byTitle.has(key)) byTitle.set(key, {});
+    if (!byTitle.get(key)[d.panel]) byTitle.get(key)[d.panel] = d;
+  });
+
+  const pairs = [];
+  for (const [, entry] of byTitle) {
+    if (entry.US && entry.Europe && entry.US.questions[0] && entry.Europe.questions[0]) {
+      const usAg = questionAgreePct(entry.US.questions[0]);
+      const euAg = questionAgreePct(entry.Europe.questions[0]);
+      pairs.push({
+        title: entry.US.title,
+        date: entry.US.date || entry.Europe.date,
+        us: entry.US,
+        eu: entry.Europe,
+        usAg,
+        euAg,
+        gap: Math.abs(usAg - euAg),
+      });
+    }
+  }
+  pairs.sort((a, b) => b.gap - a.gap);
+
+  const pairsHtml = pairs.slice(0, 25).map(p => {
+    const qUs = p.us.questions[0];
+    const qEu = p.eu.questions[0];
+    return `<div class="compare-pair">
+      <div class="poll-header">
+        <h3 class="poll-title">${escapeHtml(p.title)}</h3>
+        <div class="poll-meta">${escapeHtml(p.date)} · ${Math.round(p.gap)} pt agree gap</div>
+      </div>
+      <div class="q-statement">${escapeHtml(qUs.text || qEu.text || '')}</div>
+      <div class="compare-grid">
+        <div>
+          <div class="compare-col-label">
+            <a href="${p.us.url}" target="_blank" rel="noopener">US panel</a>
+            <span class="verdict ${VERDICT_CLASS[qUs.consensus.maj] || ''}">${Math.round(p.usAg)}% agree</span>
+          </div>
+          ${renderBar(qUs.consensus, qUs.consensus.total, false, false)}
+        </div>
+        <div>
+          <div class="compare-col-label">
+            <a href="${p.eu.url}" target="_blank" rel="noopener">Europe panel</a>
+            <span class="verdict ${VERDICT_CLASS[qEu.consensus.maj] || ''}">${Math.round(p.euAg)}% agree</span>
+          </div>
+          ${renderBar(qEu.consensus, qEu.consensus.total, false, false)}
+        </div>
+      </div>
+    </div>`;
+  }).join('');
+
+  document.getElementById('compare-content').innerHTML = `
+    <div class="section-block">
+      <h2 class="section-heading">Panel overview</h2>
+      <p class="section-desc">Breakdown of substantive positions across every panel currently indexed.</p>
+      <div class="data-table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Panel</th>
+              <th class="num">Surveys</th>
+              <th class="num">Questions</th>
+              <th class="num">Agreement</th>
+              <th class="num">Disagreement</th>
+              <th class="num">Uncertain or mixed</th>
+            </tr>
+          </thead>
+          <tbody>${summaryRows}</tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="section-block">
+      <h2 class="section-heading">Twin US vs. Europe surveys (${pairs.length} matched)</h2>
+      <p class="section-desc">Polls posed to both the US and European Clark Center panels, ranked by the largest gap in agreement on Question A.</p>
+      <div class="sheet">${pairsHtml || '<div class="empty-state">No matched pairs found.</div>'}</div>
+    </div>
+  `;
+}
+
+// ==================== INSIGHTS ====================
+function buildInsights() {
+  insightsBuilt = true;
+  const allQ = [];
+  DATA.forEach(d => {
+    d.questions.forEach(q => {
+      if (!q.consensus) return;
+      const c = q.consensus;
+      const active = (c.total || 0) - (c.dna || 0) - (c.no || 0);
+      if (active <= 0) return;
+      const agPct = 100 * ((c.sa || 0) + (c.a || 0)) / active;
+      const dgPct = 100 * ((c.sd || 0) + (c.d || 0)) / active;
+      const uPct = 100 * (c.u || 0) / active;
+      let confShift = 0;
+      if (q.weighted) {
+        const wSub = (q.weighted.p_sa || 0) + (q.weighted.p_a || 0) + (q.weighted.p_u || 0) + (q.weighted.p_d || 0) + (q.weighted.p_sd || 0);
+        if (wSub > 0) {
+          const wAg = 100 * ((q.weighted.p_sa || 0) + (q.weighted.p_a || 0)) / wSub;
+          confShift = Math.abs(wAg - agPct);
+        }
+      }
       allQ.push({
-        title:d.title, url:d.url, date:d.date, panel:d.panel,
-        label:q.label, text:q.text, consensus:c,
-        agPct, dgPct, uPct,
+        title: d.title, url: d.url, date: d.date, panel: d.panel, slug: d._slug,
+        label: q.label, text: q.text, consensus: c, weighted: q.weighted,
+        agPct, dgPct, uPct, confShift,
       });
     });
   });
 
-  // Counts across all 8 buckets for the summary.
-  const majCounts={};
-  ['Strong Agree','Agree','Lean Agree','Lean Disagree','Disagree','Strong Disagree','Uncertain','Mixed','N/A'].forEach(k=>majCounts[k]=0);
-  allQ.forEach(q=>{majCounts[q.consensus.maj]=(majCounts[q.consensus.maj]||0)+1;});
-  const panelCounts={};
-  DATA.forEach(d=>{panelCounts[d.panel]=(panelCounts[d.panel]||0)+1;});
+  const counts = {};
+  ['Strong Agree', 'Agree', 'Lean Agree', 'Lean Disagree', 'Disagree', 'Strong Disagree', 'Uncertain', 'Mixed', 'N/A'].forEach(k => { counts[k] = 0; });
+  allQ.forEach(q => { counts[q.consensus.maj] = (counts[q.consensus.maj] || 0) + 1; });
 
-  const totalAgreeSide    = majCounts['Strong Agree'] + majCounts['Agree'] + majCounts['Lean Agree'];
-  const totalDisagreeSide = majCounts['Strong Disagree'] + majCounts['Disagree'] + majCounts['Lean Disagree'];
+  const totalAgree = counts['Strong Agree'] + counts['Agree'] + counts['Lean Agree'];
+  const totalDisagree = counts['Strong Disagree'] + counts['Disagree'] + counts['Lean Disagree'];
 
-  // Sort into categories
-  const topAgree=[...allQ].sort((a,b)=>b.agPct-a.agPct);
-  const topDisagree=[...allQ].sort((a,b)=>b.dgPct-a.dgPct);
-  const topUncertain=[...allQ].sort((a,b)=>b.uPct-a.uPct);
-  const topPolarized=[...allQ].filter(q=>q.agPct>15&&q.dgPct>15)
-    .sort((a,b)=>Math.abs(a.agPct-a.dgPct)-Math.abs(b.agPct-b.dgPct));
+  const topAgree = [...allQ].sort((a, b) => b.agPct - a.agPct);
+  const topDisagree = [...allQ].sort((a, b) => b.dgPct - a.dgPct);
+  const topPolarized = [...allQ].filter(q => q.agPct > 15 && q.dgPct > 15)
+    .sort((a, b) => Math.abs(a.agPct - a.dgPct) - Math.abs(b.agPct - b.dgPct));
+  const topUncertain = [...allQ].sort((a, b) => b.uPct - a.uPct);
 
-  // Per-section show counts
-  const sectionState = { agree:10, disagree:10, polarized:10, uncertain:10 };
+  const sectionState = { agree: 10, disagree: 10, polarized: 10, uncertain: 10 };
 
-  function insightCard(q,pctText,pctClass){
-    const c=q.consensus;
-    const segs=[{k:'sa',p:c.p_sa},{k:'a',p:c.p_a},{k:'u',p:c.p_u},{k:'d',p:c.p_d},{k:'sd',p:c.p_sd},{k:'no',p:c.p_no}].filter(s=>s.p>0);
-    const bar=segs.map(s=>`<div class="bar-seg ${s.k}" style="flex:${s.p};height:20px">${s.p>=10?s.p+'%':''}</div>`).join('');
-    return `<div class="insight-card">
-      <div class="ic-pct ${pctClass}">${pctText} ${consensusTag(c.maj)}</div>
-      <div class="ic-title"><a href="${q.url}" target="_blank">${q.title}</a>${q.label?' — '+q.label:''}</div>
-      <div class="ic-meta">${q.panel} · ${q.date||'Unknown date'}</div>
-      <div class="q-text" style="font-size:0.82rem;margin-bottom:0.5rem">${q.text||''}</div>
-      <div class="ic-bar">${bar}</div>
-      ${archiveLinksInline(q.url)}
+  function renderInsightRow(q, summaryText, vCls) {
+    return `<div class="poll-row">
+      <div class="poll-header">
+        <h3 class="poll-title"><a href="${q.url}" target="_blank" rel="noopener">${escapeHtml(q.title)}${q.label ? ': ' + escapeHtml(q.label) : ''}</a></h3>
+        <div class="poll-meta">
+          <span class="verdict ${vCls}">${escapeHtml(summaryText)}</span>
+          <span>· ${escapeHtml(q.panel)} · ${escapeHtml(q.date || '')}</span>
+        </div>
+      </div>
+      <div class="q-statement">${escapeHtml(q.text || '')}</div>
+      ${renderBar(q.consensus, q.consensus.total, false, false)}
     </div>`;
   }
 
-  function renderSection(id, items, labelFn, pctClassFn) {
-    const el = document.getElementById('section-'+id);
-    const btnEl = document.getElementById('btn-'+id);
-    const count = sectionState[id];
-    const showing = items.slice(0, count);
-    el.innerHTML = showing.map(q => insightCard(q, labelFn(q), pctClassFn(q))).join('');
-    if (count < items.length) {
-      btnEl.style.display = 'block';
-      btnEl.textContent = `Load More (${Math.min(count, items.length)} of ${items.length})`;
+  function renderSection(id, items, labelFn, clsFn) {
+    const el = document.getElementById('section-' + id);
+    const btn = document.getElementById('btn-' + id);
+    const showing = items.slice(0, sectionState[id]);
+    el.innerHTML = showing.map(q => renderInsightRow(q, labelFn(q), clsFn(q))).join('');
+    if (sectionState[id] < items.length) {
+      btn.style.display = 'block';
+      btn.textContent = `Load more (${showing.length} of ${items.length})`;
     } else {
-      btnEl.style.display = 'none';
+      btn.style.display = 'none';
     }
   }
 
-  // Build skeleton
   document.getElementById('insights-content').innerHTML = `
-    <div class="methodology-note">
-      <strong>Methodology:</strong> Consensus labels use an 8-tier system grounded in Delphi-method conventions
-      (Diamond et al. 2014 systematic review found 75% as the median consensus threshold; range 50–97%).
-      Percentages are calculated on respondents who took a position, excluding "No Opinion" and "Did Not Answer."
-      Thresholds: <strong>Strong</strong> ≥70%, <strong>standard</strong> ≥50%, <strong>Lean</strong> ≥40% with a 20-point gap.
+    <div class="methodology">
+      <strong>Methodology:</strong> Consensus tiers follow Delphi conventions (70% for strong consensus, 50% for standard majority, and 40% with a 20-point margin for lean). Percentages exclude "No opinion" and "Did not answer" so figures reflect economists who took a substantive position.
     </div>
 
-    <div class="summary-bars">
-      <div class="summary-bar-card"><div class="sb-num" style="color:var(--a)">${totalAgreeSide}</div><div class="sb-label">Agreement (any)</div></div>
-      <div class="summary-bar-card"><div class="sb-num" style="color:var(--d)">${totalDisagreeSide}</div><div class="sb-label">Disagreement (any)</div></div>
-      <div class="summary-bar-card"><div class="sb-num" style="color:var(--u)">${majCounts['Uncertain']}</div><div class="sb-label">Uncertain</div></div>
-      <div class="summary-bar-card"><div class="sb-num" style="color:#7f8c8d">${majCounts['Mixed']}</div><div class="sb-label">Mixed / Divided</div></div>
-    </div>
-    <div class="summary-bars">
-      <div class="summary-bar-card"><div class="sb-num" style="color:var(--sa)">${majCounts['Strong Agree']}</div><div class="sb-label">Strong Agree (≥70%)</div></div>
-      <div class="summary-bar-card"><div class="sb-num" style="color:var(--a)">${majCounts['Agree']}</div><div class="sb-label">Agree (≥50%)</div></div>
-      <div class="summary-bar-card"><div class="sb-num" style="color:#5fa974">${majCounts['Lean Agree']}</div><div class="sb-label">Lean Agree</div></div>
-      <div class="summary-bar-card"><div class="sb-num" style="color:#d97a6c">${majCounts['Lean Disagree']}</div><div class="sb-label">Lean Disagree</div></div>
-      <div class="summary-bar-card"><div class="sb-num" style="color:var(--d)">${majCounts['Disagree']}</div><div class="sb-label">Disagree (≥50%)</div></div>
-      <div class="summary-bar-card"><div class="sb-num" style="color:var(--sd)">${majCounts['Strong Disagree']}</div><div class="sb-label">Strong Disagree (≥70%)</div></div>
-    </div>
-    <div class="summary-bars">
-      <div class="summary-bar-card"><div class="sb-num">${panelCounts['US']||0}</div><div class="sb-label">US Polls</div></div>
-      <div class="summary-bar-card"><div class="sb-num">${panelCounts['Europe']||0}</div><div class="sb-label">Europe Polls</div></div>
-      <div class="summary-bar-card"><div class="sb-num">${panelCounts['Finance']||0}</div><div class="sb-label">Finance Polls</div></div>
-      <div class="summary-bar-card"><div class="sb-num">${allQ.length}</div><div class="sb-label">Total Questions</div></div>
+    <div class="metrics-strip">
+      <div class="metric-cell"><div class="metric-num" style="color:var(--a)">${totalAgree}</div><div class="metric-lbl">Agreement questions</div></div>
+      <div class="metric-cell"><div class="metric-num" style="color:var(--d)">${totalDisagree}</div><div class="metric-lbl">Disagreement questions</div></div>
+      <div class="metric-cell"><div class="metric-num" style="color:var(--u)">${counts['Uncertain']}</div><div class="metric-lbl">Uncertain questions</div></div>
+      <div class="metric-cell"><div class="metric-num">${counts['Mixed']}</div><div class="metric-lbl">Mixed or divided</div></div>
     </div>
 
-    <h2>🟢 Strongest Agreement</h2>
-    <p style="color:var(--text2);font-size:0.85rem;margin-bottom:1rem">Questions where economists most overwhelmingly agree</p>
-    <div id="section-agree"></div>
-    <button class="section-load-more" id="btn-agree">Load More</button>
+    <div class="section-block">
+      <h2 class="section-heading">Strongest agreement</h2>
+      <p class="section-desc">Policy statements where economists across panels reach the broadest consensus.</p>
+      <div class="sheet" id="section-agree"></div>
+      <button type="button" class="primary-btn" id="btn-agree">Load more</button>
+    </div>
 
-    <h2>🔴 Strongest Disagreement</h2>
-    <p style="color:var(--text2);font-size:0.85rem;margin-bottom:1rem">Questions where economists most overwhelmingly disagree</p>
-    <div id="section-disagree"></div>
-    <button class="section-load-more" id="btn-disagree">Load More</button>
+    <div class="section-block">
+      <h2 class="section-heading">Strongest disagreement</h2>
+      <p class="section-desc">Statements economists reject most decisively.</p>
+      <div class="sheet" id="section-disagree"></div>
+      <button type="button" class="primary-btn" id="btn-disagree">Load more</button>
+    </div>
 
-    <h2>⚖️ Most Polarized</h2>
-    <p style="color:var(--text2);font-size:0.85rem;margin-bottom:1rem">Questions with the most even split between agreement and disagreement</p>
-    <div id="section-polarized"></div>
-    <button class="section-load-more" id="btn-polarized">Load More</button>
+    <div class="section-block">
+      <h2 class="section-heading">Most polarized</h2>
+      <p class="section-desc">Questions with the narrowest split between substantial agreement and disagreement.</p>
+      <div class="sheet" id="section-polarized"></div>
+      <button type="button" class="primary-btn" id="btn-polarized">Load more</button>
+    </div>
 
-    <h2>❓ Most Uncertain</h2>
-    <p style="color:var(--text2);font-size:0.85rem;margin-bottom:1rem">The hardest questions — where economists themselves don't know</p>
-    <div id="section-uncertain"></div>
-    <button class="section-load-more" id="btn-uncertain">Load More</button>
+    <div class="section-block">
+      <h2 class="section-heading">Most uncertain</h2>
+      <p class="section-desc">Issues where senior economists most frequently answer uncertain.</p>
+      <div class="sheet" id="section-uncertain"></div>
+      <button type="button" class="primary-btn" id="btn-uncertain">Load more</button>
+    </div>
   `;
 
-  // Initial render
-  renderSection('agree', topAgree, q=>Math.round(q.agPct)+'% agree', ()=>'green');
-  renderSection('disagree', topDisagree, q=>Math.round(q.dgPct)+'% disagree', ()=>'red');
-  renderSection('polarized', topPolarized, q=>Math.round(q.agPct)+'% agree / '+Math.round(q.dgPct)+'% disagree', ()=>'');
-  renderSection('uncertain', topUncertain, q=>Math.round(q.uPct)+'% uncertain', ()=>'');
+  renderSection('agree', topAgree, q => `${Math.round(q.agPct)}% agree (${q.consensus.maj})`, () => 'verdict-strong-agree');
+  renderSection('disagree', topDisagree, q => `${Math.round(q.dgPct)}% disagree (${q.consensus.maj})`, () => 'verdict-strong-disagree');
+  renderSection('polarized', topPolarized, q => `${Math.round(q.agPct)}% agree / ${Math.round(q.dgPct)}% disagree`, () => 'verdict-mixed');
+  renderSection('uncertain', topUncertain, q => `${Math.round(q.uPct)}% uncertain`, () => 'verdict-uncertain');
 
-  // Load more handlers
-  document.getElementById('btn-agree').addEventListener('click',()=>{
-    sectionState.agree+=10;
-    renderSection('agree', topAgree, q=>Math.round(q.agPct)+'% agree', ()=>'green');
+  document.getElementById('btn-agree').addEventListener('click', () => {
+    sectionState.agree += 10;
+    renderSection('agree', topAgree, q => `${Math.round(q.agPct)}% agree (${q.consensus.maj})`, () => 'verdict-strong-agree');
   });
-  document.getElementById('btn-disagree').addEventListener('click',()=>{
-    sectionState.disagree+=10;
-    renderSection('disagree', topDisagree, q=>Math.round(q.dgPct)+'% disagree', ()=>'red');
+  document.getElementById('btn-disagree').addEventListener('click', () => {
+    sectionState.disagree += 10;
+    renderSection('disagree', topDisagree, q => `${Math.round(q.dgPct)}% disagree (${q.consensus.maj})`, () => 'verdict-strong-disagree');
   });
-  document.getElementById('btn-polarized').addEventListener('click',()=>{
-    sectionState.polarized+=10;
-    renderSection('polarized', topPolarized, q=>Math.round(q.agPct)+'% agree / '+Math.round(q.dgPct)+'% disagree', ()=>'');
+  document.getElementById('btn-polarized').addEventListener('click', () => {
+    sectionState.polarized += 10;
+    renderSection('polarized', topPolarized, q => `${Math.round(q.agPct)}% agree / ${Math.round(q.dgPct)}% disagree`, () => 'verdict-mixed');
   });
-  document.getElementById('btn-uncertain').addEventListener('click',()=>{
-    sectionState.uncertain+=10;
-    renderSection('uncertain', topUncertain, q=>Math.round(q.uPct)+'% uncertain', ()=>'');
+  document.getElementById('btn-uncertain').addEventListener('click', () => {
+    sectionState.uncertain += 10;
+    renderSection('uncertain', topUncertain, q => `${Math.round(q.uPct)}% uncertain`, () => 'verdict-uncertain');
   });
 }
 </script>

@@ -1,62 +1,29 @@
-# IGM Economist Expert Polls — Consensus Database
+# Global Economist Consensus Database
 
-A self-updating static site that scrapes all [IGM/Clark Center](https://kentclarkcenter.org/) economist expert polls and displays consensus data with interactive charts.
+A self-updating static web archive consolidating senior economist policy polls across the [Kent A. Clark Center Forum (IGM)](https://kentclarkcenter.org/) and the [Economic Society of Australia (ESA) National Economic Panel](https://esacentral.org.au/polls) into one searchable editorial database.
 
-Page is live at https://jeddyng.github.io/igm-polls-consolidated/
+Live site: https://jeddyng.github.io/igm-polls-consolidated/
 
 ## Features
 
-- **552+ surveys, 1100+ questions** from the US, European, and Finance expert panels
-- Searchable, filterable, sortable poll browser with consensus bar charts
-- Consensus Insights page: strongest agreements, disagreements, most polarized, most uncertain
-- Archive links (Web Archive + Archive.is) for every poll
-- Auto-updates via GitHub Actions (checks for new polls twice a week)
+- **621+ surveys, 1,229+ policy questions** across 4 panels:
+  - **US**, **Europe**, and **Finance** (Clark Center / IGM)
+  - **Australia** (ESA National Economic Panel, 5-point Likert polls)
+- **Unweighted vs. Confidence-Weighted toggle** to compare raw tallies against confidence-weighted consensus
+- **Selected Expert Quotes** showing concise agreeing and disagreeing/uncertain perspectives directly under each question
+- **Compare Panels view** pairing 90+ twin US vs. Europe surveys side-by-side ranked by disagreement gap, plus a panel-level summary table
+- **Consensus Insights view** highlighting strongest agreement, strongest disagreement, most polarized, and most uncertain questions using an 8-tier Delphi consensus framework
+- **Direct permalinks (`#slug`)** and Web Archive links for every survey
 
-## How it works
+## Modular Rate-Limited Scrapers
 
-1. **`scraper.py`** — Incremental scraper. Reads the sitemap, compares against `polls_data.json`, and only fetches new surveys.
-2. **`build_site.py`** — Reads `polls_data.json` and generates a self-contained `docs/index.html` with all data embedded.
-3. **GitHub Actions** — Runs on schedule (Mon/Thu 08:00 UTC), scrapes new polls, rebuilds the site, deploys to GitHub Pages, and commits the updated data.
+Scrapers live under `scrapers/` and run strictly sequentially with polite delays (2.5–4.5s between requests), retry/backoff on `429`/`5xx`, and per-run caps so scheduled GitHub Actions stay lightweight:
 
-## Setup
+- `scrapers/clark_center.py` — Clark Center (US, Europe, Finance) with automatic direct-first + `r.jina.ai` newest-first archive fallback and gentle gradual quote/confidence backfill (`ENRICH_LIMIT`)
+- `scrapers/esa_au.py` — ESA National Economic Panel (Australia), caching non-Likert poll URLs in `scrapers/esa_non_likert.json` so routine runs only check the index page
+- `run_scrapers.py` — Orchestrator running each source independently (`python run_scrapers.py --sources clark,esa`)
+- `build_site.py` — Generates the standalone static site at `docs/index.html`
 
-1. Fork/clone this repo
-2. Enable GitHub Pages (Settings → Pages → Source: `gh-pages` branch)
-3. The Actions workflow will auto-run on schedule, or trigger manually via Actions tab
+## Automation
 
-### Run locally
-
-```bash
-pip install requests beautifulsoup4
-python scraper.py      # Fetch new polls
-python build_site.py   # Build docs/index.html
-open docs/index.html   # View locally
-```
-
-## Data format
-
-`polls_data.json` contains an array of survey objects:
-
-```json
-{
-  "title": "Minimum Wage",
-  "url": "https://kentclarkcenter.org/surveys/minimum-wage/",
-  "date": "February 26, 2013",
-  "panel": "US",
-  "questions": [
-    {
-      "label": "Question A",
-      "text": "If the federal minimum wage is raised gradually to $15-per-hour...",
-      "consensus": {
-        "sa": 0, "a": 2, "u": 8, "d": 16, "sd": 3, "no": 1, "dna": 7,
-        "p_sa": 0, "p_a": 6.7, "p_u": 26.7, "p_d": 53.3, "p_sd": 10.0, "p_no": 3.3,
-        "total": 37, "maj": "Disagree"
-      }
-    }
-  ]
-}
-```
-
-## License
-
-Data sourced from the [Kent A. Clark Center for Global Markets](https://kentclarkcenter.org/) at Chicago Booth. This tool is for research and educational use.
+`.github/workflows/updatepolls.yml` runs twice weekly (Monday and Thursday at `08:00 UTC`) to fetch new surveys, gently enrich up to 3 older Clark Center polls with expert quotes and confidence weights, rebuild `docs/index.html`, and push changes to GitHub Pages.
