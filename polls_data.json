@@ -30005,21 +30005,21 @@
           "no": 1,
           "dna": 9,
           "total": 49,
-          "p_sa": 5.0,
-          "p_a": 50.0,
+          "p_sa": 5,
+          "p_a": 50,
           "p_u": 37.5,
-          "p_d": 5.0,
-          "p_sd": 0.0,
+          "p_d": 5,
+          "p_sd": 0,
           "p_no": 2.5,
           "maj": "Agree"
         },
         "weighted": {
-          "p_sa": 8.0,
-          "p_a": 52.0,
-          "p_u": 33.0,
-          "p_d": 6.0,
-          "p_sd": 0.0,
-          "p_no": 0.0
+          "p_sa": 8,
+          "p_a": 52,
+          "p_u": 33,
+          "p_d": 6,
+          "p_sd": 0,
+          "p_no": 0
         },
         "quotes": [
           {
@@ -30064,21 +30064,21 @@
           "no": 1,
           "dna": 9,
           "total": 49,
-          "p_sa": 20.0,
-          "p_a": 35.0,
+          "p_sa": 20,
+          "p_a": 35,
           "p_u": 42.5,
-          "p_d": 0.0,
-          "p_sd": 0.0,
+          "p_d": 0,
+          "p_sd": 0,
           "p_no": 2.5,
           "maj": "Agree"
         },
         "weighted": {
-          "p_sa": 27.0,
-          "p_a": 38.0,
-          "p_u": 34.0,
-          "p_d": 0.0,
-          "p_sd": 0.0,
-          "p_no": 0.0
+          "p_sa": 27,
+          "p_a": 38,
+          "p_u": 34,
+          "p_d": 0,
+          "p_sd": 0,
+          "p_no": 0
         },
         "quotes": [
           {
@@ -30124,20 +30124,20 @@
           "dna": 9,
           "total": 49,
           "p_sa": 12.5,
-          "p_a": 50.0,
+          "p_a": 50,
           "p_u": 27.5,
           "p_d": 7.5,
-          "p_sd": 0.0,
+          "p_sd": 0,
           "p_no": 2.5,
           "maj": "Agree"
         },
         "weighted": {
-          "p_sa": 19.0,
-          "p_a": 55.0,
-          "p_u": 19.0,
-          "p_d": 7.0,
-          "p_sd": 0.0,
-          "p_no": 0.0
+          "p_sa": 19,
+          "p_a": 55,
+          "p_u": 19,
+          "p_d": 7,
+          "p_sd": 0,
+          "p_no": 0
         },
         "quotes": [
           {
@@ -31381,17 +31381,17 @@
           "p_a": 61.5,
           "p_u": 10.3,
           "p_d": 2.6,
-          "p_sd": 0.0,
+          "p_sd": 0,
           "p_no": 5.1,
           "maj": "Agree"
         },
         "weighted": {
-          "p_sa": 32.0,
-          "p_a": 61.0,
-          "p_u": 5.0,
-          "p_d": 3.0,
-          "p_sd": 0.0,
-          "p_no": 0.0
+          "p_sa": 32,
+          "p_a": 61,
+          "p_u": 5,
+          "p_d": 3,
+          "p_sd": 0,
+          "p_no": 0
         },
         "quotes": [
           {
@@ -31454,17 +31454,17 @@
           "p_a": 51.2,
           "p_u": 19.5,
           "p_d": 4.9,
-          "p_sd": 0.0,
-          "p_no": 0.0,
+          "p_sd": 0,
+          "p_no": 0,
           "maj": "Agree"
         },
         "weighted": {
-          "p_sa": 31.0,
-          "p_a": 46.0,
-          "p_u": 17.0,
-          "p_d": 6.0,
-          "p_sd": 0.0,
-          "p_no": 0.0
+          "p_sa": 31,
+          "p_a": 46,
+          "p_u": 17,
+          "p_d": 6,
+          "p_sd": 0,
+          "p_no": 0
         },
         "quotes": [
           {
@@ -32346,7 +32346,7 @@
   {
     "title": "Top Economists see no prolonged high inflation, no rate hike next year (Q4)",
     "url": "https://esacentral.org.au/polls-item/45408/top-economists-see-no-prolonged-high-inflation-no-rate-hike-next-year-q4/?type_fr=902",
-    "date": "",
+    "date": "November 1, 2021",
     "panel": "Australia",
     "source": "ESA National Economic Panel",
     "questions": [
@@ -32376,7 +32376,7 @@
   {
     "title": "Top Economists see no prolonged high inflation, no rate hike next year (Q3)",
     "url": "https://esacentral.org.au/polls-item/45407/top-economists-see-no-prolonged-high-inflation-no-rate-hike-next-year-q3/?type_fr=902",
-    "date": "",
+    "date": "November 1, 2021",
     "panel": "Australia",
     "source": "ESA National Economic Panel",
     "questions": [
@@ -32414,7 +32414,7 @@
   {
     "title": "Top Economists see no prolonged high inflation, no rate hike next year (Q1)",
     "url": "https://esacentral.org.au/polls-item/45321/top-economists-see-no-prolonged-high-inflation-no-rate-hike-next-year-q1/?type_fr=902",
-    "date": "",
+    "date": "November 1, 2021",
     "panel": "Australia",
     "source": "ESA National Economic Panel",
     "questions": [
@@ -32482,7 +32482,7 @@
   {
     "title": "Government Debt during the COVID19 Crisis",
     "url": "https://esacentral.org.au/polls-item/39930/government-debt-during-the-covid19-crisis/?type_fr=902",
-    "date": "",
+    "date": "August 1, 2020",
     "panel": "Australia",
     "source": "ESA National Economic Panel",
     "questions": [
@@ -32550,7 +32550,7 @@
   {
     "title": "Wage freeze for economic recovery",
     "url": "https://esacentral.org.au/polls-item/39357/wage-freeze-for-economic-recovery/?type_fr=902",
-    "date": "",
+    "date": "June 1, 2020",
     "panel": "Australia",
     "source": "ESA National Economic Panel",
     "questions": [
@@ -34563,6 +34563,522 @@
             "conf": 10
           }
         ]
+      }
+    ]
+  },
+  {
+    "title": "Rent Control, Migration, and Modern Monetary Theory",
+    "url": "https://www.nzae.org.nz/wp-content/uploads/2022/02/Survey1.pdf",
+    "date": "February 1, 2022",
+    "panel": "New Zealand",
+    "source": "NZEES (NZAE / NZ Initiative)",
+    "topics": [
+      "Housing",
+      "Migration",
+      "Monetary Policy"
+    ],
+    "questions": [
+      {
+        "label": "Question 1: Rent Control",
+        "text": "Rent controls for some rental housing units (such as in New York City) have had a positive impact on the amount and quality of affordable rental housing.",
+        "consensus": {
+          "sa": 0,
+          "a": 1,
+          "u": 2,
+          "d": 7,
+          "sd": 7,
+          "no": 0,
+          "dna": 0,
+          "total": 17,
+          "p_sa": 0,
+          "p_a": 5.9,
+          "p_u": 11.8,
+          "p_d": 41.2,
+          "p_sd": 41.2,
+          "p_no": 0,
+          "maj": "Disagree"
+        },
+        "weighted": {
+          "p_sa": 0,
+          "p_a": 5.3,
+          "p_u": 6.9,
+          "p_d": 40.2,
+          "p_sd": 47.6,
+          "p_no": 0
+        }
+      },
+      {
+        "label": "Question 2: Migration",
+        "text": "The average Kiwi would be better off if more highly educated foreign workers were allowed to migrate to New Zealand each year.",
+        "consensus": {
+          "sa": 7,
+          "a": 8,
+          "u": 2,
+          "d": 0,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 17,
+          "p_sa": 41.2,
+          "p_a": 47.1,
+          "p_u": 11.8,
+          "p_d": 0,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Agree"
+        },
+        "weighted": {
+          "p_sa": 47,
+          "p_a": 46.3,
+          "p_u": 6.7,
+          "p_d": 0,
+          "p_sd": 0,
+          "p_no": 0
+        }
+      },
+      {
+        "label": "Question 3: Modern Monetary Theory",
+        "text": "Countries that borrow in their own currency can finance as much real government spending as they want by creating money.",
+        "consensus": {
+          "sa": 0,
+          "a": 0,
+          "u": 1,
+          "d": 6,
+          "sd": 8,
+          "no": 1,
+          "dna": 1,
+          "total": 17,
+          "p_sa": 0,
+          "p_a": 0,
+          "p_u": 6.3,
+          "p_d": 37.5,
+          "p_sd": 50,
+          "p_no": 6.3,
+          "maj": "Disagree"
+        },
+        "weighted": {
+          "p_sa": 0,
+          "p_a": 0,
+          "p_u": 4,
+          "p_d": 34.8,
+          "p_sd": 53.2,
+          "p_no": 7.9
+        }
+      }
+    ]
+  },
+  {
+    "title": "Climate Policy and the Emissions Trading Scheme",
+    "url": "https://www.nzae.org.nz/wp-content/uploads/2022/03/Survey2.pdf",
+    "date": "March 1, 2022",
+    "panel": "New Zealand",
+    "source": "NZEES (NZAE / NZ Initiative)",
+    "topics": [
+      "Climate Policy",
+      "Carbon Pricing"
+    ],
+    "questions": [
+      {
+        "label": "Question 1: Emission Trading Scheme",
+        "text": "Tightening the Emissions Trading Scheme’s cap on net emissions would be a less expensive way to reduce carbon-dioxide emissions than a collection of policies, such as fuel economy standards for imported vehicles, that target emissions already covered by the ETS.",
+        "consensus": {
+          "sa": 4,
+          "a": 7,
+          "u": 1,
+          "d": 0,
+          "sd": 0,
+          "no": 1,
+          "dna": 0,
+          "total": 13,
+          "p_sa": 30.8,
+          "p_a": 53.8,
+          "p_u": 7.7,
+          "p_d": 0,
+          "p_sd": 0,
+          "p_no": 7.7,
+          "maj": "Agree"
+        },
+        "weighted": {
+          "p_sa": 40.5,
+          "p_a": 47.7,
+          "p_u": 11.8,
+          "p_d": 0,
+          "p_sd": 0,
+          "p_no": 0
+        },
+        "quotes": [
+          {
+            "author": "Graham Scott",
+            "affil": "NZEES Panel",
+            "vote": "Agree",
+            "conf": 70,
+            "text": "Can't know a priori what is the best way to address impacts on vulnerable people - maybe regulations in some cases"
+          }
+        ]
+      },
+      {
+        "label": "Question 2: Mitigation and Market Failure",
+        "text": "If other market failures unduly hinder adjusting to rising carbon prices, policies directly targeting those market failures may reduce the cost of mitigating emissions.",
+        "consensus": {
+          "sa": 3,
+          "a": 7,
+          "u": 1,
+          "d": 0,
+          "sd": 0,
+          "no": 2,
+          "dna": 0,
+          "total": 13,
+          "p_sa": 23.1,
+          "p_a": 53.8,
+          "p_u": 7.7,
+          "p_d": 0,
+          "p_sd": 0,
+          "p_no": 15.4,
+          "maj": "Agree"
+        },
+        "weighted": {
+          "p_sa": 28.8,
+          "p_a": 56.3,
+          "p_u": 5.7,
+          "p_d": 0,
+          "p_sd": 0,
+          "p_no": 9.2
+        },
+        "quotes": [
+          {
+            "author": "Graham Scott",
+            "affil": "NZEES Panel",
+            "vote": "Agree",
+            "conf": 80,
+            "text": "Provided the targeting policies do not do more harm than good - as some may already be doing"
+          }
+        ]
+      },
+      {
+        "label": "Question 3: ETS Distributional Effects",
+        "text": "Undesirable distributional consequences of rising carbon prices are better handled through a carbon dividend that rebates government ETS revenues to households as an annual lump-sum transfer rather than through regulatory measures requiring targeted emission reductions or subsidies for electric vehicles.",
+        "consensus": {
+          "sa": 2,
+          "a": 7,
+          "u": 3,
+          "d": 0,
+          "sd": 0,
+          "no": 1,
+          "dna": 0,
+          "total": 13,
+          "p_sa": 15.4,
+          "p_a": 53.8,
+          "p_u": 23.1,
+          "p_d": 0,
+          "p_sd": 0,
+          "p_no": 7.7,
+          "maj": "Agree"
+        },
+        "weighted": {
+          "p_sa": 21.2,
+          "p_a": 52.7,
+          "p_u": 26.1,
+          "p_d": 0,
+          "p_sd": 0,
+          "p_no": 0
+        },
+        "quotes": [
+          {
+            "author": "John Gibson",
+            "affil": "NZEES Panel",
+            "vote": "Agree",
+            "conf": 80,
+            "text": "Effect of carbon prices on land use might be an equally important issue to explore."
+          },
+          {
+            "author": "Graham Scott",
+            "affil": "NZEES Panel",
+            "vote": "Uncertain",
+            "conf": 60,
+            "text": "Seems like poorly targeted fiscal policy - but the alternatives given are unattractive too"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Devolution and UK Policy Alternatives",
+    "url": "https://www.cfmsurvey.org/listsurveys/07-26-devolution-growth-policies",
+    "date": "July 1, 2026",
+    "panel": "UK",
+    "source": "CfM-NIESR Survey",
+    "topics": [
+      "Productivity",
+      "Regional Policy"
+    ],
+    "questions": [
+      {
+        "label": "Question 2",
+        "text": "Place-based policies that raise productivity in lower-performing parts of the UK are likely to generate significant gains in aggregate UK productivity, rather than mainly shifting economic activity from London and the South East.",
+        "consensus": {
+          "sa": 1,
+          "a": 7,
+          "u": 11,
+          "d": 4,
+          "sd": 2,
+          "no": 2,
+          "dna": 0,
+          "total": 27,
+          "p_sa": 3.7,
+          "p_a": 25.9,
+          "p_u": 40.7,
+          "p_d": 14.8,
+          "p_sd": 7.4,
+          "p_no": 7.4,
+          "maj": "Uncertain"
+        },
+        "quotes": [
+          {
+            "author": "Andrea Ferrero",
+            "affil": "University of Oxford",
+            "vote": "Disagree",
+            "text": "I'm not convinced about the effectiveness of place-based policies. It seems a form of the government picking winners rather than letting the market allocate resources. I'd very much favour broad business-friendly measures that encourage private investment."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Assessing the Effects of Brexit",
+    "url": "https://www.cfmsurvey.org/listsurveys/06-26-assessing-effects-brexit",
+    "date": "June 1, 2026",
+    "panel": "UK",
+    "source": "CfM-NIESR Survey",
+    "topics": [
+      "Brexit",
+      "Trade",
+      "Labour Mobility"
+    ],
+    "questions": [
+      {
+        "label": "Question 1",
+        "text": "Restrictions on UK-EU labour mobility since Brexit have materially worsened the UK’s medium-term economic outlook, through lower potential output and/or a weaker fiscal position.",
+        "consensus": {
+          "sa": 8,
+          "a": 17,
+          "u": 6,
+          "d": 3,
+          "sd": 2,
+          "no": 0,
+          "dna": 0,
+          "total": 36,
+          "p_sa": 22.2,
+          "p_a": 47.2,
+          "p_u": 16.7,
+          "p_d": 8.3,
+          "p_sd": 5.6,
+          "p_no": 0,
+          "maj": "Agree"
+        },
+        "quotes": [
+          {
+            "author": "Matthias Doepke",
+            "affil": "LSE",
+            "vote": "Strongly Agree",
+            "text": "Studies support this conclusion, from a worsened fiscal position due to lower tax revenues to lower economic growth. Recent research also suggests that EU migrants in particular had highly beneficial impacts on the UK fiscal position."
+          },
+          {
+            "author": "Jagjit Chadha",
+            "affil": "University of Cambridge",
+            "vote": "Agree",
+            "text": "Apart from the loss of trained and skilled European labour force in Britain, what is often missed in these debates are the opportunities lost by British people to work and learn in Europe and bring enhanced human capital back to the UK."
+          },
+          {
+            "author": "Michael Wickens",
+            "affil": "University of York",
+            "vote": "Disagree",
+            "text": "Immigration numbers have not weakened UK output and have not weakened the UK fiscal position. Covid and Labour policies have weakened the economy and the fiscal position."
+          },
+          {
+            "author": "Nicholas Oulton",
+            "affil": "LSE",
+            "vote": "Strongly Disagree",
+            "text": "High skill workers can be attracted to Britain with the right visa policies. Free movement of labour with the EU would mainly attract unskilled workers as we saw before."
+          }
+        ]
+      },
+      {
+        "label": "Question 2a",
+        "text": "The economic gains from closer UK-EU economic integration, short of rejoining the EU, are large enough that this should be a central priority for the UK government’s growth strategy.",
+        "consensus": {
+          "sa": 13,
+          "a": 12,
+          "u": 3,
+          "d": 3,
+          "sd": 4,
+          "no": 1,
+          "dna": 0,
+          "total": 36,
+          "p_sa": 36.1,
+          "p_a": 33.3,
+          "p_u": 8.3,
+          "p_d": 8.3,
+          "p_sd": 11.1,
+          "p_no": 2.8,
+          "maj": "Agree"
+        },
+        "quotes": [
+          {
+            "author": "Charles Bean",
+            "affil": "LSE",
+            "vote": "Agree",
+            "text": "The evidence post-Brexit suggests that the extra trading frictions and consequent reduction in effective market size have indeed materially discouraged trade and reduced GDP. Improving access for both goods and services would help raise GDP per capita."
+          },
+          {
+            "author": "Paul Mortimer-Lee",
+            "affil": "NIESR Fellow",
+            "vote": "Strongly Disagree",
+            "text": "The UK’s problem is supply, not demand from an increasingly sclerotic trading bloc. The sooner we start addressing fundamental domestic problems rather than looking for the European magic wand, the more likely we are to get somewhere."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Gilt Yields, Fiscal and Political Uncertainty: What's Driving UK Borrowing Costs?",
+    "url": "https://www.cfmsurvey.org/listsurveys/05-26-gilt-yields-political-uncertainty",
+    "date": "May 1, 2026",
+    "panel": "UK",
+    "source": "CfM-NIESR Survey",
+    "topics": [
+      "Fiscal Policy",
+      "Sovereign Debt"
+    ],
+    "questions": [
+      {
+        "label": "Question 1",
+        "text": "UK long-term gilt yields have been volatile of late, having increased substantially through April and mid-May. To what extent do you agree that this episode reflects a higher UK risk premium associated with political and fiscal policy uncertainty?",
+        "consensus": {
+          "sa": 7,
+          "a": 13,
+          "u": 3,
+          "d": 1,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 24,
+          "p_sa": 29.2,
+          "p_a": 54.2,
+          "p_u": 12.5,
+          "p_d": 4.2,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Agree"
+        },
+        "quotes": [
+          {
+            "author": "Matthias Doepke",
+            "affil": "LSE",
+            "vote": "Agree",
+            "text": "[It is] quite clear from the timing and market voices that this relates to the rise in political uncertainty following local elections, especially considering the possibility that Labour will turn further left and soften on fiscal targets."
+          },
+          {
+            "author": "Charles Bean",
+            "affil": "LSE",
+            "vote": "Agree",
+            "text": "The rise in UK yields relative to peers such as Germany and the US likely reflects both greater perceived inflation persistence and concerns about political/fiscal instability at the long end of the yield curve."
+          },
+          {
+            "author": "James Smith",
+            "affil": "Resolution Foundation",
+            "vote": "Disagree",
+            "text": "Fiscal risk premia has played a role but the main driver of yields over this period has been the oil price. This has been poorly understood and occasionally misrepresented in the public discourse."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "The Effects of Higher Energy Prices",
+    "url": "https://www.cfmsurvey.org/listsurveys/03-26-higher-energy-prices",
+    "date": "March 1, 2026",
+    "panel": "UK",
+    "source": "CfM-NIESR Survey",
+    "topics": [
+      "Inflation",
+      "Energy",
+      "Monetary Policy"
+    ],
+    "questions": [
+      {
+        "label": "Question 2 (Bank of England)",
+        "text": "Given the recent rise in energy prices and the risk of second-round effects on wages and underlying inflation, the Bank of England should not simply \"look through\" this shock, but should maintain a tighter policy stance than would otherwise have been appropriate.",
+        "consensus": {
+          "sa": 3,
+          "a": 8,
+          "u": 5,
+          "d": 5,
+          "sd": 1,
+          "no": 0,
+          "dna": 0,
+          "total": 22,
+          "p_sa": 13.6,
+          "p_a": 36.4,
+          "p_u": 22.7,
+          "p_d": 22.7,
+          "p_sd": 4.5,
+          "p_no": 0,
+          "maj": "Mixed"
+        },
+        "quotes": [
+          {
+            "author": "Thomas Sampson",
+            "affil": "LSE",
+            "vote": "Agree",
+            "text": "Stubbornly above target inflation in the UK has already weakened confidence in the Bank of England's ability to meet its price growth mandate. A somewhat hawkish approach is now needed to regain credibility."
+          },
+          {
+            "author": "Ricardo Reis",
+            "affil": "LSE",
+            "vote": "Agree",
+            "text": "Expectations are not sufficiently well anchored for a pure look-through strategy. At the same time, it is important to not overdo the reaction to make up for mistakes of the past."
+          },
+          {
+            "author": "Charles Bean",
+            "affil": "LSE",
+            "vote": "Disagree",
+            "text": "I am optimistic that the looser conditions in labour and product markets this time round will significantly moderate the second-round effects."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "The Budget for Fiscal Headroom",
+    "url": "https://www.cfmsurvey.org/listsurveys/25-12-budget-fiscal-headroom",
+    "date": "December 1, 2025",
+    "panel": "UK",
+    "source": "CfM-NIESR Survey",
+    "topics": [
+      "Fiscal Rules",
+      "UK Budget"
+    ],
+    "questions": [
+      {
+        "label": "Question 3",
+        "text": "The UK’s current fiscal rules encourage Chancellors to prioritise short-term, piecemeal tax and spending measures over comprehensive reforms that could boost long-term growth.",
+        "consensus": {
+          "sa": 8,
+          "a": 9,
+          "u": 1,
+          "d": 3,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 21,
+          "p_sa": 38.1,
+          "p_a": 42.9,
+          "p_u": 4.8,
+          "p_d": 14.3,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Agree"
+        }
       }
     ]
   }

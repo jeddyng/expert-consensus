@@ -895,7 +895,7 @@ a:hover {
   <section class="page active" id="page-polls">
     <div class="page-head">
       <h1>Global economist consensus database</h1>
-      <p>Searchable archive of Clark Center (US, Europe, Finance) and ESA National Economic Panel (Australia) policy polls.</p>
+      <p>Searchable archive of Clark Center (US, Europe, Finance) policy polls alongside UK (CfM-NIESR), Australia (ESA), and New Zealand (NZEES) panels.</p>
     </div>
 
     <div class="toolbar">
@@ -907,7 +907,9 @@ a:hover {
         <option value="US">US (Clark Center)</option>
         <option value="Europe">Europe (Clark Center)</option>
         <option value="Finance">Finance (Clark Center)</option>
-        <option value="Australia">Australia (ESA Panel)</option>
+        <option value="UK">UK (CfM-NIESR)</option>
+        <option value="Australia">Australia (ESA 2015-2021)</option>
+        <option value="New Zealand">New Zealand (NZEES)</option>
       </select>
       <select class="ctrl-select" id="consensus-select" aria-label="Filter by consensus">
         <option value="all">Any consensus</option>
@@ -953,7 +955,7 @@ a:hover {
   <section class="page" id="page-compare">
     <div class="page-head">
       <h1>Cross-panel comparison</h1>
-      <p>How US, European, Finance, and Australian economist panels compare overall and on shared policy topics.</p>
+      <p>How US, European, Finance, UK, Australian, and New Zealand economist panels compare overall and on shared policy topics.</p>
     </div>
     <div id="compare-content"></div>
   </section>
@@ -1335,7 +1337,7 @@ function questionAgreePct(q) {
 
 function buildCompare() {
   compareBuilt = true;
-  const panels = ['US', 'Europe', 'Finance', 'Australia'];
+  const panels = ['US', 'Europe', 'Finance', 'UK', 'Australia', 'New Zealand'];
   const summaryRows = panels.map(p => {
     const surveys = DATA.filter(d => d.panel === p);
     const qs = surveys.flatMap(d => d.questions).filter(q => q.consensus);
