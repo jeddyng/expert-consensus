@@ -233,10 +233,10 @@ a:hover {
   max-width: 62ch;
 }
 
-/* Workspace toolbar (non-button controls: search, selects, segmented switch, checkbox) */
+/* Workspace toolbar (non-button controls: search, selects, checkbox) */
 .toolbar {
   display: grid;
-  grid-template-columns: minmax(220px, 1.8fr) repeat(3, minmax(125px, auto)) auto;
+  grid-template-columns: minmax(260px, 2fr) repeat(3, minmax(140px, auto));
   gap: 0.75rem;
   align-items: center;
   margin-bottom: 0.9rem;
@@ -286,36 +286,6 @@ a:hover {
 .ctrl-select:focus {
   outline: none;
   border-color: var(--accent);
-}
-
-.segmented {
-  display: inline-flex;
-  height: 40px;
-  padding: 3px;
-  background: var(--surface-subtle);
-  border: 1px solid var(--border);
-  border-radius: 6px;
-}
-
-.seg-opt {
-  border: none;
-  background: transparent;
-  padding: 0 0.75rem;
-  border-radius: 4px;
-  font-family: 'Inter', sans-serif;
-  font-size: var(--text-sm);
-  font-weight: 500;
-  color: var(--ink-muted);
-  cursor: pointer;
-  white-space: nowrap;
-  transition: background-color 160ms var(--ease), color 160ms var(--ease);
-}
-
-.seg-opt.active {
-  background: var(--surface);
-  color: var(--ink);
-  font-weight: 600;
-  box-shadow: 0 1px 2px rgba(17, 24, 39, 0.08);
 }
 
 .toolbar-sub {
@@ -659,6 +629,23 @@ a:hover {
   color: var(--ink-muted);
 }
 
+.show-all-quotes-btn {
+  margin-top: 0.65rem;
+  background: none;
+  border: none;
+  padding: 0;
+  font-family: 'Inter', sans-serif;
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--accent);
+  cursor: pointer;
+}
+
+.show-all-quotes-btn:hover {
+  color: var(--accent-hover);
+  text-decoration: underline;
+}
+
 /* Primary action button */
 .primary-btn {
   display: block;
@@ -762,10 +749,6 @@ a:hover {
   .search-wrap {
     grid-column: 1 / -1;
   }
-  .segmented {
-    grid-column: 1 / -1;
-    justify-self: start;
-  }
   .masthead-meta {
     display: none;
   }
@@ -838,7 +821,7 @@ a:hover {
         <option value="Europe">Europe (Clark Center)</option>
         <option value="Finance">Finance (Clark Center)</option>
         <option value="UK">UK (CfM-NIESR)</option>
-        <option value="Australia">Australia (ESA 2015-2021)</option>
+        <option value="Australia">Australia (ESA 2015-2024)</option>
         <option value="New Zealand">New Zealand (NZEES)</option>
       </select>
       <select class="ctrl-select" id="consensus-select" aria-label="Filter by consensus">
@@ -852,10 +835,6 @@ a:hover {
         <option value="oldest">Oldest first</option>
         <option value="random">Shuffle</option>
       </select>
-      <div class="segmented" role="group" aria-label="Vote weighting">
-        <button type="button" class="seg-opt active" data-weight="raw">Unweighted</button>
-        <button type="button" class="seg-opt" data-weight="weighted">Confidence-weighted</button>
-      </div>
     </div>
 
     <div class="toolbar-sub">
@@ -885,7 +864,7 @@ a:hover {
   <section class="page" id="page-insights">
     <div class="page-head">
       <h1>Consensus insights</h1>
-      <p>Where senior economists agree most strongly, disagree most sharply, or shift once weighted by confidence.</p>
+      <p>Where senior economists agree most strongly, disagree most sharply, and remain divided.</p>
     </div>
     <div id="insights-content"></div>
   </section>
@@ -957,11 +936,6 @@ DATA.forEach(d => {
   d._slug = sl;
   d.questions.forEach(q => {
     if (q.consensus) q.consensus.maj = computeMaj(q.consensus);
-    if (q.weighted) {
-      q.weighted.maj = computeMajFromPcts(
-        q.weighted.p_sa, q.weighted.p_a, q.weighted.p_u, q.weighted.p_d, q.weighted.p_sd, q.weighted.p_no
-      );
-    }
   });
 });
 
@@ -1009,14 +983,7 @@ function majBucket(maj) {
   return 'other';
 }
 
-function getDisplayStats(q, weightMode) {
-  if (weightMode === 'weighted' && q.weighted) {
-    return { stats: q.weighted, isWeighted: true };
-  }
-  return { stats: q.consensus, isWeighted: false };
-}
-
-function renderBar(stats, totalRespondents, isWeighted, hasWeighted) {
+function renderBar(stats, totalRespondents) {
   if (!stats) return '';
   const segs = [
     { k: 'sa', p: stats.p_sa || 0, l: 'Strongly agree' },
@@ -1035,20 +1002,22 @@ function renderBar(stats, totalRespondents, isWeighted, hasWeighted) {
     `<span class="legend-item"><span class="legend-dot ${s.k}"></span>${s.l} ${s.p}%</span>`
   ).join('');
 
-  const suffix = isWeighted
-    ? 'Confidence-weighted'
-    : (weightMode === 'weighted' && !hasWeighted ? 'Unweighted only' : `${totalRespondents} respondents`);
-
   return `<div class="bar-track">${bar}</div>
-    <div class="bar-footer"><div class="bar-legend">${legend}</div><span>${suffix}</span></div>`;
+    <div class="bar-footer"><div class="bar-legend">${legend}</div><span>${totalRespondents} respondents</span></div>`;
 }
 
 const openQuotes = new Set();
+const expandedAllQuotes = new Set();
 
 function renderQuotes(quotes, qKey) {
   if (!quotes || !quotes.length) return '';
-  const agreeQuotes = quotes.filter(q => q.vote === 'Strongly Agree' || q.vote === 'Agree');
-  const otherQuotes = quotes.filter(q => q.vote !== 'Strongly Agree' && q.vote !== 'Agree');
+  const showAll = expandedAllQuotes.has(qKey);
+  const agreeAll = quotes.filter(q => q.vote === 'Strongly Agree' || q.vote === 'Agree');
+  const otherAll = quotes.filter(q => q.vote !== 'Strongly Agree' && q.vote !== 'Agree');
+
+  const agreeQuotes = showAll ? agreeAll : agreeAll.slice(0, 3);
+  const otherQuotes = showAll ? otherAll : otherAll.slice(0, 3);
+  const hiddenCount = (agreeAll.length - agreeQuotes.length) + (otherAll.length - otherQuotes.length);
 
   function renderQuoteCard(q) {
     const sideClass = (q.vote === 'Strongly Agree' || q.vote === 'Agree')
@@ -1057,7 +1026,6 @@ function renderQuotes(quotes, qKey) {
     const parts = [escapeHtml(q.author)];
     if (q.affil) parts.push(escapeHtml(q.affil));
     parts.push(escapeHtml(q.vote));
-    if (q.conf != null) parts.push(`Confidence ${q.conf}`);
     return `<div class="quote-entry ${sideClass}">
       <div class="quote-text">"${escapeHtml(q.text)}"</div>
       <div class="quote-attr">${parts.join(' · ')}</div>
@@ -1066,16 +1034,21 @@ function renderQuotes(quotes, qKey) {
 
   let cols = '';
   if (agreeQuotes.length) {
-    cols += `<div><div class="quote-col-head">Agreeing perspectives</div>${agreeQuotes.map(renderQuoteCard).join('')}</div>`;
+    cols += `<div><div class="quote-col-head">Agreeing perspectives (${agreeAll.length})</div>${agreeQuotes.map(renderQuoteCard).join('')}</div>`;
   }
   if (otherQuotes.length) {
-    cols += `<div><div class="quote-col-head">Disagreeing or uncertain</div>${otherQuotes.map(renderQuoteCard).join('')}</div>`;
+    cols += `<div><div class="quote-col-head">Disagreeing or uncertain (${otherAll.length})</div>${otherQuotes.map(renderQuoteCard).join('')}</div>`;
   }
+
+  const toggleMore = hiddenCount > 0
+    ? `<button type="button" class="show-all-quotes-btn" data-expand-quotes="${qKey}">Show all ${quotes.length} expert quotes (+${hiddenCount} more)</button>`
+    : (showAll && quotes.length > 6 ? `<button type="button" class="show-all-quotes-btn" data-collapse-quotes="${qKey}">Show fewer quotes</button>` : '');
 
   const isOpen = openQuotes.has(qKey) ? ' open' : '';
   return `<details class="quotes-details" data-qkey="${qKey}"${isOpen}>
-    <summary class="quotes-summary">Selected expert quotes (${quotes.length})</summary>
+    <summary class="quotes-summary">Expert quotes (${quotes.length})</summary>
     <div class="quotes-columns">${cols}</div>
+    ${toggleMore}
   </details>`;
 }
 
@@ -1093,7 +1066,6 @@ let panelFilter = 'all';
 let consensusFilter = 'all';
 let searchTerm = '';
 let sortMode = 'newest';
-let weightMode = 'raw';
 let quotesOnly = false;
 let perPage = 30;
 let showCount = 30;
@@ -1112,10 +1084,7 @@ function getFiltered() {
     if (panelFilter !== 'all' && d.panel !== panelFilter) return false;
     if (quotesOnly && !d.questions.some(q => q.quotes && q.quotes.length > 0)) return false;
     if (consensusFilter !== 'all') {
-      const ok = d.questions.some(q => {
-        const { stats } = getDisplayStats(q, weightMode);
-        return stats && majBucket(stats.maj) === consensusFilter;
-      });
+      const ok = d.questions.some(q => q.consensus && majBucket(q.consensus.maj) === consensusFilter);
       if (!ok) return false;
     }
     if (qLower) {
@@ -1155,7 +1124,7 @@ function renderPolls(highlightSlug = '') {
     const wa = 'https://web.archive.org/web/' + encodeURIComponent(d.url);
     const topicsStr = (d.topics && d.topics.length) ? ' · ' + d.topics.slice(0, 2).join(', ') : '';
     const qsHtml = d.questions.map((q, qIdx) => {
-      const { stats, isWeighted } = getDisplayStats(q, weightMode);
+      const stats = q.consensus;
       const verdict = stats ? stats.maj : 'N/A';
       const vCls = VERDICT_CLASS[verdict] || 'verdict-mixed';
       return `<div class="question-item">
@@ -1164,7 +1133,7 @@ function renderPolls(highlightSlug = '') {
           <span class="verdict ${vCls}">${escapeHtml(verdict)}</span>
         </div>
         <div class="q-statement">${escapeHtml(q.text || 'Question text unavailable')}</div>
-        ${renderBar(stats, q.consensus ? q.consensus.total : 0, isWeighted, Boolean(q.weighted))}
+        ${renderBar(stats, stats ? stats.total : 0)}
         ${renderQuotes(q.quotes, `${d._slug}-${qIdx}`)}
       </div>`;
     }).join('');
@@ -1195,6 +1164,22 @@ document.getElementById('grid').addEventListener('toggle', e => {
 }, true);
 
 document.getElementById('grid').addEventListener('click', e => {
+  const expandBtn = e.target.closest('[data-expand-quotes]');
+  if (expandBtn) {
+    const key = expandBtn.dataset.expandQuotes;
+    openQuotes.add(key);
+    expandedAllQuotes.add(key);
+    renderPolls();
+    return;
+  }
+  const collapseBtn = e.target.closest('[data-collapse-quotes]');
+  if (collapseBtn) {
+    const key = collapseBtn.dataset.collapseQuotes;
+    openQuotes.add(key);
+    expandedAllQuotes.delete(key);
+    renderPolls();
+    return;
+  }
   const btn = e.target.closest('.copy-link-btn');
   if (!btn) return;
   const slug = btn.dataset.slug;
@@ -1225,14 +1210,6 @@ document.getElementById('per-page').addEventListener('change', e => {
 });
 document.getElementById('quotes-only').addEventListener('change', e => {
   quotesOnly = e.target.checked; showCount = perPage; renderPolls();
-});
-document.querySelectorAll('.seg-opt').forEach(btn => {
-  btn.addEventListener('click', () => {
-    document.querySelectorAll('.seg-opt').forEach(b => b.classList.remove('active'));
-    btn.classList.add('active');
-    weightMode = btn.dataset.weight;
-    renderPolls();
-  });
 });
 document.getElementById('load-more').addEventListener('click', () => {
   showCount += perPage; renderPolls();
@@ -1300,7 +1277,7 @@ function buildInsights() {
         </div>
       </div>
       <div class="q-statement">${escapeHtml(q.text || '')}</div>
-      ${renderBar(q.consensus, q.consensus.total, false, false)}
+      ${renderBar(q.consensus, q.consensus.total)}
     </div>`;
   }
 

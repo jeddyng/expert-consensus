@@ -214,10 +214,7 @@ def parse_survey_html(url, html):
             'text': text,
             'consensus': compute_consensus(votes),
         }
-        w = weighted_js.get(q_idx) or compute_weighted_from_pairs(pairs)
-        if w:
-            q['weighted'] = w
-        quotes = select_representative_quotes(quote_cands, max_per_side=2)
+        quotes = select_representative_quotes(quote_cands, max_per_side=50)
         if quotes:
             q['quotes'] = quotes
         return q
@@ -343,7 +340,7 @@ def run(existing, max_new=15, enrich_limit=3):
         candidates = [
             idx for idx, d in enumerate(existing)
             if 'kentclarkcenter.org' in d.get('url', '')
-            and not any(q.get('quotes') or q.get('weighted') for q in d.get('questions', []))
+            and not any(q.get('quotes') for q in d.get('questions', []))
         ]
         # Prefer newest entries first (tail of list / recent dates)
         for idx in reversed(candidates[-enrich_limit:]):

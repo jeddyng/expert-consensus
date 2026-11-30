@@ -117,8 +117,8 @@ def clean_quote_text(text):
     return t.strip()
 
 
-def select_representative_quotes(candidates, max_per_side=2, max_chars=260):
-    """Pick up to 2 concise, substantive quotes per side (agree vs disagree/uncertain).
+def select_representative_quotes(candidates, max_per_side=50, max_chars=450):
+    """Return all substantive quotes (sorted by readability & confidence, balanced across sides).
 
     Each candidate dict: {author, affil, vote, conf, text}.
     """
