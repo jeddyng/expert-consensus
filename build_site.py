@@ -477,6 +477,8 @@ a:hover {
 .verdict-uncertain { color: var(--u); }
 .verdict-mixed { color: var(--ink-muted); }
 .verdict-na { color: var(--ink-muted); }
+.verdict-categorical { color: var(--accent); }
+.verdict-open { color: var(--ink-muted); }
 
 .q-statement {
   font-size: var(--text-base);
@@ -552,6 +554,67 @@ a:hover {
 .legend-dot.sd { background: var(--sd); }
 .legend-dot.no { background: var(--no); }
 
+/* Categorical / multi-choice horizontal ranked bars */
+.cat-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  margin-bottom: 0.5rem;
+}
+
+.cat-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.cat-row-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.75rem;
+  font-size: var(--text-sm);
+}
+
+.cat-label {
+  color: var(--ink);
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+
+.cat-row.is-top .cat-label {
+  font-weight: 600;
+}
+
+.cat-val {
+  color: var(--ink-muted);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.cat-track {
+  height: 8px;
+  border-radius: 4px;
+  background: var(--surface-subtle);
+  overflow: hidden;
+}
+
+.cat-fill {
+  height: 100%;
+  border-radius: 4px;
+  background: #64748b;
+}
+
+.cat-row.is-top .cat-fill {
+  background: var(--accent);
+}
+
+.open-meta {
+  font-size: var(--text-sm);
+  color: var(--ink-muted);
+  margin-bottom: 0.25rem;
+}
+
 /* Expert quotes disclosure (hairline split, no card-in-card cages) */
 .quotes-details {
   margin-top: 0.75rem;
@@ -614,6 +677,10 @@ a:hover {
 
 .quote-entry.uncertain-side {
   border-left-color: var(--u);
+}
+
+.quote-entry.neutral-side {
+  border-left-color: var(--accent);
 }
 
 .quote-text {
@@ -821,14 +888,15 @@ a:hover {
         <option value="Europe">Europe (Clark Center)</option>
         <option value="Finance">Finance (Clark Center)</option>
         <option value="UK">UK (CfM-NIESR)</option>
-        <option value="Australia">Australia (ESA 2015-2024)</option>
+        <option value="Australia">Australia (ESA National Panel)</option>
         <option value="New Zealand">New Zealand (NZEES)</option>
       </select>
       <select class="ctrl-select" id="consensus-select" aria-label="Filter by consensus">
-        <option value="all">Any consensus</option>
+        <option value="all">Any format or consensus</option>
         <option value="agree">Agreement</option>
         <option value="disagree">Disagreement</option>
         <option value="mixed">Uncertain or mixed</option>
+        <option value="nonlikert">Multi-choice or open-ended</option>
       </select>
       <select class="ctrl-select" id="sort-select" aria-label="Sort polls">
         <option value="newest">Newest first</option>
@@ -1006,26 +1074,44 @@ function renderBar(stats, totalRespondents) {
     <div class="bar-footer"><div class="bar-legend">${legend}</div><span>${totalRespondents} respondents</span></div>`;
 }
 
+function renderCategorical(q) {
+  const opts = (q.options || []).slice(0, 8);
+  if (!opts.length) return '';
+  const maxPct = Math.max(...opts.map(o => o.pct || 0), 1);
+  const rows = opts.map((o, idx) => {
+    const width = Math.max(2, Math.round((o.pct / maxPct) * 100));
+    const valStr = o.count != null ? `${o.pct}% (${o.count})` : `${o.pct}%`;
+    return `<div class="cat-row${idx === 0 ? ' is-top' : ''}">
+      <div class="cat-row-head">
+        <span class="cat-label">${escapeHtml(o.label)}</span>
+        <span class="cat-val">${escapeHtml(valStr)}</span>
+      </div>
+      <div class="cat-track"><div class="cat-fill" style="width:${width}%"></div></div>
+    </div>`;
+  }).join('');
+  const note = q.multiSelect
+    ? `${q.total || 0} respondents · multiple selections allowed`
+    : `${q.total || 0} respondents`;
+  return `<div class="cat-list">${rows}</div><div class="bar-footer"><span></span><span>${note}</span></div>`;
+}
+
 const openQuotes = new Set();
 const expandedAllQuotes = new Set();
 
-function renderQuotes(quotes, qKey) {
+function renderQuotes(quotes, qKey, isNonLikert = false) {
   if (!quotes || !quotes.length) return '';
   const showAll = expandedAllQuotes.has(qKey);
-  const agreeAll = quotes.filter(q => q.vote === 'Strongly Agree' || q.vote === 'Agree');
-  const otherAll = quotes.filter(q => q.vote !== 'Strongly Agree' && q.vote !== 'Agree');
 
-  const agreeQuotes = showAll ? agreeAll : agreeAll.slice(0, 3);
-  const otherQuotes = showAll ? otherAll : otherAll.slice(0, 3);
-  const hiddenCount = (agreeAll.length - agreeQuotes.length) + (otherAll.length - otherQuotes.length);
-
-  function renderQuoteCard(q) {
-    const sideClass = (q.vote === 'Strongly Agree' || q.vote === 'Agree')
-      ? 'agree-side'
-      : (q.vote === 'Uncertain' ? 'uncertain-side' : 'other-side');
+  function renderQuoteCard(q, forceNeutral = false) {
+    let sideClass = 'neutral-side';
+    if (!forceNeutral) {
+      sideClass = (q.vote === 'Strongly Agree' || q.vote === 'Agree')
+        ? 'agree-side'
+        : (q.vote === 'Uncertain' ? 'uncertain-side' : 'other-side');
+    }
     const parts = [escapeHtml(q.author)];
     if (q.affil) parts.push(escapeHtml(q.affil));
-    parts.push(escapeHtml(q.vote));
+    if (q.vote) parts.push(escapeHtml(q.vote));
     return `<div class="quote-entry ${sideClass}">
       <div class="quote-text">"${escapeHtml(q.text)}"</div>
       <div class="quote-attr">${parts.join(' · ')}</div>
@@ -1033,20 +1119,38 @@ function renderQuotes(quotes, qKey) {
   }
 
   let cols = '';
-  if (agreeQuotes.length) {
-    cols += `<div><div class="quote-col-head">Agreeing perspectives (${agreeAll.length})</div>${agreeQuotes.map(renderQuoteCard).join('')}</div>`;
-  }
-  if (otherQuotes.length) {
-    cols += `<div><div class="quote-col-head">Disagreeing or uncertain (${otherAll.length})</div>${otherQuotes.map(renderQuoteCard).join('')}</div>`;
+  let hiddenCount = 0;
+
+  if (isNonLikert) {
+    const visible = showAll ? quotes : quotes.slice(0, 6);
+    hiddenCount = quotes.length - visible.length;
+    const mid = Math.ceil(visible.length / 2);
+    const left = visible.slice(0, mid);
+    const right = visible.slice(mid);
+    cols = `<div>${left.map(q => renderQuoteCard(q, true)).join('')}</div>`
+      + (right.length ? `<div>${right.map(q => renderQuoteCard(q, true)).join('')}</div>` : '');
+  } else {
+    const agreeAll = quotes.filter(q => q.vote === 'Strongly Agree' || q.vote === 'Agree');
+    const otherAll = quotes.filter(q => q.vote !== 'Strongly Agree' && q.vote !== 'Agree');
+    const agreeQuotes = showAll ? agreeAll : agreeAll.slice(0, 3);
+    const otherQuotes = showAll ? otherAll : otherAll.slice(0, 3);
+    hiddenCount = (agreeAll.length - agreeQuotes.length) + (otherAll.length - otherQuotes.length);
+    if (agreeQuotes.length) {
+      cols += `<div><div class="quote-col-head">Agreeing perspectives (${agreeAll.length})</div>${agreeQuotes.map(q => renderQuoteCard(q, false)).join('')}</div>`;
+    }
+    if (otherQuotes.length) {
+      cols += `<div><div class="quote-col-head">Disagreeing or uncertain (${otherAll.length})</div>${otherQuotes.map(q => renderQuoteCard(q, false)).join('')}</div>`;
+    }
   }
 
+  const summaryLabel = isNonLikert ? `Expert responses (${quotes.length})` : `Expert quotes (${quotes.length})`;
   const toggleMore = hiddenCount > 0
-    ? `<button type="button" class="show-all-quotes-btn" data-expand-quotes="${qKey}">Show all ${quotes.length} expert quotes (+${hiddenCount} more)</button>`
-    : (showAll && quotes.length > 6 ? `<button type="button" class="show-all-quotes-btn" data-collapse-quotes="${qKey}">Show fewer quotes</button>` : '');
+    ? `<button type="button" class="show-all-quotes-btn" data-expand-quotes="${qKey}">Show all ${quotes.length} responses (+${hiddenCount} more)</button>`
+    : (showAll && quotes.length > 6 ? `<button type="button" class="show-all-quotes-btn" data-collapse-quotes="${qKey}">Show fewer</button>` : '');
 
   const isOpen = openQuotes.has(qKey) ? ' open' : '';
   return `<details class="quotes-details" data-qkey="${qKey}"${isOpen}>
-    <summary class="quotes-summary">Expert quotes (${quotes.length})</summary>
+    <summary class="quotes-summary">${summaryLabel}</summary>
     <div class="quotes-columns">${cols}</div>
     ${toggleMore}
   </details>`;
@@ -1084,8 +1188,13 @@ function getFiltered() {
     if (panelFilter !== 'all' && d.panel !== panelFilter) return false;
     if (quotesOnly && !d.questions.some(q => q.quotes && q.quotes.length > 0)) return false;
     if (consensusFilter !== 'all') {
-      const ok = d.questions.some(q => q.consensus && majBucket(q.consensus.maj) === consensusFilter);
-      if (!ok) return false;
+      if (consensusFilter === 'nonlikert') {
+        const ok = d.questions.some(q => q.type === 'categorical' || q.type === 'open' || (q.options && q.options.length));
+        if (!ok) return false;
+      } else {
+        const ok = d.questions.some(q => q.consensus && majBucket(q.consensus.maj) === consensusFilter);
+        if (!ok) return false;
+      }
     }
     if (qLower) {
       const haystack = [
@@ -1094,6 +1203,7 @@ function getFiltered() {
         d.source || '',
         (d.topics || []).join(' '),
         ...d.questions.map(q => q.text || ''),
+        ...d.questions.flatMap(q => (q.options || []).map(o => o.label)),
         ...d.questions.flatMap(q => (q.quotes || []).map(qt => qt.author + ' ' + (qt.affil || '') + ' ' + qt.text)),
       ].join(' ').toLowerCase();
       if (!haystack.includes(qLower)) return false;
@@ -1124,6 +1234,32 @@ function renderPolls(highlightSlug = '') {
     const wa = 'https://web.archive.org/web/' + encodeURIComponent(d.url);
     const topicsStr = (d.topics && d.topics.length) ? ' · ' + d.topics.slice(0, 2).join(', ') : '';
     const qsHtml = d.questions.map((q, qIdx) => {
+      const isCat = q.type === 'categorical' || (q.options && q.options.length > 0);
+      const isOpen = q.type === 'open' && !isCat && !q.consensus;
+      if (isCat) {
+        const topLbl = q.options && q.options[0] ? q.options[0].label : 'Multi-choice';
+        const shortTop = topLbl.length > 42 ? topLbl.slice(0, 42) + '...' : topLbl;
+        const verdictText = q.multiSelect ? `Multi-select · Top: ${shortTop}` : `Top choice: ${shortTop}`;
+        return `<div class="question-item">
+          <div class="q-head">
+            <span class="q-label">${escapeHtml(q.label || 'Policy choice')}</span>
+            <span class="verdict verdict-categorical">${escapeHtml(verdictText)}</span>
+          </div>
+          <div class="q-statement">${escapeHtml(q.text || 'Question text unavailable')}</div>
+          ${renderCategorical(q)}
+          ${renderQuotes(q.quotes, `${d._slug}-${qIdx}`, true)}
+        </div>`;
+      }
+      if (isOpen) {
+        return `<div class="question-item">
+          <div class="q-head">
+            <span class="q-label">${escapeHtml(q.label || 'Open-ended panel poll')}</span>
+            <span class="verdict verdict-open">${q.total || (q.quotes ? q.quotes.length : 0)} panel responses</span>
+          </div>
+          <div class="q-statement">${escapeHtml(q.text || 'Question text unavailable')}</div>
+          ${renderQuotes(q.quotes, `${d._slug}-${qIdx}`, true)}
+        </div>`;
+      }
       const stats = q.consensus;
       const verdict = stats ? stats.maj : 'N/A';
       const vCls = VERDICT_CLASS[verdict] || 'verdict-mixed';
@@ -1134,7 +1270,7 @@ function renderPolls(highlightSlug = '') {
         </div>
         <div class="q-statement">${escapeHtml(q.text || 'Question text unavailable')}</div>
         ${renderBar(stats, stats ? stats.total : 0)}
-        ${renderQuotes(q.quotes, `${d._slug}-${qIdx}`)}
+        ${renderQuotes(q.quotes, `${d._slug}-${qIdx}`, false)}
       </div>`;
     }).join('');
 

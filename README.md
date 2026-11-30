@@ -4,15 +4,15 @@ A self-updating static web archive consolidating senior economist policy polls a
 
 - **US, Europe, and Finance** — [Kent A. Clark Center Forum (IGM)](https://kentclarkcenter.org/) *(auto-updated monthly)*
 - **UK** — [CfM–NIESR Survey](https://www.cfmsurvey.org/surveys) *(2014–2026 Likert archive)*
-- **Australia** — [ESA National Economic Panel](https://esacentral.org.au/polls) *(2015–2024 Likert & Yes/No archive)*
+- **Australia** — [ESA National Economic Panel](https://esacentral.org.au/polls) *(2015–2026 Likert, multi-choice, and open-ended archive)*
 - **New Zealand** — [New Zealand Economics Experts Survey (NZEES)](https://www.nzae.org.nz/news/new-zealand-economics-experts-survey/) *(2022 official PDFs)*
 
 Live site: https://jeddyng.github.io/igm-polls-consolidated/
 
 ## Features
 
-- **652+ surveys, 1,274+ policy questions** across 6 economist panels
-- **Full Expert Quotes** showing agreeing and disagreeing/uncertain perspectives under each question, with expandable "Show all" support
+- **674+ surveys, 1,298+ policy questions, 1,769+ expert quotes** across 6 economist panels
+- **Supports Likert, multi-choice/graded, and open-ended panel polls** with stacked consensus bars, horizontal ranked choice bars, and expandable **"Show all"** expert response drawers
 - **Consensus Insights view** using an 8-tier Delphi consensus framework
 - **Direct permalinks (`#slug`)** and Web Archive links for every survey
 
