@@ -748,68 +748,6 @@ a:hover {
   color: var(--ink);
 }
 
-/* Cross-panel side-by-side table */
-.compare-pair {
-  padding: 1.35rem 1.6rem;
-  border-bottom: 1px solid var(--border);
-}
-
-.compare-pair:last-child {
-  border-bottom: none;
-}
-
-.compare-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1.5rem;
-  margin-top: 0.75rem;
-}
-
-.compare-col-label {
-  font-size: var(--text-sm);
-  font-weight: 600;
-  color: var(--ink);
-  margin-bottom: 0.35rem;
-  display: flex;
-  justify-content: space-between;
-  gap: 0.5rem;
-}
-
-.data-table-wrap {
-  overflow-x: auto;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 8px;
-}
-
-.data-table {
-  width: 100%;
-  border-collapse: collapse;
-  font-size: var(--text-sm);
-}
-
-.data-table th,
-.data-table td {
-  padding: 0.85rem 1rem;
-  text-align: left;
-  border-bottom: 1px solid var(--border);
-}
-
-.data-table th {
-  font-weight: 600;
-  color: var(--ink-muted);
-  background: var(--surface-subtle);
-}
-
-.data-table tr:last-child td {
-  border-bottom: none;
-}
-
-.data-table td.num,
-.data-table th.num {
-  text-align: right;
-}
-
 .empty-state {
   padding: 2.5rem 1.5rem;
   text-align: center;
@@ -830,10 +768,6 @@ a:hover {
   }
   .masthead-meta {
     display: none;
-  }
-  .compare-grid {
-    grid-template-columns: 1fr;
-    gap: 1rem;
   }
 }
 
@@ -863,9 +797,6 @@ a:hover {
   .poll-row {
     padding: 1.2rem 1rem;
   }
-  .compare-pair {
-    padding: 1.15rem 1rem;
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -883,7 +814,6 @@ a:hover {
     <a href="#top" class="brand" id="brand-home">Economist Consensus</a>
     <nav class="nav-links" aria-label="Primary">
       <button type="button" class="nav-link active" data-page="polls">Polls</button>
-      <button type="button" class="nav-link" data-page="compare">Compare panels</button>
       <button type="button" class="nav-link" data-page="insights">Insights</button>
     </nav>
     <div class="masthead-meta" id="masthead-meta">Loading archive...</div>
@@ -949,15 +879,6 @@ a:hover {
 
     <div class="sheet" id="grid"></div>
     <button type="button" class="primary-btn" id="load-more" style="display:none">Load more polls</button>
-  </section>
-
-  <!-- COMPARE PANELS -->
-  <section class="page" id="page-compare">
-    <div class="page-head">
-      <h1>Cross-panel comparison</h1>
-      <p>How US, European, Finance, UK, Australian, and New Zealand economist panels compare overall and on shared policy topics.</p>
-    </div>
-    <div id="compare-content"></div>
   </section>
 
   <!-- INSIGHTS -->
@@ -1052,13 +973,11 @@ document.getElementById('masthead-meta').textContent = `${DATA.length} surveys Â
 
 // Navigation
 let insightsBuilt = false;
-let compareBuilt = false;
 
 function activatePage(pageId) {
   document.querySelectorAll('.nav-link').forEach(btn => btn.classList.toggle('active', btn.dataset.page === pageId));
   document.querySelectorAll('.page').forEach(p => p.classList.toggle('active', p.id === 'page-' + pageId));
   if (pageId === 'insights' && !insightsBuilt) buildInsights();
-  if (pageId === 'compare' && !compareBuilt) buildCompare();
 }
 
 document.querySelectorAll('.nav-link').forEach(btn => {
@@ -1325,118 +1244,6 @@ renderPolls(initialSlug);
 if (initialSlug) {
   const target = document.getElementById(initialSlug);
   if (target) setTimeout(() => target.scrollIntoView({ behavior: 'smooth', block: 'start' }), 100);
-}
-
-// ==================== COMPARE PANELS ====================
-function questionAgreePct(q) {
-  const c = q.consensus;
-  if (!c || !c.total) return 0;
-  const active = (c.total || 0) - (c.dna || 0) - (c.no || 0);
-  return active > 0 ? 100 * ((c.sa || 0) + (c.a || 0)) / active : 0;
-}
-
-function buildCompare() {
-  compareBuilt = true;
-  const panels = ['US', 'Europe', 'Finance', 'UK', 'Australia', 'New Zealand'];
-  const summaryRows = panels.map(p => {
-    const surveys = DATA.filter(d => d.panel === p);
-    const qs = surveys.flatMap(d => d.questions).filter(q => q.consensus);
-    const agreeCount = qs.filter(q => majBucket(q.consensus.maj) === 'agree').length;
-    const disagreeCount = qs.filter(q => majBucket(q.consensus.maj) === 'disagree').length;
-    const mixedCount = qs.filter(q => majBucket(q.consensus.maj) === 'mixed').length;
-    const pct = n => qs.length ? (100 * n / qs.length).toFixed(1) + '%' : '0%';
-    return `<tr>
-      <td><strong>${p}</strong></td>
-      <td class="num">${surveys.length}</td>
-      <td class="num">${qs.length}</td>
-      <td class="num">${pct(agreeCount)}</td>
-      <td class="num">${pct(disagreeCount)}</td>
-      <td class="num">${pct(mixedCount)}</td>
-    </tr>`;
-  }).join('');
-
-  // Auto-pair twin US & Europe surveys sharing the same normalized title
-  const byTitle = new Map();
-  DATA.forEach(d => {
-    if (d.panel !== 'US' && d.panel !== 'Europe') return;
-    const key = d.title.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
-    if (!byTitle.has(key)) byTitle.set(key, {});
-    if (!byTitle.get(key)[d.panel]) byTitle.get(key)[d.panel] = d;
-  });
-
-  const pairs = [];
-  for (const [, entry] of byTitle) {
-    if (entry.US && entry.Europe && entry.US.questions[0] && entry.Europe.questions[0]) {
-      const usAg = questionAgreePct(entry.US.questions[0]);
-      const euAg = questionAgreePct(entry.Europe.questions[0]);
-      pairs.push({
-        title: entry.US.title,
-        date: entry.US.date || entry.Europe.date,
-        us: entry.US,
-        eu: entry.Europe,
-        usAg,
-        euAg,
-        gap: Math.abs(usAg - euAg),
-      });
-    }
-  }
-  pairs.sort((a, b) => b.gap - a.gap);
-
-  const pairsHtml = pairs.slice(0, 25).map(p => {
-    const qUs = p.us.questions[0];
-    const qEu = p.eu.questions[0];
-    return `<div class="compare-pair">
-      <div class="poll-header">
-        <h3 class="poll-title">${escapeHtml(p.title)}</h3>
-        <div class="poll-meta">${escapeHtml(p.date)} Â· ${Math.round(p.gap)} pt agree gap</div>
-      </div>
-      <div class="q-statement">${escapeHtml(qUs.text || qEu.text || '')}</div>
-      <div class="compare-grid">
-        <div>
-          <div class="compare-col-label">
-            <a href="${p.us.url}" target="_blank" rel="noopener">US panel</a>
-            <span class="verdict ${VERDICT_CLASS[qUs.consensus.maj] || ''}">${Math.round(p.usAg)}% agree</span>
-          </div>
-          ${renderBar(qUs.consensus, qUs.consensus.total, false, false)}
-        </div>
-        <div>
-          <div class="compare-col-label">
-            <a href="${p.eu.url}" target="_blank" rel="noopener">Europe panel</a>
-            <span class="verdict ${VERDICT_CLASS[qEu.consensus.maj] || ''}">${Math.round(p.euAg)}% agree</span>
-          </div>
-          ${renderBar(qEu.consensus, qEu.consensus.total, false, false)}
-        </div>
-      </div>
-    </div>`;
-  }).join('');
-
-  document.getElementById('compare-content').innerHTML = `
-    <div class="section-block">
-      <h2 class="section-heading">Panel overview</h2>
-      <p class="section-desc">Breakdown of substantive positions across every panel currently indexed.</p>
-      <div class="data-table-wrap">
-        <table class="data-table">
-          <thead>
-            <tr>
-              <th>Panel</th>
-              <th class="num">Surveys</th>
-              <th class="num">Questions</th>
-              <th class="num">Agreement</th>
-              <th class="num">Disagreement</th>
-              <th class="num">Uncertain or mixed</th>
-            </tr>
-          </thead>
-          <tbody>${summaryRows}</tbody>
-        </table>
-      </div>
-    </div>
-
-    <div class="section-block">
-      <h2 class="section-heading">Twin US vs. Europe surveys (${pairs.length} matched)</h2>
-      <p class="section-desc">Polls posed to both the US and European Clark Center panels, ranked by the largest gap in agreement on Question A.</p>
-      <div class="sheet">${pairsHtml || '<div class="empty-state">No matched pairs found.</div>'}</div>
-    </div>
-  `;
 }
 
 // ==================== INSIGHTS ====================

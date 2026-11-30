@@ -14,7 +14,6 @@ Live site: https://jeddyng.github.io/igm-polls-consolidated/
 - **628+ surveys, 1,241+ policy questions** across 6 economist panels
 - **Unweighted vs. Confidence-Weighted toggle** comparing raw tallies against confidence-weighted consensus
 - **Selected Expert Quotes** showing concise agreeing and disagreeing/uncertain perspectives under each question
-- **Compare Panels view** with a 6-panel summary table and 90+ side-by-side twin US vs. Europe surveys
 - **Consensus Insights view** using an 8-tier Delphi consensus framework
 - **Direct permalinks (`#slug`)** and Web Archive links for every survey
 
