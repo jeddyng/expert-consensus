@@ -245,7 +245,7 @@ a:hover {
 /* Workspace toolbar (search + cascading discipline/panel + consensus + sort) */
 .toolbar {
   display: grid;
-  grid-template-columns: minmax(220px, 1.8fr) repeat(4, minmax(135px, 1fr));
+  grid-template-columns: minmax(200px, 1.45fr) minmax(165px, 1.15fr) minmax(165px, 1.15fr) minmax(135px, 0.9fr) minmax(115px, 0.75fr);
   gap: 0.65rem;
   align-items: center;
   margin-bottom: 0.9rem;
@@ -314,6 +314,9 @@ a:hover {
   cursor: pointer;
   min-width: 0;
   width: 100%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
   transition: border-color 160ms var(--ease);
 }
 
