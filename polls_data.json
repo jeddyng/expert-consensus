@@ -5724,6 +5724,106 @@
     "source": "Clark Center"
   },
   {
+    "title": "Special Infrastructure Fund, Private Investment, and EU Fiscal Rules",
+    "url": "https://www.ifo.de/DocDL/sd-2025-11-guenther-etal-oekonomenpanel-sondervermoegen.pdf",
+    "date": "October 14, 2025",
+    "panel": "Germany",
+    "source": "ifo-F.A.Z. Ökonomenpanel",
+    "topics": [
+      "Fiscal Policy",
+      "Infrastructure"
+    ],
+    "questions": [
+      {
+        "label": "Question 1",
+        "text": "How will Germany's additional public infrastructure investments (500 billion euro special fund) affect private investment?",
+        "type": "categorical",
+        "total": 179,
+        "options": [
+          {
+            "label": "Rather positive",
+            "pct": 55
+          },
+          {
+            "label": "Neutral",
+            "pct": 21
+          },
+          {
+            "label": "Rather negative",
+            "pct": 15
+          },
+          {
+            "label": "Very positive",
+            "pct": 7
+          },
+          {
+            "label": "Very negative",
+            "pct": 1
+          },
+          {
+            "label": "Don't know",
+            "pct": 1
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 2",
+        "text": "How do you expect the condition of German infrastructure in ten years to compare to today?",
+        "type": "categorical",
+        "total": 179,
+        "options": [
+          {
+            "label": "Rather better",
+            "pct": 46
+          },
+          {
+            "label": "Little changed",
+            "pct": 25
+          },
+          {
+            "label": "Rather worse",
+            "pct": 12
+          },
+          {
+            "label": "Much worse",
+            "pct": 11
+          },
+          {
+            "label": "Much better",
+            "pct": 5
+          },
+          {
+            "label": "Don't know",
+            "pct": 1
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 3",
+        "text": "Do you expect Germany to comply with EU fiscal rules in the future following its debt brake reform and constitutional special funds for defense and infrastructure?",
+        "type": "categorical",
+        "total": 179,
+        "options": [
+          {
+            "label": "No",
+            "pct": 58
+          },
+          {
+            "label": "Yes",
+            "pct": 22
+          },
+          {
+            "label": "Don't know",
+            "pct": 20
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
     "title": "Frozen Assets",
     "url": "https://kentclarkcenter.org/surveys/frozen-assets-2/",
     "date": "October 8, 2025",
@@ -8677,6 +8777,463 @@
     "source": "Clark Center"
   },
   {
+    "title": "Markets, Minimum Wage, Rent Control, Trade, and Basic Research",
+    "url": "https://kof.ethz.ch/en/surveys/experts-surveys/economists-surveys/econstat.html#markets-trade",
+    "date": "January 15, 2025",
+    "panel": "Switzerland",
+    "source": "KOF-NZZ Economists Survey (ETH Zurich)",
+    "topics": [
+      "Markets & Trade",
+      "Housing & Labor"
+    ],
+    "questions": [
+      {
+        "label": "Statement 1",
+        "text": "Guaranteed property rights and free competition are central to increasing a country's material well-being.",
+        "consensus": {
+          "sa": 117,
+          "a": 47,
+          "u": 5,
+          "d": 4,
+          "sd": 2,
+          "no": 2,
+          "dna": 0,
+          "total": 177,
+          "p_sa": 66.3,
+          "p_a": 26.3,
+          "p_u": 2.9,
+          "p_d": 2.3,
+          "p_sd": 1.1,
+          "p_no": 1.1,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Statement 2",
+        "text": "A binding minimum wage increases unemployment among young and unskilled workers.",
+        "consensus": {
+          "sa": 26,
+          "a": 52,
+          "u": 32,
+          "d": 35,
+          "sd": 31,
+          "no": 1,
+          "dna": 0,
+          "total": 177,
+          "p_sa": 14.8,
+          "p_a": 29,
+          "p_u": 18.2,
+          "p_d": 19.9,
+          "p_sd": 17.6,
+          "p_no": 0.6,
+          "maj": "Mixed"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Statement 3",
+        "text": "Rent control reduces the quantity or quality of housing supply.",
+        "consensus": {
+          "sa": 55,
+          "a": 68,
+          "u": 26,
+          "d": 17,
+          "sd": 7,
+          "no": 4,
+          "dna": 0,
+          "total": 177,
+          "p_sa": 31.2,
+          "p_a": 38.1,
+          "p_u": 14.8,
+          "p_d": 9.7,
+          "p_sd": 4,
+          "p_no": 2.3,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Statement 4",
+        "text": "Tariffs and import quotas reduce the material well-being in a country.",
+        "consensus": {
+          "sa": 82,
+          "a": 61,
+          "u": 17,
+          "d": 13,
+          "sd": 3,
+          "no": 1,
+          "dna": 0,
+          "total": 177,
+          "p_sa": 46.3,
+          "p_a": 34.5,
+          "p_u": 9.6,
+          "p_d": 7.3,
+          "p_sd": 1.7,
+          "p_no": 0.6,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Statement 5",
+        "text": "Without publicly funded basic research, there is too little innovation and growth.",
+        "consensus": {
+          "sa": 99,
+          "a": 63,
+          "u": 6,
+          "d": 7,
+          "sd": 2,
+          "no": 0,
+          "dna": 0,
+          "total": 177,
+          "p_sa": 55.9,
+          "p_a": 35.6,
+          "p_u": 3.4,
+          "p_d": 4,
+          "p_sd": 1.1,
+          "p_no": 0,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Statement 6",
+        "text": "Taxing emissions is a better method to tackle pollution than setting limits.",
+        "consensus": {
+          "sa": 91,
+          "a": 47,
+          "u": 19,
+          "d": 11,
+          "sd": 8,
+          "no": 1,
+          "dna": 0,
+          "total": 177,
+          "p_sa": 51.1,
+          "p_a": 26.7,
+          "p_u": 10.8,
+          "p_d": 6.2,
+          "p_sd": 4.5,
+          "p_no": 0.6,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Statement 7",
+        "text": "Climate-neutral growth will be possible with new technologies.",
+        "consensus": {
+          "sa": 48,
+          "a": 77,
+          "u": 28,
+          "d": 15,
+          "sd": 6,
+          "no": 3,
+          "dna": 0,
+          "total": 177,
+          "p_sa": 27.3,
+          "p_a": 43.2,
+          "p_u": 15.9,
+          "p_d": 8.5,
+          "p_sd": 3.4,
+          "p_no": 1.7,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Inflation, Price Controls, Central Bank Climate Goals, and Banking",
+    "url": "https://kof.ethz.ch/en/surveys/experts-surveys/economists-surveys/econstat.html#monetary-banking",
+    "date": "January 15, 2025",
+    "panel": "Switzerland",
+    "source": "KOF-NZZ Economists Survey (ETH Zurich)",
+    "topics": [
+      "Monetary Policy",
+      "Banking"
+    ],
+    "questions": [
+      {
+        "label": "Statement 1",
+        "text": "Inflation is first and foremost a monetary phenomenon.",
+        "consensus": {
+          "sa": 28,
+          "a": 70,
+          "u": 25,
+          "d": 37,
+          "sd": 8,
+          "no": 9,
+          "dna": 0,
+          "total": 177,
+          "p_sa": 16,
+          "p_a": 38.9,
+          "p_u": 14.3,
+          "p_d": 21.1,
+          "p_sd": 4.6,
+          "p_no": 5.1,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Statement 2",
+        "text": "In the short term, unemployment can be reduced by increasing the inflation rate.",
+        "consensus": {
+          "sa": 22,
+          "a": 62,
+          "u": 39,
+          "d": 27,
+          "sd": 13,
+          "no": 14,
+          "dna": 0,
+          "total": 177,
+          "p_sa": 12.5,
+          "p_a": 34.7,
+          "p_u": 22.2,
+          "p_d": 15.3,
+          "p_sd": 7.4,
+          "p_no": 8,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Statement 3",
+        "text": "Wage and/or price controls should be used as a tool to fight inflation.",
+        "consensus": {
+          "sa": 2,
+          "a": 10,
+          "u": 16,
+          "d": 54,
+          "sd": 85,
+          "no": 10,
+          "dna": 0,
+          "total": 177,
+          "p_sa": 1.1,
+          "p_a": 5.7,
+          "p_u": 9.1,
+          "p_d": 30.7,
+          "p_sd": 47.7,
+          "p_no": 5.7,
+          "maj": "Strong Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Statement 4",
+        "text": "Central banks should consider climate goals alongside price stability.",
+        "consensus": {
+          "sa": 19,
+          "a": 28,
+          "u": 17,
+          "d": 34,
+          "sd": 71,
+          "no": 8,
+          "dna": 0,
+          "total": 177,
+          "p_sa": 10.8,
+          "p_a": 15.9,
+          "p_u": 9.7,
+          "p_d": 19.3,
+          "p_sd": 39.8,
+          "p_no": 4.5,
+          "maj": "Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Statement 5",
+        "text": "A revision of the Too-Big-To-Fail regulation, which would allow a large Swiss bank to be resolved in the event of a crisis without risk to the taxpayer, is in principle possible.",
+        "consensus": {
+          "sa": 19,
+          "a": 58,
+          "u": 22,
+          "d": 45,
+          "sd": 18,
+          "no": 15,
+          "dna": 0,
+          "total": 177,
+          "p_sa": 10.9,
+          "p_a": 32.2,
+          "p_u": 12.6,
+          "p_d": 25.3,
+          "p_sd": 10.3,
+          "p_no": 8.6,
+          "maj": "Mixed"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Statement 6",
+        "text": "The current capital requirements for large banks in Switzerland are too low.",
+        "consensus": {
+          "sa": 39,
+          "a": 53,
+          "u": 39,
+          "d": 12,
+          "sd": 5,
+          "no": 29,
+          "dna": 0,
+          "total": 177,
+          "p_sa": 22.2,
+          "p_a": 29.5,
+          "p_u": 22.2,
+          "p_d": 6.8,
+          "p_sd": 2.8,
+          "p_no": 16.5,
+          "maj": "Agree"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Public Debt, Debt Brake, Inequality, and Green Industrial Subsidies",
+    "url": "https://kof.ethz.ch/en/surveys/experts-surveys/economists-surveys/econstat.html#fiscal-inequality",
+    "date": "January 15, 2025",
+    "panel": "Switzerland",
+    "source": "KOF-NZZ Economists Survey (ETH Zurich)",
+    "topics": [
+      "Fiscal Policy",
+      "Inequality"
+    ],
+    "questions": [
+      {
+        "label": "Statement 1",
+        "text": "The level of public debt is too high in many advanced economies.",
+        "consensus": {
+          "sa": 58,
+          "a": 56,
+          "u": 34,
+          "d": 22,
+          "sd": 4,
+          "no": 3,
+          "dna": 0,
+          "total": 177,
+          "p_sa": 32.8,
+          "p_a": 31.6,
+          "p_u": 19.2,
+          "p_d": 12.4,
+          "p_sd": 2.3,
+          "p_no": 1.7,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Statement 2",
+        "text": "Disposable income in Switzerland should be distributed more evenly.",
+        "consensus": {
+          "sa": 24,
+          "a": 46,
+          "u": 41,
+          "d": 40,
+          "sd": 21,
+          "no": 5,
+          "dna": 0,
+          "total": 177,
+          "p_sa": 13.6,
+          "p_a": 26,
+          "p_u": 23.2,
+          "p_d": 22.6,
+          "p_sd": 11.9,
+          "p_no": 2.8,
+          "maj": "Mixed"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Statement 3",
+        "text": "Wealth in Switzerland should be distributed more evenly.",
+        "consensus": {
+          "sa": 44,
+          "a": 54,
+          "u": 25,
+          "d": 29,
+          "sd": 21,
+          "no": 4,
+          "dna": 0,
+          "total": 177,
+          "p_sa": 25,
+          "p_a": 30.1,
+          "p_u": 14.2,
+          "p_d": 16.5,
+          "p_sd": 11.9,
+          "p_no": 2.3,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Statement 4",
+        "text": "The Swiss debt brake should be relaxed.",
+        "consensus": {
+          "sa": 27,
+          "a": 34,
+          "u": 29,
+          "d": 37,
+          "sd": 40,
+          "no": 10,
+          "dna": 0,
+          "total": 177,
+          "p_sa": 15.3,
+          "p_a": 19.2,
+          "p_u": 16.4,
+          "p_d": 20.9,
+          "p_sd": 22.6,
+          "p_no": 5.6,
+          "maj": "Mixed"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Statement 5",
+        "text": "The government expenditure share of GDP in Switzerland is too high.",
+        "consensus": {
+          "sa": 10,
+          "a": 13,
+          "u": 30,
+          "d": 69,
+          "sd": 47,
+          "no": 8,
+          "dna": 0,
+          "total": 177,
+          "p_sa": 5.7,
+          "p_a": 7.4,
+          "p_u": 17,
+          "p_d": 38.6,
+          "p_sd": 26.7,
+          "p_no": 4.5,
+          "maj": "Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Statement 6",
+        "text": "The transition to green technologies in Switzerland should be accelerated through industrial subsidies.",
+        "consensus": {
+          "sa": 19,
+          "a": 60,
+          "u": 24,
+          "d": 37,
+          "sd": 35,
+          "no": 2,
+          "dna": 0,
+          "total": 177,
+          "p_sa": 10.8,
+          "p_a": 33.5,
+          "p_u": 13.6,
+          "p_d": 21,
+          "p_sd": 19.9,
+          "p_no": 1.1,
+          "maj": "Mixed"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
     "title": "Economists eye costs of a failed energy transition",
     "url": "https://esacentral.org.au/polls-item/60640/economists-eye-costs-of-a-failed-energy-transition/?type_fr=902",
     "date": "January 1, 2025",
@@ -9085,6 +9642,119 @@
       }
     ],
     "source": "Clark Center"
+  },
+  {
+    "title": "U.S. Trade Policy, International Cooperation, and German Preparedness",
+    "url": "https://www.ifo.de/DocDL/sd-2024-12-guenther-etal-oekonomenpanel-wiederwahl-trump-folgen.pdf",
+    "date": "November 27, 2024",
+    "panel": "Germany",
+    "source": "ifo-F.A.Z. Ökonomenpanel",
+    "topics": [
+      "Trade",
+      "International Cooperation"
+    ],
+    "questions": [
+      {
+        "label": "Question 1",
+        "text": "How will the re-election of Donald Trump as U.S. President affect international measures against climate change?",
+        "type": "categorical",
+        "total": 180,
+        "options": [
+          {
+            "label": "Very negative",
+            "pct": 73
+          },
+          {
+            "label": "Rather negative",
+            "pct": 22
+          },
+          {
+            "label": "No impact",
+            "pct": 3
+          },
+          {
+            "label": "Other or neutral",
+            "pct": 2
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 2",
+        "text": "How will the re-election of Donald Trump affect international trade policy?",
+        "type": "categorical",
+        "total": 180,
+        "options": [
+          {
+            "label": "Very negative",
+            "pct": 54
+          },
+          {
+            "label": "Rather negative",
+            "pct": 42
+          },
+          {
+            "label": "No impact",
+            "pct": 3
+          },
+          {
+            "label": "Other",
+            "pct": 1
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 3",
+        "text": "How will the re-election of Donald Trump affect international security and NATO cooperation?",
+        "type": "categorical",
+        "total": 180,
+        "options": [
+          {
+            "label": "Rather negative",
+            "pct": 60
+          },
+          {
+            "label": "Very negative",
+            "pct": 28
+          },
+          {
+            "label": "No impact",
+            "pct": 6
+          },
+          {
+            "label": "Rather positive",
+            "pct": 3
+          },
+          {
+            "label": "Don't know",
+            "pct": 3
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 4",
+        "text": "Do you consider Germany well prepared for a second Trump presidency?",
+        "type": "categorical",
+        "total": 180,
+        "options": [
+          {
+            "label": "No",
+            "pct": 85
+          },
+          {
+            "label": "Don't know",
+            "pct": 11
+          },
+          {
+            "label": "Yes",
+            "pct": 4
+          }
+        ],
+        "quotes": []
+      }
+    ]
   },
   {
     "title": "Economics and Elections",
@@ -10353,6 +11023,157 @@
     "source": "Clark Center"
   },
   {
+    "title": "Geopolitics, Trade, and Economic Dependencies on China",
+    "url": "https://www.ifo.de/DocDL/sd-2024-07-potrafke-etal-oekonomenpanel.pdf",
+    "date": "July 9, 2024",
+    "panel": "Germany",
+    "source": "ifo-F.A.Z. Ökonomenpanel",
+    "topics": [
+      "Trade",
+      "Industrial Policy"
+    ],
+    "questions": [
+      {
+        "label": "Question 1",
+        "text": "For Germany, the People's Republic of China is a... (multiple selections allowed)",
+        "type": "categorical",
+        "total": 162,
+        "options": [
+          {
+            "label": "Partner",
+            "pct": 65
+          },
+          {
+            "label": "Economic competitor",
+            "pct": 59
+          },
+          {
+            "label": "Systemic rival",
+            "pct": 59
+          },
+          {
+            "label": "Geopolitical adversary",
+            "pct": 51
+          },
+          {
+            "label": "Don't know",
+            "pct": 5
+          }
+        ],
+        "quotes": [],
+        "multiSelect": true
+      },
+      {
+        "label": "Question 2",
+        "text": "Looking at current trade relations, how do you assess Germany's economic dependence on China?",
+        "type": "categorical",
+        "total": 162,
+        "options": [
+          {
+            "label": "High",
+            "pct": 54
+          },
+          {
+            "label": "Very high",
+            "pct": 34
+          },
+          {
+            "label": "Medium",
+            "pct": 11
+          },
+          {
+            "label": "Low or very low",
+            "pct": 1
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 3",
+        "text": "Which guideline should Germany pursue regarding its trade relations with China?",
+        "type": "categorical",
+        "total": 162,
+        "options": [
+          {
+            "label": "De-risking (reduce critical import dependencies)",
+            "pct": 69
+          },
+          {
+            "label": "No restrictions on business activity",
+            "pct": 15
+          },
+          {
+            "label": "De-coupling (comprehensive economic separation)",
+            "pct": 7
+          },
+          {
+            "label": "Other",
+            "pct": 5
+          },
+          {
+            "label": "Intensify trade",
+            "pct": 2
+          },
+          {
+            "label": "Don't know",
+            "pct": 2
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 4",
+        "text": "How do you assess the European Commission's plan to impose 17% to 38% countervailing tariffs on electric vehicles manufactured in China?",
+        "type": "categorical",
+        "total": 162,
+        "options": [
+          {
+            "label": "The countervailing tariffs are appropriate",
+            "pct": 33
+          },
+          {
+            "label": "No countervailing tariffs are appropriate",
+            "pct": 33
+          },
+          {
+            "label": "Don't know",
+            "pct": 17
+          },
+          {
+            "label": "Lower countervailing tariffs would be appropriate",
+            "pct": 11
+          },
+          {
+            "label": "Higher countervailing tariffs would be appropriate",
+            "pct": 6
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 5",
+        "text": "Should the European Union respond to Chinese subsidies in \"future industries\" with its own subsidies?",
+        "type": "categorical",
+        "total": 162,
+        "options": [
+          {
+            "label": "No",
+            "pct": 53
+          },
+          {
+            "label": "Yes",
+            "pct": 34
+          },
+          {
+            "label": "Don't know",
+            "pct": 13
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
     "title": "Publicly Traded Firms, Private Firms and the Economy",
     "url": "https://kentclarkcenter.org/surveys/publicly-traded-firms-private-firms-and-the-economy-2/",
     "date": "July 3, 2024",
@@ -10674,6 +11495,183 @@
       }
     ],
     "source": "Clark Center"
+  },
+  {
+    "title": "Health System: Premium Caps, Cost Brake, and Efficiency Reforms",
+    "url": "https://kof.ethz.ch/en/surveys/experts-surveys/economists-surveys/health.html",
+    "date": "June 1, 2024",
+    "panel": "Switzerland",
+    "source": "KOF-NZZ Economists Survey (ETH Zurich)",
+    "topics": [
+      "Healthcare",
+      "Regulation"
+    ],
+    "questions": [
+      {
+        "label": "Question 1",
+        "text": "The Premium Relief Initiative advocates that premiums should not exceed 10 percent of disposable income. Premium subsidies should be expanded accordingly, financed two-thirds by the federal government and one-third by the cantons. From an economic point of view, this is a measure that I",
+        "consensus": {
+          "sa": 18,
+          "a": 18,
+          "u": 4,
+          "d": 34,
+          "sd": 39,
+          "no": 0,
+          "dna": 0,
+          "total": 113,
+          "p_sa": 15.9,
+          "p_a": 15.9,
+          "p_u": 3.5,
+          "p_d": 30.1,
+          "p_sd": 34.5,
+          "p_no": 0,
+          "maj": "Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Question 2",
+        "text": "The Cost Brake Initiative demands that the federal government initiates cost reductions if the costs of compulsory health insurance rise significantly more than nominal wages and economic output. From an economic point of view, this is a measure that I",
+        "consensus": {
+          "sa": 9,
+          "a": 34,
+          "u": 12,
+          "d": 30,
+          "sd": 27,
+          "no": 1,
+          "dna": 0,
+          "total": 113,
+          "p_sa": 8,
+          "p_a": 30.1,
+          "p_u": 10.6,
+          "p_d": 26.5,
+          "p_sd": 23.9,
+          "p_no": 0.9,
+          "maj": "Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Question 3",
+        "text": "The Cost Brake Initiative does not propose specific measures for cost reduction in the initiative text. How much confidence do you have that the responsible authorities will develop and implement economically efficient measures? I have",
+        "type": "categorical",
+        "total": 113,
+        "options": [
+          {
+            "label": "little confidence",
+            "pct": 69
+          },
+          {
+            "label": "no confidence",
+            "pct": 20.4
+          },
+          {
+            "label": "great confidence",
+            "pct": 9.7
+          },
+          {
+            "label": "I prefer not to answer",
+            "pct": 0.9
+          },
+          {
+            "label": "full confidence",
+            "pct": 0
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 4",
+        "text": "If you were asked to advise on which measures would best improve efficiency in the health care system, which three measures would you, as an economist, prioritize?",
+        "type": "categorical",
+        "total": 113,
+        "options": [
+          {
+            "label": "Allow parallel imports of patent-protected medicines",
+            "pct": 61.6
+          },
+          {
+            "label": "Apply antitrust law to the health care system (prohibit tariff negotiations btw. organizations)",
+            "pct": 41.1
+          },
+          {
+            "label": "Increase cost sharing (deductible and retention) of the insured individuals",
+            "pct": 33
+          },
+          {
+            "label": "Set Managed Care models as standard in basic insurance",
+            "pct": 31.2
+          },
+          {
+            "label": "The federal government (not the cantons) should plan hospitals",
+            "pct": 26.8
+          },
+          {
+            "label": "Introduce basic insurance models with different service catalogs",
+            "pct": 22.3
+          },
+          {
+            "label": "Reduce the number of hospitals",
+            "pct": 22.3
+          },
+          {
+            "label": "Introduce a single company for compulsory health insurance",
+            "pct": 21.4
+          },
+          {
+            "label": "Other measures",
+            "pct": 18.8
+          },
+          {
+            "label": "Reduce the number of (specialised) doctors",
+            "pct": 8
+          },
+          {
+            "label": "Privatize public hospitals/Stop covering deficits",
+            "pct": 7.1
+          },
+          {
+            "label": "I prefer not to answer",
+            "pct": 1.8
+          }
+        ],
+        "quotes": [],
+        "multiSelect": true
+      },
+      {
+        "label": "Question 5",
+        "text": "Compulsory health insurance is financed by contributions from insured individuals, which are uniform within a premium region and age group regardless of income (per-capita premium). Insured individuals in modest financial circumstances, as well as children and young people in education, are entitled to premium reductions. How should compulsory health insurance be primarily financed from an economic point of view?",
+        "type": "categorical",
+        "total": 113,
+        "options": [
+          {
+            "label": "Mainly through per-capita premiums",
+            "pct": 33.6
+          },
+          {
+            "label": "Mainly through income-dependent premiums",
+            "pct": 31
+          },
+          {
+            "label": "Mainly through risk-adjusted premiums",
+            "pct": 20.4
+          },
+          {
+            "label": "Mainly through general tax revenue",
+            "pct": 8
+          },
+          {
+            "label": "Other, namely ..",
+            "pct": 6.2
+          },
+          {
+            "label": "I prefer not to answer",
+            "pct": 0.9
+          }
+        ],
+        "quotes": []
+      }
+    ]
   },
   {
     "title": "Tariffs on Chinese Electric Vehicles",
@@ -12695,6 +13693,149 @@
             "text": "Even a second-best carbon price, such as the safeguard mechanism, will do more for incentives to invest than subsidies. The pull always works better than the push. Hydrogen has the potential to be an alternative fuel for peaking power and base-load power and should be seriously considered. There is consistent evidence that doing nothing will not get us to a containable temperature."
           }
         ]
+      }
+    ]
+  },
+  {
+    "title": "The German Debt Brake: Stability Anchor or Investment Blocker?",
+    "url": "https://www.ifo.de/DocDL/sd-2024-01-fuest-etal-oekonomenpanel-schuldenbremse.pdf",
+    "date": "December 8, 2023",
+    "panel": "Germany",
+    "source": "ifo-F.A.Z. Ökonomenpanel",
+    "topics": [
+      "Fiscal Policy",
+      "Public Debt"
+    ],
+    "questions": [
+      {
+        "label": "Question 1",
+        "text": "Following the Constitutional Court budget ruling of November 2023, should Germany's constitutional debt brake be reformed or abolished?",
+        "type": "categorical",
+        "total": 187,
+        "options": [
+          {
+            "label": "No (keep current debt brake)",
+            "pct": 48
+          },
+          {
+            "label": "Yes - reform it",
+            "pct": 44
+          },
+          {
+            "label": "Yes - abolish it",
+            "pct": 6
+          },
+          {
+            "label": "Don't know",
+            "pct": 2
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 2",
+        "text": "Do you support the federal government's plan to declare an emergency for 2023 and suspend the debt brake?",
+        "type": "categorical",
+        "total": 187,
+        "options": [
+          {
+            "label": "Yes",
+            "pct": 66
+          },
+          {
+            "label": "No",
+            "pct": 28
+          },
+          {
+            "label": "Don't know",
+            "pct": 6
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 3",
+        "text": "In which areas should federal government spending be cut? (coded open responses, multiple mentions allowed)",
+        "type": "categorical",
+        "total": 126,
+        "options": [
+          {
+            "label": "Subsidies (e.g. corporate & climate-harming subsidies)",
+            "pct": 63
+          },
+          {
+            "label": "Social spending (e.g. citizen's benefit)",
+            "pct": 52
+          },
+          {
+            "label": "Climate programs",
+            "pct": 25
+          },
+          {
+            "label": "Pensions",
+            "pct": 20
+          },
+          {
+            "label": "Public administration",
+            "pct": 11
+          },
+          {
+            "label": "Asylum spending",
+            "pct": 9
+          },
+          {
+            "label": "Foreign development aid",
+            "pct": 5
+          },
+          {
+            "label": "No spending cuts",
+            "pct": 2
+          }
+        ],
+        "quotes": [],
+        "multiSelect": true
+      },
+      {
+        "label": "Question 4",
+        "text": "In which areas should taxes or levies be increased? (coded open responses, multiple mentions allowed)",
+        "type": "categorical",
+        "total": 101,
+        "options": [
+          {
+            "label": "CO2 and other emissions taxes",
+            "pct": 37
+          },
+          {
+            "label": "Inheritance and gift taxes",
+            "pct": 30
+          },
+          {
+            "label": "Income tax (top brackets)",
+            "pct": 21
+          },
+          {
+            "label": "No tax increases",
+            "pct": 19
+          },
+          {
+            "label": "Eliminating tax breaks (e.g. company car privilege)",
+            "pct": 17
+          },
+          {
+            "label": "VAT (eliminating reduced-rate exemptions)",
+            "pct": 15
+          },
+          {
+            "label": "Wealth tax",
+            "pct": 11
+          },
+          {
+            "label": "Capital gains / capital income tax",
+            "pct": 6
+          }
+        ],
+        "quotes": [],
+        "multiSelect": true
       }
     ]
   },
@@ -17461,6 +18602,173 @@
     ]
   },
   {
+    "title": "Climate Law: Net Zero, Carbon Border Taxes, and Emissions Trading",
+    "url": "https://kof.ethz.ch/en/surveys/experts-surveys/economists-surveys/climate.html",
+    "date": "May 1, 2023",
+    "panel": "Switzerland",
+    "source": "KOF-NZZ Economists Survey (ETH Zurich)",
+    "topics": [
+      "Climate & Energy",
+      "Carbon Pricing"
+    ],
+    "questions": [
+      {
+        "label": "Question 1",
+        "text": "If Switzerland sets a net zero emissions target for 2050, do you think it will be able to achieve it with the measures contained in the counterproposal up for vote? I think Switzerland can",
+        "type": "categorical",
+        "total": 124,
+        "options": [
+          {
+            "label": "probably achieve this target",
+            "pct": 37.9
+          },
+          {
+            "label": "probably not achieve this target",
+            "pct": 31.5
+          },
+          {
+            "label": "not achieve this target",
+            "pct": 12.9
+          },
+          {
+            "label": "achieve this target",
+            "pct": 8.9
+          },
+          {
+            "label": "I prefer not to answer",
+            "pct": 8.9
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 2",
+        "text": "Switzerland counts emission reductions from climate protection projects abroad: According to the revised CO2 law (currently under consultation), in 2030 emissions should be 50 percent below 1990 levels, with two-thirds of the savings to be made domestically. For economic reasons, Switzerland should achieve",
+        "type": "categorical",
+        "total": 124,
+        "options": [
+          {
+            "label": "at least two-thirds of its emission reductions domestically, as proposed in the revised CO2 law for 2030",
+            "pct": 41.9
+          },
+          {
+            "label": "its emission reductions where costs are lowest in the world",
+            "pct": 32.3
+          },
+          {
+            "label": "its emission reductions entirely domestically",
+            "pct": 15.3
+          },
+          {
+            "label": "at least one third of its emission reductions domestically",
+            "pct": 5.6
+          },
+          {
+            "label": "I prefer not to answer",
+            "pct": 4.8
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 3",
+        "text": "Market-based instruments for reducing CO2 emissions include CO2 levies or CO2 certificates. Which of these two instruments do you consider more appropriate?",
+        "type": "categorical",
+        "total": 124,
+        "options": [
+          {
+            "label": "CO2 levies and CO2 certificates are equally appropriate",
+            "pct": 35.5
+          },
+          {
+            "label": "CO2 levies are more appropriate than CO2 certificates",
+            "pct": 32.3
+          },
+          {
+            "label": "CO2 certificates are more appropriate than CO2 levies",
+            "pct": 19.4
+          },
+          {
+            "label": "I prefer not to answer",
+            "pct": 8.9
+          },
+          {
+            "label": "Neither CO2 levies nor CO2 certificates are appropriate instruments",
+            "pct": 4
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 4",
+        "text": "If companies from countries with less ambitious climate targets export their goods to Switzerland, they may face a cost advantage over Swiss companies. Should Switzerland therefore introduce CO2 levies (border adjustment tax) on imports from such countries?",
+        "type": "categorical",
+        "total": 124,
+        "options": [
+          {
+            "label": "Yes, Switzerland should introduce such a border adjustment tax",
+            "pct": 74.8
+          },
+          {
+            "label": "No, Switzerland should not introduce such a border adjustment tax",
+            "pct": 17.1
+          },
+          {
+            "label": "I prefer not to answer",
+            "pct": 8.1
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 5",
+        "text": "If Swiss companies export their goods to countries with less ambitious climate targets, they may face a cost disadvantage. Should Switzerland therefore introduce subsidies for exports to such countries?",
+        "type": "categorical",
+        "total": 124,
+        "options": [
+          {
+            "label": "No, Switzerland should not introduce export subsidies",
+            "pct": 74.2
+          },
+          {
+            "label": "Yes, Switzerland should introduce such export subsidies",
+            "pct": 20
+          },
+          {
+            "label": "I prefer not to answer",
+            "pct": 5.8
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 6",
+        "text": "The emissions trading systems in Switzerland and the EU both cover parts of industry and aviation. Do you consider emissions trading to be an appropriate instrument for these and possibly other sectors of the economy, so that the coverage of the systems should be expanded, maintained or reduced? The instrument of emissions trading should",
+        "type": "categorical",
+        "total": 124,
+        "options": [
+          {
+            "label": "be expanded",
+            "pct": 72.4
+          },
+          {
+            "label": "be reduced",
+            "pct": 12.2
+          },
+          {
+            "label": "be maintained at about the current level of coverage",
+            "pct": 9.8
+          },
+          {
+            "label": "I prefer not to answer",
+            "pct": 5.7
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
     "title": "AI and Productivity Growth",
     "url": "https://kentclarkcenter.org/surveys/ai-and-productivity-growth-2/",
     "date": "April 27, 2023",
@@ -18115,6 +19423,198 @@
       }
     ],
     "source": "Clark Center"
+  },
+  {
+    "title": "The Swiss Banking Sector and the Takeover of Credit Suisse",
+    "url": "https://kof.ethz.ch/en/surveys/experts-surveys/economists-surveys/banking.html",
+    "date": "March 1, 2023",
+    "panel": "Switzerland",
+    "source": "KOF-NZZ Economists Survey (ETH Zurich)",
+    "topics": [
+      "Banking",
+      "Financial Regulation"
+    ],
+    "questions": [
+      {
+        "label": "Question 1",
+        "text": "In your opinion, which measure should have been best implemented in the crisis situation at Credit Suisse on the weekend of 18/19 March 2023?",
+        "type": "categorical",
+        "total": 167,
+        "options": [
+          {
+            "label": "Takeover by the state (and a possible subsequent sale)",
+            "pct": 46.7
+          },
+          {
+            "label": "Recovery and emergency procedures according to \"too-big-to-fail\" regulations",
+            "pct": 27.3
+          },
+          {
+            "label": "Takeover by UBS",
+            "pct": 18.8
+          },
+          {
+            "label": "Another solution",
+            "pct": 5.5
+          },
+          {
+            "label": "I prefer not to answer",
+            "pct": 1.8
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 2",
+        "text": "In your opinion, what is the overall impact of the Credit Suisse crisis and the solution by the involved Swiss institutions (government, SNB, FINMA, CS and UBS) on the international reputation of the Swiss financial centre? The international reputation of the Swiss financial centre has",
+        "type": "categorical",
+        "total": 167,
+        "options": [
+          {
+            "label": "rather deteriorated",
+            "pct": 53.9
+          },
+          {
+            "label": "deteriorated considerably",
+            "pct": 25.1
+          },
+          {
+            "label": "neither improved nor deteriorated",
+            "pct": 16.8
+          },
+          {
+            "label": "rather improved",
+            "pct": 3.6
+          },
+          {
+            "label": "I prefer not to answer",
+            "pct": 0.6
+          },
+          {
+            "label": "improved considerably",
+            "pct": 0
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 3a",
+        "text": "How does the takeover of Credit Suisse by UBS affect access to credit for Swiss firms and private individuals?",
+        "type": "categorical",
+        "total": 167,
+        "options": [
+          {
+            "label": "deteriorate",
+            "pct": 50.3
+          },
+          {
+            "label": "not change",
+            "pct": 48.5
+          },
+          {
+            "label": "improve",
+            "pct": 1.2
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 3b",
+        "text": "How does the takeover of Credit Suisse by UBS affect the stability of the Swiss banking sector?",
+        "type": "categorical",
+        "total": 167,
+        "options": [
+          {
+            "label": "deteriorate",
+            "pct": 68.7
+          },
+          {
+            "label": "not change",
+            "pct": 22.9
+          },
+          {
+            "label": "improve",
+            "pct": 8.4
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 3c",
+        "text": "How does the takeover of Credit Suisse by UBS affect the quality of services offered by the Swiss banking sector?",
+        "type": "categorical",
+        "total": 167,
+        "options": [
+          {
+            "label": "deteriorate",
+            "pct": 56.3
+          },
+          {
+            "label": "not change",
+            "pct": 42.5
+          },
+          {
+            "label": "improve",
+            "pct": 1.2
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 3d",
+        "text": "How does the takeover of Credit Suisse by UBS affect the cost efficiency of the Swiss banking sector?",
+        "type": "categorical",
+        "total": 167,
+        "options": [
+          {
+            "label": "deteriorate",
+            "pct": 45.8
+          },
+          {
+            "label": "not change",
+            "pct": 39.2
+          },
+          {
+            "label": "improve",
+            "pct": 15.1
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 4",
+        "text": "From UBS's point of view, do you think the Credit Suisse takeover is more of a good deal or a bad deal? Overall, the takeover is for the UBS",
+        "type": "categorical",
+        "total": 167,
+        "options": [
+          {
+            "label": "rather a good deal",
+            "pct": 50
+          },
+          {
+            "label": "a good deal",
+            "pct": 25.9
+          },
+          {
+            "label": "rather a bad deal",
+            "pct": 11.4
+          },
+          {
+            "label": "neither a good nor a bad deal",
+            "pct": 9
+          },
+          {
+            "label": "I prefer not to answer",
+            "pct": 3
+          },
+          {
+            "label": "a bad deal",
+            "pct": 0.6
+          }
+        ],
+        "quotes": []
+      }
+    ]
   },
   {
     "title": "Liability of Internet Publishers",
@@ -18865,6 +20365,158 @@
       }
     ],
     "source": "Clark Center"
+  },
+  {
+    "title": "Tax Policy Reform, Top Income Rates, and Bracket Creep",
+    "url": "https://www.ifo.de/DocDL/sd-2022-12-fuest-gruendler-etal-oekonomenpanel-steuererhoehungen.pdf",
+    "date": "December 6, 2022",
+    "panel": "Germany",
+    "source": "ifo-F.A.Z. Ökonomenpanel",
+    "topics": [
+      "Tax Policy",
+      "Fiscal Policy"
+    ],
+    "questions": [
+      {
+        "label": "Question 1",
+        "text": "Which measures do you favor to address the heightened strain on public budgets following COVID-19 and the war in Ukraine? (multiple selections allowed)",
+        "type": "categorical",
+        "total": 153,
+        "options": [
+          {
+            "label": "Reduce public spending",
+            "pct": 52
+          },
+          {
+            "label": "Increase taxes",
+            "pct": 43
+          },
+          {
+            "label": "Suspend the debt brake",
+            "pct": 37
+          },
+          {
+            "label": "Other measures",
+            "pct": 16
+          },
+          {
+            "label": "Continue current policy",
+            "pct": 9
+          },
+          {
+            "label": "Create additional off-budget special funds",
+            "pct": 6
+          }
+        ],
+        "quotes": [],
+        "multiSelect": true
+      },
+      {
+        "label": "Question 2",
+        "text": "Do you support a temporary increase in the 42% top income tax rate, as proposed by the German Council of Economic Experts?",
+        "type": "categorical",
+        "total": 153,
+        "options": [
+          {
+            "label": "No",
+            "pct": 52
+          },
+          {
+            "label": "Yes",
+            "pct": 46
+          },
+          {
+            "label": "Don't know",
+            "pct": 2
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 3",
+        "text": "Do you support introducing an energy solidarity surcharge (\"Energie-Soli\") on top earners?",
+        "type": "categorical",
+        "total": 153,
+        "options": [
+          {
+            "label": "No",
+            "pct": 56
+          },
+          {
+            "label": "Yes",
+            "pct": 40
+          },
+          {
+            "label": "Don't know",
+            "pct": 4
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 4",
+        "text": "Do you support the Inflation Adjustment Act passed by the Bundestag to offset bracket creep (\"Kalte Progression\") during high inflation?",
+        "type": "categorical",
+        "total": 153,
+        "options": [
+          {
+            "label": "Yes",
+            "pct": 76
+          },
+          {
+            "label": "No",
+            "pct": 12
+          },
+          {
+            "label": "Don't know",
+            "pct": 12
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 5",
+        "text": "Do you support temporarily postponing the Inflation Adjustment Act?",
+        "type": "categorical",
+        "total": 153,
+        "options": [
+          {
+            "label": "No",
+            "pct": 57
+          },
+          {
+            "label": "Yes",
+            "pct": 24
+          },
+          {
+            "label": "Don't know",
+            "pct": 19
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 6",
+        "text": "Should income tax brackets be automatically indexed to inflation to permanently prevent bracket creep (\"Tarif auf Rädern\")?",
+        "type": "categorical",
+        "total": 153,
+        "options": [
+          {
+            "label": "Yes",
+            "pct": 67
+          },
+          {
+            "label": "No",
+            "pct": 26
+          },
+          {
+            "label": "Don't know",
+            "pct": 7
+          }
+        ],
+        "quotes": []
+      }
+    ]
   },
   {
     "title": "Twitter",
@@ -19646,6 +21298,158 @@
     "source": "Clark Center"
   },
   {
+    "title": "Energy Crisis Policy: Nuclear Power, Price Caps, and Windfall Taxes",
+    "url": "https://www.ifo.de/DocDL/sd-2022-11-gruendler-etal-energiekrise-oekonomenpanel_0.pdf",
+    "date": "October 7, 2022",
+    "panel": "Germany",
+    "source": "ifo-F.A.Z. Ökonomenpanel",
+    "topics": [
+      "Energy Policy",
+      "Regulation"
+    ],
+    "questions": [
+      {
+        "label": "Question 1",
+        "text": "Which policy priorities should the German government focus on in response to surging electricity and gas prices? (multiple selections allowed)",
+        "type": "categorical",
+        "total": 178,
+        "options": [
+          {
+            "label": "Expand energy supply (e.g. new energy sources)",
+            "pct": 81
+          },
+          {
+            "label": "Incentivize household energy savings",
+            "pct": 77
+          },
+          {
+            "label": "Incentivize business energy savings",
+            "pct": 69
+          },
+          {
+            "label": "Provide financial relief to households",
+            "pct": 53
+          },
+          {
+            "label": "Provide financial relief to businesses",
+            "pct": 41
+          }
+        ],
+        "quotes": [],
+        "multiSelect": true
+      },
+      {
+        "label": "Question 2",
+        "text": "Which measures do you support to expand electricity and gas supply in Germany? (multiple selections allowed)",
+        "type": "categorical",
+        "total": 178,
+        "options": [
+          {
+            "label": "Keep remaining nuclear power plants operating past 2022",
+            "pct": 81
+          },
+          {
+            "label": "Cut regulations hindering renewable energy expansion",
+            "pct": 74
+          },
+          {
+            "label": "Build additional LNG terminals",
+            "pct": 71
+          },
+          {
+            "label": "Expand electricity transmission grids",
+            "pct": 70
+          },
+          {
+            "label": "Buy LNG, including from autocratic states",
+            "pct": 61
+          },
+          {
+            "label": "Restart decommissioned coal power plants",
+            "pct": 47
+          },
+          {
+            "label": "Financial subsidies for renewable energy",
+            "pct": 44
+          },
+          {
+            "label": "Lift the ban on fracking in Germany",
+            "pct": 42
+          }
+        ],
+        "quotes": [],
+        "multiSelect": true
+      },
+      {
+        "label": "Question 3",
+        "text": "If you support further energy-cost relief for households, in what form should relief be provided?",
+        "type": "categorical",
+        "total": 178,
+        "options": [
+          {
+            "label": "Direct cash transfers (Energiegeld)",
+            "pct": 68
+          },
+          {
+            "label": "Other",
+            "pct": 15
+          },
+          {
+            "label": "Electricity and gas price cap",
+            "pct": 14
+          },
+          {
+            "label": "Don't know",
+            "pct": 3
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 4",
+        "text": "Should energy utilities distressed by the energy crisis be nationalized?",
+        "type": "categorical",
+        "total": 178,
+        "options": [
+          {
+            "label": "Yes",
+            "pct": 55
+          },
+          {
+            "label": "No",
+            "pct": 26
+          },
+          {
+            "label": "Don't know",
+            "pct": 19
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 5",
+        "text": "Do you support introducing a windfall profit tax on producers of renewable, nuclear, and coal electricity?",
+        "type": "categorical",
+        "total": 178,
+        "options": [
+          {
+            "label": "Yes",
+            "pct": 46
+          },
+          {
+            "label": "No",
+            "pct": 43
+          },
+          {
+            "label": "Don't know",
+            "pct": 11
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
     "title": "Currency Depreciation",
     "url": "https://kentclarkcenter.org/surveys/currency-depreciation/",
     "date": "October 5, 2022",
@@ -20144,6 +21948,189 @@
       }
     ],
     "source": "Clark Center"
+  },
+  {
+    "title": "Swiss Pension System and OASI 21 (AHV 21) Reform",
+    "url": "https://kof.ethz.ch/en/surveys/experts-surveys/economists-surveys/ahv21.html",
+    "date": "September 1, 2022",
+    "panel": "Switzerland",
+    "source": "KOF-NZZ Economists Survey (ETH Zurich)",
+    "topics": [
+      "Pensions",
+      "Fiscal Policy"
+    ],
+    "questions": [
+      {
+        "label": "Question 1",
+        "text": "From an economic point of view, do the positive or negative aspects of the overall OASI 21 (AHV 21) pension reform package (reference age 65, flexible retirement, and +0.4 percentage point VAT) outweigh?",
+        "type": "categorical",
+        "total": 133,
+        "options": [
+          {
+            "label": "The positive aspects outweigh",
+            "pct": 48.9
+          },
+          {
+            "label": "The positive aspects outweigh somewhat",
+            "pct": 30.1
+          },
+          {
+            "label": "Positive and negative aspects balance each other out",
+            "pct": 9
+          },
+          {
+            "label": "The negative aspects outweigh somewhat",
+            "pct": 6
+          },
+          {
+            "label": "The negative aspects outweigh",
+            "pct": 3
+          },
+          {
+            "label": "Prefer not to answer",
+            "pct": 3
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 2",
+        "text": "With the old-age dependency ratio rising from 32 to 46, how should Switzerland's public pension system (OASI / AHV) be brought back into financial balance? Mainly through...",
+        "type": "categorical",
+        "total": 133,
+        "options": [
+          {
+            "label": "an increase in the ordinary retirement age",
+            "pct": 63.2
+          },
+          {
+            "label": "higher revenues from federal contributions or VAT",
+            "pct": 13.5
+          },
+          {
+            "label": "higher revenues through wage contributions",
+            "pct": 12
+          },
+          {
+            "label": "other measures",
+            "pct": 6.8
+          },
+          {
+            "label": "lower pensions",
+            "pct": 4.5
+          },
+          {
+            "label": "I prefer not to answer",
+            "pct": 0
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 3",
+        "text": "The Swiss pension system is based on both the pay-as-you-go (first pillar, OASI) and the capital-funded system (second pillar, pension fund). How do you assess the current balance? Should the weighting between these two elements be shifted or not? From an economic point of view, I would...",
+        "type": "categorical",
+        "total": 133,
+        "options": [
+          {
+            "label": "leave the weighting more or less unchanged",
+            "pct": 59.4
+          },
+          {
+            "label": "give more weight to the capital-funded system",
+            "pct": 22.6
+          },
+          {
+            "label": "give more weight to the pay-as-you-go system",
+            "pct": 12
+          },
+          {
+            "label": "I prefer not to answer",
+            "pct": 6
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 4",
+        "text": "In the second pillar (pension fund), the minimum conversion rate determines how much of the money saved will be paid out as a pension each year after the ordinary retirement age. In the compulsory part, this rate is 6.8 percent; the Federal Council wants to lower it to 6 percent. How should adjustments to the minimum conversion rate be handled in general? The minimum conversion rate on the compulsory part should...",
+        "type": "categorical",
+        "total": 133,
+        "options": [
+          {
+            "label": "follow an automatism",
+            "pct": 66.9
+          },
+          {
+            "label": "be adjusted by law as has been the case until now",
+            "pct": 26.3
+          },
+          {
+            "label": "I prefer not to answer",
+            "pct": 4.5
+          },
+          {
+            "label": "be dropped and set by the pension funds",
+            "pct": 2.3
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 5",
+        "text": "The pension initiative of the Young Liberals contains a rule-based adjustment of the retirement age. The retirement age would automatically be adjusted depending on the life expectancy of the Swiss resident population. Regardless of the concrete design of the rule, how should adjustments to the ordinary retirement age be made? The ordinary retirement age should...",
+        "type": "categorical",
+        "total": 133,
+        "options": [
+          {
+            "label": "follow an automatism depending on life expectancy",
+            "pct": 56.4
+          },
+          {
+            "label": "be adjusted by law",
+            "pct": 39.8
+          },
+          {
+            "label": "I prefer not to answer",
+            "pct": 3.8
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 6",
+        "text": "The SNB initiative of the Swiss Trade Union Federation (SGB) demands that if the Swiss National Bank makes a high balance sheet profit, part of it should be credited to the OASI (AHV) compensation fund. The current distribution to the Confederation and the cantons would remain unaffected. From an economic point of view, do the positive or negative aspects of this SNB initiative outweigh?",
+        "type": "categorical",
+        "total": 133,
+        "options": [
+          {
+            "label": "The negative aspects outweigh",
+            "pct": 38.3
+          },
+          {
+            "label": "The negative aspects outweigh somewhat",
+            "pct": 19.5
+          },
+          {
+            "label": "The positive aspects outweigh somewhat",
+            "pct": 15
+          },
+          {
+            "label": "The positive aspects outweigh",
+            "pct": 12.8
+          },
+          {
+            "label": "Prefer not to answer",
+            "pct": 7.5
+          },
+          {
+            "label": "Positive and negative aspects balance each other out",
+            "pct": 6.8
+          }
+        ],
+        "quotes": []
+      }
+    ]
   },
   {
     "title": "Is education or immigration the answer to our skills shortage? We asked 50 economists",
@@ -21042,6 +23029,103 @@
       }
     ],
     "source": "Clark Center"
+  },
+  {
+    "title": "Trade with Autocracies, Supply Chain Regulation, and Russian Energy Tariffs",
+    "url": "https://www.ifo.de/DocDL/sd-2022-07-baur-etal-handel-autokratie.pdf",
+    "date": "June 7, 2022",
+    "panel": "Germany",
+    "source": "ifo-F.A.Z. Ökonomenpanel",
+    "topics": [
+      "Trade",
+      "Sanctions & Supply Chains"
+    ],
+    "questions": [
+      {
+        "label": "Question 1",
+        "text": "Is Germany too dependent on the global economy?",
+        "type": "categorical",
+        "total": 158,
+        "options": [
+          {
+            "label": "No",
+            "pct": 57
+          },
+          {
+            "label": "Yes",
+            "pct": 34
+          },
+          {
+            "label": "Don't know",
+            "pct": 9
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 2",
+        "text": "Will Germany's Supply Chain Due Diligence Act (Lieferkettensorgfaltspflichtengesetz) make foreign business harder for affected German companies?",
+        "type": "categorical",
+        "total": 158,
+        "options": [
+          {
+            "label": "Yes",
+            "pct": 78
+          },
+          {
+            "label": "No",
+            "pct": 15
+          },
+          {
+            "label": "Don't know",
+            "pct": 7
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 3",
+        "text": "Should German foreign economic policy restrict trade relations with autocracies?",
+        "type": "categorical",
+        "total": 158,
+        "options": [
+          {
+            "label": "Yes",
+            "pct": 57
+          },
+          {
+            "label": "No",
+            "pct": 36
+          },
+          {
+            "label": "Don't know",
+            "pct": 7
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 4",
+        "text": "Would high EU tariffs on Russian energy imports be an effective measure to reduce payments to Russia while minimizing impacts on Europe's energy supply?",
+        "type": "categorical",
+        "total": 158,
+        "options": [
+          {
+            "label": "Yes",
+            "pct": 70
+          },
+          {
+            "label": "No",
+            "pct": 23
+          },
+          {
+            "label": "Don't know",
+            "pct": 7
+          }
+        ],
+        "quotes": []
+      }
+    ]
   },
   {
     "title": "Stablecoins",
@@ -25096,6 +27180,213 @@
       }
     ],
     "source": "Clark Center"
+  },
+  {
+    "title": "Income and Wealth Inequality and the 99% Capital Tax Initiative",
+    "url": "https://kof.ethz.ch/en/surveys/experts-surveys/economists-surveys/ungleichheit.html",
+    "date": "September 1, 2021",
+    "panel": "Switzerland",
+    "source": "KOF-NZZ Economists Survey (ETH Zurich)",
+    "topics": [
+      "Inequality",
+      "Tax Policy"
+    ],
+    "questions": [
+      {
+        "label": "Question 1",
+        "text": "Up to now, due to the Covid-19 pandemic inequality of disposable income in Switzerland has",
+        "type": "categorical",
+        "total": 142,
+        "options": [
+          {
+            "label": "increased",
+            "pct": 65.5
+          },
+          {
+            "label": "remained about the same",
+            "pct": 26.1
+          },
+          {
+            "label": "strongly increased",
+            "pct": 4.2
+          },
+          {
+            "label": "I prefer not to answer",
+            "pct": 2.8
+          },
+          {
+            "label": "decreased",
+            "pct": 1.4
+          },
+          {
+            "label": "strongly decreased",
+            "pct": 0
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 2",
+        "text": "In the long run and without additional active countermeasures by economic policy (ceteris paribus), the Covid-19 pandemic will cause inequality of disposable income in Switzerland (compared to a scenario without a pandemic) to",
+        "type": "categorical",
+        "total": 142,
+        "options": [
+          {
+            "label": "increase",
+            "pct": 53.5
+          },
+          {
+            "label": "remain about the same",
+            "pct": 38.7
+          },
+          {
+            "label": "increase strongly",
+            "pct": 4.2
+          },
+          {
+            "label": "decrease",
+            "pct": 2.1
+          },
+          {
+            "label": "I prefer not to answer",
+            "pct": 1.4
+          },
+          {
+            "label": "decrease strongly",
+            "pct": 0
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 3",
+        "text": "The current level of income inequality in Switzerland has the following effect on long-term economic development:",
+        "type": "categorical",
+        "total": 142,
+        "options": [
+          {
+            "label": "a rather growth-inhibiting effect",
+            "pct": 33.3
+          },
+          {
+            "label": "no effect",
+            "pct": 31.9
+          },
+          {
+            "label": "a rather growth-promoting effect",
+            "pct": 22.7
+          },
+          {
+            "label": "I prefer not to answer",
+            "pct": 7.1
+          },
+          {
+            "label": "a growth-inhibiting effect",
+            "pct": 3.5
+          },
+          {
+            "label": "a growth-promoting effect",
+            "pct": 1.4
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 4",
+        "text": "The current level of wealth inequality in Switzerland has the following effect on long-term economic development:",
+        "type": "categorical",
+        "total": 142,
+        "options": [
+          {
+            "label": "a rather growth-inhibiting effect",
+            "pct": 39
+          },
+          {
+            "label": "no effect",
+            "pct": 30.5
+          },
+          {
+            "label": "a rather growth-promoting effect",
+            "pct": 14.9
+          },
+          {
+            "label": "a growth-inhibiting effect",
+            "pct": 9.9
+          },
+          {
+            "label": "I prefer not to answer",
+            "pct": 5
+          },
+          {
+            "label": "a growth-promoting effect",
+            "pct": 0.7
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 5",
+        "text": "The 99% Initiative calls for capital income to be taxed 1.5 times as much as labor income above an exemption amount to be determined by the legislature. Currently, in Switzerland taxation of total income generally does not distinguish between individual elements or sources (exceptions are dividends and other income from qualifying investments, which are taxed at a lower rate). From an economic perspective, should capital income be taxed more heavily, equally, or less heavily than labor income? From an economic perspective,",
+        "type": "categorical",
+        "total": 142,
+        "options": [
+          {
+            "label": "capital and labor income should be taxed equally",
+            "pct": 38.7
+          },
+          {
+            "label": "capital income should be taxed somewhat more heavily",
+            "pct": 28.2
+          },
+          {
+            "label": "capital income should be taxed more heavily",
+            "pct": 14.8
+          },
+          {
+            "label": "labor income should be taxed somewhat more heavily",
+            "pct": 9.2
+          },
+          {
+            "label": "labor income should be taxed more heavily",
+            "pct": 4.9
+          },
+          {
+            "label": "I prefer not to answer",
+            "pct": 4.2
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 6",
+        "text": "Which type of instruments should be given a higher weight to reduce a too high level of inequality, or should both be weighted equally, or should both not be used at all?",
+        "type": "categorical",
+        "total": 142,
+        "options": [
+          {
+            "label": "Weight both instruments approximately equally",
+            "pct": 36.7
+          },
+          {
+            "label": "Higher weight to tax policy instruments",
+            "pct": 30.2
+          },
+          {
+            "label": "Higher weight to non-tax policy instruments",
+            "pct": 21.6
+          },
+          {
+            "label": "Neither of the two instruments should be used",
+            "pct": 6.5
+          },
+          {
+            "label": "I prefer not to answer",
+            "pct": 5
+          }
+        ],
+        "quotes": []
+      }
+    ]
   },
   {
     "title": "Competition in Labor Markets",
@@ -29549,6 +31840,283 @@
     ]
   },
   {
+    "title": "EU Free Movement of Persons and Immigration (Limitation Initiative)",
+    "url": "https://kof.ethz.ch/en/surveys/experts-surveys/economists-surveys/limitation-initiative.html",
+    "date": "September 1, 2020",
+    "panel": "Switzerland",
+    "source": "KOF-NZZ Economists Survey (ETH Zurich)",
+    "topics": [
+      "Immigration",
+      "Labor Markets"
+    ],
+    "questions": [
+      {
+        "label": "Question 1",
+        "text": "From an economic point of view, if you compare the regime of an “autonomous regulation of immigration” with the regime of “free movement of persons” under the assumption that the remaining bilateral agreements are retained: How do you assess the autonomous regulation compared to the free movement of persons? From an economic point of view, the autonomous regulation is",
+        "type": "categorical",
+        "total": 209,
+        "options": [
+          {
+            "label": "clearly disadvantageous",
+            "pct": 47.4
+          },
+          {
+            "label": "somewhat disadvantageous",
+            "pct": 24.6
+          },
+          {
+            "label": "clearly advantageous",
+            "pct": 10.4
+          },
+          {
+            "label": "somewhat advantageous",
+            "pct": 8.5
+          },
+          {
+            "label": "neither advantageous nor disadvantageous",
+            "pct": 7.1
+          },
+          {
+            "label": "I prefer not to answer",
+            "pct": 1.9
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 2",
+        "text": "If the agreement on the free movement of persons with the EU is terminated, the continuance of the bilateral treaties with the EU could be at stake. In your opinion, how do the bilateral agreements affect the economic prosperity per capita of persons already resident in Switzerland? The impact of the bilateral agreements is",
+        "type": "categorical",
+        "total": 209,
+        "options": [
+          {
+            "label": "clearly positive",
+            "pct": 74.4
+          },
+          {
+            "label": "somewhat positive",
+            "pct": 12.3
+          },
+          {
+            "label": "clearly negative",
+            "pct": 5.7
+          },
+          {
+            "label": "neither positive nor negative",
+            "pct": 4.7
+          },
+          {
+            "label": "somewhat negative",
+            "pct": 2.4
+          },
+          {
+            "label": "I prefer not to answer",
+            "pct": 0.5
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 3a",
+        "text": "Effect of EU free movement of persons on hourly wages of local employees in low-wage jobs:",
+        "type": "categorical",
+        "total": 209,
+        "options": [
+          {
+            "label": "somewhat negative",
+            "pct": 35.1
+          },
+          {
+            "label": "neither positive nor negative",
+            "pct": 31.8
+          },
+          {
+            "label": "somewhat positive",
+            "pct": 12.3
+          },
+          {
+            "label": "clearly negative",
+            "pct": 11.4
+          },
+          {
+            "label": "clearly positive",
+            "pct": 5.7
+          },
+          {
+            "label": "I prefer not to answer",
+            "pct": 3.8
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 3b",
+        "text": "Effect of EU free movement of persons on hourly wages of local employees in medium-wage jobs:",
+        "type": "categorical",
+        "total": 209,
+        "options": [
+          {
+            "label": "neither positive nor negative",
+            "pct": 39.8
+          },
+          {
+            "label": "somewhat positive",
+            "pct": 27.5
+          },
+          {
+            "label": "somewhat negative",
+            "pct": 17.1
+          },
+          {
+            "label": "clearly positive",
+            "pct": 8.1
+          },
+          {
+            "label": "I prefer not to answer",
+            "pct": 4.3
+          },
+          {
+            "label": "clearly negative",
+            "pct": 3.3
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 3c",
+        "text": "Effect of EU free movement of persons on hourly wages of local employees in high-wage jobs:",
+        "type": "categorical",
+        "total": 209,
+        "options": [
+          {
+            "label": "somewhat positive",
+            "pct": 31.3
+          },
+          {
+            "label": "neither positive nor negative",
+            "pct": 27.5
+          },
+          {
+            "label": "clearly positive",
+            "pct": 22.7
+          },
+          {
+            "label": "somewhat negative",
+            "pct": 11.8
+          },
+          {
+            "label": "I prefer not to answer",
+            "pct": 4.3
+          },
+          {
+            "label": "clearly negative",
+            "pct": 2.4
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 4a",
+        "text": "In the short term, is EU immigration under free movement of persons a fiscal relief or burden for the Swiss social security system?",
+        "type": "categorical",
+        "total": 209,
+        "options": [
+          {
+            "label": "somewhat a relief",
+            "pct": 33
+          },
+          {
+            "label": "a considerable relief",
+            "pct": 27.8
+          },
+          {
+            "label": "neither a relief nor a burden",
+            "pct": 26.3
+          },
+          {
+            "label": "somewhat a burden",
+            "pct": 6.7
+          },
+          {
+            "label": "I prefer not to answer",
+            "pct": 3.8
+          },
+          {
+            "label": "a considerable burden",
+            "pct": 2.4
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 4b",
+        "text": "In the long term, is EU immigration under free movement of persons a fiscal relief or burden for the Swiss social security system?",
+        "type": "categorical",
+        "total": 209,
+        "options": [
+          {
+            "label": "a considerable relief",
+            "pct": 28.1
+          },
+          {
+            "label": "somewhat a relief",
+            "pct": 28.1
+          },
+          {
+            "label": "neither a relief nor a burden",
+            "pct": 26.2
+          },
+          {
+            "label": "somewhat a burden",
+            "pct": 9
+          },
+          {
+            "label": "I prefer not to answer",
+            "pct": 4.8
+          },
+          {
+            "label": "a considerable burden",
+            "pct": 3.8
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 5",
+        "text": "Does the free movement of persons accelerate or delay structural change of the Swiss economy? Structural change is",
+        "type": "categorical",
+        "total": 209,
+        "options": [
+          {
+            "label": "somewhat accelerated",
+            "pct": 43.3
+          },
+          {
+            "label": "clearly accelerated",
+            "pct": 27.6
+          },
+          {
+            "label": "neither accelerated nor delayed",
+            "pct": 19
+          },
+          {
+            "label": "somewhat delayed",
+            "pct": 6.7
+          },
+          {
+            "label": "clearly delayed",
+            "pct": 1.9
+          },
+          {
+            "label": "I prefer not to answer",
+            "pct": 1.4
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
     "title": "Government Debt during the COVID19 Crisis",
     "url": "https://esacentral.org.au/polls-item/39930/government-debt-during-the-covid19-crisis/?type_fr=902",
     "date": "August 1, 2020",
@@ -30155,6 +32723,229 @@
             "conf": 9
           }
         ]
+      }
+    ]
+  },
+  {
+    "title": "Corona Crisis, Fiscal Stimulus, and the Swiss Debt Brake",
+    "url": "https://kof.ethz.ch/en/surveys/experts-surveys/economists-surveys/covid.html",
+    "date": "June 1, 2020",
+    "panel": "Switzerland",
+    "source": "KOF-NZZ Economists Survey (ETH Zurich)",
+    "topics": [
+      "Fiscal Policy",
+      "Public Debt"
+    ],
+    "questions": [
+      {
+        "label": "Question 1",
+        "text": "During the pandemic, the Swiss state introduced various measures to support the economy. For example, it has provided guarantees for bridging credits, expanded support for short-time work, introduced a compensation scheme for the self-employed and provided financial support for particularly hard-hit companies. In your opinion, the total amount of support provided by the state during the pandemic has so far been",
+        "type": "categorical",
+        "total": 167,
+        "options": [
+          {
+            "label": "just right",
+            "pct": 42.5
+          },
+          {
+            "label": "rather too low",
+            "pct": 36.5
+          },
+          {
+            "label": "too low",
+            "pct": 9.6
+          },
+          {
+            "label": "rather too large",
+            "pct": 6.6
+          },
+          {
+            "label": "I prefer not to answer",
+            "pct": 4.2
+          },
+          {
+            "label": "too large",
+            "pct": 0.6
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 2",
+        "text": "Some countries have initiated fiscal programmes to stimulate the economy this year. A proposal for Switzerland to launch a fiscal programme is, in your opinion,",
+        "type": "categorical",
+        "total": 167,
+        "options": [
+          {
+            "label": "to be supported",
+            "pct": 24
+          },
+          {
+            "label": "rather to be supported",
+            "pct": 23.4
+          },
+          {
+            "label": "rather to be rejected",
+            "pct": 19.2
+          },
+          {
+            "label": "to be rejected",
+            "pct": 16.2
+          },
+          {
+            "label": "neither to be supported nor rejected",
+            "pct": 15.6
+          },
+          {
+            "label": "I prefer not to answer",
+            "pct": 1.8
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 3",
+        "text": "The support measures cause high deficits and an increase in nominal federal debt. According to the Swiss debt brake, the deficit on the so-called amortisation account should be paid off within six years through structural surpluses in the ordinary budget. In special cases, the Federal Assembly can extend the deadline for debt reduction. From an economic point of view, how should the central government best deal with the increase in debt caused by the crisis?",
+        "type": "categorical",
+        "total": 167,
+        "options": [
+          {
+            "label": "Allow extension of the deadline, and budget and realise structural surpluses that are not quite so high",
+            "pct": 42.8
+          },
+          {
+            "label": "Allow an increase in debt by suspending the debt brake",
+            "pct": 26.5
+          },
+          {
+            "label": "Budget and realise structural surpluses only when the decline in public debt realised since the introductio of the debt brake (as recorded in the compensation account) has been fully reversed",
+            "pct": 19.3
+          },
+          {
+            "label": "No extension of the deadline, but budget and realise high structural surpluses",
+            "pct": 6
+          },
+          {
+            "label": "I prefer not to answer",
+            "pct": 5.4
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 4",
+        "text": "For a swift reduction of the Confederation's nominal debt, expenditures would have to be reduced or revenues would have to be increased. Which measure would be most suitable from an economic point of view?",
+        "type": "categorical",
+        "total": 167,
+        "options": [
+          {
+            "label": "Increase in profit tax",
+            "pct": 26.3
+          },
+          {
+            "label": "Reductions in expenditures for public administration",
+            "pct": 19.8
+          },
+          {
+            "label": "Other measures",
+            "pct": 18
+          },
+          {
+            "label": "Increase in value added tax",
+            "pct": 15
+          },
+          {
+            "label": "Increase in income tax",
+            "pct": 11.4
+          },
+          {
+            "label": "I prefer not to answer",
+            "pct": 7.2
+          },
+          {
+            "label": "Reductions in expenditures for social security",
+            "pct": 2.4
+          },
+          {
+            "label": "Reductions in expenditures for education and research",
+            "pct": 0
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 5",
+        "text": "In 2019, and thus before the Corona crisis, Switzerland had a public debt ratio (according to the Maastricht definition) of around 26 percent of GDP. As a result of the exceptional measures introduced during the pandemic, the ratio rose to over 30 percent. What public debt ratio should a country as Switzerland aim for in the medium to long term?",
+        "type": "categorical",
+        "total": 167,
+        "options": [
+          {
+            "label": "21% to 40%",
+            "pct": 35.9
+          },
+          {
+            "label": "The state should not aim for a specific ratio",
+            "pct": 32.9
+          },
+          {
+            "label": "41% to 60%",
+            "pct": 19.8
+          },
+          {
+            "label": "1% to 20%",
+            "pct": 6
+          },
+          {
+            "label": "I prefer not to answer",
+            "pct": 3
+          },
+          {
+            "label": "61% to 100%",
+            "pct": 1.8
+          },
+          {
+            "label": "0%",
+            "pct": 0.6
+          },
+          {
+            "label": "Over 100%",
+            "pct": 0
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Question 6",
+        "text": "The Swiss National Bank (SNB) wants to distribute up to CHF 6 billion annually to the Confederation and the cantons. Should the Confederation earmark its part of the profit disbursement for debt reduction? In your view, such earmarking is",
+        "type": "categorical",
+        "total": 167,
+        "options": [
+          {
+            "label": "to be rejected",
+            "pct": 25.3
+          },
+          {
+            "label": "rather to be supported",
+            "pct": 21.7
+          },
+          {
+            "label": "to be supported",
+            "pct": 17.5
+          },
+          {
+            "label": "neither to be supported nor rejected",
+            "pct": 13.3
+          },
+          {
+            "label": "rather to be rejected",
+            "pct": 12.7
+          },
+          {
+            "label": "I prefer not to answer",
+            "pct": 9.6
+          }
+        ],
+        "quotes": []
       }
     ]
   },
