@@ -14,9 +14,9 @@ A lot of the best expert consensus surveys are scattered across separate univers
 
 ## Archive Coverage
 
-Currently consolidates **796 surveys** and **2,068 propositions** across **8 disciplines** and **38 panels**:
+Currently consolidates **798 surveys** and **2,074 propositions** across **8 disciplines** and **39 panels**:
 
-### 1. Economics (15 Panels)
+### 1. Economics (16 Panels)
 - **US, Europe, and Finance** — [Kent A. Clark Center Forum (IGM)](https://kentclarkcenter.org/) *(auto-updated monthly)*
 - **FT–Booth Policy** — [FT–Booth US Macroeconomists Survey](https://kentclarkcenter.org/surveys/ft-booth-us-macroeconomists-survey/) *(structural policy questions only; calendar forecasts excluded)*
 - **AEA Policy Surveys (1990–2021)** — [Geide-Stevenson & La Parra-Pérez (2021)](https://www.aeaweb.org/conference/2022/preliminary/paper/HBhGyFD7) *(46 classic propositions with 1990–2021 trends)*, [Whaples (2009)](https://econjwatch.org/articles/the-policy-views-of-american-economic-association-members-the-results-of-a-new-survey), and [Davis & Figgins (2009)](https://econjwatch.org/articles/do-economists-believe-american-democracy-is-working)
@@ -29,6 +29,7 @@ Currently consolidates **796 surveys** and **2,068 propositions** across **8 dis
 - **Switzerland** — [KOF–NZZ Economists Survey (ETH Zurich)](https://kof.ethz.ch/en/surveys/experts-surveys/economists-surveys.html)
 - **Australia** — [ESA National Economic Panel](https://esacentral.org.au/polls)
 - **New Zealand** — [New Zealand Economics Experts Survey (NZEES)](https://www.nzae.org.nz/news/new-zealand-economics-experts-survey/)
+- **European Economic Panel (PEI & IfW Kiel)** — [Polish Economic Institute & Kiel Institute](https://pie.net.pl/en/european-economist-new-fiscal-rules-will-boost-investments-but-debt-will-be-challenge/) *(European economists across academia, think tanks & banking on EU fiscal rules, debt, green investment, China decoupling & de-dollarisation, with named quotes)*
 - **Czech Economists** — [Šťastný (2011, *Prague Economic Papers*)](https://doi.org/10.18267/j.pep.405) *(N=182 Czech Economic Association & university economists across 22 policy propositions)*
 
 ### 2. Political Science & International Relations (4 Panels)

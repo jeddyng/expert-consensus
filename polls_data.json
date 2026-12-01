@@ -73183,5 +73183,259 @@
         "quotes": []
       }
     ]
+  },
+  {
+    "title": "EU Fiscal Rules Reform: Public Debt, Green Investment & Restrictive Alternatives",
+    "url": "https://pie.net.pl/en/european-economist-new-fiscal-rules-will-boost-investments-but-debt-will-be-challenge/",
+    "date": "March 15, 2023",
+    "discipline": "Economics",
+    "panel": "European Economic Panel (PEI & IfW Kiel)",
+    "source": "Polish Economic Institute & Kiel Institute (IfW Kiel, N=58)",
+    "topics": [
+      "EU Fiscal Rules",
+      "Public Debt",
+      "Green Transition Investment"
+    ],
+    "questions": [
+      {
+        "label": "Question 1 · Flexible Fiscal Rules & Higher Public Debt",
+        "text": "The European Commission's proposed more flexible EU fiscal rules will result in accepting higher public debt-to-GDP ratios due to weaker enforcement rather than effectively reducing debt (51% agree, 17% believe rules will reduce debt, 32% abstained/uncertain).",
+        "consensus": {
+          "sa": 0,
+          "a": 30,
+          "u": 19,
+          "d": 10,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 58,
+          "p_sa": 0,
+          "p_a": 51,
+          "p_u": 32,
+          "p_d": 17,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Agree"
+        },
+        "quotes": [
+          {
+            "author": "Bojan Ivanc",
+            "affil": "Chamber of Commerce & Industry of Slovenia",
+            "vote": "Agree",
+            "text": "As countries have more fiscal space, they will use it."
+          },
+          {
+            "author": "Jeromin Zettelmeyer",
+            "affil": "Director, Bruegel",
+            "vote": "Disagree",
+            "text": "The current framework is dysfunctional. Enforcement and transparency are both better."
+          },
+          {
+            "author": "Klaus-Jürgen Gern",
+            "affil": "Kiel Institute for the World Economy (IfW Kiel)",
+            "vote": "Uncertain",
+            "text": "Increased flexibility can potentially improve economic outcomes but is prone to political interference and raises the risk that ultimately irresponsible fiscal policies can be pursued."
+          }
+        ]
+      },
+      {
+        "label": "Question 2 · Accelerating Public & Green-Transition Investments",
+        "text": "The European Commission's proposed EU fiscal rules are likely to stimulate and accelerate public investments, such as in the green transition (Banking sector: 74% agree vs. Academia & think tanks: ~50% agree).",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 58,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 60,
+            "count": 35
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 40,
+            "count": 23
+          }
+        ],
+        "quotes": [
+          {
+            "author": "Jaromir Baxa",
+            "affil": "Charles University in Prague",
+            "vote": "Uncertain",
+            "text": "That depends very much on quality of governance and the ability to use the additional resources for investment."
+          },
+          {
+            "author": "Jakub Rybacki",
+            "affil": "Polish Economic Institute (PEI)",
+            "vote": "Uncertain",
+            "text": "The challenge is to simultaneously reduce debt and provide fiscal space for increased investments. Achieving these two goals at once may prove very difficult."
+          }
+        ]
+      },
+      {
+        "label": "Question 3 · Restrictive Fiscal Rules (Lindner Proposal) & EU GDP Growth",
+        "text": "A more restrictive EU fiscal reform with systematic debt reduction and binding Medium Term Objectives (0.5–1.0% of GDP, proposed by Germany's Finance Minister) would have a positive effect on the EU's potential GDP growth (Academia: 28% agree vs. Banking sector: 11% agree).",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 58,
+        "options": [
+          {
+            "label": "Neutral or disagree",
+            "pct": 83,
+            "count": 48
+          },
+          {
+            "label": "Agree",
+            "pct": 17,
+            "count": 10
+          }
+        ],
+        "quotes": [
+          {
+            "author": "Eric Monnet",
+            "affil": "Paris School of Economics",
+            "vote": "Disagree",
+            "text": "I am not against reducing public debt and the fiscal deficit. I think that many government subsidies are useless and many taxes too low... but Lindner's proposal is far too rigid."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Trade Decoupling from China, Reshoring, BRICS Enlargement & De-Dollarisation",
+    "url": "https://pie.net.pl/wp-content/uploads/2023/11/2023_11_30_Trade-decoupling-and-limited-de-dollarisation-are-on-the-horizon.pdf",
+    "date": "November 30, 2023",
+    "discipline": "Economics",
+    "panel": "European Economic Panel (PEI & IfW Kiel)",
+    "source": "Polish Economic Institute & Kiel Institute (IfW Kiel)",
+    "topics": [
+      "International Trade",
+      "De-Dollarisation",
+      "EU-China & German Economy"
+    ],
+    "questions": [
+      {
+        "label": "Question 1 · Reshoring & the EU–China Trade Deficit",
+        "text": "Supply-chain reshoring and diversification away from China will help reduce the trade deficit between the European Union and China.",
+        "consensus": {
+          "sa": 0,
+          "a": 28,
+          "u": 16,
+          "d": 14,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 58,
+          "p_sa": 0,
+          "p_a": 48,
+          "p_u": 28,
+          "p_d": 24,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Lean Agree"
+        },
+        "quotes": [
+          {
+            "author": "Klaus-Jürgen Gern",
+            "affil": "Kiel Institute for the World Economy (IfW Kiel)",
+            "vote": "Uncertain",
+            "text": "Even if the EU can reduce the share of (direct) imports from China, Chinese value added may still be incorporated in many imports now sourced from elsewhere."
+          },
+          {
+            "author": "Jan Hagemejer",
+            "affil": "CASE Research",
+            "vote": "Agree",
+            "text": "If Europe manages to reshore substantially, we can expect an improvement in the trade balance. However, limited resources would largely prevent Europe from any large-scale reshoring exercise."
+          },
+          {
+            "author": "Pavel Štěpánek",
+            "affil": "Former Bank Board Member, Czech National Bank",
+            "vote": "Disagree",
+            "text": "The geographical location of investment will always be strongly influenced by efficiency and return prospects. Protective barriers would become harmful to the EU in the first place."
+          }
+        ]
+      },
+      {
+        "label": "Question 2 · Impact of BRICS Enlargement on USD & EUR Global Reserve Share",
+        "text": "How will BRICS enlargement affect the share of the US Dollar (USD) and Euro (EUR) in global foreign exchange reserves?",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 58,
+        "options": [
+          {
+            "label": "No impact at all on USD/EUR reserve share",
+            "pct": 52
+          },
+          {
+            "label": "Slight decrease in USD/EUR reserve importance",
+            "pct": 38
+          },
+          {
+            "label": "Substantial decline / other",
+            "pct": 10
+          }
+        ],
+        "quotes": [
+          {
+            "author": "Debby Lanser",
+            "affil": "CPB Netherlands Bureau for Economic Policy Analysis",
+            "vote": "Slight decrease",
+            "text": "I expect a slight decrease, but no major shifts in the prevalence of EUR and in particular USD. The USD is unique and cannot be replaced in the foreseeable future."
+          },
+          {
+            "author": "Gunter Deuber",
+            "affil": "Head of Research, Raiffeisen Bank",
+            "vote": "No impact at all",
+            "text": "The EUR and USD are unrivalled when it comes to liquid reserve assets, convertibility and global banking sector exposure."
+          },
+          {
+            "author": "Jan-Egbert Sturm",
+            "affil": "ETH Zurich & Director, KOF Institute",
+            "vote": "Slight decrease",
+            "text": "In the longer term the relative importance of EUR and USD assets will decline, but this will be because other markets are generally growing more rapidly, rather than due to the BRICS enlargement per se."
+          }
+        ]
+      },
+      {
+        "label": "Question 3 · Trade Dislocation Risks & German GDP Growth",
+        "text": "To what extent will less stable international trade and trade dislocations contribute to a sustained weakening of Germany's GDP growth below the Eurozone average?",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 58,
+        "options": [
+          {
+            "label": "Considerable weight",
+            "pct": 45
+          },
+          {
+            "label": "Moderate weight",
+            "pct": 41
+          },
+          {
+            "label": "Relatively minor impact",
+            "pct": 14
+          }
+        ],
+        "quotes": [
+          {
+            "author": "Jaromir Baxa",
+            "affil": "Charles University in Prague",
+            "vote": "Considerable weight",
+            "text": "Although the disintegration of trade poses a serious risk to the outlook for the German economy, additional risks should not be overlooked, such as German carmakers' declining competitiveness."
+          },
+          {
+            "author": "Jürgen Matthes",
+            "affil": "German Economic Institute (IW)",
+            "vote": "Moderate weight",
+            "text": "Decoupling is not on the agenda. Derisking and nearshoring are alternative options... We will not have de-globalisation; rather, it will be a different globalisation."
+          },
+          {
+            "author": "Jakub Rybacki",
+            "affil": "Polish Economic Institute (PEI)",
+            "vote": "Considerable weight",
+            "text": "German industry is losing competitiveness. Production in energy-intensive sectors has dropped by 10% and a rebound is unlikely — this is weighing on exports."
+          }
+        ]
+      }
+    ]
   }
 ]
