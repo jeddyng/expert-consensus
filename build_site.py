@@ -879,7 +879,7 @@ a:hover {
 
 .metrics-strip {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 8px;
@@ -937,6 +937,12 @@ a:hover {
   }
   .masthead-meta {
     display: none;
+  }
+}
+
+@media (max-width: 760px) {
+  .metrics-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
