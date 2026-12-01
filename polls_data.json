@@ -22938,6 +22938,1275 @@
     "source": "Clark Center"
   },
   {
+    "title": "International Trade, Exchange Rates, and Immigration (AEA 1990-2021)",
+    "url": "https://www.aeaweb.org/conference/2022/preliminary/paper/HBhGyFD7#international-trade",
+    "date": "December 1, 2021",
+    "panel": "AEA Survey",
+    "source": "Geide-Stevenson & La Parra-Perez (2021, AEA)",
+    "topics": [
+      "Trade",
+      "Immigration",
+      "International Finance"
+    ],
+    "questions": [
+      {
+        "label": "Proposition #1",
+        "text": "Flexible and floating exchange rates offer an effective international monetary arrangement.",
+        "type": "proviso",
+        "total": 1422,
+        "proviso": {
+          "p_a": 69.2,
+          "p_ap": 28.3,
+          "p_d": 2.4,
+          "maj": "Strong Agree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": 1990,
+            "ag": 95
+          },
+          {
+            "year": 2000,
+            "ag": 95
+          },
+          {
+            "year": 2011,
+            "ag": 97
+          },
+          {
+            "year": 2021,
+            "ag": 98
+          }
+        ]
+      },
+      {
+        "label": "Proposition #2",
+        "text": "Tariffs and import quotas usually reduce general economic welfare.",
+        "type": "proviso",
+        "total": 1422,
+        "proviso": {
+          "p_a": 69.3,
+          "p_ap": 25.4,
+          "p_d": 5.3,
+          "maj": "Strong Agree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": 1990,
+            "ag": 95
+          },
+          {
+            "year": 2000,
+            "ag": 94
+          },
+          {
+            "year": 2011,
+            "ag": 95
+          },
+          {
+            "year": 2021,
+            "ag": 95
+          }
+        ]
+      },
+      {
+        "label": "Proposition #3",
+        "text": "Some restrictions on the flow of financial capital are essential to the stability and soundness of the international financial system.",
+        "type": "proviso",
+        "total": 1422,
+        "proviso": {
+          "p_a": 35.6,
+          "p_ap": 39.8,
+          "p_d": 24.6,
+          "maj": "Strong Agree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": 2000,
+            "ag": 56
+          },
+          {
+            "year": 2011,
+            "ag": 74
+          },
+          {
+            "year": 2021,
+            "ag": 75
+          }
+        ]
+      },
+      {
+        "label": "Proposition #4",
+        "text": "The economic benefits of an expanding world population outweigh the economic costs.",
+        "type": "proviso",
+        "total": 1422,
+        "proviso": {
+          "p_a": 25,
+          "p_ap": 32.5,
+          "p_d": 42.4,
+          "maj": "Agree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": 2000,
+            "ag": 36
+          },
+          {
+            "year": 2011,
+            "ag": 50
+          },
+          {
+            "year": 2021,
+            "ag": 58
+          }
+        ]
+      },
+      {
+        "label": "Proposition #5",
+        "text": "The persistent U.S. trade deficit is due primarily to non-tariff trade barriers and/or nominal exchange rate manipulations.",
+        "type": "proviso",
+        "total": 1422,
+        "proviso": {
+          "p_a": 8.2,
+          "p_ap": 14.5,
+          "p_d": 77.3,
+          "maj": "Strong Disagree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": 2000,
+            "ag": 9
+          },
+          {
+            "year": 2011,
+            "ag": 25
+          },
+          {
+            "year": 2021,
+            "ag": 23
+          }
+        ]
+      },
+      {
+        "label": "Proposition #6",
+        "text": "A large balance of trade deficit has an adverse effect on the economy.",
+        "type": "proviso",
+        "total": 1422,
+        "proviso": {
+          "p_a": 8.9,
+          "p_ap": 25.9,
+          "p_d": 65.2,
+          "maj": "Disagree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": 1990,
+            "ag": 67
+          },
+          {
+            "year": 2000,
+            "ag": 51
+          },
+          {
+            "year": 2011,
+            "ag": 63
+          },
+          {
+            "year": 2021,
+            "ag": 35
+          }
+        ]
+      },
+      {
+        "label": "Proposition #25",
+        "text": "Immigration generally has a net positive economic effect for the US economy.",
+        "type": "proviso",
+        "total": 1422,
+        "proviso": {
+          "p_a": 77.6,
+          "p_ap": 19.4,
+          "p_d": 3,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Proposition #32",
+        "text": "Easing restrictions on immigration will depress the average wage rate in the United States.",
+        "type": "proviso",
+        "total": 1422,
+        "proviso": {
+          "p_a": 11.9,
+          "p_ap": 24.3,
+          "p_d": 63.8,
+          "maj": "Disagree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": 2011,
+            "ag": 51
+          },
+          {
+            "year": 2021,
+            "ag": 36
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Macroeconomics, Inflation, and Federal Reserve Mandates (AEA 1990-2021)",
+    "url": "https://www.aeaweb.org/conference/2022/preliminary/paper/HBhGyFD7#macro-monetary",
+    "date": "December 1, 2021",
+    "panel": "AEA Survey",
+    "source": "Geide-Stevenson & La Parra-Perez (2021, AEA)",
+    "topics": [
+      "Macroeconomics",
+      "Monetary Policy"
+    ],
+    "questions": [
+      {
+        "label": "Proposition #7",
+        "text": "An economy that operates below potential GDP has a self correcting mechanism that will eventually return it to potential GDP.",
+        "type": "proviso",
+        "total": 1422,
+        "proviso": {
+          "p_a": 12.9,
+          "p_ap": 38.9,
+          "p_d": 48.1,
+          "maj": "Agree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": 1990,
+            "ag": 58
+          },
+          {
+            "year": 2000,
+            "ag": 63
+          },
+          {
+            "year": 2011,
+            "ag": 57
+          },
+          {
+            "year": 2021,
+            "ag": 52
+          }
+        ]
+      },
+      {
+        "label": "Proposition #8",
+        "text": "There is a natural rate of unemployment to which the economy tends in the long run.",
+        "type": "proviso",
+        "total": 1422,
+        "proviso": {
+          "p_a": 35.2,
+          "p_ap": 38.8,
+          "p_d": 26,
+          "maj": "Strong Agree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": 1990,
+            "ag": 77
+          },
+          {
+            "year": 2000,
+            "ag": 68
+          },
+          {
+            "year": 2011,
+            "ag": 75
+          },
+          {
+            "year": 2021,
+            "ag": 74
+          }
+        ]
+      },
+      {
+        "label": "Proposition #9",
+        "text": "The Federal Reserve has the capacity to achieve a constant rate of growth in the money supply if it so desired.",
+        "type": "proviso",
+        "total": 1422,
+        "proviso": {
+          "p_a": 34.8,
+          "p_ap": 39.9,
+          "p_d": 25.3,
+          "maj": "Strong Agree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": 1990,
+            "ag": 68
+          },
+          {
+            "year": 2000,
+            "ag": 67
+          },
+          {
+            "year": 2011,
+            "ag": 66
+          },
+          {
+            "year": 2021,
+            "ag": 75
+          }
+        ]
+      },
+      {
+        "label": "Proposition #10",
+        "text": "Changes in aggregate demand affect real GDP in the short run but not in the long run.",
+        "type": "proviso",
+        "total": 1422,
+        "proviso": {
+          "p_a": 33.4,
+          "p_ap": 31.7,
+          "p_d": 34.9,
+          "maj": "Agree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": 1990,
+            "ag": 56
+          },
+          {
+            "year": 2000,
+            "ag": 63
+          },
+          {
+            "year": 2011,
+            "ag": 64
+          },
+          {
+            "year": 2021,
+            "ag": 65
+          }
+        ]
+      },
+      {
+        "label": "Proposition #12",
+        "text": "Macro models based on the assumption of a \"representative, rational agent\" yield generally useful and reasonably accurate predictions.",
+        "type": "proviso",
+        "total": 1422,
+        "proviso": {
+          "p_a": 14.3,
+          "p_ap": 42.5,
+          "p_d": 43.2,
+          "maj": "Agree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": 2011,
+            "ag": 58
+          },
+          {
+            "year": 2021,
+            "ag": 57
+          }
+        ]
+      },
+      {
+        "label": "Proposition #13",
+        "text": "In the short run, a reduction in unemployment causes the rate of inflation to increase.",
+        "type": "proviso",
+        "total": 1422,
+        "proviso": {
+          "p_a": 12.4,
+          "p_ap": 37.6,
+          "p_d": 50,
+          "maj": "Agree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": 1990,
+            "ag": 58
+          },
+          {
+            "year": 2000,
+            "ag": 50
+          },
+          {
+            "year": 2011,
+            "ag": 51
+          },
+          {
+            "year": 2021,
+            "ag": 50
+          }
+        ]
+      },
+      {
+        "label": "Proposition #19",
+        "text": "Inflation is caused primarily by too much growth in the money supply.",
+        "type": "proviso",
+        "total": 1422,
+        "proviso": {
+          "p_a": 33.9,
+          "p_ap": 36.9,
+          "p_d": 29.2,
+          "maj": "Strong Agree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": 1990,
+            "ag": 74
+          },
+          {
+            "year": 2000,
+            "ag": 83
+          },
+          {
+            "year": 2011,
+            "ag": 79
+          },
+          {
+            "year": 2021,
+            "ag": 71
+          }
+        ]
+      },
+      {
+        "label": "Proposition #21",
+        "text": "The Federal Reserve should focus on a low rate of inflation rather than other goals such as employment, economic growth, or asset bubbles.",
+        "type": "proviso",
+        "total": 1422,
+        "proviso": {
+          "p_a": 18,
+          "p_ap": 20.5,
+          "p_d": 61.6,
+          "maj": "Disagree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": 2000,
+            "ag": 72
+          },
+          {
+            "year": 2011,
+            "ag": 44
+          },
+          {
+            "year": 2021,
+            "ag": 38
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Fiscal Policy, Budget Deficits, and Government Spending (AEA 1990-2021)",
+    "url": "https://www.aeaweb.org/conference/2022/preliminary/paper/HBhGyFD7#fiscal-policy",
+    "date": "December 1, 2021",
+    "panel": "AEA Survey",
+    "source": "Geide-Stevenson & La Parra-Perez (2021, AEA)",
+    "topics": [
+      "Fiscal Policy",
+      "Public Debt"
+    ],
+    "questions": [
+      {
+        "label": "Proposition #11",
+        "text": "The level of government spending relative to GDP in the U.S. should be reduced (disregarding expenditures for stabilization).",
+        "type": "proviso",
+        "total": 1422,
+        "proviso": {
+          "p_a": 23,
+          "p_ap": 19.7,
+          "p_d": 57.3,
+          "maj": "Disagree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": 1990,
+            "ag": 61
+          },
+          {
+            "year": 2000,
+            "ag": 49
+          },
+          {
+            "year": 2011,
+            "ag": 55
+          },
+          {
+            "year": 2021,
+            "ag": 43
+          }
+        ]
+      },
+      {
+        "label": "Proposition #14",
+        "text": "If the federal budget is to be balanced, it should be done over the course of the business cycle rather than yearly.",
+        "type": "proviso",
+        "total": 1422,
+        "proviso": {
+          "p_a": 68.3,
+          "p_ap": 24.7,
+          "p_d": 7,
+          "maj": "Strong Agree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": 1990,
+            "ag": 82
+          },
+          {
+            "year": 2000,
+            "ag": 90
+          },
+          {
+            "year": 2011,
+            "ag": 90
+          },
+          {
+            "year": 2021,
+            "ag": 93
+          }
+        ]
+      },
+      {
+        "label": "Proposition #15",
+        "text": "A large federal budget deficit has an adverse impact on the economy.",
+        "type": "proviso",
+        "total": 1422,
+        "proviso": {
+          "p_a": 19.7,
+          "p_ap": 41.7,
+          "p_d": 38.6,
+          "maj": "Agree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": 1990,
+            "ag": 86
+          },
+          {
+            "year": 2000,
+            "ag": 80
+          },
+          {
+            "year": 2011,
+            "ag": 75
+          },
+          {
+            "year": 2021,
+            "ag": 61
+          }
+        ]
+      },
+      {
+        "label": "Proposition #16",
+        "text": "Fiscal policy (e.g. tax cut and/or expenditure increase) has a significant stimulative impact on a less than fully employed economy.",
+        "type": "proviso",
+        "total": 1422,
+        "proviso": {
+          "p_a": 62.6,
+          "p_ap": 31.5,
+          "p_d": 5.9,
+          "maj": "Strong Agree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": 1990,
+            "ag": 91
+          },
+          {
+            "year": 2000,
+            "ag": 86
+          },
+          {
+            "year": 2011,
+            "ag": 81
+          },
+          {
+            "year": 2021,
+            "ag": 94
+          }
+        ]
+      },
+      {
+        "label": "Proposition #17",
+        "text": "Appropriately designed fiscal policy can increase the long-run rate of capital formation and economic growth.",
+        "type": "proviso",
+        "total": 1422,
+        "proviso": {
+          "p_a": 63.4,
+          "p_ap": 27,
+          "p_d": 9.6,
+          "maj": "Strong Agree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": 2000,
+            "ag": 85
+          },
+          {
+            "year": 2011,
+            "ag": 87
+          },
+          {
+            "year": 2021,
+            "ag": 90
+          }
+        ]
+      },
+      {
+        "label": "Proposition #18",
+        "text": "Management of the business cycle should be left to the Federal Reserve; activist fiscal policies should be avoided.",
+        "type": "proviso",
+        "total": 1422,
+        "proviso": {
+          "p_a": 12.2,
+          "p_ap": 21.2,
+          "p_d": 66.6,
+          "maj": "Disagree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": 2000,
+            "ag": 72
+          },
+          {
+            "year": 2011,
+            "ag": 44
+          },
+          {
+            "year": 2021,
+            "ag": 33
+          }
+        ]
+      },
+      {
+        "label": "Proposition #39",
+        "text": "The structural U.S. federal deficit should be eliminated through a combination of lower expenditures and higher tax revenues.",
+        "type": "proviso",
+        "total": 1422,
+        "proviso": {
+          "p_a": 24.2,
+          "p_ap": 39.4,
+          "p_d": 36.5,
+          "maj": "Agree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": 2011,
+            "ag": 83
+          },
+          {
+            "year": 2021,
+            "ag": 64
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Inequality, Minimum Wage, Redistribution, and Mobility (AEA 1990-2021)",
+    "url": "https://www.aeaweb.org/conference/2022/preliminary/paper/HBhGyFD7#inequality-welfare",
+    "date": "December 1, 2021",
+    "panel": "AEA Survey",
+    "source": "Geide-Stevenson & La Parra-Perez (2021, AEA)",
+    "topics": [
+      "Inequality",
+      "Labor Markets",
+      "Welfare"
+    ],
+    "questions": [
+      {
+        "label": "Proposition #20",
+        "text": "The distribution of income in the U.S. should be more equal.",
+        "type": "proviso",
+        "total": 1422,
+        "proviso": {
+          "p_a": 65.2,
+          "p_ap": 20.6,
+          "p_d": 14.2,
+          "maj": "Strong Agree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": 1990,
+            "ag": 68
+          },
+          {
+            "year": 2000,
+            "ag": 68
+          },
+          {
+            "year": 2011,
+            "ag": 77
+          },
+          {
+            "year": 2021,
+            "ag": 86
+          }
+        ]
+      },
+      {
+        "label": "Proposition #22",
+        "text": "The Earned Income Tax Credit program should be expanded.",
+        "type": "proviso",
+        "total": 1422,
+        "proviso": {
+          "p_a": 60.1,
+          "p_ap": 30,
+          "p_d": 9.9,
+          "maj": "Strong Agree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": 2000,
+            "ag": 80
+          },
+          {
+            "year": 2011,
+            "ag": 67
+          },
+          {
+            "year": 2021,
+            "ag": 90
+          }
+        ]
+      },
+      {
+        "label": "Proposition #24",
+        "text": "The distribution of income and wealth has little, if any, impact on economic stability and growth.",
+        "type": "proviso",
+        "total": 1422,
+        "proviso": {
+          "p_a": 6.1,
+          "p_ap": 16.2,
+          "p_d": 77.7,
+          "maj": "Strong Disagree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": 2000,
+            "ag": 47
+          },
+          {
+            "year": 2011,
+            "ag": 27
+          },
+          {
+            "year": 2021,
+            "ag": 22
+          }
+        ]
+      },
+      {
+        "label": "Proposition #26",
+        "text": "Redistribution of income is a legitimate role for the US Government.",
+        "type": "proviso",
+        "total": 1422,
+        "proviso": {
+          "p_a": 64,
+          "p_ap": 22.3,
+          "p_d": 13.7,
+          "maj": "Strong Agree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": 1990,
+            "ag": 74
+          },
+          {
+            "year": 2000,
+            "ag": 83
+          },
+          {
+            "year": 2011,
+            "ag": 76
+          },
+          {
+            "year": 2021,
+            "ag": 86
+          }
+        ]
+      },
+      {
+        "label": "Proposition #28",
+        "text": "A minimum wage increases unemployment among young and unskilled workers.",
+        "type": "proviso",
+        "total": 1422,
+        "proviso": {
+          "p_a": 29.8,
+          "p_ap": 35.1,
+          "p_d": 35,
+          "maj": "Agree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": 1990,
+            "ag": 82
+          },
+          {
+            "year": 2000,
+            "ag": 73
+          },
+          {
+            "year": 2011,
+            "ag": 74
+          },
+          {
+            "year": 2021,
+            "ag": 65
+          }
+        ]
+      },
+      {
+        "label": "Proposition #29",
+        "text": "Welfare reforms which place time limits on public assistance have increased the general well-being of society.",
+        "type": "proviso",
+        "total": 1422,
+        "proviso": {
+          "p_a": 21.4,
+          "p_ap": 32.7,
+          "p_d": 45.9,
+          "maj": "Agree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": 2000,
+            "ag": 76
+          },
+          {
+            "year": 2011,
+            "ag": 75
+          },
+          {
+            "year": 2021,
+            "ag": 54
+          }
+        ]
+      },
+      {
+        "label": "Proposition #40",
+        "text": "The increasing inequality in the distribution of income in the U.S. is due primarily to the benefits and pressures of a global economy.",
+        "type": "proviso",
+        "total": 1422,
+        "proviso": {
+          "p_a": 10.5,
+          "p_ap": 25.4,
+          "p_d": 64.1,
+          "maj": "Disagree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": 2000,
+            "ag": 25
+          },
+          {
+            "year": 2011,
+            "ag": 41
+          },
+          {
+            "year": 2021,
+            "ag": 36
+          }
+        ]
+      },
+      {
+        "label": "Proposition #46",
+        "text": "The US economy provides sufficient opportunities for social mobility.",
+        "type": "proviso",
+        "total": 1422,
+        "proviso": {
+          "p_a": 17.7,
+          "p_ap": 30,
+          "p_d": 52.3,
+          "maj": "Disagree"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Taxation, Antitrust, Market Concentration, and Methods (AEA 1990-2021)",
+    "url": "https://www.aeaweb.org/conference/2022/preliminary/paper/HBhGyFD7#tax-antitrust",
+    "date": "December 1, 2021",
+    "panel": "AEA Survey",
+    "source": "Geide-Stevenson & La Parra-Perez (2021, AEA)",
+    "topics": [
+      "Antitrust",
+      "Tax Policy"
+    ],
+    "questions": [
+      {
+        "label": "Proposition #30",
+        "text": "The competitive model is generally more useful for understanding the U.S. economy than are game theoretic models of imperfect competition or collusion.",
+        "type": "proviso",
+        "total": 1422,
+        "proviso": {
+          "p_a": 16.4,
+          "p_ap": 30.1,
+          "p_d": 53.5,
+          "maj": "Disagree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": 1990,
+            "ag": 66
+          },
+          {
+            "year": 2000,
+            "ag": 57
+          },
+          {
+            "year": 2011,
+            "ag": 56
+          },
+          {
+            "year": 2021,
+            "ag": 47
+          }
+        ]
+      },
+      {
+        "label": "Proposition #34",
+        "text": "Antitrust laws should be enforced vigorously.",
+        "type": "proviso",
+        "total": 1422,
+        "proviso": {
+          "p_a": 67.8,
+          "p_ap": 25.2,
+          "p_d": 7,
+          "maj": "Strong Agree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": 1990,
+            "ag": 70
+          },
+          {
+            "year": 2000,
+            "ag": 73
+          },
+          {
+            "year": 2011,
+            "ag": 87
+          },
+          {
+            "year": 2021,
+            "ag": 93
+          }
+        ]
+      },
+      {
+        "label": "Proposition #35",
+        "text": "Reducing the tax rate on income from capital gains would encourage investment and promote economic growth.",
+        "type": "proviso",
+        "total": 1422,
+        "proviso": {
+          "p_a": 20.6,
+          "p_ap": 25.9,
+          "p_d": 53.5,
+          "maj": "Disagree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": 1990,
+            "ag": 56
+          },
+          {
+            "year": 2000,
+            "ag": 62
+          },
+          {
+            "year": 2011,
+            "ag": 55
+          },
+          {
+            "year": 2021,
+            "ag": 46
+          }
+        ]
+      },
+      {
+        "label": "Proposition #38",
+        "text": "Lower marginal income tax rates increase the time spent at work and reduce time at leisure.",
+        "type": "proviso",
+        "total": 1422,
+        "proviso": {
+          "p_a": 17.5,
+          "p_ap": 33.8,
+          "p_d": 48.7,
+          "maj": "Agree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": 1990,
+            "ag": 60
+          },
+          {
+            "year": 2000,
+            "ag": 68
+          },
+          {
+            "year": 2011,
+            "ag": 57
+          },
+          {
+            "year": 2021,
+            "ag": 51
+          }
+        ]
+      },
+      {
+        "label": "Proposition #43",
+        "text": "Corporate economic power has become too concentrated.",
+        "type": "proviso",
+        "total": 1422,
+        "proviso": {
+          "p_a": 62.6,
+          "p_ap": 22.6,
+          "p_d": 14.8,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Proposition #44",
+        "text": "Lab experiments and randomized controlled trials are one of the most effective tools to identify causal effects and evaluate policies.",
+        "type": "proviso",
+        "total": 1422,
+        "proviso": {
+          "p_a": 32.2,
+          "p_ap": 45.3,
+          "p_d": 22.4,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Climate Change, Healthcare, Discrimination, and Pandemic Policy (AEA 1990-2021)",
+    "url": "https://www.aeaweb.org/conference/2022/preliminary/paper/HBhGyFD7#climate-health-social",
+    "date": "December 1, 2021",
+    "panel": "AEA Survey",
+    "source": "Geide-Stevenson & La Parra-Perez (2021, AEA)",
+    "topics": [
+      "Climate & Energy",
+      "Healthcare",
+      "Social Policy"
+    ],
+    "questions": [
+      {
+        "label": "Proposition #23",
+        "text": "During the pandemic, there is a trade-off between economic well-being and public health measures.",
+        "type": "proviso",
+        "total": 1422,
+        "proviso": {
+          "p_a": 33.9,
+          "p_ap": 22.4,
+          "p_d": 43.7,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Proposition #27",
+        "text": "Climate change poses a major risk to the US economy.",
+        "type": "proviso",
+        "total": 1422,
+        "proviso": {
+          "p_a": 71.7,
+          "p_ap": 14.3,
+          "p_d": 14,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Proposition #31",
+        "text": "Pollution taxes or marketable pollution permits are a more efficient approach to pollution control than emission standards.",
+        "type": "proviso",
+        "total": 1422,
+        "proviso": {
+          "p_a": 60,
+          "p_ap": 27.8,
+          "p_d": 12.2,
+          "maj": "Strong Agree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": 1990,
+            "ag": 83
+          },
+          {
+            "year": 2000,
+            "ag": 94
+          },
+          {
+            "year": 2011,
+            "ag": 89
+          },
+          {
+            "year": 2021,
+            "ag": 88
+          }
+        ]
+      },
+      {
+        "label": "Proposition #33",
+        "text": "The long run benefits of higher taxes on fossil fuels outweigh the short run economic costs.",
+        "type": "proviso",
+        "total": 1422,
+        "proviso": {
+          "p_a": 73.1,
+          "p_ap": 15,
+          "p_d": 11.9,
+          "maj": "Strong Agree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": 2011,
+            "ag": 80
+          },
+          {
+            "year": 2021,
+            "ag": 88
+          }
+        ]
+      },
+      {
+        "label": "Proposition #36",
+        "text": "There are few gender compensation and promotion differentials unexplained by differences in career and/or life choices.",
+        "type": "proviso",
+        "total": 1422,
+        "proviso": {
+          "p_a": 20.8,
+          "p_ap": 20.6,
+          "p_d": 58.6,
+          "maj": "Disagree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": 2000,
+            "ag": 60
+          },
+          {
+            "year": 2011,
+            "ag": 55
+          },
+          {
+            "year": 2021,
+            "ag": 41
+          }
+        ]
+      },
+      {
+        "label": "Proposition #37",
+        "text": "Reducing the regulatory power of the Environmental Protection Agency (EPA) would improve the efficiency of the U.S. economy.",
+        "type": "proviso",
+        "total": 1422,
+        "proviso": {
+          "p_a": 10.6,
+          "p_ap": 15.3,
+          "p_d": 74,
+          "maj": "Strong Disagree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": 1990,
+            "ag": 40
+          },
+          {
+            "year": 2000,
+            "ag": 39
+          },
+          {
+            "year": 2011,
+            "ag": 35
+          },
+          {
+            "year": 2021,
+            "ag": 26
+          }
+        ]
+      },
+      {
+        "label": "Proposition #41",
+        "text": "Addressing biases in individuals and institutions can improve both equity and efficiency.",
+        "type": "proviso",
+        "total": 1422,
+        "proviso": {
+          "p_a": 64.8,
+          "p_ap": 25.3,
+          "p_d": 10,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Proposition #42",
+        "text": "Differences in economic outcomes between whites and blacks in the US are in large part due to the persistence of discriminatory norms and institutions.",
+        "type": "proviso",
+        "total": 1422,
+        "proviso": {
+          "p_a": 54.1,
+          "p_ap": 23.8,
+          "p_d": 22.1,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Proposition #45",
+        "text": "Universal health insurance coverage will increase economic welfare in the United States.",
+        "type": "proviso",
+        "total": 1422,
+        "proviso": {
+          "p_a": 68.6,
+          "p_ap": 19.2,
+          "p_d": 12.2,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
     "title": "Inflation",
     "url": "https://kentclarkcenter.org/surveys/inflation/",
     "date": "November 23, 2021",
@@ -45721,6 +46990,448 @@
             "pct": 0
           }
         ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Elected Officials, Special Interests, and Political Incentives",
+    "url": "https://econjwatch.org/articles/do-economists-believe-american-democracy-is-working#political-incentives",
+    "date": "May 1, 2009",
+    "panel": "AEA Survey",
+    "source": "Davis & Figgins (2009, Econ Journal Watch)",
+    "topics": [
+      "Political Economy",
+      "Public Choice"
+    ],
+    "questions": [
+      {
+        "label": "Proposition #1",
+        "text": "In the United States special interest groups typically have more than a negligible impact on public policy formulation.",
+        "type": "rating",
+        "total": 302,
+        "rating": {
+          "mean": 4.55,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "maj": "Strong Agree",
+          "breakdown": [
+            {
+              "group": "Democrat (n=121)",
+              "mean": 4.51
+            },
+            {
+              "group": "Republican (n=40)",
+              "mean": 4.55
+            },
+            {
+              "group": "Independent (n=109)",
+              "mean": 4.58
+            },
+            {
+              "group": "Libertarian (n=15)",
+              "mean": 4.67
+            }
+          ]
+        },
+        "quotes": []
+      },
+      {
+        "label": "Proposition #2",
+        "text": "Elected officials in the United States typically construe issues to create a \"feel good\" mentality among their constituents.",
+        "type": "rating",
+        "total": 302,
+        "rating": {
+          "mean": 3.87,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "maj": "Agree",
+          "breakdown": [
+            {
+              "group": "Democrat (n=121)",
+              "mean": 3.74
+            },
+            {
+              "group": "Republican (n=40)",
+              "mean": 4.05
+            },
+            {
+              "group": "Independent (n=109)",
+              "mean": 3.89
+            },
+            {
+              "group": "Libertarian (n=15)",
+              "mean": 4.14
+            }
+          ]
+        },
+        "quotes": []
+      },
+      {
+        "label": "Proposition #3",
+        "text": "Elected officials typically use media outlets to \"spin\" a political viewpoint rather than to communicate the issue in an unbiased manner.",
+        "type": "rating",
+        "total": 302,
+        "rating": {
+          "mean": 4.45,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "maj": "Strong Agree",
+          "breakdown": [
+            {
+              "group": "Democrat (n=121)",
+              "mean": 4.43
+            },
+            {
+              "group": "Republican (n=40)",
+              "mean": 4.56
+            },
+            {
+              "group": "Independent (n=109)",
+              "mean": 4.43
+            },
+            {
+              "group": "Libertarian (n=15)",
+              "mean": 4.53
+            }
+          ]
+        },
+        "quotes": []
+      },
+      {
+        "label": "Proposition #4",
+        "text": "In the United States elected officials' decisions are typically based more on political expedience than on scientific evidence.",
+        "type": "rating",
+        "total": 302,
+        "rating": {
+          "mean": 4.28,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "maj": "Strong Agree",
+          "breakdown": [
+            {
+              "group": "Democrat (n=121)",
+              "mean": 4.23
+            },
+            {
+              "group": "Republican (n=40)",
+              "mean": 4.27
+            },
+            {
+              "group": "Independent (n=109)",
+              "mean": 4.27
+            },
+            {
+              "group": "Libertarian (n=15)",
+              "mean": 4.5
+            }
+          ]
+        },
+        "quotes": []
+      },
+      {
+        "label": "Proposition #5",
+        "text": "Elected officials in the United States knowingly make campaign promises that they are unable and/or unwilling to honor.",
+        "type": "rating",
+        "total": 302,
+        "rating": {
+          "mean": 4.05,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "maj": "Strong Agree",
+          "breakdown": [
+            {
+              "group": "Democrat (n=121)",
+              "mean": 3.9
+            },
+            {
+              "group": "Republican (n=40)",
+              "mean": 4.13
+            },
+            {
+              "group": "Independent (n=109)",
+              "mean": 4.25
+            },
+            {
+              "group": "Libertarian (n=15)",
+              "mean": 4.07
+            }
+          ]
+        },
+        "quotes": []
+      },
+      {
+        "label": "Proposition #6",
+        "text": "Elected officials typically rely on the rational ignorance of voters to formulate public policy.",
+        "type": "rating",
+        "total": 302,
+        "rating": {
+          "mean": 3.81,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "maj": "Agree",
+          "breakdown": [
+            {
+              "group": "Democrat (n=121)",
+              "mean": 3.74
+            },
+            {
+              "group": "Republican (n=40)",
+              "mean": 3.97
+            },
+            {
+              "group": "Independent (n=109)",
+              "mean": 3.83
+            },
+            {
+              "group": "Libertarian (n=15)",
+              "mean": 4
+            }
+          ]
+        },
+        "quotes": []
+      },
+      {
+        "label": "Proposition #7",
+        "text": "In the United States, the typical elected official's top priority is to be re-elected.",
+        "type": "rating",
+        "total": 302,
+        "rating": {
+          "mean": 4.4,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "maj": "Strong Agree",
+          "breakdown": [
+            {
+              "group": "Democrat (n=121)",
+              "mean": 4.29
+            },
+            {
+              "group": "Republican (n=40)",
+              "mean": 4.5
+            },
+            {
+              "group": "Independent (n=109)",
+              "mean": 4.54
+            },
+            {
+              "group": "Libertarian (n=15)",
+              "mean": 4.53
+            }
+          ]
+        },
+        "quotes": []
+      },
+      {
+        "label": "Proposition #8",
+        "text": "Elected officials in the U.S. typically vote on issues out of concern for their own interest more than those of their constituents.",
+        "type": "rating",
+        "total": 302,
+        "rating": {
+          "mean": 3.31,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "maj": "Mixed",
+          "breakdown": [
+            {
+              "group": "Democrat (n=121)",
+              "mean": 3.18
+            },
+            {
+              "group": "Republican (n=40)",
+              "mean": 3.41
+            },
+            {
+              "group": "Independent (n=109)",
+              "mean": 3.44
+            },
+            {
+              "group": "Libertarian (n=15)",
+              "mean": 3.53
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Congressional Legislation, Economic Competence, and Media Accuracy",
+    "url": "https://econjwatch.org/articles/do-economists-believe-american-democracy-is-working#competence-media",
+    "date": "May 1, 2009",
+    "panel": "AEA Survey",
+    "source": "Davis & Figgins (2009, Econ Journal Watch)",
+    "topics": [
+      "Political Economy",
+      "Institutions"
+    ],
+    "questions": [
+      {
+        "label": "Proposition #9",
+        "text": "The typical bill passed by the U.S. Congress and signed into law generates a positive net social benefit for society.",
+        "type": "rating",
+        "total": 302,
+        "rating": {
+          "mean": 2.56,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "maj": "Disagree",
+          "breakdown": [
+            {
+              "group": "Democrat (n=121)",
+              "mean": 2.63
+            },
+            {
+              "group": "Republican (n=40)",
+              "mean": 2.62
+            },
+            {
+              "group": "Independent (n=109)",
+              "mean": 2.47
+            },
+            {
+              "group": "Libertarian (n=15)",
+              "mean": 2.33
+            }
+          ]
+        },
+        "quotes": []
+      },
+      {
+        "label": "Proposition #10",
+        "text": "The typical elected official in the United States is competent in understanding those economic issues for which they formulate public policy.",
+        "type": "rating",
+        "total": 302,
+        "rating": {
+          "mean": 2.3,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "maj": "Disagree",
+          "breakdown": [
+            {
+              "group": "Democrat (n=121)",
+              "mean": 2.31
+            },
+            {
+              "group": "Republican (n=40)",
+              "mean": 2.49
+            },
+            {
+              "group": "Independent (n=109)",
+              "mean": 2.16
+            },
+            {
+              "group": "Libertarian (n=15)",
+              "mean": 2.23
+            }
+          ]
+        },
+        "quotes": []
+      },
+      {
+        "label": "Proposition #11",
+        "text": "In the United States elected officials typically formulate public policy in an unbiased manner without showing favoritism to any particular group of constituents.",
+        "type": "rating",
+        "total": 302,
+        "rating": {
+          "mean": 1.48,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "maj": "Strong Disagree",
+          "breakdown": [
+            {
+              "group": "Democrat (n=121)",
+              "mean": 1.43
+            },
+            {
+              "group": "Republican (n=40)",
+              "mean": 1.61
+            },
+            {
+              "group": "Independent (n=109)",
+              "mean": 1.44
+            },
+            {
+              "group": "Libertarian (n=15)",
+              "mean": 1.4
+            }
+          ]
+        },
+        "quotes": []
+      },
+      {
+        "label": "Proposition #12",
+        "text": "In the United States the typical adult citizen is competent in understanding those economic issues which most affect their lives.",
+        "type": "rating",
+        "total": 302,
+        "rating": {
+          "mean": 2.36,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "maj": "Disagree",
+          "breakdown": [
+            {
+              "group": "Democrat (n=121)",
+              "mean": 2.29
+            },
+            {
+              "group": "Republican (n=40)",
+              "mean": 2.36
+            },
+            {
+              "group": "Independent (n=109)",
+              "mean": 2.39
+            },
+            {
+              "group": "Libertarian (n=15)",
+              "mean": 2.67
+            }
+          ]
+        },
+        "quotes": []
+      },
+      {
+        "label": "Proposition #13",
+        "text": "Typically, most media outlets in the United States communicate economic issues accurately and truthfully to their viewers and readers.",
+        "type": "rating",
+        "total": 302,
+        "rating": {
+          "mean": 2.36,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "maj": "Disagree",
+          "breakdown": [
+            {
+              "group": "Democrat (n=121)",
+              "mean": 2.47
+            },
+            {
+              "group": "Republican (n=40)",
+              "mean": 1.94
+            },
+            {
+              "group": "Independent (n=109)",
+              "mean": 2.36
+            },
+            {
+              "group": "Libertarian (n=15)",
+              "mean": 2.27
+            }
+          ]
+        },
         "quotes": []
       }
     ]

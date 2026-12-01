@@ -615,6 +615,85 @@ a:hover {
   margin-bottom: 0.25rem;
 }
 
+.history-strip {
+  margin-top: 0.45rem;
+  font-size: var(--text-sm);
+  color: var(--ink-muted);
+  line-height: 1.45;
+}
+
+.history-strip strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+/* 1-5 mean rating scale bar (diverging from 3.00 neutral midpoint) */
+.rating-wrap {
+  margin-top: 0.25rem;
+}
+
+.rating-scale-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: var(--text-sm);
+  color: var(--ink-muted);
+  margin-bottom: 0.3rem;
+}
+
+.rating-track {
+  position: relative;
+  height: 12px;
+  border-radius: 6px;
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  overflow: hidden;
+}
+
+.rating-mid {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--border-strong);
+  transform: translateX(-1px);
+  z-index: 2;
+}
+
+.rating-fill {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  z-index: 1;
+}
+
+.rating-fill.is-agree {
+  background: var(--a);
+}
+
+.rating-fill.is-disagree {
+  background: var(--d);
+}
+
+.rating-fill.is-mixed {
+  background: var(--u);
+}
+
+.rating-breakdown {
+  margin-top: 0.45rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.35rem 1rem;
+  font-size: var(--text-sm);
+  color: var(--ink-muted);
+}
+
+.rating-breakdown strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
 /* Expert quotes disclosure (hairline split, no card-in-card cages) */
 .quotes-details {
   margin-top: 0.75rem;
@@ -888,7 +967,7 @@ a:hover {
         <option value="Europe">Europe (Clark Center)</option>
         <option value="Finance">Finance (Clark Center)</option>
         <option value="FT-Booth Macro">FT-Booth Policy (US Macro Panel)</option>
-        <option value="AEA Survey">AEA Policy Survey (Whaples 2009)</option>
+        <option value="AEA Survey">AEA Policy Surveys (1990-2021)</option>
         <option value="UK">UK (CfM-NIESR)</option>
         <option value="Australia">Australia (ESA National Panel)</option>
         <option value="New Zealand">New Zealand (NZEES)</option>
@@ -1097,6 +1176,64 @@ function renderCategorical(q) {
   return `<div class="cat-list">${rows}</div><div class="bar-footer"><span></span><span>${note}</span></div>`;
 }
 
+function renderProviso(q) {
+  const p = q.proviso;
+  if (!p) return '';
+  const segs = [
+    { k: 'sa', p: p.p_a || 0, l: 'Agree' },
+    { k: 'a', p: p.p_ap || 0, l: 'Agree with proviso' },
+    { k: 'd', p: p.p_d || 0, l: 'Disagree' },
+  ].filter(s => s.p > 0);
+
+  const bar = segs.map(s =>
+    `<div class="bar-seg ${s.k}" style="flex:${s.p}" title="${s.l}: ${s.p}%">${s.p >= 9 ? Math.round(s.p) + '%' : ''}</div>`
+  ).join('');
+
+  const legend = segs.map(s =>
+    `<span class="legend-item"><span class="legend-dot ${s.k}"></span>${s.l} ${s.p}%</span>`
+  ).join('');
+
+  let histHtml = '';
+  if (q.history && q.history.length > 1) {
+    const pts = q.history.map(h => `${h.year}: ${h.ag}%`).join(' · ');
+    histHtml = `<div class="history-strip"><strong>Historical agreement (incl. provisos):</strong> ${escapeHtml(pts)}</div>`;
+  }
+
+  return `<div class="bar-track">${bar}</div>
+    <div class="bar-footer"><div class="bar-legend">${legend}</div><span>${(q.total || 0).toLocaleString()} respondents</span></div>
+    ${histHtml}`;
+}
+
+function renderRating(q) {
+  const r = q.rating;
+  if (!r) return '';
+  const min = r.min || 1;
+  const max = r.max || 5;
+  const mid = r.mid || 3;
+  const posPct = Math.max(0, Math.min(100, ((r.mean - min) / (max - min)) * 100));
+  const midPct = ((mid - min) / (max - min)) * 100;
+  const left = Math.min(posPct, midPct);
+  const width = Math.max(2, Math.abs(posPct - midPct));
+  const fillCls = r.mean >= 3.35 ? 'is-agree' : (r.mean <= 2.65 ? 'is-disagree' : 'is-mixed');
+
+  const parts = (r.breakdown || []).map(b => `${escapeHtml(b.group.split(' ')[0])} ${b.mean.toFixed(2)}`).join(' · ');
+  return `<div class="rating-wrap">
+    <div class="rating-scale-labels">
+      <span>1.00 Strongly disagree</span>
+      <span>3.00 Neutral</span>
+      <span>5.00 Strongly agree</span>
+    </div>
+    <div class="rating-track" title="Mean score: ${r.mean.toFixed(2)} / 5.00">
+      <div class="rating-mid"></div>
+      <div class="rating-fill ${fillCls}" style="left:${left.toFixed(1)}%;width:${width.toFixed(1)}%"></div>
+    </div>
+    <div class="rating-breakdown">
+      <span><strong>Mean ${r.mean.toFixed(2)} / 5.00</strong>${parts ? ' · By party: ' + parts : ''}</span>
+      <span>${q.total || 0} respondents</span>
+    </div>
+  </div>`;
+}
+
 const openQuotes = new Set();
 const expandedAllQuotes = new Set();
 
@@ -1191,10 +1328,13 @@ function getFiltered() {
     if (quotesOnly && !d.questions.some(q => q.quotes && q.quotes.length > 0)) return false;
     if (consensusFilter !== 'all') {
       if (consensusFilter === 'nonlikert') {
-        const ok = d.questions.some(q => q.type === 'categorical' || q.type === 'open' || (q.options && q.options.length));
+        const ok = d.questions.some(q => q.type === 'categorical' || q.type === 'open' || q.type === 'rating' || (q.options && q.options.length));
         if (!ok) return false;
       } else {
-        const ok = d.questions.some(q => q.consensus && majBucket(q.consensus.maj) === consensusFilter);
+        const ok = d.questions.some(q => {
+          const maj = q.consensus ? q.consensus.maj : (q.proviso ? q.proviso.maj : (q.rating ? q.rating.maj : null));
+          return maj && majBucket(maj) === consensusFilter;
+        });
         if (!ok) return false;
       }
     }
@@ -1236,6 +1376,32 @@ function renderPolls(highlightSlug = '') {
     const wa = 'https://web.archive.org/web/' + encodeURIComponent(d.url);
     const topicsStr = (d.topics && d.topics.length) ? ' · ' + d.topics.slice(0, 2).join(', ') : '';
     const qsHtml = d.questions.map((q, qIdx) => {
+      if (q.type === 'proviso' && q.proviso) {
+        const verdict = q.proviso.maj || 'Mixed';
+        const vCls = VERDICT_CLASS[verdict] || 'verdict-mixed';
+        return `<div class="question-item">
+          <div class="q-head">
+            <span class="q-label">${escapeHtml(q.label || 'Proposition')}</span>
+            <span class="verdict ${vCls}">${escapeHtml(verdict)}</span>
+          </div>
+          <div class="q-statement">${escapeHtml(q.text || 'Question text unavailable')}</div>
+          ${renderProviso(q)}
+          ${renderQuotes(q.quotes, `${d._slug}-${qIdx}`, false)}
+        </div>`;
+      }
+      if (q.type === 'rating' && q.rating) {
+        const verdict = `${q.rating.maj || 'Mixed'} (${q.rating.mean.toFixed(2)}/5)`;
+        const vCls = VERDICT_CLASS[q.rating.maj] || 'verdict-mixed';
+        return `<div class="question-item">
+          <div class="q-head">
+            <span class="q-label">${escapeHtml(q.label || 'Proposition')}</span>
+            <span class="verdict ${vCls}">${escapeHtml(verdict)}</span>
+          </div>
+          <div class="q-statement">${escapeHtml(q.text || 'Question text unavailable')}</div>
+          ${renderRating(q)}
+          ${renderQuotes(q.quotes, `${d._slug}-${qIdx}`, true)}
+        </div>`;
+      }
       const isCat = q.type === 'categorical' || (q.options && q.options.length > 0);
       const isOpen = q.type === 'open' && !isCat && !q.consensus;
       if (isCat) {
