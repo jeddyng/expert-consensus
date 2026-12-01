@@ -759,10 +759,12 @@ a:hover {
 /* Bipolar Likert / spectrum dot-plot */
 .rating-dot-stage {
   position: relative;
-  height: 36px;
+  height: 44px;
+  margin: 0 8px;
   display: flex;
   align-items: flex-end;
   padding-bottom: 10px;
+  overflow: visible;
 }
 
 .rating-rail {
@@ -772,6 +774,7 @@ a:hover {
   border-radius: 3px;
   background: var(--surface-subtle);
   border: 1px solid var(--border);
+  overflow: visible;
 }
 
 .rating-mid-tick {
@@ -817,13 +820,14 @@ a:hover {
 
 .rating-dot-val {
   position: absolute;
-  bottom: 20px;
+  bottom: 26px;
   transform: translateX(-50%);
   font-size: 0.78rem;
+  line-height: 1.1;
   font-weight: 700;
   color: var(--ink);
-  background: var(--surface);
-  padding: 0 0.25rem;
+  background: transparent;
+  padding: 0;
   white-space: nowrap;
   z-index: 5;
 }
@@ -834,6 +838,11 @@ a:hover {
   margin-top: 0.25rem;
   font-size: 0.72rem;
   color: var(--ink-muted);
+}
+
+.rating-dot-stage + .rating-ticks {
+  margin-left: 8px;
+  margin-right: 8px;
 }
 
 .rating-breakdown {
@@ -1120,7 +1129,7 @@ a:hover {
   <section class="page active" id="page-polls">
     <div class="page-head">
       <h1>Global expert &amp; policy consensus database</h1>
-      <p>Searchable archive of vetted academic, clinical, and judicial consensus surveys across economics, political science &amp; IR, law, sociology &amp; demography, psychology, biology &amp; bioethics, mathematics &amp; computer science, and public health.</p>
+      <p>Searchable archive of vetted academic, clinical, engineering, judicial, and policymaker consensus surveys across economics, political science, public policy, law, sociology, psychology, biology &amp; bioethics, medicine &amp; nutrition, mathematics &amp; CS, and engineering &amp; energy.</p>
     </div>
 
     <div class="toolbar">
@@ -1203,12 +1212,14 @@ let dataLoaded = false;
 const DISCIPLINE_ORDER = [
   'Economics',
   'Political Science & IR',
+  'Public Policy & Governance',
   'Law & Legal Theory',
   'Sociology, Anthropology & Demography',
   'Psychology & Behavioral Science',
   'Biology, Neuroscience & Bioethics',
+  'Medicine, Nutrition & Public Health',
   'Mathematics & Computer Science',
-  'Science & Public Health',
+  'Engineering, Energy & Climate Policy',
 ];
 
 const PANEL_LABELS = {
@@ -1232,6 +1243,9 @@ const PANEL_LABELS = {
   'Bright Line Watch': 'Bright Line Watch (US PoliSci)',
   'TRIP IR Panel': 'TRIP IR Scholars (William & Mary)',
   'Middle East Scholar Barometer': 'Middle East Scholar Barometer (UMD/POMEPS)',
+  'CivicPulse Local Policymakers': 'US Local Policymakers (CivicPulse)',
+  'COCOPS European Executives': 'European Public-Sector Executives (COCOPS)',
+  'QoG Public Admin Scholars': 'Public Administration Scholars (QoG Gothenburg)',
   'US Law Professors': 'US Law Professors (Martinez & Tobia)',
   'BLW Legal Panel': 'Law Professors & Judges (BLW)',
   'ASA Sociologists': 'ASA Sociological Theorists (Horowitz et al.)',
@@ -1240,17 +1254,28 @@ const PANEL_LABELS = {
   'Eyewitness Psychology': 'Eyewitness Psychology (Kassin et al.)',
   'Teen Digital Tech Panel': 'Teen Digital Tech Delphi (Capraro et al.)',
   'Intelligence Research': 'Intelligence Research (Rindermann et al.)',
+  'Memory Science vs. Clinicians': 'Memory Scientists vs. Clinicians (Patihis et al.)',
+  'APA Psychologists (Parenting Policy)': 'APA Psychologists on Spanking (Miller-Perrin & Rush)',
+  'Practicing Psychologists (DSM-5)': 'Psychologists on DSM-5 (Raskin et al.)',
   'Global Neuroscientists': 'Global Neuroscientists (PNAS / PLOS)',
   'US Bioethicists (VIBeS)': 'US Bioethicists (VIBeS Survey)',
   'Human Genetics & Gene Editing': 'Clinical Genetics & CRISPR Societies',
   'Invasion & Conservation Biology': 'Invasion & Conservation Biologists',
   'Life Science Biosecurity Editors': 'Life Science Journal Chief Editors (DURC)',
+  'US Physicians (JAMA Cost Control)': 'US Physicians on Cost Control (Tilburt et al. JAMA)',
+  'NEJM Catalyst Insights Council': 'NEJM Catalyst Insights Council (Clinicians & Leaders)',
+  'Dietary Protein Workshop': 'Dietary Protein Needs Workshop (Kanter et al.)',
+  'Exercise Science Delphi': 'Exercise & Resistance Training Delphi Experts',
+  'AAAS Scientists': 'AAAS Scientists (Pew Research)',
+  'Harvard HICRC Firearms': 'Firearm Researchers (Harvard HICRC)',
   'Theoretical CS & Math (SIGACT)': 'Theoretical CS & Math (Gasarch SIGACT)',
   'Research Mathematicians (EMS)': 'Research Mathematicians (EMS Worldwide)',
   'ML Researchers (NeurIPS/ICML)': 'ML Researchers (NeurIPS / ICML)',
   'Software Engineering Research': 'Software Engineering (Devanbu et al. ICSE)',
-  'AAAS Scientists': 'AAAS Scientists (Pew Research)',
-  'Harvard HICRC Firearms': 'Firearm Researchers (Harvard HICRC)',
+  'IEEE Power & Energy Society': 'Power & Electrical Engineers (IEEE PES Global)',
+  'Climate Policy Researchers': 'Climate Policy Instrument Scientists (Drews et al.)',
+  'OECD Paris Agreement Experts': 'Climate Policy Experts & Officials (OECD)',
+  'AV & Civil Infrastructure Experts': 'AV & Roadway Civil Engineers (Zawad et al. CJCE)',
 };
 
 function slugify(d) {
@@ -1368,6 +1393,9 @@ function classifyRating(r) {
   const minLbl = (r.minLabel || '').toLowerCase();
   const maxLbl = (r.maxLabel || '').toLowerCase();
   const isPct = minLbl.includes('%') || maxLbl.includes('%');
+  if (/unimportant|not at all important/i.test(minLbl)) {
+    return { kind: 'unipolar', isPct };
+  }
   const isBipolarAgree = (min === 1 && max === 5) ||
     /disagree|oppose|much less/i.test(minLbl) ||
     /agree|favor|much more|much greater/i.test(maxLbl);
@@ -1500,7 +1528,6 @@ function renderRating(q) {
   const tone = meta.kind === 'bipolar-spectrum'
     ? 'is-neutral'
     : (norm >= 0.57 ? 'is-agree' : (norm <= 0.43 ? 'is-disagree' : 'is-mixed'));
-  const clampedValPct = Math.max(4, Math.min(96, posPct));
 
   return `<div class="rating-wrap">
     <div class="rating-scale-labels">
@@ -1509,7 +1536,7 @@ function renderRating(q) {
       <span>${escapeHtml(maxLbl)}</span>
     </div>
     <div class="rating-dot-stage" title="Mean score: ${escapeHtml(meanStr)}">
-      <span class="rating-dot-val" style="left:${clampedValPct.toFixed(1)}%">${escapeHtml(meanShort)}</span>
+      <span class="rating-dot-val" style="left:${posPct.toFixed(1)}%">${escapeHtml(meanShort)}</span>
       <div class="rating-rail">
         <div class="rating-mid-tick" style="left:${midPct.toFixed(1)}%"></div>
         <div class="rating-span ${tone}" style="left:${left.toFixed(1)}%;width:${width.toFixed(1)}%"></div>

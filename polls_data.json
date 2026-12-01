@@ -65632,7 +65632,7 @@
     ]
   },
   {
-    "discipline": "Science & Public Health",
+    "discipline": "Medicine, Nutrition & Public Health",
     "panel": "Harvard HICRC Firearms",
     "source": "Harvard Injury Control Research Center (Hemenway & Nolan, Injury Prevention)",
     "title": "Published Firearm Researchers on Household Guns, Suicide Risk, and Home Safety",
@@ -65689,7 +65689,7 @@
     ]
   },
   {
-    "discipline": "Science & Public Health",
+    "discipline": "Medicine, Nutrition & Public Health",
     "panel": "AAAS Scientists",
     "source": "Pew Research Center & AAAS Survey of U.S. Scientists (2015)",
     "title": "Biomedical Science, Childhood Vaccine Mandates, Animal Research, GMO Foods, and Pesticide Safety",
@@ -65788,7 +65788,7 @@
     ]
   },
   {
-    "discipline": "Science & Public Health",
+    "discipline": "Medicine, Nutrition & Public Health",
     "panel": "AAAS Scientists",
     "source": "Pew Research Center & AAAS Survey of U.S. Scientists (2015)",
     "title": "Anthropogenic Climate Change, Nuclear Power, Offshore Drilling, Fracking, Population, and Space Exploration",
@@ -65971,7 +65971,7 @@
     ]
   },
   {
-    "discipline": "Science & Public Health",
+    "discipline": "Medicine, Nutrition & Public Health",
     "panel": "AAAS Scientists",
     "source": "Pew Research Center & AAAS Survey of U.S. Scientists (2015)",
     "title": "Evidence-Based Regulation, Basic Research Funding, K–12 STEM Education, and Scientific Incentives",
@@ -73435,6 +73435,2951 @@
             "text": "German industry is losing competitiveness. Production in energy-intensive sectors has dropped by 10% and a rebound is unlikely — this is weighing on exports."
           }
         ]
+      }
+    ]
+  },
+  {
+    "title": "Widely Held Propositions on Human Dietary Protein Needs & Benefits",
+    "date": "May 8, 2026",
+    "url": "https://doi.org/10.1080/10408398.2026.2658728",
+    "panel": "Dietary Protein Workshop",
+    "discipline": "Medicine, Nutrition & Public Health",
+    "source": "Kanter, Phillips, van Loon, Moore, Layman, Allison et al. (2026, Crit. Rev. Food Sci. Nutr.)",
+    "topics": [
+      "Dietary Protein",
+      "Muscle Anabolism & Aging",
+      "Nutrition Evidence"
+    ],
+    "questions": [
+      {
+        "label": "Proposition #7 · Macronutrient Concert & Protein Leverage",
+        "text": "Macronutrients work in concert to affect human health (Protein Leverage: human regulation of protein intake is stronger than fat and carbohydrate, causing passive energy overconsumption on protein-dilute diets).",
+        "type": "rating",
+        "total": 30,
+        "rating": {
+          "mean": 5,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1.00 Ruled out by evidence",
+          "midLabel": "3.00 Animal data only",
+          "maxLabel": "5.00 Strongly supported",
+          "maj": "Strong Agree"
+        },
+        "quotes": [
+          {
+            "author": "David Raubenheimer & Stephen Simpson",
+            "affil": "University of Sydney (Section Lead)",
+            "vote": "5/5 — Existing evidence strongly supports",
+            "text": "An example of macronutrients interacting is protein leverage, a mechanism in which the regulation of protein intake is stronger than that of fat and carbohydrate (\"protein prioritization\"), resulting in passive overeating in humans to attain a desired target protein intake on protein-dilute diets."
+          }
+        ]
+      },
+      {
+        "label": "Proposition #1 · Per-Meal Protein Anabolic Thresholds",
+        "text": "Optimal protein intake per meal (~0.3 g/kg) is crucial for resting muscle anabolism, with both upper and lower limits that affect long-term muscle mass.",
+        "type": "rating",
+        "total": 30,
+        "rating": {
+          "mean": 4,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1.00 Ruled out by evidence",
+          "midLabel": "3.00 Animal data only",
+          "maxLabel": "5.00 Strongly supported",
+          "maj": "Agree"
+        },
+        "quotes": [
+          {
+            "author": "Daniel R. Moore",
+            "affil": "University of Toronto (Section Lead)",
+            "vote": "4/5 — Evidence suggests plausibility",
+            "text": "Current research suggests that a lower limit (~0.3 g/kg) of protein intake exists to elicit a muscle protein synthetic response in healthy adults; a defined upper limit remains inconclusive and is largely dependent on the duration of the postprandial period, and no prospective controlled study has yet established whether acute meal anabolism translates into greater long-term muscle mass."
+          }
+        ]
+      },
+      {
+        "label": "Proposition #2 · Higher Protein During Weight Loss",
+        "text": "Higher dietary protein intake preserves lean body mass and muscle strength during caloric-restriction weight loss.",
+        "type": "rating",
+        "total": 30,
+        "rating": {
+          "mean": 4,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1.00 Ruled out by evidence",
+          "midLabel": "3.00 Animal data only",
+          "maxLabel": "5.00 Strongly supported",
+          "maj": "Agree"
+        },
+        "quotes": [
+          {
+            "author": "Luc J.C. van Loon",
+            "affil": "Maastricht University (Section Lead)",
+            "vote": "4/5 — Evidence suggests plausibility",
+            "text": "Available evidence suggests that higher protein intake can mitigate lean muscle loss during weight loss, though the degree and etiology of negative energy balance (and translation to GLP-1 agonist therapy) must be considered and studies must distinguish maintaining versus increasing absolute g/kg/d intake."
+          }
+        ]
+      },
+      {
+        "label": "Proposition #8 · Plant vs. Animal Protein Optimization",
+        "text": "Dietary protein benefits can be optimized equally and effectively with plant-derived and animal-derived proteins.",
+        "type": "rating",
+        "total": 30,
+        "rating": {
+          "mean": 4,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1.00 Ruled out by evidence",
+          "midLabel": "3.00 Animal data only",
+          "maxLabel": "5.00 Strongly supported",
+          "maj": "Agree"
+        },
+        "quotes": [
+          {
+            "author": "Wayne W. Campbell & Wantanee Kriengsinyos",
+            "affil": "Purdue University / Mahidol University (Section Leads)",
+            "vote": "4/5 — Evidence suggests plausibility",
+            "text": "Although the evidence reviewed at the workshop established that dietary protein quality is generally better in animal than in plant sources, benefits can plausibly be optimized when total intake and complementary amino acid profiles are matched, though higher dietary energy intake often accompanies protein-matched plant-based meals."
+          }
+        ]
+      },
+      {
+        "label": "Proposition #9a · High Protein & Insulin Sensitivity Threshold",
+        "text": "There is a threshold above which high dietary protein intake impairs whole-body insulin sensitivity or increases type 2 diabetes risk.",
+        "type": "rating",
+        "total": 30,
+        "rating": {
+          "mean": 4,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1.00 Ruled out by evidence",
+          "midLabel": "3.00 Animal data only",
+          "maxLabel": "5.00 Strongly supported",
+          "maj": "Agree"
+        },
+        "quotes": [
+          {
+            "author": "Samuel Klein & Kevin C. Maki",
+            "affil": "Washington University in St. Louis / Indiana University (Section Leads)",
+            "vote": "4/5 — Evidence suggests plausibility",
+            "text": "Results of several studies suggest that a high protein intake may lower whole-body insulin sensitivity, though RCT evidence is limited by short trial durations (a few weeks) and few trials testing intakes at or above 30% of energy or 2.0 g/kg body weight."
+          }
+        ]
+      },
+      {
+        "label": "Proposition #10 · Adequacy of Global RDA & AMDR Guidelines",
+        "text": "Globally accepted upper and lower daily protein recommendations (RDA of 0.8 g/kg/d and AMDR of 10%–35% of energy) are appropriate for promoting health and minimizing disease risk.",
+        "type": "rating",
+        "total": 30,
+        "rating": {
+          "mean": 4,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1.00 Ruled out by evidence",
+          "midLabel": "3.00 Animal data only",
+          "maxLabel": "5.00 Strongly supported",
+          "maj": "Agree"
+        },
+        "quotes": [
+          {
+            "author": "Teresa A. Davis & John W. Erdman Jr.",
+            "affil": "Baylor College of Medicine / University of Illinois (Section Leads)",
+            "vote": "4/5 — Evidence suggests plausibility",
+            "text": "AMDRs provide flexibility in diet design and prescription, though the scientific underpinning of suggested AMDR ranges has been questioned and future recommendations should incorporate protein quality, energy balance, and potentially higher needs in specific demographic groups."
+          }
+        ]
+      },
+      {
+        "label": "Proposition #11 · Chrononutrition & Intraday Protein Timing",
+        "text": "The intraday timing and even mealtime distribution of protein intake (e.g., higher-protein breakfast) affects anabolic responses and health indices.",
+        "type": "rating",
+        "total": 30,
+        "rating": {
+          "mean": 4,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1.00 Ruled out by evidence",
+          "midLabel": "3.00 Animal data only",
+          "maxLabel": "5.00 Strongly supported",
+          "maj": "Agree"
+        },
+        "quotes": [
+          {
+            "author": "Heather J. Leidy",
+            "affil": "University of Texas at Austin (Section Lead)",
+            "vote": "4/5 — Limited data, suggests plausibility",
+            "text": "Evenly distributing protein across the day by beginning with a higher-protein breakfast is a practical recommendation, but specific protein timing remains a relatively new area of investigation and it is not yet clear whether spreading protein across meals outperforms targeting specific eating occasions."
+          }
+        ]
+      },
+      {
+        "label": "Proposition #4 · Distinct Signaling Roles of Individual Amino Acids",
+        "text": "Individual essential amino acids (e.g., leucine, methionine, threonine) affect multiple distinct biological outcomes beyond serving as substrates for protein synthesis.",
+        "type": "rating",
+        "total": 30,
+        "rating": {
+          "mean": 3,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1.00 Ruled out by evidence",
+          "midLabel": "3.00 Animal data only",
+          "maxLabel": "5.00 Strongly supported",
+          "maj": "Mixed"
+        },
+        "quotes": [
+          {
+            "author": "Donald K. Layman",
+            "affil": "University of Illinois Urbana-Champaign (Section Lead)",
+            "vote": "3/5 — Strongly supported mainly in animal literature",
+            "text": "Although the signaling importance of individual essential amino acids in biological systems is increasingly accepted from preclinical models, human daily requirement data for all individual EAAs across plant and animal diets remain incomplete."
+          }
+        ]
+      },
+      {
+        "label": "Proposition #5 · Specific Amino Acid Restriction & Healthy Aging",
+        "text": "Reduced dietary intake of specific amino acids (such as methionine, isoleucine, or branched-chain amino acids) promotes healthy aging and metabolic health.",
+        "type": "rating",
+        "total": 30,
+        "rating": {
+          "mean": 3,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1.00 Ruled out by evidence",
+          "midLabel": "3.00 Animal data only",
+          "maxLabel": "5.00 Strongly supported",
+          "maj": "Mixed"
+        },
+        "quotes": [
+          {
+            "author": "Dudley W. Lamming",
+            "affil": "University of Wisconsin–Madison (Section Lead)",
+            "vote": "3/5 — Strongly supported mainly in animal literature",
+            "text": "Work in small animal models suggests that habitual consumption of low levels of BCAAs or isoleucine can extend lifespan and improve hepatic glucose sensitivity, but little human clinical data currently exist."
+          }
+        ]
+      },
+      {
+        "label": "Proposition #6 · Lower Protein Intake & Longevity",
+        "text": "An appropriate (lower or restricted) dietary protein intake slows aging and promotes human longevity.",
+        "type": "rating",
+        "total": 30,
+        "rating": {
+          "mean": 3,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1.00 Ruled out by evidence",
+          "midLabel": "3.00 Animal data only",
+          "maxLabel": "5.00 Strongly supported",
+          "maj": "Mixed"
+        },
+        "quotes": [
+          {
+            "author": "Steven N. Austad",
+            "affil": "University of Alabama at Birmingham (Section Lead)",
+            "vote": "3/5 — Strongly supported mainly in animal literature",
+            "text": "Much of the work to date on protein, aging, and longevity has been conducted in small animal models—where calorie restriction has a more powerful effect than protein restriction—and well-controlled long-term human trials are lacking."
+          }
+        ]
+      },
+      {
+        "label": "Proposition #3 · Protein Satiety & Reduced Energy Intake",
+        "text": "Protein is uniquely the most satiating macronutrient and reliably reduces free-living energy intake.",
+        "type": "rating",
+        "total": 30,
+        "rating": {
+          "mean": 2,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1.00 Ruled out by evidence",
+          "midLabel": "3.00 Animal data only",
+          "maxLabel": "5.00 Strongly supported",
+          "maj": "Disagree"
+        },
+        "quotes": [
+          {
+            "author": "Richard D. Mattes",
+            "affil": "Purdue University (Section Lead)",
+            "vote": "2/5 — Evidence suggests implausibility",
+            "text": "Despite widespread acceptance that protein is the most satiating macronutrient, credible evidence challenges both the reproducibility of subjective appetite measures and the assumption that acute appetitive sensations reliably predict free-living energy intake."
+          }
+        ]
+      },
+      {
+        "label": "Proposition #9b · High Protein & Kidney Harm in Healthy Adults",
+        "text": "There is a threshold above which high dietary protein intake causes kidney damage or renal function decline in healthy individuals.",
+        "type": "rating",
+        "total": 30,
+        "rating": {
+          "mean": 2,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1.00 Ruled out by evidence",
+          "midLabel": "3.00 Animal data only",
+          "maxLabel": "5.00 Strongly supported",
+          "maj": "Disagree"
+        },
+        "quotes": [
+          {
+            "author": "Kevin C. Maki & Samuel Klein",
+            "affil": "Indiana University / Washington University in St. Louis (Section Leads)",
+            "vote": "2/5 — Evidence suggests implausibility",
+            "text": "Systematic reviews and meta-analyses of human RCTs up to 2 years comparing high protein intakes (>=1.5 g/kg or >=20% energy) with lower intakes show no adverse effects on kidney function in healthy humans, though multi-decade exposures warrant study."
+          }
+        ]
+      },
+      {
+        "label": "Proposition #9c · High Protein & Bone Loss",
+        "text": "High dietary protein intake is detrimental to bone health and increases fracture or osteoporosis risk.",
+        "type": "rating",
+        "total": 30,
+        "rating": {
+          "mean": 1,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1.00 Ruled out by evidence",
+          "midLabel": "3.00 Animal data only",
+          "maxLabel": "5.00 Strongly supported",
+          "maj": "Strong Disagree"
+        },
+        "quotes": [
+          {
+            "author": "Connie M. Weaver",
+            "affil": "San Diego State University (Section Lead)",
+            "vote": "1/5 — Sufficient evidence to rule out viability",
+            "text": "Existing evidence seems sufficient to rule out the viability of the proposition that high protein harms bone; protein and calcium intake interact positively to support bone matrix health when calcium intake is adequate."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "US Physicians on Healthcare Cost Control, Guidelines & Bedside Rationing",
+    "date": "July 24, 2013",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5553287/",
+    "panel": "US Physicians (JAMA Cost Control)",
+    "discipline": "Medicine, Nutrition & Public Health",
+    "source": "Tilburt, Wynia, Sheeler et al. (2013, JAMA)",
+    "topics": [
+      "Healthcare Costs",
+      "Bedside Rationing",
+      "Clinical Guidelines"
+    ],
+    "questions": [
+      {
+        "label": "Table 4 · Limiting Unnecessary Tests",
+        "text": "Doctors need to take a more prominent role in limiting use of unnecessary tests.",
+        "consensus": {
+          "sa": 1016,
+          "a": 1146,
+          "u": 0,
+          "d": 214,
+          "sd": 66,
+          "no": 0,
+          "dna": 0,
+          "total": 2442,
+          "p_sa": 41.6,
+          "p_a": 46.9,
+          "p_u": 0,
+          "p_d": 8.8,
+          "p_sd": 2.7,
+          "p_no": 0,
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Table 4 · Physician Responsibility to Contain Costs",
+        "text": "Trying to contain costs is the responsibility of every physician.",
+        "consensus": {
+          "sa": 900,
+          "a": 1179,
+          "u": 0,
+          "d": 256,
+          "sd": 107,
+          "no": 0,
+          "dna": 0,
+          "total": 2442,
+          "p_sa": 36.9,
+          "p_a": 48.3,
+          "p_u": 0,
+          "p_d": 10.5,
+          "p_sd": 4.4,
+          "p_no": 0,
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Table 4 · Guidelines Against High-Cost Marginal Interventions",
+        "text": "Physicians should adhere to clinical guidelines that discourage the use of interventions that have a small proven advantage over standard interventions but cost much more.",
+        "consensus": {
+          "sa": 807,
+          "a": 1123,
+          "u": 0,
+          "d": 402,
+          "sd": 102,
+          "no": 0,
+          "dna": 0,
+          "total": 2434,
+          "p_sa": 33.2,
+          "p_a": 46.1,
+          "p_u": 0,
+          "p_d": 16.5,
+          "p_sd": 4.2,
+          "p_no": 0,
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Table 4 · Sole Devotion to Individual Patient Regardless of Cost",
+        "text": "I should be solely devoted to my individual patients' best interests, even if that is expensive.",
+        "consensus": {
+          "sa": 927,
+          "a": 975,
+          "u": 0,
+          "d": 436,
+          "sd": 100,
+          "no": 0,
+          "dna": 0,
+          "total": 2438,
+          "p_sa": 38,
+          "p_a": 40,
+          "p_u": 0,
+          "p_d": 17.9,
+          "p_sd": 4.1,
+          "p_no": 0,
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Table 4 · Bedside Rationing Across Patients",
+        "text": "I should sometimes deny beneficial but costly services to certain patients because resources should go to other patients that need them more.",
+        "consensus": {
+          "sa": 61,
+          "a": 305,
+          "u": 0,
+          "d": 748,
+          "sd": 1314,
+          "no": 0,
+          "dna": 0,
+          "total": 2428,
+          "p_sa": 2.5,
+          "p_a": 12.6,
+          "p_u": 0,
+          "p_d": 30.8,
+          "p_sd": 54.1,
+          "p_no": 0,
+          "maj": "Strong Disagree"
+        }
+      },
+      {
+        "label": "Table 4 · Awareness of Test & Treatment Costs",
+        "text": "I am aware of the costs of the tests/treatments I recommend.",
+        "consensus": {
+          "sa": 556,
+          "a": 1307,
+          "u": 0,
+          "d": 423,
+          "sd": 160,
+          "no": 0,
+          "dna": 0,
+          "total": 2446,
+          "p_sa": 22.7,
+          "p_a": 53.4,
+          "p_u": 0,
+          "p_d": 17.3,
+          "p_sd": 6.5,
+          "p_no": 0,
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Table 4 · Cost Decision-Support Tools",
+        "text": "Decision support tools that show costs would be helpful in my practice.",
+        "consensus": {
+          "sa": 483,
+          "a": 1240,
+          "u": 0,
+          "d": 487,
+          "sd": 251,
+          "no": 0,
+          "dna": 0,
+          "total": 2461,
+          "p_sa": 19.6,
+          "p_a": 50.4,
+          "p_u": 0,
+          "p_d": 19.8,
+          "p_sd": 10.2,
+          "p_no": 0,
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Table 4 · Societal Cost in Clinical Decisions",
+        "text": "Cost to society is important in my decisions to use or not to use an intervention.",
+        "consensus": {
+          "sa": 268,
+          "a": 1039,
+          "u": 0,
+          "d": 788,
+          "sd": 344,
+          "no": 0,
+          "dna": 0,
+          "total": 2439,
+          "p_sa": 11,
+          "p_a": 42.6,
+          "p_u": 0,
+          "p_d": 32.3,
+          "p_sd": 14.1,
+          "p_no": 0,
+          "maj": "Agree"
+        }
+      },
+      {
+        "label": "Table 4 · Ignoring System Cost During Treatment Decisions",
+        "text": "I try not to think about the cost to the health care system when making treatment decisions.",
+        "consensus": {
+          "sa": 265,
+          "a": 747,
+          "u": 0,
+          "d": 935,
+          "sd": 502,
+          "no": 0,
+          "dna": 0,
+          "total": 2449,
+          "p_sa": 10.8,
+          "p_a": 30.5,
+          "p_u": 0,
+          "p_d": 38.2,
+          "p_sd": 20.5,
+          "p_no": 0,
+          "maj": "Disagree"
+        }
+      },
+      {
+        "label": "Table 4 · Out-of-Pocket Cost Only",
+        "text": "The cost of a test or medication is only important if the patient has to pay for it out of pocket.",
+        "consensus": {
+          "sa": 81,
+          "a": 306,
+          "u": 0,
+          "d": 824,
+          "sd": 1238,
+          "no": 0,
+          "dna": 0,
+          "total": 2449,
+          "p_sa": 3.3,
+          "p_a": 12.5,
+          "p_u": 0,
+          "p_d": 33.6,
+          "p_sd": 50.6,
+          "p_no": 0,
+          "maj": "Strong Disagree"
+        }
+      },
+      {
+        "label": "Table 4 · Fairness of Cost-Consciousness Expectation",
+        "text": "It is unfair to ask physicians to be cost-conscious and still keep the welfare of their patients foremost in their minds.",
+        "consensus": {
+          "sa": 339,
+          "a": 684,
+          "u": 0,
+          "d": 1007,
+          "sd": 409,
+          "no": 0,
+          "dna": 0,
+          "total": 2439,
+          "p_sa": 13.9,
+          "p_a": 28,
+          "p_u": 0,
+          "p_d": 41.3,
+          "p_sd": 16.8,
+          "p_no": 0,
+          "maj": "Disagree"
+        }
+      },
+      {
+        "label": "Table 4 · Too Busy to Worry About Costs",
+        "text": "Doctors are too busy to worry about costs of tests and procedures.",
+        "consensus": {
+          "sa": 138,
+          "a": 515,
+          "u": 0,
+          "d": 761,
+          "sd": 1037,
+          "no": 0,
+          "dna": 0,
+          "total": 2451,
+          "p_sa": 5.6,
+          "p_a": 21,
+          "p_u": 0,
+          "p_d": 31,
+          "p_sd": 42.3,
+          "p_no": 0,
+          "maj": "Strong Disagree"
+        }
+      },
+      {
+        "label": "Table 4 · Malpractice Lawsuits & Enjoyment of Medicine",
+        "text": "My enjoyment of the practice of medicine is substantially lessened because of the threat of lawsuits.",
+        "consensus": {
+          "sa": 696,
+          "a": 1096,
+          "u": 0,
+          "d": 473,
+          "sd": 285,
+          "no": 0,
+          "dna": 0,
+          "total": 2550,
+          "p_sa": 27.3,
+          "p_a": 43,
+          "p_u": 0,
+          "p_d": 18.5,
+          "p_sd": 11.2,
+          "p_no": 0,
+          "maj": "Strong Agree"
+        }
+      }
+    ]
+  },
+  {
+    "title": "US Physicians on Payment Models, Fee-for-Service & Cost-Containment Reforms",
+    "date": "July 24, 2013",
+    "url": "https://doi.org/10.1001/jama.2013.8278",
+    "panel": "US Physicians (JAMA Cost Control)",
+    "discipline": "Medicine, Nutrition & Public Health",
+    "source": "Tilburt, Wynia, Sheeler et al. (2013, JAMA Table 3)",
+    "topics": [
+      "Healthcare Payment Reform",
+      "Fee-for-Service",
+      "Medicare"
+    ],
+    "questions": [
+      {
+        "label": "Table 3 · Eliminating Fee-for-Service Payment Models",
+        "text": "Enthusiasm for \"eliminating fee-for-service payment models\" as a means to reduce healthcare costs.",
+        "type": "categorical",
+        "total": 2443,
+        "options": [
+          {
+            "label": "Not enthusiastic",
+            "pct": 70,
+            "count": 1718
+          },
+          {
+            "label": "Somewhat enthusiastic",
+            "pct": 23,
+            "count": 550
+          },
+          {
+            "label": "Very enthusiastic",
+            "pct": 7,
+            "count": 175
+          }
+        ]
+      },
+      {
+        "label": "Table 3 · Allowing Medicare Payment Cuts to Doctors",
+        "text": "Enthusiasm for \"allowing Medicare payment cuts to doctors to take effect\" as a strategy to control costs.",
+        "type": "categorical",
+        "total": 2480,
+        "options": [
+          {
+            "label": "Not enthusiastic",
+            "pct": 94,
+            "count": 2333
+          },
+          {
+            "label": "Somewhat enthusiastic",
+            "pct": 5,
+            "count": 112
+          },
+          {
+            "label": "Very enthusiastic",
+            "pct": 1,
+            "count": 35
+          }
+        ]
+      },
+      {
+        "label": "Table 3 · Bundled Capitated Network Payments",
+        "text": "Enthusiasm for \"paying a network of practices a fixed, bundled price for managing all care for a defined population.\"",
+        "type": "categorical",
+        "total": 2467,
+        "options": [
+          {
+            "label": "Not enthusiastic",
+            "pct": 65,
+            "count": 1611
+          },
+          {
+            "label": "Somewhat enthusiastic",
+            "pct": 28,
+            "count": 696
+          },
+          {
+            "label": "Very enthusiastic",
+            "pct": 6,
+            "count": 160
+          }
+        ]
+      },
+      {
+        "label": "Table 3 · Penalizing Providers for Avoidable Readmissions",
+        "text": "Enthusiasm for \"penalizing providers for avoidable readmissions.\"",
+        "type": "categorical",
+        "total": 2472,
+        "options": [
+          {
+            "label": "Not enthusiastic",
+            "pct": 59,
+            "count": 1465
+          },
+          {
+            "label": "Somewhat enthusiastic",
+            "pct": 35,
+            "count": 869
+          },
+          {
+            "label": "Very enthusiastic",
+            "pct": 6,
+            "count": 138
+          }
+        ]
+      },
+      {
+        "label": "Table 3 · Limiting Access to Low-Benefit Expensive Treatments",
+        "text": "Enthusiasm for \"limiting access to expensive treatments with little net benefit.\"",
+        "type": "categorical",
+        "total": 2472,
+        "options": [
+          {
+            "label": "Very enthusiastic",
+            "pct": 51,
+            "count": 1265
+          },
+          {
+            "label": "Somewhat enthusiastic",
+            "pct": 38,
+            "count": 945
+          },
+          {
+            "label": "Not enthusiastic",
+            "pct": 11,
+            "count": 262
+          }
+        ]
+      },
+      {
+        "label": "Table 3 · Using Cost-Effectiveness Data for Coverage",
+        "text": "Enthusiasm for \"using cost-effectiveness data to determine available treatments.\"",
+        "type": "categorical",
+        "total": 2480,
+        "options": [
+          {
+            "label": "Very enthusiastic",
+            "pct": 47,
+            "count": 1170
+          },
+          {
+            "label": "Somewhat enthusiastic",
+            "pct": 42,
+            "count": 1041
+          },
+          {
+            "label": "Not enthusiastic",
+            "pct": 11,
+            "count": 269
+          }
+        ]
+      },
+      {
+        "label": "Table 3 · Limiting Corporate Influence on Physician Behavior",
+        "text": "Enthusiasm for \"limiting corporate influence on physician behavior.\"",
+        "type": "categorical",
+        "total": 2458,
+        "options": [
+          {
+            "label": "Very enthusiastic",
+            "pct": 63,
+            "count": 1535
+          },
+          {
+            "label": "Somewhat enthusiastic",
+            "pct": 27,
+            "count": 653
+          },
+          {
+            "label": "Not enthusiastic",
+            "pct": 10,
+            "count": 252
+          }
+        ]
+      },
+      {
+        "label": "Table 3 · High-Deductible Health Plans",
+        "text": "Enthusiasm for \"high-deductible health plans\" as a cost-control strategy.",
+        "type": "categorical",
+        "total": 2474,
+        "options": [
+          {
+            "label": "Not enthusiastic",
+            "pct": 43,
+            "count": 1059
+          },
+          {
+            "label": "Somewhat enthusiastic",
+            "pct": 41,
+            "count": 1005
+          },
+          {
+            "label": "Very enthusiastic",
+            "pct": 17,
+            "count": 410
+          }
+        ]
+      },
+      {
+        "label": "Table 3 · Perceived \"Major Responsibility\" for Reducing Healthcare Costs",
+        "text": "Share of US physicians attributing a \"major responsibility\" for reducing healthcare costs to each group.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 2445,
+        "options": [
+          {
+            "label": "Trial lawyers",
+            "pct": 60,
+            "count": 1449
+          },
+          {
+            "label": "Health insurance companies",
+            "pct": 59,
+            "count": 1439
+          },
+          {
+            "label": "Pharmaceutical and device manufacturers",
+            "pct": 56,
+            "count": 1377
+          },
+          {
+            "label": "Hospitals and health systems",
+            "pct": 56,
+            "count": 1373
+          },
+          {
+            "label": "Patients",
+            "pct": 52,
+            "count": 1265
+          },
+          {
+            "label": "Government",
+            "pct": 44,
+            "count": 1073
+          },
+          {
+            "label": "Individual practicing physicians",
+            "pct": 36,
+            "count": 889
+          },
+          {
+            "label": "Physician professional societies",
+            "pct": 27,
+            "count": 667
+          },
+          {
+            "label": "Employers",
+            "pct": 19,
+            "count": 457
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Compensating Unpaid Family Caregivers & Care-Team Integration",
+    "date": "August 1, 2025",
+    "url": "https://doi.org/10.1056/CAT.25.0240",
+    "panel": "NEJM Catalyst Insights Council",
+    "discipline": "Medicine, Nutrition & Public Health",
+    "source": "NEJM Catalyst Insights Council (Aug 2025, N = 597)",
+    "topics": [
+      "Unpaid Caregivers",
+      "Health Financing",
+      "Care Delivery"
+    ],
+    "questions": [
+      {
+        "label": "Financial Compensation for Unpaid Caregivers",
+        "text": "Unpaid family caregivers should be financially compensated for their caregiving services.",
+        "consensus": {
+          "sa": 185,
+          "a": 221,
+          "u": 113,
+          "d": 24,
+          "sd": 54,
+          "no": 0,
+          "dna": 0,
+          "total": 597,
+          "p_sa": 31,
+          "p_a": 37,
+          "p_u": 19,
+          "p_d": 4,
+          "p_sd": 9,
+          "p_no": 0,
+          "maj": "Agree"
+        }
+      },
+      {
+        "label": "Normative Care-Team Status for Unpaid Caregivers",
+        "text": "Should unpaid caregivers be viewed as members of the care team at your healthcare organization?",
+        "type": "categorical",
+        "total": 597,
+        "options": [
+          {
+            "label": "Always",
+            "pct": 76
+          },
+          {
+            "label": "Sometimes",
+            "pct": 21
+          },
+          {
+            "label": "Never",
+            "pct": 3
+          }
+        ]
+      },
+      {
+        "label": "Current Care-Team Status in Practice",
+        "text": "Are unpaid caregivers currently viewed as members of the care team at your healthcare organization?",
+        "type": "categorical",
+        "total": 597,
+        "options": [
+          {
+            "label": "Sometimes",
+            "pct": 57
+          },
+          {
+            "label": "Always",
+            "pct": 26
+          },
+          {
+            "label": "Never",
+            "pct": 17
+          }
+        ]
+      },
+      {
+        "label": "Preferred Payers for Unpaid Caregiver Compensation",
+        "text": "Who should provide financial compensation for unpaid caregivers' services? (Global panel; US insurers/payers = 72%)",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 597,
+        "options": [
+          {
+            "label": "National government-based public health programs",
+            "pct": 64
+          },
+          {
+            "label": "Health care payers or insurers (72% in US; 40% outside US)",
+            "pct": 60
+          },
+          {
+            "label": "Local public health programs",
+            "pct": 39
+          },
+          {
+            "label": "Health care provider organizations",
+            "pct": 22
+          },
+          {
+            "label": "Disease-specific voluntary organizations",
+            "pct": 12
+          }
+        ]
+      },
+      {
+        "label": "Top Two Policies to Help Unpaid Caregivers",
+        "text": "What are the top two policies or resources that would most help unpaid caregivers?",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 597,
+        "options": [
+          {
+            "label": "Financial compensation or tax credits",
+            "pct": 51
+          },
+          {
+            "label": "Better coordination between medical providers and caregivers",
+            "pct": 41
+          },
+          {
+            "label": "More affordable home health care services",
+            "pct": 38
+          },
+          {
+            "label": "Paid leave for caregivers",
+            "pct": 28
+          },
+          {
+            "label": "Easier access to respite care",
+            "pct": 21
+          },
+          {
+            "label": "Public education on the role of unpaid caregivers",
+            "pct": 15
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Generative AI in Healthcare Delivery, Efficiency & Clinical Governance",
+    "date": "January 15, 2025",
+    "url": "https://store.nejm.org/media/assets/catalyst/register/pdf/Generative-AI-in-Health-Care/Deloitte_Generative-AI-in-Health-Care.pdf",
+    "panel": "NEJM Catalyst Insights Council",
+    "discipline": "Medicine, Nutrition & Public Health",
+    "source": "NEJM Catalyst Insights Council (2025 Report, N = 683)",
+    "topics": [
+      "Healthcare AI",
+      "Clinical Operations",
+      "AI Governance"
+    ],
+    "questions": [
+      {
+        "label": "Fig. 1 · GenAI & Organizational Competitiveness",
+        "text": "Generative AI is essential for the future competitiveness of our health care organization.",
+        "consensus": {
+          "sa": 232,
+          "a": 287,
+          "u": 109,
+          "d": 41,
+          "sd": 14,
+          "no": 0,
+          "dna": 0,
+          "total": 683,
+          "p_sa": 34,
+          "p_a": 42,
+          "p_u": 16,
+          "p_d": 6,
+          "p_sd": 2,
+          "p_no": 0,
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Fig. 1 · GenAI & Healthcare Operational Efficiency",
+        "text": "Generative AI will improve the overall efficiency of our health care operations.",
+        "consensus": {
+          "sa": 178,
+          "a": 321,
+          "u": 130,
+          "d": 41,
+          "sd": 14,
+          "no": 0,
+          "dna": 0,
+          "total": 683,
+          "p_sa": 26,
+          "p_a": 47,
+          "p_u": 19,
+          "p_d": 6,
+          "p_sd": 2,
+          "p_no": 0,
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Fig. 1 · GenAI & Personalized Patient Care",
+        "text": "Generative AI can assist in personalizing patient care more efficiently than current methods.",
+        "consensus": {
+          "sa": 205,
+          "a": 273,
+          "u": 130,
+          "d": 48,
+          "sd": 27,
+          "no": 0,
+          "dna": 0,
+          "total": 683,
+          "p_sa": 30,
+          "p_a": 40,
+          "p_u": 19,
+          "p_d": 7,
+          "p_sd": 4,
+          "p_no": 0,
+          "maj": "Agree"
+        }
+      },
+      {
+        "label": "Fig. 2 · Adoption of Organizational GenAI Governance Standards",
+        "text": "Has your health care organization adopted formal governance standards for Generative AI?",
+        "type": "categorical",
+        "total": 683,
+        "options": [
+          {
+            "label": "No, but currently in process",
+            "pct": 35
+          },
+          {
+            "label": "No, and no plans to do so",
+            "pct": 25
+          },
+          {
+            "label": "Don't know",
+            "pct": 25
+          },
+          {
+            "label": "Yes, governance standards adopted",
+            "pct": 14
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Repressed Memory, Hypnosis & Memory Permanence (Experimental Psychologists)",
+    "date": "February 7, 2014",
+    "url": "https://doi.org/10.1177/0956797613510718",
+    "panel": "Memory Science vs. Clinicians",
+    "discipline": "Psychology & Behavioral Science",
+    "source": "Patihis, Ho, Tingen, Lilienfeld & Loftus (2014, Psych. Sci. — Experimental Psychologists, n = 99)",
+    "topics": [
+      "Memory Science",
+      "Repressed Memories",
+      "Forensic & Clinical Psychology"
+    ],
+    "questions": [
+      {
+        "label": "Table 5 · Repression of Traumatic Memories",
+        "text": "Traumatic memories are often repressed.",
+        "consensus": {
+          "sa": 1,
+          "a": 26,
+          "u": 0,
+          "d": 72,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 99,
+          "p_sa": 1,
+          "p_a": 26.3,
+          "p_u": 0,
+          "p_d": 72.7,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Disagree"
+        }
+      },
+      {
+        "label": "Table 5 · Therapy Retrieval of Repressed Memories",
+        "text": "Repressed memories can be retrieved in therapy accurately.",
+        "consensus": {
+          "sa": 0,
+          "a": 24,
+          "u": 0,
+          "d": 75,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 99,
+          "p_sa": 0,
+          "p_a": 24.2,
+          "p_u": 0,
+          "p_d": 75.8,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Disagree"
+        }
+      },
+      {
+        "label": "Table S2.2 · Hypnotic Memory Retrieval",
+        "text": "Hypnosis can accurately retrieve memories that previously were not known to the person.",
+        "consensus": {
+          "sa": 0,
+          "a": 20,
+          "u": 0,
+          "d": 79,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 99,
+          "p_sa": 0,
+          "p_a": 20,
+          "p_u": 0,
+          "p_d": 80,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Disagree"
+        }
+      },
+      {
+        "label": "Table S2.2 · Permanent Brain Storage of All Experiences",
+        "text": "The memory of everything we've experienced is stored permanently in our brains, even if we can't access all of it.",
+        "consensus": {
+          "sa": 0,
+          "a": 24,
+          "u": 0,
+          "d": 75,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 99,
+          "p_sa": 0,
+          "p_a": 24,
+          "p_u": 0,
+          "p_d": 76,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Disagree"
+        }
+      },
+      {
+        "label": "Table S2.6 · Childhood Amnesia as Evidence of Repressed Trauma",
+        "text": "The inability to recall early childhood events could signify evidence of repressed trauma.",
+        "consensus": {
+          "sa": 0,
+          "a": 19,
+          "u": 0,
+          "d": 80,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 99,
+          "p_sa": 0,
+          "p_a": 19.2,
+          "p_u": 0,
+          "p_d": 80.8,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Disagree"
+        }
+      },
+      {
+        "label": "Table S2.5 · Objective Truth of Hypnotic Trauma Memories",
+        "text": "When someone has a memory of a trauma while in hypnosis, it objectively must have occurred.",
+        "consensus": {
+          "sa": 0,
+          "a": 4,
+          "u": 0,
+          "d": 95,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 99,
+          "p_sa": 0,
+          "p_a": 4,
+          "p_u": 0,
+          "p_d": 96,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Disagree"
+        }
+      },
+      {
+        "label": "Table S2.2 · Remembering Back to Birth",
+        "text": "With effort, we can remember events back to birth.",
+        "consensus": {
+          "sa": 0,
+          "a": 2,
+          "u": 0,
+          "d": 97,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 99,
+          "p_sa": 0,
+          "p_a": 2,
+          "p_u": 0,
+          "p_d": 98,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Disagree"
+        }
+      },
+      {
+        "label": "Table S2.2 · True Photographic Memories",
+        "text": "Some people have true \"photographic memories.\"",
+        "consensus": {
+          "sa": 0,
+          "a": 49,
+          "u": 0,
+          "d": 50,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 99,
+          "p_sa": 0,
+          "p_a": 49,
+          "p_u": 0,
+          "p_d": 51,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Disagree"
+        }
+      },
+      {
+        "label": "Table S2.2 · Reconstructive Nature of Memory",
+        "text": "Memory is constantly being reconstructed and changed every time we remember something.",
+        "consensus": {
+          "sa": 0,
+          "a": 95,
+          "u": 0,
+          "d": 4,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 99,
+          "p_sa": 0,
+          "p_a": 96,
+          "p_u": 0,
+          "p_d": 4,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Table S2.2 · Unreliability of Memory",
+        "text": "Memory can be unreliable.",
+        "consensus": {
+          "sa": 0,
+          "a": 98,
+          "u": 0,
+          "d": 1,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 99,
+          "p_sa": 0,
+          "p_a": 99,
+          "p_u": 0,
+          "p_d": 1,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Agree"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Repressed Memory, Hypnosis & Memory Permanence (Board-Certified PhD Clinicians)",
+    "date": "February 7, 2014",
+    "url": "https://scottlilienfeld.com/wp-content/uploads/2021/01/Patihis_MemoryWars_PsychSciencePrint2014.pdf",
+    "panel": "Memory Science vs. Clinicians",
+    "discipline": "Psychology & Behavioral Science",
+    "source": "Patihis, Ho, Tingen, Lilienfeld & Loftus (2014, Psych. Sci. — AACP PhD Clinicians, n = 58)",
+    "topics": [
+      "Scientist-Practitioner Gap",
+      "Repressed Memories",
+      "Clinical Psychotherapy"
+    ],
+    "questions": [
+      {
+        "label": "Table 5 · Repression of Traumatic Memories (PhD Clinicians)",
+        "text": "Traumatic memories are often repressed.",
+        "consensus": {
+          "sa": 4,
+          "a": 31,
+          "u": 0,
+          "d": 23,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 58,
+          "p_sa": 6.9,
+          "p_a": 53.4,
+          "p_u": 0,
+          "p_d": 39.7,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Agree"
+        }
+      },
+      {
+        "label": "Table 5 · Therapy Retrieval of Repressed Memories (PhD Clinicians)",
+        "text": "Repressed memories can be retrieved in therapy accurately.",
+        "consensus": {
+          "sa": 0,
+          "a": 25,
+          "u": 0,
+          "d": 33,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 58,
+          "p_sa": 0,
+          "p_a": 43.1,
+          "p_u": 0,
+          "p_d": 56.9,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Disagree"
+        }
+      },
+      {
+        "label": "Table S2.2 · Hypnotic Memory Retrieval (PhD Clinicians)",
+        "text": "Hypnosis can accurately retrieve memories that previously were not known to the person.",
+        "consensus": {
+          "sa": 0,
+          "a": 21,
+          "u": 0,
+          "d": 37,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 58,
+          "p_sa": 0,
+          "p_a": 36.2,
+          "p_u": 0,
+          "p_d": 63.8,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Disagree"
+        }
+      },
+      {
+        "label": "Table S2.2 · Permanent Brain Storage of All Experiences (PhD Clinicians)",
+        "text": "The memory of everything we've experienced is stored permanently in our brains, even if we can't access all of it.",
+        "consensus": {
+          "sa": 0,
+          "a": 26,
+          "u": 0,
+          "d": 32,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 58,
+          "p_sa": 0,
+          "p_a": 44.8,
+          "p_u": 0,
+          "p_d": 55.2,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Disagree"
+        }
+      },
+      {
+        "label": "Table S2.6 · Childhood Amnesia as Repressed Trauma (PhD Clinicians)",
+        "text": "The inability to recall early childhood events could signify evidence of repressed trauma.",
+        "consensus": {
+          "sa": 5,
+          "a": 21,
+          "u": 0,
+          "d": 32,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 58,
+          "p_sa": 8.6,
+          "p_a": 36.2,
+          "p_u": 0,
+          "p_d": 55.2,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Disagree"
+        }
+      },
+      {
+        "label": "Table S2.2 · True Photographic Memories (PhD Clinicians)",
+        "text": "Some people have true \"photographic memories.\"",
+        "consensus": {
+          "sa": 0,
+          "a": 42,
+          "u": 0,
+          "d": 16,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 58,
+          "p_sa": 0,
+          "p_a": 72.4,
+          "p_u": 0,
+          "p_d": 27.6,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Table S2.5 · Objective Truth of Hypnotic Trauma Memories (PhD Clinicians)",
+        "text": "When someone has a memory of a trauma while in hypnosis, it objectively must have occurred.",
+        "consensus": {
+          "sa": 1,
+          "a": 6,
+          "u": 0,
+          "d": 51,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 58,
+          "p_sa": 1.7,
+          "p_a": 10.3,
+          "p_u": 0,
+          "p_d": 88,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Disagree"
+        }
+      },
+      {
+        "label": "Table S2.2 · Remembering Back to Birth (PhD Clinicians)",
+        "text": "With effort, we can remember events back to birth.",
+        "consensus": {
+          "sa": 0,
+          "a": 5,
+          "u": 0,
+          "d": 53,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 58,
+          "p_sa": 0,
+          "p_a": 8.6,
+          "p_u": 0,
+          "p_d": 91.4,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Disagree"
+        }
+      },
+      {
+        "label": "Table S2.2 · Reconstructive Nature of Memory (PhD Clinicians)",
+        "text": "Memory is constantly being reconstructed and changed every time we remember something.",
+        "consensus": {
+          "sa": 0,
+          "a": 57,
+          "u": 0,
+          "d": 1,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 58,
+          "p_sa": 0,
+          "p_a": 98.3,
+          "p_u": 0,
+          "p_d": 1.7,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Agree"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Psychologists on Spanking, Child Harm & Clinical Parenting Advice",
+    "date": "November 1, 2018",
+    "url": "https://doi.org/10.1037/law0000184",
+    "panel": "APA Psychologists (Parenting Policy)",
+    "discipline": "Psychology & Behavioral Science",
+    "source": "Miller-Perrin & Rush (2018, Psychology, Public Policy, and Law, N = 782)",
+    "topics": [
+      "Parenting & Corporal Punishment",
+      "Child Development",
+      "Clinical Ethics"
+    ],
+    "questions": [
+      {
+        "label": "Effectiveness as Discipline",
+        "text": "Spanking is a bad disciplinary technique.",
+        "type": "categorical",
+        "total": 782,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 83,
+            "count": 649
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 17,
+            "count": 133
+          }
+        ]
+      },
+      {
+        "label": "Harm to Children",
+        "text": "Spanking is harmful to children.",
+        "type": "categorical",
+        "total": 782,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 71,
+            "count": 555
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 29,
+            "count": 227
+          }
+        ]
+      },
+      {
+        "label": "Advising Parents Against Spanking",
+        "text": "Mental health professionals should not advise parents to use spanking under any circumstances.",
+        "type": "categorical",
+        "total": 782,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 72,
+            "count": 563
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 28,
+            "count": 219
+          }
+        ]
+      },
+      {
+        "label": "Professional Ethics of Suggesting Spanking",
+        "text": "It is unethical for a mental health professional to suggest spanking to a parent.",
+        "type": "categorical",
+        "total": 782,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 76,
+            "count": 594
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 24,
+            "count": 188
+          }
+        ]
+      },
+      {
+        "label": "Clinical Practice Among Parent Advisors",
+        "text": "Among psychologists who advise parents on child-rearing: never recommend that parents spank their children.",
+        "type": "categorical",
+        "total": 782,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 86,
+            "count": 673
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 14,
+            "count": 109
+          }
+        ]
+      },
+      {
+        "label": "Official APA Policy Resolution",
+        "text": "Support an official American Psychological Association resolution opposing any use of spanking or physical punishment by parents or caregivers.",
+        "type": "categorical",
+        "total": 782,
+        "options": [
+          {
+            "label": "Support resolution",
+            "pct": 59,
+            "count": 461
+          },
+          {
+            "label": "Neutral or oppose",
+            "pct": 41,
+            "count": 321
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Practicing Psychologists on DSM-5 Clinical Use & Medicalization of Mental Disorders",
+    "date": "December 1, 2022",
+    "url": "https://doi.org/10.1037/pro0000480",
+    "panel": "Practicing Psychologists (DSM-5)",
+    "discipline": "Psychology & Behavioral Science",
+    "source": "Raskin, Maynard & Gayle (2022, Prof. Psych.: Res. & Pract., N = 703; & 1983 APA Baseline)",
+    "topics": [
+      "DSM-5 Diagnosis",
+      "Psychiatric Classification",
+      "Clinical Practice"
+    ],
+    "questions": [
+      {
+        "label": "Continued Clinical Use of DSM-5",
+        "text": "Plan to continue using the DSM-5 in clinical practice (primarily for third-party billing, differential diagnosis, and case conceptualization despite theoretical criticisms).",
+        "type": "categorical",
+        "total": 703,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 94.2,
+            "count": 662
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 5.8,
+            "count": 41
+          }
+        ]
+      },
+      {
+        "label": "Regular Clinical Consultation of DSM-5",
+        "text": "Regularly consult the DSM-5 in ongoing psychological practice.",
+        "type": "categorical",
+        "total": 703,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 90,
+            "count": 633
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 10,
+            "count": 70
+          }
+        ]
+      },
+      {
+        "label": "Historical Baseline · Mental Disorders as a Subset of Medical Disorders",
+        "text": "Mental disorders are a subset of medical disorders (foundational APA psychologist diagnostic attitude baseline tracked by Smith & Kraft / Raskin et al.).",
+        "consensus": {
+          "sa": 0,
+          "a": 105,
+          "u": 0,
+          "d": 598,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 703,
+          "p_sa": 0,
+          "p_a": 15,
+          "p_u": 0,
+          "p_d": 85,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Disagree"
+        }
+      }
+    ]
+  },
+  {
+    "title": "US Local Policymakers on AI Societal Risks, Jobs & Regulation",
+    "date": "October 8, 2025",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12500108/",
+    "panel": "CivicPulse Local Policymakers",
+    "discipline": "Public Policy & Governance",
+    "source": "Hatz, Dreksler, Wei & Zhang (2025, PLOS ONE / CivicPulse, N = 1,028)",
+    "topics": [
+      "AI Governance",
+      "Local Government",
+      "Automation & Privacy"
+    ],
+    "questions": [
+      {
+        "label": "General Government Regulation of AI",
+        "text": "Artificial intelligence should be regulated by the government.",
+        "consensus": {
+          "sa": 0,
+          "a": 658,
+          "u": 10,
+          "d": 164,
+          "sd": 0,
+          "no": 196,
+          "dna": 0,
+          "total": 1028,
+          "p_sa": 0,
+          "p_a": 64,
+          "p_u": 1,
+          "p_d": 16,
+          "p_sd": 0,
+          "p_no": 19,
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Policy Support · Stricter Data Privacy",
+        "text": "Support stricter data privacy regulations in response to advances in AI.",
+        "type": "categorical",
+        "total": 1028,
+        "options": [
+          {
+            "label": "Support",
+            "pct": 80,
+            "count": 822
+          },
+          {
+            "label": "Neutral or oppose",
+            "pct": 20,
+            "count": 206
+          }
+        ]
+      },
+      {
+        "label": "Policy Support · Worker Retraining",
+        "text": "Support retraining programs for workers at risk of automation-driven unemployment.",
+        "type": "categorical",
+        "total": 1028,
+        "options": [
+          {
+            "label": "Support",
+            "pct": 76,
+            "count": 781
+          },
+          {
+            "label": "Neutral or oppose",
+            "pct": 24,
+            "count": 247
+          }
+        ]
+      },
+      {
+        "label": "Policy Support · Safe & Fair AI Deployment Rules",
+        "text": "Support regulation ensuring that deployed AI systems are safe, robust, and fair.",
+        "type": "categorical",
+        "total": 1028,
+        "options": [
+          {
+            "label": "Support",
+            "pct": 72,
+            "count": 740
+          },
+          {
+            "label": "Neutral or oppose",
+            "pct": 28,
+            "count": 288
+          }
+        ]
+      },
+      {
+        "label": "Policy Support · Stronger Antitrust",
+        "text": "Support stronger antitrust policies toward major AI firms.",
+        "type": "categorical",
+        "total": 1028,
+        "options": [
+          {
+            "label": "Support",
+            "pct": 58,
+            "count": 596
+          },
+          {
+            "label": "Neutral or oppose",
+            "pct": 42,
+            "count": 432
+          }
+        ]
+      },
+      {
+        "label": "Policy Support · Judicial & Sentencing AI Limits",
+        "text": "Support stricter requirements on the use of AI in judicial, parole, and sentencing decisions.",
+        "type": "categorical",
+        "total": 1028,
+        "options": [
+          {
+            "label": "Support",
+            "pct": 55,
+            "count": 565
+          },
+          {
+            "label": "Neutral or oppose",
+            "pct": 45,
+            "count": 463
+          }
+        ]
+      },
+      {
+        "label": "2025–2050 Risk · Surveillance Levels",
+        "text": "Over 2025–2050, AI will increase surveillance levels.",
+        "type": "categorical",
+        "total": 1028,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 83,
+            "count": 853
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 17,
+            "count": 175
+          }
+        ]
+      },
+      {
+        "label": "2025–2050 Risk · Misinformation",
+        "text": "Over 2025–2050, AI will increase misinformation.",
+        "type": "categorical",
+        "total": 1028,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 69,
+            "count": 709
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 31,
+            "count": 319
+          }
+        ]
+      },
+      {
+        "label": "2025–2050 Risk · Data Security Decline",
+        "text": "Over 2025–2050, AI will decrease data security.",
+        "type": "categorical",
+        "total": 1028,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 64,
+            "count": 658
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 36,
+            "count": 370
+          }
+        ]
+      },
+      {
+        "label": "2025–2050 Impact · US Innovation",
+        "text": "Over 2025–2050, AI will positively affect rates of innovation in the United States.",
+        "type": "categorical",
+        "total": 1028,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 62,
+            "count": 637
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 38,
+            "count": 391
+          }
+        ]
+      },
+      {
+        "label": "2025–2050 Risk · Political Polarization",
+        "text": "Over 2025–2050, AI will increase political polarization.",
+        "type": "categorical",
+        "total": 1028,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 59,
+            "count": 607
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 41,
+            "count": 421
+          }
+        ]
+      },
+      {
+        "label": "2025–2050 Risk · Great Power War",
+        "text": "Over 2025–2050, AI will increase the probability of great power war.",
+        "type": "categorical",
+        "total": 1028,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 56,
+            "count": 576
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 44,
+            "count": 452
+          }
+        ]
+      },
+      {
+        "label": "2025–2050 Impact · Local Transportation & Infrastructure",
+        "text": "Over 2025–2050, AI will positively affect local transportation and infrastructure.",
+        "type": "categorical",
+        "total": 1028,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 51,
+            "count": 524
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 49,
+            "count": 504
+          }
+        ]
+      },
+      {
+        "label": "Expected Net Effect of AI on the US Economy",
+        "text": "Expected overall impact of artificial intelligence on the broader US economy.",
+        "type": "categorical",
+        "total": 1028,
+        "options": [
+          {
+            "label": "US economy will grow thanks to AI",
+            "pct": 38
+          },
+          {
+            "label": "US economy will decline due to AI",
+            "pct": 24
+          },
+          {
+            "label": "Neutral / Don't know",
+            "pct": 22
+          },
+          {
+            "label": "No net effect on the US economy",
+            "pct": 16
+          }
+        ]
+      },
+      {
+        "label": "Local Official Preparedness on AI",
+        "text": "Feel adequately informed and prepared to make local government policy decisions about AI.",
+        "type": "categorical",
+        "total": 1028,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 46,
+            "count": 473
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 54,
+            "count": 555
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "US Local Policymakers on Scientific Evidence, Cost-Effectiveness & Policy Briefs",
+    "date": "March 20, 2024",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10957535/",
+    "panel": "CivicPulse Local Policymakers",
+    "discipline": "Public Policy & Governance",
+    "source": "Moreland-Russell, Brownson et al. (2024, Front. Public Health / CivicPulse, N = 331)",
+    "topics": [
+      "Evidence-Based Policy",
+      "Cost-Effectiveness",
+      "Local Governance"
+    ],
+    "questions": [
+      {
+        "label": "Table 2 · Local Community Impact Data",
+        "text": "Importance of data on impact in the local area or community in determining what issues local policymakers work on.",
+        "type": "categorical",
+        "total": 315,
+        "options": [
+          {
+            "label": "Important or very important",
+            "pct": 92.1,
+            "count": 290
+          },
+          {
+            "label": "Moderately important",
+            "pct": 7,
+            "count": 22
+          },
+          {
+            "label": "Not or slightly important",
+            "pct": 1,
+            "count": 3
+          }
+        ]
+      },
+      {
+        "label": "Table 2 · Constituent Needs or Opinions",
+        "text": "Importance of constituent needs or opinions in determining what issues local policymakers work on.",
+        "type": "categorical",
+        "total": 316,
+        "options": [
+          {
+            "label": "Important or very important",
+            "pct": 92.1,
+            "count": 291
+          },
+          {
+            "label": "Moderately important",
+            "pct": 7.3,
+            "count": 23
+          },
+          {
+            "label": "Not or slightly important",
+            "pct": 0.6,
+            "count": 2
+          }
+        ]
+      },
+      {
+        "label": "Table 2 · Cost-Effectiveness or Economic Analysis",
+        "text": "Importance of cost-effectiveness or economic analysis in determining what issues local policymakers work on.",
+        "type": "categorical",
+        "total": 316,
+        "options": [
+          {
+            "label": "Important or very important",
+            "pct": 88.9,
+            "count": 281
+          },
+          {
+            "label": "Moderately important",
+            "pct": 9.8,
+            "count": 31
+          },
+          {
+            "label": "Not or slightly important",
+            "pct": 1.3,
+            "count": 4
+          }
+        ]
+      },
+      {
+        "label": "Table 2 · Evidence of Scientific Effectiveness",
+        "text": "Importance of evidence of scientific effectiveness in determining what issues local policymakers work on.",
+        "type": "categorical",
+        "total": 316,
+        "options": [
+          {
+            "label": "Important or very important",
+            "pct": 81.3,
+            "count": 257
+          },
+          {
+            "label": "Moderately important",
+            "pct": 15.2,
+            "count": 48
+          },
+          {
+            "label": "Not or slightly important",
+            "pct": 3.5,
+            "count": 11
+          }
+        ]
+      },
+      {
+        "label": "Table 2 · Recommendations of Local Organizations",
+        "text": "Importance of recommendations of local organizations in determining what issues local policymakers work on.",
+        "type": "categorical",
+        "total": 316,
+        "options": [
+          {
+            "label": "Important or very important",
+            "pct": 66.5,
+            "count": 210
+          },
+          {
+            "label": "Moderately important",
+            "pct": 27.8,
+            "count": 88
+          },
+          {
+            "label": "Not or slightly important",
+            "pct": 5.7,
+            "count": 18
+          }
+        ]
+      },
+      {
+        "label": "Table 2 · Policymaker Personal Interest",
+        "text": "Importance of the policymaker's personal interest in determining what issues they work on.",
+        "type": "categorical",
+        "total": 314,
+        "options": [
+          {
+            "label": "Important or very important",
+            "pct": 43.6,
+            "count": 137
+          },
+          {
+            "label": "Moderately important",
+            "pct": 28.7,
+            "count": 90
+          },
+          {
+            "label": "Not or slightly important",
+            "pct": 27.7,
+            "count": 87
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "US Local Elected Officials on Refugee Resettlement & Scientific Counsel",
+    "date": "December 15, 2020",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7749355/",
+    "panel": "CivicPulse Local Policymakers",
+    "discipline": "Public Policy & Governance",
+    "source": "Shaffer, Pinson, Chu & Simmons (2020, PNAS / CivicPulse, N = 534; & CivicPulse Counsel Survey)",
+    "topics": [
+      "Refugee Resettlement",
+      "Municipal Governance",
+      "Policy Advice"
+    ],
+    "questions": [
+      {
+        "label": "Receptivity to Local Refugee Resettlement Profiles",
+        "text": "Local municipal, township, and county elected officials' receptivity across six paired refugee-group settlement profiles.",
+        "type": "categorical",
+        "total": 534,
+        "options": [
+          {
+            "label": "Receptive to accepting all six refugee profiles presented",
+            "pct": 51
+          },
+          {
+            "label": "Conditionally receptive depending on group attributes",
+            "pct": 36
+          },
+          {
+            "label": "Unwilling to accept any of the six refugee profiles",
+            "pct": 13
+          }
+        ]
+      },
+      {
+        "label": "Sources of Public Health Counsel Consulted by Local Elected Officials",
+        "text": "Share of US local elected policymakers who sought counsel on public health issues from each source at least once over the past year (CivicPulse / PMC12418881).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 366,
+        "options": [
+          {
+            "label": "Other officials in their own government",
+            "pct": 81.7
+          },
+          {
+            "label": "Grassroots or community leaders",
+            "pct": 69.8
+          },
+          {
+            "label": "Government officials outside their own government",
+            "pct": 66
+          },
+          {
+            "label": "Business leaders",
+            "pct": 60.9
+          },
+          {
+            "label": "Professional association staff",
+            "pct": 53
+          },
+          {
+            "label": "Lobbyists or interest-group leaders",
+            "pct": 26.7
+          },
+          {
+            "label": "Bioethicists",
+            "pct": 14.5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "IEEE Power & Energy Engineers on Grid Modernization, Storage & Clean Transition",
+    "date": "July 17, 2025",
+    "url": "https://ieee-pes.org/climate-change/2025-ieee-pes-global-survey-insights/",
+    "panel": "IEEE Power & Energy Society",
+    "discipline": "Engineering, Energy & Climate Policy",
+    "source": "IEEE Power & Energy Society 2025 Global Member Survey (N = 933)",
+    "topics": [
+      "Electric Grid Modernization",
+      "Renewable Integration",
+      "Power Engineering"
+    ],
+    "questions": [
+      {
+        "label": "Grid Sufficiency for 10–15 Year Renewable Integration",
+        "text": "The current energy infrastructure in my country is sufficient to handle increased integration of renewable energy sources over the next 10–15 years.",
+        "consensus": {
+          "sa": 75,
+          "a": 215,
+          "u": 112,
+          "d": 299,
+          "sd": 233,
+          "no": 0,
+          "dna": 0,
+          "total": 933,
+          "p_sa": 8,
+          "p_a": 23,
+          "p_u": 12,
+          "p_d": 32,
+          "p_sd": 25,
+          "p_no": 0,
+          "maj": "Disagree"
+        }
+      },
+      {
+        "label": "Developed Nations Assisting Developing Energy Grids",
+        "text": "Countries with more developed economies and energy grids should be actively involved in assisting countries with less developed economies and energy grids.",
+        "consensus": {
+          "sa": 336,
+          "a": 429,
+          "u": 0,
+          "d": 75,
+          "sd": 56,
+          "no": 37,
+          "dna": 0,
+          "total": 933,
+          "p_sa": 36,
+          "p_a": 46,
+          "p_u": 0,
+          "p_d": 8,
+          "p_sd": 6,
+          "p_no": 4,
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Engineering Freedom & Flexibility for Clean-Energy R&D",
+        "text": "In my country, power and electrical engineers are given the freedom and flexibility to research and develop technologies that will address climate change and advance the clean energy transformation.",
+        "consensus": {
+          "sa": 177,
+          "a": 317,
+          "u": 177,
+          "d": 149,
+          "sd": 75,
+          "no": 38,
+          "dna": 0,
+          "total": 933,
+          "p_sa": 19,
+          "p_a": 34,
+          "p_u": 19,
+          "p_d": 16,
+          "p_sd": 8,
+          "p_no": 4,
+          "maj": "Agree"
+        }
+      },
+      {
+        "label": "Adoption of Effective Emerging Clean Energy Technologies",
+        "text": "My country is adopting new and emerging energy technologies that will be effective in enabling my country to transition to a cleaner energy future.",
+        "consensus": {
+          "sa": 121,
+          "a": 383,
+          "u": 187,
+          "d": 159,
+          "sd": 84,
+          "no": 0,
+          "dna": 0,
+          "total": 933,
+          "p_sa": 13,
+          "p_a": 41,
+          "p_u": 20,
+          "p_d": 17,
+          "p_sd": 9,
+          "p_no": 0,
+          "maj": "Agree"
+        }
+      },
+      {
+        "label": "Adequacy of National Steps Toward Renewables",
+        "text": "My country is taking adequate steps to transition to more renewable energy sources.",
+        "consensus": {
+          "sa": 131,
+          "a": 317,
+          "u": 168,
+          "d": 187,
+          "sd": 131,
+          "no": 0,
+          "dna": 0,
+          "total": 933,
+          "p_sa": 14,
+          "p_a": 34,
+          "p_u": 18,
+          "p_d": 20,
+          "p_sd": 14,
+          "p_no": 0,
+          "maj": "Mixed"
+        }
+      },
+      {
+        "label": "Adequacy of Clean-Energy Engineering R&D Funding",
+        "text": "There are enough funding opportunities for engineers who are researching and developing ways to address climate change.",
+        "consensus": {
+          "sa": 103,
+          "a": 252,
+          "u": 0,
+          "d": 345,
+          "sd": 103,
+          "no": 130,
+          "dna": 0,
+          "total": 933,
+          "p_sa": 11,
+          "p_a": 27,
+          "p_u": 0,
+          "p_d": 37,
+          "p_sd": 11,
+          "p_no": 14,
+          "maj": "Disagree"
+        }
+      },
+      {
+        "label": "Top Focus Priorities for Power & Electrical Engineers",
+        "text": "What should power and electrical engineers focus on most when it comes to addressing climate change? (Select up to 3)",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 933,
+        "options": [
+          {
+            "label": "Modernizing and updating aging electric grids",
+            "pct": 63
+          },
+          {
+            "label": "R&D on new renewables, energy storage systems, and clean technology",
+            "pct": 53
+          },
+          {
+            "label": "Increasing energy efficiency of load to reduce overall demand",
+            "pct": 51
+          },
+          {
+            "label": "Constructing wind, solar, and hydroelectric generation",
+            "pct": 44
+          },
+          {
+            "label": "Developing smart cities",
+            "pct": 23
+          },
+          {
+            "label": "Expanding electricity access to underserved populations",
+            "pct": 19
+          },
+          {
+            "label": "Reducing the incidence of grid-related wildfires",
+            "pct": 16
+          }
+        ]
+      },
+      {
+        "label": "Greatest Barriers to Regional Clean-Energy Targets (Next 25 Years)",
+        "text": "What are the greatest barriers to your region's ability to achieve its clean energy targets in the next 25 years? (Select up to 3)",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 933,
+        "options": [
+          {
+            "label": "High cost of transitioning to clean energy",
+            "pct": 52
+          },
+          {
+            "label": "Limited energy storage capacity for renewable generation",
+            "pct": 49
+          },
+          {
+            "label": "Political and/or industry resistance to the transition",
+            "pct": 44
+          },
+          {
+            "label": "Difficulty integrating renewables into existing infrastructure",
+            "pct": 40
+          },
+          {
+            "label": "Lack of economic incentives to adopt clean energy",
+            "pct": 32
+          },
+          {
+            "label": "Heavy reliance on coal and other fossil fuels",
+            "pct": 23
+          },
+          {
+            "label": "Citizen resistance to embracing the transition",
+            "pct": 23
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "IEEE Power & Energy Engineers on Small Modular Nuclear Reactors & AI Grid Load",
+    "date": "March 11, 2026",
+    "url": "https://ieee-pes.org/climate-change/the-future-of-energy-quantified-2026-global-member-survey-results/",
+    "panel": "IEEE Power & Energy Society",
+    "discipline": "Engineering, Energy & Climate Policy",
+    "source": "IEEE Power & Energy Society 2026 Vision 2050 Global Survey (N = 1,200)",
+    "topics": [
+      "Small Modular Reactors (SMRs)",
+      "Nuclear Energy",
+      "AI & Data Center Load"
+    ],
+    "questions": [
+      {
+        "label": "Embracing Small Modular Nuclear Reactors (SMRs)",
+        "text": "It is important to embrace small modular nuclear reactor (SMR) technology to achieve clean energy goals.",
+        "type": "categorical",
+        "total": 1200,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 80,
+            "count": 960
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 20,
+            "count": 240
+          }
+        ]
+      },
+      {
+        "label": "AI & Data-Center Load Growth as Top Decade Challenge",
+        "text": "Meeting growing energy demands from AI and data centers will be the most significant challenge for the power sector to solve over the next decade.",
+        "type": "categorical",
+        "total": 1200,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 58,
+            "count": 696
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 42,
+            "count": 504
+          }
+        ]
+      },
+      {
+        "label": "Most Important Energy Sources to Meet Future Needs",
+        "text": "Energy sources viewed by IEEE PES engineers as most important to meet future global power needs.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 1200,
+        "options": [
+          {
+            "label": "Nuclear energy",
+            "pct": 64
+          },
+          {
+            "label": "Solar power",
+            "pct": 60
+          },
+          {
+            "label": "Wind power",
+            "pct": 41
+          },
+          {
+            "label": "Hydropower",
+            "pct": 41
+          }
+        ]
+      },
+      {
+        "label": "Where AI Will Have the Most Positive Impact on Grid Operations",
+        "text": "Electrical system operation areas where IEEE PES engineers expect AI to have the most positive impact.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 1200,
+        "options": [
+          {
+            "label": "Advanced forecasting and load management",
+            "pct": 63
+          },
+          {
+            "label": "Real-time grid and outage monitoring",
+            "pct": 61
+          },
+          {
+            "label": "Predictive grid maintenance",
+            "pct": 55
+          },
+          {
+            "label": "Cybersecurity and threat detection",
+            "pct": 41
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Global Climate-Policy Scientists on Regulation, Carbon Taxes & Cap-and-Trade",
+    "date": "January 13, 2024",
+    "url": "https://doi.org/10.1016/j.ecolecon.2023.108098",
+    "panel": "Climate Policy Researchers",
+    "discipline": "Engineering, Energy & Climate Policy",
+    "source": "Drews, Savin & van den Bergh (2024, Ecological Economics, N = 789)",
+    "topics": [
+      "Carbon Pricing",
+      "Climate Policy Instruments",
+      "Regulation vs. Markets"
+    ],
+    "questions": [
+      {
+        "label": "Fig. 1 · Instrument Importance: Direct Regulation",
+        "text": "Importance of direct regulation (e.g., technical standards, quotas) in a country's climate-policy mix.",
+        "type": "rating",
+        "total": 775,
+        "rating": {
+          "mean": 4.08,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1.00 Unimportant",
+          "midLabel": "3.00 Important",
+          "maxLabel": "5.00 Extremely important"
+        }
+      },
+      {
+        "label": "Fig. 1 · Instrument Importance: Clean Innovation & R&D Support",
+        "text": "Importance of innovation support (e.g., clean R&D subsidies) in a country's climate-policy mix.",
+        "type": "rating",
+        "total": 770,
+        "rating": {
+          "mean": 3.91,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1.00 Unimportant",
+          "midLabel": "3.00 Important",
+          "maxLabel": "5.00 Extremely important"
+        }
+      },
+      {
+        "label": "Fig. 1 · Instrument Importance: Carbon Tax",
+        "text": "Importance of a carbon tax in a country's climate-policy mix.",
+        "type": "rating",
+        "total": 770,
+        "rating": {
+          "mean": 3.79,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1.00 Unimportant",
+          "midLabel": "3.00 Important",
+          "maxLabel": "5.00 Extremely important"
+        }
+      },
+      {
+        "label": "Fig. 1 · Instrument Importance: Information Provision",
+        "text": "Importance of information provision (e.g., education, ecolabels) in a country's climate-policy mix.",
+        "type": "rating",
+        "total": 775,
+        "rating": {
+          "mean": 3.64,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1.00 Unimportant",
+          "midLabel": "3.00 Important",
+          "maxLabel": "5.00 Extremely important"
+        }
+      },
+      {
+        "label": "Fig. 1 · Instrument Importance: Clean-Tech Adoption Subsidies",
+        "text": "Importance of adoption subsidies for clean technologies in a country's climate-policy mix.",
+        "type": "rating",
+        "total": 743,
+        "rating": {
+          "mean": 3.42,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1.00 Unimportant",
+          "midLabel": "3.00 Important",
+          "maxLabel": "5.00 Extremely important"
+        }
+      },
+      {
+        "label": "Fig. 1 · Instrument Importance: Cap-and-Trade",
+        "text": "Importance of cap-and-trade (emissions trading) in a country's climate-policy mix.",
+        "type": "rating",
+        "total": 730,
+        "rating": {
+          "mean": 3.33,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1.00 Unimportant",
+          "midLabel": "3.00 Important",
+          "maxLabel": "5.00 Extremely important"
+        }
+      },
+      {
+        "label": "Carbon Pricing #7 · Consumer Price Sensitivity",
+        "text": "Carbon pricing takes into account that in making purchasing decisions, most consumers are more influenced by prices than by environmental concerns.",
+        "consensus": {
+          "sa": 308,
+          "a": 324,
+          "u": 69,
+          "d": 46,
+          "sd": 15,
+          "no": 19,
+          "dna": 0,
+          "total": 781,
+          "p_sa": 39.4,
+          "p_a": 41.5,
+          "p_u": 8.8,
+          "p_d": 5.9,
+          "p_sd": 1.9,
+          "p_no": 2.4,
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Carbon Pricing #1 · Automatic Cost Internalization",
+        "text": "Since carbon pricing alters relative prices, firms and consumers automatically account for climate-change effects of their decisions.",
+        "consensus": {
+          "sa": 238,
+          "a": 321,
+          "u": 73,
+          "d": 99,
+          "sd": 39,
+          "no": 15,
+          "dna": 0,
+          "total": 785,
+          "p_sa": 30.3,
+          "p_a": 40.9,
+          "p_u": 9.3,
+          "p_d": 12.6,
+          "p_sd": 5,
+          "p_no": 1.9,
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Carbon Pricing #10 · Public Revenue Generation Advantage",
+        "text": "A unique advantage of carbon pricing over other instruments is that it generates public revenues which can be used for multiple purposes.",
+        "consensus": {
+          "sa": 243,
+          "a": 286,
+          "u": 121,
+          "d": 68,
+          "sd": 31,
+          "no": 31,
+          "dna": 0,
+          "total": 780,
+          "p_sa": 31.2,
+          "p_a": 36.7,
+          "p_u": 15.5,
+          "p_d": 8.7,
+          "p_sd": 4,
+          "p_no": 4,
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Carbon Pricing #8 · Global Upscaling & Harmonization",
+        "text": "Carbon pricing can be more easily up-scaled and harmonized globally than other instruments.",
+        "consensus": {
+          "sa": 168,
+          "a": 302,
+          "u": 110,
+          "d": 108,
+          "sd": 51,
+          "no": 42,
+          "dna": 0,
+          "total": 781,
+          "p_sa": 21.5,
+          "p_a": 38.7,
+          "p_u": 14.1,
+          "p_d": 13.8,
+          "p_sd": 6.5,
+          "p_no": 5.4,
+          "maj": "Agree"
+        }
+      },
+      {
+        "label": "Carbon Pricing #3 · Limiting Energy & Carbon Rebound",
+        "text": "Carbon pricing is the most effective instrument to limit energy/carbon rebound (e.g., driving more kilometres after buying a more fuel-efficient car).",
+        "consensus": {
+          "sa": 157,
+          "a": 256,
+          "u": 143,
+          "d": 116,
+          "sd": 69,
+          "no": 41,
+          "dna": 0,
+          "total": 782,
+          "p_sa": 20.1,
+          "p_a": 32.7,
+          "p_u": 18.3,
+          "p_d": 14.8,
+          "p_sd": 8.8,
+          "p_no": 5.2,
+          "maj": "Agree"
+        }
+      },
+      {
+        "label": "Carbon Pricing #6 · Sector-Specific Policies vs. Economy-Wide Pricing",
+        "text": "Contextual, sector-specific climate policies are more effective in terms of overall emissions reduction than economy-wide carbon pricing.",
+        "consensus": {
+          "sa": 172,
+          "a": 242,
+          "u": 136,
+          "d": 128,
+          "sd": 63,
+          "no": 41,
+          "dna": 0,
+          "total": 782,
+          "p_sa": 22,
+          "p_a": 30.9,
+          "p_u": 17.4,
+          "p_d": 16.4,
+          "p_sd": 8.1,
+          "p_no": 5.2,
+          "maj": "Agree"
+        }
+      },
+      {
+        "label": "Carbon Pricing #4 · Marginal Reductions vs. Zero-Carbon Transformation",
+        "text": "Carbon pricing promotes emissions reduction at the margin but cannot stimulate major changes necessary for achieving zero carbon emissions.",
+        "consensus": {
+          "sa": 171,
+          "a": 244,
+          "u": 84,
+          "d": 159,
+          "sd": 101,
+          "no": 22,
+          "dna": 0,
+          "total": 781,
+          "p_sa": 21.9,
+          "p_a": 31.2,
+          "p_u": 10.8,
+          "p_d": 20.4,
+          "p_sd": 12.9,
+          "p_no": 2.8,
+          "maj": "Agree"
+        }
+      },
+      {
+        "label": "Carbon Pricing #5 · Decentralized Information Burden",
+        "text": "Carbon pricing decentralizes policy, reducing regulators' need for information.",
+        "consensus": {
+          "sa": 156,
+          "a": 209,
+          "u": 143,
+          "d": 144,
+          "sd": 70,
+          "no": 58,
+          "dna": 0,
+          "total": 780,
+          "p_sa": 20,
+          "p_a": 26.8,
+          "p_u": 18.3,
+          "p_d": 18.5,
+          "p_sd": 9,
+          "p_no": 7.4,
+          "maj": "Agree"
+        }
+      },
+      {
+        "label": "Carbon Pricing #2 · Impact on Speed of Low-Carbon Innovation",
+        "text": "Carbon pricing has little impact on the speed of low-carbon innovation.",
+        "consensus": {
+          "sa": 62,
+          "a": 135,
+          "u": 84,
+          "d": 275,
+          "sd": 195,
+          "no": 34,
+          "dna": 0,
+          "total": 785,
+          "p_sa": 7.9,
+          "p_a": 17.2,
+          "p_u": 10.7,
+          "p_d": 35,
+          "p_sd": 24.8,
+          "p_no": 4.3,
+          "maj": "Disagree"
+        }
+      },
+      {
+        "label": "Carbon Pricing #9 · Bounded Rationality Performance",
+        "text": "Carbon pricing performs worse than other instruments when consumers and firms do not make rational choices.",
+        "consensus": {
+          "sa": 78,
+          "a": 187,
+          "u": 209,
+          "d": 142,
+          "sd": 49,
+          "no": 114,
+          "dna": 0,
+          "total": 779,
+          "p_sa": 10,
+          "p_a": 24,
+          "p_u": 26.8,
+          "p_d": 18.2,
+          "p_sd": 6.3,
+          "p_no": 14.6,
+          "maj": "Mixed"
+        }
+      }
+    ]
+  },
+  {
+    "title": "The Paris Agreement at Ten Years: Climate Mitigation & Policy Alignment",
+    "date": "November 17, 2025",
+    "url": "https://doi.org/10.1787/c5f214dc-en",
+    "panel": "OECD Paris Agreement Experts",
+    "discipline": "Engineering, Energy & Climate Policy",
+    "source": "OECD Expert Survey (Nov 2025, N = 250+ across 60+ countries)",
+    "topics": [
+      "Paris Agreement",
+      "Climate Mitigation",
+      "Net-Zero Barriers"
+    ],
+    "questions": [
+      {
+        "label": "Domestic Climate Policy Alignment with Economic Objectives",
+        "text": "Domestic climate mitigation policies align well with broader economic objectives such as employment and GDP growth (government climate policy experts).",
+        "type": "categorical",
+        "total": 250,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 75,
+            "count": 188
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 25,
+            "count": 62
+          }
+        ]
+      },
+      {
+        "label": "Domestic Climate Mitigation Priority Agreement Index (2024 vs. 2015)",
+        "text": "Expert survey agreement index (0–100) that climate change mitigation is treated as a domestic policy priority in the respondent's country (up from 66 in 2015).",
+        "type": "rating",
+        "total": 250,
+        "rating": {
+          "mean": 84,
+          "min": 0,
+          "max": 100,
+          "mid": 50,
+          "minLabel": "0% Not a priority",
+          "midLabel": "50% Moderate",
+          "maxLabel": "100% High priority"
+        }
+      },
+      {
+        "label": "Projected 2040 Paris Agreement Trajectory Priority Index",
+        "text": "Non-government climate experts' projected 2040 domestic priority agreement index (0–100) under the Paris Agreement framework compared with a no-Paris counterfactual.",
+        "type": "rating",
+        "total": 250,
+        "rating": {
+          "mean": 81,
+          "min": 0,
+          "max": 100,
+          "mid": 50,
+          "minLabel": "0% Low priority",
+          "midLabel": "50% Moderate",
+          "maxLabel": "100% Sustained priority"
+        }
       }
     ]
   }
