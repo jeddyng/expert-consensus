@@ -597,30 +597,28 @@ a:hover {
 .legend-dot.no { background: var(--no); }
 
 /* Categorical / multi-choice horizontal ranked bars */
+/* Horizontal 0-100% bar chart (publication style) */
+.cat-chart {
+  margin: 0.25rem 0 0.5rem;
+}
+
 .cat-list {
   display: flex;
   flex-direction: column;
-  gap: 0.55rem;
-  margin-bottom: 0.5rem;
+  gap: 0.65rem;
 }
 
 .cat-row {
   display: flex;
   flex-direction: column;
-  gap: 0.25rem;
-}
-
-.cat-row-head {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 0.75rem;
-  font-size: var(--text-sm);
+  gap: 0.22rem;
 }
 
 .cat-label {
+  font-size: var(--text-sm);
   color: var(--ink);
   font-weight: 500;
+  line-height: 1.35;
   overflow-wrap: anywhere;
 }
 
@@ -628,27 +626,67 @@ a:hover {
   font-weight: 600;
 }
 
-.cat-val {
-  color: var(--ink-muted);
-  white-space: nowrap;
-  flex-shrink: 0;
+.cat-bar-line {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
 }
 
 .cat-track {
-  height: 8px;
-  border-radius: 4px;
-  background: var(--surface-subtle);
+  position: relative;
+  flex: 1;
+  height: 20px;
+  background-color: var(--surface-subtle);
+  background-image: linear-gradient(to right, var(--border) 1px, transparent 1px);
+  background-size: 25% 100%;
+  border-left: 1.5px solid var(--border-strong);
+  border-radius: 0 3px 3px 0;
   overflow: hidden;
 }
 
 .cat-fill {
   height: 100%;
-  border-radius: 4px;
+  border-radius: 0 3px 3px 0;
   background: #64748b;
+  transition: width 220ms var(--ease);
 }
 
 .cat-row.is-top .cat-fill {
   background: var(--accent);
+}
+
+.cat-val {
+  min-width: 3.4rem;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--ink);
+  white-space: nowrap;
+  flex-shrink: 0;
+  text-align: right;
+}
+
+.cat-val .cat-count {
+  font-weight: 400;
+  color: var(--ink-muted);
+}
+
+.cat-axis {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 0.3rem;
+  padding-right: 4rem;
+  font-size: 0.72rem;
+  color: var(--ink-muted);
+}
+
+/* Single-bar 2-bucket share (Agree/Support vs Neutral-or-disagree) */
+.bar-seg.rest {
+  background: #cbd5e1;
+  color: #334155;
+}
+
+.legend-dot.rest {
+  background: #cbd5e1;
 }
 
 .open-meta {
@@ -669,9 +707,9 @@ a:hover {
   font-weight: 600;
 }
 
-/* Mean rating scale bar (diverging from neutral midpoint) */
+/* Unipolar 0-to-max quantity/rating bar chart */
 .rating-wrap {
-  margin-top: 0.25rem;
+  margin-top: 0.3rem;
 }
 
 .rating-scale-labels {
@@ -679,47 +717,123 @@ a:hover {
   justify-content: space-between;
   font-size: var(--text-sm);
   color: var(--ink-muted);
-  margin-bottom: 0.3rem;
+  margin-bottom: 0.35rem;
   gap: 0.5rem;
 }
 
-.rating-track {
+.rating-bar-track {
   position: relative;
-  height: 12px;
-  border-radius: 6px;
+  height: 22px;
+  background-color: var(--surface-subtle);
+  background-image: linear-gradient(to right, var(--border) 1px, transparent 1px);
+  background-size: 25% 100%;
+  border-left: 1.5px solid var(--border-strong);
+  border-radius: 0 4px 4px 0;
+}
+
+.rating-bar-fill {
+  height: 100%;
+  border-radius: 0 4px 4px 0;
+  background: var(--accent);
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 0.45rem;
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.rating-bar-callout {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  padding-left: 0.45rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+/* Bipolar Likert / spectrum dot-plot */
+.rating-dot-stage {
+  position: relative;
+  height: 36px;
+  display: flex;
+  align-items: flex-end;
+  padding-bottom: 10px;
+}
+
+.rating-rail {
+  position: relative;
+  width: 100%;
+  height: 6px;
+  border-radius: 3px;
   background: var(--surface-subtle);
   border: 1px solid var(--border);
-  overflow: hidden;
 }
 
-.rating-mid {
+.rating-mid-tick {
   position: absolute;
-  left: 50%;
-  top: 0;
-  bottom: 0;
-  width: 2px;
+  top: -7px;
+  bottom: -7px;
+  width: 1.5px;
   background: var(--border-strong);
-  transform: translateX(-1px);
-  z-index: 2;
-}
-
-.rating-fill {
-  position: absolute;
-  top: 0;
-  bottom: 0;
+  transform: translateX(-0.75px);
   z-index: 1;
 }
 
-.rating-fill.is-agree {
-  background: var(--a);
+.rating-span {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  border-radius: 3px;
+  opacity: 0.42;
+  z-index: 2;
 }
 
-.rating-fill.is-disagree {
-  background: var(--d);
+.rating-span.is-agree { background: var(--a); }
+.rating-span.is-disagree { background: var(--d); }
+.rating-span.is-mixed { background: var(--u); }
+.rating-span.is-neutral { background: var(--accent); }
+
+.rating-dot {
+  position: absolute;
+  top: 50%;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  border: 2.5px solid #ffffff;
+  box-shadow: 0 0 0 1.5px rgba(17, 24, 39, 0.2);
+  z-index: 4;
 }
 
-.rating-fill.is-mixed {
-  background: var(--u);
+.rating-dot.is-agree { background: var(--a); box-shadow: 0 0 0 1.5px var(--a); }
+.rating-dot.is-disagree { background: var(--d); box-shadow: 0 0 0 1.5px var(--d); }
+.rating-dot.is-mixed { background: var(--u); box-shadow: 0 0 0 1.5px var(--u); }
+.rating-dot.is-neutral { background: var(--accent); box-shadow: 0 0 0 1.5px var(--accent); }
+
+.rating-dot-val {
+  position: absolute;
+  bottom: 20px;
+  transform: translateX(-50%);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--ink);
+  background: var(--surface);
+  padding: 0 0.25rem;
+  white-space: nowrap;
+  z-index: 5;
+}
+
+.rating-ticks {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 0.25rem;
+  font-size: 0.72rem;
+  color: var(--ink-muted);
 }
 
 .rating-breakdown {
@@ -1236,25 +1350,75 @@ function renderBar(stats, totalRespondents) {
     <div class="bar-footer"><div class="bar-legend">${legend}</div><span>${(totalRespondents || 0).toLocaleString()} respondents</span></div>`;
 }
 
+function getSharePair(q) {
+  const opts = q && q.options ? q.options : [];
+  if (opts.length !== 2 || q.multiSelect) return null;
+  const isRest = lbl => /^(?:neutral|undecided)\s+or\s+/i.test(lbl || '');
+  const isPos = lbl => /^(?:agree|support)/i.test(lbl || '');
+  const pos = opts.find(o => isPos(o.label));
+  const rest = opts.find(o => isRest(o.label));
+  if (pos && rest) return { pos, rest };
+  return null;
+}
+
+function classifyRating(r) {
+  const min = r.min != null ? r.min : 1;
+  const max = r.max != null ? r.max : 5;
+  const minLbl = (r.minLabel || '').toLowerCase();
+  const maxLbl = (r.maxLabel || '').toLowerCase();
+  const isPct = minLbl.includes('%') || maxLbl.includes('%');
+  const isBipolarAgree = (min === 1 && max === 5) ||
+    /disagree|oppose|much less/i.test(minLbl) ||
+    /agree|favor|much more|much greater/i.test(maxLbl);
+  const isTwoPoleSpectrum = !isBipolarAgree && min === 0 && max === 100 &&
+    /pure |structural |individual /i.test(minLbl);
+  if (isBipolarAgree) return { kind: 'bipolar-agree', isPct };
+  if (isTwoPoleSpectrum) return { kind: 'bipolar-spectrum', isPct };
+  return { kind: 'unipolar', isPct };
+}
+
 function renderCategorical(q) {
+  const pair = getSharePair(q);
+  if (pair) {
+    const posP = Math.max(0, Math.min(100, pair.pos.pct || 0));
+    const restP = Math.max(0, +(100 - posP).toFixed(1));
+    const segs = [
+      { k: 'a', p: posP, l: pair.pos.label, c: pair.pos.count },
+      { k: 'rest', p: restP, l: pair.rest.label, c: pair.rest.count },
+    ].filter(s => s.p > 0);
+    const bar = segs.map(s =>
+      `<div class="bar-seg ${s.k}" style="flex:${s.p}" title="${escapeHtml(s.l)}: ${s.p}%">${s.p >= 9 ? Math.round(s.p) + '%' : ''}</div>`
+    ).join('');
+    const legend = segs.map(s =>
+      `<span class="legend-item"><span class="legend-dot ${s.k}"></span>${escapeHtml(s.l)} ${s.p}%</span>`
+    ).join('');
+    return `<div class="bar-track">${bar}</div>
+      <div class="bar-footer"><div class="bar-legend">${legend}</div><span>${(q.total || 0).toLocaleString()} respondents</span></div>`;
+  }
+
   const opts = (q.options || []).slice(0, 10);
   if (!opts.length) return '';
-  const maxPct = Math.max(...opts.map(o => o.pct || 0), 1);
   const rows = opts.map((o, idx) => {
-    const width = Math.max(2, Math.round((o.pct / maxPct) * 100));
-    const valStr = o.count != null ? `${o.pct}% (${o.count})` : `${o.pct}%`;
+    const width = Math.max(0.8, Math.min(100, o.pct || 0));
+    const valHtml = o.count != null
+      ? `${o.pct}% <span class="cat-count">(${o.count.toLocaleString()})</span>`
+      : `${o.pct}%`;
     return `<div class="cat-row${idx === 0 ? ' is-top' : ''}">
-      <div class="cat-row-head">
-        <span class="cat-label">${escapeHtml(o.label)}</span>
-        <span class="cat-val">${escapeHtml(valStr)}</span>
+      <div class="cat-label">${escapeHtml(o.label)}</div>
+      <div class="cat-bar-line">
+        <div class="cat-track" title="${escapeHtml(o.label)}: ${o.pct}%"><div class="cat-fill" style="width:${width}%"></div></div>
+        <span class="cat-val">${valHtml}</span>
       </div>
-      <div class="cat-track"><div class="cat-fill" style="width:${width}%"></div></div>
     </div>`;
   }).join('');
   const note = q.multiSelect
     ? `${(q.total || 0).toLocaleString()} respondents · multiple selections allowed`
     : `${(q.total || 0).toLocaleString()} respondents`;
-  return `<div class="cat-list">${rows}</div><div class="bar-footer"><span></span><span>${note}</span></div>`;
+  return `<div class="cat-chart">
+    <div class="cat-list">${rows}</div>
+    <div class="cat-axis"><span>0%</span><span>25%</span><span>50%</span><span>75%</span><span>100%</span></div>
+  </div>
+  <div class="bar-footer"><span></span><span>${note}</span></div>`;
 }
 
 function renderProviso(q) {
@@ -1291,19 +1455,51 @@ function renderRating(q) {
   const min = r.min != null ? r.min : 1;
   const max = r.max != null ? r.max : 5;
   const mid = r.mid != null ? r.mid : (min + max) / 2;
-  const norm = (r.mean - min) / (max - min);
-  const posPct = Math.max(0, Math.min(100, norm * 100));
+  const norm = Math.max(0, Math.min(1, (r.mean - min) / (max - min)));
+  const posPct = norm * 100;
   const midPct = ((mid - min) / (max - min)) * 100;
-  const left = Math.min(posPct, midPct);
-  const width = Math.max(2, Math.abs(posPct - midPct));
-  const fillCls = norm >= 0.57 ? 'is-agree' : (norm <= 0.43 ? 'is-disagree' : 'is-mixed');
+  const meta = classifyRating(r);
 
   const minLbl = r.minLabel || `${fmtScore(min, max)} Strongly disagree`;
   const midLbl = r.midLabel || `${fmtScore(mid, max)} Neutral`;
   const maxLbl = r.maxLabel || `${fmtScore(max, max)} Strongly agree`;
-  const meanStr = `${fmtScore(r.mean, max)} / ${fmtScore(max, max)}`;
+  const unit = meta.isPct ? '%' : '';
+  const meanShort = `${fmtScore(r.mean, max)}${unit}`;
+  const meanStr = meta.isPct ? `${fmtScore(r.mean, max)}%` : `${fmtScore(r.mean, max)} / ${fmtScore(max, max)}`;
   const bLabel = r.breakdownLabel || 'By party';
-  const parts = (r.breakdown || []).map(b => `${escapeHtml(b.group.split(' ')[0])} ${fmtScore(b.mean, max)}`).join(' · ');
+  const parts = (r.breakdown || []).map(b => `${escapeHtml(b.group.split(' ')[0])} ${fmtScore(b.mean, max)}${unit}`).join(' · ');
+
+  const tickCount = (min === 1 && max === 5) ? [1, 2, 3, 4, 5]
+    : (min === 0 && max === 5) ? [0, 1, 2, 3, 4, 5]
+    : (min === 0 && max === 10) ? [0, 2.5, 5, 7.5, 10]
+    : [min, min + (max - min) * 0.25, mid, min + (max - min) * 0.75, max];
+  const ticksHtml = `<div class="rating-ticks">${tickCount.map(t => `<span>${t}${unit}</span>`).join('')}</div>`;
+
+  if (meta.kind === 'unipolar') {
+    const insideLabel = posPct >= 18;
+    return `<div class="rating-wrap">
+      <div class="rating-scale-labels">
+        <span>${escapeHtml(minLbl)}</span>
+        <span>${escapeHtml(maxLbl)}</span>
+      </div>
+      <div class="rating-bar-track" title="Mean: ${escapeHtml(meanStr)}">
+        <div class="rating-bar-fill" style="width:${posPct.toFixed(1)}%">${insideLabel ? escapeHtml(meanShort) : ''}</div>
+        ${insideLabel ? '' : `<span class="rating-bar-callout" style="left:${posPct.toFixed(1)}%">${escapeHtml(meanShort)}</span>`}
+      </div>
+      ${ticksHtml}
+      <div class="rating-breakdown">
+        <span><strong>Mean ${escapeHtml(meanStr)}</strong>${parts ? ' · ' + escapeHtml(bLabel) + ': ' + parts : ''}</span>
+        <span>${(q.total || 0).toLocaleString()} respondents</span>
+      </div>
+    </div>`;
+  }
+
+  const left = Math.min(posPct, midPct);
+  const width = Math.max(0.8, Math.abs(posPct - midPct));
+  const tone = meta.kind === 'bipolar-spectrum'
+    ? 'is-neutral'
+    : (norm >= 0.57 ? 'is-agree' : (norm <= 0.43 ? 'is-disagree' : 'is-mixed'));
+  const clampedValPct = Math.max(4, Math.min(96, posPct));
 
   return `<div class="rating-wrap">
     <div class="rating-scale-labels">
@@ -1311,10 +1507,15 @@ function renderRating(q) {
       <span>${escapeHtml(midLbl)}</span>
       <span>${escapeHtml(maxLbl)}</span>
     </div>
-    <div class="rating-track" title="Mean score: ${escapeHtml(meanStr)}">
-      <div class="rating-mid" style="left:${midPct.toFixed(1)}%"></div>
-      <div class="rating-fill ${fillCls}" style="left:${left.toFixed(1)}%;width:${width.toFixed(1)}%"></div>
+    <div class="rating-dot-stage" title="Mean score: ${escapeHtml(meanStr)}">
+      <span class="rating-dot-val" style="left:${clampedValPct.toFixed(1)}%">${escapeHtml(meanShort)}</span>
+      <div class="rating-rail">
+        <div class="rating-mid-tick" style="left:${midPct.toFixed(1)}%"></div>
+        <div class="rating-span ${tone}" style="left:${left.toFixed(1)}%;width:${width.toFixed(1)}%"></div>
+        <div class="rating-dot ${tone}" style="left:${posPct.toFixed(1)}%"></div>
+      </div>
     </div>
+    ${ticksHtml}
     <div class="rating-breakdown">
       <span><strong>Mean ${escapeHtml(meanStr)}</strong>${parts ? ' · ' + escapeHtml(bLabel) + ': ' + parts : ''}</span>
       <span>${(q.total || 0).toLocaleString()} respondents</span>
@@ -1544,8 +1745,16 @@ function renderPolls(highlightSlug = '') {
       }
       if (q.type === 'rating' && q.rating) {
         const rMax = q.rating.max != null ? q.rating.max : 5;
-        const verdict = `${q.rating.maj || 'Mixed'} (${fmtScore(q.rating.mean, rMax)}/${fmtScore(rMax, rMax)})`;
-        const vCls = VERDICT_CLASS[q.rating.maj] || 'verdict-mixed';
+        const rMeta = classifyRating(q.rating);
+        const scoreDisp = rMeta.isPct
+          ? `${fmtScore(q.rating.mean, rMax)}%`
+          : `${fmtScore(q.rating.mean, rMax)}/${fmtScore(rMax, rMax)}`;
+        const verdict = rMeta.kind === 'bipolar-agree'
+          ? `${q.rating.maj || 'Mixed'} (${scoreDisp})`
+          : `Mean ${scoreDisp}`;
+        const vCls = rMeta.kind === 'bipolar-agree'
+          ? (VERDICT_CLASS[q.rating.maj] || 'verdict-mixed')
+          : 'verdict-categorical';
         return `<div class="question-item">
           <div class="q-head">
             <span class="q-label">${escapeHtml(q.label || 'Proposition')}</span>
@@ -1559,13 +1768,22 @@ function renderPolls(highlightSlug = '') {
       const isCat = q.type === 'categorical' || (q.options && q.options.length > 0);
       const isOpen = q.type === 'open' && !isCat && !q.consensus;
       if (isCat) {
-        const topLbl = q.options && q.options[0] ? q.options[0].label : 'Multi-choice';
-        const shortTop = topLbl.length > 42 ? topLbl.slice(0, 42) + '...' : topLbl;
-        const verdictText = q.multiSelect ? `Multi-select · Top: ${shortTop}` : `Top choice: ${shortTop}`;
+        const pair = getSharePair(q);
+        let verdictText;
+        let vCls = 'verdict-categorical';
+        if (pair) {
+          const verb = /^support/i.test(pair.pos.label) ? 'supportive' : 'agree';
+          verdictText = `${pair.pos.pct}% ${verb}`;
+          vCls = pair.pos.pct >= 70 ? 'verdict-strong-agree' : (pair.pos.pct >= 50 ? 'verdict-agree' : 'verdict-na');
+        } else {
+          const topLbl = q.options && q.options[0] ? q.options[0].label : 'Multi-choice';
+          const shortTop = topLbl.length > 42 ? topLbl.slice(0, 42) + '...' : topLbl;
+          verdictText = q.multiSelect ? `Multi-select · Top: ${shortTop}` : `Top choice: ${shortTop}`;
+        }
         return `<div class="question-item">
           <div class="q-head">
             <span class="q-label">${escapeHtml(q.label || 'Policy choice')}</span>
-            <span class="verdict verdict-categorical">${escapeHtml(verdictText)}</span>
+            <span class="verdict ${vCls}">${escapeHtml(verdictText)}</span>
           </div>
           <div class="q-statement">${escapeHtml(q.text || 'Question text unavailable')}</div>
           ${renderCategorical(q)}
@@ -1738,6 +1956,7 @@ function buildInsights() {
         });
       } else if (q.type === 'rating' && q.rating) {
         const r = q.rating;
+        if (classifyRating(r).kind !== 'bipolar-agree') return;
         const min = r.min != null ? r.min : 1;
         const max = r.max != null ? r.max : 5;
         const normPct = Math.max(0, Math.min(100, 100 * (r.mean - min) / (max - min)));
