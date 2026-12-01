@@ -1075,7 +1075,7 @@ a:hover {
   <section class="page active" id="page-polls">
     <div class="page-head">
       <h1>Global expert &amp; policy consensus database</h1>
-      <p>Searchable archive of vetted academic, clinical, engineering, judicial, and policymaker consensus surveys across economics, political science, public policy, law, sociology, psychology, biology &amp; bioethics, medicine &amp; nutrition, mathematics &amp; CS, and engineering &amp; energy.</p>
+      <p>Searchable archive of vetted academic, clinical, engineering, judicial, and policymaker consensus surveys across economics, political science, public policy, law, sociology &amp; criminology, psychology, higher education, biology, medicine &amp; sleep, CS &amp; cybersecurity, and energy.</p>
     </div>
 
     <div class="toolbar">
@@ -1160,10 +1160,11 @@ const DISCIPLINE_ORDER = [
   'Political Science & IR',
   'Public Policy & Governance',
   'Law & Legal Theory',
-  'Sociology, Anthropology & Demography',
+  'Sociology, Criminology & Anthropology',
   'Psychology & Behavioral Science',
+  'Higher Education & Media',
   'Biology, Neuroscience & Bioethics',
-  'Medicine, Nutrition & Public Health',
+  'Medicine, Health & Nutrition',
   'Mathematics & Computer Science',
   'Engineering, Energy & Climate Policy',
 ];
@@ -1190,19 +1191,27 @@ const PANEL_LABELS = {
   'TRIP IR Panel': 'TRIP IR Scholars (William & Mary)',
   'Middle East Scholar Barometer': 'Middle East Scholar Barometer (UMD/POMEPS)',
   'CivicPulse Local Policymakers': 'US Local Policymakers (CivicPulse)',
-  'COCOPS European Executives': 'European Public-Sector Executives (COCOPS)',
-  'QoG Public Admin Scholars': 'Public Administration Scholars (QoG Gothenburg)',
+  'US Police Officers (Pew)': 'US Police Officers (Pew Research)',
   'US Law Professors': 'US Law Professors (Martinez & Tobia)',
   'BLW Legal Panel': 'Law Professors & Judges (BLW)',
-  'ASA Sociologists': 'ASA Sociological Theorists (Horowitz et al.)',
-  'US Anthropologists': 'US Graduate Anthropologists (Horowitz et al.)',
+  'Global Law Professors': 'Global Law Professors (Martínez & Winter)',
+  'ASA Sociologists': 'ASA Sociological Theorists (Horowitz et al. 2014)',
+  'US University Sociologists': 'US University Sociologists (Horowitz et al. 2018)',
+  'US Anthropologists': 'US Graduate Anthropologists (Horowitz et al. 2019)',
+  'US Anthropologists (Race & Genetics)': 'US Anthropologists on Race (Wagner et al. 2017)',
+  'Sociology of Religion Scholars': 'Sociology of Religion Scholars',
+  'Leading Criminologists': 'Leading Criminologists (Radelet & Lacock)',
   'IUSSP Global Demographers': 'IUSSP Global Demographers (Van Dalen & Henkens)',
   'Eyewitness Psychology': 'Eyewitness Psychology (Kassin et al.)',
   'Teen Digital Tech Panel': 'Teen Digital Tech Delphi (Capraro et al.)',
-  'Intelligence Research': 'Intelligence Research (Rindermann et al.)',
+  'Intelligence Research': 'Intelligence Research (Rindermann / Reeve)',
+  'Personality Disorder Experts': 'Personality Disorder Experts (Morey & Hopwood)',
   'Memory Science vs. Clinicians': 'Memory Scientists vs. Clinicians (Patihis et al.)',
   'APA Psychologists (Parenting Policy)': 'APA Psychologists on Spanking (Miller-Perrin & Rush)',
   'Practicing Psychologists (DSM-5)': 'Psychologists on DSM-5 (Raskin et al.)',
+  'US University Faculty (FIRE)': 'US University Faculty (FIRE National Surveys)',
+  'US Faculty on AI (AAC&U / Elon)': 'US Faculty on GenAI (AAC&U / Elon)',
+  'Global Journalists (WJS)': 'Global Journalists (Worlds of Journalism)',
   'Global Neuroscientists': 'Global Neuroscientists (PNAS / PLOS)',
   'US Bioethicists (VIBeS)': 'US Bioethicists (VIBeS Survey)',
   'Human Genetics & Gene Editing': 'Clinical Genetics & CRISPR Societies',
@@ -1211,17 +1220,20 @@ const PANEL_LABELS = {
   'US Physicians (JAMA Cost Control)': 'US Physicians on Cost Control (Tilburt et al. JAMA)',
   'NEJM Catalyst Insights Council': 'NEJM Catalyst Insights Council (Clinicians & Leaders)',
   'Dietary Protein Workshop': 'Dietary Protein Needs Workshop (Kanter et al.)',
-  'Exercise Science Delphi': 'Exercise & Resistance Training Delphi Experts',
+  'Sleep Medicine Experts': 'Sleep Medicine Experts (Robbins et al.)',
+  'ADA Clinical Evaluators (ACE)': 'US Dentists (ADA Clinical Evaluators Panel)',
+  'Dental Practitioners (SDF / Amalgam)': 'Dental Practitioners (SDF & Amalgam)',
   'AAAS Scientists': 'AAAS Scientists (Pew Research)',
   'Harvard HICRC Firearms': 'Firearm Researchers (Harvard HICRC)',
   'Theoretical CS & Math (SIGACT)': 'Theoretical CS & Math (Gasarch SIGACT)',
   'Research Mathematicians (EMS)': 'Research Mathematicians (EMS Worldwide)',
   'ML Researchers (NeurIPS/ICML)': 'ML Researchers (NeurIPS / ICML)',
   'Software Engineering Research': 'Software Engineering (Devanbu et al. ICSE)',
+  'Cybersecurity Experts (Google/SOUPS)': 'Cybersecurity Experts (Ion, Reeder & Consolvo)',
   'IEEE Power & Energy Society': 'Power & Electrical Engineers (IEEE PES Global)',
   'Climate Policy Researchers': 'Climate Policy Instrument Scientists (Drews et al.)',
   'OECD Paris Agreement Experts': 'Climate Policy Experts & Officials (OECD)',
-  'AV & Civil Infrastructure Experts': 'AV & Roadway Civil Engineers (Zawad et al. CJCE)',
+  'Autonomous Vehicle Specialists': 'Autonomous Vehicle Specialists (Driverless Futures)',
 };
 
 function slugify(d) {
@@ -1339,6 +1351,9 @@ function classifyRating(r) {
   const minLbl = (r.minLabel || '').toLowerCase();
   const maxLbl = (r.maxLabel || '').toLowerCase();
   const isPct = minLbl.includes('%') || maxLbl.includes('%');
+  if (r.polarity === 'falseness' || /extremely false/i.test(maxLbl)) {
+    return { kind: 'bipolar-falseness', isPct };
+  }
   if (/unimportant|not at all important/i.test(minLbl)) {
     return { kind: 'unipolar', isPct };
   }
@@ -1473,6 +1488,8 @@ function renderRating(q) {
   const width = Math.max(0.8, Math.abs(posPct - midPct));
   const tone = meta.kind === 'bipolar-spectrum'
     ? 'is-neutral'
+    : meta.kind === 'bipolar-falseness'
+    ? (norm >= 0.57 ? 'is-disagree' : (norm <= 0.43 ? 'is-agree' : 'is-mixed'))
     : (norm >= 0.57 ? 'is-agree' : (norm <= 0.43 ? 'is-disagree' : 'is-mixed'));
 
   return `<div class="rating-wrap">
@@ -1725,8 +1742,10 @@ function renderPolls(highlightSlug = '') {
           : `${fmtScore(q.rating.mean, rMax)}/${fmtScore(rMax, rMax)}`;
         const verdict = rMeta.kind === 'bipolar-agree'
           ? `${q.rating.maj || 'Mixed'} (${scoreDisp})`
+          : rMeta.kind === 'bipolar-falseness'
+          ? `${q.rating.maj || 'Disagree'} (${scoreDisp} false)`
           : `Mean ${scoreDisp}`;
-        const vCls = rMeta.kind === 'bipolar-agree'
+        const vCls = (rMeta.kind === 'bipolar-agree' || rMeta.kind === 'bipolar-falseness')
           ? (VERDICT_CLASS[q.rating.maj] || 'verdict-mixed')
           : 'verdict-categorical';
         return `<div class="question-item">
@@ -1930,15 +1949,19 @@ function buildInsights() {
         });
       } else if (q.type === 'rating' && q.rating) {
         const r = q.rating;
-        if (classifyRating(r).kind !== 'bipolar-agree') return;
+        const rKind = classifyRating(r).kind;
+        if (rKind !== 'bipolar-agree' && rKind !== 'bipolar-falseness') return;
         const min = r.min != null ? r.min : 1;
         const max = r.max != null ? r.max : 5;
         const normPct = Math.max(0, Math.min(100, 100 * (r.mean - min) / (max - min)));
+        const isFalseness = rKind === 'bipolar-falseness';
         allQ.push({
-          kind: 'rating', qRef: q,
+          kind: 'rating', rKind, qRef: q,
           title: d.title, url: d.url, date: d.date, panel: d.panel, discipline: disc, slug: d._slug,
           label: q.label, text: q.text, maj: r.maj || 'Mixed',
-          agPct: normPct, dgPct: 100 - normPct, uPct: 0, hasUncertainty: false,
+          agPct: isFalseness ? (100 - normPct) : normPct,
+          dgPct: isFalseness ? normPct : (100 - normPct),
+          uPct: 0, hasUncertainty: false,
         });
       }
     });
@@ -2043,10 +2066,10 @@ function buildInsights() {
   `;
 
   const agreeLbl = q => q.kind === 'rating'
-    ? `Mean ${fmtScore(q.qRef.rating.mean, q.qRef.rating.max || 5)}/${fmtScore(q.qRef.rating.max || 5, q.qRef.rating.max || 5)} (${q.maj})`
+    ? `Mean ${fmtScore(q.qRef.rating.mean, q.qRef.rating.max || 5)}/${fmtScore(q.qRef.rating.max || 5, q.qRef.rating.max || 5)}${q.rKind === 'bipolar-falseness' ? ' false' : ''} (${q.maj})`
     : `${Math.round(q.agPct)}% agree (${q.maj})`;
   const disagreeLbl = q => q.kind === 'rating'
-    ? `Mean ${fmtScore(q.qRef.rating.mean, q.qRef.rating.max || 5)}/${fmtScore(q.qRef.rating.max || 5, q.qRef.rating.max || 5)} (${q.maj})`
+    ? `Mean ${fmtScore(q.qRef.rating.mean, q.qRef.rating.max || 5)}/${fmtScore(q.qRef.rating.max || 5, q.qRef.rating.max || 5)}${q.rKind === 'bipolar-falseness' ? ' false' : ''} (${q.maj})`
     : `${Math.round(q.dgPct)}% disagree (${q.maj})`;
   const polLbl = q => q.kind === 'rating'
     ? `Mean ${fmtScore(q.qRef.rating.mean, q.qRef.rating.max || 5)}/${fmtScore(q.qRef.rating.max || 5, q.qRef.rating.max || 5)} (Near midpoint)`

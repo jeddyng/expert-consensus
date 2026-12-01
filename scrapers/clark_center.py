@@ -160,6 +160,24 @@ def extract_table_data(table):
     return votes, vote_conf_pairs, quote_candidates
 
 
+def clean_statement_text(el, title=''):
+    """Extract clean proposition text without glued HTML links or raw URLs."""
+    text = el.get_text(' ', strip=True)
+    text = re.sub(r'\s*\(\s*see link:\s*https?://[^\)]+\)', '', text, flags=re.I)
+    text = re.sub(r'\s*\([^)]*:\s*https?://[^\)]+\)', '', text, flags=re.I)
+    text = re.sub(r'\s*\(https?://[^\)]+\)', '', text, flags=re.I)
+    text = re.sub(r'\s*(?:Details|Background|Link)[^.\n]*:\s*https?://\S+\.?', '', text, flags=re.I)
+    text = re.sub(r'(?:\s*:\s*https?://\S+)+', '.', text)
+    text = re.sub(r'https?://\S+', ' ', text)
+    if title:
+        t_esc = re.escape(title.strip())
+        text = re.sub(rf'^{t_esc}\s*', '', text, flags=re.I)
+    text = re.sub(r'([.!?][’”\'\)]?)([A-Z])', r'\1 \2', text)
+    text = re.sub(r'\.\s*\.', '.', text)
+    text = re.sub(r'\s+', ' ', text).strip()
+    return text
+
+
 def parse_survey_html(url, html):
     """Parse a Clark Center survey HTML document into unified schema dict or None."""
     soup = BeautifulSoup(html, 'html.parser')
@@ -184,13 +202,23 @@ def parse_survey_html(url, html):
         if m:
             h4 = h3.find_next('h4')
             if h4:
-                qtexts[m.group(1)] = h4.get_text(' ', strip=True)
+                qtexts[m.group(1)] = clean_statement_text(h4, title)
 
     if not qtexts:
         for h4 in soup.find_all('h4'):
-            t = h4.get_text(' ', strip=True)
+            t = clean_statement_text(h4, title)
             if len(t) > 30 and not any(
                 x in t.lower() for x in ['participant', 'recent', 'clark center']
+            ):
+                qtexts['solo'] = t
+                break
+
+    if not qtexts:
+        main_el = soup.find('main') or soup
+        for tag in main_el.find_all(['p', 'blockquote']):
+            t = clean_statement_text(tag, title)
+            if len(t) > 45 and not any(
+                x in t.lower() for x in ['participant', 'clark center', 'view europe results', 'view us results', 'cookie']
             ):
                 qtexts['solo'] = t
                 break

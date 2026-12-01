@@ -103,7 +103,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "A recent CRFB report is a reminder of concerns about the long-term financial sustainability of Social Security: https://www.crfb.org/press-releases/dont-let-social-securitys-91st-birthday-be-one-its-last Removing the cap on earnings subject to Social Security payroll taxes, without increasing benefits for earnings above the current cap, would substantially improve the program's long-term financial sustainability and make it more progressive.",
+        "text": "A recent CRFB report is a reminder of concerns about the long-term financial sustainability of Social Security. Removing the cap on earnings subject to Social Security payroll taxes, without increasing benefits for earnings above the current cap, would substantially improve the program's long-term financial sustainability and make it more progressive.",
         "consensus": {
           "sa": 11,
           "a": 24,
@@ -483,7 +483,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "Cboe is launching KPI binary options, which are exchange-listed, cash-settled option contracts whose payout is based on a specific company key performance indicator (KPI): https://www.cboe.com/kpi-binary-options-pipeline-hub/ The availability of exchange-traded derivatives on corporate accounting or operating performance metrics will measurably improve capital market efficiency by allowing investors to directly express views about individual components of business performance.",
+        "text": "Cboe is launching KPI binary options, which are exchange-listed, cash-settled option contracts whose payout is based on a specific company key performance indicator (KPI). The availability of exchange-traded derivatives on corporate accounting or operating performance metrics will measurably improve capital market efficiency by allowing investors to directly express views about individual components of business performance.",
         "consensus": {
           "sa": 0,
           "a": 12,
@@ -599,7 +599,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "Optional practical training (OPT) is the route by which international students typically secure initial temporary employment in the US economy. The Department of Homeland Security has proposed that a university must pay $70,000 per student before it can recommend students for OPT for the first time, and $30,000 for each later recommendation, including the STEM extension: https://www.federalregister.gov/documents/2026/10/08/2026-20660/optional-practical-training-fees The proposed payment requirement for optional practical training would substantially reduce the number of international graduates working in the US.",
+        "text": "Optional practical training (OPT) is the route by which international students typically secure initial temporary employment in the US economy. The Department of Homeland Security has proposed that a university must pay $70,000 per student before it can recommend students for OPT for the first time, and $30,000 for each later recommendation, including the STEM extension. The proposed payment requirement for optional practical training would substantially reduce the number of international graduates working in the US.",
         "consensus": {
           "sa": 18,
           "a": 20,
@@ -1908,7 +1908,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "Mayor Mamdani has announced that a core basket of everyday groceries will be 30% cheaper at five new municipal grocery stores: https://www.nyc.gov/mayors-office/news/2026/07/mayor-mamdani-unveils-30--discount---including-all-produce--all- The profits on groceries that the city-owned grocery stores would forgo are sufficiently small that the vast majority of the 30% discount would be provided by tax-funded subsidies.",
+        "text": "Mayor Mamdani has announced that a core basket of everyday groceries will be 30% cheaper at five new municipal grocery stores. The profits on groceries that the city-owned grocery stores would forgo are sufficiently small that the vast majority of the 30% discount would be provided by tax-funded subsidies.",
         "consensus": {
           "sa": 9,
           "a": 21,
@@ -2872,7 +2872,7 @@
     "questions": [
       {
         "label": "",
-        "text": "The 21st Century ROAD to Housing Act, currently before Congress, includes proposed legislation on manufactured housing: https://bipartisanpolicy.org/explainer/whats-in-the-21st-century-road-to-housing-act/ Legislation to remove the federal requirement that manufactured homes be built on a permanent chassis would substantially improve the supply of affordable single-family housing.",
+        "text": "The 21st Century ROAD to Housing Act, currently before Congress, includes proposed legislation on manufactured housing. Legislation to remove the federal requirement that manufactured homes be built on a permanent chassis would substantially improve the supply of affordable single-family housing.",
         "consensus": {
           "sa": 3,
           "a": 19,
@@ -2903,7 +2903,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "The European Commission recently presented the European Technological Sovereignty Package, a set of measures intended to strengthen Europe's capacity in semiconductors, artificial intelligence (AI), cloud and open source: https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1187 EU countries' current reliance on non-European digital infrastructure – including cloud computing, AI, microchips, software and data centres – carries substantial economic risks in the medium term.",
+        "text": "The European Commission recently presented the European Technological Sovereignty Package, a set of measures intended to strengthen Europe's capacity in semiconductors, artificial intelligence (AI), cloud and open source. EU countries' current reliance on non-European digital infrastructure – including cloud computing, AI, microchips, software and data centres – carries substantial economic risks in the medium term.",
         "consensus": {
           "sa": 11,
           "a": 22,
@@ -3328,7 +3328,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "There is draft legislation in Congress to increase the supply of human kidneys by encouraging donations to strangers:https://www.congress.gov/bill/119th-congress/house-bill/2687It is summarized here:https://www.hawaiibusiness.com/bipartisan-bill-aims-to-prevent-kidney-deaths-by-compensating-donors/Existing matching markets for kidney exchange have extended the lives of thousands of Americans with kidney disease.",
+        "text": "Existing matching markets for kidney exchange have extended the lives of thousands of Americans with kidney disease (in context of draft legislation to encourage compensated donations to strangers).",
         "consensus": {
           "sa": 22,
           "a": 16,
@@ -3547,7 +3547,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "The New York governor has proposed a pied-à-terre tax to support the New York City mayor’s efforts to close the city’s budget gap:https://www.governor.ny.gov/news/governor-hochul-announces-pied-terre-tax-proposal-luxury-second-homes-valued-5-million-or-moreDetails are starting to emerge:https://www.nytimes.com/2026/04/17/nyregion/second-home-tax.htmlIn the meantime, consider a tax that starts at 0.5% of assessed value over $5 million and rises to 4% of assessed value over $25 million, as in this 2019 proposal:https://www.nysenate.gov/legislation/bills/2019/S44/amendment/originalAn annual property tax surcharge on second homes in New York City valued at $5 million or more would raise annual revenues of at least $500 million for the city over the next five years.",
+        "text": "Consider a New York City pied-à-terre tax surcharge starting at 0.5% of assessed value over $5 million and rising to 4% over $25 million. An annual property tax surcharge on second homes in New York City valued at $5 million or more would raise annual revenues of at least $500 million for the city over the next five years.",
         "consensus": {
           "sa": 0,
           "a": 6,
@@ -3831,7 +3831,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "Nasdaq has been consulting on inclusion of the largest companies in its indexes:https://indexes.nasdaqomx.com/docs/NDX_Consultation-February_2026.pdfChanging the rules for index inclusion to allow fast-track entry by extremely large IPOs (including waiving the free float requirement) is consistent with the objectives of passive index-based investing.",
+        "text": "Nasdaq has been consulting on inclusion of the largest companies in its indexes. the rules for index inclusion to allow fast-track entry by extremely large IPOs (including waiving the free float requirement) is consistent with the objectives of passive index-based investing.",
         "consensus": {
           "sa": 3,
           "a": 17,
@@ -3884,7 +3884,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "Some major private credit funds - including those offered by BlackRock, Cliffwater and Morgan Stanley - have maintained their redemption limits, not fully filling all investor requests.The enforcement of restrictions on withdrawals from private credit funds predicts that the funds will substantially underperform indices of liquid high-yield corporate bonds over the next 18 months.",
+        "text": "Some major private credit funds - including those offered by BlackRock, Cliffwater and Morgan Stanley - have maintained their redemption limits, not fully filling all investor requests. The enforcement of restrictions on withdrawals from private credit funds predicts that the funds will substantially underperform indices of liquid high-yield corporate bonds over the next 18 months.",
         "consensus": {
           "sa": 4,
           "a": 13,
@@ -4370,7 +4370,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "US regulation of greenhouse gases – including carbon dioxide from motor vehicles and power plants, and methane from oil and gas wells – rests on the Clean Air Act. The Environmental Protection Agency (EPA) recently announced its rescission of the greenhouse gas endangerment finding and motor vehicle greenhouse gas emission standards:https://www.epa.gov/regulations-emissions-vehicles-and-engines/final-rule-rescission-greenhouse-gas-endangerment. The President of the National Academy of Sciences subsequently wrote to the organization's members, noting that 'the EPA justified its decision on legal, economic, and regulatory opinions, and not on the science’.The weight of economic analysis and evidence supports the conclusion that some form of regulation of greenhouse gas emissions is warranted.",
+        "text": "US regulation of greenhouse gases rests on the Clean Air Act, and the EPA recently rescinded the greenhouse gas endangerment finding and motor vehicle standards. The weight of economic analysis and evidence supports the conclusion that some form of regulation of greenhouse gas emissions is warranted.",
         "consensus": {
           "sa": 34,
           "a": 4,
@@ -4444,7 +4444,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "US regulation of greenhouse gases – including carbon dioxide from motor vehicles and power plants, and methane from oil and gas wells – rests on the Clean Air Act. The Environmental Protection Agency (EPA) recently announced its rescission of the greenhouse gas endangerment finding and motor vehicle greenhouse gas emission standards:https://www.epa.gov/regulations-emissions-vehicles-and-engines/final-rule-rescission-greenhouse-gas-endangerment. The President of the National Academy of Sciences subsequently wrote to the organization's members, noting that 'the EPA justified its decision on legal, economic, and regulatory opinions, and not on the science’.The weight of economic analysis and evidence supports the conclusion that some form of regulation of greenhouse gas emissions is warranted.",
+        "text": "US regulation of greenhouse gases rests on the Clean Air Act, and the EPA recently rescinded the greenhouse gas endangerment finding and motor vehicle standards. The weight of economic analysis and evidence supports the conclusion that some form of regulation of greenhouse gas emissions is warranted.",
         "consensus": {
           "sa": 30,
           "a": 5,
@@ -5065,7 +5065,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "The proposed Trump Accounts (https://trumpaccounts.gov/) will provide an initial savings deposit of $1,000 from the US Treasury to eligible children born between 2025 and 2028, and allow up to $5,000 a year in additional private contributions.The proposed Trump Accounts will substantially improve long-term wealth accumulation.",
+        "text": "The proposed Trump Accounts will provide an initial savings deposit of $1,000 from the US Treasury to eligible children born between 2025 and 2028, and allow up to $5,000 a year in additional private contributions. The proposed Trump Accounts will substantially improve long-term wealth accumulation.",
         "consensus": {
           "sa": 0,
           "a": 5,
@@ -5139,7 +5139,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "There are reports that the US strategy in negotiations to end the Russia-Ukraine conflict is prioritizing economic interdependence:https://www.wsj.com/world/russia/russia-u-s-peace-business-ties-4db9b290Creating expanded mutual business opportunities for American, Russian, and Ukrainian firms would lead to a substantially more stable peace agreement.",
+        "text": "There are reports that the US strategy in negotiations to end the Russia-Ukraine conflict is prioritizing economic interdependence. expanded mutual business opportunities for American, Russian, and Ukrainian firms would lead to a substantially more stable peace agreement.",
         "consensus": {
           "sa": 0,
           "a": 7,
@@ -5642,7 +5642,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "The two major proxy advisory firms – Glass Lewis and Institutional Shareholder Services – have announced their intention to offer multiple perspectives to clients rather than single voting recommendations – see, for example:https://www.ft.com/content/7860f94c-7b1c-49c9-9f4c-a561ee39ee31Proxy advisory firms that provide general guidance on corporate governance, diversity and environmental practices will create measurably more shareholder value for investor clients than proxy advisory firms that provide specific voting recommendations.",
+        "text": "The two major proxy advisory firms – Glass Lewis and Institutional Shareholder Services – have announced their intention to offer multiple perspectives to clients rather than single voting recommendations. advisory firms that provide general guidance on corporate governance, diversity and environmental practices will create measurably more shareholder value for investor clients than proxy advisory firms that provide specific voting recommendations.",
         "consensus": {
           "sa": 1,
           "a": 5,
@@ -5902,7 +5902,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "Germany’s chancellor Friedrich Merz has recently called for the Russian central bank’s assets that are frozen in Europe to be made available for the defense of Ukraine:https://www.ft.com/content/3aacc930-9f5e-4558-90f1-62bf47a31cd5Making use of frozen Russian state assets to support Ukraine’s defense would substantially accelerate the ending of the war.",
+        "text": "Germany’s chancellor Friedrich Merz has recently called for the Russian central bank’s assets that are frozen in Europe to be made available for the defense of Ukraine. use of frozen Russian state assets to support Ukraine’s defense would substantially accelerate the ending of the war.",
         "consensus": {
           "sa": 3,
           "a": 15,
@@ -6283,7 +6283,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "The OECD’s projected cumulative emissions of greenhouse gases from today until the year 2100 is 616.2 billion metric tons of CO2e, compared to 2,734 billion metric tons for the rest of the world - 82% of the total. (Larsen et al, Rhodium Group, 2024:https://climateoutlook.rhg.com/reports/rhodium-climate-outlook-2024-probabilistic-global-emissions-and-energy-projections)The domestic net benefits of emissions reductions vary substantially across countries because of differences in income levels and exposure to climate risk.",
+        "text": "The OECD’s projected cumulative emissions of greenhouse gases from today until the year 2100 is 616.2 billion metric tons of CO2e, compared to 2,734 billion metric tons for the rest of the world - 82% of the total. The domestic net benefits of emissions reductions vary substantially across countries because of differences in income levels and exposure to climate risk.",
         "consensus": {
           "sa": 10,
           "a": 22,
@@ -6357,7 +6357,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "The OECD’s projected cumulative emissions of greenhouse gases from today until the year 2100 is 616.2 billion metric tons of CO2e, compared to 2,734 billion metric tons for the rest of the world - 82% of the total. (Larsen et al, Rhodium Group, 2024:https://climateoutlook.rhg.com/reports/rhodium-climate-outlook-2024-probabilistic-global-emissions-and-energy-projections)The domestic net benefits of emissions reductions vary substantially across countries because of differences in income levels and exposure to climate risk.",
+        "text": "The OECD’s projected cumulative emissions of greenhouse gases from today until the year 2100 is 616.2 billion metric tons of CO2e, compared to 2,734 billion metric tons for the rest of the world - 82% of the total. The domestic net benefits of emissions reductions vary substantially across countries because of differences in income levels and exposure to climate risk.",
         "consensus": {
           "sa": 15,
           "a": 24,
@@ -6516,7 +6516,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "Western countries have used interest earned on frozen Russian state assets to finance around $50 billion in loans to the government of Ukraine. There have also been calls to seize the assets in full, currently estimated at around $300 billion.Seizing frozen Russian state assets and using them to support Ukraine’s defense, economy and reconstruction would substantially accelerate the ending of the war.",
+        "text": "Western countries have used interest earned on frozen Russian state assets to finance around $50 billion in loans to the government of Ukraine. There have also been calls to seize the assets in full, currently estimated at around $300 billion. Seizing frozen Russian state assets and using them to support Ukraine’s defense, economy and reconstruction would substantially accelerate the ending of the war.",
         "consensus": {
           "sa": 3,
           "a": 9,
@@ -6749,7 +6749,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "The nature of the Trump administration's 'golden share' agreement with Nippon Steel over the acquisition of US Steel has been summarized on X by the US secretary of commerce:https://x.com/howardlutnick/status/1933924525265043774The approval of Nippon Steel's acquisition of US Steel will be substantially positive for jobs and investment in the US steel industry.",
+        "text": "The nature of the Trump administration's 'golden share' agreement with Nippon Steel over the acquisition of US Steel has been summarized on X by the US secretary of commerce. approval of Nippon Steel's acquisition of US Steel will be substantially positive for jobs and investment in the US steel industry.",
         "consensus": {
           "sa": 0,
           "a": 10,
@@ -7187,7 +7187,7 @@
     "questions": [
       {
         "label": "",
-        "text": "",
+        "text": "The recent downgrade of the U.S. sovereign credit rating reflects a measurable probability that an investor in U.S. Treasury securities would not be paid in full in nominal terms.",
         "consensus": {
           "sa": 3,
           "a": 14,
@@ -7729,7 +7729,7 @@
       },
       {
         "label": "Question B",
-        "text": "Background on the Digital Markets Act:https://digital-markets-act.ec.europa.eu/index_enDigital markets would work better if, in a manner broadly similar to the European Union’s Digital Markets Act, criteria were established to designate some large firms as 'gatekeepers' and a regulatory body was established to govern the business practices of those gatekeepers.",
+        "text": "markets would work better if, in a manner broadly similar to the European Union’s Digital Markets Act, criteria were established to designate some large firms as 'gatekeepers' and a regulatory body was established to govern the business practices of those gatekeepers.",
         "consensus": {
           "sa": 1,
           "a": 11,
@@ -8068,7 +8068,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "A bipartisan bill to cap credit card interest rates at 10% has been introduced recently in the House and the Senate:https://ocasio-cortez.house.gov/media/press-releases/ocasio-cortez-luna-introduce-bill-cap-credit-card-interest-rates-10Capping credit card interest rates at 10% would make most users measurably better off.",
+        "text": "A bipartisan bill to cap credit card interest rates at 10% has been introduced recently in the House and the Senate. credit card interest rates at 10% would make most users measurably better off.",
         "consensus": {
           "sa": 0,
           "a": 1,
@@ -8541,7 +8541,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "The president has signed anexecutive orderthat pauses enforcement of the Foreign Corrupt Practices Act.Permanently ending US enforcement of the Foreign Corrupt Practices Act will substantially increase global levels of bribery and corruption.",
+        "text": "The president has signed an executive order that pauses enforcement of the Foreign Corrupt Practices Act. Permanently ending US enforcement of the Foreign Corrupt Practices Act will substantially increase global levels of bribery and corruption.",
         "consensus": {
           "sa": 11,
           "a": 19,
@@ -8594,7 +8594,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "Putting America First in International Environmental Agreements:https://www.whitehouse.gov/presidential-actions/2025/01/putting-america-first-in-international-environmental-agreements/'In recent years, the United States has purported to join international agreements and initiatives that do not reflect our country's values or our contributions to the pursuit of economic and environmental objectives... The United States Ambassador to the United Nations shall immediately submit formal written notification of the United States' withdrawal from the Paris Agreement under the United Nations Framework Convention on Climate Change.'US withdrawal from the Paris climate agreement will deliver a measurable boost to the country's economic growth over the next four years.",
+        "text": "US withdrawal from the Paris climate agreement will deliver a measurable boost to the country's economic growth over the next four years.",
         "consensus": {
           "sa": 0,
           "a": 1,
@@ -8647,7 +8647,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "The new administration has issued three executive orders related to energy and climate:Declaring a National Energy Emergency:https://www.whitehouse.gov/presidential-actions/2025/01/declaring-a-national-energy-emergency/'The United States’ insufficient energy production, transportation, refining, and generation constitutes an unusual and extraordinary threat to our Nation’s economy, national security, and foreign policy. In light of these findings, I hereby declare a national emergency.'Insufficient energy production, transportation, refining, and generation constitute a substantial threat to the US economy.",
+        "text": "Insufficient energy production, transportation, refining, and generation constitute a substantial threat to the US economy.",
         "consensus": {
           "sa": 1,
           "a": 4,
@@ -8668,7 +8668,7 @@
       },
       {
         "label": "Question B",
-        "text": "Unleashing American Energy:https://www.whitehouse.gov/presidential-actions/2025/01/unleashing-american-energy/'The calculation of the “social cost of carbon” is marked by logical deficiencies, a poor basis in empirical science, politicization, and the absence of a foundation in legislation… rendering the United States economy internationally uncompetitive… the Administrator of the EPA shall issue guidance to address these harmful and detrimental inadequacies, including consideration of eliminating the “social cost of carbon” calculation from any Federal permitting or regulatory decision.'Eliminating the ‘social cost of carbon’ calculation from any Federal permitting or regulatory decision would substantially improve the international competitiveness of the US economy.",
+        "text": "Eliminating the 'social cost of carbon' calculation from any Federal permitting or regulatory decision would substantially improve the international competitiveness of the US economy.",
         "consensus": {
           "sa": 0,
           "a": 1,
@@ -8689,7 +8689,7 @@
       },
       {
         "label": "Question C",
-        "text": "Putting America First in International Environmental Agreements:https://www.whitehouse.gov/presidential-actions/2025/01/putting-america-first-in-international-environmental-agreements/'In recent years, the United States has purported to join international agreements and initiatives that do not reflect our country’s values or our contributions to the pursuit of economic and environmental objectives… The United States Ambassador to the United Nations shall immediately submit formal written notification of the United States’ withdrawal from the Paris Agreement under the United Nations Framework Convention on Climate Change.'Withdrawal from the Paris climate agreement will deliver a measurable boost to US economic growth over the next four years.",
+        "text": "Withdrawal from the Paris climate agreement will deliver a measurable boost to US economic growth over the next four years.",
         "consensus": {
           "sa": 0,
           "a": 3,
@@ -8795,7 +8795,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "California's insurance industry regulator issued statements shortly before and shortly after the recent wildfires started (on December 30, 2024, and January 9, 2025):https://www.insurance.ca.gov/0400-news/0100-press-releases/2024/release065-2024.cfmhttps://www.insurance.ca.gov/0400-news/0100-press-releases/2025/release005-2025.cfmIn the face of growing wildfire risks, price caps on insurance premiums have substantially reduced the viability of private property insurance markets in California.",
+        "text": "California's insurance industry regulator issued statements shortly before and shortly after the recent wildfires started (on December 30, 2024, and January 9, 2025). the face of growing wildfire risks, price caps on insurance premiums have substantially reduced the viability of private property insurance markets in California.",
         "consensus": {
           "sa": 11,
           "a": 28,
@@ -8848,7 +8848,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "California's insurance industry regulator issued statements shortly before and shortly after the recent wildfires started (on December 30, 2024, and January 9, 2025):https://www.insurance.ca.gov/0400-news/0100-press-releases/2024/release065-2024.cfmhttps://www.insurance.ca.gov/0400-news/0100-press-releases/2025/release005-2025.cfmIn the face of growing wildfire risks, price caps on insurance premiums have substantially reduced the viability of private property insurance markets in California.",
+        "text": "California's insurance industry regulator issued statements shortly before and shortly after the recent wildfires started (on December 30, 2024, and January 9, 2025). the face of growing wildfire risks, price caps on insurance premiums have substantially reduced the viability of private property insurance markets in California.",
         "consensus": {
           "sa": 13,
           "a": 18,
@@ -9745,7 +9745,7 @@
     "questions": [
       {
         "label": "",
-        "text": "Given that much of the Department of Education's budget is allocated to postsecondary education (including Pell grants and student loans), closing the department would have no measurable effect on the average K to 12th grade school student.Link:https://www.kentclarkcenter.org/wp-content/uploads/2024/11/USDeptOfEducation_2024_Appropriations.pdf",
+        "text": "Given that much of the Department of Education's budget is allocated to postsecondary education (including Pell grants and student loans), closing the department would have no measurable effect on the average K to 12th grade school student.",
         "consensus": {
           "sa": 1,
           "a": 4,
@@ -9997,7 +9997,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "The Trustees of the U.S. Social Security system currently estimate that the OASI trust fund will be exhausted in 2033, after which substantial benefit cuts are mandated without a change in the law.The response to the impending exhaustion of the OASI trust fund is likely to rely more on general government borrowing than on increases in social security taxes or reductions in social security benefits.",
+        "text": "The Trustees of the U. S. Social Security system currently estimate that the OASI trust fund will be exhausted in 2033, after which substantial benefit cuts are mandated without a change in the law. The response to the impending exhaustion of the OASI trust fund is likely to rely more on general government borrowing than on increases in social security taxes or reductions in social security benefits.",
         "consensus": {
           "sa": 2,
           "a": 21,
@@ -10251,7 +10251,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "The Democrats and Republicans have floated the idea of a US sovereign wealth fund. For background, seehereandhere.Establishing a domestic sovereign wealth fund to invest in infrastructure, emerging technologies, and/or strategic sectors would bring substantial benefits to the US economy over a ten-year horizon.",
+        "text": "The Democrats and Republicans have floated the idea of a US sovereign wealth fund. Establishing a domestic sovereign wealth fund to invest in infrastructure, emerging technologies, and/or strategic sectors would bring substantial benefits to the US economy over a ten-year horizon.",
         "consensus": {
           "sa": 0,
           "a": 1,
@@ -10902,7 +10902,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "Stock markets around the world have seen an increasing concentration of trades in or near the closing auction. In the US, for example, about a third of all S&P 500 stock trades are now executed in the final ten minutes of the session, up from 27% in 2021.The increased concentration of trading in the final minutes of the trading day has a measurably detrimental effect on market quality.",
+        "text": "Stock markets around the world have seen an increasing concentration of trades in or near the closing auction. In the US, for example, about a third of all S&P 500 stock trades are now executed in the final ten minutes of the session, up from 27% in 2021. The increased concentration of trading in the final minutes of the trading day has a measurably detrimental effect on market quality.",
         "consensus": {
           "sa": 0,
           "a": 4,
@@ -11909,7 +11909,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "It seems likely that Japanese authorities intervened in the foreign exchange market recently to prop up the yen – see, for example:https://www.ft.com/content/455784ec-0465-46ee-8c73-fc5ce3e31c37. In such circumstances, intervention refers to purchases or sales of domestic or foreign currency without changing the monetary policy stance.Large-scale intervention by public authorities in currency markets can move exchange rates substantially.",
+        "text": "It seems likely that Japanese authorities intervened in the foreign exchange market recently to prop up the yen. In such circumstances, intervention refers to purchases or sales of domestic or foreign currency without changing the monetary policy stance. Large-scale intervention by public authorities in currency markets can move exchange rates substantially.",
         "consensus": {
           "sa": 3,
           "a": 15,
@@ -12089,7 +12089,7 @@
     "questions": [
       {
         "label": "",
-        "text": "Retail investors account for a large share of global wealth, but a small share in private equity holdings. (see link:https://bain.com/insights/why-private-equity-is-targeting-individual-investors-global-private-equity-report-2023/)A reduction in the barriers to all retail investors investing in private equity funds - notably regulatory restrictions on investor wealth/income and on liquidity - would substantially improve household welfare.",
+        "text": "Retail investors account for a large share of global wealth, but a small share in private equity holdings. A reduction in the barriers to all retail investors investing in private equity funds - notably regulatory restrictions on investor wealth/income and on liquidity - would substantially improve household welfare.",
         "consensus": {
           "sa": 1,
           "a": 6,
@@ -12842,7 +12842,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "The European Union's AI Act was approved by the European Parliament in March 2024:https://artificialintelligenceact.eu/the-act/The EU's legislation to regulate artificial intelligence is likely to put European technology firms at a substantial disadvantage to their competitors elsewhere in the world.",
+        "text": "The European Union's AI Act was approved by the European Parliament in March 2024. EU's legislation to regulate artificial intelligence is likely to put European technology firms at a substantial disadvantage to their competitors elsewhere in the world.",
         "consensus": {
           "sa": 1,
           "a": 2,
@@ -12895,7 +12895,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "The FTC is opposed toKroger’s proposed acquisitionof Albertsons. Critics argue thatwith sufficient divestitures, the deal would be consistent with past FTC policies.Kroger’s proposed acquisition of Albertsons would lead to substantially higher grocery prices and/or lower product quality/services for customers of the two companies in locations where both are present.",
+        "text": "The FTC is opposed to Kroger’s proposed acquisition of Albertsons, while critics argue that with sufficient divestitures the deal would align with past FTC policies. Kroger’s proposed acquisition of Albertsons would lead to substantially higher grocery prices and/or lower product quality/services for customers of the two companies in locations where both are present.",
         "consensus": {
           "sa": 2,
           "a": 16,
@@ -13313,7 +13313,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "A tolling program for New York City is out for public consultation with proposed charges on vehicles entering the central business district of Manhattan summarized here:https://new.mta.info/document/129191The proposed tolls on vehicles entering the central business district of Manhattan are likely to lead to a substantial reduction in traffic congestion in the targeted area.",
+        "text": "A tolling program for New York City is out for public consultation with proposed charges on vehicles entering the central business district of Manhattan: proposed tolls on vehicles entering the central business district of Manhattan are likely to lead to a substantial reduction in traffic congestion in the targeted area.",
         "consensus": {
           "sa": 11,
           "a": 28,
@@ -13642,7 +13642,7 @@
     "questions": [
       {
         "label": "",
-        "text": "On 10 January 2024, the SEC approved spot Bitcoin exchange-traded products:https://www.sec.gov/news/statement/gensler-statement-spot-bitcoin-011023\\The SEC's approval of spot Bitcoin exchange-traded products makes investors overall measurably better off.",
+        "text": "On 10 January 2024, the SEC approved spot Bitcoin exchange-traded products. SEC's approval of spot Bitcoin exchange-traded products makes investors overall measurably better off.",
         "consensus": {
           "sa": 3,
           "a": 8,
@@ -14337,7 +14337,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "Harry Markowitz, the Nobel Prize-winning pioneer of modern portfolio theory, passed away earlier this year:https://afajof.org/news/in-memoriam-harry-markowitz-past-president-of-the-american-finance-association-1927-2023/Application of the principles of modern portfolio theory allows investors in practice to achieve substantial improvements in the risk-expected return trade-off relative to naive strategies such as equal-weighting that do not take account of return covariances.",
+        "text": "Harry Markowitz, the Nobel Prize-winning pioneer of modern portfolio theory, passed away earlier this year. of the principles of modern portfolio theory allows investors in practice to achieve substantial improvements in the risk-expected return trade-off relative to naive strategies such as equal-weighting that do not take account of return covariances.",
         "consensus": {
           "sa": 18,
           "a": 14,
@@ -14623,7 +14623,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "September 2023 was the 25th anniversary of the collapse of Long-Term Capital Management (LTCM). In response to LTCM's troubles, the Federal Reserve orchestrated a multi-billion dollar rescue package by a consortium of banks and it cut the Federal funds rate target by 75 basis points within six weeks.The hedge fund sector's contribution to systemic risk is substantially lower today than at the time of LTCM.",
+        "text": "September 2023 was the 25th anniversary of the collapse of Long-Term Capital Management (LTCM). In response to LTCM's troubles, the Federal Reserve orchestrated a multi-billion dollar rescue package by a consortium of banks and it cut the Federal funds rate target by 75 basis points within six weeks. The hedge fund sector's contribution to systemic risk is substantially lower today than at the time of LTCM.",
         "consensus": {
           "sa": 0,
           "a": 15,
@@ -15015,7 +15015,7 @@
       },
       {
         "label": "Question C",
-        "text": "Constraints on the anti-competitive behavior of dominant firms in the digital economy would be more effectively implemented than at present with ex-ante regulation such as Europe's Digital Markets Act and other forms of public utility regulation.Details on Digital Markets Act here:https://digital-markets-act.ec.europa.eu/index_en",
+        "text": "Constraints on the anti-competitive behavior of dominant firms in the digital economy would be more effectively implemented than at present with ex-ante regulation such as Europe's Digital Markets Act and other forms of public utility regulation.",
         "consensus": {
           "sa": 1,
           "a": 8,
@@ -15142,7 +15142,7 @@
       },
       {
         "label": "Question C",
-        "text": "Constraints on the anti-competitive behavior of dominant firms in the digital economy would be more effectively implemented than at present with ex-ante regulation such as Europe's Digital Markets Act and other forms of public utility regulation.Details on Digital Markets Act here:https://digital-markets-act.ec.europa.eu/index_en",
+        "text": "Constraints on the anti-competitive behavior of dominant firms in the digital economy would be more effectively implemented than at present with ex-ante regulation such as Europe's Digital Markets Act and other forms of public utility regulation.",
         "consensus": {
           "sa": 1,
           "a": 16,
@@ -15470,7 +15470,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "The response to recent bank failures should be to:Expand central banks’ lender of last resort facilities for banks.",
+        "text": "The response to recent bank failures should be to: Expand central banks’ lender of last resort facilities for banks.",
         "consensus": {
           "sa": 0,
           "a": 8,
@@ -15491,7 +15491,7 @@
       },
       {
         "label": "Question B",
-        "text": "The response to recent bank failures should be to:Substantially increase the limit on bank deposit insurance.",
+        "text": "The response to recent bank failures should be to: Substantially increase the limit on bank deposit insurance.",
         "consensus": {
           "sa": 1,
           "a": 10,
@@ -15512,7 +15512,7 @@
       },
       {
         "label": "Question C",
-        "text": "The response to recent bank failures should be to:Substantially increase bank capital requirements.",
+        "text": "The response to recent bank failures should be to: Substantially increase bank capital requirements.",
         "consensus": {
           "sa": 6,
           "a": 16,
@@ -15533,7 +15533,7 @@
       },
       {
         "label": "Question D",
-        "text": "The response to recent bank failures should be to:Use market values of all traded assets to compute banks’ regulatory capital.",
+        "text": "The response to recent bank failures should be to: Use market values of all traded assets to compute banks’ regulatory capital.",
         "consensus": {
           "sa": 2,
           "a": 11,
@@ -15565,7 +15565,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "SEC Announcement:https://www.sec.gov/news/press-release/2023-155The benefits of the new SEC rules on private funds - which require private funds to provide transparency to their investors regarding the fees and expenses and other terms of their relationship with private fund advisers and the performance of such private funds - substantially exceed their costs.",
+        "text": "SEC Announcement. benefits of the new SEC rules on private funds - which require private funds to provide transparency to their investors regarding the fees and expenses and other terms of their relationship with private fund advisers and the performance of such private funds - substantially exceed their costs.",
         "consensus": {
           "sa": 4,
           "a": 10,
@@ -15876,7 +15876,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "Debt SustainabilityDebt sustainability analysis – for example, as practiced currently by the International Monetary Fund – substantially improves the ability to predict future sovereign debt crises.Details on IMF debt sustainability analysis are here:https://www.imf.org/en/About/Factsheets/Sheets/2023/imf-world-bank-debt-sustainability-framework-for-low-income-countries",
+        "text": "Debt sustainability analysis – for example, as practiced currently by the International Monetary Fund – substantially improves the ability to predict future sovereign debt crises.",
         "consensus": {
           "sa": 2,
           "a": 16,
@@ -15897,7 +15897,7 @@
       },
       {
         "label": "Question B",
-        "text": "The European Commission’s proposed move from the existing EU fiscal rules to ones based on debt sustainability analysis would be a measurable improvement.Details on the EU’s propose fiscal rules are here:https://ec.europa.eu/commission/presscorner/detail/en/ip_23_2393",
+        "text": "The European Commission’s proposed move from the existing EU fiscal rules to ones based on debt sustainability analysis would be a measurable improvement.",
         "consensus": {
           "sa": 2,
           "a": 19,
@@ -15918,7 +15918,7 @@
       },
       {
         "label": "Question C",
-        "text": "A move from the existing fiscal rules to independent fiscal councils would be more effective than a move to rules based on debt sustainability.Details on the EU’s propose fiscal rules are here:https://ec.europa.eu/commission/presscorner/detail/en/ip_23_2393",
+        "text": "A move from the existing fiscal rules to independent fiscal councils would be more effective than a move to rules based on debt sustainability.",
         "consensus": {
           "sa": 3,
           "a": 11,
@@ -15950,7 +15950,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "Policy Responses to Recent Bank FailuresThe response to recent bank failures should be to:Expand central banks’ lender of last resort facilities for banks.",
+        "text": "The response to recent bank failures should be to: Expand central banks’ lender of last resort facilities for banks.",
         "consensus": {
           "sa": 0,
           "a": 12,
@@ -15971,7 +15971,7 @@
       },
       {
         "label": "Question B",
-        "text": "The response to recent bank failures should be to:Substantially increase the limit on bank deposit insurance.",
+        "text": "The response to recent bank failures should be to: Substantially increase the limit on bank deposit insurance.",
         "consensus": {
           "sa": 0,
           "a": 12,
@@ -15992,7 +15992,7 @@
       },
       {
         "label": "Question C",
-        "text": "The response to recent bank failures should be to:Substantially increase bank capital requirements.",
+        "text": "The response to recent bank failures should be to: Substantially increase bank capital requirements.",
         "consensus": {
           "sa": 2,
           "a": 21,
@@ -16013,7 +16013,7 @@
       },
       {
         "label": "Question D",
-        "text": "The response to recent bank failures should be to:Use market values of all traded assets to compute banks’ regulatory capital.",
+        "text": "The response to recent bank failures should be to: Use market values of all traded assets to compute banks’ regulatory capital.",
         "consensus": {
           "sa": 4,
           "a": 7,
@@ -16045,7 +16045,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "Debt SustainabilityDebt sustainability analysis – for example, as practiced currently by the International Monetary Fund – substantially improves the ability to predict future sovereign debt crises.Details on IMF debt sustainability analysis are here:https://www.imf.org/en/About/Factsheets/Sheets/2023/imf-world-bank-debt-sustainability-framework-for-low-income-countries",
+        "text": "Debt sustainability analysis – for example, as practiced currently by the International Monetary Fund – substantially improves the ability to predict future sovereign debt crises.",
         "consensus": {
           "sa": 0,
           "a": 12,
@@ -16066,7 +16066,7 @@
       },
       {
         "label": "Question B",
-        "text": "The European Commission’s proposed move from the existing EU fiscal rules to ones based on debt sustainability analysis would be a measurable improvement.Details on the EU’s propose fiscal rules are here:https://ec.europa.eu/commission/presscorner/detail/en/ip_23_2393",
+        "text": "The European Commission’s proposed move from the existing EU fiscal rules to ones based on debt sustainability analysis would be a measurable improvement.",
         "consensus": {
           "sa": 0,
           "a": 14,
@@ -16087,7 +16087,7 @@
       },
       {
         "label": "Question C",
-        "text": "A move from the existing fiscal rules to independent fiscal councils would be more effective than a move to rules based on debt sustainability.Details on the EU’s propose fiscal rules are here:https://ec.europa.eu/commission/presscorner/detail/en/ip_23_2393",
+        "text": "A move from the existing fiscal rules to independent fiscal councils would be more effective than a move to rules based on debt sustainability.",
         "consensus": {
           "sa": 1,
           "a": 6,
@@ -16119,7 +16119,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "The EU's taxonomy for sustainable activities - a classification system that defines criteria for economic activities that are aligned with a net zero trajectory by 2050 and the broader environmental goals other than climate - is an effective way to steer greener investment and the energy transition by firms and financial institutions.Details on the taxonomy are here:https://finance.ec.europa.eu/sustainable-finance/tools-and-standards/eu-taxonomy-sustainable-activities_en",
+        "text": "The EU's taxonomy for sustainable activities - a classification system that defines criteria for economic activities that are aligned with a net zero trajectory by 2050 and the broader environmental goals other than climate - is an effective way to steer greener investment and the energy transition by firms and financial institutions.",
         "consensus": {
           "sa": 0,
           "a": 10,
@@ -16814,7 +16814,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "New Money Market Fund (MMF) Rules: The SEC adopted amendments to the MMF rules, including a new mandatory liquidity fee for institutional prime and tax-exempt funds. The liquidity fee would trigger when daily net redemptions exceed five percent and when the costs associated with such redemptions are more than de minimus.https://www.sec.gov/news/press-release/2023-129The new liquidity fee will substantially reduce the likelihood of runs on MMFs.",
+        "text": "New Money Market Fund (MMF) Rules: The SEC adopted amendments to the MMF rules, including a new mandatory liquidity fee for institutional prime and tax-exempt funds. The liquidity fee would trigger when daily net redemptions exceed five percent and when the costs associated with such redemptions are more than de minimus. new liquidity fee will substantially reduce the likelihood of runs on MMFs.",
         "consensus": {
           "sa": 0,
           "a": 6,
@@ -27647,7 +27647,7 @@
       },
       {
         "label": "Question 5",
-        "text": "The 99% Initiative calls for capital income to be taxed 1.5 times as much as labor income above an exemption amount to be determined by the legislature. Currently, in Switzerland taxation of total income generally does not distinguish between individual elements or sources (exceptions are dividends and other income from qualifying investments, which are taxed at a lower rate). From an economic perspective, should capital income be taxed more heavily, equally, or less heavily than labor income? From an economic perspective,",
+        "text": "The 99% Initiative calls for capital income to be taxed 1.5 times as much as labor income above an exemption amount to be determined by the legislature. From an economic perspective, should capital income be taxed more heavily, equally, or less heavily than labor income?",
         "type": "categorical",
         "total": 142,
         "options": [
@@ -29466,7 +29466,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "The Bank for International Settlements defines a central bank digital currency as follows: ‘In simple terms, a central bank digital currency (CBDC) would be a digital banknote. It could be used by individuals to pay businesses, shops or each other (a 'retail CBDC'), or between financial institutions to settle trades in financial markets (a ‘wholesale CBDC').For developed countries, a central bank digital currency that is available to the public at large would offer social benefits that exceed the associated costs or risks.",
+        "text": "The Bank for International Settlements defines a central bank digital currency as follows: ‘In simple terms, a central bank digital currency (CBDC) would be a digital banknote. It could be used by individuals to pay businesses, shops or each other (a 'retail CBDC'), or between financial institutions to settle trades in financial markets (a ‘wholesale CBDC'). For developed countries, a central bank digital currency that is available to the public at large would offer social benefits that exceed the associated costs or risks.",
         "consensus": {
           "sa": 3,
           "a": 15,
@@ -29963,7 +29963,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "EU Covid-19 vaccination efforts are significantly behind those of Israel, Serbia, the UK and the US.Offering substantially higher prices per dose would have resulted in larger capacity investments by vaccine makers and accelerated distribution in Europe significantly.",
+        "text": "EU Covid-19 vaccination efforts are significantly behind those of Israel, Serbia, the UK and the US. Offering substantially higher prices per dose would have resulted in larger capacity investments by vaccine makers and accelerated distribution in Europe significantly.",
         "consensus": {
           "sa": 7,
           "a": 22,
@@ -37054,7 +37054,7 @@
     "questions": [
       {
         "label": "",
-        "text": "The US spends roughly17% of GDP on healthcare, according to the OECD; most European countries spend less than 12% of GDP.Higher quality-adjusted US healthcare prices contribute relatively more to the extra US spending than does the combination of higher quantity and quality of US care (interpreting quantity and quality to reflect both greater American healthcare needs due to underlying population health and the delivery of more or better healthcare services to Americans).",
+        "text": "The US spends roughly 17% of GDP on healthcare, according to the OECD; most European countries spend less than 12% of GDP. Higher quality-adjusted US healthcare prices contribute relatively more to the extra US spending than does the combination of higher quantity and quality of US care (interpreting quantity and quality to reflect both greater American healthcare needs due to underlying population health and the delivery of more or better healthcare services to Americans).",
         "consensus": {
           "sa": 6,
           "a": 17,
@@ -37783,7 +37783,7 @@
     "questions": [
       {
         "label": "",
-        "text": "",
+        "text": "Central banks cannot significantly increase productivity growth over a ten year horizon, except perhaps by promoting macroeconomic stability.",
         "consensus": {
           "sa": 22,
           "a": 13,
@@ -38039,7 +38039,7 @@
     "questions": [
       {
         "label": "",
-        "text": "",
+        "text": "Central banks cannot significantly increase productivity growth over a ten year horizon, except perhaps by promoting macroeconomic stability.",
         "consensus": {
           "sa": 12,
           "a": 19,
@@ -38164,7 +38164,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "The European Commission has proposednew rulesto ensure that “digital business activities are taxed in a fair and growth-friendly way in the EU”. Consider two statements regarding this proposal:An EU-wide 3% tax on revenue from digital activities would, on balance, be a good idea.",
+        "text": "The European Commission has proposed new rules to ensure that “digital business activities are taxed in a fair and growth-friendly way in the EU”. An EU-wide 3% tax on revenue from digital activities would, on balance, be a good idea.",
         "consensus": {
           "sa": 2,
           "a": 12,
@@ -39257,7 +39257,7 @@
     "questions": [
       {
         "label": "",
-        "text": "The US spends roughly17% of GDP on healthcare, according to the OECD; most European countries spend less than 12% of GDP.Higher quality-adjusted US healthcare prices contribute relatively more to the extra US spending than does the combination of higher quantity and quality of US care (interpreting quantity and quality to reflect both greater American healthcare needs due to underlying population health and the delivery of more or better healthcare services to Americans).",
+        "text": "The US spends roughly 17% of GDP on healthcare, according to the OECD; most European countries spend less than 12% of GDP. Higher quality-adjusted US healthcare prices contribute relatively more to the extra US spending than does the combination of higher quantity and quality of US care (interpreting quantity and quality to reflect both greater American healthcare needs due to underlying population health and the delivery of more or better healthcare services to Americans).",
         "consensus": {
           "sa": 8,
           "a": 15,
@@ -43538,7 +43538,7 @@
     "questions": [
       {
         "label": "Question A",
-        "text": "The four largest domestic US banks currently have around 40% of the industry’s domestic assets (an average of 10% each).  In early 1998, before Glass-Steagall ended and before Citicorp merged with Travelers, they held 13.2% (an average of 3.3% each). Thirty years ago, before interstate branching was fully permitted, that combined share was around 8% (an average of 2% each).Capping US banks’ size so that no single bank could be larger than 4% of the sector's domestic assets would lower systemic risk in the US.",
+        "text": "The four largest domestic US banks currently have around 40% of the industry’s domestic assets (an average of 10% each). In early 1998, before Glass-Steagall ended and before Citicorp merged with Travelers, they held 13.2% (an average of 3.3% each). Thirty years ago, before interstate branching was fully permitted, that combined share was around 8% (an average of 2% each). Capping US banks’ size so that no single bank could be larger than 4% of the sector's domestic assets would lower systemic risk in the US.",
         "consensus": {
           "sa": 0,
           "a": 14,
@@ -43766,7 +43766,7 @@
     "questions": [
       {
         "label": "",
-        "text": "",
+        "text": "An important reason why many workers in Michigan and Ohio have lost jobs in recent years is because US presidential administrations over the past 30 years have not been tough enough in trade negotiations.",
         "consensus": {
           "sa": 0,
           "a": 2,
@@ -45347,7 +45347,7 @@
     "questions": [
       {
         "label": "",
-        "text": "",
+        "text": "The recent decline in oil prices will promote higher real GDP in the US over the next couple of years.",
         "consensus": {
           "sa": 8,
           "a": 27,
@@ -46003,7 +46003,7 @@
     "questions": [
       {
         "label": "",
-        "text": "Legislationintroducedin Congress would require the Federal Reserve to \"submit to the appropriate congressional committees…a Directive Policy Rule\", which shall \"describe the strategy or rule of the Federal Open Market Committee for the systematic quantitative adjustment of the Policy Instrument Target to respond to a change in the Intermediate Policy Inputs.\" Should the Fed deviate from the rule, the Fed Chair would have to \"testify before the appropriate congressional committees as to why the [rule]…is not in compliance.\"Enactingthis provision would improve monetary policy outcomes in the U.S.",
+        "text": "Legislation introduced in Congress would require the Federal Reserve to \"submit to the appropriate congressional committees… a Directive Policy Rule\" and testify if deviating from it. Enacting this provision would improve monetary policy outcomes in the U.S.",
         "consensus": {
           "sa": 0,
           "a": 0,
@@ -46236,7 +46236,7 @@
     "questions": [
       {
         "label": "",
-        "text": "",
+        "text": "The recent oversubscribed debt issues of Greece and Portugal suggest that sovereign default by any euro area country is unlikely in the foreseeable future.",
         "consensus": {
           "sa": 1,
           "a": 21,
@@ -46832,7 +46832,7 @@
     "questions": [
       {
         "label": "",
-        "text": "",
+        "text": "Conventional economic reasoning suggests that it would be a good policy to enact the recent Senate bill that would let undergraduate students borrow through the government Stafford program at interest rates equivalent to the primary credit rates offered to banks through the Federal Reserve's discount window.",
         "consensus": {
           "sa": 2,
           "a": 10,
@@ -47418,7 +47418,7 @@
     "questions": [
       {
         "label": "",
-        "text": "",
+        "text": "The Brookings Institution recently described a US carbon tax of $20 per ton, increasing at 4% per year, which would raise an estimated $150 billion per year in federal revenues over the next decade. Given the negative externalities created by carbon dioxide emissions, a federal carbon tax at this rate would involve fewer harmful net distortions to the US economy than a tax increase that generated the same revenue by raising marginal tax rates on labor income across the board.",
         "consensus": {
           "sa": 16,
           "a": 18,
@@ -48595,7 +48595,7 @@
     "questions": [
       {
         "label": "",
-        "text": "If the fiscal changes that are planned under current US law take place next year — including Bush era tax cuts expiring, Medicare payment rates to doctors being cut, the AMT applying to many more taxpayers, and automatic cuts in defense and non-defense discretionary spending kicking in — then US real GDP growth in 2013 will be lower than it would be under the CBO'salternative fiscal scenario, in which the above changes do not occur.",
+        "text": "If the fiscal changes that are planned under current US law take place next year — including Bush era tax cuts expiring, Medicare payment rates to doctors being cut, the AMT applying to many more taxpayers, and automatic cuts in defense and non-defense discretionary spending kicking in — then US real GDP growth in 2013 will be lower than it would be under the CBO's alternative fiscal scenario, in which the above changes do not occur.",
         "consensus": {
           "sa": 12,
           "a": 17,
@@ -65632,7 +65632,7 @@
     ]
   },
   {
-    "discipline": "Medicine, Nutrition & Public Health",
+    "discipline": "Medicine, Health & Nutrition",
     "panel": "Harvard HICRC Firearms",
     "source": "Harvard Injury Control Research Center (Hemenway & Nolan, Injury Prevention)",
     "title": "Published Firearm Researchers on Household Guns, Suicide Risk, and Home Safety",
@@ -65689,7 +65689,7 @@
     ]
   },
   {
-    "discipline": "Medicine, Nutrition & Public Health",
+    "discipline": "Medicine, Health & Nutrition",
     "panel": "AAAS Scientists",
     "source": "Pew Research Center & AAAS Survey of U.S. Scientists (2015)",
     "title": "Biomedical Science, Childhood Vaccine Mandates, Animal Research, GMO Foods, and Pesticide Safety",
@@ -65788,7 +65788,7 @@
     ]
   },
   {
-    "discipline": "Medicine, Nutrition & Public Health",
+    "discipline": "Medicine, Health & Nutrition",
     "panel": "AAAS Scientists",
     "source": "Pew Research Center & AAAS Survey of U.S. Scientists (2015)",
     "title": "Anthropogenic Climate Change, Nuclear Power, Offshore Drilling, Fracking, Population, and Space Exploration",
@@ -65971,7 +65971,7 @@
     ]
   },
   {
-    "discipline": "Medicine, Nutrition & Public Health",
+    "discipline": "Medicine, Health & Nutrition",
     "panel": "AAAS Scientists",
     "source": "Pew Research Center & AAAS Survey of U.S. Scientists (2015)",
     "title": "Evidence-Based Regulation, Basic Research Funding, K–12 STEM Education, and Scientific Incentives",
@@ -69207,7 +69207,7 @@
     "title": "Evolutionary Biology, Genetics & the \"Blank Slate\" in Sociological Theory",
     "url": "https://doi.org/10.1080/02732173.2014.947451",
     "date": "November 1, 2014",
-    "discipline": "Sociology, Anthropology & Demography",
+    "discipline": "Sociology, Criminology & Anthropology",
     "panel": "ASA Sociologists",
     "source": "Horowitz, Yaworsky & Kickham (2014, Sociological Spectrum — ASA Theory Section)",
     "topics": [
@@ -69519,7 +69519,7 @@
     "title": "Anthropology's Science Wars: Epistemology, Postmodernism, Relativism & Advocacy",
     "url": "https://doi.org/10.1086/705409#epistemology-relativism",
     "date": "October 1, 2019",
-    "discipline": "Sociology, Anthropology & Demography",
+    "discipline": "Sociology, Criminology & Anthropology",
     "panel": "US Anthropologists",
     "source": "Horowitz, Yaworsky & Kickham (2019, Current Anthropology — US Graduate Faculty)",
     "topics": [
@@ -69886,7 +69886,7 @@
     "title": "Biology, Race, Prehistoric Warfare & Classic Controversies in Anthropology",
     "url": "https://doi.org/10.1086/705409#biology-culture-legacies",
     "date": "October 1, 2019",
-    "discipline": "Sociology, Anthropology & Demography",
+    "discipline": "Sociology, Criminology & Anthropology",
     "panel": "US Anthropologists",
     "source": "Horowitz, Yaworsky & Kickham (2019, Current Anthropology — US Graduate Faculty)",
     "topics": [
@@ -70209,7 +70209,7 @@
     "title": "Global Population Aging, Growth Preferences & Fertility Policy Thresholds",
     "url": "https://www.demographic-research.org/volumes/vol26/16/#population-policy",
     "date": "May 8, 2012",
-    "discipline": "Sociology, Anthropology & Demography",
+    "discipline": "Sociology, Criminology & Anthropology",
     "panel": "IUSSP Global Demographers",
     "source": "Van Dalen & Henkens (2012, Demographic Research — IUSSP Worldwide Survey)",
     "topics": [
@@ -70354,7 +70354,7 @@
     "title": "Empirical Standards, Policy Engagement & Disciplinary Norms in Demography",
     "url": "https://www.demographic-research.org/volumes/vol26/16/#disciplinary-norms",
     "date": "May 8, 2012",
-    "discipline": "Sociology, Anthropology & Demography",
+    "discipline": "Sociology, Criminology & Anthropology",
     "panel": "IUSSP Global Demographers",
     "source": "Van Dalen & Henkens (2012, Demographic Research — IUSSP Worldwide Survey)",
     "topics": [
@@ -73443,7 +73443,7 @@
     "date": "May 8, 2026",
     "url": "https://doi.org/10.1080/10408398.2026.2658728",
     "panel": "Dietary Protein Workshop",
-    "discipline": "Medicine, Nutrition & Public Health",
+    "discipline": "Medicine, Health & Nutrition",
     "source": "Kanter, Phillips, van Loon, Moore, Layman, Allison et al. (2026, Crit. Rev. Food Sci. Nutr.)",
     "topics": [
       "Dietary Protein",
@@ -73770,7 +73770,7 @@
     "date": "July 24, 2013",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5553287/",
     "panel": "US Physicians (JAMA Cost Control)",
-    "discipline": "Medicine, Nutrition & Public Health",
+    "discipline": "Medicine, Health & Nutrition",
     "source": "Tilburt, Wynia, Sheeler et al. (2013, JAMA)",
     "topics": [
       "Healthcare Costs",
@@ -74058,7 +74058,7 @@
     "date": "July 24, 2013",
     "url": "https://doi.org/10.1001/jama.2013.8278",
     "panel": "US Physicians (JAMA Cost Control)",
-    "discipline": "Medicine, Nutrition & Public Health",
+    "discipline": "Medicine, Health & Nutrition",
     "source": "Tilburt, Wynia, Sheeler et al. (2013, JAMA Table 3)",
     "topics": [
       "Healthcare Payment Reform",
@@ -74311,7 +74311,7 @@
     "date": "August 1, 2025",
     "url": "https://doi.org/10.1056/CAT.25.0240",
     "panel": "NEJM Catalyst Insights Council",
-    "discipline": "Medicine, Nutrition & Public Health",
+    "discipline": "Medicine, Health & Nutrition",
     "source": "NEJM Catalyst Insights Council (Aug 2025, N = 597)",
     "topics": [
       "Unpaid Caregivers",
@@ -74449,7 +74449,7 @@
     "date": "January 15, 2025",
     "url": "https://store.nejm.org/media/assets/catalyst/register/pdf/Generative-AI-in-Health-Care/Deloitte_Generative-AI-in-Health-Care.pdf",
     "panel": "NEJM Catalyst Insights Council",
-    "discipline": "Medicine, Nutrition & Public Health",
+    "discipline": "Medicine, Health & Nutrition",
     "source": "NEJM Catalyst Insights Council (2025 Report, N = 683)",
     "topics": [
       "Healthcare AI",
@@ -76380,6 +76380,2642 @@
           "midLabel": "50% Moderate",
           "maxLabel": "100% Sustained priority"
         }
+      }
+    ]
+  },
+  {
+    "title": "Sleep Myths: Expert Falseness & Public Health Significance Ratings",
+    "date": "August 1, 2019",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6689426/",
+    "panel": "Sleep Medicine Experts",
+    "discipline": "Medicine, Health & Nutrition",
+    "source": "Robbins, Grandner, Buxton et al. (2019, Sleep Health, N = 10 Delphi Experts)",
+    "topics": [
+      "Sleep Myths",
+      "Circadian Rhythms",
+      "Public Health"
+    ],
+    "questions": [
+      {
+        "label": "Brain Function & Sleep · Myth 19",
+        "text": "During sleep, the brain is not active.",
+        "type": "rating",
+        "total": 10,
+        "rating": {
+          "mean": 5,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "polarity": "falseness",
+          "minLabel": "1.00 Not at all false",
+          "midLabel": "3.00 Unsure / moderately false",
+          "maxLabel": "5.00 Extremely false",
+          "maj": "Strong Disagree",
+          "breakdownLabel": "SD ±0.00 · Public health importance",
+          "breakdown": [
+            {
+              "group": "2.00/5",
+              "mean": 2
+            }
+          ]
+        }
+      },
+      {
+        "label": "Sleep Duration · Myth 1",
+        "text": "Being able to fall asleep \"anytime, anywhere\" is a sign of a healthy sleep system.",
+        "type": "rating",
+        "total": 10,
+        "rating": {
+          "mean": 4.75,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "polarity": "falseness",
+          "minLabel": "1.00 Not at all false",
+          "midLabel": "3.00 Unsure / moderately false",
+          "maxLabel": "5.00 Extremely false",
+          "maj": "Strong Disagree",
+          "breakdownLabel": "SD ±0.46 · Public health importance",
+          "breakdown": [
+            {
+              "group": "4.00/5",
+              "mean": 4
+            }
+          ]
+        }
+      },
+      {
+        "label": "Sleep Duration · Myth 2",
+        "text": "Many adults need only 5 or less hours of sleep for general health.",
+        "type": "rating",
+        "total": 10,
+        "rating": {
+          "mean": 4.63,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "polarity": "falseness",
+          "minLabel": "1.00 Not at all false",
+          "midLabel": "3.00 Unsure / moderately false",
+          "maxLabel": "5.00 Extremely false",
+          "maj": "Strong Disagree",
+          "breakdownLabel": "SD ±0.52 · Public health importance",
+          "breakdown": [
+            {
+              "group": "4.63/5",
+              "mean": 4.63
+            }
+          ]
+        }
+      },
+      {
+        "label": "Sleep Duration · Myth 3",
+        "text": "Your brain and body can learn to function just as well with less sleep.",
+        "type": "rating",
+        "total": 10,
+        "rating": {
+          "mean": 4.63,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "polarity": "falseness",
+          "minLabel": "1.00 Not at all false",
+          "midLabel": "3.00 Unsure / moderately false",
+          "maxLabel": "5.00 Extremely false",
+          "maj": "Strong Disagree",
+          "breakdownLabel": "SD ±1.06 · Public health importance",
+          "breakdown": [
+            {
+              "group": "4.14/5",
+              "mean": 4.14
+            }
+          ]
+        }
+      },
+      {
+        "label": "Sleep Timing · Myth 7",
+        "text": "In terms of your health, it does not matter what time of day you sleep.",
+        "type": "rating",
+        "total": 10,
+        "rating": {
+          "mean": 4.63,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "polarity": "falseness",
+          "minLabel": "1.00 Not at all false",
+          "midLabel": "3.00 Unsure / moderately false",
+          "maxLabel": "5.00 Extremely false",
+          "maj": "Strong Disagree",
+          "breakdownLabel": "SD ±0.74 · Public health importance",
+          "breakdown": [
+            {
+              "group": "3.57/5",
+              "mean": 3.57
+            }
+          ]
+        }
+      },
+      {
+        "label": "Behaviors During Sleep · Myth 8",
+        "text": "Lying in bed with your eyes closed is almost as good as sleeping.",
+        "type": "rating",
+        "total": 10,
+        "rating": {
+          "mean": 4.63,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "polarity": "falseness",
+          "minLabel": "1.00 Not at all false",
+          "midLabel": "3.00 Unsure / moderately false",
+          "maxLabel": "5.00 Extremely false",
+          "maj": "Strong Disagree",
+          "breakdownLabel": "SD ±0.74 · Public health importance",
+          "breakdown": [
+            {
+              "group": "3.86/5",
+              "mean": 3.86
+            }
+          ]
+        }
+      },
+      {
+        "label": "Behaviors During Sleep · Myth 9",
+        "text": "If you have difficulty falling asleep, it is best to stay in bed and try to fall back to sleep.",
+        "type": "rating",
+        "total": 10,
+        "rating": {
+          "mean": 4.63,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "polarity": "falseness",
+          "minLabel": "1.00 Not at all false",
+          "midLabel": "3.00 Unsure / moderately false",
+          "maxLabel": "5.00 Extremely false",
+          "maj": "Strong Disagree",
+          "breakdownLabel": "SD ±0.74 · Public health importance",
+          "breakdown": [
+            {
+              "group": "3.14/5",
+              "mean": 3.14
+            }
+          ]
+        }
+      },
+      {
+        "label": "Behaviors During Sleep · Myth 10",
+        "text": "Although annoying for bed partners, loud snoring is mostly harmless.",
+        "type": "rating",
+        "total": 10,
+        "rating": {
+          "mean": 4.25,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "polarity": "falseness",
+          "minLabel": "1.00 Not at all false",
+          "midLabel": "3.00 Unsure / moderately false",
+          "maxLabel": "5.00 Extremely false",
+          "maj": "Strong Disagree",
+          "breakdownLabel": "SD ±0.89 · Public health importance",
+          "breakdown": [
+            {
+              "group": "4.25/5",
+              "mean": 4.25
+            }
+          ]
+        }
+      },
+      {
+        "label": "Pre-Sleep Behaviors · Myth 14",
+        "text": "Alcohol before bed will improve your sleep.",
+        "type": "rating",
+        "total": 10,
+        "rating": {
+          "mean": 4.13,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "polarity": "falseness",
+          "minLabel": "1.00 Not at all false",
+          "midLabel": "3.00 Unsure / moderately false",
+          "maxLabel": "5.00 Extremely false",
+          "maj": "Strong Disagree",
+          "breakdownLabel": "SD ±0.35 · Public health importance",
+          "breakdown": [
+            {
+              "group": "4.00/5",
+              "mean": 4
+            }
+          ]
+        }
+      },
+      {
+        "label": "Sleep Duration · Myth 4",
+        "text": "Adults sleep more as they get older.",
+        "type": "rating",
+        "total": 10,
+        "rating": {
+          "mean": 4.13,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "polarity": "falseness",
+          "minLabel": "1.00 Not at all false",
+          "midLabel": "3.00 Unsure / moderately false",
+          "maxLabel": "5.00 Extremely false",
+          "maj": "Strong Disagree",
+          "breakdownLabel": "SD ±0.99 · Public health importance",
+          "breakdown": [
+            {
+              "group": "2.29/5",
+              "mean": 2.29
+            }
+          ]
+        }
+      },
+      {
+        "label": "Behaviors During Sleep · Myth 11",
+        "text": "A sound sleeper rarely moves at night.",
+        "type": "rating",
+        "total": 10,
+        "rating": {
+          "mean": 3.88,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "polarity": "falseness",
+          "minLabel": "1.00 Not at all false",
+          "midLabel": "3.00 Unsure / moderately false",
+          "maxLabel": "5.00 Extremely false",
+          "maj": "Disagree",
+          "breakdownLabel": "SD ±0.64 · Public health importance",
+          "breakdown": [
+            {
+              "group": "1.83/5",
+              "mean": 1.83
+            }
+          ]
+        }
+      },
+      {
+        "label": "Pre-Sleep Behaviors · Myth 15",
+        "text": "For sleeping, it is better to have a warmer bedroom than a cooler bedroom.",
+        "type": "rating",
+        "total": 10,
+        "rating": {
+          "mean": 3.88,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "polarity": "falseness",
+          "minLabel": "1.00 Not at all false",
+          "midLabel": "3.00 Unsure / moderately false",
+          "maxLabel": "5.00 Extremely false",
+          "maj": "Disagree",
+          "breakdownLabel": "SD ±1.13 · Public health importance",
+          "breakdown": [
+            {
+              "group": "2.75/5",
+              "mean": 2.75
+            }
+          ]
+        }
+      },
+      {
+        "label": "Daytime Behaviors · Myth 12",
+        "text": "Hitting the snooze when you wake up is better than getting up when the alarm first goes off.",
+        "type": "rating",
+        "total": 10,
+        "rating": {
+          "mean": 3.75,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "polarity": "falseness",
+          "minLabel": "1.00 Not at all false",
+          "midLabel": "3.00 Unsure / moderately false",
+          "maxLabel": "5.00 Extremely false",
+          "maj": "Disagree",
+          "breakdownLabel": "SD ±1.04 · Public health importance",
+          "breakdown": [
+            {
+              "group": "2.75/5",
+              "mean": 2.75
+            }
+          ]
+        }
+      },
+      {
+        "label": "Pre-Sleep Behaviors · Myth 16",
+        "text": "Boredom can make you sleepy even if you got adequate sleep before.",
+        "type": "rating",
+        "total": 10,
+        "rating": {
+          "mean": 3.75,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "polarity": "falseness",
+          "minLabel": "1.00 Not at all false",
+          "midLabel": "3.00 Unsure / moderately false",
+          "maxLabel": "5.00 Extremely false",
+          "maj": "Disagree",
+          "breakdownLabel": "SD ±1.04 · Public health importance",
+          "breakdown": [
+            {
+              "group": "2.71/5",
+              "mean": 2.71
+            }
+          ]
+        }
+      },
+      {
+        "label": "Brain Function & Sleep · Myth 20",
+        "text": "Remembering your dreams is a sign of a good night's sleep.",
+        "type": "rating",
+        "total": 10,
+        "rating": {
+          "mean": 3.63,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "polarity": "falseness",
+          "minLabel": "1.00 Not at all false",
+          "midLabel": "3.00 Unsure / moderately false",
+          "maxLabel": "5.00 Extremely false",
+          "maj": "Disagree",
+          "breakdownLabel": "SD ±1.19 · Public health importance",
+          "breakdown": [
+            {
+              "group": "1.71/5",
+              "mean": 1.71
+            }
+          ]
+        }
+      },
+      {
+        "label": "Pre-Sleep Behaviors · Myth 17",
+        "text": "Watching television in bed is a good way to relax before sleep.",
+        "type": "rating",
+        "total": 10,
+        "rating": {
+          "mean": 3.5,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "polarity": "falseness",
+          "minLabel": "1.00 Not at all false",
+          "midLabel": "3.00 Unsure / moderately false",
+          "maxLabel": "5.00 Extremely false",
+          "maj": "Disagree",
+          "breakdownLabel": "SD ±0.93 · Public health importance",
+          "breakdown": [
+            {
+              "group": "3.14/5",
+              "mean": 3.14
+            }
+          ]
+        }
+      },
+      {
+        "label": "Sleep Duration · Myth 5",
+        "text": "If you can get it, more sleep is always better.",
+        "type": "rating",
+        "total": 10,
+        "rating": {
+          "mean": 3.25,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "polarity": "falseness",
+          "minLabel": "1.00 Not at all false",
+          "midLabel": "3.00 Unsure / moderately false",
+          "maxLabel": "5.00 Extremely false",
+          "maj": "Mixed",
+          "breakdownLabel": "SD ±1.28 · Public health importance",
+          "breakdown": [
+            {
+              "group": "2.86/5",
+              "mean": 2.86
+            }
+          ]
+        }
+      },
+      {
+        "label": "Sleep Duration · Myth 6",
+        "text": "One night of sleep deprivation will have lasting negative health consequences.",
+        "type": "rating",
+        "total": 10,
+        "rating": {
+          "mean": 3.25,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "polarity": "falseness",
+          "minLabel": "1.00 Not at all false",
+          "midLabel": "3.00 Unsure / moderately false",
+          "maxLabel": "5.00 Extremely false",
+          "maj": "Mixed",
+          "breakdownLabel": "SD ±1.04 · Public health importance",
+          "breakdown": [
+            {
+              "group": "2.29/5",
+              "mean": 2.29
+            }
+          ]
+        }
+      },
+      {
+        "label": "Pre-Sleep Behaviors · Myth 18",
+        "text": "Exercising within 4 hours of bedtime will disturb your sleep.",
+        "type": "rating",
+        "total": 10,
+        "rating": {
+          "mean": 3.25,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "polarity": "falseness",
+          "minLabel": "1.00 Not at all false",
+          "midLabel": "3.00 Unsure / moderately false",
+          "maxLabel": "5.00 Extremely false",
+          "maj": "Mixed",
+          "breakdownLabel": "SD ±1.04 · Public health importance",
+          "breakdown": [
+            {
+              "group": "2.43/5",
+              "mean": 2.43
+            }
+          ]
+        }
+      },
+      {
+        "label": "Daytime Behaviors · Myth 13",
+        "text": "If you are having difficulties sleeping, taking a nap in the afternoon is a good way to get adequate sleep.",
+        "type": "rating",
+        "total": 10,
+        "rating": {
+          "mean": 3.13,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "polarity": "falseness",
+          "minLabel": "1.00 Not at all false",
+          "midLabel": "3.00 Unsure / moderately false",
+          "maxLabel": "5.00 Extremely false",
+          "maj": "Mixed",
+          "breakdownLabel": "SD ±1.13 · Public health importance",
+          "breakdown": [
+            {
+              "group": "3.14/5",
+              "mean": 3.14
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "General Dental Practitioners on Silver Diamine Fluoride (No-Drill Caries Arrest)",
+    "date": "October 29, 2022",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9690655/",
+    "panel": "Dental Practitioners (SDF / Amalgam)",
+    "discipline": "Medicine, Health & Nutrition",
+    "source": "Robaian et al. (2022, Healthcare, N = 311 General Dental Practitioners)",
+    "topics": [
+      "Silver Diamine Fluoride",
+      "Minimally Invasive Dentistry",
+      "Caries Management"
+    ],
+    "questions": [
+      {
+        "label": "Table 2 · Arresting Cavitated Lesions",
+        "text": "Silver diamine fluoride (SDF) can be used to arrest cavitated lesions.",
+        "consensus": {
+          "sa": 80,
+          "a": 110,
+          "u": 87,
+          "d": 34,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 311,
+          "p_sa": 25.7,
+          "p_a": 35.4,
+          "p_u": 28,
+          "p_d": 10.9,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Agree"
+        }
+      },
+      {
+        "label": "Table 2 · Arresting Non-Cavitated Lesions",
+        "text": "Silver diamine fluoride (SDF) can be used to arrest non-cavitated lesions.",
+        "consensus": {
+          "sa": 66,
+          "a": 100,
+          "u": 100,
+          "d": 45,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 311,
+          "p_sa": 21.2,
+          "p_a": 32.1,
+          "p_u": 32.2,
+          "p_d": 14.5,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Agree"
+        }
+      },
+      {
+        "label": "Table 2 · Removing Infected Soft Dentin Prior to SDF",
+        "text": "Infected soft dentin must be removed prior to applying SDF.",
+        "consensus": {
+          "sa": 31,
+          "a": 77,
+          "u": 98,
+          "d": 68,
+          "sd": 37,
+          "no": 0,
+          "dna": 0,
+          "total": 311,
+          "p_sa": 10,
+          "p_a": 24.8,
+          "p_u": 31.4,
+          "p_d": 21.9,
+          "p_sd": 11.9,
+          "p_no": 0,
+          "maj": "Mixed"
+        }
+      },
+      {
+        "label": "Table 2 · Staging Care Across Visits",
+        "text": "SDF is a good treatment for arresting caries when it is not possible to restore all lesions in one appointment.",
+        "consensus": {
+          "sa": 65,
+          "a": 91,
+          "u": 106,
+          "d": 31,
+          "sd": 18,
+          "no": 0,
+          "dna": 0,
+          "total": 311,
+          "p_sa": 20.9,
+          "p_a": 29.3,
+          "p_u": 34,
+          "p_d": 10,
+          "p_sd": 5.8,
+          "p_no": 0,
+          "maj": "Agree"
+        }
+      },
+      {
+        "label": "Table 2 · Routine Use Before Restorations in All Patients",
+        "text": "SDF should be used prior to placing all restorations in all patients.",
+        "consensus": {
+          "sa": 18,
+          "a": 52,
+          "u": 103,
+          "d": 80,
+          "sd": 58,
+          "no": 0,
+          "dna": 0,
+          "total": 311,
+          "p_sa": 5.8,
+          "p_a": 16.7,
+          "p_u": 33.2,
+          "p_d": 25.7,
+          "p_sd": 18.6,
+          "p_no": 0,
+          "maj": "Lean Disagree"
+        }
+      },
+      {
+        "label": "Table 2 · Targeted Use Before Restorations in At-Risk Patients",
+        "text": "SDF should be used prior to placing all restorations in at-risk patients.",
+        "consensus": {
+          "sa": 55,
+          "a": 106,
+          "u": 105,
+          "d": 45,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 311,
+          "p_sa": 17.7,
+          "p_a": 34,
+          "p_u": 33.8,
+          "p_d": 14.5,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Agree"
+        }
+      },
+      {
+        "label": "Table 3 · Use in Severe Dental Anxiety",
+        "text": "SDF is a good treatment option for lesions when patients have severe dental anxiety.",
+        "consensus": {
+          "sa": 72,
+          "a": 129,
+          "u": 84,
+          "d": 26,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 311,
+          "p_sa": 23.2,
+          "p_a": 41.4,
+          "p_u": 27,
+          "p_d": 8.4,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Agree"
+        }
+      },
+      {
+        "label": "Table 3 · Use in Children With Behavioral Issues",
+        "text": "SDF is a good treatment option for restorations in children with behavioral issues.",
+        "consensus": {
+          "sa": 87,
+          "a": 109,
+          "u": 97,
+          "d": 18,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 311,
+          "p_sa": 28,
+          "p_a": 35,
+          "p_u": 31.2,
+          "p_d": 5.8,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Agree"
+        }
+      },
+      {
+        "label": "Table 3 · Non-Esthetic Zone on Primary Teeth",
+        "text": "SDF is a good treatment option for lesions not in the esthetic zone on primary teeth.",
+        "consensus": {
+          "sa": 84,
+          "a": 108,
+          "u": 88,
+          "d": 31,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 311,
+          "p_sa": 27,
+          "p_a": 34.7,
+          "p_u": 28.3,
+          "p_d": 10,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Agree"
+        }
+      },
+      {
+        "label": "Table 3 · Esthetic Zone on Primary Teeth",
+        "text": "SDF is a good treatment option for lesions in the esthetic zone on primary teeth.",
+        "consensus": {
+          "sa": 18,
+          "a": 51,
+          "u": 89,
+          "d": 94,
+          "sd": 59,
+          "no": 0,
+          "dna": 0,
+          "total": 311,
+          "p_sa": 5.8,
+          "p_a": 16.4,
+          "p_u": 28.6,
+          "p_d": 30.2,
+          "p_sd": 19,
+          "p_no": 0,
+          "maj": "Lean Disagree"
+        }
+      },
+      {
+        "label": "Table 3 · Esthetic Zone on Permanent Anterior Teeth",
+        "text": "SDF is a good treatment option for lesions in the esthetic zone on permanent teeth.",
+        "consensus": {
+          "sa": 12,
+          "a": 44,
+          "u": 79,
+          "d": 94,
+          "sd": 82,
+          "no": 0,
+          "dna": 0,
+          "total": 311,
+          "p_sa": 3.9,
+          "p_a": 14.2,
+          "p_u": 25.4,
+          "p_d": 30.1,
+          "p_sd": 26.4,
+          "p_no": 0,
+          "maj": "Disagree"
+        }
+      },
+      {
+        "label": "Table 3 · Patients Unable to Undergo Normal Care or General Anesthesia",
+        "text": "SDF is a good treatment option if patients would be unable to receive normal dental treatment and could also not be put under general anesthesia.",
+        "consensus": {
+          "sa": 49,
+          "a": 118,
+          "u": 107,
+          "d": 29,
+          "sd": 8,
+          "no": 0,
+          "dna": 0,
+          "total": 311,
+          "p_sa": 15.8,
+          "p_a": 37.9,
+          "p_u": 34.4,
+          "p_d": 9.3,
+          "p_sd": 2.6,
+          "p_no": 0,
+          "maj": "Agree"
+        }
+      }
+    ]
+  },
+  {
+    "title": "US Dentists on Dentist-Administered Vaccines & Hygienist Scope",
+    "date": "January 4, 2022",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8730759/",
+    "panel": "ADA Clinical Evaluators (ACE)",
+    "discipline": "Medicine, Health & Nutrition",
+    "source": "ADA Clinical Evaluators (ACE) Panel / JADA (2022, N = 330 US Dentists)",
+    "topics": [
+      "Dentist Vaccine Administration",
+      "Scope of Practice",
+      "Preventive Dentistry"
+    ],
+    "questions": [
+      {
+        "label": "Willingness to Administer Flu or COVID-19 Vaccines",
+        "text": "I am willing to administer influenza or COVID-19 vaccines in my dental practice (44% unwilling).",
+        "type": "categorical",
+        "total": 330,
+        "options": [
+          {
+            "label": "Support / willing",
+            "pct": 55,
+            "count": 182
+          },
+          {
+            "label": "Neutral or unwilling",
+            "pct": 45,
+            "count": 148
+          }
+        ]
+      },
+      {
+        "label": "Involving Dental Hygienists in Vaccine Efforts",
+        "text": "Dental hygienists should be involved in vaccine awareness, screening, referral, or administration efforts in dental practices.",
+        "type": "categorical",
+        "total": 330,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 91,
+            "count": 300
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 9,
+            "count": 30
+          }
+        ]
+      },
+      {
+        "label": "Recommended Roles for Dental Hygienists on Vaccines",
+        "text": "Appropriate roles for dental hygienists regarding patient vaccinations (multiple selections allowed).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 330,
+        "options": [
+          {
+            "label": "Initiate vaccine conversations with patients",
+            "pct": 75
+          },
+          {
+            "label": "Review patient immunization history",
+            "pct": 70
+          },
+          {
+            "label": "Promote vaccination in the practice",
+            "pct": 59
+          },
+          {
+            "label": "Refer patients for vaccination",
+            "pct": 56
+          },
+          {
+            "label": "Administer vaccines directly",
+            "pct": 32
+          }
+        ]
+      },
+      {
+        "label": "Awareness of State Legal Authorization",
+        "text": "Unaware of which specific vaccines their state legally permits dentists to administer.",
+        "type": "categorical",
+        "total": 330,
+        "options": [
+          {
+            "label": "Unaware of state rules",
+            "pct": 42,
+            "count": 139
+          },
+          {
+            "label": "Aware of state rules",
+            "pct": 58,
+            "count": 191
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "US Dentists on Repairing vs. Replacing Fillings, Smoking Cessation & Teledentistry",
+    "date": "September 1, 2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37634916/",
+    "panel": "ADA Clinical Evaluators (ACE)",
+    "discipline": "Medicine, Health & Nutrition",
+    "source": "ADA Clinical Evaluators (ACE) Panel / JADA (2019–2023 Reports, N = 244–353)",
+    "topics": [
+      "Restorative Dentistry",
+      "Tobacco Cessation",
+      "Teledentistry"
+    ],
+    "questions": [
+      {
+        "label": "Repairing vs. Replacing Defective Restorations (PubMed 33775289)",
+        "text": "Practice repairing defective dental restorations rather than replacing the entire restoration when clinically appropriate.",
+        "type": "categorical",
+        "total": 330,
+        "options": [
+          {
+            "label": "Repair when appropriate",
+            "pct": 80,
+            "count": 264
+          },
+          {
+            "label": "Replace instead / other",
+            "pct": 20,
+            "count": 66
+          }
+        ]
+      },
+      {
+        "label": "Clinical Triggers & Materials for Restoration Repair",
+        "text": "Share of ACE Panel dentists repairing defective restorations under each clinical condition or material (PubMed 33775289).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 330,
+        "options": [
+          {
+            "label": "Repair direct resin composite restorations",
+            "pct": 98
+          },
+          {
+            "label": "Noncarious marginal defects",
+            "pct": 87
+          },
+          {
+            "label": "Partial loss or fracture of restoration",
+            "pct": 79
+          },
+          {
+            "label": "Crown margin repair due to carious lesions",
+            "pct": 73
+          },
+          {
+            "label": "Use dental amalgam to repair amalgam restorations",
+            "pct": 54
+          }
+        ]
+      },
+      {
+        "label": "Smoking Cessation Counseling & Treatment (N = 283, PubMed 34579811)",
+        "text": "Offer formal smoking cessation counseling and treatment (SCCT) to patients in their practice (49% do not).",
+        "type": "categorical",
+        "total": 283,
+        "options": [
+          {
+            "label": "Offer SCCT",
+            "pct": 50,
+            "count": 142
+          },
+          {
+            "label": "Do not offer SCCT",
+            "pct": 50,
+            "count": 141
+          }
+        ]
+      },
+      {
+        "label": "Teledentistry Adoption Among US Dentists (N = 244, PubMed 37634916)",
+        "text": "Currently use teledentistry in clinical practice (non-users most often cite feeling no need [60%] or reimbursement concerns [39%]).",
+        "type": "categorical",
+        "total": 244,
+        "options": [
+          {
+            "label": "Use teledentistry",
+            "pct": 30,
+            "count": 73
+          },
+          {
+            "label": "Do not use teledentistry",
+            "pct": 70,
+            "count": 171
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Professional Anthropologists on Biological Race, Genetic Ancestry & Classification",
+    "date": "February 1, 2017",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5299519/#science",
+    "panel": "US Anthropologists (Race & Genetics)",
+    "discipline": "Sociology, Criminology & Anthropology",
+    "source": "Wagner, Yu, Ifekwunigwe, Harrell, Bamshad & Royal (2017, AJPA, N = 1,918 Professionals)",
+    "topics": [
+      "Biological Race",
+      "Human Genetics",
+      "Anthropology"
+    ],
+    "questions": [
+      {
+        "label": "Table 2 · Behavioral Differences Explained by Racial Genetics",
+        "text": "Genetic differences between racial groups explain most behavioral differences between individuals of different races.",
+        "consensus": {
+          "sa": 0,
+          "a": 0,
+          "u": 95,
+          "d": 1798,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 1893,
+          "p_sa": 0,
+          "p_a": 0,
+          "p_u": 5,
+          "p_d": 95,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Disagree"
+        }
+      },
+      {
+        "label": "Table 2 · Discrete Biological Boundaries Among Races",
+        "text": "There are discrete biological boundaries among races.",
+        "consensus": {
+          "sa": 0,
+          "a": 0,
+          "u": 131,
+          "d": 1737,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 1868,
+          "p_sa": 0,
+          "p_a": 0,
+          "p_u": 7,
+          "p_d": 93,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Disagree"
+        }
+      },
+      {
+        "label": "Table 2 · Racial Categories Determined by Biology",
+        "text": "Racial categories are determined by biology.",
+        "consensus": {
+          "sa": 0,
+          "a": 0,
+          "u": 228,
+          "d": 1675,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 1903,
+          "p_sa": 0,
+          "p_a": 0,
+          "p_u": 12,
+          "p_d": 88,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Disagree"
+        }
+      },
+      {
+        "label": "Table 2 · Subdividing Humans Into Biological Races",
+        "text": "The human population may be subdivided into biological races.",
+        "consensus": {
+          "sa": 0,
+          "a": 0,
+          "u": 267,
+          "d": 1642,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 1909,
+          "p_sa": 0,
+          "p_a": 0,
+          "p_u": 14,
+          "p_d": 86,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Disagree"
+        }
+      },
+      {
+        "label": "Table 2 · Biological Variability Outside Racial Packages",
+        "text": "Biological variability exists but this variability does not conform to the discrete packages labeled races.",
+        "consensus": {
+          "sa": 0,
+          "a": 1686,
+          "u": 208,
+          "d": 0,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 1894,
+          "p_sa": 0,
+          "p_a": 89,
+          "p_u": 11,
+          "p_d": 0,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Table 2 · Overlapping Distributions of Physical Traits",
+        "text": "The distributions of physical traits overlap among races.",
+        "consensus": {
+          "sa": 0,
+          "a": 1676,
+          "u": 207,
+          "d": 0,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 1883,
+          "p_sa": 0,
+          "p_a": 89,
+          "p_u": 11,
+          "p_d": 0,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Table 2 · Genetic Ancestry as Better Proxy Than Census Race",
+        "text": "Genetic ancestry—inferred from genetic markers—rather than race, is a better proxy for genetic relationships among sub-Saharan Africans, Asians, Europeans, Pacific Islanders, and Native Americans.",
+        "consensus": {
+          "sa": 0,
+          "a": 1415,
+          "u": 472,
+          "d": 0,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 1887,
+          "p_sa": 0,
+          "p_a": 75,
+          "p_u": 25,
+          "p_d": 0,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Table 2 · OMB Census Categories as Ancestry Proxy",
+        "text": "Race—as defined by the U.S. Office of Management and Budget (i.e., census categories)—is a useful proxy for ancestry.",
+        "consensus": {
+          "sa": 0,
+          "a": 0,
+          "u": 510,
+          "d": 1380,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 1890,
+          "p_sa": 0,
+          "p_a": 0,
+          "p_u": 27,
+          "p_d": 73,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Disagree"
+        }
+      },
+      {
+        "label": "Table 2 · Explaining Most Biological Differences Between Races",
+        "text": "Genetic differences between racial groups explain most biological differences between individuals of different races.",
+        "consensus": {
+          "sa": 0,
+          "a": 0,
+          "u": 529,
+          "d": 1359,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 1888,
+          "p_sa": 0,
+          "p_a": 0,
+          "p_u": 28,
+          "p_d": 72,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Disagree"
+        }
+      },
+      {
+        "label": "Table 2 · Discontinuing the Term \"Race\"",
+        "text": "The use of the term 'race' to describe human groups should be discontinued (replaced by a more appropriate and precise term: also 71% agree).",
+        "consensus": {
+          "sa": 0,
+          "a": 1340,
+          "u": 548,
+          "d": 0,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 1888,
+          "p_sa": 0,
+          "p_a": 71,
+          "p_u": 29,
+          "p_d": 0,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Table 2 · Arbitrariness of Racial Boundaries",
+        "text": "Boundaries between what have been called races are completely arbitrary, depending primarily upon the wishes of the classifier.",
+        "consensus": {
+          "sa": 0,
+          "a": 1310,
+          "u": 588,
+          "d": 0,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 1898,
+          "p_sa": 0,
+          "p_a": 69,
+          "p_u": 31,
+          "p_d": 0,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Agree"
+        }
+      },
+      {
+        "label": "Table 2 · Existence of Races",
+        "text": "Races don't exist.",
+        "consensus": {
+          "sa": 0,
+          "a": 1094,
+          "u": 760,
+          "d": 0,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 1854,
+          "p_sa": 0,
+          "p_a": 59,
+          "p_u": 41,
+          "p_d": 0,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Agree"
+        }
+      },
+      {
+        "label": "Table 2 · Continental Categories for Studying Relatedness",
+        "text": "Continental population categories—Africans, Asians, Europeans—are useful for examining genetic relationships (i.e., relatedness) among people.",
+        "consensus": {
+          "sa": 0,
+          "a": 620,
+          "u": 545,
+          "d": 714,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 1879,
+          "p_sa": 0,
+          "p_a": 33,
+          "p_u": 29,
+          "p_d": 38,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Mixed"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Professional Anthropologists on Race in Medicine & Commercial Ancestry Testing Policy",
+    "date": "February 1, 2017",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5299519/#medicine-society",
+    "panel": "US Anthropologists (Race & Genetics)",
+    "discipline": "Sociology, Criminology & Anthropology",
+    "source": "Wagner et al. (2017, AJPA Table 2, N = 1,747–1,885 Professionals)",
+    "topics": [
+      "Race & Medicine",
+      "Genetic Ancestry Testing",
+      "Biomedical Ethics"
+    ],
+    "questions": [
+      {
+        "label": "Table 2 · Genetic Ancestry in Clinical Diagnosis",
+        "text": "Genetic ancestry should be considered in diagnosing certain conditions or diseases.",
+        "consensus": {
+          "sa": 0,
+          "a": 1487,
+          "u": 395,
+          "d": 0,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 1882,
+          "p_sa": 0,
+          "p_a": 79,
+          "p_u": 21,
+          "p_d": 0,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Table 2 · Genetic Ancestry in Clinical Treatment",
+        "text": "Genetic ancestry should be considered in treating certain conditions or diseases.",
+        "consensus": {
+          "sa": 0,
+          "a": 1451,
+          "u": 434,
+          "d": 0,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 1885,
+          "p_sa": 0,
+          "p_a": 77,
+          "p_u": 23,
+          "p_d": 0,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Table 2 · Racial Categories in Medical Diagnosis & Treatment",
+        "text": "Race should be considered in diagnosing certain conditions or diseases (treating: 53% disagree).",
+        "consensus": {
+          "sa": 0,
+          "a": 0,
+          "u": 910,
+          "d": 947,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 1857,
+          "p_sa": 0,
+          "p_a": 0,
+          "p_u": 49,
+          "p_d": 51,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Disagree"
+        }
+      },
+      {
+        "label": "Table 2 · Genetic Differences & Racial Health Disparities",
+        "text": "Genetic differences between races explain health disparities.",
+        "consensus": {
+          "sa": 0,
+          "a": 0,
+          "u": 536,
+          "d": 1311,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 1847,
+          "p_sa": 0,
+          "p_a": 0,
+          "p_u": 29,
+          "p_d": 71,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Disagree"
+        }
+      },
+      {
+        "label": "Table 2 · Does Race Influence Health?",
+        "text": "Race influences health.",
+        "consensus": {
+          "sa": 0,
+          "a": 765,
+          "u": 317,
+          "d": 783,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 1865,
+          "p_sa": 0,
+          "p_a": 41,
+          "p_u": 17,
+          "p_d": 42,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Mixed"
+        }
+      },
+      {
+        "label": "Table 2 · Targeted Racial Medicines for Personalized Medicine",
+        "text": "The development of medicines for targeted racial groups is a necessary step toward the achievement of personalized medicine.",
+        "consensus": {
+          "sa": 0,
+          "a": 0,
+          "u": 784,
+          "d": 1083,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 1867,
+          "p_sa": 0,
+          "p_a": 0,
+          "p_u": 42,
+          "p_d": 58,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Disagree"
+        }
+      },
+      {
+        "label": "Table 2 · Ancestry Testing for University Admissions",
+        "text": "Genetic ancestry testing should be used by universities to verify racial or ethnic identity of applicants.",
+        "consensus": {
+          "sa": 0,
+          "a": 0,
+          "u": 182,
+          "d": 1639,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 1821,
+          "p_sa": 0,
+          "p_a": 0,
+          "p_u": 10,
+          "p_d": 90,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Disagree"
+        }
+      },
+      {
+        "label": "Table 2 · Ancestry Testing in Foster & Adoptive Placement",
+        "text": "Genetic ancestry testing should be considered when agencies place children in foster and adoptive families.",
+        "consensus": {
+          "sa": 0,
+          "a": 0,
+          "u": 326,
+          "d": 1484,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 1810,
+          "p_sa": 0,
+          "p_a": 0,
+          "p_u": 18,
+          "p_d": 82,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Disagree"
+        }
+      },
+      {
+        "label": "Table 2 · Ancestry Testing in Evaluating Eyewitness Descriptions",
+        "text": "Genetic ancestry testing should be used by U.S. law enforcement when evaluating conflicting eyewitness descriptions.",
+        "consensus": {
+          "sa": 0,
+          "a": 0,
+          "u": 695,
+          "d": 1088,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 1783,
+          "p_sa": 0,
+          "p_a": 0,
+          "p_u": 39,
+          "p_d": 61,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Disagree"
+        }
+      },
+      {
+        "label": "Table 2 · Federal Regulation of Ancestry Tests",
+        "text": "Commercial genetic ancestry testing in the U.S. should be subject to specific federal regulation.",
+        "consensus": {
+          "sa": 0,
+          "a": 933,
+          "u": 827,
+          "d": 0,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 1760,
+          "p_sa": 0,
+          "p_a": 53,
+          "p_u": 47,
+          "p_d": 0,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Agree"
+        }
+      },
+      {
+        "label": "Table 2 · Reinforcement of Biological Conceptions of Race",
+        "text": "Genetic ancestry testing reinforces biological conceptions of race.",
+        "consensus": {
+          "sa": 0,
+          "a": 893,
+          "u": 893,
+          "d": 0,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 1785,
+          "p_sa": 0,
+          "p_a": 50,
+          "p_u": 50,
+          "p_d": 0,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Agree"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Top-Department Sociology Graduate Scholars on Religion, Secularity & Research Priorities",
+    "date": "December 21, 2023",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11147161/",
+    "panel": "Sociology of Religion Scholars",
+    "discipline": "Sociology, Criminology & Anthropology",
+    "source": "Blanton & Krasnicki (2024, The Sociological Quarterly, N = 473 Top-25 US Sociology PhD Students)",
+    "topics": [
+      "Sociology of Religion",
+      "Secularity",
+      "Academic Careers"
+    ],
+    "questions": [
+      {
+        "label": "Perceived Relevance of Religion in Contemporary Society (5-Item Composite)",
+        "text": "How important is the topic of religion in understanding contemporary social structures, culture, and politics? (Mean 5.61 / 7.00, SD ±0.75)",
+        "type": "rating",
+        "total": 473,
+        "rating": {
+          "mean": 5.61,
+          "min": 1,
+          "max": 7,
+          "mid": 4,
+          "minLabel": "1.00 Not relevant",
+          "midLabel": "4.00 Moderate",
+          "maxLabel": "7.00 Highly relevant",
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Importance of Religion to Own Research",
+        "text": "How important is the topic of religion to your own sociological research?",
+        "type": "categorical",
+        "total": 473,
+        "options": [
+          {
+            "label": "Not at all important",
+            "pct": 43.9
+          },
+          {
+            "label": "Slightly important",
+            "pct": 33.3
+          },
+          {
+            "label": "Moderately important",
+            "pct": 13.4
+          },
+          {
+            "label": "Very important",
+            "pct": 5.5
+          },
+          {
+            "label": "Extremely important",
+            "pct": 4
+          }
+        ]
+      },
+      {
+        "label": "Self-Described Personal Secularity (1–10 Scale)",
+        "text": "Personal secularity self-rating among graduate scholars in top-25 U.S. sociology departments (Mean 7.18 / 10.00, SD ±2.53).",
+        "type": "rating",
+        "total": 473,
+        "rating": {
+          "mean": 7.18,
+          "min": 1,
+          "max": 10,
+          "mid": 5.5,
+          "minLabel": "1.00 Religious",
+          "midLabel": "5.50 Mixed",
+          "maxLabel": "10.00 Secular"
+        }
+      },
+      {
+        "label": "Religious Identification Breakdown",
+        "text": "Share of top-25 U.S. sociology graduate researchers by religious affiliation (72.3% unaffiliated vs. 27.7% affiliated).",
+        "type": "categorical",
+        "total": 473,
+        "options": [
+          {
+            "label": "Religiously unaffiliated (Atheist 22.7%, Agnostic 21.5%, Nothing in particular 19.0%, etc.)",
+            "pct": 72.3
+          },
+          {
+            "label": "Religiously affiliated (Protestant, Catholic, Jewish, Muslim, Buddhist, Other)",
+            "pct": 27.7
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Personality Disorder Experts on Categorical, Dimensional & Hybrid Diagnostic Models",
+    "date": "December 1, 2020",
+    "url": "https://escholarship.org/uc/item/80t8t6jg",
+    "panel": "Personality Disorder Experts",
+    "discipline": "Psychology & Behavioral Science",
+    "source": "Morey & Hopwood (2020, J. Pers. Disord., N = 361 International PD Experts Across 27 Countries)",
+    "topics": [
+      "Personality Disorders",
+      "DSM-5 Section III / ICD-11",
+      "Dimensional Traits"
+    ],
+    "questions": [
+      {
+        "label": "Table 1 · First-Choice Preferred Classification System",
+        "text": "Which classification model should represent the future of personality disorder diagnosis in clinical manuals?",
+        "type": "categorical",
+        "total": 361,
+        "options": [
+          {
+            "label": "Hybrid / mixed system of categories and dimensions (e.g., DSM-5 Alternative Model)",
+            "pct": 50.4,
+            "count": 182
+          },
+          {
+            "label": "Purely dimensional trait system (e.g., ICD-11 Personality Disorders proposal)",
+            "pct": 39.3,
+            "count": 142
+          },
+          {
+            "label": "Traditional categorical system (DSM-IV / DSM-5 Section II)",
+            "pct": 10.2,
+            "count": 37
+          }
+        ]
+      },
+      {
+        "label": "Hare Runoff Preference · Hybrid vs. Dimensional (Excluding Categorical)",
+        "text": "When choosing between a mixed/hybrid model and a purely dimensional model, personality disorder experts prefer the hybrid/mixed system (vs. 40.7% dimensional).",
+        "type": "categorical",
+        "total": 361,
+        "options": [
+          {
+            "label": "Agree (prefer hybrid model)",
+            "pct": 59.3,
+            "count": 214
+          },
+          {
+            "label": "Neutral or prefer dimensional",
+            "pct": 40.7,
+            "count": 147
+          }
+        ]
+      },
+      {
+        "label": "Inverse Hare Runoff · Dimensional vs. Categorical (Excluding Hybrid)",
+        "text": "When choosing directly between a purely dimensional trait model and the traditional categorical model, experts prefer the dimensional system (vs. 26.6% categorical).",
+        "type": "categorical",
+        "total": 361,
+        "options": [
+          {
+            "label": "Agree (prefer dimensional model)",
+            "pct": 73.4,
+            "count": 265
+          },
+          {
+            "label": "Neutral or prefer categorical",
+            "pct": 26.6,
+            "count": 96
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Silence in the Classroom: US University Faculty on Institutional Neutrality, DEI & Self-Censorship",
+    "date": "December 1, 2024",
+    "url": "https://www.fire.org/research-learn/silence-classroom-2024-fire-faculty-survey-report",
+    "panel": "US University Faculty (FIRE)",
+    "discipline": "Higher Education & Media",
+    "source": "FIRE 2024 National Faculty Survey (Honeycutt, N = 6,269 Faculty Across 55 US Universities)",
+    "topics": [
+      "Institutional Neutrality",
+      "DEI Statements",
+      "Academic Freedom"
+    ],
+    "questions": [
+      {
+        "label": "University-Wide Institutional Neutrality",
+        "text": "Colleges and universities should not take institutional positions on political and social issues.",
+        "type": "categorical",
+        "total": 6269,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 66,
+            "count": 4138
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 34,
+            "count": 2131
+          }
+        ]
+      },
+      {
+        "label": "Department-Level Political Neutrality",
+        "text": "Academic departments should maintain institutional neutrality on political and social issues.",
+        "type": "categorical",
+        "total": 6269,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 70,
+            "count": 4388
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 30,
+            "count": 1881
+          }
+        ]
+      },
+      {
+        "label": "Opposition to Mandatory DEI Statements for Faculty Hiring",
+        "text": "Requiring faculty job applicants to submit statements pledging commitment to diversity, equity, and inclusion (DEI) is rarely or never justified.",
+        "type": "categorical",
+        "total": 5204,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 50,
+            "count": 2602
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 50,
+            "count": 2602
+          }
+        ]
+      },
+      {
+        "label": "Opposition to Mandatory DEI Statements for Promotion & Tenure",
+        "text": "Requiring DEI commitment statements for faculty promotion or tenure decisions is rarely or never acceptable.",
+        "type": "categorical",
+        "total": 5204,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 52,
+            "count": 2706
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 48,
+            "count": 2498
+          }
+        ]
+      },
+      {
+        "label": "Perceived Non-Interference With Research Topics",
+        "text": "My college administration never pressures me to avoid researching controversial topics.",
+        "type": "categorical",
+        "total": 6269,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 85,
+            "count": 5329
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 15,
+            "count": 940
+          }
+        ]
+      },
+      {
+        "label": "Recent Self-Censorship in Academic Writing",
+        "text": "Recently toned down academic writing for fear of triggering controversy.",
+        "type": "categorical",
+        "total": 6269,
+        "options": [
+          {
+            "label": "Toned down writing",
+            "pct": 35,
+            "count": 2194
+          },
+          {
+            "label": "Did not tone down",
+            "pct": 65,
+            "count": 4075
+          }
+        ]
+      },
+      {
+        "label": "Self-Censorship in Classroom Discussions or Lectures",
+        "text": "Likely to self-censor during classroom discussions or lectures.",
+        "type": "categorical",
+        "total": 6269,
+        "options": [
+          {
+            "label": "Likely to self-censor",
+            "pct": 42,
+            "count": 2633
+          },
+          {
+            "label": "Unlikely / neutral",
+            "pct": 58,
+            "count": 3636
+          }
+        ]
+      },
+      {
+        "label": "Most Difficult Topics for Open Campus Discussion (Select All)",
+        "text": "Topics faculty report finding difficult to discuss openly and honestly on campus (N = 5,593; multiple selections allowed).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 5593,
+        "options": [
+          {
+            "label": "Israeli-Palestinian conflict",
+            "pct": 70
+          },
+          {
+            "label": "Racial inequality",
+            "pct": 51
+          },
+          {
+            "label": "Transgender rights",
+            "pct": 49
+          },
+          {
+            "label": "Affirmative action",
+            "pct": 47
+          },
+          {
+            "label": "Presidential election",
+            "pct": 41
+          }
+        ]
+      },
+      {
+        "label": "Security of Academic Freedom on Campus",
+        "text": "Academic freedom is secure on my campus.",
+        "type": "categorical",
+        "total": 6269,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 27,
+            "count": 1693
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 73,
+            "count": 4576
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "The Academic Mind: US Faculty on Campus Speech, Protest Tactics & Academic Freedom",
+    "date": "February 28, 2023",
+    "url": "https://www.fire.org/research-learn/academic-mind-2022-what-faculty-think-about-free-expression-and-academic-freedom",
+    "panel": "US University Faculty (FIRE)",
+    "discipline": "Higher Education & Media",
+    "source": "FIRE / Honeycutt, Stevens & Kaufmann (2023, N = 1,491 Weighted US Faculty)",
+    "topics": [
+      "Campus Free Expression",
+      "Protest Ethics",
+      "Academic Freedom"
+    ],
+    "questions": [
+      {
+        "label": "Using Violence to Stop a Campus Speech",
+        "text": "Students using violence to stop a campus speech is never acceptable.",
+        "type": "categorical",
+        "total": 1491,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 92,
+            "count": 1372
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 8,
+            "count": 119
+          }
+        ]
+      },
+      {
+        "label": "Blocking Entry to a Campus Speech",
+        "text": "Students blocking entry into a campus speech is never acceptable.",
+        "type": "categorical",
+        "total": 1491,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 80,
+            "count": 1193
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 20,
+            "count": 298
+          }
+        ]
+      },
+      {
+        "label": "Shouting Down a Campus Speaker",
+        "text": "Students shouting down a campus speaker to prevent them from speaking is never acceptable.",
+        "type": "categorical",
+        "total": 1491,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 55,
+            "count": 820
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 45,
+            "count": 671
+          }
+        ]
+      },
+      {
+        "label": "Scope of Professor Free Expression",
+        "text": "Which statement best reflects how free a university professor should be to express their ideas and convictions?",
+        "type": "categorical",
+        "total": 1491,
+        "options": [
+          {
+            "label": "Free to express any of their ideas or convictions on any subject",
+            "pct": 61
+          },
+          {
+            "label": "Free so long as they stay within their field of special subject",
+            "pct": 25
+          },
+          {
+            "label": "Free only if presented tactfully and consistent with accepted standards",
+            "pct": 12
+          },
+          {
+            "label": "Never free to express personal convictions",
+            "pct": 1
+          }
+        ]
+      },
+      {
+        "label": "Acceptable Thresholds for Restricting Campus Speech",
+        "text": "When should expression on campus be restricted by university policy?",
+        "type": "categorical",
+        "total": 1491,
+        "options": [
+          {
+            "label": "Only where words are certain to incite physical violence",
+            "pct": 52
+          },
+          {
+            "label": "Only where words are intended to be hateful",
+            "pct": 33
+          },
+          {
+            "label": "Protect against hate speech even when not intended to be hateful",
+            "pct": 15
+          }
+        ]
+      },
+      {
+        "label": "Mandatory DEI Statements in 2022 Faculty Poll (50/50 Split)",
+        "text": "Mandatory DEI statements for faculty job candidates are a justifiable requirement (vs. 50% viewing them as an ideological litmus test violating academic freedom).",
+        "type": "categorical",
+        "total": 1491,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 50,
+            "count": 746
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 50,
+            "count": 745
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "The AI Challenge: US College Faculty on Generative AI, Cheating & Student Learning",
+    "date": "January 21, 2026",
+    "url": "https://imaginingthedigitalfuture.org/collaborations/the-ai-challenge-how-college-faculty-assess-the-present-and-future-of-higher-education-in-the-age-of-ai/",
+    "panel": "US Faculty on AI (AAC&U / Elon)",
+    "discipline": "Higher Education & Media",
+    "source": "AAC&U & Elon Univ. Imagining the Digital Future Center (Jan 2026, N = 1,057 US Faculty)",
+    "topics": [
+      "Generative AI in Education",
+      "Academic Integrity",
+      "Critical Thinking"
+    ],
+    "questions": [
+      {
+        "label": "Student Overreliance on AI Tools",
+        "text": "Generative AI use will increase students' overreliance on artificial intelligence tools (75% expect \"a lot\" of impact).",
+        "type": "categorical",
+        "total": 1057,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 95,
+            "count": 1004
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 5,
+            "count": 53
+          }
+        ]
+      },
+      {
+        "label": "Diminished Student Critical Thinking",
+        "text": "Generative AI use will diminish students' critical thinking skills (66% expect \"a lot\" of impact).",
+        "type": "categorical",
+        "total": 1057,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 90,
+            "count": 951
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 10,
+            "count": 106
+          }
+        ]
+      },
+      {
+        "label": "Decreased Student Attention Spans",
+        "text": "Generative AI use will decrease student attention spans (62% expect \"a lot\" of impact).",
+        "type": "categorical",
+        "total": 1057,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 83,
+            "count": 877
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 17,
+            "count": 180
+          }
+        ]
+      },
+      {
+        "label": "Increased Campus Cheating Since GenAI",
+        "text": "Cheating on campus has increased since generative AI tools became widely available (57% say \"a lot\").",
+        "type": "categorical",
+        "total": 1057,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 78,
+            "count": 824
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 22,
+            "count": 233
+          }
+        ]
+      },
+      {
+        "label": "Damage to Academic Degree Integrity",
+        "text": "Generative AI tools will affect the integrity and value of academic degrees for the worse (vs. 8% for the better).",
+        "type": "categorical",
+        "total": 1057,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 74,
+            "count": 782
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 26,
+            "count": 275
+          }
+        ]
+      },
+      {
+        "label": "Potential for Customized Learning",
+        "text": "Generative AI could enhance or customize student learning in the future.",
+        "type": "categorical",
+        "total": 1057,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 61,
+            "count": 645
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 39,
+            "count": 412
+          }
+        ]
+      },
+      {
+        "label": "5-Year Negative Learning Outcome Forecast",
+        "text": "Generative AI will worsen overall student learning outcomes over the next five years.",
+        "type": "categorical",
+        "total": 1057,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 62,
+            "count": 655
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 38,
+            "count": 402
+          }
+        ]
+      },
+      {
+        "label": "Spring 2025 Graduates Unprepared for AI Workforce",
+        "text": "Spring 2025 college graduates were not very or not at all prepared to use generative AI in the world of work (vs. 37% prepared).",
+        "type": "categorical",
+        "total": 1057,
+        "options": [
+          {
+            "label": "Agree (unprepared)",
+            "pct": 63,
+            "count": 666
+          },
+          {
+            "label": "Prepared",
+            "pct": 37,
+            "count": 391
+          }
+        ]
+      },
+      {
+        "label": "Institutional Failure to Prepare Faculty for AI",
+        "text": "My institution has not adequately prepared faculty to adapt to generative AI in teaching.",
+        "type": "categorical",
+        "total": 1057,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 68,
+            "count": 719
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 32,
+            "count": 338
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Behind the Badge: Sworn US Police Officers on Accountability, Use of Force & Community Trust",
+    "date": "January 11, 2017",
+    "url": "https://www.pewresearch.org/social-trends/2017/01/11/behind-the-badge/",
+    "panel": "US Police Officers (Pew)",
+    "discipline": "Public Policy & Governance",
+    "source": "Pew Research Center / National Police Research Platform (2017, N = 7,917 Sworn Officers)",
+    "topics": [
+      "Police Accountability",
+      "Body Cameras",
+      "Use of Force & Community Relations"
+    ],
+    "questions": [
+      {
+        "label": "Accountability for Poorly Performing Officers",
+        "text": "Officers who consistently do a poor job are held accountable.",
+        "consensus": {
+          "sa": 238,
+          "a": 1900,
+          "u": 79,
+          "d": 3721,
+          "sd": 1979,
+          "no": 0,
+          "dna": 0,
+          "total": 7917,
+          "p_sa": 3,
+          "p_a": 24,
+          "p_u": 1,
+          "p_d": 47,
+          "p_sd": 25,
+          "p_no": 0,
+          "maj": "Strong Disagree"
+        }
+      },
+      {
+        "label": "Perceived Public Respect for Police",
+        "text": "Most people respect the police.",
+        "consensus": {
+          "sa": 475,
+          "a": 4829,
+          "u": 79,
+          "d": 2058,
+          "sd": 475,
+          "no": 1,
+          "dna": 0,
+          "total": 7917,
+          "p_sa": 6,
+          "p_a": 61,
+          "p_u": 1,
+          "p_d": 26,
+          "p_sd": 6,
+          "p_no": 0,
+          "maj": "Agree"
+        }
+      },
+      {
+        "label": "Becoming More Callous Toward People on the Job",
+        "text": "I have become more callous toward people since I took this job.",
+        "consensus": {
+          "sa": 1029,
+          "a": 3404,
+          "u": 79,
+          "d": 2692,
+          "sd": 713,
+          "no": 0,
+          "dna": 0,
+          "total": 7917,
+          "p_sa": 13,
+          "p_a": 43,
+          "p_u": 1,
+          "p_d": 34,
+          "p_sd": 9,
+          "p_no": 0,
+          "maj": "Agree"
+        }
+      },
+      {
+        "label": "Mandatory Officer Intervention Against Unnecessary Force",
+        "text": "Officers should be required to intervene when another officer is about to use unnecessary force (vs. 15% who say they should not).",
+        "type": "categorical",
+        "total": 7917,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 84,
+            "count": 6650
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 16,
+            "count": 1267
+          }
+        ]
+      },
+      {
+        "label": "Fairness of Internal Disciplinary Processes",
+        "text": "The disciplinary process in my department is fair (vs. 53% disagree).",
+        "type": "categorical",
+        "total": 7917,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 45,
+            "count": 3563
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 55,
+            "count": 4354
+          }
+        ]
+      },
+      {
+        "label": "Aggressive vs. Courteous Demeanor in Certain Areas",
+        "text": "In certain areas of the city it is more useful for an officer to be aggressive than to be courteous (vs. 44% disagree).",
+        "type": "categorical",
+        "total": 7917,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 56,
+            "count": 4434
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 44,
+            "count": 3483
+          }
+        ]
+      },
+      {
+        "label": "Hard Physical Force to Bring Some People to Reason",
+        "text": "Some people can only be brought to reason the hard, physical way (vs. 55% disagree).",
+        "type": "categorical",
+        "total": 7917,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 44,
+            "count": 3483
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 56,
+            "count": 4434
+          }
+        ]
+      },
+      {
+        "label": "Support for Police Body Cameras",
+        "text": "Favor the use of body-worn cameras by police officers in their department.",
+        "type": "categorical",
+        "total": 7917,
+        "options": [
+          {
+            "label": "Support body cameras",
+            "pct": 66,
+            "count": 5225
+          },
+          {
+            "label": "Oppose / neutral",
+            "pct": 34,
+            "count": 2692
+          }
+        ]
+      },
+      {
+        "label": "Fatal Police-Citizen Encounters: Isolated vs. Broader Problem",
+        "text": "High-profile fatal encounters between Black citizens and police are...",
+        "type": "categorical",
+        "total": 7917,
+        "options": [
+          {
+            "label": "Isolated incidents",
+            "pct": 67
+          },
+          {
+            "label": "Signs of a broader problem (57% of Black officers vs. 27% of White officers)",
+            "pct": 31
+          }
+        ]
+      },
+      {
+        "label": "Perceived Protest Motivations: Accountability vs. Anti-Police Bias",
+        "text": "Extent to which protests over fatal police encounters are motivated by genuine accountability desire vs. anti-police bias.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 7917,
+        "options": [
+          {
+            "label": "Anti-police bias motivates protests a great deal or some",
+            "pct": 92
+          },
+          {
+            "label": "Genuine desire to hold officers accountable motivates protests a great deal or some",
+            "pct": 35
+          }
+        ]
+      },
+      {
+        "label": "Department Use-of-Force Guidelines",
+        "text": "My department's current guidelines on the use of force are \"about right\" (vs. 26% too restrictive, 1% not restrictive enough).",
+        "type": "categorical",
+        "total": 7917,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 73,
+            "count": 5779
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 27,
+            "count": 2138
+          }
+        ]
+      },
+      {
+        "label": "Background Checks & Assault Weapons Ban",
+        "text": "Favor mandatory background checks for private and gun-show firearm sales (separate item: only 32% favor banning assault-style weapons vs. 67% oppose).",
+        "type": "categorical",
+        "total": 7917,
+        "options": [
+          {
+            "label": "Support background checks",
+            "pct": 88,
+            "count": 6967
+          },
+          {
+            "label": "Oppose / neutral",
+            "pct": 12,
+            "count": 950
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Security Experts on Online Safety Practices, Password Managers, 2FA & Updates",
+    "date": "July 22, 2015",
+    "url": "https://www.usenix.org/conference/soups2015/proceedings/presentation/ion",
+    "panel": "Cybersecurity Experts (Google/SOUPS)",
+    "discipline": "Mathematics & Computer Science",
+    "source": "Ion, Reeder & Consolvo (2015, USENIX SOUPS / Google, N = 231 Security Experts)",
+    "topics": [
+      "Cybersecurity Hygiene",
+      "Two-Factor Authentication",
+      "Password Managers"
+    ],
+    "questions": [
+      {
+        "label": "Expert Adoption · Two-Factor Authentication (2FA)",
+        "text": "Personally use two-factor authentication (2FA) for at least one online account.",
+        "type": "categorical",
+        "total": 231,
+        "options": [
+          {
+            "label": "Agree (use 2FA)",
+            "pct": 89,
+            "count": 206
+          },
+          {
+            "label": "Do not use / other",
+            "pct": 11,
+            "count": 25
+          }
+        ],
+        "quotes": [
+          {
+            "author": "Participant E50",
+            "affil": "Security Expert (5+ yrs exp.)",
+            "vote": "Qualitative interview",
+            "text": "Two-factor authentication is hugely important for high-value services such as Gmail."
+          }
+        ]
+      },
+      {
+        "label": "Expert Adoption · Checking URL Bar & HTTPS",
+        "text": "Often look at the browser URL bar to verify the intended website (82% often check HTTPS).",
+        "type": "categorical",
+        "total": 231,
+        "options": [
+          {
+            "label": "Often verify URL bar",
+            "pct": 86,
+            "count": 199
+          },
+          {
+            "label": "Sometimes / rarely / never",
+            "pct": 14,
+            "count": 32
+          }
+        ]
+      },
+      {
+        "label": "Expert Adoption · Password Managers",
+        "text": "Use a password manager to store passwords for at least some online accounts.",
+        "type": "categorical",
+        "total": 231,
+        "options": [
+          {
+            "label": "Use password manager",
+            "pct": 73,
+            "count": 169
+          },
+          {
+            "label": "Do not use / other",
+            "pct": 27,
+            "count": 62
+          }
+        ],
+        "quotes": [
+          {
+            "author": "Participant E123",
+            "affil": "Security Expert (5+ yrs exp.)",
+            "vote": "Qualitative interview",
+            "text": "Password managers change the whole calculus because they make it possible to have both strong and unique passwords."
+          }
+        ]
+      },
+      {
+        "label": "Expert Adoption · Timely Software Updating (N = 221)",
+        "text": "Install OS software updates either automatically (39%) or immediately upon release (25%).",
+        "type": "categorical",
+        "total": 221,
+        "options": [
+          {
+            "label": "Automatic or immediate updates",
+            "pct": 64,
+            "count": 141
+          },
+          {
+            "label": "Soon after / eventually / never",
+            "pct": 36,
+            "count": 80
+          }
+        ],
+        "quotes": [
+          {
+            "author": "Participant E128",
+            "affil": "Security Expert (5+ yrs exp.)",
+            "vote": "Top security habit",
+            "text": "Update all the software and firmware to fix any possible vulnerability."
+          },
+          {
+            "author": "Participant E78",
+            "affil": "Security Expert (5+ yrs exp.)",
+            "vote": "Top security habit",
+            "text": "Patch, patch, patch."
+          }
+        ]
+      },
+      {
+        "label": "Expert Adoption · Antivirus Software on Personal Computer (N = 221)",
+        "text": "Run antivirus software on their personal computer (though only 7% listed it among their top 3 safety practices).",
+        "type": "categorical",
+        "total": 221,
+        "options": [
+          {
+            "label": "Use antivirus",
+            "pct": 63,
+            "count": 139
+          },
+          {
+            "label": "Do not use / Linux / other",
+            "pct": 37,
+            "count": 82
+          }
+        ],
+        "quotes": [
+          {
+            "author": "Participant E47",
+            "affil": "Security Expert (5+ yrs exp.)",
+            "vote": "Expert nuance",
+            "text": "AV is simple to use, but less effective than installing updates."
+          }
+        ]
+      },
+      {
+        "label": "Fig. 3 · Security Advice Rated \"Very Good\" (5/5) by Experts",
+        "text": "Share of security experts rating each piece of consumer advice at the highest 5/5 (\"Very good advice\", combining effectiveness and realism).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 231,
+        "options": [
+          {
+            "label": "Turn on automatic software updates",
+            "pct": 72
+          },
+          {
+            "label": "Install OS updates",
+            "pct": 65
+          },
+          {
+            "label": "Be suspicious of links",
+            "pct": 60
+          },
+          {
+            "label": "Don't enter passwords on links in emails",
+            "pct": 60
+          },
+          {
+            "label": "Update applications",
+            "pct": 55
+          },
+          {
+            "label": "Don't open email attachments from unknown people",
+            "pct": 55
+          },
+          {
+            "label": "Use unique passwords",
+            "pct": 49
+          },
+          {
+            "label": "Use strong passwords / Use a password manager (each 48%)",
+            "pct": 48
+          },
+          {
+            "label": "Use two-factor authentication",
+            "pct": 47
+          }
+        ]
+      },
+      {
+        "label": "Clearing Browser Cookies as Security Advice",
+        "text": "Clearing browser cookies is NOT good advice as an online security measure (54% rated 1–2 \"not good\" vs. 21% \"good/very good\").",
+        "type": "categorical",
+        "total": 231,
+        "options": [
+          {
+            "label": "Agree (not good security advice)",
+            "pct": 54,
+            "count": 125
+          },
+          {
+            "label": "Uncertain or rated good",
+            "pct": 46,
+            "count": 106
+          }
+        ],
+        "quotes": [
+          {
+            "author": "Participant E8",
+            "affil": "Security Expert (5+ yrs exp.)",
+            "vote": "Not good security advice",
+            "text": "Clearing cookies is more of a privacy measure than a security protection."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Global Law Professors on Legal Protection of Future Generations",
+    "date": "September 30, 2021",
+    "url": "https://doi.org/10.2139/ssrn.3931304",
+    "panel": "Global Law Professors",
+    "discipline": "Law & Legal Theory",
+    "source": "Martínez & Winter (2021, Global Survey of Legal Academics, N = 516 Across 7 Jurisdictions)",
+    "topics": [
+      "Future Generations",
+      "Longtermist Law",
+      "Comparative Jurisprudence"
+    ],
+    "questions": [
+      {
+        "label": "Feasibility of Legal Mechanisms to Protect the Long-Term Future",
+        "text": "Legal mechanisms are among the most predictable and feasible mechanisms through which society can positively influence the long-term future.",
+        "type": "categorical",
+        "total": 516,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 72,
+            "count": 372
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 28,
+            "count": 144
+          }
+        ]
       }
     ]
   }
