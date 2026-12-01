@@ -1276,9 +1276,32 @@ function applySort() {
 }
 applySort();
 
+function buildSearchMatchers(rawQuery) {
+  const q = rawQuery.trim();
+  if (!q) return [];
+  const tokens = [];
+  const phraseRx = /"([^"]+)"|(\S+)/g;
+  let m;
+  while ((m = phraseRx.exec(q)) !== null) {
+    if (m[1]) tokens.push({ exact: true, val: m[1].trim().toLowerCase() });
+    else if (m[2]) tokens.push({ exact: false, val: m[2].trim().toLowerCase() });
+  }
+  return tokens.filter(t => t.val.length > 0).map(t => {
+    const esc = t.val.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    if (t.val === 'ai' || t.val === 'a.i.') return /\b(?:ai|a\.i\.)(?=\b|\s|$|[.,;:!?)'"])/i;
+    if (t.val === 'us' || t.val === 'u.s.') return /\b(?:us|u\.s\.)(?=\b|\s|$|[.,;:!?)'"])/i;
+    if (t.val === 'eu' || t.val === 'e.u.') return /\b(?:eu|e\.u\.)(?=\b|\s|$|[.,;:!?)'"])/i;
+    if (t.val === 'uk' || t.val === 'u.k.') return /\b(?:uk|u\.k\.)(?=\b|\s|$|[.,;:!?)'"])/i;
+    if (t.exact || t.val.length <= 4) {
+      return new RegExp(`\\b${esc}\\b`, 'i');
+    }
+    return new RegExp(`\\b${esc}`, 'i');
+  });
+}
+
 function getFiltered() {
-  const qLower = searchTerm.trim().toLowerCase();
-  return displayOrder.map(i => DATA[i]).filter(d => {
+  const matchers = buildSearchMatchers(searchTerm);
+  const filtered = displayOrder.map(i => DATA[i]).filter(d => {
     if (panelFilter !== 'all' && d.panel !== panelFilter) return false;
     if (quotesOnly && !d.questions.some(q => q.quotes && q.quotes.length > 0)) return false;
     if (consensusFilter !== 'all') {
@@ -1293,20 +1316,28 @@ function getFiltered() {
         if (!ok) return false;
       }
     }
-    if (qLower) {
-      const haystack = [
+    if (matchers.length) {
+      const primaryText = [
         d.title,
         d.panel,
         d.source || '',
         (d.topics || []).join(' '),
         ...d.questions.map(q => q.text || ''),
         ...d.questions.flatMap(q => (q.options || []).map(o => o.label)),
-        ...d.questions.flatMap(q => (q.quotes || []).map(qt => qt.author + ' ' + (qt.affil || '') + ' ' + qt.text)),
-      ].join(' ').toLowerCase();
-      if (!haystack.includes(qLower)) return false;
+      ].join(' ');
+      const quoteText = d.questions.flatMap(q => (q.quotes || []).map(qt => qt.author + ' ' + qt.text)).join(' ');
+      const fullText = primaryText + ' ' + quoteText;
+      if (!matchers.every(rx => rx.test(fullText))) return false;
+      d._searchTier = matchers.every(rx => rx.test(primaryText)) ? 0 : 1;
+    } else {
+      d._searchTier = 0;
     }
     return true;
   });
+  if (matchers.length) {
+    filtered.sort((a, b) => a._searchTier - b._searchTier);
+  }
+  return filtered;
 }
 
 function renderPolls(highlightSlug = '') {
