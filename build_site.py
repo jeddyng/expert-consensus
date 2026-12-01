@@ -875,7 +875,7 @@ a:hover {
   <section class="page active" id="page-polls">
     <div class="page-head">
       <h1>Global economist consensus database</h1>
-      <p>Searchable archive of Clark Center (US, Europe, Finance) policy polls alongside UK (CfM-NIESR), Australia (ESA), and New Zealand (NZEES) panels.</p>
+      <p>Searchable archive of Clark Center (US, Europe, Finance) and FT-Booth policy polls alongside UK (CfM-NIESR), Australia (ESA), New Zealand (NZEES), and AEA economist surveys.</p>
     </div>
 
     <div class="toolbar">
@@ -887,6 +887,8 @@ a:hover {
         <option value="US">US (Clark Center)</option>
         <option value="Europe">Europe (Clark Center)</option>
         <option value="Finance">Finance (Clark Center)</option>
+        <option value="FT-Booth Macro">FT-Booth Policy (US Macro Panel)</option>
+        <option value="AEA Survey">AEA Policy Survey (Whaples 2009)</option>
         <option value="UK">UK (CfM-NIESR)</option>
         <option value="Australia">Australia (ESA National Panel)</option>
         <option value="New Zealand">New Zealand (NZEES)</option>
