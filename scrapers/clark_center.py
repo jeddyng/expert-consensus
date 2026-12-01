@@ -310,8 +310,8 @@ def discover_new_urls(client, existing_urls, proxy_mode='auto', max_archive_page
 def run(existing, max_new=15, enrich_limit=3):
     """Incrementally scrape new Clark Center surveys and gently enrich older ones."""
     proxy_mode = os.environ.get('USE_PROXY', 'auto').strip().lower()
-    min_delay = float(os.environ.get('CLARK_DELAY_SECONDS', '2.5'))
-    proxy_delay = float(os.environ.get('PROXY_DELAY_SECONDS', '4.5'))
+    min_delay = float(os.environ.get('CLARK_DELAY_SECONDS', '4.0'))
+    proxy_delay = float(os.environ.get('PROXY_DELAY_SECONDS', '4.8'))
     client = PoliteClient(min_delay=min_delay, proxy_delay=proxy_delay)
 
     by_url = {d['url']: idx for idx, d in enumerate(existing) if 'url' in d}
@@ -324,11 +324,14 @@ def run(existing, max_new=15, enrich_limit=3):
 
     added = 0
     for url in new_urls:
+        if client.aborted:
+            break
         html = client.get(url, use_proxy=use_proxy)
         if not html:
             continue
         parsed = parse_survey_html(url, html)
         if parsed:
+            parsed['discipline'] = 'Economics'
             existing.append(parsed)
             by_url[url] = len(existing) - 1
             added += 1
@@ -336,7 +339,7 @@ def run(existing, max_new=15, enrich_limit=3):
 
     # Gently backfill quotes + confidence weights + topics on most recent un-enriched Clark Center polls
     enriched = 0
-    if enrich_limit and enrich_limit > 0:
+    if enrich_limit and enrich_limit > 0 and not client.aborted:
         candidates = [
             idx for idx, d in enumerate(existing)
             if 'kentclarkcenter.org' in d.get('url', '')
@@ -344,12 +347,15 @@ def run(existing, max_new=15, enrich_limit=3):
         ]
         # Prefer newest entries first (tail of list / recent dates)
         for idx in reversed(candidates[-enrich_limit:]):
+            if client.aborted:
+                break
             url = existing[idx]['url']
             html = client.get(url, use_proxy=use_proxy)
             if not html:
                 continue
             parsed = parse_survey_html(url, html)
             if parsed:
+                parsed['discipline'] = 'Economics'
                 existing[idx] = parsed
                 enriched += 1
                 q_count = sum(len(q.get('quotes', [])) for q in parsed['questions'])

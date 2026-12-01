@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
-Build the static HTML site from polls_data.json.
-Outputs to docs/index.html for GitHub Pages.
+Build the static Expert Consensus site from polls_data.json.
+Outputs docs/index.html and minified docs/polls.json for GitHub Pages.
 
 Consensus labels (maj) are recomputed at page-load time by JS using an 8-tier
 system grounded in Delphi-method conventions (70% threshold for "Strong"
@@ -16,11 +16,7 @@ DATA_FILE = os.path.join(SCRIPT_DIR, 'polls_data.json')
 OUT_DIR = os.path.join(SCRIPT_DIR, 'docs')
 
 
-def main():
-    with open(DATA_FILE, 'r', encoding='utf-8') as f:
-        data = json.load(f)
-
-    # Normalize & trim unused fields before embedding
+def normalize_surveys(data):
     for s in data:
         for q in s.get('questions', []):
             q.pop('votes', None)
@@ -28,27 +24,40 @@ def main():
             s.pop('topic', None)
         if not s.get('panel'):
             s['panel'] = 'US'
+        if not s.get('discipline'):
+            s['discipline'] = 'Economics'
         if not s.get('source'):
             s['source'] = 'Clark Center' if 'kentclarkcenter.org' in s.get('url', '') else 'Partner Panel'
+    return data
 
+
+def main():
+    with open(DATA_FILE, 'r', encoding='utf-8') as f:
+        data = json.load(f)
+
+    data = normalize_surveys(data)
     data_json = json.dumps(data, separators=(',', ':'), ensure_ascii=False)
-    html = build_html(data_json)
+    html = build_html()
 
     os.makedirs(OUT_DIR, exist_ok=True)
-    out_path = os.path.join(OUT_DIR, 'index.html')
-    with open(out_path, 'w', encoding='utf-8') as f:
+    json_path = os.path.join(OUT_DIR, 'polls.json')
+    html_path = os.path.join(OUT_DIR, 'index.html')
+
+    with open(json_path, 'w', encoding='utf-8') as f:
+        f.write(data_json)
+    with open(html_path, 'w', encoding='utf-8') as f:
         f.write(html)
-    print(f'Built {out_path} ({len(html)} bytes, {len(data)} surveys)')
+
+    print(f'Built {html_path} ({len(html)} bytes) and {json_path} ({len(data_json)} bytes, {len(data)} surveys)')
 
 
-def build_html(data_json):
-    return (
-        r'''<!DOCTYPE html>
+def build_html():
+    return r'''<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Global Economist Consensus Database</title>
+<title>Expert Consensus — Global Expert &amp; Policy Consensus Database</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet">
@@ -122,7 +131,7 @@ a:hover {
 }
 
 .masthead-inner {
-  max-width: 1080px;
+  max-width: 1120px;
   margin: 0 auto;
   padding: 0.85rem 1.5rem;
   display: flex;
@@ -193,7 +202,7 @@ a:hover {
 
 /* Main sheet layout */
 .container {
-  max-width: 1080px;
+  max-width: 1120px;
   margin: 0 auto;
   padding: 1.5rem 1.5rem 4rem;
 }
@@ -206,7 +215,7 @@ a:hover {
   display: block;
 }
 
-/* Opening header line (compact, immediate content below) */
+/* Opening header line */
 .page-head {
   padding-bottom: 1.25rem;
   border-bottom: 1px solid var(--border);
@@ -230,16 +239,39 @@ a:hover {
 .page-head p {
   font-size: var(--text-base);
   color: var(--ink-muted);
-  max-width: 62ch;
+  max-width: 66ch;
 }
 
-/* Workspace toolbar (non-button controls: search, selects, checkbox) */
+/* Workspace toolbar (search + cascading discipline/panel + consensus + sort) */
 .toolbar {
   display: grid;
-  grid-template-columns: minmax(260px, 2fr) repeat(3, minmax(140px, auto));
-  gap: 0.75rem;
+  grid-template-columns: minmax(220px, 1.8fr) repeat(4, minmax(135px, 1fr));
+  gap: 0.65rem;
   align-items: center;
   margin-bottom: 0.9rem;
+}
+
+.insights-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem;
+  flex-wrap: wrap;
+  padding-bottom: 1rem;
+  margin-bottom: 1.25rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.insights-filters {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+}
+
+.insights-summary {
+  font-size: var(--text-sm);
+  color: var(--ink-muted);
 }
 
 .search-wrap {
@@ -271,7 +303,7 @@ a:hover {
 
 .ctrl-select {
   height: 40px;
-  padding: 0 0.75rem;
+  padding: 0 0.7rem;
   border: 1px solid var(--border-strong);
   border-radius: 6px;
   background: var(--surface);
@@ -280,7 +312,14 @@ a:hover {
   font-size: var(--text-sm);
   font-weight: 500;
   cursor: pointer;
+  min-width: 0;
+  width: 100%;
   transition: border-color 160ms var(--ease);
+}
+
+.insights-filters .ctrl-select {
+  width: auto;
+  min-width: 210px;
 }
 
 .ctrl-select:focus {
@@ -627,7 +666,7 @@ a:hover {
   font-weight: 600;
 }
 
-/* 1-5 mean rating scale bar (diverging from 3.00 neutral midpoint) */
+/* Mean rating scale bar (diverging from neutral midpoint) */
 .rating-wrap {
   margin-top: 0.25rem;
 }
@@ -638,6 +677,7 @@ a:hover {
   font-size: var(--text-sm);
   color: var(--ink-muted);
   margin-bottom: 0.3rem;
+  gap: 0.5rem;
 }
 
 .rating-track {
@@ -694,7 +734,7 @@ a:hover {
   font-weight: 600;
 }
 
-/* Expert quotes disclosure (hairline split, no card-in-card cages) */
+/* Expert quotes disclosure */
 .quotes-details {
   margin-top: 0.75rem;
 }
@@ -812,7 +852,7 @@ a:hover {
   background: var(--accent-hover);
 }
 
-/* Insights & Compare sections */
+/* Insights sections */
 .section-block {
   margin-top: 2.25rem;
 }
@@ -888,7 +928,7 @@ a:hover {
   font-size: var(--text-base);
 }
 
-@media (max-width: 860px) {
+@media (max-width: 980px) {
   .toolbar {
     grid-template-columns: 1fr 1fr;
   }
@@ -923,6 +963,9 @@ a:hover {
   .toolbar {
     grid-template-columns: 1fr;
   }
+  .insights-filters .ctrl-select {
+    width: 100%;
+  }
   .poll-row {
     padding: 1.2rem 1rem;
   }
@@ -940,12 +983,12 @@ a:hover {
 
 <header class="masthead">
   <div class="masthead-inner">
-    <a href="#top" class="brand" id="brand-home">Economist Consensus</a>
+    <a href="#top" class="brand" id="brand-home">Expert Consensus</a>
     <nav class="nav-links" aria-label="Primary">
       <button type="button" class="nav-link active" data-page="polls">Polls</button>
       <button type="button" class="nav-link" data-page="insights">Insights</button>
     </nav>
-    <div class="masthead-meta" id="masthead-meta">Loading archive...</div>
+    <div class="masthead-meta" id="masthead-meta">Loading archive…</div>
   </div>
 </header>
 
@@ -953,33 +996,26 @@ a:hover {
   <!-- POLLS WORKSPACE -->
   <section class="page active" id="page-polls">
     <div class="page-head">
-      <h1>Global economist consensus database</h1>
-      <p>Searchable archive of Clark Center (US, Europe, Finance) and FT-Booth policy polls alongside UK, Germany, Switzerland, Australia, New Zealand, and AEA economist panels.</p>
+      <h1>Global expert &amp; policy consensus database</h1>
+      <p>Searchable archive of vetted academic and judicial consensus surveys across economics, political science &amp; international relations, law, psychology, and science &amp; public health.</p>
     </div>
 
     <div class="toolbar">
       <div class="search-wrap">
-        <input type="search" class="search-input" id="search" aria-label="Search polls" placeholder="Search topics, statements, or quotes">
+        <input type="search" class="search-input" id="search" aria-label="Search polls" placeholder="Search topics, propositions, or sources">
       </div>
+      <select class="ctrl-select" id="discipline-select" aria-label="Filter by discipline">
+        <option value="all">All disciplines</option>
+      </select>
       <select class="ctrl-select" id="panel-select" aria-label="Filter by panel">
         <option value="all">All panels</option>
-        <option value="US">US (Clark Center)</option>
-        <option value="Europe">Europe (Clark Center)</option>
-        <option value="Finance">Finance (Clark Center)</option>
-        <option value="FT-Booth Macro">FT-Booth Policy (US Macro Panel)</option>
-        <option value="AEA Survey">AEA Policy Surveys (1990-2021)</option>
-        <option value="UK">UK (CfM-NIESR)</option>
-        <option value="Germany">Germany (ifo-F.A.Z. Ökonomenpanel)</option>
-        <option value="Switzerland">Switzerland (KOF-NZZ ETH Zurich)</option>
-        <option value="Australia">Australia (ESA National Panel)</option>
-        <option value="New Zealand">New Zealand (NZEES)</option>
       </select>
       <select class="ctrl-select" id="consensus-select" aria-label="Filter by consensus">
         <option value="all">Any format or consensus</option>
         <option value="agree">Agreement</option>
         <option value="disagree">Disagreement</option>
         <option value="mixed">Uncertain or mixed</option>
-        <option value="nonlikert">Multi-choice or open-ended</option>
+        <option value="nonlikert">Multi-choice or scale</option>
       </select>
       <select class="ctrl-select" id="sort-select" aria-label="Sort polls">
         <option value="newest">Newest first</option>
@@ -989,7 +1025,7 @@ a:hover {
     </div>
 
     <div class="toolbar-sub">
-      <div id="result-count">Showing polls</div>
+      <div id="result-count">Loading archive…</div>
       <div class="toolbar-sub-right">
         <label class="check-label">
           <input type="checkbox" id="quotes-only">
@@ -1007,7 +1043,7 @@ a:hover {
       </div>
     </div>
 
-    <div class="sheet" id="grid"></div>
+    <div class="sheet" id="grid"><div class="empty-state">Loading expert consensus archive…</div></div>
     <button type="button" class="primary-btn" id="load-more" style="display:none">Load more polls</button>
   </section>
 
@@ -1015,16 +1051,59 @@ a:hover {
   <section class="page" id="page-insights">
     <div class="page-head">
       <h1>Consensus insights</h1>
-      <p>Where senior economists agree most strongly, disagree most sharply, and remain divided.</p>
+      <p>Where vetted scholars, scientists, and judges agree most strongly, disagree most sharply, and remain divided.</p>
+    </div>
+    <div class="insights-toolbar">
+      <div class="insights-filters">
+        <select class="ctrl-select" id="insights-discipline" aria-label="Filter insights by discipline">
+          <option value="all">All disciplines</option>
+        </select>
+        <select class="ctrl-select" id="insights-panel" aria-label="Filter insights by panel">
+          <option value="all">All panels</option>
+        </select>
+      </div>
+      <div class="insights-summary" id="insights-filter-summary"></div>
     </div>
     <div id="insights-content"></div>
   </section>
 </main>
 
 <script>
-const DATA = '''
-        + data_json
-        + r''';
+let DATA = [];
+let dataLoaded = false;
+
+const DISCIPLINE_ORDER = [
+  'Economics',
+  'Political Science & IR',
+  'Law & Legal Theory',
+  'Psychology & Behavioral Science',
+  'Science & Public Health',
+];
+
+const PANEL_LABELS = {
+  'US': 'US (Clark Center)',
+  'Europe': 'Europe (Clark Center)',
+  'Finance': 'Finance (Clark Center)',
+  'FT-Booth Macro': 'FT-Booth Policy (US Macro)',
+  'AEA Survey': 'AEA Policy Surveys (1990–2021)',
+  'US Labor & Public Econ': 'US Labor & Public Econ (Fuchs et al.)',
+  'Social Discounting Survey': 'Social Discounting (Drupp et al.)',
+  'UK': 'UK (CfM–NIESR)',
+  'Germany': 'Germany (ifo–F.A.Z. Ökonomenpanel)',
+  'Switzerland': 'Switzerland (KOF–NZZ ETH Zurich)',
+  'Australia': 'Australia (ESA National Panel)',
+  'New Zealand': 'New Zealand (NZEES)',
+  'Foreign Affairs': 'Foreign Affairs (Ask the Experts)',
+  'Bright Line Watch': 'Bright Line Watch (US PoliSci)',
+  'TRIP IR Panel': 'TRIP IR Scholars (William & Mary)',
+  'US Law Professors': 'US Law Professors (Martinez & Tobia)',
+  'BLW Legal Panel': 'Law Professors & Judges (BLW)',
+  'Eyewitness Psychology': 'Eyewitness Psychology (Kassin et al.)',
+  'Teen Digital Tech Panel': 'Teen Digital Tech Delphi (Capraro et al.)',
+  'Intelligence Research': 'Intelligence Research (Rindermann et al.)',
+  'AAAS Scientists': 'AAAS Scientists (Pew Research)',
+  'Harvard HICRC Firearms': 'Firearm Researchers (Harvard HICRC)',
+};
 
 function slugify(d) {
   const base = (d.panel + '-' + d.title).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -1037,22 +1116,6 @@ function escapeHtml(s) {
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;');
-}
-
-function computeMajFromPcts(p_sa, p_a, p_u, p_d, p_sd, p_no) {
-  const substantive = (p_sa || 0) + (p_a || 0) + (p_u || 0) + (p_d || 0) + (p_sd || 0);
-  if (substantive <= 0) return 'N/A';
-  const ag = 100 * ((p_sa || 0) + (p_a || 0)) / substantive;
-  const dg = 100 * ((p_sd || 0) + (p_d || 0)) / substantive;
-  const u = 100 * (p_u || 0) / substantive;
-  if (ag >= 70) return 'Strong Agree';
-  if (dg >= 70) return 'Strong Disagree';
-  if (ag >= 50) return 'Agree';
-  if (dg >= 50) return 'Disagree';
-  if (ag >= 40 && (ag - dg) >= 20) return 'Lean Agree';
-  if (dg >= 40 && (dg - ag) >= 20) return 'Lean Disagree';
-  if (u >= 40 && u > ag && u > dg) return 'Uncertain';
-  return 'Mixed';
 }
 
 function computeMaj(c) {
@@ -1072,48 +1135,31 @@ function computeMaj(c) {
   return 'Mixed';
 }
 
+function computeProvisoMaj(p) {
+  if (!p) return 'Mixed';
+  if (p.maj) return p.maj;
+  const ag = (p.p_a || 0) + (p.p_ap || 0);
+  const dg = p.p_d || 0;
+  if (ag >= 70) return 'Strong Agree';
+  if (dg >= 70) return 'Strong Disagree';
+  if (ag >= 50) return 'Agree';
+  if (dg >= 50) return 'Disagree';
+  if (ag >= 40 && (ag - dg) >= 20) return 'Lean Agree';
+  if (dg >= 40 && (dg - ag) >= 20) return 'Lean Disagree';
+  return 'Mixed';
+}
+
 function parseDate(s) {
   if (!s) return new Date(2000, 0, 1);
   const d = new Date(s);
   return isNaN(d.getTime()) ? new Date(2000, 0, 1) : d;
 }
 
-const usedSlugs = new Set();
-DATA.forEach(d => {
-  let sl = slugify(d);
-  let k = 2;
-  while (usedSlugs.has(sl)) { sl = slugify(d) + '-' + k++; }
-  usedSlugs.add(sl);
-  d._slug = sl;
-  d.questions.forEach(q => {
-    if (q.consensus) q.consensus.maj = computeMaj(q.consensus);
-  });
-});
-
-DATA.sort((a, b) => parseDate(b.date) - parseDate(a.date));
-
-const totalQuestions = DATA.reduce((s, d) => s + d.questions.length, 0);
-const distinctPanels = new Set(DATA.map(d => d.panel)).size;
-document.getElementById('masthead-meta').textContent = `${DATA.length} surveys · ${totalQuestions} questions · ${distinctPanels} panels`;
-
-// Navigation
-let insightsBuilt = false;
-
-function activatePage(pageId) {
-  document.querySelectorAll('.nav-link').forEach(btn => btn.classList.toggle('active', btn.dataset.page === pageId));
-  document.querySelectorAll('.page').forEach(p => p.classList.toggle('active', p.id === 'page-' + pageId));
-  if (pageId === 'insights' && !insightsBuilt) buildInsights();
+function fmtScore(val, max) {
+  if (val == null || isNaN(val)) return '0';
+  if (max >= 20) return Number.isInteger(val) ? String(val) : val.toFixed(1);
+  return val.toFixed(2);
 }
-
-document.querySelectorAll('.nav-link').forEach(btn => {
-  btn.addEventListener('click', () => activatePage(btn.dataset.page));
-});
-
-document.getElementById('brand-home').addEventListener('click', e => {
-  e.preventDefault();
-  activatePage('polls');
-  window.scrollTo({ top: 0, behavior: 'smooth' });
-});
 
 const VERDICT_CLASS = {
   'Strong Agree': 'verdict-strong-agree',
@@ -1154,11 +1200,11 @@ function renderBar(stats, totalRespondents) {
   ).join('');
 
   return `<div class="bar-track">${bar}</div>
-    <div class="bar-footer"><div class="bar-legend">${legend}</div><span>${totalRespondents} respondents</span></div>`;
+    <div class="bar-footer"><div class="bar-legend">${legend}</div><span>${(totalRespondents || 0).toLocaleString()} respondents</span></div>`;
 }
 
 function renderCategorical(q) {
-  const opts = (q.options || []).slice(0, 8);
+  const opts = (q.options || []).slice(0, 10);
   if (!opts.length) return '';
   const maxPct = Math.max(...opts.map(o => o.pct || 0), 1);
   const rows = opts.map((o, idx) => {
@@ -1173,8 +1219,8 @@ function renderCategorical(q) {
     </div>`;
   }).join('');
   const note = q.multiSelect
-    ? `${q.total || 0} respondents · multiple selections allowed`
-    : `${q.total || 0} respondents`;
+    ? `${(q.total || 0).toLocaleString()} respondents · multiple selections allowed`
+    : `${(q.total || 0).toLocaleString()} respondents`;
   return `<div class="cat-list">${rows}</div><div class="bar-footer"><span></span><span>${note}</span></div>`;
 }
 
@@ -1209,29 +1255,36 @@ function renderProviso(q) {
 function renderRating(q) {
   const r = q.rating;
   if (!r) return '';
-  const min = r.min || 1;
-  const max = r.max || 5;
-  const mid = r.mid || 3;
-  const posPct = Math.max(0, Math.min(100, ((r.mean - min) / (max - min)) * 100));
+  const min = r.min != null ? r.min : 1;
+  const max = r.max != null ? r.max : 5;
+  const mid = r.mid != null ? r.mid : (min + max) / 2;
+  const norm = (r.mean - min) / (max - min);
+  const posPct = Math.max(0, Math.min(100, norm * 100));
   const midPct = ((mid - min) / (max - min)) * 100;
   const left = Math.min(posPct, midPct);
   const width = Math.max(2, Math.abs(posPct - midPct));
-  const fillCls = r.mean >= 3.35 ? 'is-agree' : (r.mean <= 2.65 ? 'is-disagree' : 'is-mixed');
+  const fillCls = norm >= 0.57 ? 'is-agree' : (norm <= 0.43 ? 'is-disagree' : 'is-mixed');
 
-  const parts = (r.breakdown || []).map(b => `${escapeHtml(b.group.split(' ')[0])} ${b.mean.toFixed(2)}`).join(' · ');
+  const minLbl = r.minLabel || `${fmtScore(min, max)} Strongly disagree`;
+  const midLbl = r.midLabel || `${fmtScore(mid, max)} Neutral`;
+  const maxLbl = r.maxLabel || `${fmtScore(max, max)} Strongly agree`;
+  const meanStr = `${fmtScore(r.mean, max)} / ${fmtScore(max, max)}`;
+  const bLabel = r.breakdownLabel || 'By party';
+  const parts = (r.breakdown || []).map(b => `${escapeHtml(b.group.split(' ')[0])} ${fmtScore(b.mean, max)}`).join(' · ');
+
   return `<div class="rating-wrap">
     <div class="rating-scale-labels">
-      <span>1.00 Strongly disagree</span>
-      <span>3.00 Neutral</span>
-      <span>5.00 Strongly agree</span>
+      <span>${escapeHtml(minLbl)}</span>
+      <span>${escapeHtml(midLbl)}</span>
+      <span>${escapeHtml(maxLbl)}</span>
     </div>
-    <div class="rating-track" title="Mean score: ${r.mean.toFixed(2)} / 5.00">
-      <div class="rating-mid"></div>
+    <div class="rating-track" title="Mean score: ${escapeHtml(meanStr)}">
+      <div class="rating-mid" style="left:${midPct.toFixed(1)}%"></div>
       <div class="rating-fill ${fillCls}" style="left:${left.toFixed(1)}%;width:${width.toFixed(1)}%"></div>
     </div>
     <div class="rating-breakdown">
-      <span><strong>Mean ${r.mean.toFixed(2)} / 5.00</strong>${parts ? ' · By party: ' + parts : ''}</span>
-      <span>${q.total || 0} respondents</span>
+      <span><strong>Mean ${escapeHtml(meanStr)}</strong>${parts ? ' · ' + escapeHtml(bLabel) + ': ' + parts : ''}</span>
+      <span>${(q.total || 0).toLocaleString()} respondents</span>
     </div>
   </div>`;
 }
@@ -1306,7 +1359,8 @@ function shuffle(arr) {
   return a;
 }
 
-// State
+// Polls workspace state
+let disciplineFilter = 'all';
 let panelFilter = 'all';
 let consensusFilter = 'all';
 let searchTerm = '';
@@ -1314,14 +1368,50 @@ let sortMode = 'newest';
 let quotesOnly = false;
 let perPage = 30;
 let showCount = 30;
-let displayOrder = [...Array(DATA.length).keys()];
+let displayOrder = [];
+
+// Insights workspace state
+let insightsDiscipline = 'all';
+let insightsPanel = 'all';
+let insightsBuilt = false;
+
+function populateDisciplineSelect(selectEl, currentVal) {
+  const counts = {};
+  DATA.forEach(d => {
+    const disc = d.discipline || 'Economics';
+    counts[disc] = (counts[disc] || 0) + 1;
+  });
+  const ordered = [
+    ...DISCIPLINE_ORDER.filter(k => counts[k]),
+    ...Object.keys(counts).filter(k => !DISCIPLINE_ORDER.includes(k)).sort(),
+  ];
+  selectEl.innerHTML = `<option value="all">All disciplines (${DATA.length})</option>`
+    + ordered.map(k => `<option value="${escapeHtml(k)}">${escapeHtml(k)} (${counts[k]})</option>`).join('');
+  selectEl.value = (currentVal !== 'all' && counts[currentVal]) ? currentVal : 'all';
+  return selectEl.value;
+}
+
+function populatePanelSelect(selectEl, selectedDiscipline, currentVal) {
+  const subset = selectedDiscipline === 'all'
+    ? DATA
+    : DATA.filter(d => (d.discipline || 'Economics') === selectedDiscipline);
+  const counts = {};
+  subset.forEach(d => { counts[d.panel] = (counts[d.panel] || 0) + 1; });
+  const panels = Object.keys(counts).sort((a, b) => counts[b] - counts[a] || a.localeCompare(b));
+  selectEl.innerHTML = `<option value="all">All panels (${subset.length})</option>`
+    + panels.map(p => {
+      const lbl = PANEL_LABELS[p] || p;
+      return `<option value="${escapeHtml(p)}">${escapeHtml(lbl)} (${counts[p]})</option>`;
+    }).join('');
+  selectEl.value = (currentVal !== 'all' && counts[currentVal]) ? currentVal : 'all';
+  return selectEl.value;
+}
 
 function applySort() {
   if (sortMode === 'newest') displayOrder.sort((a, b) => parseDate(DATA[b].date) - parseDate(DATA[a].date));
   else if (sortMode === 'oldest') displayOrder.sort((a, b) => parseDate(DATA[a].date) - parseDate(DATA[b].date));
   else if (sortMode === 'random') displayOrder = shuffle(displayOrder);
 }
-applySort();
 
 function buildSearchMatchers(rawQuery) {
   const q = rawQuery.trim();
@@ -1348,7 +1438,9 @@ function buildSearchMatchers(rawQuery) {
 
 function getFiltered() {
   const matchers = buildSearchMatchers(searchTerm);
-  const filtered = displayOrder.map(i => DATA[i]).filter(d => {
+  return displayOrder.map(i => DATA[i]).filter(d => {
+    const disc = d.discipline || 'Economics';
+    if (disciplineFilter !== 'all' && disc !== disciplineFilter) return false;
     if (panelFilter !== 'all' && d.panel !== panelFilter) return false;
     if (quotesOnly && !d.questions.some(q => q.quotes && q.quotes.length > 0)) return false;
     if (consensusFilter !== 'all') {
@@ -1357,37 +1449,30 @@ function getFiltered() {
         if (!ok) return false;
       } else {
         const ok = d.questions.some(q => {
-          const maj = q.consensus ? q.consensus.maj : (q.proviso ? q.proviso.maj : (q.rating ? q.rating.maj : null));
+          const maj = q.consensus ? q.consensus.maj : (q.proviso ? computeProvisoMaj(q.proviso) : (q.rating ? q.rating.maj : null));
           return maj && majBucket(maj) === consensusFilter;
         });
         if (!ok) return false;
       }
     }
     if (matchers.length) {
-      const primaryText = [
+      const searchableText = [
         d.title,
+        disc,
         d.panel,
         d.source || '',
         (d.topics || []).join(' '),
-        ...d.questions.map(q => q.text || ''),
+        ...d.questions.map(q => (q.label || '') + ' ' + (q.text || '')),
         ...d.questions.flatMap(q => (q.options || []).map(o => o.label)),
       ].join(' ');
-      const quoteText = d.questions.flatMap(q => (q.quotes || []).map(qt => qt.author + ' ' + qt.text)).join(' ');
-      const fullText = primaryText + ' ' + quoteText;
-      if (!matchers.every(rx => rx.test(fullText))) return false;
-      d._searchTier = matchers.every(rx => rx.test(primaryText)) ? 0 : 1;
-    } else {
-      d._searchTier = 0;
+      if (!matchers.every(rx => rx.test(searchableText))) return false;
     }
     return true;
   });
-  if (matchers.length) {
-    filtered.sort((a, b) => a._searchTier - b._searchTier);
-  }
-  return filtered;
 }
 
 function renderPolls(highlightSlug = '') {
+  if (!dataLoaded) return;
   const items = getFiltered();
   if (highlightSlug) {
     const idx = items.findIndex(d => d._slug === highlightSlug);
@@ -1396,21 +1481,22 @@ function renderPolls(highlightSlug = '') {
   const showing = items.slice(0, showCount);
   const quotesCount = items.filter(d => d.questions.some(q => q.quotes && q.quotes.length)).length;
   document.getElementById('result-count').textContent =
-    `Showing ${showing.length} of ${items.length} matching polls (${quotesCount} with expert quotes)`;
+    `Showing ${showing.length} of ${items.length} matching surveys (${quotesCount} with expert quotes)`;
 
   const grid = document.getElementById('grid');
   if (!showing.length) {
-    grid.innerHTML = '<div class="empty-state">No polls match the current filters. Try clearing your search or panel filter.</div>';
+    grid.innerHTML = '<div class="empty-state">No surveys match the current filters. Try clearing your search or discipline/panel filter.</div>';
     document.getElementById('load-more').style.display = 'none';
     return;
   }
 
   grid.innerHTML = showing.map(d => {
     const wa = 'https://web.archive.org/web/' + encodeURIComponent(d.url);
+    const disc = d.discipline || 'Economics';
     const topicsStr = (d.topics && d.topics.length) ? ' · ' + d.topics.slice(0, 2).join(', ') : '';
     const qsHtml = d.questions.map((q, qIdx) => {
       if (q.type === 'proviso' && q.proviso) {
-        const verdict = q.proviso.maj || 'Mixed';
+        const verdict = computeProvisoMaj(q.proviso);
         const vCls = VERDICT_CLASS[verdict] || 'verdict-mixed';
         return `<div class="question-item">
           <div class="q-head">
@@ -1423,7 +1509,8 @@ function renderPolls(highlightSlug = '') {
         </div>`;
       }
       if (q.type === 'rating' && q.rating) {
-        const verdict = `${q.rating.maj || 'Mixed'} (${q.rating.mean.toFixed(2)}/5)`;
+        const rMax = q.rating.max != null ? q.rating.max : 5;
+        const verdict = `${q.rating.maj || 'Mixed'} (${fmtScore(q.rating.mean, rMax)}/${fmtScore(rMax, rMax)})`;
         const vCls = VERDICT_CLASS[q.rating.maj] || 'verdict-mixed';
         return `<div class="question-item">
           <div class="q-head">
@@ -1478,7 +1565,7 @@ function renderPolls(highlightSlug = '') {
     return `<article class="poll-row${highlightSlug === d._slug ? ' highlighted' : ''}" id="${d._slug}">
       <div class="poll-header">
         <h2 class="poll-title"><a href="${d.url}" target="_blank" rel="noopener">${escapeHtml(d.title)}</a></h2>
-        <div class="poll-meta"><span class="panel-name">${escapeHtml(d.panel)}</span> · ${escapeHtml(d.date || 'Date unavailable')}${escapeHtml(topicsStr)}</div>
+        <div class="poll-meta"><span class="panel-name">${escapeHtml(d.panel)}</span> · ${escapeHtml(disc)} · ${escapeHtml(d.date || 'Date unavailable')}${escapeHtml(topicsStr)}</div>
       </div>
       <div class="poll-links">
         <a href="${d.url}" target="_blank" rel="noopener">Source (${escapeHtml(d.source || 'Panel')})</a>
@@ -1491,6 +1578,23 @@ function renderPolls(highlightSlug = '') {
 
   document.getElementById('load-more').style.display = showCount < items.length ? 'block' : 'none';
 }
+
+// Navigation
+function activatePage(pageId) {
+  document.querySelectorAll('.nav-link').forEach(btn => btn.classList.toggle('active', btn.dataset.page === pageId));
+  document.querySelectorAll('.page').forEach(p => p.classList.toggle('active', p.id === 'page-' + pageId));
+  if (pageId === 'insights' && dataLoaded && !insightsBuilt) buildInsights();
+}
+
+document.querySelectorAll('.nav-link').forEach(btn => {
+  btn.addEventListener('click', () => activatePage(btn.dataset.page));
+});
+
+document.getElementById('brand-home').addEventListener('click', e => {
+  e.preventDefault();
+  activatePage('polls');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
 
 document.getElementById('grid').addEventListener('toggle', e => {
   const det = e.target;
@@ -1533,6 +1637,12 @@ document.getElementById('grid').addEventListener('click', e => {
 document.getElementById('search').addEventListener('input', e => {
   searchTerm = e.target.value; showCount = perPage; renderPolls();
 });
+document.getElementById('discipline-select').addEventListener('change', e => {
+  disciplineFilter = e.target.value;
+  panelFilter = populatePanelSelect(document.getElementById('panel-select'), disciplineFilter, panelFilter);
+  showCount = perPage;
+  renderPolls();
+});
 document.getElementById('panel-select').addEventListener('change', e => {
   panelFilter = e.target.value; showCount = perPage; renderPolls();
 });
@@ -1552,46 +1662,67 @@ document.getElementById('load-more').addEventListener('click', () => {
   showCount += perPage; renderPolls();
 });
 
-// Permalink deep-link support
-const initialSlug = location.hash ? location.hash.slice(1) : '';
-renderPolls(initialSlug);
-if (initialSlug) {
-  const target = document.getElementById(initialSlug);
-  if (target) setTimeout(() => target.scrollIntoView({ behavior: 'smooth', block: 'start' }), 100);
-}
-
-// ==================== INSIGHTS ====================
+// ==================== INSIGHTS (WITH LIVE DISCIPLINE & PANEL FILTERS) ====================
 function buildInsights() {
+  if (!dataLoaded) return;
   insightsBuilt = true;
+
+  const matchingSurveys = DATA.filter(d => {
+    const disc = d.discipline || 'Economics';
+    if (insightsDiscipline !== 'all' && disc !== insightsDiscipline) return false;
+    if (insightsPanel !== 'all' && d.panel !== insightsPanel) return false;
+    return true;
+  });
+
   const allQ = [];
-  DATA.forEach(d => {
+  matchingSurveys.forEach(d => {
+    const disc = d.discipline || 'Economics';
     d.questions.forEach(q => {
-      if (!q.consensus) return;
-      const c = q.consensus;
-      const active = (c.total || 0) - (c.dna || 0) - (c.no || 0);
-      if (active <= 0) return;
-      const agPct = 100 * ((c.sa || 0) + (c.a || 0)) / active;
-      const dgPct = 100 * ((c.sd || 0) + (c.d || 0)) / active;
-      const uPct = 100 * (c.u || 0) / active;
-      let confShift = 0;
-      if (q.weighted) {
-        const wSub = (q.weighted.p_sa || 0) + (q.weighted.p_a || 0) + (q.weighted.p_u || 0) + (q.weighted.p_d || 0) + (q.weighted.p_sd || 0);
-        if (wSub > 0) {
-          const wAg = 100 * ((q.weighted.p_sa || 0) + (q.weighted.p_a || 0)) / wSub;
-          confShift = Math.abs(wAg - agPct);
-        }
+      if (q.consensus) {
+        const c = q.consensus;
+        const active = (c.total || 0) - (c.dna || 0) - (c.no || 0);
+        if (active <= 0) return;
+        const agPct = 100 * ((c.sa || 0) + (c.a || 0)) / active;
+        const dgPct = 100 * ((c.sd || 0) + (c.d || 0)) / active;
+        const uPct = 100 * (c.u || 0) / active;
+        allQ.push({
+          kind: 'consensus', qRef: q,
+          title: d.title, url: d.url, date: d.date, panel: d.panel, discipline: disc, slug: d._slug,
+          label: q.label, text: q.text, maj: c.maj,
+          agPct, dgPct, uPct, hasUncertainty: true,
+        });
+      } else if (q.type === 'proviso' && q.proviso) {
+        const p = q.proviso;
+        const agPct = (p.p_a || 0) + (p.p_ap || 0);
+        const dgPct = p.p_d || 0;
+        if (agPct + dgPct <= 0) return;
+        allQ.push({
+          kind: 'proviso', qRef: q,
+          title: d.title, url: d.url, date: d.date, panel: d.panel, discipline: disc, slug: d._slug,
+          label: q.label, text: q.text, maj: computeProvisoMaj(p),
+          agPct, dgPct, uPct: 0, hasUncertainty: false,
+        });
+      } else if (q.type === 'rating' && q.rating) {
+        const r = q.rating;
+        const min = r.min != null ? r.min : 1;
+        const max = r.max != null ? r.max : 5;
+        const normPct = Math.max(0, Math.min(100, 100 * (r.mean - min) / (max - min)));
+        allQ.push({
+          kind: 'rating', qRef: q,
+          title: d.title, url: d.url, date: d.date, panel: d.panel, discipline: disc, slug: d._slug,
+          label: q.label, text: q.text, maj: r.maj || 'Mixed',
+          agPct: normPct, dgPct: 100 - normPct, uPct: 0, hasUncertainty: false,
+        });
       }
-      allQ.push({
-        title: d.title, url: d.url, date: d.date, panel: d.panel, slug: d._slug,
-        label: q.label, text: q.text, consensus: c, weighted: q.weighted,
-        agPct, dgPct, uPct, confShift,
-      });
     });
   });
 
+  document.getElementById('insights-filter-summary').textContent =
+    `Analyzing ${allQ.length.toLocaleString()} directional propositions across ${matchingSurveys.length.toLocaleString()} surveys`;
+
   const counts = {};
   ['Strong Agree', 'Agree', 'Lean Agree', 'Lean Disagree', 'Disagree', 'Strong Disagree', 'Uncertain', 'Mixed', 'N/A'].forEach(k => { counts[k] = 0; });
-  allQ.forEach(q => { counts[q.consensus.maj] = (counts[q.consensus.maj] || 0) + 1; });
+  allQ.forEach(q => { counts[q.maj] = (counts[q.maj] || 0) + 1; });
 
   const totalAgree = counts['Strong Agree'] + counts['Agree'] + counts['Lean Agree'];
   const totalDisagree = counts['Strong Disagree'] + counts['Disagree'] + counts['Lean Disagree'];
@@ -1600,9 +1731,16 @@ function buildInsights() {
   const topDisagree = [...allQ].sort((a, b) => b.dgPct - a.dgPct);
   const topPolarized = [...allQ].filter(q => q.agPct > 15 && q.dgPct > 15)
     .sort((a, b) => Math.abs(a.agPct - a.dgPct) - Math.abs(b.agPct - b.dgPct));
-  const topUncertain = [...allQ].sort((a, b) => b.uPct - a.uPct);
+  const topUncertain = [...allQ].filter(q => q.hasUncertainty && q.uPct > 0)
+    .sort((a, b) => b.uPct - a.uPct);
 
   const sectionState = { agree: 10, disagree: 10, polarized: 10, uncertain: 10 };
+
+  function renderInsightViz(item) {
+    if (item.kind === 'proviso') return renderProviso(item.qRef);
+    if (item.kind === 'rating') return renderRating(item.qRef);
+    return renderBar(item.qRef.consensus, item.qRef.consensus.total);
+  }
 
   function renderInsightRow(q, summaryText, vCls) {
     return `<div class="poll-row">
@@ -1610,17 +1748,22 @@ function buildInsights() {
         <h3 class="poll-title"><a href="${q.url}" target="_blank" rel="noopener">${escapeHtml(q.title)}${q.label ? ': ' + escapeHtml(q.label) : ''}</a></h3>
         <div class="poll-meta">
           <span class="verdict ${vCls}">${escapeHtml(summaryText)}</span>
-          <span>· ${escapeHtml(q.panel)} · ${escapeHtml(q.date || '')}</span>
+          <span>· <span class="panel-name">${escapeHtml(q.panel)}</span> · ${escapeHtml(q.discipline)} · ${escapeHtml(q.date || '')}</span>
         </div>
       </div>
       <div class="q-statement">${escapeHtml(q.text || '')}</div>
-      ${renderBar(q.consensus, q.consensus.total)}
+      ${renderInsightViz(q)}
     </div>`;
   }
 
   function renderSection(id, items, labelFn, clsFn) {
     const el = document.getElementById('section-' + id);
     const btn = document.getElementById('btn-' + id);
+    if (!items.length) {
+      el.innerHTML = '<div class="empty-state">No propositions in this category for the selected filter.</div>';
+      btn.style.display = 'none';
+      return;
+    }
     const showing = items.slice(0, sectionState[id]);
     el.innerHTML = showing.map(q => renderInsightRow(q, labelFn(q), clsFn(q))).join('');
     if (sectionState[id] < items.length) {
@@ -1633,7 +1776,7 @@ function buildInsights() {
 
   document.getElementById('insights-content').innerHTML = `
     <div class="methodology">
-      <strong>Methodology:</strong> Consensus tiers follow Delphi conventions (70% for strong consensus, 50% for standard majority, and 40% with a 20-point margin for lean). Percentages exclude "No opinion" and "Did not answer" so figures reflect economists who took a substantive position.
+      <strong>Methodology:</strong> Consensus tiers follow Delphi conventions (70% for strong consensus, 50% for standard majority, and 40% with a 20-point margin for lean). Percentages exclude "No opinion" and "Did not answer" so figures reflect experts who took a substantive position; 3-point proviso surveys combine unconditional and with-proviso agreement, and mean rating scales normalize scores across their scale range.
     </div>
 
     <div class="metrics-strip">
@@ -1645,14 +1788,14 @@ function buildInsights() {
 
     <div class="section-block">
       <h2 class="section-heading">Strongest agreement</h2>
-      <p class="section-desc">Policy statements where economists across panels reach the broadest consensus.</p>
+      <p class="section-desc">Propositions where vetted experts reach the broadest positive consensus.</p>
       <div class="sheet" id="section-agree"></div>
       <button type="button" class="primary-btn" id="btn-agree">Load more</button>
     </div>
 
     <div class="section-block">
       <h2 class="section-heading">Strongest disagreement</h2>
-      <p class="section-desc">Statements economists reject most decisively.</p>
+      <p class="section-desc">Propositions experts reject most decisively.</p>
       <div class="sheet" id="section-disagree"></div>
       <button type="button" class="primary-btn" id="btn-disagree">Load more</button>
     </div>
@@ -1666,38 +1809,113 @@ function buildInsights() {
 
     <div class="section-block">
       <h2 class="section-heading">Most uncertain</h2>
-      <p class="section-desc">Issues where senior economists most frequently answer uncertain.</p>
+      <p class="section-desc">Questions where experts most frequently answer uncertain, inconclusive, or neutral.</p>
       <div class="sheet" id="section-uncertain"></div>
       <button type="button" class="primary-btn" id="btn-uncertain">Load more</button>
     </div>
   `;
 
-  renderSection('agree', topAgree, q => `${Math.round(q.agPct)}% agree (${q.consensus.maj})`, () => 'verdict-strong-agree');
-  renderSection('disagree', topDisagree, q => `${Math.round(q.dgPct)}% disagree (${q.consensus.maj})`, () => 'verdict-strong-disagree');
-  renderSection('polarized', topPolarized, q => `${Math.round(q.agPct)}% agree / ${Math.round(q.dgPct)}% disagree`, () => 'verdict-mixed');
+  const agreeLbl = q => q.kind === 'rating'
+    ? `Mean ${fmtScore(q.qRef.rating.mean, q.qRef.rating.max || 5)}/${fmtScore(q.qRef.rating.max || 5, q.qRef.rating.max || 5)} (${q.maj})`
+    : `${Math.round(q.agPct)}% agree (${q.maj})`;
+  const disagreeLbl = q => q.kind === 'rating'
+    ? `Mean ${fmtScore(q.qRef.rating.mean, q.qRef.rating.max || 5)}/${fmtScore(q.qRef.rating.max || 5, q.qRef.rating.max || 5)} (${q.maj})`
+    : `${Math.round(q.dgPct)}% disagree (${q.maj})`;
+  const polLbl = q => q.kind === 'rating'
+    ? `Mean ${fmtScore(q.qRef.rating.mean, q.qRef.rating.max || 5)}/${fmtScore(q.qRef.rating.max || 5, q.qRef.rating.max || 5)} (Near midpoint)`
+    : `${Math.round(q.agPct)}% agree / ${Math.round(q.dgPct)}% disagree`;
+
+  renderSection('agree', topAgree, agreeLbl, () => 'verdict-strong-agree');
+  renderSection('disagree', topDisagree, disagreeLbl, () => 'verdict-strong-disagree');
+  renderSection('polarized', topPolarized, polLbl, () => 'verdict-mixed');
   renderSection('uncertain', topUncertain, q => `${Math.round(q.uPct)}% uncertain`, () => 'verdict-uncertain');
 
   document.getElementById('btn-agree').addEventListener('click', () => {
     sectionState.agree += 10;
-    renderSection('agree', topAgree, q => `${Math.round(q.agPct)}% agree (${q.consensus.maj})`, () => 'verdict-strong-agree');
+    renderSection('agree', topAgree, agreeLbl, () => 'verdict-strong-agree');
   });
   document.getElementById('btn-disagree').addEventListener('click', () => {
     sectionState.disagree += 10;
-    renderSection('disagree', topDisagree, q => `${Math.round(q.dgPct)}% disagree (${q.consensus.maj})`, () => 'verdict-strong-disagree');
+    renderSection('disagree', topDisagree, disagreeLbl, () => 'verdict-strong-disagree');
   });
   document.getElementById('btn-polarized').addEventListener('click', () => {
     sectionState.polarized += 10;
-    renderSection('polarized', topPolarized, q => `${Math.round(q.agPct)}% agree / ${Math.round(q.dgPct)}% disagree`, () => 'verdict-mixed');
+    renderSection('polarized', topPolarized, polLbl, () => 'verdict-mixed');
   });
   document.getElementById('btn-uncertain').addEventListener('click', () => {
     sectionState.uncertain += 10;
     renderSection('uncertain', topUncertain, q => `${Math.round(q.uPct)}% uncertain`, () => 'verdict-uncertain');
   });
 }
+
+document.getElementById('insights-discipline').addEventListener('change', e => {
+  insightsDiscipline = e.target.value;
+  insightsPanel = populatePanelSelect(document.getElementById('insights-panel'), insightsDiscipline, insightsPanel);
+  buildInsights();
+});
+document.getElementById('insights-panel').addEventListener('change', e => {
+  insightsPanel = e.target.value;
+  buildInsights();
+});
+
+// ==================== BOOTSTRAP EXTERNAL polls.json ====================
+fetch('polls.json')
+  .then(res => {
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    return res.json();
+  })
+  .then(loaded => {
+    DATA = loaded;
+    const usedSlugs = new Set();
+    DATA.forEach(d => {
+      if (!d.discipline) d.discipline = 'Economics';
+      let sl = slugify(d);
+      let k = 2;
+      while (usedSlugs.has(sl)) { sl = slugify(d) + '-' + k++; }
+      usedSlugs.add(sl);
+      d._slug = sl;
+      d.questions.forEach(q => {
+        if (q.consensus) q.consensus.maj = computeMaj(q.consensus);
+        if (q.proviso) q.proviso.maj = computeProvisoMaj(q.proviso);
+      });
+    });
+
+    DATA.sort((a, b) => parseDate(b.date) - parseDate(a.date));
+    displayOrder = [...Array(DATA.length).keys()];
+    applySort();
+    dataLoaded = true;
+
+    const totalQuestions = DATA.reduce((s, d) => s + d.questions.length, 0);
+    const distinctPanels = new Set(DATA.map(d => d.panel)).size;
+    const distinctDisciplines = new Set(DATA.map(d => d.discipline || 'Economics')).size;
+    document.getElementById('masthead-meta').textContent =
+      `${DATA.length.toLocaleString()} surveys · ${totalQuestions.toLocaleString()} questions · ${distinctPanels} panels · ${distinctDisciplines} disciplines`;
+
+    disciplineFilter = populateDisciplineSelect(document.getElementById('discipline-select'), disciplineFilter);
+    panelFilter = populatePanelSelect(document.getElementById('panel-select'), disciplineFilter, panelFilter);
+    insightsDiscipline = populateDisciplineSelect(document.getElementById('insights-discipline'), insightsDiscipline);
+    insightsPanel = populatePanelSelect(document.getElementById('insights-panel'), insightsDiscipline, insightsPanel);
+
+    const initialSlug = location.hash ? location.hash.slice(1) : '';
+    renderPolls(initialSlug);
+    if (initialSlug) {
+      const target = document.getElementById(initialSlug);
+      if (target) setTimeout(() => target.scrollIntoView({ behavior: 'smooth', block: 'start' }), 100);
+    }
+    if (document.getElementById('page-insights').classList.contains('active')) {
+      buildInsights();
+    }
+  })
+  .catch(err => {
+    console.error('Failed to load polls.json:', err);
+    document.getElementById('masthead-meta').textContent = 'Offline';
+    document.getElementById('result-count').textContent = 'Unable to load polls.json';
+    document.getElementById('grid').innerHTML =
+      '<div class="empty-state">Could not load <code>polls.json</code>. If opening locally from disk, serve the <code>docs/</code> folder over HTTP (for example, <code>npx serve docs</code> or <code>python -m http.server -d docs</code>).</div>';
+  });
 </script>
 </body>
 </html>'''
-    )
 
 
 if __name__ == '__main__':

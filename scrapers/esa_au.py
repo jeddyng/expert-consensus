@@ -188,8 +188,8 @@ def _save_skipped(skipped):
 
 def run(existing, max_new=15):
     """Incrementally scrape new ESA Australia Likert polls (strictly sequential & rate-limited)."""
-    min_delay = float(os.environ.get('ESA_DELAY_SECONDS', '2.0'))
-    client = PoliteClient(min_delay=min_delay, proxy_delay=4.5)
+    min_delay = float(os.environ.get('ESA_DELAY_SECONDS', '4.0'))
+    client = PoliteClient(min_delay=min_delay, proxy_delay=4.8)
 
     existing_urls = {d.get('url') for d in existing}
     skipped_urls = _load_skipped()
@@ -211,11 +211,14 @@ def run(existing, max_new=15):
     added = 0
     skipped_added = 0
     for url in new_urls:
+        if client.aborted:
+            break
         html = client.get(url, use_proxy=False)
         if not html:
             continue
         parsed = parse_esa_poll_html(url, html)
         if parsed:
+            parsed['discipline'] = 'Economics'
             existing.append(parsed)
             added += 1
             q_count = len(parsed['questions'][0].get('quotes', []))

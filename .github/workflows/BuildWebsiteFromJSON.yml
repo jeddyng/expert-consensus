@@ -1,11 +1,12 @@
-name: Build IGM Polls Site
+name: Build Expert Consensus Site
 
 on:
-  # Rebuild automatically whenever you upload a new polls_data.json
+  # Rebuild automatically whenever polls_data.json or build_site.py changes
   push:
     paths:
       - 'polls_data.json'
-  workflow_dispatch:   # also allow a manual "Run workflow" button
+      - 'build_site.py'
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -23,13 +24,13 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Build HTML site
+      - name: Build HTML site and external polls.json
         run: python build_site.py
 
       - name: Commit updated site
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add docs/index.html
+          git add docs/index.html docs/polls.json
           git diff --cached --quiet || git commit -m "Rebuild site $(date -u +%Y-%m-%d)"
           git push

@@ -10,9 +10,9 @@ import requests
 
 BASE_HEADERS = {
     'User-Agent': (
-        'Mozilla/5.0 (Windows NT 10.0; Win64; x64) '
-        'AppleWebKit/537.36 (KHTML, like Gecko) '
-        'Chrome/131.0.0.0 Safari/537.36'
+        'ExpertConsensusArchive/1.0 '
+        '(+https://jeddyng.github.io/igm-polls-consolidated/; '
+        'polite sequential academic survey indexer)'
     ),
     'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
     'Accept-Language': 'en-US,en;q=0.9',
@@ -47,38 +47,58 @@ def normalize_vote(raw):
     return VOTE_CANONICAL.get(cleaned)
 
 
-def compute_consensus(votes):
-    """Compute unweighted counts, active-denominator percentages, and majority label."""
-    total = len(votes)
-    c = Counter(votes)
-    d = {
-        k: c.get(v, 0)
-        for k, v in [
-            ('sa', 'Strongly Agree'), ('a', 'Agree'), ('u', 'Uncertain'),
-            ('d', 'Disagree'), ('sd', 'Strongly Disagree'),
-            ('no', 'No Opinion'), ('dna', 'Did Not Answer'),
-        ]
+def compute_consensus_from_counts(sa, a, u, d, sd, no=0, dna=0):
+    """Compute unweighted counts, active-denominator percentages, and 8-tier majority label."""
+    total = sa + a + u + d + sd + no + dna
+    active = total - dna
+    res = {
+        'sa': sa, 'a': a, 'u': u, 'd': d, 'sd': sd, 'no': no, 'dna': dna, 'total': total,
     }
-    d['total'] = total
-    active = total - d['dna']
     if active > 0:
         for k in ['sa', 'a', 'u', 'd', 'sd', 'no']:
-            d[f'p_{k}'] = round(100 * d[k] / active, 1)
-        ag = d['sa'] + d['a']
-        dg = d['sd'] + d['d']
-        if ag / active > 0.5:
-            d['maj'] = 'Agree'
-        elif dg / active > 0.5:
-            d['maj'] = 'Disagree'
-        elif d['u'] / active > 0.4:
-            d['maj'] = 'Uncertain'
-        else:
-            d['maj'] = 'Mixed'
+            res[f'p_{k}'] = round(100.0 * res[k] / active, 1)
     else:
         for k in ['sa', 'a', 'u', 'd', 'sd', 'no']:
-            d[f'p_{k}'] = 0.0
-        d['maj'] = 'N/A'
-    return d
+            res[f'p_{k}'] = 0.0
+
+    substantive = sa + a + u + d + sd
+    if substantive > 0:
+        ag = (sa + a) / substantive
+        dg = (sd + d) / substantive
+        unc = u / substantive
+        if ag >= 0.70:
+            res['maj'] = 'Strong Agree'
+        elif dg >= 0.70:
+            res['maj'] = 'Strong Disagree'
+        elif ag >= 0.50:
+            res['maj'] = 'Agree'
+        elif dg >= 0.50:
+            res['maj'] = 'Disagree'
+        elif ag >= 0.40 and (ag - dg) >= 0.20:
+            res['maj'] = 'Lean Agree'
+        elif dg >= 0.40 and (dg - ag) >= 0.20:
+            res['maj'] = 'Lean Disagree'
+        elif unc >= 0.40 and u > (sa + a) and u > (sd + d):
+            res['maj'] = 'Uncertain'
+        else:
+            res['maj'] = 'Mixed'
+    else:
+        res['maj'] = 'N/A'
+    return res
+
+
+def compute_consensus(votes):
+    """Compute unweighted counts, active-denominator percentages, and majority label."""
+    c = Counter(votes)
+    return compute_consensus_from_counts(
+        sa=c.get('Strongly Agree', 0),
+        a=c.get('Agree', 0),
+        u=c.get('Uncertain', 0),
+        d=c.get('Disagree', 0),
+        sd=c.get('Strongly Disagree', 0),
+        no=c.get('No Opinion', 0),
+        dna=c.get('Did Not Answer', 0),
+    )
 
 
 def compute_weighted_from_pairs(vote_conf_pairs):
@@ -112,23 +132,18 @@ def clean_quote_text(text):
     if not text:
         return ''
     t = re.sub(r'\s+', ' ', text).strip()
-    # Strip boilerplate prefixes like "Comment:"
     t = re.sub(r'^(?:Comment|Explanation)\s*:\s*', '', t, flags=re.I)
     return t.strip()
 
 
 def select_representative_quotes(candidates, max_per_side=50, max_chars=450):
-    """Return all substantive quotes (sorted by readability & confidence, balanced across sides).
-
-    Each candidate dict: {author, affil, vote, conf, text}.
-    """
+    """Return substantive quotes sorted by readability & confidence, balanced across sides."""
     agree_votes = {'Strongly Agree', 'Agree'}
     other_votes = {'Disagree', 'Strongly Disagree', 'Uncertain'}
 
     def score(item):
         t = item['text']
         length = len(t)
-        # Prefer substantive yet concise comments (55-220 chars) with higher confidence
         len_bonus = 20 if 55 <= length <= 220 else (10 if 35 <= length <= 320 else 0)
         conf_bonus = (item.get('conf') or 0) * 2
         strong_bonus = 3 if 'Strongly' in item.get('vote', '') else 0
@@ -140,7 +155,6 @@ def select_representative_quotes(candidates, max_per_side=50, max_chars=450):
         txt = clean_quote_text(c.get('text', ''))
         if len(txt) < 28:
             continue
-        # Skip low-signal remarks
         if re.fullmatch(r'(?:none|n/?a|no comment|see above|same as above)\.?', txt, flags=re.I):
             continue
         author = re.sub(r'\s+', ' ', (c.get('author') or '')).strip()
@@ -161,7 +175,6 @@ def select_representative_quotes(candidates, max_per_side=50, max_chars=450):
     agree_pool = sorted([c for c in cleaned if c['vote'] in agree_votes], key=score, reverse=True)
     other_pool = sorted([c for c in cleaned if c['vote'] in other_votes], key=score, reverse=True)
 
-    # Prefer disagree over uncertain when both exist on the non-agree side
     disagree_pool = [c for c in other_pool if 'Disagree' in c['vote']]
     uncertain_pool = [c for c in other_pool if c['vote'] == 'Uncertain']
 
@@ -174,7 +187,6 @@ def select_representative_quotes(candidates, max_per_side=50, max_chars=450):
     else:
         chosen.extend(uncertain_pool[:max_per_side])
 
-    # Strip None conf / empty affil to keep JSON lean
     result = []
     for item in chosen:
         entry = {'author': item['author'], 'vote': item['vote'], 'text': item['text']}
@@ -187,14 +199,15 @@ def select_representative_quotes(candidates, max_per_side=50, max_chars=450):
 
 
 class PoliteClient:
-    """Sequential, rate-limited HTTP client with retry/backoff."""
+    """Strictly sequential, rate-limited HTTP client (3.5s-5.0s delay) that stops immediately on 403/429."""
 
-    def __init__(self, min_delay=2.5, proxy_delay=4.5, timeout=60):
+    def __init__(self, min_delay=4.0, proxy_delay=4.8, timeout=60):
         self.session = requests.Session()
-        self.min_delay = min_delay
-        self.proxy_delay = proxy_delay
+        self.min_delay = max(3.5, float(min_delay))
+        self.proxy_delay = max(4.0, float(proxy_delay))
         self.timeout = timeout
         self._last_request_ts = 0.0
+        self.aborted = False
 
     def _pace(self, use_proxy):
         delay = self.proxy_delay if use_proxy else self.min_delay
@@ -203,7 +216,9 @@ class PoliteClient:
             time.sleep(delay - elapsed)
         self._last_request_ts = time.monotonic()
 
-    def get(self, url, use_proxy=False, max_retries=3):
+    def get(self, url, use_proxy=False, max_retries=2):
+        if self.aborted:
+            return None
         target = (PROXY_PREFIX + url) if use_proxy else url
         headers = PROXY_HEADERS if use_proxy else BASE_HEADERS
 
@@ -213,9 +228,12 @@ class PoliteClient:
                 r = self.session.get(target, headers=headers, timeout=self.timeout)
                 if r.status_code == 200:
                     return r.text
-                if r.status_code in (429, 500, 502, 503, 504) and attempt < max_retries:
-                    retry_after = r.headers.get('Retry-After')
-                    wait = int(retry_after) if (retry_after and retry_after.isdigit()) else 20 * attempt
+                if r.status_code in (403, 429):
+                    print(f'  HTTP {r.status_code} for {target} — stopping source politely without retrying.')
+                    self.aborted = True
+                    return None
+                if r.status_code in (500, 502, 503, 504) and attempt < max_retries:
+                    wait = 15 * attempt
                     print(f'  HTTP {r.status_code} for {url}; sleeping {wait}s (attempt {attempt}/{max_retries})')
                     time.sleep(wait)
                     continue
