@@ -1,6 +1,20 @@
-# Expert Consensus — Global Expert & Policy Consensus Database
+# Expert Consensus
 
-A self-updating static web archive consolidating vetted academic, clinical, scientific, and judicial consensus surveys across **8 disciplines** and **38 panels** (`796 surveys · 2,068 questions`):
+**Live site:** https://jeddyng.github.io/expert-consensus/
+
+## About this project
+
+This is an **independent, non-commercial student project** I built simply because I like referring to vetted expert opinions when thinking through economics, policy, law, science, and technology questions.
+
+A lot of the best expert consensus surveys are scattered across separate university dashboards, PDFs, and one-off academic papers—making it hard to search across fields or quickly check where specialists actually agree or disagree. I put this together as a personal reference archive so I could search propositions in one place and jump straight to the primary sources.
+
+> **Disclaimer:** This project is not affiliated with or endorsed by any of the universities, journals, or survey panels listed below. All survey questions, distributions, and quotes belong to their respective authors and institutions, and every entry links directly back to the original source (plus a Web Archive link).
+
+---
+
+## Archive Coverage
+
+Currently consolidates **796 surveys** and **2,068 propositions** across **8 disciplines** and **38 panels**:
 
 ### 1. Economics (15 Panels)
 - **US, Europe, and Finance** — [Kent A. Clark Center Forum (IGM)](https://kentclarkcenter.org/) *(auto-updated monthly)*
@@ -54,11 +68,11 @@ A self-updating static web archive consolidating vetted academic, clinical, scie
 - **AAAS Scientists** — [Pew Research Center & AAAS Survey of U.S. Scientists](https://www.pewresearch.org/science/2015/01/29/public-and-scientists-views-on-science-and-society/) *(N=3,748 AAAS scientists on vaccines, GMOs, climate, nuclear power, fracking, basic research funding, and regulatory science)*
 - **Harvard HICRC Firearms** — [Harvard Injury Control Research Center Firearm Researcher Surveys](https://hsph.harvard.edu/research/injury-control/firearm-researcher-surveys/) *(published peer-reviewed firearm researchers)*
 
-Live site: https://jeddyng.github.io/igm-polls-consolidated/
+---
 
 ## Features
 
 - **Cascading `Discipline → Panel` filtering** in both the main **Polls** workspace and the **Consensus Insights** view
-- **Fast external data architecture**: lightweight ~60 KB `docs/index.html` shell fetching minified `docs/polls.json`
-- **Strict statement-only word-boundary search** (`AI`, `US`, `EU`, `UK`, `P!=NP`, phrases, and author sources match cleanly without false-positive substring or quote matches)
+- **Fast static architecture**: lightweight `docs/index.html` shell fetching minified `docs/polls.json`
+- **Exact statement-only word-boundary search** (`AI`, `US`, `EU`, `UK`, `P!=NP`, phrases, and author sources match cleanly without false-positive substring or quote hits)
 - **Polite, sequential incremental scrapers** (`scrapers/`): single-threaded (`4.0s–4.8s` delay between requests), skip existing URLs, and stop immediately on HTTP `403` or `429`

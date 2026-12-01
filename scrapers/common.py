@@ -11,8 +11,8 @@ import requests
 BASE_HEADERS = {
     'User-Agent': (
         'ExpertConsensusArchive/1.0 '
-        '(+https://jeddyng.github.io/igm-polls-consolidated/; '
-        'polite sequential academic survey indexer)'
+        '(+https://jeddyng.github.io/expert-consensus/; '
+        'non-commercial student project indexing public academic surveys)'
     ),
     'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
     'Accept-Language': 'en-US,en;q=0.9',

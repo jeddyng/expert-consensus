@@ -1075,6 +1075,11 @@ a:hover {
     </div>
     <div id="insights-content"></div>
   </section>
+
+  <footer style="margin-top:3rem;padding-top:1.25rem;border-top:1px solid var(--border);font-size:var(--text-sm);color:var(--ink-muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:0.75rem;">
+    <span>An independent, non-commercial student project built because I like referring to vetted expert opinions. Not affiliated with any listed panel or institution; all data links back to its original authors and sources.</span>
+    <a href="https://github.com/jeddyng/expert-consensus" target="_blank" rel="noopener">GitHub repository</a>
+  </footer>
 </main>
 
 <script>
