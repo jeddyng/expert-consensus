@@ -8,7 +8,7 @@ so a layout change or block on one site never affects updates from the others.
 import argparse
 import os
 
-from scrapers import brightlinewatch, clark_center, esa_au, foreign_affairs, kof_swiss, trip_ir
+from scrapers import brightlinewatch, clark_center, esa_au, foreign_affairs, kof_swiss, mesb_umd, trip_ir
 from scrapers.common import load_polls_data, save_polls_data
 
 DATA_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'polls_data.json')
@@ -18,8 +18,8 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description='Run polite incremental expert consensus scrapers.')
     parser.add_argument(
         '--sources',
-        default='clark,fa,blw,trip,kof',
-        help='Comma-separated list of scrapers (clark,fa,blw,trip,kof,esa). Default: clark,fa,blw,trip,kof',
+        default='clark,fa,blw,trip,mesb,kof',
+        help='Comma-separated list of scrapers (clark,fa,blw,trip,mesb,kof,esa). Default: clark,fa,blw,trip,mesb,kof',
     )
     parser.add_argument(
         '--max-new',
@@ -47,6 +47,7 @@ def main(argv=None):
         ('fa', 'Foreign Affairs', lambda: foreign_affairs.run(data, max_new=args.max_new)),
         ('blw', 'Bright Line Watch', lambda: brightlinewatch.run(data, max_new=args.max_new)),
         ('trip', 'TRIP IR Panel', lambda: trip_ir.run(data, max_new=args.max_new)),
+        ('mesb', 'Middle East Scholar Barometer', lambda: mesb_umd.run(data, max_new=args.max_new)),
         ('kof', 'KOF Switzerland', lambda: kof_swiss.run(data, max_new=args.max_new)),
         ('esa', 'ESA Australia', lambda: esa_au.run(data, max_new=args.max_new)),
     ]

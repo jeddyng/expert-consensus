@@ -1003,7 +1003,7 @@ a:hover {
   <section class="page active" id="page-polls">
     <div class="page-head">
       <h1>Global expert &amp; policy consensus database</h1>
-      <p>Searchable archive of vetted academic and judicial consensus surveys across economics, political science &amp; international relations, law, psychology, and science &amp; public health.</p>
+      <p>Searchable archive of vetted academic, clinical, and judicial consensus surveys across economics, political science &amp; IR, law, sociology &amp; demography, psychology, biology &amp; bioethics, mathematics &amp; computer science, and public health.</p>
     </div>
 
     <div class="toolbar">
@@ -1082,7 +1082,10 @@ const DISCIPLINE_ORDER = [
   'Economics',
   'Political Science & IR',
   'Law & Legal Theory',
+  'Sociology, Anthropology & Demography',
   'Psychology & Behavioral Science',
+  'Biology, Neuroscience & Bioethics',
+  'Mathematics & Computer Science',
   'Science & Public Health',
 ];
 
@@ -1094,19 +1097,35 @@ const PANEL_LABELS = {
   'AEA Survey': 'AEA Policy Surveys (1990–2021)',
   'US Labor & Public Econ': 'US Labor & Public Econ (Fuchs et al.)',
   'Social Discounting Survey': 'Social Discounting (Drupp et al.)',
+  'Cross-National Economists (1984 AER)': '5-Nation Economists (Frey et al. 1984 AER)',
+  'Environmental & Resource Economists': 'Environmental & Resource Econ (UNL)',
   'UK': 'UK (CfM–NIESR)',
   'Germany': 'Germany (ifo–F.A.Z. Ökonomenpanel)',
   'Switzerland': 'Switzerland (KOF–NZZ ETH Zurich)',
   'Australia': 'Australia (ESA National Panel)',
   'New Zealand': 'New Zealand (NZEES)',
+  'Czech Economists': 'Czechia (Šťastný CEA Survey)',
   'Foreign Affairs': 'Foreign Affairs (Ask the Experts)',
   'Bright Line Watch': 'Bright Line Watch (US PoliSci)',
   'TRIP IR Panel': 'TRIP IR Scholars (William & Mary)',
+  'Middle East Scholar Barometer': 'Middle East Scholar Barometer (UMD/POMEPS)',
   'US Law Professors': 'US Law Professors (Martinez & Tobia)',
   'BLW Legal Panel': 'Law Professors & Judges (BLW)',
+  'ASA Sociologists': 'ASA Sociological Theorists (Horowitz et al.)',
+  'US Anthropologists': 'US Graduate Anthropologists (Horowitz et al.)',
+  'IUSSP Global Demographers': 'IUSSP Global Demographers (Van Dalen & Henkens)',
   'Eyewitness Psychology': 'Eyewitness Psychology (Kassin et al.)',
   'Teen Digital Tech Panel': 'Teen Digital Tech Delphi (Capraro et al.)',
   'Intelligence Research': 'Intelligence Research (Rindermann et al.)',
+  'Global Neuroscientists': 'Global Neuroscientists (PNAS / PLOS)',
+  'US Bioethicists (VIBeS)': 'US Bioethicists (VIBeS Survey)',
+  'Human Genetics & Gene Editing': 'Clinical Genetics & CRISPR Societies',
+  'Invasion & Conservation Biology': 'Invasion & Conservation Biologists',
+  'Life Science Biosecurity Editors': 'Life Science Journal Chief Editors (DURC)',
+  'Theoretical CS & Math (SIGACT)': 'Theoretical CS & Math (Gasarch SIGACT)',
+  'Research Mathematicians (EMS)': 'Research Mathematicians (EMS Worldwide)',
+  'ML Researchers (NeurIPS/ICML)': 'ML Researchers (NeurIPS / ICML)',
+  'Software Engineering Research': 'Software Engineering (Devanbu et al. ICSE)',
   'AAAS Scientists': 'AAAS Scientists (Pew Research)',
   'Harvard HICRC Firearms': 'Firearm Researchers (Harvard HICRC)',
 };
@@ -1431,6 +1450,7 @@ function buildSearchMatchers(rawQuery) {
   }
   return tokens.filter(t => t.val.length > 0).map(t => {
     const esc = t.val.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    if (/^p(?:!=|=\?|≠|=)np$/i.test(t.val)) return /\bp\s*(?:!=|=\?|≠|=|vs\.?)\s*np\b/i;
     if (t.val === 'ai' || t.val === 'a.i.') return /\b(?:ai|a\.i\.)(?=\b|\s|$|[.,;:!?)'"])/i;
     if (t.val === 'us' || t.val === 'u.s.') return /\b(?:us|u\.s\.)(?=\b|\s|$|[.,;:!?)'"])/i;
     if (t.val === 'eu' || t.val === 'e.u.') return /\b(?:eu|e\.u\.)(?=\b|\s|$|[.,;:!?)'"])/i;

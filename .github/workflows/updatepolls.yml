@@ -33,7 +33,7 @@ jobs:
           PROXY_DELAY_SECONDS: '4.8'
           MAX_NEW_PER_RUN: '12'
           ENRICH_LIMIT: '8'
-        run: python run_scrapers.py --sources clark,fa,blw,trip,kof
+        run: python run_scrapers.py --sources clark,fa,blw,trip,mesb,kof
 
       - name: Build static site and external polls.json
         run: python build_site.py

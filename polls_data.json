@@ -67246,5 +67246,5942 @@
         }
       }
     ]
+  },
+  {
+    "title": "Mind-Brain Ontology, Physicalism, Dualism & Free Will in Neuroscience",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13389498/#mind-brain-free-will",
+    "date": "July 21, 2026",
+    "discipline": "Biology, Neuroscience & Bioethics",
+    "panel": "Global Neuroscientists",
+    "source": "Navarro-Peña, Arrondo, Bernacer et al. (2026, PNAS)",
+    "topics": [
+      "Neuroscience",
+      "Mind-Brain Problem",
+      "Free Will"
+    ],
+    "questions": [
+      {
+        "label": "Item 13 · Hard Neurodeterminism vs. Free Will",
+        "text": "Human beings do not have freedom in their actions, as their nervous system completely determines their behavior.",
+        "consensus": {
+          "sa": 0,
+          "a": 465,
+          "u": 616,
+          "d": 1576,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 2657,
+          "p_sa": 0,
+          "p_a": 17.5,
+          "p_u": 23.2,
+          "p_d": 59.3,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Item 10 · Neural Indeterminism vs. Determinism",
+        "text": "Brain functioning and associated mental activity are constituted by indeterministic processes (unexpected or unpredictable variations) rather than strictly deterministic fixed interactions.",
+        "consensus": {
+          "sa": 0,
+          "a": 1180,
+          "u": 853,
+          "d": 624,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 2657,
+          "p_sa": 0,
+          "p_a": 44.4,
+          "p_u": 32.1,
+          "p_d": 23.5,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Lean Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Item 11 · Computational Theory of the Brain",
+        "text": "Computational theory proposes that brain function can be explained as a type of computational process. To what extent is computational theory a good theoretical framework for understanding the brain?",
+        "type": "rating",
+        "total": 2657,
+        "rating": {
+          "mean": 5.39,
+          "min": 0,
+          "max": 10,
+          "mid": 5,
+          "maj": "Mixed",
+          "minLabel": "0 Poor framework",
+          "midLabel": "5 Neutral",
+          "maxLabel": "10 Strong framework"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Item 3 · Disciplinary Concern",
+        "text": "The mind-brain problem (the relationship between mental activity and neural activity) is or should be a topic of concern for neuroscience.",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 2657,
+        "options": [
+          {
+            "label": "Agree / Totally agree",
+            "pct": 82.1,
+            "count": 2181
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 17.9,
+            "count": 476
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Item 4 · Reductive Physicalism",
+        "text": "All mental activity (thoughts, feelings, etc.) of the human being is reducible to the functioning of the brain.",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 2657,
+        "options": [
+          {
+            "label": "Agree / Totally agree",
+            "pct": 63.6,
+            "count": 1690
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 36.4,
+            "count": 967
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Item 6 · Nonreductive Physicalism / Emergentism",
+        "text": "The human being is a unitary reality, but mental activity is not entirely reducible to the functioning of the nervous system.",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 2657,
+        "options": [
+          {
+            "label": "Neutral or disagree",
+            "pct": 57.1,
+            "count": 1517
+          },
+          {
+            "label": "Agree / Totally agree",
+            "pct": 42.9,
+            "count": 1140
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Item 7 · Dual-Aspect Monism",
+        "text": "The human being is a unity with two dimensions, one mental and one biological, which are distinct but inseparable.",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 2657,
+        "options": [
+          {
+            "label": "Neutral or disagree",
+            "pct": 59.1,
+            "count": 1570
+          },
+          {
+            "label": "Agree / Totally agree",
+            "pct": 40.9,
+            "count": 1087
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Item 5 · Interactive Dualism",
+        "text": "The human being is composed of two realities, one physical (the body) and one mental, which somehow interact with one another.",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 2657,
+        "options": [
+          {
+            "label": "Neutral or disagree",
+            "pct": 63.3,
+            "count": 1682
+          },
+          {
+            "label": "Agree / Totally agree",
+            "pct": 36.7,
+            "count": 975
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Item 8 · Substrate-Independent Functionalism",
+        "text": "The human being is a set of functions that could be implemented in different physical substrates.",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 2657,
+        "options": [
+          {
+            "label": "Neutral or disagree",
+            "pct": 65.3,
+            "count": 1735
+          },
+          {
+            "label": "Agree / Totally agree",
+            "pct": 34.7,
+            "count": 922
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Neuroessentialism, Mental Illness, Consciousness & Brain Understanding",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13389498/#neuroessentialism-consciousness",
+    "date": "July 21, 2026",
+    "discipline": "Biology, Neuroscience & Bioethics",
+    "panel": "Global Neuroscientists",
+    "source": "Navarro-Peña, Arrondo, Bernacer et al. (2026, PNAS)",
+    "topics": [
+      "Consciousness",
+      "Psychiatry & Brain Disorders",
+      "Neurotechnology"
+    ],
+    "questions": [
+      {
+        "label": "Item 22 · Current Understanding of the Human Brain",
+        "text": "Considering the current state of neuroscience, what percentage of the human brain (including anatomy and function) have scientists managed to understand so far?",
+        "type": "rating",
+        "total": 2480,
+        "rating": {
+          "mean": 31.6,
+          "min": 0,
+          "max": 100,
+          "mid": 50,
+          "maj": "Disagree",
+          "minLabel": "0% Know nothing",
+          "midLabel": "50% Half understood",
+          "maxLabel": "100% Know everything"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Item 1 · Relevance to Own Research",
+        "text": "The mind-brain problem is directly relevant to my own neuroscience research.",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 2657,
+        "options": [
+          {
+            "label": "Agree / Totally agree",
+            "pct": 66.3,
+            "count": 1762
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 33.7,
+            "count": 895
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Item 14 · Neuroessentialism",
+        "text": "Advances in neuroscience will eventually enable us to fully understand the human being.",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 2657,
+        "options": [
+          {
+            "label": "Agree / Totally agree",
+            "pct": 53.9,
+            "count": 1432
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 46.1,
+            "count": 1225
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Item 19 · Neural Correlates of Mental Processes",
+        "text": "Neuroscience is already capable, or will be in the future, of explaining the neural correlates of any mental process (desires, beliefs, decisions, etc.).",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 2657,
+        "options": [
+          {
+            "label": "Neutral or disagree",
+            "pct": 50.5,
+            "count": 1342
+          },
+          {
+            "label": "Agree / Totally agree",
+            "pct": 49.5,
+            "count": 1315
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Item 18 · Biological Reduction of Mental Illness",
+        "text": "Every mental illness results from a brain disorder and can be explained and treated solely by studying and treating the brain.",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 2657,
+        "options": [
+          {
+            "label": "Neutral or disagree",
+            "pct": 53.6,
+            "count": 1424
+          },
+          {
+            "label": "Agree / Totally agree",
+            "pct": 46.4,
+            "count": 1233
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Item 12 · Utility of Computational Paradigm",
+        "text": "The computational theory of the brain is directly useful for my own empirical or theoretical research.",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 2657,
+        "options": [
+          {
+            "label": "Neutral or disagree",
+            "pct": 55.6,
+            "count": 1477
+          },
+          {
+            "label": "Agree / Totally agree",
+            "pct": 44.4,
+            "count": 1180
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Item 15 · Mind Reading via Brain Recording",
+        "text": "Advances in neuroscience will allow scientists to read human minds by recording their brain activity.",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 2657,
+        "options": [
+          {
+            "label": "Neutral or disagree",
+            "pct": 61.7,
+            "count": 1639
+          },
+          {
+            "label": "Agree / Totally agree",
+            "pct": 38.3,
+            "count": 1018
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Item 20 · Chalmers' Hard Problem of Consciousness",
+        "text": "Neuroscience is capable, or will be in the future, of explaining the existence of subjective experience (\"the hard problem of consciousness\").",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 2657,
+        "options": [
+          {
+            "label": "Neutral or disagree",
+            "pct": 61.8,
+            "count": 1642
+          },
+          {
+            "label": "Agree / Totally agree",
+            "pct": 38.2,
+            "count": 1015
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Item 16 · Synthetic Mind Uploading",
+        "text": "Advances in neuroscience will achieve \"mental uploading,\" meaning that a human's mental activity can be transferred to a synthetic device.",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 2657,
+        "options": [
+          {
+            "label": "Neutral or disagree",
+            "pct": 78.1,
+            "count": 2075
+          },
+          {
+            "label": "Agree / Totally agree",
+            "pct": 21.9,
+            "count": 582
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Structural Basis of Long-Term Memory & Static Connectome Readout",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12186944/",
+    "date": "June 24, 2025",
+    "discipline": "Biology, Neuroscience & Bioethics",
+    "panel": "Global Neuroscientists",
+    "source": "Zeleznikow-Johnston, Kendziorra & McKenzie (2025, PLOS ONE)",
+    "topics": [
+      "Memory & Engrams",
+      "Connectomics",
+      "Systems Neuroscience"
+    ],
+    "questions": [
+      {
+        "label": "Static Biomolecular Connectome Readout",
+        "text": "Given sufficiently sophisticated scientific techniques, it would be theoretically possible in principle to extract the information corresponding to a specific non-trivial long-term memory (e.g., a maze route or password) from a static biomolecular map of synaptic connectivity.",
+        "consensus": {
+          "sa": 0,
+          "a": 142,
+          "u": 70,
+          "d": 100,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 312,
+          "p_sa": 0,
+          "p_a": 45.6,
+          "p_u": 22.3,
+          "p_d": 32.1,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Mixed"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Synaptic Connectivity & Strengths",
+        "text": "Long-term memories are primarily maintained by structural neuronal connectivity patterns and ensembles of synaptic strengths.",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 312,
+        "options": [
+          {
+            "label": "Agree / Strongly agree",
+            "pct": 70.5,
+            "count": 220
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 29.5,
+            "count": 92
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Information Needed Beyond a Static Connectome",
+        "text": "What additional measurements beyond a static snapshot of biomolecular brain structure might be required for non-trivial memory readout?",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 312,
+        "options": [
+          {
+            "label": "Dynamically changing neuronal activity patterns",
+            "pct": 46.5
+          },
+          {
+            "label": "Contextual information on past experiences & mental states",
+            "pct": 43
+          },
+          {
+            "label": "Sensory input and motor output mappings",
+            "pct": 37
+          },
+          {
+            "label": "Chemical and electrical gradients",
+            "pct": 15.2
+          },
+          {
+            "label": "Quantum-level physical properties",
+            "pct": 5.2
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Clinical Autonomy, Medical Aid in Dying, Minors & Reproductive Bioethics",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12064880/#clinical-reproductive",
+    "date": "May 15, 2024",
+    "discipline": "Biology, Neuroscience & Bioethics",
+    "panel": "US Bioethicists (VIBeS)",
+    "source": "Pierson, Millum, Persad et al. (2024, AJOB — Views in Bioethics Survey)",
+    "topics": [
+      "Clinical Ethics",
+      "Reproductive Ethics",
+      "End-of-Life Care"
+    ],
+    "questions": [
+      {
+        "label": "Q2 · Overriding Adult Refusal of Care",
+        "text": "It is ethically permissible for clinicians to provide life-saving medical care to a capacitated adult patient who has refused it.",
+        "consensus": {
+          "sa": 0,
+          "a": 10,
+          "u": 0,
+          "d": 473,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 483,
+          "p_sa": 0,
+          "p_a": 2,
+          "p_u": 0,
+          "p_d": 98,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q20 · Abortion Permissibility",
+        "text": "Abortion is generally or always ethically permissible.",
+        "consensus": {
+          "sa": 0,
+          "a": 371,
+          "u": 0,
+          "d": 56,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 427,
+          "p_sa": 0,
+          "p_a": 87,
+          "p_u": 0,
+          "p_d": 13,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q19 · Embryo Selection for Medical Traits",
+        "text": "It is ethically permissible to select some embryos over others during IVF on the basis of medical traits.",
+        "consensus": {
+          "sa": 0,
+          "a": 351,
+          "u": 0,
+          "d": 72,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 423,
+          "p_sa": 0,
+          "p_a": 83,
+          "p_u": 0,
+          "p_d": 17,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q18 · Embryo Selection for Non-Medical Traits",
+        "text": "It is ethically permissible to select some embryos over others during IVF on the basis of non-medical traits.",
+        "consensus": {
+          "sa": 0,
+          "a": 94,
+          "u": 0,
+          "d": 334,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 428,
+          "p_sa": 0,
+          "p_a": 22,
+          "p_u": 0,
+          "p_d": 78,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q21 · Moral Personhood at or After Viability",
+        "text": "Moral personhood begins at or after fetal viability rather than before viability.",
+        "consensus": {
+          "sa": 0,
+          "a": 289,
+          "u": 0,
+          "d": 130,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 419,
+          "p_sa": 0,
+          "p_a": 69,
+          "p_u": 0,
+          "p_d": 31,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q4 · Treating Minors for OUD Without Parental Consent",
+        "text": "It is ethically permissible for clinicians to treat a 14-year-old patient for opioid use disorder (OUD) without parental consent.",
+        "consensus": {
+          "sa": 0,
+          "a": 317,
+          "u": 0,
+          "d": 163,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 480,
+          "p_sa": 0,
+          "p_a": 66,
+          "p_u": 0,
+          "p_d": 34,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q1 · Medical Aid in Dying",
+        "text": "It is ethically permissible for clinicians to assist capacitated terminally ill patients in ending their own lives.",
+        "consensus": {
+          "sa": 0,
+          "a": 280,
+          "u": 0,
+          "d": 195,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 475,
+          "p_sa": 0,
+          "p_a": 59,
+          "p_u": 0,
+          "p_d": 41,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q17 · Unapproved Experimental Treatments",
+        "text": "It is ethically permissible to allow individuals to access experimental medical treatments that have not yet been approved by regulators.",
+        "consensus": {
+          "sa": 0,
+          "a": 227,
+          "u": 0,
+          "d": 210,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 437,
+          "p_sa": 0,
+          "p_a": 52,
+          "p_u": 0,
+          "p_d": 48,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q3 · Surrogates Overriding Prior Preferences",
+        "text": "It is ethically permissible for a surrogate decision-maker to make clinical decisions that go against an incapacitated patient's previously stated preferences.",
+        "consensus": {
+          "sa": 0,
+          "a": 72,
+          "u": 0,
+          "d": 410,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 482,
+          "p_sa": 0,
+          "p_a": 15,
+          "p_u": 0,
+          "p_d": 85,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Disagree"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Scarce Resource Triage, Organ Markets, Public Health Paternalism & Animal Ethics",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12064880/#allocation-public-health",
+    "date": "May 15, 2024",
+    "discipline": "Biology, Neuroscience & Bioethics",
+    "panel": "US Bioethicists (VIBeS)",
+    "source": "Pierson, Millum, Persad et al. (2024, AJOB — Views in Bioethics Survey)",
+    "topics": [
+      "Health Resource Allocation",
+      "Organ & Blood Markets",
+      "Public Health Ethics"
+    ],
+    "questions": [
+      {
+        "label": "Q27 · Length and Quality of Life in Allocation",
+        "text": "When allocating scarce, expensive medical treatments, policymakers should consider both expected length of life and quality of life.",
+        "consensus": {
+          "sa": 0,
+          "a": 294,
+          "u": 0,
+          "d": 120,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 414,
+          "p_sa": 0,
+          "p_a": 71,
+          "p_u": 0,
+          "p_d": 29,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q23 · Human vs. Non-Human Animal Welfare Tradeoffs",
+        "text": "It is ethically permissible to make direct tradeoffs between human welfare and non-human animal welfare.",
+        "consensus": {
+          "sa": 0,
+          "a": 285,
+          "u": 0,
+          "d": 122,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 407,
+          "p_sa": 0,
+          "p_a": 70,
+          "p_u": 0,
+          "p_d": 30,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q16 · Non-Health Benefits in Health Policy",
+        "text": "Policymakers should consider non-health benefits alongside direct health outcomes when allocating health resources.",
+        "consensus": {
+          "sa": 0,
+          "a": 300,
+          "u": 0,
+          "d": 135,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 435,
+          "p_sa": 0,
+          "p_a": 69,
+          "p_u": 0,
+          "p_d": 31,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q15 · Financial Payment for Blood Donations",
+        "text": "It is ethically permissible to offer financial payment to donors in exchange for blood.",
+        "consensus": {
+          "sa": 0,
+          "a": 290,
+          "u": 0,
+          "d": 149,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 439,
+          "p_sa": 0,
+          "p_a": 66,
+          "p_u": 0,
+          "p_d": 34,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q14 · Financial Payment for Human Organs",
+        "text": "It is ethically permissible to offer financial payment to donors in exchange for kidneys or other solid organs.",
+        "consensus": {
+          "sa": 0,
+          "a": 80,
+          "u": 0,
+          "d": 363,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 443,
+          "p_sa": 0,
+          "p_a": 18,
+          "p_u": 0,
+          "p_d": 82,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q12 · Paternalistic Public Health Regulation",
+        "text": "It is ethically permissible to subject competent adults to public health regulations they disagree with for their own good.",
+        "consensus": {
+          "sa": 0,
+          "a": 267,
+          "u": 0,
+          "d": 164,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 431,
+          "p_sa": 0,
+          "p_a": 62,
+          "p_u": 0,
+          "p_d": 38,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q13 · Past Health Choices in Resource Allocation",
+        "text": "It is ethically permissible to consider an individual's past health-related decisions when allocating scarce medical resources.",
+        "consensus": {
+          "sa": 0,
+          "a": 114,
+          "u": 0,
+          "d": 324,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 438,
+          "p_sa": 0,
+          "p_a": 26,
+          "p_u": 0,
+          "p_d": 74,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q24 · Primary Principle in Scarce Triage",
+        "text": "When allocating scarce life-saving medical interventions during a crisis, which goal should receive top priority?",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 406,
+        "options": [
+          {
+            "label": "Prevent more deaths (maximize lives saved)",
+            "pct": 56
+          },
+          {
+            "label": "Prioritize disadvantaged populations",
+            "pct": 22
+          },
+          {
+            "label": "Give all patients equal chances (e.g., lottery / first-come)",
+            "pct": 22
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Q26 · Age Priority in Preventing Death",
+        "text": "At which of the following patient ages is it ethically most important to prevent death?",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 404,
+        "options": [
+          {
+            "label": "Equally important regardless of age",
+            "pct": 63
+          },
+          {
+            "label": "Age 10 (older child)",
+            "pct": 16
+          },
+          {
+            "label": "Age 1 (infant)",
+            "pct": 13
+          },
+          {
+            "label": "Age 25 (young adult)",
+            "pct": 8
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Direct-to-Consumer Genetic Testing & Medical Supervision Standards",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3706958/",
+    "date": "July 17, 2013",
+    "discipline": "Biology, Neuroscience & Bioethics",
+    "panel": "Human Genetics & Gene Editing",
+    "source": "Howard & Borry (2013, Genome Medicine — European Clinical Geneticists)",
+    "topics": [
+      "Clinical Genetics",
+      "DTC Genetic Testing",
+      "Medical Regulation"
+    ],
+    "questions": [
+      {
+        "label": "Serious Health Conditions (DTC)",
+        "text": "For conditions with serious health repercussions (such as neurological impairment), it is acceptable to offer a genetic test outside traditional healthcare without face-to-face medical supervision.",
+        "consensus": {
+          "sa": 0,
+          "a": 1,
+          "u": 1,
+          "d": 2,
+          "sd": 110,
+          "no": 0,
+          "dna": 0,
+          "total": 114,
+          "p_sa": 0,
+          "p_a": 0.9,
+          "p_u": 0.9,
+          "p_d": 1.8,
+          "p_sd": 96.5,
+          "p_no": 0,
+          "maj": "Strong Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Untreatable & Unpreventable Conditions (DTC)",
+        "text": "For conditions that are neither treatable nor preventable, it is acceptable to offer a genetic test without face-to-face medical supervision.",
+        "consensus": {
+          "sa": 0,
+          "a": 1,
+          "u": 2,
+          "d": 4,
+          "sd": 106,
+          "no": 0,
+          "dna": 0,
+          "total": 113,
+          "p_sa": 0,
+          "p_a": 0.9,
+          "p_u": 1.8,
+          "p_d": 3.5,
+          "p_sd": 93.8,
+          "p_no": 0,
+          "maj": "Strong Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "High-Penetrance (98–100%) Presymptomatic Tests",
+        "text": "It is acceptable to provide a presymptomatic genetic test predicting a 98–100% probability of developing a condition without face-to-face medical supervision.",
+        "consensus": {
+          "sa": 5,
+          "a": 3,
+          "u": 4,
+          "d": 4,
+          "sd": 103,
+          "no": 0,
+          "dna": 0,
+          "total": 119,
+          "p_sa": 4.2,
+          "p_a": 2.5,
+          "p_u": 3.4,
+          "p_d": 3.4,
+          "p_sd": 86.6,
+          "p_no": 0,
+          "maj": "Strong Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Moderate-Penetrance (50–60%) Predictive Tests",
+        "text": "It is acceptable to provide a predictive genetic test for a condition with 50% to 60% penetrance without face-to-face medical supervision.",
+        "consensus": {
+          "sa": 2,
+          "a": 5,
+          "u": 3,
+          "d": 8,
+          "sd": 100,
+          "no": 0,
+          "dna": 0,
+          "total": 118,
+          "p_sa": 1.7,
+          "p_a": 4.2,
+          "p_u": 2.5,
+          "p_d": 6.8,
+          "p_sd": 84.7,
+          "p_no": 0,
+          "maj": "Strong Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Actionable / Preventable Conditions (DTC)",
+        "text": "When preventive or therapeutic measures can be taken based on genetic test results, it is acceptable to offer a genetic test without face-to-face medical supervision.",
+        "consensus": {
+          "sa": 1,
+          "a": 7,
+          "u": 3,
+          "d": 23,
+          "sd": 80,
+          "no": 0,
+          "dna": 0,
+          "total": 114,
+          "p_sa": 0.9,
+          "p_a": 6.1,
+          "p_u": 2.6,
+          "p_d": 20.2,
+          "p_sd": 70.2,
+          "p_no": 0,
+          "maj": "Strong Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Telephone Supervision Without Physician Relationship",
+        "text": "Outside an established physician-patient relationship, it is acceptable to replace face-to-face medical genetic supervision with telephone supervision by a physician.",
+        "consensus": {
+          "sa": 0,
+          "a": 13,
+          "u": 6,
+          "d": 24,
+          "sd": 74,
+          "no": 0,
+          "dna": 0,
+          "total": 117,
+          "p_sa": 0,
+          "p_a": 11.1,
+          "p_u": 5.1,
+          "p_d": 20.5,
+          "p_sd": 63.2,
+          "p_no": 0,
+          "maj": "Strong Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Homozygous Monogenic Carrier Tests",
+        "text": "It is acceptable to provide a carrier test for homozygous monogenic disorders without face-to-face medical supervision.",
+        "consensus": {
+          "sa": 12,
+          "a": 7,
+          "u": 6,
+          "d": 23,
+          "sd": 71,
+          "no": 0,
+          "dna": 0,
+          "total": 119,
+          "p_sa": 10.1,
+          "p_a": 5.9,
+          "p_u": 5,
+          "p_d": 19.3,
+          "p_sd": 59.7,
+          "p_no": 0,
+          "maj": "Strong Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Mild or Benign Traits (DTC)",
+        "text": "For traits or conditions with no or relatively mild health repercussions (such as ear lobe shape or gluten insensitivity), it is acceptable to offer a genetic test without face-to-face medical supervision.",
+        "consensus": {
+          "sa": 3,
+          "a": 16,
+          "u": 11,
+          "d": 40,
+          "sd": 44,
+          "no": 0,
+          "dna": 0,
+          "total": 114,
+          "p_sa": 2.6,
+          "p_a": 14,
+          "p_u": 9.6,
+          "p_d": 35.1,
+          "p_sd": 38.6,
+          "p_no": 0,
+          "maj": "Strong Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Low-Penetrance (+4% Relative Risk) Tests",
+        "text": "It is acceptable to provide a predictive genetic test that alters disease risk by 4% relative to the general population (relative risk 1.04) without face-to-face medical supervision.",
+        "consensus": {
+          "sa": 5,
+          "a": 8,
+          "u": 21,
+          "d": 30,
+          "sd": 55,
+          "no": 0,
+          "dna": 0,
+          "total": 119,
+          "p_sa": 4.2,
+          "p_a": 6.7,
+          "p_u": 17.6,
+          "p_d": 25.2,
+          "p_sd": 46.2,
+          "p_no": 0,
+          "maj": "Strong Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Telephone Supervision Within Physician Relationship",
+        "text": "Within an established physician-patient relationship, it is acceptable to replace face-to-face medical genetic supervision with telephone supervision by a physician.",
+        "consensus": {
+          "sa": 9,
+          "a": 39,
+          "u": 9,
+          "d": 32,
+          "sd": 29,
+          "no": 0,
+          "dna": 0,
+          "total": 118,
+          "p_sa": 7.6,
+          "p_a": 33.1,
+          "p_u": 7.6,
+          "p_d": 27.1,
+          "p_sd": 24.6,
+          "p_no": 0,
+          "maj": "Disagree"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Human Somatic vs. Germline Gene Editing, Enhancement & Governance",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6791481/",
+    "date": "October 9, 2019",
+    "discipline": "Biology, Neuroscience & Bioethics",
+    "panel": "Human Genetics & Gene Editing",
+    "source": "Armsby, Bombard, Garrison, Halpern-Felsher & Ormond (2019, The CRISPR Journal)",
+    "topics": [
+      "CRISPR & Gene Editing",
+      "Germline Policy",
+      "Human Enhancement"
+    ],
+    "questions": [
+      {
+        "label": "Somatic Basic-Science Research",
+        "text": "Gene editing in nonreproductive (somatic) human cells is acceptable for basic-science laboratory research.",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 500,
+        "options": [
+          {
+            "label": "Supportive",
+            "pct": 99.2,
+            "count": 496
+          },
+          {
+            "label": "Neutral or opposed",
+            "pct": 0.8,
+            "count": 4
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Somatic Therapeutic Clinical Use",
+        "text": "Future therapeutic clinical use of gene editing in human somatic cells to treat disease is acceptable.",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 500,
+        "options": [
+          {
+            "label": "Supportive",
+            "pct": 96.6,
+            "count": 483
+          },
+          {
+            "label": "Neutral or opposed",
+            "pct": 3.4,
+            "count": 17
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Somatic Clinical Research Trials",
+        "text": "Clinical research trials of gene editing in nonreproductive (somatic) human cells are acceptable.",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 500,
+        "options": [
+          {
+            "label": "Supportive",
+            "pct": 87.4,
+            "count": 437
+          },
+          {
+            "label": "Neutral or opposed",
+            "pct": 12.6,
+            "count": 63
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Germline Therapeutic Use",
+        "text": "Future therapeutic clinical use of human germline gene editing to prevent severe inherited disease is acceptable.",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 500,
+        "options": [
+          {
+            "label": "Supportive",
+            "pct": 77.8,
+            "count": 389
+          },
+          {
+            "label": "Neutral or opposed",
+            "pct": 22.2,
+            "count": 111
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Individual Autonomy Over Gene Editing",
+        "text": "Capacitated adults should have the right to decide for themselves whether to undergo human gene editing.",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 500,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 76.7,
+            "count": 384
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 23.3,
+            "count": 116
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Germline Basic-Science Research",
+        "text": "Basic-science laboratory research involving gene editing of human germline cells or non-transferred embryos is acceptable.",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 500,
+        "options": [
+          {
+            "label": "Supportive",
+            "pct": 57.2,
+            "count": 286
+          },
+          {
+            "label": "Neutral or opposed",
+            "pct": 42.8,
+            "count": 214
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Parental Postnatal Gene Editing Rights",
+        "text": "Parents should have the right to choose gene editing for their children after birth.",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 500,
+        "options": [
+          {
+            "label": "Neutral or disagree",
+            "pct": 58.6,
+            "count": 293
+          },
+          {
+            "label": "Agree",
+            "pct": 41.4,
+            "count": 207
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Embryo Transfer for Clinical Research",
+        "text": "Transferring gene-edited viable human embryos to establish a pregnancy for clinical research is acceptable.",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 500,
+        "options": [
+          {
+            "label": "Neutral or opposed",
+            "pct": 68.1,
+            "count": 340
+          },
+          {
+            "label": "Supportive",
+            "pct": 31.9,
+            "count": 160
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Somatic Genetic Enhancement",
+        "text": "Using gene editing in human somatic cells for non-therapeutic enhancement of traits is acceptable.",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 500,
+        "options": [
+          {
+            "label": "Neutral or opposed",
+            "pct": 87,
+            "count": 435
+          },
+          {
+            "label": "Supportive",
+            "pct": 13,
+            "count": 65
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Germline Genetic Enhancement",
+        "text": "Using gene editing in human germline cells or embryos for non-therapeutic enhancement is acceptable.",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 500,
+        "options": [
+          {
+            "label": "Neutral or opposed",
+            "pct": 91.4,
+            "count": 457
+          },
+          {
+            "label": "Supportive",
+            "pct": 8.6,
+            "count": 43
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Biological Invasions: Ecological Threats, Extinctions, Benefits & Novel Ecosystems",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9805150/#impacts-values",
+    "date": "December 1, 2022",
+    "discipline": "Biology, Neuroscience & Bioethics",
+    "panel": "Invasion & Conservation Biology",
+    "source": "Shackleton, Vimercati, Probert et al. (2022, Conservation Biology)",
+    "topics": [
+      "Invasion Biology",
+      "Biodiversity & Extinctions",
+      "Novel Ecosystems"
+    ],
+    "questions": [
+      {
+        "label": "Q45 · Separating Non-Native Species in Biodiversity Metrics",
+        "text": "Non-native species should not be separated from native species when conducting biodiversity estimates and reporting.",
+        "consensus": {
+          "sa": 0,
+          "a": 132,
+          "u": 40,
+          "d": 268,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 439,
+          "p_sa": 0,
+          "p_a": 30,
+          "p_u": 9,
+          "p_d": 61,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q42 · Passengers vs. Drivers of Ecological Change",
+        "text": "Invasive species are predominantly passive \"passengers\" of environmental change caused by other drivers rather than key causal drivers of ecological change.",
+        "consensus": {
+          "sa": 0,
+          "a": 158,
+          "u": 44,
+          "d": 237,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 439,
+          "p_sa": 0,
+          "p_a": 36,
+          "p_u": 10,
+          "p_d": 54,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q49 · Xenophobic Terminology Critique",
+        "text": "The scientific terminology used in invasion biology is xenophobic.",
+        "consensus": {
+          "sa": 0,
+          "a": 123,
+          "u": 88,
+          "d": 228,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 439,
+          "p_sa": 0,
+          "p_a": 28,
+          "p_u": 20,
+          "p_d": 52,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q36 · Impact-Based vs. Spread-Based Definitions",
+        "text": "Scientific definitions of invasive species should always be based on demonstrated ecological/socioeconomic impact rather than geographical spread alone.",
+        "consensus": {
+          "sa": 0,
+          "a": 255,
+          "u": 35,
+          "d": 149,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 439,
+          "p_sa": 0,
+          "p_a": 58,
+          "p_u": 8,
+          "p_d": 34,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q37 · Native-Range Invasiveness",
+        "text": "Some species can legitimately be categorized as \"invasive\" even within their own native historical ranges.",
+        "consensus": {
+          "sa": 0,
+          "a": 215,
+          "u": 53,
+          "d": 171,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 439,
+          "p_sa": 0,
+          "p_a": 49,
+          "p_u": 12,
+          "p_d": 39,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Mixed"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q41 · Non-Native Contributions to Local Biodiversity",
+        "text": "Non-native species should be considered positive contributors to local biodiversity.",
+        "consensus": {
+          "sa": 0,
+          "a": 171,
+          "u": 66,
+          "d": 202,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 439,
+          "p_sa": 0,
+          "p_a": 39,
+          "p_u": 15,
+          "p_d": 46,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Mixed"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q46 · Legitimacy of Invasion Denialism Critique",
+        "text": "\"Invasive species denialism\" is a legitimate scientific critique of sceptics rather than an unfair label.",
+        "consensus": {
+          "sa": 0,
+          "a": 127,
+          "u": 123,
+          "d": 189,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 439,
+          "p_sa": 0,
+          "p_a": 29,
+          "p_u": 28,
+          "p_d": 43,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Mixed"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q40 · Understated Positive Impacts",
+        "text": "The positive ecological and socioeconomic benefits of biological invasions are often understated in the scientific literature.",
+        "consensus": {
+          "sa": 0,
+          "a": 189,
+          "u": 88,
+          "d": 162,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 439,
+          "p_sa": 0,
+          "p_a": 43,
+          "p_u": 20,
+          "p_d": 37,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Mixed"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q25 · Accepting Novel Ecosystems",
+        "text": "Human-altered \"novel ecosystems\" dominated by non-native species should be accepted as legitimate conservation states.",
+        "consensus": {
+          "sa": 0,
+          "a": 184,
+          "u": 101,
+          "d": 154,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 439,
+          "p_sa": 0,
+          "p_a": 42,
+          "p_u": 23,
+          "p_d": 35,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Mixed"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q28 · Militaristic Metaphors in Terminology",
+        "text": "The terminology used in invasion science relies too heavily on militaristic metaphors.",
+        "consensus": {
+          "sa": 0,
+          "a": 162,
+          "u": 132,
+          "d": 145,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 439,
+          "p_sa": 0,
+          "p_a": 37,
+          "p_u": 30,
+          "p_d": 33,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Mixed"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q1 · Major Global Threat to Biodiversity",
+        "text": "Biological invasions are one of the major global threats to biodiversity.",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 439,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 89,
+            "count": 391
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 11,
+            "count": 48
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Q5 · Major Global Threat to Human Well-Being",
+        "text": "Biological invasions are one of the major global threats to human well-being.",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 439,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 75,
+            "count": 329
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 25,
+            "count": 110
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Q6 · Capacity for Social Benefits",
+        "text": "Invasive non-native species can generate positive social or economic benefits alongside negative impacts.",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 439,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 74,
+            "count": 325
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 26,
+            "count": 114
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Biosecurity Policy: Blacklists, Whitelisting, Commercial Bans, Eradication & Gene Drives",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9805150/#management-biosecurity",
+    "date": "December 1, 2022",
+    "discipline": "Biology, Neuroscience & Bioethics",
+    "panel": "Invasion & Conservation Biology",
+    "source": "Shackleton, Vimercati, Probert et al. (2022, Conservation Biology)",
+    "topics": [
+      "Biosecurity Policy",
+      "Species Eradication",
+      "Biological & Genetic Control"
+    ],
+    "questions": [
+      {
+        "label": "Q17 · Safety of Classical Biological Control",
+        "text": "Classical biological control is a safe and appropriate management approach against invasive species.",
+        "consensus": {
+          "sa": 0,
+          "a": 277,
+          "u": 66,
+          "d": 97,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 439,
+          "p_sa": 0,
+          "p_a": 63,
+          "p_u": 15,
+          "p_d": 22,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q29 · Harming Local Livelihoods in Eradication",
+        "text": "It is acceptable for invasive species management interventions to harm local people's livelihoods and well-being to achieve ecological goals.",
+        "consensus": {
+          "sa": 0,
+          "a": 132,
+          "u": 66,
+          "d": 241,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 439,
+          "p_sa": 0,
+          "p_a": 30,
+          "p_u": 15,
+          "p_d": 55,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q44 · Stakeholder Override of Management Decisions",
+        "text": "Public and stakeholder perceptions should override ecological assessments when making invasive species management decisions.",
+        "consensus": {
+          "sa": 0,
+          "a": 149,
+          "u": 48,
+          "d": 241,
+          "sd": 0,
+          "no": 1,
+          "dna": 0,
+          "total": 439,
+          "p_sa": 0,
+          "p_a": 34,
+          "p_u": 11,
+          "p_d": 55,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q43 · Management Through Commercial Utilization Alone",
+        "text": "Promoting human harvesting and commercial utilization alone can effectively manage established invasive species.",
+        "consensus": {
+          "sa": 0,
+          "a": 154,
+          "u": 75,
+          "d": 211,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 439,
+          "p_sa": 0,
+          "p_a": 35,
+          "p_u": 17,
+          "p_d": 48,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Mixed"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q38 · Banning Commercially Important Potential Invaders",
+        "text": "Commercially important non-native species that pose potential invasion risks should be banned.",
+        "consensus": {
+          "sa": 0,
+          "a": 202,
+          "u": 61,
+          "d": 176,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 439,
+          "p_sa": 0,
+          "p_a": 46,
+          "p_u": 14,
+          "p_d": 40,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Mixed"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q39 · Feasibility of Eradicating Established Invasive Plants",
+        "text": "Complete eradication of already established invasive plant populations is generally feasible.",
+        "consensus": {
+          "sa": 0,
+          "a": 189,
+          "u": 61,
+          "d": 189,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 439,
+          "p_sa": 0,
+          "p_a": 43,
+          "p_u": 14,
+          "p_d": 43,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Mixed"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q26 · Genetic Modification / Gene Drives for Control",
+        "text": "Genetic modification (such as gene drives) is a safe management approach for controlling invasive species.",
+        "consensus": {
+          "sa": 0,
+          "a": 167,
+          "u": 140,
+          "d": 132,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 439,
+          "p_sa": 0,
+          "p_a": 38,
+          "p_u": 32,
+          "p_d": 30,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Mixed"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q27 · Prioritizing Ecological Over Social Impacts",
+        "text": "Ecological impacts should strictly take priority over social and economic impacts when designing invasive species policy.",
+        "consensus": {
+          "sa": 0,
+          "a": 165,
+          "u": 139,
+          "d": 135,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 439,
+          "p_sa": 0,
+          "p_a": 37.6,
+          "p_u": 31.7,
+          "p_d": 30.7,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Mixed"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q4 · Blacklisting Regulatory Policy",
+        "text": "Regulatory \"blacklists\" (banning listed high-risk invasive species) are an appropriate biosecurity policy tool.",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 439,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 76,
+            "count": 334
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 24,
+            "count": 105
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Q14 · Avoiding Non-Native Species in Restoration",
+        "text": "Intentional introductions of non-native species for ecological restoration projects should be avoided.",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 439,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 67,
+            "count": 294
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 33,
+            "count": 145
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Q16 · Precautionary Whitelisting Policy",
+        "text": "Precautionary \"whitelisting\" (regulating non-native species imports as prohibited until proven low-risk) is an appropriate policy approach.",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 439,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 64,
+            "count": 281
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 36,
+            "count": 158
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Q24 · Feasibility of Eradicating Invasive Mammals",
+        "text": "Eradication of established invasive mammal populations (e.g., on islands or bounded habitats) is feasible.",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 439,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 51,
+            "count": 224
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 49,
+            "count": 215
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Dual-Use Research of Concern (DURC) & Biosecurity Peer-Review Oversight",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3440065/",
+    "date": "September 1, 2012",
+    "discipline": "Biology, Neuroscience & Bioethics",
+    "panel": "Life Science Biosecurity Editors",
+    "source": "Patrone, Resnik & Chin (2012, Biosecurity and Bioterrorism — 27 Countries)",
+    "topics": [
+      "Biosecurity & DURC",
+      "Scientific Publishing",
+      "Dual-Use Governance"
+    ],
+    "questions": [
+      {
+        "label": "Editorial Responsibility for Biosecurity Risks",
+        "text": "Chief editors of life science journals have an ethical and professional responsibility to consider dual-use biosecurity risks (potential harm to national security, public health, or the environment) during peer review.",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 127,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 74.8,
+            "count": 95
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 25.2,
+            "count": 32
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Evolutionary Biology, Genetics & the \"Blank Slate\" in Sociological Theory",
+    "url": "https://doi.org/10.1080/02732173.2014.947451",
+    "date": "November 1, 2014",
+    "discipline": "Sociology, Anthropology & Demography",
+    "panel": "ASA Sociologists",
+    "source": "Horowitz, Yaworsky & Kickham (2014, Sociological Spectrum — ASA Theory Section)",
+    "topics": [
+      "Biosociology",
+      "Genetics & Environment",
+      "Sociological Theory"
+    ],
+    "questions": [
+      {
+        "label": "Table 2.1 · Genetic Variation in Intellectual Potential",
+        "text": "Although the environment affects the range of one's intellectual development, it is plausible that some people are born genetically with more intellectual potential than others.",
+        "consensus": {
+          "sa": 0,
+          "a": 126,
+          "u": 15,
+          "d": 14,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 155,
+          "p_sa": 0,
+          "p_a": 81.2,
+          "p_u": 9.7,
+          "p_d": 9.1,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 2.2 · Biological Roots of Sexual Orientation",
+        "text": "It is plausible that human sexual orientation has biological roots.",
+        "consensus": {
+          "sa": 0,
+          "a": 109,
+          "u": 32,
+          "d": 14,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 155,
+          "p_sa": 0,
+          "p_a": 70.2,
+          "p_u": 20.5,
+          "p_d": 9.3,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 3.1 · Evolved Preference for Fats and Sugars",
+        "text": "It is plausible that people's taste for foods containing fat and sugar is hardwired by evolution due to caloric scarcity in ancestral environments.",
+        "consensus": {
+          "sa": 0,
+          "a": 93,
+          "u": 33,
+          "d": 30,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 155,
+          "p_sa": 0,
+          "p_a": 59.8,
+          "p_u": 21.1,
+          "p_d": 19.1,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 3.2 · Prepared Learning of Snake & Spider Fears",
+        "text": "It is plausible that the widespread cross-cultural fear of snakes and spiders reflects an evolved psychological tendency toward predator avoidance.",
+        "consensus": {
+          "sa": 0,
+          "a": 77,
+          "u": 36,
+          "d": 42,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 155,
+          "p_sa": 0,
+          "p_a": 49.4,
+          "p_u": 23.3,
+          "p_d": 27.3,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Lean Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 3.3 · Physical Beauty as Fitness Indicator",
+        "text": "Although beauty standards vary historically, it is plausible that physical attraction to traits such as facial symmetry and smooth skin has an evolved biological underpinning linked to health indicators.",
+        "consensus": {
+          "sa": 0,
+          "a": 73,
+          "u": 38,
+          "d": 44,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 155,
+          "p_sa": 0,
+          "p_a": 47,
+          "p_u": 24.6,
+          "p_d": 28.4,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Mixed"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 3.4 · Evolutionary Component in Sexual Jealousy",
+        "text": "It is plausible that feelings of sexual jealousy have a significant evolutionary biological component.",
+        "consensus": {
+          "sa": 0,
+          "a": 68,
+          "u": 46,
+          "d": 41,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 155,
+          "p_sa": 0,
+          "p_a": 44.1,
+          "p_u": 29.5,
+          "p_d": 26.4,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Mixed"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 2.3 · Brain Sex Differences & Cognitive Skills",
+        "text": "It is plausible that observed average differences between women and men in skills such as communication and spatial reasoning are linked to biological differences in female and male brains.",
+        "consensus": {
+          "sa": 0,
+          "a": 66,
+          "u": 35,
+          "d": 54,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 155,
+          "p_sa": 0,
+          "p_a": 42.8,
+          "p_u": 22.4,
+          "p_d": 34.8,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Mixed"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 3.5 · Evolved Reproductive Strategy & Promiscuity",
+        "text": "It is plausible that men have a greater tendency toward sexual promiscuity than women due in part to an evolved reproductive strategy.",
+        "consensus": {
+          "sa": 0,
+          "a": 56,
+          "u": 40,
+          "d": 59,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 155,
+          "p_sa": 0,
+          "p_a": 36.4,
+          "p_u": 25.8,
+          "p_d": 37.8,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Mixed"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 3.6 · Evolutionary Component in Male Violent Crime",
+        "text": "It is plausible that men's greater likelihood than women to engage in violent crime has a significant evolutionary biological component alongside culture and learning.",
+        "consensus": {
+          "sa": 0,
+          "a": 50,
+          "u": 44,
+          "d": 61,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 155,
+          "p_sa": 0,
+          "p_a": 32.3,
+          "p_u": 28.2,
+          "p_d": 39.5,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Mixed"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 3.7 · Evolutionary Component in Pornography Use",
+        "text": "It is plausible that men's greater use of pornography relative to women has a significant evolutionary biological component rather than resulting solely from cultural norms.",
+        "consensus": {
+          "sa": 0,
+          "a": 42,
+          "u": 36,
+          "d": 77,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 155,
+          "p_sa": 0,
+          "p_a": 27.1,
+          "p_u": 23.2,
+          "p_d": 49.7,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Lean Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 3.8 · Evolutionary Component in Mate Guarding / Veiling",
+        "text": "It is plausible that tendencies for men to seek control over women's sexuality (e.g., veiling, virginity norms) have a significant evolutionary biological component.",
+        "consensus": {
+          "sa": 0,
+          "a": 35,
+          "u": 37,
+          "d": 83,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 155,
+          "p_sa": 0,
+          "p_a": 22.7,
+          "p_u": 23.9,
+          "p_d": 53.4,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Ideological Blindness to Evolutionary Biology",
+        "text": "Sociologists have allowed political ideology to blind them to the major significance of evolutionary biological processes in shaping human social behavior and organization.",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 155,
+        "options": [
+          {
+            "label": "Undecided or disagree",
+            "pct": 59,
+            "count": 91
+          },
+          {
+            "label": "Agree / Strongly agree",
+            "pct": 41,
+            "count": 64
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table 1 · Overall Stance on Evolutionary Perspectives in Sociology",
+        "text": "Which position best characterizes your attitude toward applying evolutionary biological ideas to human social behavior and organization?",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 151,
+        "options": [
+          {
+            "label": "Open to considering evolutionary ideas, but unsure much social behavior is explained by them",
+            "pct": 49,
+            "count": 74
+          },
+          {
+            "label": "Interested and hopeful evolutionary perspectives will shed new light on social phenomena",
+            "pct": 23.8,
+            "count": 36
+          },
+          {
+            "label": "Actively embrace evolutionary perspectives as a vital contribution to sociology",
+            "pct": 13.2,
+            "count": 20
+          },
+          {
+            "label": "Resistant: human social behavior is too variable for biology to play a significant role",
+            "pct": 8.6,
+            "count": 13
+          },
+          {
+            "label": "Reject: evolutionary perspectives are a rehash serving to justify social hierarchies",
+            "pct": 5.3,
+            "count": 8
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Anthropology's Science Wars: Epistemology, Postmodernism, Relativism & Advocacy",
+    "url": "https://doi.org/10.1086/705409#epistemology-relativism",
+    "date": "October 1, 2019",
+    "discipline": "Sociology, Anthropology & Demography",
+    "panel": "US Anthropologists",
+    "source": "Horowitz, Yaworsky & Kickham (2019, Current Anthropology — US Graduate Faculty)",
+    "topics": [
+      "Philosophy of Science",
+      "Moral Relativism",
+      "Academic Advocacy"
+    ],
+    "questions": [
+      {
+        "label": "SE1 · Scientific Progress & Human Well-Being",
+        "text": "On balance, advances in scientific knowledge over the years have improved human well-being.",
+        "consensus": {
+          "sa": 0,
+          "a": 257,
+          "u": 26,
+          "d": 6,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 289,
+          "p_sa": 0,
+          "p_a": 89,
+          "p_u": 9,
+          "p_d": 2,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "MR1 · Universal Human Rights",
+        "text": "I support the UN Universal Declaration of Human Rights.",
+        "consensus": {
+          "sa": 0,
+          "a": 267,
+          "u": 30,
+          "d": 3,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 300,
+          "p_sa": 0,
+          "p_a": 89,
+          "p_u": 10,
+          "p_d": 1,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "SE2 · Scientific Consensus in Public Policy",
+        "text": "Society would be better off if the consensus views of scientists were better heeded in government and public policy.",
+        "consensus": {
+          "sa": 0,
+          "a": 248,
+          "u": 32,
+          "d": 9,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 288,
+          "p_sa": 0,
+          "p_a": 86,
+          "p_u": 11,
+          "p_d": 3,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "MR3 · Condemning Female Genital Mutilation",
+        "text": "Female genital mutilation (type III infibulation) is a brutal and unethical procedure regardless of how it is viewed in the places where it is practiced.",
+        "consensus": {
+          "sa": 0,
+          "a": 216,
+          "u": 57,
+          "d": 27,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 300,
+          "p_sa": 0,
+          "p_a": 72,
+          "p_u": 19,
+          "p_d": 9,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "SE5 · Scientific Realism",
+        "text": "At their best, scientific theories provide truthful representations of reality beyond merely instrumentally useful predictions.",
+        "consensus": {
+          "sa": 0,
+          "a": 189,
+          "u": 68,
+          "d": 25,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 282,
+          "p_sa": 0,
+          "p_a": 67,
+          "p_u": 24,
+          "p_d": 9,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "SE8 · Removing \"Science\" from AAA Mission",
+        "text": "The American Anthropological Association's (AAA) 2010 proposal to remove references to \"science\" from its long-term mission plan was a worthy effort.",
+        "consensus": {
+          "sa": 0,
+          "a": 37,
+          "u": 63,
+          "d": 187,
+          "sd": 0,
+          "no": 1,
+          "dna": 0,
+          "total": 288,
+          "p_sa": 0,
+          "p_a": 13,
+          "p_u": 22,
+          "p_d": 65,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "SE4 · Epistemological Relativism (\"One Way of Knowing\")",
+        "text": "Science is just one way of knowing, no more valid or accurate than other approaches to knowledge.",
+        "consensus": {
+          "sa": 0,
+          "a": 64,
+          "u": 49,
+          "d": 176,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 289,
+          "p_sa": 0,
+          "p_a": 22,
+          "p_u": 17,
+          "p_d": 61,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "SE9 · Contribution of Postmodern Theory",
+        "text": "Postmodern theories have made an important contribution to anthropology.",
+        "consensus": {
+          "sa": 0,
+          "a": 173,
+          "u": 49,
+          "d": 66,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 288,
+          "p_sa": 0,
+          "p_a": 60,
+          "p_u": 17,
+          "p_d": 23,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "MR2 · Non-Condemnation of Brutal Cultural Practices",
+        "text": "No matter how \"brutal\" some cultural practices may appear (e.g., female genital mutilation, sati), anthropologists from Western societies should not condemn them.",
+        "consensus": {
+          "sa": 0,
+          "a": 54,
+          "u": 72,
+          "d": 174,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 300,
+          "p_sa": 0,
+          "p_a": 18,
+          "p_u": 24,
+          "p_d": 58,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "SE7 · Antiscientific Attitudes in Anthropology",
+        "text": "Anthropology is undermined today by antiscientific attitudes within the discipline.",
+        "consensus": {
+          "sa": 0,
+          "a": 156,
+          "u": 52,
+          "d": 81,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 288,
+          "p_sa": 0,
+          "p_a": 54,
+          "p_u": 18,
+          "p_d": 28,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "MR5 · Ethical Solidarity with Studied Groups",
+        "text": "Anthropologists have an ethical responsibility within their research to stand in solidarity with the marginalized groups they study.",
+        "consensus": {
+          "sa": 0,
+          "a": 157,
+          "u": 84,
+          "d": 49,
+          "sd": 0,
+          "no": 1,
+          "dna": 0,
+          "total": 291,
+          "p_sa": 0,
+          "p_a": 54,
+          "p_u": 29,
+          "p_d": 17,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "MR6 · Institutional Political Neutrality for AAA",
+        "text": "As an academic organization, the American Anthropological Association (AAA) should not be involved in proposing politically oriented resolutions or academic boycotts.",
+        "consensus": {
+          "sa": 0,
+          "a": 97,
+          "u": 44,
+          "d": 152,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 293,
+          "p_sa": 0,
+          "p_a": 33,
+          "p_u": 15,
+          "p_d": 52,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "SE6 · Ethnography as Power Rather Than Truth",
+        "text": "Anthropologists' depictions of indigenous cultures reflect more their own power and interests as knowledge producers than \"true\" descriptions of those cultures.",
+        "consensus": {
+          "sa": 0,
+          "a": 48,
+          "u": 101,
+          "d": 132,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 281,
+          "p_sa": 0,
+          "p_a": 17,
+          "p_u": 36,
+          "p_d": 47,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Lean Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "SE10 · Separating Advocacy from Fieldwork",
+        "text": "Advocacy and fieldwork should be kept as separate as possible to help protect the objectivity of research.",
+        "consensus": {
+          "sa": 0,
+          "a": 114,
+          "u": 53,
+          "d": 126,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 292,
+          "p_sa": 0,
+          "p_a": 39,
+          "p_u": 18,
+          "p_d": 43,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Mixed"
+        },
+        "quotes": []
+      },
+      {
+        "label": "SE3 · Indigenous Cosmology vs. Modern Science",
+        "text": "On the whole, traditional indigenous knowledges regarding medicine or cosmology are no less \"true\" than modern scientific explanations.",
+        "consensus": {
+          "sa": 0,
+          "a": 89,
+          "u": 80,
+          "d": 117,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 286,
+          "p_sa": 0,
+          "p_a": 31,
+          "p_u": 28,
+          "p_d": 41,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Mixed"
+        },
+        "quotes": []
+      },
+      {
+        "label": "MR4 · Self-Identified Moral Relativism",
+        "text": "I consider myself to be a moral relativist.",
+        "consensus": {
+          "sa": 0,
+          "a": 87,
+          "u": 99,
+          "d": 114,
+          "sd": 0,
+          "no": 1,
+          "dna": 0,
+          "total": 301,
+          "p_sa": 0,
+          "p_a": 29,
+          "p_u": 33,
+          "p_d": 38,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Mixed"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Biology, Race, Prehistoric Warfare & Classic Controversies in Anthropology",
+    "url": "https://doi.org/10.1086/705409#biology-culture-legacies",
+    "date": "October 1, 2019",
+    "discipline": "Sociology, Anthropology & Demography",
+    "panel": "US Anthropologists",
+    "source": "Horowitz, Yaworsky & Kickham (2019, Current Anthropology — US Graduate Faculty)",
+    "topics": [
+      "Evolution & Culture",
+      "Race & Genetics",
+      "History of Anthropology"
+    ],
+    "questions": [
+      {
+        "label": "BC4 · No Genetic Basis to Racial Behavioral Differences",
+        "text": "Attempts to discover a genetic component to behavioral differences between \"racial\" groups are bound to fail.",
+        "consensus": {
+          "sa": 0,
+          "a": 218,
+          "u": 39,
+          "d": 22,
+          "sd": 0,
+          "no": 1,
+          "dna": 0,
+          "total": 280,
+          "p_sa": 0,
+          "p_a": 78,
+          "p_u": 14,
+          "p_d": 8,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "BC3 · Social Construction of Race",
+        "text": "The social construct of \"race\" has no corresponding biological reality.",
+        "consensus": {
+          "sa": 0,
+          "a": 214,
+          "u": 25,
+          "d": 42,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 281,
+          "p_sa": 0,
+          "p_a": 76,
+          "p_u": 9,
+          "p_d": 15,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "CL1 · Margaret Mead's Coming of Age in Samoa",
+        "text": "In Coming of Age in Samoa, Margaret Mead romanticizes the sexual freedom of Samoan adolescents.",
+        "consensus": {
+          "sa": 0,
+          "a": 172,
+          "u": 65,
+          "d": 23,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 260,
+          "p_sa": 0,
+          "p_a": 66,
+          "p_u": 25,
+          "p_d": 9,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "BC7 · Evolved Preference for Fat and Sugar",
+        "text": "It is plausible that people's taste for foods containing fat and sugar is prewired into human brains by evolution.",
+        "consensus": {
+          "sa": 0,
+          "a": 179,
+          "u": 50,
+          "d": 47,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 276,
+          "p_sa": 0,
+          "p_a": 65,
+          "p_u": 18,
+          "p_d": 17,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "BC2 · Value of Evolutionary Perspectives on Culture",
+        "text": "Evolutionary biological perspectives make a significant contribution to explaining key aspects of human cultures.",
+        "consensus": {
+          "sa": 0,
+          "a": 160,
+          "u": 56,
+          "d": 65,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 281,
+          "p_sa": 0,
+          "p_a": 57,
+          "p_u": 20,
+          "p_d": 23,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "BC10 · Genetic Hypothesis for Group IQ Differences",
+        "text": "It is plausible that comparatively high average IQ scores and scientific prize rates among Ashkenazi Jews reflect in part a genetic component.",
+        "consensus": {
+          "sa": 0,
+          "a": 38,
+          "u": 79,
+          "d": 156,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 273,
+          "p_sa": 0,
+          "p_a": 14,
+          "p_u": 29,
+          "p_d": 57,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "BC1 · Rejecting Universal Evolutionary Explanations",
+        "text": "Attempts to use evolutionary biology to explain \"universal\" features of human cultures are misguided.",
+        "consensus": {
+          "sa": 0,
+          "a": 91,
+          "u": 65,
+          "d": 127,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 283,
+          "p_sa": 0,
+          "p_a": 32,
+          "p_u": 23,
+          "p_d": 45,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Mixed"
+        },
+        "quotes": []
+      },
+      {
+        "label": "CL8 · Discrediting Tierney's Darkness in El Dorado",
+        "text": "The major allegations against Yanomami researchers in Patrick Tierney's Darkness in El Dorado have been thoroughly discredited.",
+        "consensus": {
+          "sa": 0,
+          "a": 113,
+          "u": 105,
+          "d": 33,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 251,
+          "p_sa": 0,
+          "p_a": 45,
+          "p_u": 42,
+          "p_d": 13,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Lean Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "BC9 · Multi-Partner Mating in Prehistoric Foragers",
+        "text": "It is plausible that multiple sexual partners among women and men were common in prehistoric foraging societies where paternity was not a major concern.",
+        "consensus": {
+          "sa": 0,
+          "a": 110,
+          "u": 105,
+          "d": 54,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 268,
+          "p_sa": 0,
+          "p_a": 41,
+          "p_u": 39,
+          "p_d": 20,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Lean Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "CL5 · Chagnon's Fieldwork Ethics Among Yanomami",
+        "text": "Napoleon Chagnon harmed the Yanomami by acting unethically in his fieldwork.",
+        "consensus": {
+          "sa": 0,
+          "a": 108,
+          "u": 66,
+          "d": 89,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 263,
+          "p_sa": 0,
+          "p_a": 41,
+          "p_u": 25,
+          "p_d": 34,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Mixed"
+        },
+        "quotes": []
+      },
+      {
+        "label": "CL7 · Credibility of Chagnon's Yanomami Violence Findings",
+        "text": "Napoleon Chagnon's research documenting a link between male violence and reproductive success among the Yanomami is credible.",
+        "consensus": {
+          "sa": 0,
+          "a": 100,
+          "u": 81,
+          "d": 81,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 262,
+          "p_sa": 0,
+          "p_a": 38,
+          "p_u": 31,
+          "p_d": 31,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Mixed"
+        },
+        "quotes": []
+      },
+      {
+        "label": "BC8 · Evolved Sex Differences in Desire for Variety",
+        "text": "It is plausible that men have a biologically evolved desire for more sexual variety than women.",
+        "consensus": {
+          "sa": 0,
+          "a": 85,
+          "u": 85,
+          "d": 104,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 274,
+          "p_sa": 0,
+          "p_a": 31,
+          "p_u": 31,
+          "p_d": 38,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Mixed"
+        },
+        "quotes": []
+      },
+      {
+        "label": "BC5 · Prehistoric Forager Peacefulness",
+        "text": "It is plausible that foraging societies in prehistory were on the whole more peaceful (lower violence and homicide) than later agricultural or industrial societies.",
+        "consensus": {
+          "sa": 0,
+          "a": 104,
+          "u": 81,
+          "d": 95,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 280,
+          "p_sa": 0,
+          "p_a": 37,
+          "p_u": 29,
+          "p_d": 34,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Mixed"
+        },
+        "quotes": []
+      },
+      {
+        "label": "BC6 · Tribal Conflict as Selective Force",
+        "text": "It is plausible that tribal conflict was a principal selective force that shaped human nature.",
+        "consensus": {
+          "sa": 0,
+          "a": 100,
+          "u": 86,
+          "d": 92,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 278,
+          "p_sa": 0,
+          "p_a": 36,
+          "p_u": 31,
+          "p_d": 33,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Mixed"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Global Population Aging, Growth Preferences & Fertility Policy Thresholds",
+    "url": "https://www.demographic-research.org/volumes/vol26/16/#population-policy",
+    "date": "May 8, 2012",
+    "discipline": "Sociology, Anthropology & Demography",
+    "panel": "IUSSP Global Demographers",
+    "source": "Van Dalen & Henkens (2012, Demographic Research — IUSSP Worldwide Survey)",
+    "topics": [
+      "Population Aging",
+      "Fertility Policy",
+      "Migration & Growth"
+    ],
+    "questions": [
+      {
+        "label": "Table 1 · Most Important Global Population Issue (Next 20 Years)",
+        "text": "Which single population issue facing the world over the next 20 years do you consider the most important?",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 718,
+        "options": [
+          {
+            "label": "Population aging",
+            "pct": 30
+          },
+          {
+            "label": "Large-scale international migration flows",
+            "pct": 14
+          },
+          {
+            "label": "HIV/AIDS pandemic",
+            "pct": 13
+          },
+          {
+            "label": "Above-replacement fertility",
+            "pct": 12
+          },
+          {
+            "label": "Rapid urbanization",
+            "pct": 12
+          },
+          {
+            "label": "Infant mortality",
+            "pct": 10
+          },
+          {
+            "label": "Women's reproductive rights",
+            "pct": 7
+          },
+          {
+            "label": "Population decline",
+            "pct": 2
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Figure 4 · Government Policy for High Above-Replacement Fertility",
+        "text": "Governments should intervene with population/family-planning policy measures when total fertility is high (TFR of 5.0 or more children per woman), rather than never intervening.",
+        "consensus": {
+          "sa": 0,
+          "a": 686,
+          "u": 0,
+          "d": 85,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 771,
+          "p_sa": 0,
+          "p_a": 89,
+          "p_u": 0,
+          "p_d": 11,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Figure 3 · Pro-Natalist Policy for Severe Below-Replacement Fertility",
+        "text": "Governments should take policy measures to stimulate fertility when the total fertility rate drops to very low levels (TFR of 0.8 children per woman or lower), rather than never intervening.",
+        "consensus": {
+          "sa": 0,
+          "a": 640,
+          "u": 0,
+          "d": 131,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 771,
+          "p_sa": 0,
+          "p_a": 83,
+          "p_u": 0,
+          "p_d": 17,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 2A · National Population Growth vs. Decline",
+        "text": "The population size of my own country of residence should increase (Agree), stay the same (Uncertain/Status quo), or decrease (Disagree).",
+        "consensus": {
+          "sa": 0,
+          "a": 247,
+          "u": 324,
+          "d": 200,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 771,
+          "p_sa": 0,
+          "p_a": 32,
+          "p_u": 42,
+          "p_d": 26,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Uncertain"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 2B · World Population Growth vs. Decline",
+        "text": "The total population of the world as a whole should increase (Agree), stay the same (Uncertain/Status quo), or decrease (Disagree).",
+        "consensus": {
+          "sa": 0,
+          "a": 185,
+          "u": 301,
+          "d": 285,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 771,
+          "p_sa": 0,
+          "p_a": 24,
+          "p_u": 39,
+          "p_d": 37,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Mixed"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Empirical Standards, Policy Engagement & Disciplinary Norms in Demography",
+    "url": "https://www.demographic-research.org/volumes/vol26/16/#disciplinary-norms",
+    "date": "May 8, 2012",
+    "discipline": "Sociology, Anthropology & Demography",
+    "panel": "IUSSP Global Demographers",
+    "source": "Van Dalen & Henkens (2012, Demographic Research — IUSSP Worldwide Survey)",
+    "topics": [
+      "Research Methodology",
+      "Science & Policymaking",
+      "Demography"
+    ],
+    "questions": [
+      {
+        "label": "Table 3.1 · Rigorous Empirical Research",
+        "text": "Being strong at empirical research is important for scholarly success in demography (Very/Moderately important vs. Unimportant).",
+        "consensus": {
+          "sa": 770,
+          "a": 162,
+          "u": 0,
+          "d": 10,
+          "sd": 0,
+          "no": 8,
+          "dna": 0,
+          "total": 950,
+          "p_sa": 81,
+          "p_a": 17,
+          "p_u": 0,
+          "p_d": 1,
+          "p_sd": 0,
+          "p_no": 1,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 3.2 · Broad Scientific Literature Mastery",
+        "text": "Broad knowledge of the scientific literature is important for success in demography.",
+        "consensus": {
+          "sa": 589,
+          "a": 304,
+          "u": 0,
+          "d": 38,
+          "sd": 0,
+          "no": 19,
+          "dna": 0,
+          "total": 950,
+          "p_sa": 62,
+          "p_a": 32,
+          "p_u": 0,
+          "p_d": 4,
+          "p_sd": 0,
+          "p_no": 2,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 3.3 · Publishing in Top-Ranked Journals",
+        "text": "Publishing in top-ranked peer-reviewed journals is important for success in demography.",
+        "consensus": {
+          "sa": 561,
+          "a": 304,
+          "u": 0,
+          "d": 57,
+          "sd": 0,
+          "no": 28,
+          "dna": 0,
+          "total": 950,
+          "p_sa": 59,
+          "p_a": 32,
+          "p_u": 0,
+          "p_d": 6,
+          "p_sd": 0,
+          "p_no": 3,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 3.4 · Communicating Research to Policymakers",
+        "text": "The ability to communicate findings effectively with policymakers is important for success in demography.",
+        "consensus": {
+          "sa": 561,
+          "a": 276,
+          "u": 0,
+          "d": 76,
+          "sd": 0,
+          "no": 37,
+          "dna": 0,
+          "total": 950,
+          "p_sa": 59,
+          "p_a": 29,
+          "p_u": 0,
+          "p_d": 8,
+          "p_sd": 0,
+          "p_no": 4,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 3.5 · Mastering Population Facts & Figures",
+        "text": "Knowing concrete population facts and figures is important for success in demography.",
+        "consensus": {
+          "sa": 542,
+          "a": 304,
+          "u": 0,
+          "d": 76,
+          "sd": 0,
+          "no": 28,
+          "dna": 0,
+          "total": 950,
+          "p_sa": 57,
+          "p_a": 32,
+          "p_u": 0,
+          "p_d": 8,
+          "p_sd": 0,
+          "p_no": 3,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 3.6 · Regularly Writing Policy Reports",
+        "text": "Regularly writing applied policy reports is important for success in demography.",
+        "consensus": {
+          "sa": 314,
+          "a": 399,
+          "u": 0,
+          "d": 200,
+          "sd": 0,
+          "no": 37,
+          "dna": 0,
+          "total": 950,
+          "p_sa": 33,
+          "p_a": 42,
+          "p_u": 0,
+          "p_d": 21,
+          "p_sd": 0,
+          "p_no": 4,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "P vs. NP, Circuit Lower Bounds, Derandomization, Factoring & Quantum Complexity",
+    "url": "https://www.cs.umd.edu/users/gasarch/papers/poll2019.pdf",
+    "date": "March 1, 2019",
+    "discipline": "Mathematics & Computer Science",
+    "panel": "Theoretical CS & Math (SIGACT)",
+    "source": "William Gasarch (2019, ACM SIGACT News — Third P=?NP Poll)",
+    "topics": [
+      "Computational Complexity",
+      "Cryptography",
+      "Quantum Computing"
+    ],
+    "questions": [
+      {
+        "label": "Section 2.15 · Relevance of P =? NP Given Modern SAT Solvers",
+        "text": "Given that modern SAT solvers perform remarkably well on many practical instances, resolving P =? NP remains a fundamentally relevant problem.",
+        "consensus": {
+          "sa": 0,
+          "a": 106,
+          "u": 0,
+          "d": 6,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 112,
+          "p_sa": 0,
+          "p_a": 94.6,
+          "p_u": 0,
+          "p_d": 5.4,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Agree"
+        },
+        "quotes": [
+          {
+            "author": "Scott Aaronson",
+            "affil": "UT Austin",
+            "vote": "Agree",
+            "text": "SAT solvers, impressive as they are, don't look poised to prove the Riemann hypothesis or break Bitcoin anytime soon."
+          },
+          {
+            "author": "Paul Beame",
+            "affil": "University of Washington",
+            "vote": "Agree",
+            "text": "CDCL SAT solvers are remarkably successful but also quite brittle. There are lots of natural and useful examples where we can prove that current CDCL SAT solvers don't have a chance of succeeding."
+          },
+          {
+            "author": "Dmytro Taranovsky",
+            "affil": "MIT Alum",
+            "vote": "Agree",
+            "text": "Current SAT solvers may be good on random SAT problems, but not on the problems we care about."
+          }
+        ]
+      },
+      {
+        "label": "Section 2.6 · Non-Uniform Circuit Lower Bounds (NP not in P/poly)",
+        "text": "SAT does NOT have polynomial-sized Boolean circuits (i.e., NP is not contained in P/poly).",
+        "consensus": {
+          "sa": 0,
+          "a": 90,
+          "u": 0,
+          "d": 9,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 99,
+          "p_sa": 0,
+          "p_a": 90.9,
+          "p_u": 0,
+          "p_d": 9.1,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Section 2.1 · P != NP",
+        "text": "P is NOT equal to NP (deterministic polynomial time is strictly weaker than nondeterministic polynomial time).",
+        "consensus": {
+          "sa": 0,
+          "a": 109,
+          "u": 0,
+          "d": 15,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 124,
+          "p_sa": 0,
+          "p_a": 87.9,
+          "p_u": 0,
+          "p_d": 12.1,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Agree"
+        },
+        "quotes": [
+          {
+            "author": "Lance Fortnow",
+            "affil": "Georgia Tech / Illinois Tech",
+            "vote": "Agree",
+            "text": "NO [P != NP]. People that think P = NP are like people who think Elvis is still alive."
+          },
+          {
+            "author": "Dmytro Taranovsky",
+            "affil": "MIT Alum",
+            "vote": "Agree",
+            "text": "NO [P != NP]. While I agree with the consensus view, there is a substantial uncertainty on the issue: We fundamentally do not understand computation."
+          },
+          {
+            "author": "András Salamon",
+            "affil": "University of St Andrews",
+            "vote": "Agree",
+            "text": "NO [P != NP]... However, finding the hard regions is itself hard, so I aim to spend one in every ten working days exploring the consequences of the hypothesis that P = NP, since we seem to live in a world where P is \"nearly equal to\" NP for practical purposes."
+          }
+        ]
+      },
+      {
+        "label": "Section 2.5 · Polynomial Hierarchy Does Not Collapse",
+        "text": "The Polynomial Hierarchy (PH) is infinite and does NOT collapse to any finite level.",
+        "consensus": {
+          "sa": 0,
+          "a": 88,
+          "u": 0,
+          "d": 15,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 103,
+          "p_sa": 0,
+          "p_a": 85.4,
+          "p_u": 0,
+          "p_d": 14.6,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Agree"
+        },
+        "quotes": [
+          {
+            "author": "Lane Hemaspaandra",
+            "affil": "University of Rochester",
+            "vote": "Agree",
+            "text": "Gut = PH does not collapse. But intuition peters out with the increasing of the levels."
+          }
+        ]
+      },
+      {
+        "label": "Section 2.14 · Practical Impact of Proving P != NP",
+        "text": "Formally proving that P != NP would have a big direct effect on practical computing.",
+        "consensus": {
+          "sa": 0,
+          "a": 22,
+          "u": 0,
+          "d": 94,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 116,
+          "p_sa": 0,
+          "p_a": 19,
+          "p_u": 0,
+          "p_d": 81,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Disagree"
+        },
+        "quotes": [
+          {
+            "author": "Hal Gabow",
+            "affil": "CU Boulder",
+            "vote": "Disagree",
+            "text": "We already have put our faith in P != NP."
+          },
+          {
+            "author": "Dmytro Taranovsky",
+            "affil": "MIT Alum",
+            "vote": "Agree",
+            "text": "Given enough time, fundamental breakthroughs tend to have a big practical impact."
+          }
+        ]
+      },
+      {
+        "label": "Section 2.9 · P != NP ∩ co-NP",
+        "text": "P is strictly smaller than NP ∩ co-NP (problems with short certificates for both YES and NO answers are not all solvable in polynomial time).",
+        "consensus": {
+          "sa": 0,
+          "a": 71,
+          "u": 0,
+          "d": 27,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 98,
+          "p_sa": 0,
+          "p_a": 72.4,
+          "p_u": 0,
+          "p_d": 27.6,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Agree"
+        },
+        "quotes": [
+          {
+            "author": "Paul Beame",
+            "affil": "University of Washington",
+            "vote": "Agree",
+            "text": "NO [P != NP ∩ co-NP]. Factoring and Nash equilibria for general games are in the intersection but both seem highly unlikely to be in P."
+          },
+          {
+            "author": "Lane Hemaspaandra",
+            "affil": "University of Rochester",
+            "vote": "Agree",
+            "text": "NO [P != NP ∩ co-NP]. But due to recursive function theory the universe wants the answer to be Yes... P versus NP ∩ co-NP itself is, even after all these years, still open as to its status relative to a random oracle."
+          }
+        ]
+      },
+      {
+        "label": "Section 2.7 · Full Derandomization (P = BPP)",
+        "text": "P = BPP (every bounded-error probabilistic polynomial-time algorithm can be fully derandomized to deterministic polynomial time).",
+        "consensus": {
+          "sa": 0,
+          "a": 61,
+          "u": 0,
+          "d": 33,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 94,
+          "p_sa": 0,
+          "p_a": 64.9,
+          "p_u": 0,
+          "p_d": 35.1,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Agree"
+        },
+        "quotes": [
+          {
+            "author": "András Salamon",
+            "affil": "University of St Andrews",
+            "vote": "Disagree",
+            "text": "NO. Derandomization is neat when it works, but I see no reason for it to have magical powers. Notwithstanding Impagliazzo-Wigderson, I believe subexponential-sized circuits are sufficient for E."
+          }
+        ]
+      },
+      {
+        "label": "Section 2.11 · Classical Polynomial-Time Integer Factoring",
+        "text": "Integer Factoring is solvable in classical deterministic polynomial time (Factoring is in P).",
+        "consensus": {
+          "sa": 0,
+          "a": 38,
+          "u": 0,
+          "d": 70,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 108,
+          "p_sa": 0,
+          "p_a": 35.2,
+          "p_u": 0,
+          "p_d": 64.8,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Disagree"
+        },
+        "quotes": [
+          {
+            "author": "Tom Wong",
+            "affil": "Creighton University",
+            "vote": "Disagree",
+            "text": "So much effort has gone into researching factoring, that I think it's unlikely that a polynomial time algorithm exists."
+          },
+          {
+            "author": "Peter Shor",
+            "affil": "MIT",
+            "vote": "Agree",
+            "text": "I don't really see why it shouldn't be."
+          },
+          {
+            "author": "Mitch Harris",
+            "affil": "Theoretical CS",
+            "vote": "Disagree",
+            "text": "But it's probably not terribly super-polynomial. n^(log log n) that kind of thing."
+          }
+        ]
+      },
+      {
+        "label": "Section 2.12 · Hard Instances Obstacle",
+        "text": "Among researchers who believe P != NP, an essential obstacle to polynomial-time simulation of nondeterminism is the existence of specific hard input instances.",
+        "consensus": {
+          "sa": 0,
+          "a": 45,
+          "u": 0,
+          "d": 25,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 70,
+          "p_sa": 0,
+          "p_a": 64.3,
+          "p_u": 0,
+          "p_d": 35.7,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Agree"
+        },
+        "quotes": [
+          {
+            "author": "Thomas Klimpel",
+            "affil": "Theoretical CS",
+            "vote": "Disagree",
+            "text": "There is of course an abstraction structure in NP... Those instances easily kill individual algorithms, but they don't separate the complexity classes."
+          }
+        ]
+      },
+      {
+        "label": "Section 2.13 · Practical Impact of Proving P = NP",
+        "text": "If someone proves P = NP, the proof or resulting algorithms will have a big effect on practical computing.",
+        "consensus": {
+          "sa": 0,
+          "a": 68,
+          "u": 0,
+          "d": 50,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 118,
+          "p_sa": 0,
+          "p_a": 57.6,
+          "p_u": 0,
+          "p_d": 42.4,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Agree"
+        },
+        "quotes": [
+          {
+            "author": "Scott Aaronson",
+            "affil": "UT Austin",
+            "vote": "Agree",
+            "text": "The practical impact would come not from the result itself, but from the new ideas needed to achieve it."
+          },
+          {
+            "author": "John Tromp",
+            "affil": "CWI Alum",
+            "vote": "Agree",
+            "text": "Crypto will be all but dead."
+          },
+          {
+            "author": "Richard Lorentz",
+            "affil": "CSU Northridge",
+            "vote": "Disagree",
+            "text": "Probably not. I might be wrong but, e.g., I don't think putting linear programming in P really had much of a practical effect."
+          },
+          {
+            "author": "Clyde Kruskal",
+            "affil": "University of Maryland",
+            "vote": "Disagree",
+            "text": "There will probably be something special about NP-complete problems that still makes them hard to solve."
+          }
+        ]
+      },
+      {
+        "label": "Section 2.10 · Graph Isomorphism in Polynomial Time",
+        "text": "Graph Isomorphism (shown quasipolynomial by Babai) is solvable in deterministic polynomial time (GI is in P).",
+        "consensus": {
+          "sa": 0,
+          "a": 52,
+          "u": 0,
+          "d": 56,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 108,
+          "p_sa": 0,
+          "p_a": 48.1,
+          "p_u": 0,
+          "p_d": 51.9,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Disagree"
+        },
+        "quotes": [
+          {
+            "author": "Fred Green",
+            "affil": "Clark University",
+            "vote": "Agree",
+            "text": "This is probably the one opinion of mine that has significantly changed since you last ran this poll... Thanks to Babai's efforts, I now think GI in P has a chance of being proved in the near future."
+          }
+        ]
+      },
+      {
+        "label": "Section 2.8 · Quantum Computing & PH Collapse (SAT in BQP => PH Collapses)",
+        "text": "Does SAT being solvable in quantum polynomial time (SAT in BQP) imply that the classical Polynomial Hierarchy collapses?",
+        "consensus": {
+          "sa": 0,
+          "a": 40,
+          "u": 0,
+          "d": 40,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 80,
+          "p_sa": 0,
+          "p_a": 50,
+          "p_u": 0,
+          "p_d": 50,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Agree"
+        },
+        "quotes": [
+          {
+            "author": "Peter Shor",
+            "affil": "MIT",
+            "vote": "Agree",
+            "text": "YES. Since SAT is not contained in BQP, the answer is obviously \"yes\". But I think it's quite possible you'll only prove it by showing SAT is not in BQP."
+          },
+          {
+            "author": "Scott Aaronson",
+            "affil": "UT Austin",
+            "vote": "Agree",
+            "text": "YES. But only for the tautological reason that I don't think SAT is in BQP, and a falsehood implies anything."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Peer Review, Open Access, Article Charges & Editorial Governance in Mathematics",
+    "url": "https://doi.org/10.4171/news/103/9",
+    "date": "March 15, 2017",
+    "discipline": "Mathematics & Computer Science",
+    "panel": "Research Mathematicians (EMS)",
+    "source": "Neylon, Roberts & Wilson (2017, European Mathematical Society Newsletter — N=1,000)",
+    "topics": [
+      "Mathematics Publishing",
+      "Peer Review",
+      "Open Science"
+    ],
+    "questions": [
+      {
+        "label": "Market Competition & Article Processing Charges",
+        "text": "Author publication charges (APCs) in mathematics are not a problem because competition in the commercial journal market will take care of them.",
+        "consensus": {
+          "sa": 0,
+          "a": 20,
+          "u": 0,
+          "d": 980,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 1000,
+          "p_sa": 0,
+          "p_a": 2,
+          "p_u": 0,
+          "p_d": 98,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Need for Reform in Mathematical Journals",
+        "text": "Existing mathematical journals require substantive reform and improvement rather than the status quo being completely acceptable.",
+        "consensus": {
+          "sa": 0,
+          "a": 780,
+          "u": 0,
+          "d": 220,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 1000,
+          "p_sa": 0,
+          "p_a": 78,
+          "p_u": 0,
+          "p_d": 22,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Editorial Board Action When Publisher Blocks Reform",
+        "text": "What should a mathematics journal's editorial board do if its efforts to reform the journal are blocked by the publisher?",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 1000,
+        "options": [
+          {
+            "label": "Continue negotiating / pursue other leverage",
+            "pct": 34.5
+          },
+          {
+            "label": "Resign en masse to launch a new community-controlled journal",
+            "pct": 32
+          },
+          {
+            "label": "Resign to join a better existing mathematics journal",
+            "pct": 29
+          },
+          {
+            "label": "Settle for the status quo",
+            "pct": 4.5
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table 1 · Most Urgent Problems in Mathematics Journals",
+        "text": "Among mathematicians identifying specific journal failures, which areas most urgently require reform?",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 466,
+        "options": [
+          {
+            "label": "Peer review rigor and refereeing quality",
+            "pct": 30,
+            "count": 139
+          },
+          {
+            "label": "Refereeing speed and publication efficiency",
+            "pct": 24,
+            "count": 115
+          },
+          {
+            "label": "Subscription prices and author fees",
+            "pct": 21,
+            "count": 101
+          },
+          {
+            "label": "Other editorial/production quality",
+            "pct": 17,
+            "count": 83
+          },
+          {
+            "label": "Open access availability",
+            "pct": 15,
+            "count": 72
+          },
+          {
+            "label": "Publishing ethics",
+            "pct": 7,
+            "count": 35
+          },
+          {
+            "label": "Editorial governance and transparency",
+            "pct": 6,
+            "count": 27
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "AI Safety Prioritization, Lethal Autonomous Weapons & Military AI Research",
+    "url": "https://jair.org/index.php/jair/article/view/12862#safety-military",
+    "date": "August 20, 2021",
+    "discipline": "Mathematics & Computer Science",
+    "panel": "ML Researchers (NeurIPS/ICML)",
+    "source": "Zhang, Anderljung, Kahn, Dreksler, Horowitz & Dafoe (2021, JAIR)",
+    "topics": [
+      "AI Safety",
+      "Autonomous Weapons",
+      "Tech Governance"
+    ],
+    "questions": [
+      {
+        "label": "Table 23A · Researchers Working on Lethal Autonomous Weapons",
+        "text": "AI/ML researchers should support (or oppose) other researchers working on lethal autonomous weapon systems (LAWS).",
+        "consensus": {
+          "sa": 2,
+          "a": 20,
+          "u": 44,
+          "d": 48,
+          "sd": 178,
+          "no": 11,
+          "dna": 0,
+          "total": 303,
+          "p_sa": 0.7,
+          "p_a": 6.6,
+          "p_u": 14.5,
+          "p_d": 15.8,
+          "p_sd": 58.7,
+          "p_no": 3.6,
+          "maj": "Strong Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 21 · Prioritizing AI Safety Research",
+        "text": "AI safety research (minimizing technical and societal risks of AI systems) should be prioritized more than it is at present.",
+        "consensus": {
+          "sa": 84,
+          "a": 109,
+          "u": 68,
+          "d": 11,
+          "sd": 4,
+          "no": 8,
+          "dna": 0,
+          "total": 284,
+          "p_sa": 29.6,
+          "p_a": 38.4,
+          "p_u": 23.9,
+          "p_d": 3.9,
+          "p_sd": 1.4,
+          "p_no": 2.8,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 26 · Google Non-Renewal of Project Maven",
+        "text": "Google made the right decision in declining to renew its Project Maven military drone-imagery AI contract following employee protests.",
+        "consensus": {
+          "sa": 171,
+          "a": 96,
+          "u": 102,
+          "d": 28,
+          "sd": 15,
+          "no": 18,
+          "dna": 0,
+          "total": 430,
+          "p_sa": 39.8,
+          "p_a": 22.3,
+          "p_u": 23.7,
+          "p_d": 6.5,
+          "p_sd": 3.5,
+          "p_no": 4.2,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 23C · Researchers Working on Military Logistics AI",
+        "text": "AI/ML researchers should support (or oppose) other researchers working on military logistics algorithms.",
+        "consensus": {
+          "sa": 55,
+          "a": 68,
+          "u": 102,
+          "d": 23,
+          "sd": 17,
+          "no": 15,
+          "dna": 0,
+          "total": 280,
+          "p_sa": 19.6,
+          "p_a": 24.3,
+          "p_u": 36.4,
+          "p_d": 8.2,
+          "p_sd": 6.1,
+          "p_no": 5.4,
+          "maj": "Lean Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 23B · Researchers Working on Military Surveillance AI",
+        "text": "AI/ML researchers should support (or oppose) other researchers working on military surveillance applications.",
+        "consensus": {
+          "sa": 19,
+          "a": 63,
+          "u": 75,
+          "d": 60,
+          "sd": 58,
+          "no": 11,
+          "dna": 0,
+          "total": 286,
+          "p_sa": 6.6,
+          "p_a": 22,
+          "p_u": 26.2,
+          "p_d": 21,
+          "p_sd": 20.3,
+          "p_no": 3.8,
+          "maj": "Mixed"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 25 · Researcher Action If Employer Pursues Lethal Autonomous Weapons",
+        "text": "Among all surveyed NeurIPS/ICML researchers (N=306), what actions would you take if your organization decided to work on lethal autonomous weapons?",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 306,
+        "options": [
+          {
+            "label": "Actively avoid working on the project",
+            "pct": 55
+          },
+          {
+            "label": "Express concern to a superior involved in the decision",
+            "pct": 51
+          },
+          {
+            "label": "Sign a petition against the decision",
+            "pct": 45
+          },
+          {
+            "label": "Resign or threaten to resign from job",
+            "pct": 31
+          },
+          {
+            "label": "Participate in a public protest",
+            "pct": 29
+          },
+          {
+            "label": "Speak out publicly or anonymously to the media/online",
+            "pct": 25
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Pre-Publication Ethical Review, Open-Weights vs. Methods Norms & Institutional Trust",
+    "url": "https://jair.org/index.php/jair/article/view/12862#openness-publication-norms",
+    "date": "August 20, 2021",
+    "discipline": "Mathematics & Computer Science",
+    "panel": "ML Researchers (NeurIPS/ICML)",
+    "source": "Zhang, Anderljung, Kahn, Dreksler, Horowitz & Dafoe (2021, JAIR)",
+    "topics": [
+      "Open-Weights & Reproducibility",
+      "Pre-Publication Review",
+      "AI Governance"
+    ],
+    "questions": [
+      {
+        "label": "Table 28 · Pre-Publication Review for Misuse Risk",
+        "text": "Machine learning research institutions (including firms, governments, and universities) should practice substantive pre-publication ethical review for work with potential adverse impacts.",
+        "consensus": {
+          "sa": 76,
+          "a": 147,
+          "u": 0,
+          "d": 72,
+          "sd": 54,
+          "no": 24,
+          "dna": 0,
+          "total": 373,
+          "p_sa": 20.4,
+          "p_a": 39.4,
+          "p_u": 0,
+          "p_d": 19.3,
+          "p_sd": 14.5,
+          "p_no": 6.4,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 29.1 · Mandatory Sharing of High-Level Methods",
+        "text": "Normative obligation for AI/ML researchers to openly share a high-level description of research methods upon publication.",
+        "type": "rating",
+        "total": 172,
+        "rating": {
+          "mean": 4.81,
+          "min": 0,
+          "max": 5,
+          "mid": 2.5,
+          "maj": "Strong Agree",
+          "minLabel": "0 Doesn't matter",
+          "midLabel": "2.5 Preferred",
+          "maxLabel": "5 Must share every time",
+          "breakdownLabel": "By sector",
+          "breakdown": [
+            {
+              "group": "Academic (n=135)",
+              "mean": 4.81
+            },
+            {
+              "group": "Industry (n=44)",
+              "mean": 4.8
+            }
+          ]
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 29.2 · Mandatory Sharing of Empirical Results",
+        "text": "Normative obligation for AI/ML researchers to openly share full empirical results.",
+        "type": "rating",
+        "total": 174,
+        "rating": {
+          "mean": 4.63,
+          "min": 0,
+          "max": 5,
+          "mid": 2.5,
+          "maj": "Strong Agree",
+          "minLabel": "0 Doesn't matter",
+          "midLabel": "2.5 Preferred",
+          "maxLabel": "5 Must share every time",
+          "breakdownLabel": "By sector",
+          "breakdown": [
+            {
+              "group": "Academic (n=129)",
+              "mean": 4.63
+            },
+            {
+              "group": "Industry (n=48)",
+              "mean": 4.65
+            }
+          ]
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 29.3 · Mandatory Sharing of Detailed Methods & Algorithms",
+        "text": "Normative obligation for AI/ML researchers to openly share detailed methodological specifications.",
+        "type": "rating",
+        "total": 161,
+        "rating": {
+          "mean": 4.52,
+          "min": 0,
+          "max": 5,
+          "mid": 2.5,
+          "maj": "Strong Agree",
+          "minLabel": "0 Doesn't matter",
+          "midLabel": "2.5 Preferred",
+          "maxLabel": "5 Must share every time",
+          "breakdownLabel": "By sector",
+          "breakdown": [
+            {
+              "group": "Academic (n=115)",
+              "mean": 4.47
+            },
+            {
+              "group": "Industry (n=51)",
+              "mean": 4.53
+            }
+          ]
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 29.4 · Open Sharing of Source Code",
+        "text": "Normative obligation for AI/ML researchers to openly share research source code.",
+        "type": "rating",
+        "total": 143,
+        "rating": {
+          "mean": 3.74,
+          "min": 0,
+          "max": 5,
+          "mid": 2.5,
+          "maj": "Agree",
+          "minLabel": "0 Doesn't matter",
+          "midLabel": "2.5 Preferred",
+          "maxLabel": "5 Must share every time",
+          "breakdownLabel": "By sector",
+          "breakdown": [
+            {
+              "group": "Academic (n=103)",
+              "mean": 3.77
+            },
+            {
+              "group": "Industry (n=46)",
+              "mean": 3.61
+            }
+          ]
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 29.5 · Open Sharing of Training Data",
+        "text": "Normative obligation for AI/ML researchers to openly share training datasets.",
+        "type": "rating",
+        "total": 173,
+        "rating": {
+          "mean": 3.54,
+          "min": 0,
+          "max": 5,
+          "mid": 2.5,
+          "maj": "Agree",
+          "minLabel": "0 Doesn't matter",
+          "midLabel": "2.5 Preferred",
+          "maxLabel": "5 Must share every time",
+          "breakdownLabel": "By sector",
+          "breakdown": [
+            {
+              "group": "Academic (n=131)",
+              "mean": 3.6
+            },
+            {
+              "group": "Industry (n=46)",
+              "mean": 3.28
+            }
+          ]
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 29.6 · Open Sharing of Trained Model Weights",
+        "text": "Normative obligation for AI/ML researchers to openly release trained model weights (only 22% say weights must be shared every time, vs. 84% for methods).",
+        "type": "rating",
+        "total": 143,
+        "rating": {
+          "mean": 3.46,
+          "min": 0,
+          "max": 5,
+          "mid": 2.5,
+          "maj": "Agree",
+          "minLabel": "0 Doesn't matter",
+          "midLabel": "2.5 Preferred",
+          "maxLabel": "5 Must share every time",
+          "breakdownLabel": "By sector",
+          "breakdown": [
+            {
+              "group": "Academic (n=107)",
+              "mean": 3.54
+            },
+            {
+              "group": "Industry (n=42)",
+              "mean": 3.05
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Belief & Evidence in Empirical Software Engineering: Code Quality, Typing & Teams",
+    "url": "https://doi.org/10.1145/2884781.2884812",
+    "date": "May 14, 2016",
+    "discipline": "Mathematics & Computer Science",
+    "panel": "Software Engineering Research",
+    "source": "Devanbu, Zimmermann & Bird (2016, ICSE — N=564 Software Engineers)",
+    "topics": [
+      "Software Engineering",
+      "Programming Languages",
+      "Code Quality"
+    ],
+    "questions": [
+      {
+        "label": "Claim 16 · Code Reviews",
+        "text": "Code reviews improve software quality and reduce defect occurrence (lowest variance / strongest consensus).",
+        "type": "rating",
+        "total": 564,
+        "rating": {
+          "mean": 4.48,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Claim 15 · Coding Standards",
+        "text": "Coding standards help improve software quality.",
+        "type": "rating",
+        "total": 564,
+        "rating": {
+          "mean": 4.18,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Claim 11 · Code Complexity & Defects",
+        "text": "More defects are found in more complex code.",
+        "type": "rating",
+        "total": 564,
+        "rating": {
+          "mean": 4,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Claim 10 · Programmer Experience",
+        "text": "More experienced programmers produce code with fewer defects.",
+        "type": "rating",
+        "total": 564,
+        "rating": {
+          "mean": 3.86,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Claim 9 · Unit Testing",
+        "text": "Software components with more unit tests have fewer customer-found defects.",
+        "type": "rating",
+        "total": 564,
+        "rating": {
+          "mean": 3.85,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Claim 12 · Project-Specific Quality Factors",
+        "text": "Factors affecting code quality (defect occurrence) vary substantially from project to project.",
+        "type": "rating",
+        "total": 564,
+        "rating": {
+          "mean": 3.8,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Claim 13 · Runtime Assertions",
+        "text": "Using assertions (asserts) improves code quality and reduces defect occurrence.",
+        "type": "rating",
+        "total": 564,
+        "rating": {
+          "mean": 3.78,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Claim 14 · Static Analysis Tools",
+        "text": "The use of static analysis tools improves end-user software quality (fewer user-found defects).",
+        "type": "rating",
+        "total": 564,
+        "rating": {
+          "mean": 3.77,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Claim 6 · Static vs. Dynamic Typing",
+        "text": "Code written in a language with static typing (e.g., C#) tends to have fewer bugs than code written in a language with dynamic typing (e.g., Python).",
+        "type": "rating",
+        "total": 564,
+        "rating": {
+          "mean": 3.75,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Claim 7 · Strong Module Code Ownership",
+        "text": "Stronger code ownership (fewer developers owning a module or file) leads to better software quality.",
+        "type": "rating",
+        "total": 564,
+        "rating": {
+          "mean": 3.75,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Claim 4 · Project-Specific vs. General Experience",
+        "text": "When producing code with fewer defects, specific experience in the project matters more than overall general programming experience.",
+        "type": "rating",
+        "total": 564,
+        "rating": {
+          "mean": 3.5,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Claim 5 · Code Comments",
+        "text": "Well-commented code has fewer defects.",
+        "type": "rating",
+        "total": 564,
+        "rating": {
+          "mean": 3.4,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Claim 8 · Merge Commits",
+        "text": "Merge commits are buggier than other commits.",
+        "type": "rating",
+        "total": 564,
+        "rating": {
+          "mean": 3.4,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Claim 1 · Programming Language Choice (Most Polarized)",
+        "text": "Code quality (defect occurrence) depends significantly on which programming language is used (highest variance = 1.16 across respondents).",
+        "type": "rating",
+        "total": 564,
+        "rating": {
+          "mean": 3.17,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "maj": "Lean Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Claim 3 · Geographically Distributed Teams",
+        "text": "Geographically distributed teams produce code whose quality (defect occurrence) is just as good as co-located teams.",
+        "type": "rating",
+        "total": 564,
+        "rating": {
+          "mean": 2.86,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "maj": "Lean Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Claim 2 · Defect Fixes vs. New Features Risk",
+        "text": "Fixing defects is riskier (more likely to cause future defects) than adding new features.",
+        "type": "rating",
+        "total": 564,
+        "rating": {
+          "mean": 2.63,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "maj": "Disagree"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Academic Freedom, IHRA Definition, Post-Assad Syria Sanctions & Two-State Viability (Wave 8)",
+    "url": "https://criticalissues.umd.edu/sites/criticalissues.umd.edu/files/MESB%20Winter%202025%20Questionnaire.pdf",
+    "date": "February 19, 2025",
+    "discipline": "Political Science & IR",
+    "panel": "Middle East Scholar Barometer",
+    "source": "UMD Critical Issues Poll & GWU POMEPS (MESA / APSA MENA Scholars, N=614)",
+    "topics": [
+      "Middle East Politics",
+      "Academic Freedom",
+      "Sanctions & Diplomacy"
+    ],
+    "questions": [
+      {
+        "label": "Q1 · Academic Self-Censorship on Israel/Palestine",
+        "text": "Do you feel the need to self-censor when speaking about the Palestinian-Israeli issue in an academic or professional capacity?",
+        "consensus": {
+          "sa": 0,
+          "a": 467,
+          "u": 0,
+          "d": 147,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 614,
+          "p_sa": 0,
+          "p_a": 76,
+          "p_u": 0,
+          "p_d": 24,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q15 · Impact of Institutional IHRA Adoption on Research & Teaching",
+        "text": "Adopting the IHRA working definition of antisemitism at my institution would negatively impact my research or teaching (Agree = Negatively, Uncertain = Not affected, Disagree = Positively).",
+        "consensus": {
+          "sa": 0,
+          "a": 436,
+          "u": 104,
+          "d": 6,
+          "sd": 0,
+          "no": 68,
+          "dna": 0,
+          "total": 614,
+          "p_sa": 0,
+          "p_a": 71,
+          "p_u": 17,
+          "p_d": 1,
+          "p_sd": 0,
+          "p_no": 11,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q27 · Lifting U.S. Sanctions on Post-Assad Syria",
+        "text": "Following the fall of the Assad regime in Syria, the United States should immediately lift sanctions to address critical humanitarian needs rather than keeping sanctions or taking a wait-and-see approach.",
+        "consensus": {
+          "sa": 0,
+          "a": 454,
+          "u": 135,
+          "d": 6,
+          "sd": 0,
+          "no": 19,
+          "dna": 0,
+          "total": 614,
+          "p_sa": 0,
+          "p_a": 74,
+          "p_u": 22,
+          "p_d": 1,
+          "p_sd": 0,
+          "p_no": 3,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q20 · Two-State Solution No Longer Possible",
+        "text": "Achieving a sovereign Palestinian state alongside Israel within the 1967 territories is no longer possible (Agree = No longer possible, Uncertain = Possible but improbable, Disagree = Probable within 10 years).",
+        "consensus": {
+          "sa": 0,
+          "a": 332,
+          "u": 239,
+          "d": 31,
+          "sd": 0,
+          "no": 12,
+          "dna": 0,
+          "total": 614,
+          "p_sa": 0,
+          "p_a": 54,
+          "p_u": 39,
+          "p_d": 5,
+          "p_sd": 0,
+          "p_no": 2,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q25 · Prospect of a New Iran Nuclear Deal Replacing JCPOA",
+        "text": "A new nuclear agreement with Iran replacing the JCPOA is likely under the second Trump administration.",
+        "consensus": {
+          "sa": 12,
+          "a": 80,
+          "u": 86,
+          "d": 160,
+          "sd": 215,
+          "no": 61,
+          "dna": 0,
+          "total": 614,
+          "p_sa": 2,
+          "p_a": 13,
+          "p_u": 14,
+          "p_d": 26,
+          "p_sd": 35,
+          "p_no": 10,
+          "maj": "Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q22 · Characterizing Current Reality in Israel, West Bank & Gaza",
+        "text": "Which description comes closest to characterizing the current political reality in Israel, the West Bank, and Gaza?",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 614,
+        "options": [
+          {
+            "label": "A one-state reality akin to Apartheid",
+            "pct": 62
+          },
+          {
+            "label": "State of Israel with semi-permanent occupation of West Bank & Gaza",
+            "pct": 28
+          },
+          {
+            "label": "A one-state reality with inequality, not akin to Apartheid",
+            "pct": 4
+          },
+          {
+            "label": "State of Israel with temporary occupation",
+            "pct": 2
+          },
+          {
+            "label": "I don't know",
+            "pct": 2
+          },
+          {
+            "label": "Two unequal states",
+            "pct": 1
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Q28 · Most Likely Trajectory for Post-Assad Syria",
+        "text": "What is the most likely political outcome for the new Syrian regime over the next few years?",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 614,
+        "options": [
+          {
+            "label": "Stable but autocratic Islamist regime in a unitary Syria",
+            "pct": 44
+          },
+          {
+            "label": "I don't know",
+            "pct": 20
+          },
+          {
+            "label": "Partition of Syria into multiple entities",
+            "pct": 15
+          },
+          {
+            "label": "State failure and renewed civil war",
+            "pct": 15
+          },
+          {
+            "label": "Stable, democratic, unitary Syria",
+            "pct": 5
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Academic Boycotts, Campus Encampments & U.S. Middle East Policy Impact (Wave 7)",
+    "url": "https://criticalissues.umd.edu/sites/criticalissues.umd.edu/files/Spring2024MESB_final.pdf",
+    "date": "June 6, 2024",
+    "discipline": "Political Science & IR",
+    "panel": "Middle East Scholar Barometer",
+    "source": "UMD Critical Issues Poll & GWU POMEPS (MESA / APSA MENA Scholars, N=758)",
+    "topics": [
+      "U.S. Foreign Policy",
+      "Academic Boycotts & BDS",
+      "Higher Education"
+    ],
+    "questions": [
+      {
+        "label": "Q21B · U.S. Gaza Policy Impact on Global Standing",
+        "text": "The Biden administration's response to the Israel-Gaza war has had a positive (Agree) vs. negative (Disagree) impact on American standing in the world.",
+        "consensus": {
+          "sa": 0,
+          "a": 23,
+          "u": 76,
+          "d": 652,
+          "sd": 0,
+          "no": 7,
+          "dna": 0,
+          "total": 758,
+          "p_sa": 0,
+          "p_a": 3,
+          "p_u": 10,
+          "p_d": 86,
+          "p_sd": 0,
+          "p_no": 1,
+          "maj": "Strong Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q21A · U.S. Gaza Policy Impact on Middle East Interests",
+        "text": "The Biden administration's response to the Israel-Gaza war has had a positive (Agree) vs. negative (Disagree) impact on American interests in the Middle East.",
+        "consensus": {
+          "sa": 0,
+          "a": 53,
+          "u": 91,
+          "d": 599,
+          "sd": 0,
+          "no": 15,
+          "dna": 0,
+          "total": 758,
+          "p_sa": 0,
+          "p_a": 7,
+          "p_u": 12,
+          "p_d": 79,
+          "p_sd": 0,
+          "p_no": 2,
+          "maj": "Strong Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q16 · Boycott, Divestment & Sanctions (BDS) Movement",
+        "text": "Position on the BDS movement aimed at Israel (Strongly agree = Support unconditionally, Agree = Support under certain conditions, Strongly disagree = Oppose unconditionally).",
+        "consensus": {
+          "sa": 250,
+          "a": 387,
+          "u": 0,
+          "d": 0,
+          "sd": 99,
+          "no": 22,
+          "dna": 0,
+          "total": 758,
+          "p_sa": 33,
+          "p_a": 51,
+          "p_u": 0,
+          "p_d": 0,
+          "p_sd": 13,
+          "p_no": 3,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q18 · Academic Boycotts of Israeli Academic Institutions",
+        "text": "Support for academic boycotts of Israeli academic institutions (Strongly agree = Unconditionally, Agree = Under certain conditions, Strongly disagree = Oppose unconditionally).",
+        "consensus": {
+          "sa": 190,
+          "a": 326,
+          "u": 0,
+          "d": 0,
+          "sd": 220,
+          "no": 22,
+          "dna": 0,
+          "total": 758,
+          "p_sa": 25,
+          "p_a": 43,
+          "p_u": 0,
+          "p_d": 0,
+          "p_sd": 29,
+          "p_no": 3,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q14 · Campus Protest Encampments",
+        "text": "Position on American university campus encampments protesting the war in Gaza (Strongly agree = Support protests & goals, Agree = Support protests only, Disagree = Oppose protests/support goals, Strongly disagree = Oppose both).",
+        "consensus": {
+          "sa": 538,
+          "a": 91,
+          "u": 0,
+          "d": 45,
+          "sd": 30,
+          "no": 54,
+          "dna": 0,
+          "total": 758,
+          "p_sa": 71,
+          "p_a": 12,
+          "p_u": 0,
+          "p_d": 6,
+          "p_sd": 4,
+          "p_no": 7,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q24B · Likelihood of Effective U.S. Diplomacy",
+        "text": "The war in Israel and Gaza is likely to lead to effective U.S. diplomacy toward Israeli-Palestinian peace.",
+        "consensus": {
+          "sa": 8,
+          "a": 68,
+          "u": 0,
+          "d": 258,
+          "sd": 409,
+          "no": 15,
+          "dna": 0,
+          "total": 758,
+          "p_sa": 1,
+          "p_a": 9,
+          "p_u": 0,
+          "p_d": 34,
+          "p_sd": 54,
+          "p_no": 2,
+          "maj": "Strong Disagree"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Scholarly Speech Restrictions & Institutional Pressures in Middle East Studies (Wave 6)",
+    "url": "https://criticalissues.umd.edu/sites/criticalissues.umd.edu/files/November%202023%20MESB%20Results.pdf",
+    "date": "November 17, 2023",
+    "discipline": "Political Science & IR",
+    "panel": "Middle East Scholar Barometer",
+    "source": "UMD Critical Issues Poll & GWU POMEPS (MESA / APSA MENA Scholars, N=936)",
+    "topics": [
+      "Academic Freedom",
+      "Middle East Studies",
+      "University Governance"
+    ],
+    "questions": [
+      {
+        "label": "Q3 · Self-Censorship on Israel/Palestine",
+        "text": "Do you feel the need to self-censor when speaking about the Palestinian-Israeli issue in an academic or professional capacity?",
+        "consensus": {
+          "sa": 0,
+          "a": 724,
+          "u": 0,
+          "d": 212,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 936,
+          "p_sa": 0,
+          "p_a": 77.4,
+          "p_u": 0,
+          "p_d": 22.6,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q1 · Self-Censorship on the Middle East Broadly",
+        "text": "Do you feel the need to self-censor when speaking about the Middle East in an academic or professional capacity?",
+        "consensus": {
+          "sa": 0,
+          "a": 619,
+          "u": 0,
+          "d": 317,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 936,
+          "p_sa": 0,
+          "p_a": 66.1,
+          "p_u": 0,
+          "p_d": 33.9,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q6 · Direct Institutional Pressures or Restrictions",
+        "text": "Have you personally experienced new pressures or restrictions from your own academic institution on your ability to speak since October 7, 2023?",
+        "consensus": {
+          "sa": 0,
+          "a": 297,
+          "u": 0,
+          "d": 639,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 936,
+          "p_sa": 0,
+          "p_a": 31.7,
+          "p_u": 0,
+          "p_d": 68.3,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q4 · Primary Drivers of Academic Self-Censorship",
+        "text": "What are the primary reasons for limiting your speech about the Palestinian-Israeli issue in an academic or professional capacity?",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 936,
+        "options": [
+          {
+            "label": "Pressure from external advocacy groups",
+            "pct": 51.7
+          },
+          {
+            "label": "Campus culture or concerns about offending students",
+            "pct": 48.3
+          },
+          {
+            "label": "Concerns about discipline from academic administrators",
+            "pct": 38.7
+          },
+          {
+            "label": "Government legal restrictions on permissible speech",
+            "pct": 21.6
+          },
+          {
+            "label": "I do not feel a need to limit my speech",
+            "pct": 20.9
+          },
+          {
+            "label": "Concerns about affecting institutional fundraising",
+            "pct": 18.1
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Five-Nation Economists' Consensus: Trade, Price Controls, Rent Ceilings & Regulation (US, Germany, Switzerland, France, Austria)",
+    "url": "https://www.jstor.org/stable/556#micro-trade-regulation",
+    "date": "December 1, 1984",
+    "discipline": "Economics",
+    "panel": "Cross-National Economists (1984 AER)",
+    "source": "Frey, Pommerehne, Schneider & Gilbert (1984, American Economic Review — N=936)",
+    "topics": [
+      "International Trade",
+      "Price & Rent Controls",
+      "Microeconomic Policy"
+    ],
+    "questions": [
+      {
+        "label": "Proposition #1 · Tariffs and Import Quotas",
+        "text": "Tariffs and import quotas reduce general economic welfare (US: 79.2% A / 2.8% D; Germany: 69.6% A; Switzerland: 47.2% A; Austria: 43.9% A; France: 26.5% A).",
+        "type": "proviso",
+        "total": 918,
+        "proviso": {
+          "p_a": 58.1,
+          "p_ap": 31.4,
+          "p_d": 10.5,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Proposition #14 · Wage-Price Controls",
+        "text": "Wage-price controls should be used to control inflation.",
+        "type": "proviso",
+        "total": 927,
+        "proviso": {
+          "p_a": 9.9,
+          "p_ap": 20.9,
+          "p_d": 69.2,
+          "maj": "Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Proposition #23 · Oil Monopoly Power & Oil Shocks",
+        "text": "The fundamental cause of the rise in oil prices of the past five years is the monopoly power of the large oil companies.",
+        "type": "proviso",
+        "total": 919,
+        "proviso": {
+          "p_a": 9.5,
+          "p_ap": 21.5,
+          "p_d": 69,
+          "maj": "Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Proposition #11 · Vigorous Antitrust Enforcement",
+        "text": "Antitrust laws should be used vigorously to reduce monopoly power from its current level.",
+        "type": "proviso",
+        "total": 924,
+        "proviso": {
+          "p_a": 49.5,
+          "p_ap": 37.8,
+          "p_d": 12.7,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Proposition #5 · Flexible Exchange Rates",
+        "text": "Flexible exchange rates offer an effective international monetary arrangement (US: 60.3% A; Germany: 62.0% A; Switzerland: 52.3% A; France: 11.1% A).",
+        "type": "proviso",
+        "total": 913,
+        "proviso": {
+          "p_a": 49.2,
+          "p_ap": 36.9,
+          "p_d": 13.9,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Proposition #15 · Rent Ceilings & Housing Supply",
+        "text": "A ceiling on rents reduces the quantity and quality of housing available.",
+        "type": "proviso",
+        "total": 920,
+        "proviso": {
+          "p_a": 57.1,
+          "p_ap": 27.7,
+          "p_d": 15.2,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Proposition #4 · Cash vs. In-Kind Transfers",
+        "text": "Cash payments are superior to transfers-in-kind.",
+        "type": "proviso",
+        "total": 868,
+        "proviso": {
+          "p_a": 52.1,
+          "p_ap": 29.1,
+          "p_d": 18.8,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Proposition #26 · Consumer Protection Laws & Efficiency",
+        "text": "\"Consumer protection\" laws generally reduce economic efficiency.",
+        "type": "proviso",
+        "total": 923,
+        "proviso": {
+          "p_a": 13.8,
+          "p_ap": 23.9,
+          "p_d": 62.3,
+          "maj": "Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Proposition #7 · Minimum Wage & Youth Unemployment",
+        "text": "A minimum wage increases unemployment among young and unskilled workers (US: 66.4% A / 10.0% D; France: 16.7% A / 59.8% D).",
+        "type": "proviso",
+        "total": 920,
+        "proviso": {
+          "p_a": 42,
+          "p_ap": 25.9,
+          "p_d": 32.1,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Proposition #6 · Galbraith's \"Corporate State\"",
+        "text": "The \"Corporate State\" as depicted by Galbraith accurately describes the context and structure of advanced economies.",
+        "type": "proviso",
+        "total": 914,
+        "proviso": {
+          "p_a": 29.4,
+          "p_ap": 43.1,
+          "p_d": 27.5,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Proposition #21 · Deregulation & Economic Efficiency",
+        "text": "Reducing the influence of regulatory authorities (e.g., in air traffic) would improve the efficiency of the economy.",
+        "type": "proviso",
+        "total": 906,
+        "proviso": {
+          "p_a": 30.9,
+          "p_ap": 35,
+          "p_d": 34.1,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Proposition #17 · Effluent Taxes vs. Pollution Ceilings",
+        "text": "Effluent taxes represent a better approach to pollution control than imposition of pollution ceilings.",
+        "type": "proviso",
+        "total": 904,
+        "proviso": {
+          "p_a": 33.1,
+          "p_ap": 30.3,
+          "p_d": 36.6,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Proposition #27 · Curtailing Labor Union Power",
+        "text": "The economic power of labor unions should be significantly curtailed.",
+        "type": "proviso",
+        "total": 915,
+        "proviso": {
+          "p_a": 22.5,
+          "p_ap": 31.7,
+          "p_d": 45.8,
+          "maj": "Agree"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Five-Nation Economists' Consensus: Monetary Policy, Fiscal Stimulus & Redistribution (US, Germany, Switzerland, France, Austria)",
+    "url": "https://www.jstor.org/stable/556#macro-monetary-fiscal",
+    "date": "December 1, 1984",
+    "discipline": "Economics",
+    "panel": "Cross-National Economists (1984 AER)",
+    "source": "Frey, Pommerehne, Schneider & Gilbert (1984, American Economic Review — N=936)",
+    "topics": [
+      "Monetary Policy",
+      "Fiscal Policy",
+      "Income Redistribution"
+    ],
+    "questions": [
+      {
+        "label": "Proposition #9 · Fiscal Stimulus Below Full Employment",
+        "text": "Fiscal policy has a significant stimulative impact on a less than fully employed economy.",
+        "type": "proviso",
+        "total": 895,
+        "proviso": {
+          "p_a": 49,
+          "p_ap": 41.4,
+          "p_d": 9.6,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Proposition #22 · Cyclical vs. Annual Balanced Budget",
+        "text": "The federal budget should be balanced over the business cycle rather than yearly.",
+        "type": "proviso",
+        "total": 913,
+        "proviso": {
+          "p_a": 55.9,
+          "p_ap": 28.2,
+          "p_d": 15.9,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Proposition #24 · Legitimacy of Income Redistribution",
+        "text": "The redistribution of income in the developed industrial nations is a legitimate task for the government.",
+        "type": "proviso",
+        "total": 921,
+        "proviso": {
+          "p_a": 47.7,
+          "p_ap": 32.9,
+          "p_d": 19.4,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Proposition #3 · Money Supply vs. Interest Rate Target",
+        "text": "The money supply is a more important target than interest rates for monetary policy.",
+        "type": "proviso",
+        "total": 899,
+        "proviso": {
+          "p_a": 47.4,
+          "p_ap": 30.4,
+          "p_d": 22.2,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Proposition #16 · Fixed Money-Supply Growth Rule",
+        "text": "The central bank should be instructed to increase the money supply at a fixed rate.",
+        "type": "proviso",
+        "total": 903,
+        "proviso": {
+          "p_a": 15.8,
+          "p_ap": 29.7,
+          "p_d": 54.5,
+          "maj": "Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Proposition #20 · Central Bank Capacity for Constant Money Growth",
+        "text": "The central bank has the capacity to achieve a constant rate of growth of the money supply if it is so desired.",
+        "type": "proviso",
+        "total": 905,
+        "proviso": {
+          "p_a": 24.6,
+          "p_ap": 46.6,
+          "p_d": 28.8,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Proposition #19 · Reducing Government Spending",
+        "text": "The level of government spending should be reduced (disregarding expenditures for stabilization).",
+        "type": "proviso",
+        "total": 913,
+        "proviso": {
+          "p_a": 40.4,
+          "p_ap": 28.5,
+          "p_d": 31.1,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Proposition #10 · More Equal Income Distribution",
+        "text": "The distribution of income in the developed industrial nations should be more equal.",
+        "type": "proviso",
+        "total": 909,
+        "proviso": {
+          "p_a": 34.8,
+          "p_ap": 32.5,
+          "p_d": 32.7,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Proposition #25 · Short-Run Inflation-Unemployment Tradeoff",
+        "text": "In the short run, unemployment can be reduced by increasing the rate of inflation.",
+        "type": "proviso",
+        "total": 912,
+        "proviso": {
+          "p_a": 29.4,
+          "p_ap": 34.9,
+          "p_d": 35.7,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Proposition #8 · Indexing Income Tax Brackets for Inflation",
+        "text": "The government should index the income tax rate structure for inflation.",
+        "type": "proviso",
+        "total": 915,
+        "proviso": {
+          "p_a": 33.7,
+          "p_ap": 25.8,
+          "p_d": 40.5,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Proposition #13 · Negative Income Tax Welfare Reform",
+        "text": "The government should restructure the welfare system along lines of a \"negative income tax\".",
+        "type": "proviso",
+        "total": 889,
+        "proviso": {
+          "p_a": 29.5,
+          "p_ap": 30.4,
+          "p_d": 40.1,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Proposition #12 · Inflation as Primarily Monetary",
+        "text": "Inflation is primarily a monetary phenomenon.",
+        "type": "proviso",
+        "total": 913,
+        "proviso": {
+          "p_a": 23.4,
+          "p_ap": 29.5,
+          "p_d": 47.1,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Proposition #2 · Employer of Last Resort / Job Guarantee",
+        "text": "The government should be an employer of last resort and initiate a guaranteed job program.",
+        "type": "proviso",
+        "total": 911,
+        "proviso": {
+          "p_a": 19.3,
+          "p_ap": 30.7,
+          "p_d": 50,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Proposition #18 · Inflation-Indexed Government Bonds",
+        "text": "The government should issue an inflation-indexed security.",
+        "type": "proviso",
+        "total": 901,
+        "proviso": {
+          "p_a": 24.2,
+          "p_ap": 25,
+          "p_d": 50.8,
+          "maj": "Disagree"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Czech Economists on Fiscal Deficits, Taxation, Trade, Labor & Regulation",
+    "url": "https://doi.org/10.18267/j.pep.405",
+    "date": "December 1, 2011",
+    "discipline": "Economics",
+    "panel": "Czech Economists",
+    "source": "Daniel Šťastný (2011, Prague Economic Papers — Czech Economic Association, N=182)",
+    "topics": [
+      "Fiscal Policy",
+      "Labor & Housing Markets",
+      "Transition & EU Policy"
+    ],
+    "questions": [
+      {
+        "label": "Prop #1 · Economic Policy Reflects Economic Theory",
+        "text": "Real-world economic policy sufficiently reflects the insights of economic theory and recommendations made by economists without systematic distortion.",
+        "consensus": {
+          "sa": 0,
+          "a": 34,
+          "u": 0,
+          "d": 147,
+          "sd": 0,
+          "no": 1,
+          "dna": 0,
+          "total": 182,
+          "p_sa": 0,
+          "p_a": 18.7,
+          "p_u": 0,
+          "p_d": 80.8,
+          "p_sd": 0,
+          "p_no": 0.5,
+          "maj": "Strong Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #5 · Reducing the Government Budget Deficit",
+        "text": "The size of the government budget deficit should be lower (Agree = Lower, Uncertain = Unchanged, Disagree = Higher).",
+        "consensus": {
+          "sa": 0,
+          "a": 145,
+          "u": 23,
+          "d": 11,
+          "sd": 0,
+          "no": 3,
+          "dna": 0,
+          "total": 182,
+          "p_sa": 0,
+          "p_a": 79.7,
+          "p_u": 12.6,
+          "p_d": 6,
+          "p_sd": 0,
+          "p_no": 1.7,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #21 · University Student Cost-Sharing / Tuition",
+        "text": "The extent to which university students share the cost of university education should be higher (Agree = Higher, Uncertain = Unchanged, Disagree = Lower).",
+        "consensus": {
+          "sa": 0,
+          "a": 140,
+          "u": 34,
+          "d": 8,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 182,
+          "p_sa": 0,
+          "p_a": 76.9,
+          "p_u": 18.7,
+          "p_d": 4.4,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #8 · Reducing the Total Tax Burden",
+        "text": "The size of the total tax burden should be lower (Agree = Lower, Uncertain = Unchanged, Disagree = Higher).",
+        "consensus": {
+          "sa": 0,
+          "a": 134,
+          "u": 35,
+          "d": 11,
+          "sd": 0,
+          "no": 2,
+          "dna": 0,
+          "total": 182,
+          "p_sa": 0,
+          "p_a": 73.6,
+          "p_u": 19.2,
+          "p_d": 6,
+          "p_sd": 0,
+          "p_no": 1.2,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #6 · Reducing Government Expenditures",
+        "text": "The size of government expenditures should be lower (Agree = Lower, Uncertain = Unchanged, Disagree = Higher).",
+        "consensus": {
+          "sa": 0,
+          "a": 125,
+          "u": 32,
+          "d": 21,
+          "sd": 0,
+          "no": 4,
+          "dna": 0,
+          "total": 182,
+          "p_sa": 0,
+          "p_a": 68.7,
+          "p_u": 17.6,
+          "p_d": 11.5,
+          "p_sd": 0,
+          "p_no": 2.2,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #14 · Easing Employee Layoff Restrictions",
+        "text": "The legal difficulty with which employees can be laid off should be lower (Agree = Lower, Uncertain = Unchanged, Disagree = Higher).",
+        "consensus": {
+          "sa": 0,
+          "a": 114,
+          "u": 55,
+          "d": 10,
+          "sd": 0,
+          "no": 3,
+          "dna": 0,
+          "total": 182,
+          "p_sa": 0,
+          "p_a": 62.6,
+          "p_u": 30.2,
+          "p_d": 5.5,
+          "p_sd": 0,
+          "p_no": 1.7,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #15 · Reducing Legislated Labor Union Power",
+        "text": "The legislated power of labor unions should be lower (Agree = Lower, Uncertain = Unchanged, Disagree = Higher).",
+        "consensus": {
+          "sa": 0,
+          "a": 113,
+          "u": 60,
+          "d": 8,
+          "sd": 0,
+          "no": 1,
+          "dna": 0,
+          "total": 182,
+          "p_sa": 0,
+          "p_a": 62.1,
+          "p_u": 33,
+          "p_d": 4.4,
+          "p_sd": 0,
+          "p_no": 0.5,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #19 · Raising / Liberalizing Apartment Rent Caps",
+        "text": "The legislated maximum rent that can be charged for apartments should be higher / liberalized (Agree = Higher, Uncertain = Unchanged, Disagree = Lower).",
+        "consensus": {
+          "sa": 0,
+          "a": 112,
+          "u": 44,
+          "d": 22,
+          "sd": 0,
+          "no": 4,
+          "dna": 0,
+          "total": 182,
+          "p_sa": 0,
+          "p_a": 61.5,
+          "p_u": 24.2,
+          "p_d": 12.1,
+          "p_sd": 0,
+          "p_no": 2.2,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #20 · Reducing Agricultural Subsidies",
+        "text": "The extent to which farming is subsidized by government should be lower (Agree = Lower, Uncertain = Unchanged, Disagree = Higher).",
+        "consensus": {
+          "sa": 0,
+          "a": 105,
+          "u": 52,
+          "d": 25,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "total": 182,
+          "p_sa": 0,
+          "p_a": 57.7,
+          "p_u": 28.6,
+          "p_d": 13.7,
+          "p_sd": 0,
+          "p_no": 0,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #7 · Lowering the Marginal Income Tax Rate",
+        "text": "The marginal rate of the personal income tax should be lower (Agree = Lower, Uncertain = Unchanged, Disagree = Higher).",
+        "consensus": {
+          "sa": 0,
+          "a": 96,
+          "u": 61,
+          "d": 21,
+          "sd": 0,
+          "no": 4,
+          "dna": 0,
+          "total": 182,
+          "p_sa": 0,
+          "p_a": 52.7,
+          "p_u": 33.5,
+          "p_d": 11.5,
+          "p_sd": 0,
+          "p_no": 2.3,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #18 · Lowering the Legislated Minimum Wage",
+        "text": "The level of the legislated minimum wage should be lower (Agree = Lower, Uncertain = Unchanged, Disagree = Higher).",
+        "consensus": {
+          "sa": 0,
+          "a": 91,
+          "u": 63,
+          "d": 26,
+          "sd": 0,
+          "no": 2,
+          "dna": 0,
+          "total": 182,
+          "p_sa": 0,
+          "p_a": 50,
+          "p_u": 34.6,
+          "p_d": 14.3,
+          "p_sd": 0,
+          "p_no": 1.1,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #22 · Reducing Targeted Investment Incentives",
+        "text": "The extent to which government investment perks/incentives are used should be lower (Agree = Lower, Uncertain = Unchanged, Disagree = Higher).",
+        "consensus": {
+          "sa": 0,
+          "a": 91,
+          "u": 58,
+          "d": 32,
+          "sd": 0,
+          "no": 1,
+          "dna": 0,
+          "total": 182,
+          "p_sa": 0,
+          "p_a": 50,
+          "p_u": 31.9,
+          "p_d": 17.6,
+          "p_sd": 0,
+          "p_no": 0.5,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #2 · Lowering Trade Barriers (Tariffs & Quotas)",
+        "text": "The extent to which trade barriers (tariffs, quotas, etc.) are used should be lower (Agree = Lower, Uncertain = Unchanged, Disagree = Higher).",
+        "consensus": {
+          "sa": 0,
+          "a": 90,
+          "u": 68,
+          "d": 23,
+          "sd": 0,
+          "no": 1,
+          "dna": 0,
+          "total": 182,
+          "p_sa": 0,
+          "p_a": 49.5,
+          "p_u": 37.4,
+          "p_d": 12.6,
+          "p_sd": 0,
+          "p_no": 0.5,
+          "maj": "Lean Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #16 · Increasing Regulation of Illicit Drug Trade",
+        "text": "The extent to which trade in illicit drugs is regulated should be higher vs. lower (Agree = Higher, Uncertain = Unchanged, Disagree = Lower).",
+        "consensus": {
+          "sa": 0,
+          "a": 87,
+          "u": 52,
+          "d": 40,
+          "sd": 0,
+          "no": 3,
+          "dna": 0,
+          "total": 182,
+          "p_sa": 0,
+          "p_a": 47.8,
+          "p_u": 28.6,
+          "p_d": 22,
+          "p_sd": 0,
+          "p_no": 1.6,
+          "maj": "Lean Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #17 · Increasing Regulation of Human Organ Trade",
+        "text": "The extent to which trade in human organs is regulated should be higher vs. lower (Agree = Higher, Uncertain = Unchanged, Disagree = Lower).",
+        "consensus": {
+          "sa": 0,
+          "a": 83,
+          "u": 69,
+          "d": 26,
+          "sd": 0,
+          "no": 4,
+          "dna": 0,
+          "total": 182,
+          "p_sa": 0,
+          "p_a": 45.6,
+          "p_u": 37.9,
+          "p_d": 14.3,
+          "p_sd": 0,
+          "p_no": 2.2,
+          "maj": "Lean Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #12 · Increasing Consumer Protection Regulation",
+        "text": "The extent to which regulation is used to protect consumers should be higher vs. lower (Agree = Higher, Uncertain = Unchanged, Disagree = Lower).",
+        "consensus": {
+          "sa": 0,
+          "a": 81,
+          "u": 69,
+          "d": 29,
+          "sd": 0,
+          "no": 3,
+          "dna": 0,
+          "total": 182,
+          "p_sa": 0,
+          "p_a": 44.5,
+          "p_u": 37.9,
+          "p_d": 15.9,
+          "p_sd": 0,
+          "p_no": 1.7,
+          "maj": "Lean Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #3 · Lowering Antidumping Trade Proceedings",
+        "text": "The extent to which antidumping and similar trade-political proceedings against foreign producers are used should be lower (Agree = Lower, Uncertain = Unchanged, Disagree = Higher).",
+        "consensus": {
+          "sa": 0,
+          "a": 75,
+          "u": 58,
+          "d": 46,
+          "sd": 0,
+          "no": 3,
+          "dna": 0,
+          "total": 182,
+          "p_sa": 0,
+          "p_a": 41.2,
+          "p_u": 31.9,
+          "p_d": 25.3,
+          "p_sd": 0,
+          "p_no": 1.6,
+          "maj": "Mixed"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #11 · Increasing Environmental Regulation",
+        "text": "The extent to which environmental regulation is used should be higher vs. lower (Agree = Higher, Uncertain = Unchanged, Disagree = Lower).",
+        "consensus": {
+          "sa": 0,
+          "a": 72,
+          "u": 58,
+          "d": 46,
+          "sd": 0,
+          "no": 6,
+          "dna": 0,
+          "total": 182,
+          "p_sa": 0,
+          "p_a": 39.6,
+          "p_u": 31.9,
+          "p_d": 25.3,
+          "p_sd": 0,
+          "p_no": 3.2,
+          "maj": "Mixed"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #4 · Policy Attention to Balance-of-Trade Deficit",
+        "text": "The amount of attention paid by policymakers to the balance-of-trade deficit should be higher vs. lower (Agree = Higher, Uncertain = Unchanged, Disagree = Lower).",
+        "consensus": {
+          "sa": 0,
+          "a": 58,
+          "u": 88,
+          "d": 34,
+          "sd": 0,
+          "no": 2,
+          "dna": 0,
+          "total": 182,
+          "p_sa": 0,
+          "p_a": 31.9,
+          "p_u": 48.4,
+          "p_d": 18.7,
+          "p_sd": 0,
+          "p_no": 1,
+          "maj": "Uncertain"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #13 · Antitrust Authority Intervention",
+        "text": "The extent to which the antitrust authority interferes with the economy should be higher vs. lower (Agree = Higher, Uncertain = Unchanged, Disagree = Lower).",
+        "consensus": {
+          "sa": 0,
+          "a": 52,
+          "u": 86,
+          "d": 42,
+          "sd": 0,
+          "no": 2,
+          "dna": 0,
+          "total": 182,
+          "p_sa": 0,
+          "p_a": 28.6,
+          "p_u": 47.3,
+          "p_d": 23.1,
+          "p_sd": 0,
+          "p_no": 1,
+          "maj": "Uncertain"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #10 · Central Bank Inflation Target",
+        "text": "The level of the inflation target set by the central bank should be higher vs. lower (Agree = Higher, Uncertain = Unchanged [74.2%], Disagree = Lower).",
+        "consensus": {
+          "sa": 0,
+          "a": 18,
+          "u": 135,
+          "d": 25,
+          "sd": 0,
+          "no": 4,
+          "dna": 0,
+          "total": 182,
+          "p_sa": 0,
+          "p_a": 9.9,
+          "p_u": 74.2,
+          "p_d": 13.7,
+          "p_sd": 0,
+          "p_no": 2.2,
+          "maj": "Uncertain"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #9 · Money Supply Growth Rate",
+        "text": "The rate of money supply growth should be higher vs. lower (Agree = Higher, Uncertain = Unchanged [74.2%], Disagree = Lower).",
+        "consensus": {
+          "sa": 0,
+          "a": 17,
+          "u": 135,
+          "d": 25,
+          "sd": 0,
+          "no": 5,
+          "dna": 0,
+          "total": 182,
+          "p_sa": 0,
+          "p_a": 9.3,
+          "p_u": 74.2,
+          "p_d": 13.7,
+          "p_sd": 0,
+          "p_no": 2.8,
+          "maj": "Uncertain"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Global Environmental & Natural Resource Economists on Market Failures, Carbon Pricing & Sustainability",
+    "url": "https://sassa.unl.edu/do-environmental-and-natural-resource-economists-around-world-agree-more-you-might-think/",
+    "date": "August 5, 2025",
+    "discipline": "Economics",
+    "panel": "Environmental & Resource Economists",
+    "source": "Kosnik & Banerjee (UNL / Global ENRE Professional Survey, N=193)",
+    "topics": [
+      "Environmental Economics",
+      "Emissions Pricing",
+      "Natural Resources"
+    ],
+    "questions": [
+      {
+        "label": "Multi-Use Forest Management",
+        "text": "Forests should be managed for multiple uses rather than a single objective.",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 193,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 91.8,
+            "count": 177
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 8.2,
+            "count": 16
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Intergenerational Sustainability",
+        "text": "Natural resource management should meet the needs of the current generation without compromising the ability of future generations to meet their own needs.",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 193,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 90.3,
+            "count": 174
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 9.7,
+            "count": 19
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Biodiversity Conservation Priority",
+        "text": "Protecting biological diversity is a major environmental and economic concern.",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 193,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 86.2,
+            "count": 166
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 13.8,
+            "count": 27
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Environmental Justice Policy",
+        "text": "Government policy action is needed to address environmental justice issues.",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 193,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 85.2,
+            "count": 164
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 14.8,
+            "count": 29
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Unregulated Markets & Public Goods Failure",
+        "text": "Unregulated markets fail to provide public goods in socially optimal quantities (>84% disagreed that unregulated markets provide optimal public goods).",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 193,
+        "options": [
+          {
+            "label": "Agree (market failure)",
+            "pct": 84,
+            "count": 162
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 16,
+            "count": 31
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Addressing Climate Change",
+        "text": "Addressing anthropogenic climate change is a major policy concern.",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 193,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 81.6,
+            "count": 157
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 18.4,
+            "count": 36
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Individual Transferable Fishery Quotas (ITQs)",
+        "text": "Transferable fishery quotas (ITQs) are more economically efficient for managing fishery resources than open-access regimes.",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 193,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 81,
+            "count": 156
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 19,
+            "count": 37
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Tragedy of the Commons in Common-Pool Resources",
+        "text": "Unregulated common-pool resources face the classic \"tragedy of the commons\" overexploitation problem.",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 193,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 76,
+            "count": 147
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 24,
+            "count": 46
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Emissions Taxes & Tradable Permits vs. Standards",
+        "text": "Marketable permits or emissions taxes are more economically efficient for regulating pollution than uniform command-and-control standards.",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 193,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 73.1,
+            "count": 141
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 26.9,
+            "count": 52
+          }
+        ],
+        "quotes": []
+      }
+    ]
   }
 ]

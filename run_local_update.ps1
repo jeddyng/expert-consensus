@@ -19,7 +19,7 @@ foreach ($candidate in @('py', 'python3', 'python')) {
 
 if ($pyCmd) {
   Write-Host "Running polite sequential scrapers via $pyCmd..." -ForegroundColor Cyan
-  & $pyCmd run_scrapers.py --sources clark,fa,blw,trip,kof,esa
+  & $pyCmd run_scrapers.py --sources clark,fa,blw,trip,mesb,kof,esa
   Write-Host "Rebuilding docs/index.html and docs/polls.json..." -ForegroundColor Cyan
   & $pyCmd build_site.py
 } else {
