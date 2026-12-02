@@ -48,7 +48,6 @@ PANEL_COHORTS = {
     'PhilPapers Survey': 'philosophers',
     'APS / Physics Magazine': 'physicists',
     'Nature Quantum Survey': 'quantum physicists & researchers',
-    'APS Physics Community': 'APS physicists',
     'ASA Sociologists': 'ASA sociological theorists',
     'US University Sociologists': 'US sociologists',
     'US Anthropologists': 'US anthropologists',
@@ -172,6 +171,31 @@ PANEL_COHORTS = {
     'CNTI Global Journalists AI Survey': 'journalists across 63 countries (N = 433)',
     'Media Insight Project (API / AP-NORC)': 'newsroom journalists (N = 1,127) paired with U.S. adults (N = 2,019)',
     'IFCN / Poynter Fact-Checkers': 'IFCN Code of Principles signatory fact-checkers across 71 countries (n = 141)',
+    'Happiness Research (Delphi)': 'empirical happiness researchers (n = 14, EHERO 3-round Delphi)',
+    'Well-Being & Income Research': 'empirical well-being researchers across large-scale experience sampling and preregistered reviews',
+    'Political Polarization Intervention Mega-Study': 'polarization academics (n = 98) & practitioners (n = 51) evaluating 25 interventions (N = 32,059)',
+    'I/O Psychology (Sackett & Selection Panels)': 'industrial-organizational psychologists & HR practitioners across meta-analyses and 5 countries',
+    'Loneliness & Social Isolation Delphi': 'international loneliness, belonging & social prescribing Delphi panels',
+    'Gender-Affirming & Pediatric Clinicians': 'general pediatricians, WPATH SOC-8 consensus panels & WHO ICD-11 clinical experts',
+    'Astrobiology Consensus Panel': 'astrobiologists (N = 521) and non-astrobiologist scientists (N = 534)',
+    'Academic Biologists (Life Beginning Survey)': 'academic biologists across 1,058 institutions worldwide (N = 5,577)',
+    'Education & Neuromyths Panel': 'educators across 25 countries (41 surveys, N = 23,424 teachers)',
+    'Austrian Economists (Frey et al.)': 'Austrian academic and policy economists (N = 88–91)',
+    'Elite Scientists Religion Survey (NAS)': 'U.S. National Academy of Sciences members (1914–1998)',
+    'Metascience & Reproducibility Surveys': 'natural and biomedical researchers (Nature N = 1,576; Biomedical follow-up N = 1,630)',
+    'Forensic Science Validity (PCAST & Jurors)': 'U.S. PCAST scientific working group and forensic juror calibration studies',
+    'Canine Therapy & Welfare Specialists': 'canine-assisted psychotherapy experts (N = 40) & UK canine welfare Delphi specialists',
+    'Cornell Health Policy Insight Panel': 'leading U.S. health-policy researchers and economists (Cornell HPIP, N = 58–61 per poll)',
+    'Venezuela Economists Panel (Prodavinci)': 'Venezuelan academic and policy economists (Prodavinci Panel, N = 24–35)',
+    'Turkish Economists (Çevik & Umutlu)': 'academic economists at Turkish universities (n = 438)',
+    'Mexican Economists (Andere et al.)': 'economic science academics in Mexico (N = 265)',
+    'ITIF / GTIPA Think Tanks': 'global innovation and trade policy think tanks across 25 countries (N = 32)',
+    'Council on Foreign Relations (Pew / CFR)': 'Council on Foreign Relations members (N = 1,838) paired with U.S. public (N = 2,003)',
+    'U.S. Sworn Police Officers (Pew Research)': 'U.S. sworn police officers across 54 departments (N = 7,917) paired with U.S. adults (N = 4,538)',
+    'U.S. K–12 Teachers (Pew Research)': 'U.S. public K–12 teachers (N = 2,531) paired with U.S. teens (N = 1,453)',
+    'U.S. Military Veterans (Pew Research)': 'U.S. military veterans (N = 1,284) paired with U.S. general public (N = 1,087)',
+    'INET International Economists': 'international economists across 19 countries (N = 2,263–2,396)',
+    'U.S. College Provosts (Gallup / IHE)': 'U.S. college and university chief academic officers / provosts (N = 475)',
 }
 
 PANEL_SOURCE_TYPES = {
@@ -256,6 +280,31 @@ PANEL_SOURCE_TYPES = {
     'CNTI Global Journalists AI Survey': 'academic',
     'Media Insight Project (API / AP-NORC)': 'academic',
     'IFCN / Poynter Fact-Checkers': 'practitioner',
+    'Happiness Research (Delphi)': 'academic',
+    'Well-Being & Income Research': 'academic',
+    'Political Polarization Intervention Mega-Study': 'academic',
+    'I/O Psychology (Sackett & Selection Panels)': 'academic',
+    'Loneliness & Social Isolation Delphi': 'academic',
+    'Gender-Affirming & Pediatric Clinicians': 'practitioner',
+    'Astrobiology Consensus Panel': 'academic',
+    'Academic Biologists (Life Beginning Survey)': 'academic',
+    'Education & Neuromyths Panel': 'practitioner',
+    'Austrian Economists (Frey et al.)': 'academic',
+    'Elite Scientists Religion Survey (NAS)': 'academic',
+    'Metascience & Reproducibility Surveys': 'academic',
+    'Forensic Science Validity (PCAST & Jurors)': 'clearinghouse',
+    'Canine Therapy & Welfare Specialists': 'practitioner',
+    'Cornell Health Policy Insight Panel': 'academic',
+    'Venezuela Economists Panel (Prodavinci)': 'academic',
+    'Turkish Economists (Çevik & Umutlu)': 'academic',
+    'Mexican Economists (Andere et al.)': 'academic',
+    'ITIF / GTIPA Think Tanks': 'practitioner',
+    'Council on Foreign Relations (Pew / CFR)': 'practitioner',
+    'U.S. Sworn Police Officers (Pew Research)': 'practitioner',
+    'U.S. K–12 Teachers (Pew Research)': 'practitioner',
+    'U.S. Military Veterans (Pew Research)': 'practitioner',
+    'INET International Economists': 'academic',
+    'U.S. College Provosts (Gallup / IHE)': 'practitioner',
 }
 
 
@@ -864,6 +913,12 @@ a:hover {
   background: #eef6f0;
   border-color: #c5e1cd;
   color: #14532d;
+}
+
+.source-pill.shift {
+  background: #f5f3ff;
+  border-color: #ddd6fe;
+  color: #5b21b6;
 }
 
 .copy-link-btn {
@@ -1671,6 +1726,7 @@ a:hover {
         <option value="nonlikert">Multi-choice or scale</option>
         <option value="evidence">Empirical clearinghouses</option>
         <option value="practitioner">Practitioner surveys</option>
+        <option value="reversal">Consensus shifts &amp; reversals</option>
       </select>
       <select class="ctrl-select" id="sort-select" aria-label="Sort polls">
         <option value="newest">Newest first</option>
@@ -1797,7 +1853,6 @@ const PANEL_LABELS = {
   'PhilPapers Survey': 'PhilPapers 2020 Survey (Bourget & Chalmers)',
   'APS / Physics Magazine': 'Big Mysteries Survey (Afshordi, Halper, Rini & Schirber)',
   'Nature Quantum Survey': 'Nature Quantum Centenary Survey (Gibney 2025)',
-  'APS Physics Community': 'APS Public Engagement Member Survey',
   'ASA Sociologists': 'ASA Sociological Theorists (Horowitz et al. 2014)',
   'US University Sociologists': 'US University Sociologists (Horowitz et al. 2018)',
   'US Anthropologists': 'US Graduate Anthropologists (Horowitz et al. 2019)',
@@ -1915,6 +1970,31 @@ const PANEL_LABELS = {
   'CNTI Global Journalists AI Survey': 'CNTI Global Journalists, Technology & AI Survey',
   'Media Insight Project (API / AP-NORC)': 'Media Insight Project (API / AP-NORC) Journalists vs. Public',
   'IFCN / Poynter Fact-Checkers': 'IFCN / Poynter State of the Fact-Checkers (2025/2026)',
+  'Happiness Research (Delphi)': 'Ways to Greater Happiness (Veenhoven Delphi)',
+  'Well-Being & Income Research': 'Well-Being & Income Research (Killingsworth/Kahneman/Folk & Dunn)',
+  'Political Polarization Intervention Mega-Study': 'Strengthening Democracy Challenge (Science 2024)',
+  'I/O Psychology (Sackett & Selection Panels)': 'I/O Psychology Selection Validity (Sackett 2023 & 5-Country Myths)',
+  'Loneliness & Social Isolation Delphi': 'Loneliness, Belonging & Social Prescribing Delphis',
+  'Gender-Affirming & Pediatric Clinicians': 'Pediatricians, WPATH SOC-8 & ICD-11 Gender Care',
+  'Astrobiology Consensus Panel': 'Astrobiologists Consensus (Vickers et al. 2025)',
+  'Academic Biologists (Life Beginning Survey)': 'Academic Biologists on Human Life Beginning (Jacobs)',
+  'Education & Neuromyths Panel': 'Education Neuromyths Across 25 Countries (IQMetrics / Macdonald)',
+  'Austrian Economists (Frey et al.)': 'Austrian Economists Doctrinal Survey (Frey et al. Empirica)',
+  'Elite Scientists Religion Survey (NAS)': 'U.S. NAS Elite Scientists on God & Immortality (1914–1998)',
+  'Metascience & Reproducibility Surveys': 'Nature 2016 & Biomedical Reproducibility Surveys',
+  'Forensic Science Validity (PCAST & Jurors)': 'PCAST 2016 Forensic Science Validity & Juror Calibration',
+  'Canine Therapy & Welfare Specialists': 'Canine-Assisted Psychotherapy & UK Canine Welfare Delphis',
+  'Cornell Health Policy Insight Panel': 'Cornell Health Policy Insight Panel (2026)',
+  'Venezuela Economists Panel (Prodavinci)': 'Prodavinci Venezuela Economists Panel',
+  'Turkish Economists (Çevik & Umutlu)': 'Turkish University Economists (Çevik & Umutlu Dec 2024)',
+  'Mexican Economists (Andere et al.)': 'Mexican Academic Economists (Andere et al. 2020)',
+  'ITIF / GTIPA Think Tanks': 'ITIF / GTIPA Global Think Tanks (Sept 2026)',
+  'Council on Foreign Relations (Pew / CFR)': 'Pew & Council on Foreign Relations Survey (2013)',
+  'U.S. Sworn Police Officers (Pew Research)': 'Pew Behind the Badge: Sworn Police Officers vs. Public',
+  'U.S. K–12 Teachers (Pew Research)': 'Pew Research U.S. K–12 Teachers vs. Teens (2024)',
+  'U.S. Military Veterans (Pew Research)': 'Pew Research U.S. Military Veterans vs. Public (2019)',
+  'INET International Economists': 'INET International Economists on Pew Propositions (2025)',
+  'U.S. College Provosts (Gallup / IHE)': 'Gallup & Inside Higher Ed Provosts Survey (2019)',
 };
 
 const PANEL_COHORTS = __PANEL_COHORTS_JSON__;
@@ -2538,6 +2618,8 @@ function getFiltered() {
         if (!d.questions.some(q => q.type === 'evidence')) return false;
       } else if (consensusFilter === 'practitioner') {
         if ((d.sourceType || PANEL_SOURCE_TYPES[d.panel] || 'academic') !== 'practitioner') return false;
+      } else if (consensusFilter === 'reversal') {
+        if (!d.consensusShift) return false;
       } else if (consensusFilter === 'nonlikert') {
         const ok = d.questions.some(q => q.type === 'categorical' || q.type === 'open' || q.type === 'rating' || q.type === 'evidence' || (q.options && q.options.length));
         if (!ok) return false;
@@ -2717,6 +2799,7 @@ function renderPolls(highlightSlug = '') {
         <a href="${wa}" target="_blank" rel="noopener">Web Archive</a>
         <button type="button" class="copy-link-btn" data-slug="${d._slug}">Copy link</button>
         <span class="source-pill ${st}">${escapeHtml(stLabel)}</span>
+        ${d.consensusShift ? '<span class="source-pill shift">Consensus shift</span>' : ''}
       </div>
       ${qsHtml}
     </article>`;

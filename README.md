@@ -14,9 +14,9 @@ A lot of the best expert consensus surveys and empirical policy clearinghouses a
 
 ## Archive Coverage
 
-Currently consolidates **1,006 surveys**, **3,007 propositions & causal policy evaluations**, and **3,622 expert quotes** across **14 disciplines** and **148 panels** (strictly experts-only; short-term calendar forecasts and lay/public/patient samples excluded):
+Currently consolidates **1,063 surveys**, **3,186 propositions & causal policy evaluations**, and **3,748 expert quotes** across **14 discipline sections** and **172 unique panels** (strictly experts-only; short-term calendar forecasts and lay/public/patient samples excluded):
 
-### 1. Economics (27 Panels)
+### 1. Economics (34 Panels)
 - **US, Europe, and Finance** — [Kent A. Clark Center Forum (IGM)](https://kentclarkcenter.org/) *(timeless policy & causal claims; short-term calendar forecasts excluded)*
 - **FT–Booth Macro** — [FT–Booth US Macroeconomists Survey](https://kentclarkcenter.org/ft-booth-us-macroeconomists-survey/) *(substantive monetary, fiscal & regulatory waves across 2021–2026; pure GDP/inflation/rate forecasts excluded)*
 - **AEA Policy Surveys (1990–2021)** — [Geide-Stevenson & La Parra-Pérez (2021)](https://www.aeaweb.org/conference/2022/preliminary/paper/HBhGyFD7), [Whaples (2009)](https://econjwatch.org/articles/the-policy-views-of-american-economic-association-members-the-results-of-a-new-survey), and [Davis & Figgins (2009)](https://econjwatch.org/articles/do-economists-believe-american-democracy-is-working)
@@ -24,7 +24,13 @@ Currently consolidates **1,006 surveys**, **3,007 propositions & causal policy e
 - **Social Discounting Survey** — [Drupp, Freeman, Groom & Nesje (2018, *AEJ: Economic Policy*)](https://www.aeaweb.org/articles?id=10.1257/pol.20150294) *(N=185 intergenerational discounting specialists)*
 - **NYU Policy Integrity Climate Economists** — Howard & Sylvan (*Ecological Economics*, PhD climate economists on carbon pricing & growth drag)
 - **Cross-National Economists (1984 AER)** — [Frey, Pommerehne, Schneider & Gilbert (1984, *American Economic Review*)](https://www.jstor.org/stable/556) *(N=936 economists across US, Germany, Switzerland, France & Austria)*
-- **Global Economists (19-Country Survey)** — [Javdani & Chang (2023, *Cambridge Journal of Economics*)](https://academic.oup.com/cje/article/47/2/309/7059535) *(N=2,425 economists across 19 countries on content vs. source objectivity)*
+- **Global Economists (19-Country Survey)** — [Javdani & Chang (2023, *Cambridge Journal of Economics*)](https://academic.oup.com/cje/article/47/2/309/7059535) *(N=2,425 economists across 19 countries on all 15 mainstream & author-attribution propositions)*
+- **INET International Economists** — [Javdani & Chang / INET Economists Panel (2025, N=2,263–2,396)](https://www.ineteconomics.org/perspectives/blog/economists-agree-on-what-they-think-about-regulation-and-discrimination-or-do-they) *(business regulation, corporate power, systemic discrimination & meritocracy)*
+- **Austrian Economists (Frey et al.)** — [Frey, Pommerehne, Schneider & Gilbert (1983, *Empirica*, N=91)](https://www.bsfrey.ch/wp-content/uploads/2021/08/quot-homines-tot-sententiae-a-survey-among-austrian-economists.pdf) *(Austrian vs. neoclassical microeconomics, monetarism & public enterprises)*
+- **Venezuela Economists Panel (Prodavinci)** — [Prodavinci Panel de Expertos (11 propositions, N=35)](https://prodavinci.com/panelexpertos/) *(sovereign debt restructuring, hyperinflation, dollarization, IMF & PDVSA oil reform)*
+- **Turkish Economists (Çevik & Umutlu)** — [Çevik & Umutlu (Dec 2024, *Economics & Politics*, n=438)](https://doi.org/10.1111/ecpo.12287) *(neoclassical methodology, state intervention & growth trade-offs)*
+- **Mexican Economists (Andere et al.)** — [Andere, Ortiz & Valdés (2020, N=265)](https://doi.org/10.1515/ev-2019-0023) *(minimum wage, antitrust, trade & methodological pluralism)*
+- **ITIF / GTIPA Think Tanks** — [ITIF / GTIPA Global Innovation Policy Survey (Sep 2026, N=32)](https://itif.org/publications/2026/09/14/global-innovation-policy-survey-results/) *(trade pessimism, U.S.–China rivalry, AI–biotech, green tech & nuclear fusion)*
 - **Environmental & Resource Economists** — [Kosnik & Banerjee (2025, UNL / Global ENRE Survey)](https://sassa.unl.edu/do-environmental-and-natural-resource-economists-around-world-agree-more-you-might-think/) *(N=193 specialists worldwide)* & [Frey, Schneider & Pommerehne (1983, *ZfU*, N=711 across US, Germany, France, Switzerland & Austria on effluent taxes)](https://www.bsfrey.ch/wp-content/uploads/2021/08/effluent-taxes-and-economists-a-love-affaire.pdf)
 - **UK** — [CfM–NIESR Survey](https://www.cfmsurvey.org/surveys)
 - **Economics Observatory (Clark vs. Public)** — Dual-bar comparisons of Clark Center economists vs. UK/US public attitudes
@@ -52,10 +58,12 @@ Currently consolidates **1,006 surveys**, **3,007 propositions & causal policy e
 - **SMU Fair Value Survey** — [SMU / ISCA / IVAS *In Fair Value We Trust, or Not?* (2016, N>700)](https://news.smu.edu.sg/news/2016/11/09/fair-value-we-trust-or-not)
 - **Accounting Faculty (KPMG–AAA)** — [US Accounting Faculty on IFRS vs. US GAAP (N=232)](https://www.cpajournal.com/2010/06/01/why-are-accounting-professors-hesitant-to-implement-ifrs/)
 
-### 3. Political Science & International Relations (6 Panels)
+### 3. Political Science & International Relations (8 Panels)
 - **Foreign Affairs** — [Foreign Affairs *Ask the Experts*](https://www.foreignaffairs.com/browse/ask-the-experts) *(with named scholar quotes)*
 - **Bright Line Watch** — [Bright Line Watch US Political Scientist Surveys](https://brightlinewatch.org/survey-data-and-replication-material/)
-- **TRIP IR Panel** — [William & Mary TRIP Snap Polls & Global Faculty Surveys](https://trip.wm.edu/research/snap-polls) *(through Snap Poll XXIV, Iran, Taiwan, Ukraine & no-fly zone IR vs. public splits)*
+- **TRIP IR Panel** — [William & Mary TRIP Snap Polls & 2006–2017 U.S. Faculty Surveys](https://trip.wm.edu/research/snap-polls) *(IR paradigm shifts across Realism, Constructivism & Liberalism plus Snap Poll XXIV foreign-policy crises)*
+- **Council on Foreign Relations (Pew / CFR)** — [Pew & CFR *America's Place in the World VI* (2013, N=1,838 vs. U.S. public)](https://www.pewresearch.org/politics/2013/12/03/section-6-views-of-council-on-foreign-relations-members/) *(global leadership, NSA surveillance, Snowden leaks & Middle East stability)*
+- **U.S. Military Veterans (Pew Research)** — [Pew Research Veterans Survey (2019, N=1,284 veterans vs. public)](https://www.pewresearch.org/social-trends/2019/07/10/trump-draws-stronger-support-from-veterans-than-from-the-public-on-leadership-of-u-s-military/) *(Afghanistan, Iraq & Syria wars, NATO alliances & border deployment)*
 - **Middle East Scholar Barometer** — [UMD Critical Issues Poll & GWU POMEPS](https://criticalissues.umd.edu/middle-east-scholar-barometer)
 - **CSIS ChinaPower Expert Survey** — 2022, 2024 & 2026 Taiwan/China expert panels (incl. dual U.S. vs. Taiwan expert tracks)
 - **Defense Priorities Taiwan Survey** — [Kavanagh (Sep 2025, N=51 US security & defense experts on Taiwan intervention trade-offs, nuclear risk & strategic stakes)](https://www.defensepriorities.org/explainers/will-the-us-go-to-war-over-taiwan-interpreting-the-results-of-an-expert-survey/)
@@ -68,7 +76,7 @@ Currently consolidates **1,006 surveys**, **3,007 propositions & causal policy e
 - **Gun Policy Experts (RAND)** — RAND Gun Policy in America researcher & policy-effect panels
 - **NBER SNAP Nutrition Experts** — Economics & public health researchers on excluding sugar-sweetened beverages from SNAP
 
-### 5. Law & Legal Theory (7 Panels)
+### 5. Law & Legal Theory (8 Panels)
 - **US Law Professors** — [Martinez & Tobia (2023, *Georgetown Law Journal*, N=512)](https://www.law.georgetown.edu/georgetown-law-journal/in-print/volume-112/volume-112-issue-1-october-2023/what-do-law-professors-believe-about-the-law/)
 - **BLW Legal Panel** — [Bright Line Watch Law Professors & Judges (N=292)](https://brightlinewatch.org/survey-data-and-replication-material/)
 - **Global Law Professors** — [Martínez & Winter (2021, *SSRN* 3931304, N=516)](https://doi.org/10.2139/ssrn.3931304)
@@ -76,16 +84,21 @@ Currently consolidates **1,006 surveys**, **3,007 propositions & causal policy e
 - **Federal Judges (FJC Evidence Rules)** — [Federal Judicial Center on Fed. R. Evid. 801(d)(1)(B) (2012, N=506)](https://www.fjc.gov/sites/default/files/2012/Rule801d1B.pdf)
 - **Congressional Drafters (Gluck & Bressman)** — [Bressman & Gluck (*Stanford Law Review* Part II, 2014, N=137)](https://www.stanfordlawreview.org/wp-content/uploads/sites/3/2014/04/66_Stan._L._Rev._725_Bressman_Gluck.pdf)
 - **Software IP Attorneys vs. Developers** — [Oz (1998, *Information & Management*, N=240)](https://d1wqtxts1xzle7.cloudfront.net/53223438/1-s2.0-S0378720698000512-main.pdf)
+- **Forensic Science Validity (PCAST & Jurors)** — [PCAST Forensic Science Report (2016) & Juror Reliability Study (2022)](https://obamawhitehouse.archives.gov/sites/default/files/microsites/ostp/PCAST/pcast_forensic_science_report_final.pdf) *(bite-mark, hair, footwear, latent fingerprints & DNA validity vs. juror beliefs)*
 
 ### 6. Philosophy (1 Panel)
 - **PhilPapers 2020 Survey** — [Bourget & Chalmers (2020/2023, N=1,785 philosophers)](https://survey2020.philpeople.org/survey/results/all) *(all **100/100** questions: 40 core + 60 additional questions across Parts I–XI)*
 
-### 7. Physics & Natural Sciences (3 Panels)
+### 7. Physics, Natural Sciences & Metascience (6 Panels)
 - **APS / Physics Magazine ("Big Mysteries Survey")** — [Afshordi, Halper, Rini & Schirber (May 2026, arXiv:2605.11058, N=1,675 physicists)](https://arxiv.org/abs/2605.11058)
 - **Nature Quantum Survey** — [Elizabeth Gibney (*Nature*, July 2025, N=1,101 quantum researchers)](https://www.nature.com/articles/d41586-025-02342-y)
-- **APS Physics Community** — [APS Member Survey on Public Engagement (2022, N=2,208)](https://www.aps.org/initiatives/science-trust/public-engagement-survey)
+- **Astrobiology Consensus Panel** — [Vickers et al. (2025, *Nature Astronomy* / arXiv, N=521 astrobiologists)](https://arxiv.org/abs/2501.05965) *(extraterrestrial basic, complex & intelligent life probabilities)*
+- **Elite Scientists Religion Survey (NAS)** — [Larson & Witham (1998, *Nature*, 1914–1998 National Academy of Sciences members)](https://www.nature.com/articles/28478) *(1914 -> 1933 -> 1998 consensus shift on personal God & immortality)*
+- **Metascience & Reproducibility Surveys** — [Baker (*Nature*, 2016, N=1,576) & BMC Reproducibility Survey (`PMC11537370`)](https://www.nature.com/articles/533452a) *(reproducibility crisis verdicts & replication failure rates)*
+- **AAAS Scientists** — [Pew Research Center & AAAS Scientist Surveys (2009 -> 2015 shifts, N=2,533 vs. U.S. public)](https://www.pewresearch.org/science/2015/01/29/public-and-scientists-views-on-science-and-society/) *(GMOs, vaccines, evolution, climate & animal research)*
 
-### 8. Sociology, Criminology & Anthropology (6 Panels)
+### 8. Sociology, Criminology & Anthropology (7 Panels)
+- **U.S. Sworn Police Officers (Pew Research)** — [Behind the Badge (2017, N=7,917 sworn police officers vs. U.S. public)](https://www.pewresearch.org/social-trends/2017/01/11/police-views-public-views/) *(encounters, body cameras, race, assault-weapon bans & force)*
 - **ASA Sociologists** — [Horowitz, Yaworsky & Kickham (2014)](https://doi.org/10.1080/02732173.2014.947451)
 - **US Anthropologists** — [Horowitz, Yaworsky & Kickham (2019, *Current Anthropology*)](https://doi.org/10.1086/705409)
 - **US Anthropologists (Race & Genetics)** — [Wagner et al. (2017, *AJPA*, N=1,918)](https://pmc.ncbi.nlm.nih.gov/articles/PMC5299519/)
@@ -93,17 +106,25 @@ Currently consolidates **1,006 surveys**, **3,007 propositions & causal policy e
 - **IUSSP Global Demographers** — [Van Dalen & Henkens (2012, N=950)](https://www.demographic-research.org/volumes/vol26/16/)
 - **NIJ CrimeSolutions (Empirical Clearinghouse)** — National Institute of Justice evidence evaluations across criminal justice & deterrence programs
 
-### 9. Psychology & Behavioral Science (8 Panels)
+### 9. Psychology & Behavioral Science (15 Panels)
+- **Happiness Research (Delphi)** — [Veenhoven *Ways to Greater Happiness* (3-round Delphi, n=14)](https://www.eur.nl/sites/corporate/files/2019-07/DelphiStudyGreaterHappiness_EHERO-WorkingPaper2017-1_.DelphiStudy-GreaterHappiness.pdf) *(policy & individual happiness effectiveness)*
+- **Well-Being & Income Research** — [Folk & Dunn (2023) preregistered interventions & Killingsworth/Kahneman/Mellers (2023, *PNAS*) income–happiness adversarial collaboration](https://www.pnas.org/doi/10.1073/pnas.2208661120)
+- **Political Polarization Intervention Mega-Study** — [Voelkel et al. (2024, *Science*, N=32,059 across 25 interventions) & partisan animosity Delphi (`PMC8549827`)](https://www.science.org/doi/10.1126/science.adh4764)
+- **I/O Psychology (Sackett & Selection Panels)** — [Sackett et al. (2022, *JAP*), Fisher et al. (2020) & Sienkiewicz et al. (2022) on personnel selection validity](https://pubmed.ncbi.nlm.nih.gov/34968080/)
+- **Loneliness & Social Isolation Delphi** — [International Belonging Delphi (2026), PLOS Isolation Delphi (2025, N=23), Social Prescribing (`PMC10351285`) & Masi meta-analysis (`PMC3865701`)](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0322455)
+- **Education & Neuromyths Panel** — [Macdonald et al. (2017) & IQMetrics educational neuromyths across educators vs. neuroscientists](https://pmc.ncbi.nlm.nih.gov/articles/PMC5605165/)
 - **Eyewitness Psychology** — [Kassin et al. (2001)](https://doi.org/10.1037/0003-066X.56.5.405) and [Seale-Carlisle et al. (2024/2025 update, `PMC12408934`, N=76)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12408934/)
 - **Teen Digital Tech Panel** — [Capraro, Gentzkow, Haidt, Van Bavel et al. (2025)](https://osf.io/preprints/psyarxiv/b94dy)
 - **Emotion Scientists (Ekman Survey)** — [Paul Ekman (2016, *Perspectives on Psychological Science*, 60% of 248 scientists)](https://www.paulekman.com/wp-content/uploads/2013/07/What-Scientists-Who-Study-Emotion-Agree-About.pdf)
-- **Intelligence Research** — [Rindermann, Becker & Coyle (2016)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4804158/)
+- **Intelligence Research** — [Rindermann, Becker & Coyle (2016)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4804158/), Reeve & Charles (2008 *g*-factor consensus), Der & Deary (`PMC5608941`) & Marr (`PMC8024237`)
 - **Personality Disorder Experts** — [Morey & Hopwood (2020, N=361)](https://escholarship.org/uc/item/80t8t6jg)
 - **Memory Science vs. Clinicians** — [Patihis et al. (2014)](https://doi.org/10.1177/0956797613510718) & [Simons & Chabris (2011, *PLOS ONE*, Psychonomics N=73 & Experts N=16)](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0022757)
 - **APA Psychologists (Parenting Policy)** — [Miller-Perrin & Rush (2018, N=782)](https://doi.org/10.1037/law0000184)
 - **Practicing Psychologists (DSM-5)** — [Raskin, Maynard & Gayle (2022, N=703)](https://doi.org/10.1037/pro0000480)
 
-### 10. Higher Education & Media (10 Panels)
+### 10. Higher Education & Media (12 Panels)
+- **U.S. College Provosts (Gallup / IHE)** — [2019 Survey of College & University Chief Academic Officers (N=475)](https://www.insidehighered.com/news/survey/2019-survey-college-and-university-chief-academic-officers) *(liberal arts decline, competency-based education & faculty sexual misconduct policy)*
+- **U.S. K–12 Teachers (Pew Research)** — [Pew Research K–12 Public School Teachers vs. Teens (2024, N=2,531 teachers vs. 1,453 teens)](https://www.pewresearch.org/social-trends/2024/04/04/what-public-k-12-teachers-say-about-their-work/) *(cellphone bans, AI tools & behavioral challenges)*
 - **Worlds of Journalism Study (WJS3)** — [*Journalism Under Duress* (Nov 2025 Global Report, N=32,354 journalists across 75 countries — Ethical orientations, 10 reporting dilemmas, epistemologies, monitorial roles & newsroom automation)](https://www.worldsofjournalism.org/wp-content/uploads/WJS3-Report-final2_191125.pdf)
 - **Pew Research Journalists Survey** — [U.S. Journalists vs. U.S. Public (2022, Journalists N=11,889 paired with U.S. Adults N=9,388 / 10,441 on "bothsidesism," objectivity, false public statements & licensing)](https://www.pewresearch.org/journalism/2022/06/14/journalists-sense-turmoil-in-their-industry-amid-continued-passion-for-their-work/)
 - **The American Journalist Study** — [2022 American Journalist Survey (Newhouse / Indiana, N=1,600 on government watchdog norms, leaks & deceptive reporting methods)](https://www.theamericanjournalist.org/post/key-findings-from-the-2022-american-journalist-study)
@@ -115,13 +136,15 @@ Currently consolidates **1,006 surveys**, **3,007 propositions & causal policy e
 - **US Faculty on AI (AAC&U / Elon)** — [The AI Challenge (Jan 2026, N=1,057)](https://imaginingthedigitalfuture.org/collaborations/the-ai-challenge-how-college-faculty-assess-the-present-and-future-of-higher-education-in-the-age-of-ai/)
 - **HKS Misinformation Experts** — *Harvard Kennedy School Misinformation Review* (2023, Mar 2026 N=92 & Jul 2026 N=54 multi-cohort academics, fact-checkers & journalists)
 
-### 11. Biology, Neuroscience & Bioethics (13 Panels)
+### 11. Biology, Neuroscience & Bioethics (16 Panels)
+- **Academic Biologists (Life Beginning Survey)** — [Jacobs (2021, *Issues in Law & Medicine*, PMID 36629778, N=5,577 biologists)](https://pubmed.ncbi.nlm.nih.gov/36629778/)
+- **Canine Therapy & Welfare Specialists** — [Canine-assisted psychotherapy minimum standards (`PMC10930943`) & UK canine welfare Delphi (`PMC11616890`)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10930943/)
 - **Biomarkers of Aging Delphi** — [Geroscience Biomarkers of Aging Consensus (`PMC11979094`, 116 R1 / 60 R3 — 14/19 biomarkers passed ≥70% vs. 5 failed incl. HbA1c & telomere length)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11979094/)
 - **Global Neuroscientists** — [Navarro-Peña et al. (2026, *PNAS*, N=2,657)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13389498/) & [Zeleznikow-Johnston et al. (2025, *PLOS ONE*, N=312)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12186944/)
 - **Consciousness Scientists (ASSC)** — Consciousness researchers on IIT vs. GNWT theories, machine consciousness & animal sentience
 - **Animal Behavior & Consciousness Researchers** — [Zipple et al. (Nov 2024, *Royal Society Open Science*, `PMC11558068`, N=100)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11558068/)
 - **Plant Scientists (Plant Intelligence Survey)** — [*Journal of Ethnobiology and Ethnomedicine* (May 2022, `PMC9153103`, N=123)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9153103/)
-- **Veterinary & Animal Welfare Specialists** — [UK Livestock Welfare Delphi (`PMC6967597`, N=58 agricultural & veterinary academics)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6967597/)
+- **Veterinary & Animal Welfare Specialists** — [UK Livestock Welfare Delphi (`PMC6967597`, N=58 agricultural & veterinary academics across laying hens, broiler chickens, dairy cattle & pigs)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6967597/)
 - **Global Physicians (17-Country Survey)** — [Ramadass et al. (Nov 2025, *Cureus*, `PMC12638040`, N=107 on assisted dying)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12638040/)
 - **Medscape Physician Ethics** — [Medscape Physician Ethics Report on Assisted Dying (2020, N>5,000 US physicians)](https://www.medscape.com/slideshow/2020-ethics-report-life-death-6013311)
 - **Norwegian Veterinarians (Assisted Dying)** — [Dalum et al. (Jan 2024, *BMC Medical Ethics*, `PMC10763301`, N=2,555)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10763301/)
@@ -130,7 +153,9 @@ Currently consolidates **1,006 surveys**, **3,007 propositions & causal policy e
 - **Invasion & Conservation Biology** — [Shackleton et al. (2022, N=439)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9805150/)
 - **Life Science Biosecurity Editors** — [Patrone, Resnik & Chin (2012, N=127)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3440065/)
 
-### 12. Medicine, Health & Nutrition (35 Panels)
+### 12. Medicine, Health & Nutrition (40 Panels)
+- **Cornell Health Policy Insight Panel** — [Cornell Health Policy Center Panels (2026, n=63 US health-policy scholars)](https://healthpolicycenter.cornell.edu/chpc/insight-panel/) *(6 surveys covering Medicaid H.R. 1, hospital pricing, clinical AI / H.R. 238 prescribing, ACA subsidies & VICP vaccines)*
+- **Gender-Affirming & Pediatric Clinicians** — [Pediatricians on gender care (`PMC5689121`), WPATH SOC-8 consensus, plus DSM-II (1973) & ICD-11 (`PMC11272317`) depathologization shifts](https://pmc.ncbi.nlm.nih.gov/articles/PMC11272317/)
 - **Medical Reversals Clearinghouse (eLife / BMJ)** — [396 Medical Reversals Across 3,017 *NEJM*/*JAMA*/*Lancet* RCTs (Herrera-Perez et al., *eLife* 45183)](https://elifesciences.org/articles/45183) & [25 COVID-19 Reversals (*BMJ Open*, `PMC11667299`)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11667299/)
 - **Choosing Wisely Canada & NICE (UK) Do Not Do** — [Choosing Wisely Canada (64 specialties: Internal Medicine, Family Medicine, EM & Cardiology)](https://choosingwiselycanada.org/recommendations/) & [NICE UK "Do Not Do" Archive](https://www.nice.org.uk/savingsandproductivity/collection)
 - **Sports Medicine & Concussion Panels** — [IOC FAIR Female Athlete Injury Prevention Consensus (2025, 118/142 consensus vs. 24 "no consensus")](https://bjsm.bmj.com/content/59/22/1546) & [6th Amsterdam Concussion Consensus (2023, N=31 panel)](https://bjsm.bmj.com/content/57/11/695)
@@ -177,4 +202,5 @@ Currently consolidates **1,006 surveys**, **3,007 propositions & causal policy e
 - **0 ms Instant First Paint**: `build_site.py` / `build_site.js` pre-sort surveys newest-first, precompute slugs/consensus verdicts/cohort labels, and inline the newest 30 surveys + full archive metadata directly in `docs/index.html`
 - **Split Lazy Quote Loading**: `docs/polls.json` strips quote text (~50% smaller payload), while `docs/quotes.json` loads lazily on idle or when expanding an `Expert quotes (N)` section
 - **Heterogeneous Format & Cohort Support**: supports 5-point Likert consensus bars, 3-point proviso bars, categorical multi-choice charts, bipolar/unipolar rating dot-plots, multi-cohort split bars (`rating.groups`), empirical clearinghouse benchmark bars (`MVPF` and `Benefit-Cost`), and explicit per-cohort counts
+- **Consensus Shifts & Reversals Filter**: dedicated `#consensus-select` (`Consensus shifts & reversals`) option and purple `Consensus shift` pill highlighting historical reversals and multi-wave longitudinal shifts (`consensusShift: true`)
 - **Exact statement-only word-boundary search** (`AI`, `US`, `EU`, `UK`, `P!=NP`, phrases, and author sources)
