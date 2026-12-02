@@ -48765,8 +48765,8 @@
           "p_a": 56.8,
           "p_u": 5.4,
           "p_d": 5.4,
-          "p_sd": 0.0,
-          "p_no": 0.0,
+          "p_sd": 0,
+          "p_no": 0,
           "maj": "Strong Agree"
         },
         "quotes": [
@@ -48910,11 +48910,11 @@
           "no": 4,
           "dna": 2,
           "total": 39,
-          "p_sa": 27.0,
+          "p_sa": 27,
           "p_a": 40.5,
           "p_u": 21.6,
-          "p_d": 0.0,
-          "p_sd": 0.0,
+          "p_d": 0,
+          "p_sd": 0,
           "p_no": 10.8,
           "maj": "Strong Agree"
         },
@@ -49035,10 +49035,10 @@
           "total": 39,
           "p_sa": 59.5,
           "p_a": 40.5,
-          "p_u": 0.0,
-          "p_d": 0.0,
-          "p_sd": 0.0,
-          "p_no": 0.0,
+          "p_u": 0,
+          "p_d": 0,
+          "p_sd": 0,
+          "p_no": 0,
           "maj": "Strong Agree"
         },
         "quotes": [
@@ -49189,8 +49189,8 @@
           "no": 2,
           "dna": 2,
           "total": 39,
-          "p_sa": 0.0,
-          "p_a": 0.0,
+          "p_sa": 0,
+          "p_a": 0,
           "p_u": 16.2,
           "p_d": 48.6,
           "p_sd": 29.7,
@@ -49367,11 +49367,11 @@
           "no": 3,
           "dna": 0,
           "total": 40,
-          "p_sa": 30.0,
+          "p_sa": 30,
           "p_a": 52.5,
-          "p_u": 10.0,
-          "p_d": 0.0,
-          "p_sd": 0.0,
+          "p_u": 10,
+          "p_d": 0,
+          "p_sd": 0,
           "p_no": 7.5,
           "maj": "Strong Agree"
         },
@@ -49487,7 +49487,7 @@
           "p_u": 37.8,
           "p_d": 18.9,
           "p_sd": 2.7,
-          "p_no": 0.0,
+          "p_no": 0,
           "maj": "Mixed"
         },
         "quotes": [
@@ -49710,11 +49710,11 @@
           "dna": 2,
           "total": 40,
           "p_sa": 47.4,
-          "p_a": 50.0,
+          "p_a": 50,
           "p_u": 2.6,
-          "p_d": 0.0,
-          "p_sd": 0.0,
-          "p_no": 0.0,
+          "p_d": 0,
+          "p_sd": 0,
+          "p_no": 0,
           "maj": "Strong Agree"
         },
         "quotes": [
@@ -49900,10 +49900,10 @@
           "no": 1,
           "dna": 2,
           "total": 40,
-          "p_sa": 0.0,
+          "p_sa": 0,
           "p_a": 2.6,
           "p_u": 21.1,
-          "p_d": 50.0,
+          "p_d": 50,
           "p_sd": 23.7,
           "p_no": 2.6,
           "maj": "Strong Disagree"
@@ -50113,8 +50113,8 @@
           "no": 3,
           "dna": 2,
           "total": 40,
-          "p_sa": 0.0,
-          "p_a": 0.0,
+          "p_sa": 0,
+          "p_a": 0,
           "p_u": 36.8,
           "p_d": 36.8,
           "p_sd": 18.4,
@@ -51379,9 +51379,9 @@
           "p_sa": 2.8,
           "p_a": 44.4,
           "p_u": 27.8,
-          "p_d": 25.0,
-          "p_sd": 0.0,
-          "p_no": 0.0,
+          "p_d": 25,
+          "p_sd": 0,
+          "p_no": 0,
           "maj": "Lean Agree"
         },
         "quotes": [
@@ -51487,8 +51487,8 @@
           "p_a": 47.2,
           "p_u": 33.3,
           "p_d": 13.9,
-          "p_sd": 0.0,
-          "p_no": 0.0,
+          "p_sd": 0,
+          "p_no": 0,
           "maj": "Agree"
         },
         "quotes": [
@@ -51559,7 +51559,7 @@
           "p_a": 30.6,
           "p_u": 38.9,
           "p_d": 22.2,
-          "p_sd": 0.0,
+          "p_sd": 0,
           "p_no": 2.8,
           "maj": "Uncertain"
         },
@@ -51662,11 +51662,11 @@
           "no": 1,
           "dna": 9,
           "total": 43,
-          "p_sa": 0.0,
+          "p_sa": 0,
           "p_a": 52.9,
           "p_u": 23.5,
           "p_d": 20.6,
-          "p_sd": 0.0,
+          "p_sd": 0,
           "p_no": 2.9,
           "maj": "Agree"
         },
@@ -83241,7 +83241,7 @@
           "no": 1,
           "dna": 5,
           "total": 41,
-          "p_sa": 0.0,
+          "p_sa": 0,
           "p_a": 8.3,
           "p_u": 61.1,
           "p_d": 22.2,
@@ -83383,11 +83383,11 @@
           "no": 1,
           "dna": 3,
           "total": 43,
-          "p_sa": 10.0,
-          "p_a": 60.0,
+          "p_sa": 10,
+          "p_a": 60,
           "p_u": 27.5,
-          "p_d": 0.0,
-          "p_sd": 0.0,
+          "p_d": 0,
+          "p_sd": 0,
           "p_no": 2.5,
           "maj": "Strong Agree"
         },
@@ -83428,10 +83428,10 @@
           "dna": 3,
           "total": 43,
           "p_sa": 17.5,
-          "p_a": 55.0,
-          "p_u": 25.0,
-          "p_d": 0.0,
-          "p_sd": 0.0,
+          "p_a": 55,
+          "p_u": 25,
+          "p_d": 0,
+          "p_sd": 0,
           "p_no": 2.5,
           "maj": "Strong Agree"
         },
@@ -83479,10 +83479,10 @@
           "dna": 3,
           "total": 43,
           "p_sa": 12.5,
-          "p_a": 50.0,
+          "p_a": 50,
           "p_u": 32.5,
           "p_d": 2.5,
-          "p_sd": 0.0,
+          "p_sd": 0,
           "p_no": 2.5,
           "maj": "Agree"
         },
@@ -83651,7 +83651,7 @@
           "no": 1,
           "dna": 11,
           "total": 49,
-          "p_sa": 0.0,
+          "p_sa": 0,
           "p_a": 18.4,
           "p_u": 71.1,
           "p_d": 5.3,
@@ -83735,7 +83735,7 @@
           "p_u": 44.7,
           "p_d": 18.4,
           "p_sd": 5.3,
-          "p_no": 0.0,
+          "p_no": 0,
           "maj": "Uncertain"
         },
         "quotes": [
@@ -83818,10 +83818,10 @@
           "dna": 4,
           "total": 45,
           "p_sa": 9.8,
-          "p_a": 39.0,
-          "p_u": 39.0,
+          "p_a": 39,
+          "p_u": 39,
           "p_d": 9.8,
-          "p_sd": 0.0,
+          "p_sd": 0,
           "p_no": 2.4,
           "maj": "Agree"
         },
@@ -83917,12 +83917,12 @@
           "no": 0,
           "dna": 4,
           "total": 45,
-          "p_sa": 0.0,
+          "p_sa": 0,
           "p_a": 9.8,
           "p_u": 53.7,
           "p_d": 24.4,
           "p_sd": 12.2,
-          "p_no": 0.0,
+          "p_no": 0,
           "maj": "Uncertain"
         },
         "quotes": [
@@ -83989,11 +83989,11 @@
           "no": 1,
           "dna": 4,
           "total": 45,
-          "p_sa": 0.0,
+          "p_sa": 0,
           "p_a": 12.2,
           "p_u": 68.3,
           "p_d": 17.1,
-          "p_sd": 0.0,
+          "p_sd": 0,
           "p_no": 2.4,
           "maj": "Uncertain"
         },
@@ -84101,7 +84101,7 @@
           "p_a": 53.5,
           "p_u": 27.9,
           "p_d": 9.3,
-          "p_sd": 0.0,
+          "p_sd": 0,
           "p_no": 4.7,
           "maj": "Agree"
         },
@@ -84183,11 +84183,11 @@
           "no": 5,
           "dna": 6,
           "total": 49,
-          "p_sa": 0.0,
-          "p_a": 0.0,
+          "p_sa": 0,
+          "p_a": 0,
           "p_u": 51.2,
           "p_d": 30.2,
-          "p_sd": 7.0,
+          "p_sd": 7,
           "p_no": 11.6,
           "maj": "Lean Disagree"
         },
@@ -84242,7 +84242,7 @@
           "dna": 6,
           "total": 49,
           "p_sa": 2.3,
-          "p_a": 14.0,
+          "p_a": 14,
           "p_u": 53.5,
           "p_d": 16.3,
           "p_sd": 4.7,
@@ -84344,8 +84344,8 @@
           "p_a": 48.4,
           "p_u": 12.9,
           "p_d": 19.4,
-          "p_sd": 0.0,
-          "p_no": 0.0,
+          "p_sd": 0,
+          "p_no": 0,
           "maj": "Agree"
         },
         "quotes": [
@@ -84523,8 +84523,8 @@
           "p_a": 48.8,
           "p_u": 11.4,
           "p_d": 18.1,
-          "p_sd": 0.0,
-          "p_no": 0.0
+          "p_sd": 0,
+          "p_no": 0
         }
       }
     ]
@@ -84558,7 +84558,7 @@
           "p_u": 3.1,
           "p_d": 34.4,
           "p_sd": 31.2,
-          "p_no": 0.0,
+          "p_no": 0,
           "maj": "Disagree"
         },
         "quotes": [
@@ -84751,7 +84751,7 @@
           "p_u": 3.6,
           "p_d": 32.8,
           "p_sd": 34.7,
-          "p_no": 0.0
+          "p_no": 0
         }
       }
     ]
@@ -84783,9 +84783,9 @@
           "p_sa": 3.3,
           "p_a": 13.3,
           "p_u": 16.7,
-          "p_d": 50.0,
+          "p_d": 50,
           "p_sd": 16.7,
-          "p_no": 0.0,
+          "p_no": 0,
           "maj": "Disagree"
         },
         "quotes": [
@@ -84943,7 +84943,7 @@
           "p_u": 15.5,
           "p_d": 51.7,
           "p_sd": 17.9,
-          "p_no": 0.0
+          "p_no": 0
         }
       }
     ]
@@ -84977,7 +84977,7 @@
           "p_u": 15.2,
           "p_d": 21.2,
           "p_sd": 21.2,
-          "p_no": 0.0,
+          "p_no": 0,
           "maj": "Mixed"
         },
         "quotes": [
@@ -85165,12 +85165,12 @@
           }
         ],
         "weighted": {
-          "p_sa": 15.0,
+          "p_sa": 15,
           "p_a": 22.1,
-          "p_u": 15.0,
+          "p_u": 15,
           "p_d": 21.3,
           "p_sd": 26.5,
-          "p_no": 0.0
+          "p_no": 0
         }
       }
     ]
@@ -85204,7 +85204,7 @@
           "p_u": 16.4,
           "p_d": 28.8,
           "p_sd": 16.4,
-          "p_no": 0.0,
+          "p_no": 0,
           "maj": "Mixed"
         },
         "quotes": [
@@ -85607,7 +85607,7 @@
           "p_u": 15.1,
           "p_d": 26.5,
           "p_sd": 18.2,
-          "p_no": 0.0
+          "p_no": 0
         }
       }
     ]
@@ -85641,7 +85641,7 @@
           "p_u": 14.3,
           "p_d": 32.1,
           "p_sd": 7.1,
-          "p_no": 0.0,
+          "p_no": 0,
           "maj": "Mixed"
         },
         "quotes": [
@@ -85810,10 +85810,10 @@
         "weighted": {
           "p_sa": 13.4,
           "p_a": 35.8,
-          "p_u": 10.0,
+          "p_u": 10,
           "p_d": 31.8,
-          "p_sd": 9.0,
-          "p_no": 0.0
+          "p_sd": 9,
+          "p_no": 0
         }
       }
     ]
@@ -85846,8 +85846,8 @@
           "p_a": 12.5,
           "p_u": 8.3,
           "p_d": 45.8,
-          "p_sd": 25.0,
-          "p_no": 0.0,
+          "p_sd": 25,
+          "p_no": 0,
           "maj": "Strong Disagree"
         },
         "quotes": [
@@ -86005,7 +86005,7 @@
           "p_u": 5.6,
           "p_d": 46.2,
           "p_sd": 28.7,
-          "p_no": 0.0
+          "p_no": 0
         }
       }
     ]
@@ -86039,7 +86039,7 @@
           "p_u": 14.7,
           "p_d": 35.3,
           "p_sd": 8.8,
-          "p_no": 0.0,
+          "p_no": 0,
           "maj": "Mixed"
         },
         "quotes": [
@@ -86211,7 +86211,7 @@
           "p_u": 14.4,
           "p_d": 32.5,
           "p_sd": 9.2,
-          "p_no": 0.0
+          "p_no": 0
         }
       }
     ]
@@ -86245,7 +86245,7 @@
           "p_u": 7.7,
           "p_d": 11.5,
           "p_sd": 9.6,
-          "p_no": 0.0,
+          "p_no": 0,
           "maj": "Strong Agree"
         },
         "quotes": [
@@ -86536,7 +86536,7 @@
           "p_u": 7.4,
           "p_d": 8.6,
           "p_sd": 10.5,
-          "p_no": 0.0
+          "p_no": 0
         }
       }
     ]
@@ -86568,9 +86568,9 @@
           "p_sa": 13.8,
           "p_a": 17.2,
           "p_u": 6.9,
-          "p_d": 31.0,
-          "p_sd": 31.0,
-          "p_no": 0.0,
+          "p_d": 31,
+          "p_sd": 31,
+          "p_no": 0,
           "maj": "Disagree"
         },
         "quotes": [
@@ -86754,9 +86754,9 @@
           "p_sa": 14.9,
           "p_a": 15.7,
           "p_u": 3.6,
-          "p_d": 31.0,
+          "p_d": 31,
           "p_sd": 34.7,
-          "p_no": 0.0
+          "p_no": 0
         }
       }
     ]
@@ -86790,7 +86790,7 @@
           "p_u": 15.2,
           "p_d": 42.4,
           "p_sd": 9.1,
-          "p_no": 0.0,
+          "p_no": 0,
           "maj": "Disagree"
         },
         "quotes": [
@@ -87006,12 +87006,12 @@
           }
         ],
         "weighted": {
-          "p_sa": 10.0,
+          "p_sa": 10,
           "p_a": 24.4,
           "p_u": 11.8,
           "p_d": 42.8,
           "p_sd": 11.1,
-          "p_no": 0.0
+          "p_no": 0
         }
       }
     ]
@@ -87043,9 +87043,9 @@
           "p_sa": 12.5,
           "p_a": 9.4,
           "p_u": 18.8,
-          "p_d": 50.0,
+          "p_d": 50,
           "p_sd": 9.4,
-          "p_no": 0.0,
+          "p_no": 0,
           "maj": "Disagree"
         },
         "quotes": [
@@ -87238,7 +87238,3692 @@
           "p_u": 19.4,
           "p_d": 44.2,
           "p_sd": 13.8,
-          "p_no": 0.0
+          "p_no": 0
+        }
+      }
+    ]
+  },
+  {
+    "title": "Federal Sentencing Guidelines, Mandatory Minimums & Disparity",
+    "url": "https://www.ussc.gov/sites/default/files/pdf/research-and-publications/research-projects-and-surveys/surveys/20100608_Judge_Survey.pdf",
+    "date": "June 8, 2010",
+    "panel": "U.S. District Judges (USSC)",
+    "discipline": "Law & Legal Theory",
+    "source": "U.S. Sentencing Commission (2010 Survey of U.S. District Judges)",
+    "sourceType": "practitioner",
+    "cohort": "federal district judges",
+    "topics": [
+      "Law",
+      "Sentencing Policy",
+      "Criminal Justice"
+    ],
+    "questions": [
+      {
+        "label": "Table 17a · Guidelines Reduced Unwarranted Sentencing Disparities",
+        "text": "Overall, the federal sentencing guidelines have reduced unwarranted sentencing disparities among defendants with similar records who have been found guilty of similar conduct.",
+        "consensus": {
+          "total": 629,
+          "sa": 201,
+          "a": 289,
+          "u": 38,
+          "d": 57,
+          "sd": 44,
+          "no": 0,
+          "dna": 0,
+          "p_sa": 32,
+          "p_a": 46,
+          "p_u": 6,
+          "p_d": 9,
+          "p_sd": 7,
+          "p_no": 0,
+          "p_dna": 0,
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Table 17b · Guidelines Increased Certainty in Sentencing",
+        "text": "Overall, the federal sentencing guidelines have increased certainty in meeting the purposes of sentencing.",
+        "consensus": {
+          "total": 630,
+          "sa": 189,
+          "a": 290,
+          "u": 57,
+          "d": 63,
+          "sd": 38,
+          "no": 0,
+          "dna": 0,
+          "p_sa": 30,
+          "p_a": 46,
+          "p_u": 9,
+          "p_d": 10,
+          "p_sd": 6,
+          "p_no": 0,
+          "p_dna": 0,
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Table 17c · Guidelines Increased Fairness in Sentencing",
+        "text": "Overall, the federal sentencing guidelines have increased fairness in meeting the purposes of sentencing.",
+        "consensus": {
+          "total": 630,
+          "sa": 139,
+          "a": 284,
+          "u": 63,
+          "d": 88,
+          "sd": 63,
+          "no": 0,
+          "dna": 0,
+          "p_sa": 22,
+          "p_a": 45,
+          "p_u": 10,
+          "p_d": 14,
+          "p_sd": 10,
+          "p_no": 0,
+          "p_dna": 0,
+          "maj": "Agree"
+        }
+      },
+      {
+        "label": "Table 15a · Judicial Authority Below Mandatory Minimums Without Gov. Motion",
+        "text": "Congress should amend 18 U.S.C. § 3553(e) to authorize judges to sentence a defendant below the applicable statutory mandatory minimum to reflect a defendant’s substantial assistance, even if the government does not make a motion.",
+        "consensus": {
+          "total": 633,
+          "sa": 158,
+          "a": 184,
+          "u": 70,
+          "d": 114,
+          "sd": 108,
+          "no": 0,
+          "dna": 0,
+          "p_sa": 25,
+          "p_a": 29,
+          "p_u": 11,
+          "p_d": 18,
+          "p_sd": 17,
+          "p_no": 0,
+          "p_dna": 0,
+          "maj": "Agree"
+        }
+      },
+      {
+        "label": "Table 18 · Public Reporting of Judge-Specific Sentencing Data",
+        "text": "The Commission should report judge-specific sentencing data as a means to promote transparency in sentencing.",
+        "consensus": {
+          "total": 634,
+          "sa": 63,
+          "a": 89,
+          "u": 146,
+          "d": 95,
+          "sd": 241,
+          "no": 0,
+          "dna": 0,
+          "p_sa": 10,
+          "p_a": 14,
+          "p_u": 23,
+          "p_d": 15,
+          "p_sd": 38,
+          "p_no": 0,
+          "p_dna": 0,
+          "maj": "Disagree"
+        }
+      },
+      {
+        "label": "Table 19 · Which Sentencing System Best Achieves the Purposes of Sentencing",
+        "text": "Which of the following sentencing systems do you think best achieves the purposes of sentencing? (Advisory guidelines vs. pre-1987 no guidelines vs. mandatory pre-Booker vs. Sixth-Amendment-compliant mandatory guidelines with fewer mandatory minimums.)",
+        "type": "categorical",
+        "total": 634,
+        "options": [
+          {
+            "label": "The current advisory guidelines system",
+            "pct": 75
+          },
+          {
+            "label": "Sixth-Amendment-compliant mandatory guidelines with broader ranges and fewer statutory mandatory minimums",
+            "pct": 14
+          },
+          {
+            "label": "No guidelines (pre-1987 indeterminate system)",
+            "pct": 8
+          },
+          {
+            "label": "Mandatory guidelines (pre-Booker system)",
+            "pct": 3
+          }
+        ]
+      },
+      {
+        "label": "Table 1 · Appropriateness of Statutory Mandatory Minimums (All Offenses)",
+        "text": "Across all offenses carrying a statutory mandatory minimum penalty, judicial evaluation of whether the mandatory minimum sentence was generally appropriate, too low, or too high.",
+        "type": "categorical",
+        "total": 513,
+        "options": [
+          {
+            "label": "Too high",
+            "pct": 62
+          },
+          {
+            "label": "Appropriate",
+            "pct": 38
+          },
+          {
+            "label": "Too low",
+            "pct": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Supervision Revocations, Mandatory Grounds & Non-Incarceration Sanctions",
+    "url": "https://www.ussc.gov/sites/default/files/pdf/research-and-publications/research-projects-and-surveys/surveys/20150225_Judges_Survey.pdf",
+    "date": "February 25, 2015",
+    "panel": "U.S. District Judges (USSC)",
+    "discipline": "Law & Legal Theory",
+    "source": "U.S. Sentencing Commission (2014 Supervision & Revocation Survey of District Judges)",
+    "sourceType": "practitioner",
+    "cohort": "federal district judges",
+    "topics": [
+      "Law",
+      "Sentencing Policy",
+      "Criminal Justice"
+    ],
+    "questions": [
+      {
+        "label": "Tables 11a–11i · Conduct Warranting Mandatory Revocation of Supervision (% Yes)",
+        "text": "Share of responding federal district judges who believe statute should mandate revocation of probation or supervised release for each violation type (multi-item Yes/No battery; N = 665–695 of 1,012 surveyed judges).",
+        "type": "categorical",
+        "total": 676,
+        "multiSelect": true,
+        "options": [
+          {
+            "label": "Failure to register as sex offender / serious sex offense or kidnapping",
+            "pct": 87
+          },
+          {
+            "label": "Possession of an illegal firearm",
+            "pct": 66
+          },
+          {
+            "label": "Commission of a felony crime of violence",
+            "pct": 66
+          },
+          {
+            "label": "Absconding from supervision",
+            "pct": 45
+          },
+          {
+            "label": "Commission of any sex offense",
+            "pct": 39
+          },
+          {
+            "label": "Refusal to comply with drug testing",
+            "pct": 38
+          },
+          {
+            "label": "More than three positive drug tests in one year",
+            "pct": 26
+          },
+          {
+            "label": "Commission of any domestic violence offense",
+            "pct": 19
+          },
+          {
+            "label": "Possession of a controlled substance",
+            "pct": 15
+          }
+        ]
+      },
+      {
+        "label": "Q32 · Expanding Chapter Seven Guidance on Alternatives to Incarceration",
+        "text": "Should Chapter Seven of the Sentencing Guidelines Manual be amended to provide additional guidance on when modifying supervision conditions is more appropriate than revocation and imprisonment?",
+        "type": "categorical",
+        "total": 676,
+        "options": [
+          {
+            "label": "Yes — amend Chapter Seven for more guidance on alternatives to imprisonment",
+            "pct": 56
+          },
+          {
+            "label": "No",
+            "pct": 44
+          }
+        ]
+      },
+      {
+        "label": "Q33 · Recommending Specific Intermediate Sanctions Short of Incarceration",
+        "text": "Among judges supporting additional Chapter Seven modification guidance, share agreeing the guidelines should recommend specific sanctions short of incarceration (e.g., community confinement or home detention).",
+        "type": "categorical",
+        "total": 375,
+        "options": [
+          {
+            "label": "Yes — recommend specific sanctions short of incarceration",
+            "pct": 94
+          },
+          {
+            "label": "No",
+            "pct": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Prior Consistent Statements & Hearsay Exemptions (Fed. R. Evid. 801(d)(1)(B))",
+    "url": "https://www.fjc.gov/sites/default/files/2012/Rule801d1B.pdf",
+    "date": "March 2, 2012",
+    "panel": "Federal Judges (FJC Evidence Rules)",
+    "discipline": "Law & Legal Theory",
+    "source": "Federal Judicial Center (Reagan & Williams 2012)",
+    "sourceType": "practitioner",
+    "cohort": "federal district judges",
+    "topics": [
+      "Law",
+      "Evidence & Procedure",
+      "Jury Instructions"
+    ],
+    "questions": [
+      {
+        "label": "Question 1 · Juror Difficulty Distinguishing Rehabilitation vs. Truth Use",
+        "text": "It is difficult for jurors to understand the instruction that a prior consistent statement is admissible only to rehabilitate and not for the truth of the matter asserted in the statement.",
+        "consensus": {
+          "total": 500,
+          "sa": 250,
+          "a": 165,
+          "u": 25,
+          "d": 50,
+          "sd": 10,
+          "no": 0,
+          "dna": 0,
+          "p_sa": 50,
+          "p_a": 33,
+          "p_u": 5,
+          "p_d": 10,
+          "p_sd": 2,
+          "p_no": 0,
+          "p_dna": 0,
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Question 4 · Increased Admissibility of Prior Consistent Statements Would Be a Good Result",
+        "text": "If the proposed amendment to Rule 801(d)(1)(B) increased the frequency with which prior consistent statements were admitted into evidence, that would be a good result of the amendment.",
+        "consensus": {
+          "total": 506,
+          "sa": 76,
+          "a": 167,
+          "u": 172,
+          "d": 56,
+          "sd": 35,
+          "no": 0,
+          "dna": 0,
+          "p_sa": 15,
+          "p_a": 33,
+          "p_u": 34,
+          "p_d": 11,
+          "p_sd": 7,
+          "p_no": 0,
+          "p_dna": 0,
+          "maj": "Lean Agree"
+        }
+      },
+      {
+        "label": "Question 5 · Rule 403 Gatekeeping Likely Limits Substantially Higher Admission",
+        "text": "Although the proposed amendment might result in litigants offering more prior consistent statements as evidence, because of Rule 403, trial judges are unlikely to actually allow substantially more prior consistent statements into evidence.",
+        "consensus": {
+          "total": 506,
+          "sa": 40,
+          "a": 137,
+          "u": 121,
+          "d": 172,
+          "sd": 35,
+          "no": 0,
+          "dna": 0,
+          "p_sa": 8,
+          "p_a": 27,
+          "p_u": 24,
+          "p_d": 34,
+          "p_sd": 7,
+          "p_no": 0,
+          "p_dna": 0,
+          "maj": "Mixed"
+        }
+      },
+      {
+        "label": "Question 7 · Alternative Amendment Different From Proposed Rule",
+        "text": "Rule 801(d)(1)(B) should be amended, but in a way different from the proposal stated.",
+        "consensus": {
+          "total": 506,
+          "sa": 15,
+          "a": 35,
+          "u": 248,
+          "d": 132,
+          "sd": 76,
+          "no": 0,
+          "dna": 0,
+          "p_sa": 3,
+          "p_a": 7,
+          "p_u": 49,
+          "p_d": 26,
+          "p_sd": 15,
+          "p_no": 0,
+          "p_dna": 0,
+          "maj": "Lean Disagree"
+        }
+      },
+      {
+        "label": "Question 8 · Status Quo Position: Do Not Amend Rule 801(d)(1)(B)",
+        "text": "Rule 801(d)(1)(B) should not be amended.",
+        "consensus": {
+          "total": 506,
+          "sa": 46,
+          "a": 66,
+          "u": 106,
+          "d": 187,
+          "sd": 101,
+          "no": 0,
+          "dna": 0,
+          "p_sa": 9,
+          "p_a": 13,
+          "p_u": 21,
+          "p_d": 37,
+          "p_sd": 20,
+          "p_no": 0,
+          "p_dna": 0,
+          "maj": "Disagree"
+        }
+      }
+    ]
+  },
+  {
+    "title": "How Congress Actually Drafts Statutes, Legislative History & Agency Delegation",
+    "url": "https://www.stanfordlawreview.org/wp-content/uploads/sites/3/2014/04/66_Stan._L._Rev._725_Bressman_Gluck.pdf",
+    "date": "April 1, 2014",
+    "panel": "Congressional Drafters (Gluck & Bressman)",
+    "discipline": "Law & Legal Theory",
+    "source": "Bressman & Gluck (2014, Stanford Law Review, Part II)",
+    "sourceType": "practitioner",
+    "cohort": "congressional drafters & legislative counsel",
+    "topics": [
+      "Law",
+      "Statutory Interpretation",
+      "Administrative Law"
+    ],
+    "questions": [
+      {
+        "label": "Who Drafts Statutes: Legislative History Targets Agencies Over Courts",
+        "text": "Share of surveyed congressional counsel and committee drafters stating that a primary purpose of legislative history is to shape how administrative agencies interpret statutory ambiguities.",
+        "type": "categorical",
+        "total": 137,
+        "options": [
+          {
+            "label": "Agree: legislative history targets agency interpretation",
+            "pct": 94
+          },
+          {
+            "label": "Do not endorse / other",
+            "pct": 6
+          }
+        ]
+      },
+      {
+        "label": "Utility of Legislative History for Judicial Interpretation",
+        "text": "Do congressional drafters believe legislative history is a useful tool for courts when interpreting statutory ambiguities?",
+        "type": "categorical",
+        "total": 137,
+        "options": [
+          {
+            "label": "Yes — legislative history is useful for courts",
+            "pct": 92
+          },
+          {
+            "label": "No / uncertain",
+            "pct": 8
+          }
+        ]
+      },
+      {
+        "label": "Intentional Ambiguity: Agencies vs. Courts as Intended Gap-Fillers",
+        "text": "Share of congressional drafters reporting that statutes leave intentional gaps with the desire for federal agencies (vs. federal courts) to fill them.",
+        "type": "categorical",
+        "total": 137,
+        "multiSelect": true,
+        "options": [
+          {
+            "label": "Leave gaps desiring agencies to fill them",
+            "pct": 91
+          },
+          {
+            "label": "Leave gaps desiring courts to fill them",
+            "pct": 39
+          }
+        ]
+      },
+      {
+        "label": "Enactment Process Effects on How Statutes Are Drafted",
+        "text": "Does the legislative procedure by which a statute is enacted (e.g., committee markup vs. omnibus/unorthodox lawmaking) affect how statutory text is actually drafted?",
+        "type": "categorical",
+        "total": 137,
+        "options": [
+          {
+            "label": "Yes — enactment process affects how text is drafted",
+            "pct": 90
+          },
+          {
+            "label": "No",
+            "pct": 10
+          }
+        ]
+      },
+      {
+        "label": "Predictability vs. Number of Judicial Interpretive Canons",
+        "text": "Congressional drafters’ evaluation of the number of interpretive canons applied by courts when construing federal statutes.",
+        "type": "categorical",
+        "total": 137,
+        "options": [
+          {
+            "label": "Ideal number is about the same / count does not matter if applied predictably",
+            "pct": 73
+          },
+          {
+            "label": "Other assessment (too many / inconsistent)",
+            "pct": 27
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Software Intellectual Property: Copyright vs. Patent vs. Sui Generis Law",
+    "url": "https://d1wqtxts1xzle7.cloudfront.net/53223438/1-s2.0-S0378720698000512-main.pdf",
+    "date": "May 18, 1998",
+    "panel": "Software IP Attorneys vs. Developers",
+    "discipline": "Law & Legal Theory",
+    "source": "Oz (1998, Information & Management)",
+    "sourceType": "practitioner",
+    "cohort": "IP attorneys & software developers",
+    "topics": [
+      "Law",
+      "Intellectual Property",
+      "Software Policy"
+    ],
+    "questions": [
+      {
+        "label": "Table 3 · Preferred Single Legal Regime to Protect Software",
+        "text": "“If all software were to be protected under one of the current laws, which would you prefer?” (Combined sample N = 240: 188 IP attorneys vs. 52 software developers; developers favored copyright 86% vs. patent 10%, attorneys favored copyright 57% vs. patent 36%.)",
+        "type": "categorical",
+        "total": 240,
+        "options": [
+          {
+            "label": "Copyright (Devs 86% · Attorneys 57%)",
+            "pct": 64
+          },
+          {
+            "label": "Patent (Devs 10% · Attorneys 36%)",
+            "pct": 30
+          },
+          {
+            "label": "Trade Secret (Devs 4% · Attorneys 7%)",
+            "pct": 6
+          }
+        ]
+      },
+      {
+        "label": "Table 9 · Should Congress Pass a Special Sui Generis Software Protection Law?",
+        "text": "“Should Congress pass a special law to protect software intellectual property?” (Developers 67% Yes vs. Attorneys 58% Yes.)",
+        "type": "categorical",
+        "total": 240,
+        "options": [
+          {
+            "label": "Yes — enact special software IP statute (Devs 67% · Attorneys 58%)",
+            "pct": 60
+          },
+          {
+            "label": "No (Devs 33% · Attorneys 42%)",
+            "pct": 40
+          }
+        ]
+      },
+      {
+        "label": "Table 10 · Optimal Scope of a Dedicated Software Protection Statute",
+        "text": "Among respondents addressing a dedicated software protection law, how broad should its scope be compared with copyright and patent law? (Devs 66% middle path · Attorneys 73%.)",
+        "type": "categorical",
+        "total": 205,
+        "options": [
+          {
+            "label": "Broader than copyright but narrower than patent",
+            "pct": 72
+          },
+          {
+            "label": "Narrower than copyright",
+            "pct": 21
+          },
+          {
+            "label": "Broader than patent",
+            "pct": 7
+          }
+        ]
+      },
+      {
+        "label": "Table 8c · Compulsory Licensing of System Software to Application Developers (Attorneys)",
+        "text": "“Developers of system software should be required to license their software to all interested application developers (with equal contract terms for all licensees).” (1–7 Strongly Disagree–Strongly Agree; attorneys supported 5.1/7 vs. developers opposed 3.4/7, p < 0.0001.)",
+        "type": "rating",
+        "total": 196,
+        "cohort": "IP attorneys",
+        "rating": {
+          "mean": 5.1,
+          "min": 1,
+          "max": 7,
+          "mid": 4,
+          "minLabel": "1 Strongly Disagree",
+          "midLabel": "4 Neutral",
+          "maxLabel": "7 Strongly Agree",
+          "maj": "Agree",
+          "breakdownLabel": "Mean Agreement & Group Gap",
+          "breakdown": [
+            {
+              "label": "IP Attorneys (mean, SD 2.1)",
+              "pct": 5.1
+            },
+            {
+              "label": "Software Developers (mean, SD 2.4)",
+              "pct": 3.4
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Executive Satisfaction Ratings of Core Management & Quality Frameworks (30th Anniversary)",
+    "url": "https://www.bain.com/insights/management-tools-and-trends-2023/",
+    "date": "March 1, 2023",
+    "panel": "Bain Management Tools & Trends",
+    "discipline": "Business, Finance & Accounting",
+    "source": "Bain & Company (2023 Management Tools & Trends Global Survey)",
+    "sourceType": "practitioner",
+    "cohort": "global executives & managers",
+    "topics": [
+      "Management",
+      "Strategy & Operations",
+      "Quality Frameworks"
+    ],
+    "questions": [
+      {
+        "label": "Lean Six Sigma · Executive Satisfaction Rating (1–5)",
+        "text": "How satisfied are executives using Lean Six Sigma (continuous process improvement combining Lean waste reduction and Six Sigma variation control) with its organizational effectiveness? (19% enterprise usage rate.)",
+        "type": "rating",
+        "total": 1000,
+        "rating": {
+          "mean": 4,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1 Very Dissatisfied",
+          "midLabel": "3 Neutral",
+          "maxLabel": "5 Very Satisfied",
+          "maj": "Agree"
+        }
+      },
+      {
+        "label": "Agile Management · Executive Satisfaction Rating (1–5)",
+        "text": "How satisfied are executives using Agile Management (iterative, cross-functional empowered teams) with its organizational effectiveness? (25% enterprise usage rate.)",
+        "type": "rating",
+        "total": 1000,
+        "rating": {
+          "mean": 4.1,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1 Very Dissatisfied",
+          "midLabel": "3 Neutral",
+          "maxLabel": "5 Very Satisfied",
+          "maj": "Agree"
+        }
+      },
+      {
+        "label": "Balanced Scorecard · Executive Satisfaction Rating (1–5)",
+        "text": "How satisfied are executives using the Balanced Scorecard framework to align operational performance metrics with strategy? (16% enterprise usage rate.)",
+        "type": "rating",
+        "total": 1000,
+        "rating": {
+          "mean": 4.1,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1 Very Dissatisfied",
+          "midLabel": "3 Neutral",
+          "maxLabel": "5 Very Satisfied",
+          "maj": "Agree"
+        }
+      },
+      {
+        "label": "Objectives & Key Results (OKRs) · Executive Satisfaction Rating (1–5)",
+        "text": "How satisfied are executives using Objectives & Key Results (OKRs) for strategic goal-setting and alignment? (24% enterprise usage rate.)",
+        "type": "rating",
+        "total": 1000,
+        "rating": {
+          "mean": 4.2,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1 Very Dissatisfied",
+          "midLabel": "3 Neutral",
+          "maxLabel": "5 Very Satisfied",
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Design Thinking · Executive Satisfaction Rating (1–5)",
+        "text": "How satisfied are executives using Design Thinking for human-centered innovation and product problem-solving? (16% enterprise usage rate.)",
+        "type": "rating",
+        "total": 1000,
+        "rating": {
+          "mean": 4.2,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1 Very Dissatisfied",
+          "midLabel": "3 Neutral",
+          "maxLabel": "5 Very Satisfied",
+          "maj": "Strong Agree"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Security Advice Priorities: Experts vs. Non-Experts (2019 SOUPS Replication)",
+    "url": "https://files.usenix.org/s3fs-public/cdn/soups2019-busse.pdf",
+    "date": "August 12, 2019",
+    "panel": "Cybersecurity Experts (Google/SOUPS)",
+    "discipline": "Mathematics & Computer Science",
+    "source": "Busse, Schäfer & Smith (2019, USENIX SOUPS)",
+    "sourceType": "practitioner",
+    "cohort": "IT security experts",
+    "topics": [
+      "Cybersecurity",
+      "Usable Security",
+      "Authentication"
+    ],
+    "questions": [
+      {
+        "label": "Sec. 4.1 · Security Experts’ Top Prioritized Protection Practices (N = 75)",
+        "text": "Share of IT security experts volunteering each practice among their top three measures to stay safe online in the 2018/2019 replication of Ion et al. (vs. non-experts N = 288: antivirus 41%, strong passwords 35%, 2FA 5%).",
+        "type": "categorical",
+        "total": 75,
+        "multiSelect": true,
+        "options": [
+          {
+            "label": "Use a password manager (vs. non-experts ~3%)",
+            "pct": 45
+          },
+          {
+            "label": "Install software / OS updates (vs. non-experts ~12%)",
+            "pct": 31
+          },
+          {
+            "label": "Use two-factor authentication (vs. non-experts 5%)",
+            "pct": 29
+          },
+          {
+            "label": "Use ad and/or script blockers (vs. non-experts 11%)",
+            "pct": 24
+          },
+          {
+            "label": "Use unique passwords across accounts (vs. non-experts 11%)",
+            "pct": 16
+          },
+          {
+            "label": "Use antivirus software (vs. non-experts 41%)",
+            "pct": 7
+          },
+          {
+            "label": "Regularly change passwords (vs. non-experts 15%)",
+            "pct": 1
+          }
+        ]
+      },
+      {
+        "label": "Table 3 · Expert Effectiveness Rating of High-Value Security Advice (Group B, 1–5)",
+        "text": "Mean perceived effectiveness ratings (1–5 scale) assigned by security experts (Group B split-scale subsample) for core practices where effectiveness far exceeded perceived real-world feasibility.",
+        "type": "rating",
+        "total": 75,
+        "cohort": "IT security experts (Group B rating scale)",
+        "rating": {
+          "mean": 4.58,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1 Not Effective",
+          "midLabel": "3 Neutral",
+          "maxLabel": "5 Very Effective",
+          "maj": "Strong Agree",
+          "breakdownLabel": "Mean Effectiveness Rating by Practice (μe / 5.0)",
+          "breakdown": [
+            {
+              "label": "Be suspicious of links (realism μr = 3.35)",
+              "pct": 4.71
+            },
+            {
+              "label": "Use unique passwords (realism μr = 2.77)",
+              "pct": 4.68
+            },
+            {
+              "label": "Do not enter password via email links (μr = 3.55)",
+              "pct": 4.68
+            },
+            {
+              "label": "Use a password manager (realism μr = 3.48)",
+              "pct": 4.6
+            },
+            {
+              "label": "Use two-factor authentication (realism μr = 2.97)",
+              "pct": 4.52
+            },
+            {
+              "label": "Update applications (realism μr = 3.52)",
+              "pct": 4.51
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Normative Security Advice Quality: Passwords, 2FA, Passkeys & AI (2025 SOUPS)",
+    "url": "https://www.usenix.org/system/files/soups2025-ortloff.pdf",
+    "date": "August 11, 2025",
+    "panel": "Cybersecurity Experts (Google/SOUPS)",
+    "discipline": "Mathematics & Computer Science",
+    "source": "Ortloff et al. (2025, USENIX SOUPS)",
+    "sourceType": "practitioner",
+    "cohort": "IT security experts",
+    "topics": [
+      "Cybersecurity",
+      "Authentication",
+      "Usable Security"
+    ],
+    "questions": [
+      {
+        "label": "Table 4 · Automatic Software Updates (Goodness of Advice for Non-Tech Users)",
+        "text": "Security expert 1–5 evaluation of advising general users to enable automatic software updates.",
+        "consensus": {
+          "total": 75,
+          "sa": 46,
+          "a": 21,
+          "u": 6,
+          "d": 2,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "p_sa": 61,
+          "p_a": 28,
+          "p_u": 8,
+          "p_d": 3,
+          "p_sd": 0,
+          "p_no": 0,
+          "p_dna": 0,
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Table 4 · Installing Latest OS Updates",
+        "text": "Security expert 1–5 evaluation of advising general users to install the latest operating system updates.",
+        "consensus": {
+          "total": 75,
+          "sa": 43,
+          "a": 20,
+          "u": 9,
+          "d": 3,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "p_sa": 57,
+          "p_a": 27,
+          "p_u": 12,
+          "p_d": 4,
+          "p_sd": 0,
+          "p_no": 0,
+          "p_dna": 0,
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Table 4 · Using a Password Manager",
+        "text": "Security expert 1–5 evaluation of advising general users to use a password manager (noted 1% rounding difference in Table 4).",
+        "consensus": {
+          "total": 75,
+          "sa": 42,
+          "a": 21,
+          "u": 10,
+          "d": 1,
+          "sd": 1,
+          "no": 0,
+          "dna": 0,
+          "p_sa": 56,
+          "p_a": 28,
+          "p_u": 13,
+          "p_d": 1,
+          "p_sd": 1,
+          "p_no": 0,
+          "p_dna": 0,
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Table 4 · Using Unique Passwords Across Accounts",
+        "text": "Security expert 1–5 evaluation of advising general users to use unique passwords per account.",
+        "consensus": {
+          "total": 75,
+          "sa": 41,
+          "a": 17,
+          "u": 10,
+          "d": 6,
+          "sd": 1,
+          "no": 0,
+          "dna": 0,
+          "p_sa": 55,
+          "p_a": 23,
+          "p_u": 13,
+          "p_d": 8,
+          "p_sd": 1,
+          "p_no": 0,
+          "p_dna": 0,
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Table 4 · Using Two-Factor Authentication (2FA)",
+        "text": "Security expert 1–5 evaluation of advising general users to use two-factor authentication.",
+        "consensus": {
+          "total": 75,
+          "sa": 33,
+          "a": 22,
+          "u": 12,
+          "d": 6,
+          "sd": 2,
+          "no": 0,
+          "dna": 0,
+          "p_sa": 44,
+          "p_a": 29,
+          "p_u": 16,
+          "p_d": 8,
+          "p_sd": 3,
+          "p_no": 0,
+          "p_dna": 0,
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Table 4 · Using an Authenticator App for 2FA",
+        "text": "Security expert 1–5 evaluation of advising general users to use an authenticator app.",
+        "consensus": {
+          "total": 75,
+          "sa": 22,
+          "a": 30,
+          "u": 15,
+          "d": 6,
+          "sd": 0,
+          "no": 2,
+          "dna": 0,
+          "p_sa": 29,
+          "p_a": 40,
+          "p_u": 20,
+          "p_d": 8,
+          "p_sd": 0,
+          "p_no": 3,
+          "p_dna": 0,
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Table 4 · Using Passkeys for Authentication",
+        "text": "Security expert 1–5 evaluation of advising general users to adopt passkeys (16% answered Do Not Know).",
+        "consensus": {
+          "total": 75,
+          "sa": 18,
+          "a": 20,
+          "u": 13,
+          "d": 10,
+          "sd": 2,
+          "no": 12,
+          "dna": 0,
+          "p_sa": 24,
+          "p_a": 27,
+          "p_u": 17,
+          "p_d": 13,
+          "p_sd": 3,
+          "p_no": 16,
+          "p_dna": 0,
+          "maj": "Agree"
+        }
+      },
+      {
+        "label": "Table 4 · Using Antivirus Software (vs. 50% Non-Expert Top Rating)",
+        "text": "Security expert 1–5 evaluation of advising general users to rely on antivirus software.",
+        "consensus": {
+          "total": 75,
+          "sa": 17,
+          "a": 19,
+          "u": 15,
+          "d": 11,
+          "sd": 13,
+          "no": 0,
+          "dna": 0,
+          "p_sa": 23,
+          "p_a": 25,
+          "p_u": 20,
+          "p_d": 15,
+          "p_sd": 17,
+          "p_no": 0,
+          "p_dna": 0,
+          "maj": "Mixed"
+        }
+      },
+      {
+        "label": "Table 4 · Relying on AI-Generated Security Advice",
+        "text": "Security expert 1–5 evaluation of advising general users to use AI for personal security advice.",
+        "consensus": {
+          "total": 75,
+          "sa": 4,
+          "a": 15,
+          "u": 17,
+          "d": 22,
+          "sd": 15,
+          "no": 2,
+          "dna": 0,
+          "p_sa": 5,
+          "p_a": 20,
+          "p_u": 23,
+          "p_d": 29,
+          "p_sd": 20,
+          "p_no": 3,
+          "p_dna": 0,
+          "maj": "Disagree"
+        }
+      },
+      {
+        "label": "Table 4 · Regularly Clearing Browser Cookies as a Security Measure",
+        "text": "Security expert 1–5 evaluation of advising general users to clear cookies for online security.",
+        "consensus": {
+          "total": 75,
+          "sa": 8,
+          "a": 6,
+          "u": 14,
+          "d": 28,
+          "sd": 19,
+          "no": 0,
+          "dna": 0,
+          "p_sa": 11,
+          "p_a": 8,
+          "p_u": 19,
+          "p_d": 37,
+          "p_sd": 25,
+          "p_no": 0,
+          "p_dna": 0,
+          "maj": "Disagree"
+        }
+      },
+      {
+        "label": "Table 4 · Saving Passwords in Plain Local Files on Device",
+        "text": "Security expert 1–5 evaluation of advising general users to save passwords locally on their computer.",
+        "consensus": {
+          "total": 75,
+          "sa": 1,
+          "a": 7,
+          "u": 8,
+          "d": 24,
+          "sd": 34,
+          "no": 1,
+          "dna": 0,
+          "p_sa": 1,
+          "p_a": 9,
+          "p_u": 11,
+          "p_d": 32,
+          "p_sd": 45,
+          "p_no": 1,
+          "p_dna": 0,
+          "maj": "Strong Disagree"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Personal & Clinical Preference for Appendicitis: Surgery vs. Antibiotics",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12827304/",
+    "date": "January 21, 2026",
+    "panel": "Danish Surgeons (Appendicitis)",
+    "discipline": "Medicine, Health & Nutrition",
+    "source": "National Survey of Danish Surgeons (PMC12827304)",
+    "sourceType": "practitioner",
+    "cohort": "Danish surgical clinicians",
+    "topics": [
+      "Surgery",
+      "Clinical Guidelines",
+      "Appendicitis"
+    ],
+    "questions": [
+      {
+        "label": "Own Treatment · Non-Operative Antibiotic Therapy Over Surgery",
+        "text": "“If I myself developed acute uncomplicated appendicitis, I would prefer non-operative antibiotic management over surgery.” (86.5% disagreed: 44.7% strongly disagree, 41.8% disagree.)",
+        "type": "categorical",
+        "total": 213,
+        "options": [
+          {
+            "label": "Disagree / Strongly Disagree (44.7% strongly disagree, 41.8% disagree)",
+            "pct": 86.5
+          },
+          {
+            "label": "Agree or Neutral",
+            "pct": 13.5
+          }
+        ]
+      },
+      {
+        "label": "Own Treatment · Would Want Pre-Operative CT Over Ultrasound",
+        "text": "“If pre-operative imaging were performed on me for suspected appendicitis, I would prefer a CT scan over an abdominal ultrasound.” (65.9% agreed: 33.2% strongly agree, 32.7% agree.)",
+        "type": "categorical",
+        "total": 213,
+        "options": [
+          {
+            "label": "Agree / Strongly Agree (prefer CT over ultrasound)",
+            "pct": 65.9
+          },
+          {
+            "label": "Neutral or Disagree",
+            "pct": 34.1
+          }
+        ]
+      },
+      {
+        "label": "Own Treatment · Would Not Want Surgery After Midnight if Uncomplicated",
+        "text": "Surgeons’ disagreement with undergoing surgery after midnight if admitted personally with acute uncomplicated appendicitis.",
+        "type": "categorical",
+        "total": 213,
+        "options": [
+          {
+            "label": "Disagree / Strongly Disagree (avoid after-midnight surgery: 46.4% SD, 21.1% D)",
+            "pct": 67.5
+          },
+          {
+            "label": "Neutral or Agree",
+            "pct": 32.5
+          }
+        ]
+      },
+      {
+        "label": "Intra-Operative Rule · Managing a Macroscopically Normal Appendix",
+        "text": "How should a surgeon manage a macroscopically normal appendix discovered during diagnostic laparoscopy for suspected appendicitis?",
+        "type": "categorical",
+        "total": 213,
+        "options": [
+          {
+            "label": "Remove only if pre-agreed with patient beforehand",
+            "pct": 50
+          },
+          {
+            "label": "Leave the normal appendix in situ",
+            "pct": 35.4
+          },
+          {
+            "label": "Remove if no other cause of abdominal pain is found",
+            "pct": 11.2
+          },
+          {
+            "label": "Remove regardless of intra-operative findings",
+            "pct": 3.4
+          }
+        ]
+      },
+      {
+        "label": "Clinical Usage · Frequency of Standardized Appendicitis Scoring Systems",
+        "text": "How often do surgical clinicians use standardized appendicitis scoring systems (e.g., Alvarado / AIR) when evaluating suspected appendicitis?",
+        "type": "categorical",
+        "total": 213,
+        "options": [
+          {
+            "label": "Never",
+            "pct": 49.8
+          },
+          {
+            "label": "Rarely",
+            "pct": 27.2
+          },
+          {
+            "label": "Sometimes (derived residual)",
+            "pct": 17.7
+          },
+          {
+            "label": "Regularly (4.3%) or Always (1.0%)",
+            "pct": 5.3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Physician Perceptions of Overtreatment, Malpractice Fear & Fee-for-Service",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0181970",
+    "date": "September 6, 2017",
+    "panel": "US Physicians (Overtreatment)",
+    "discipline": "Medicine, Health & Nutrition",
+    "source": "Lyu et al. (2017, PLOS ONE — Johns Hopkins Physician Survey)",
+    "sourceType": "practitioner",
+    "cohort": "US physicians & surgeons",
+    "topics": [
+      "Medicine",
+      "Healthcare Costs",
+      "Defensive Medicine"
+    ],
+    "questions": [
+      {
+        "label": "Fig 2 & Sec. 3 · Financial Incentives Increase Unnecessary Procedures",
+        "text": "Physicians are more likely to perform unnecessary medical procedures when they financially profit from performing them (70.8% exact table rate, rounded to 71% in text).",
+        "type": "categorical",
+        "total": 2106,
+        "options": [
+          {
+            "label": "Agree — profit motive increases unnecessary procedures",
+            "pct": 70.8
+          },
+          {
+            "label": "Disagree / Neutral",
+            "pct": 29.2
+          }
+        ]
+      },
+      {
+        "label": "Sec. 3 · De-Emphasizing Fee-for-Service Bonus Pay Reduces Unnecessary Care & Spending",
+        "text": "Would changing physician compensation to de-emphasize fee-for-service bonus pay reduce unnecessary medical utilization and national healthcare spending?",
+        "type": "categorical",
+        "total": 2106,
+        "multiSelect": true,
+        "options": [
+          {
+            "label": "Would reduce unnecessary utilization",
+            "pct": 76
+          },
+          {
+            "label": "Would reduce national healthcare spending",
+            "pct": 70.8
+          }
+        ]
+      },
+      {
+        "label": "Table 2 · Primary Drivers of Overtreatment Cited by Physicians (Top 3 Selected)",
+        "text": "Most frequently cited root causes of unnecessary medical tests, medications, and procedures across US physicians (N = 2,106).",
+        "type": "categorical",
+        "total": 2106,
+        "multiSelect": true,
+        "options": [
+          {
+            "label": "Fear of malpractice",
+            "pct": 84.7
+          },
+          {
+            "label": "Patient pressure or request",
+            "pct": 59
+          },
+          {
+            "label": "Difficulty accessing prior medical records",
+            "pct": 38.2
+          }
+        ]
+      },
+      {
+        "label": "Sec. 3 · Perceived Solutions to Curb Overtreatment (Multi-Select)",
+        "text": "Most endorsed interventions to reduce unnecessary medical care.",
+        "type": "categorical",
+        "total": 2106,
+        "multiSelect": true,
+        "options": [
+          {
+            "label": "Training residents on appropriateness criteria",
+            "pct": 55.2
+          },
+          {
+            "label": "Easy access to outside health records",
+            "pct": 52
+          },
+          {
+            "label": "More clinical practice guidelines",
+            "pct": 51.5
+          }
+        ]
+      },
+      {
+        "label": "Table 1 · Estimated Share of Medical Care That Is Unnecessary (%)",
+        "text": "Median physician estimate of the proportion of all U.S. medical care—and specific care categories—that is clinically unnecessary (0–100% scale; 64.7% estimated ≥15–30%).",
+        "type": "rating",
+        "total": 2106,
+        "rating": {
+          "mean": 20.6,
+          "min": 0,
+          "max": 100,
+          "mid": 50,
+          "minLabel": "0% Unnecessary",
+          "midLabel": "50%",
+          "maxLabel": "100% Unnecessary",
+          "maj": "Mixed",
+          "breakdownLabel": "Median Estimated % Unnecessary by Category",
+          "breakdown": [
+            {
+              "label": "Diagnostic tests",
+              "pct": 24.9
+            },
+            {
+              "label": "Prescription medications",
+              "pct": 22
+            },
+            {
+              "label": "Overall medical care",
+              "pct": 20.6
+            },
+            {
+              "label": "Medical procedures",
+              "pct": 11.1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Healthcare-Worker Vaccination Prerequisites & Recommended Immunization Schedules",
+    "url": "https://www.mdpi.com/2076-393X/8/4/728",
+    "date": "December 3, 2020",
+    "panel": "Italian Public Health Professionals",
+    "discipline": "Medicine, Health & Nutrition",
+    "source": "MDPI Vaccines (2020 Italian Public Health Professionals Survey)",
+    "sourceType": "practitioner",
+    "cohort": "Italian public health professionals",
+    "topics": [
+      "Public Health",
+      "Vaccination Policy",
+      "Healthcare Workers"
+    ],
+    "questions": [
+      {
+        "label": "Sec. 3.2 · Vaccinations as an Indispensable Prerequisite for Healthcare Work",
+        "text": "Share of public health professionals fully agreeing that healthcare-worker vaccinations should be considered an indispensable prerequisite to working in healthcare.",
+        "type": "categorical",
+        "total": 1050,
+        "options": [
+          {
+            "label": "Fully agree — indispensable prerequisite for working in healthcare",
+            "pct": 73.5
+          },
+          {
+            "label": "Partially agree / Neutral / Disagree",
+            "pct": 26.5
+          }
+        ]
+      },
+      {
+        "label": "Sec. 3.2 · Anti-Influenza Vaccination Importance for Staff & Patient Protection",
+        "text": "Anti-influenza vaccination for healthcare workers is an important tool to protect both medical staff and patients.",
+        "type": "categorical",
+        "total": 1050,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 84.7
+          },
+          {
+            "label": "Uncertain / Disagree",
+            "pct": 15.3
+          }
+        ]
+      },
+      {
+        "label": "Sec. 3.2 · Need to Strengthen Vaccination Knowledge Among Public Health Staff",
+        "text": "Public health professionals’ own knowledge and training regarding vaccinations should be increased.",
+        "type": "categorical",
+        "total": 1050,
+        "options": [
+          {
+            "label": "Fully agree",
+            "pct": 73.7
+          },
+          {
+            "label": "Partially agree / Neutral / Disagree",
+            "pct": 26.3
+          }
+        ]
+      },
+      {
+        "label": "Table 5 · Which Vaccines Should Be Recommended for Healthcare Workers?",
+        "text": "Share of public health professionals endorsing each vaccine as recommended for healthcare workers (N = 1,050, multi-select).",
+        "type": "categorical",
+        "total": 1050,
+        "multiSelect": true,
+        "options": [
+          {
+            "label": "Hepatitis B",
+            "pct": 95,
+            "count": 997
+          },
+          {
+            "label": "Seasonal Influenza",
+            "pct": 93.7,
+            "count": 984
+          },
+          {
+            "label": "MMR (Measles, Mumps, Rubella)",
+            "pct": 87.2,
+            "count": 916
+          },
+          {
+            "label": "Tetanus",
+            "pct": 83.6,
+            "count": 878
+          },
+          {
+            "label": "Pertussis",
+            "pct": 77.2,
+            "count": 811
+          },
+          {
+            "label": "Diphtheria",
+            "pct": 75.7,
+            "count": 795
+          },
+          {
+            "label": "Varicella (Chickenpox)",
+            "pct": 75.4,
+            "count": 792
+          },
+          {
+            "label": "Hepatitis A",
+            "pct": 29.6,
+            "count": 311
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Added Sugars, Patient Counseling Duty & Efficacy of Sugary Beverage Taxes",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8928413/",
+    "date": "October 1, 2021",
+    "panel": "California Dentists (Sugar & Policy)",
+    "discipline": "Medicine, Health & Nutrition",
+    "source": "Journal of Dental Research / UCSF California Dentist Survey (PMC8928413)",
+    "sourceType": "practitioner",
+    "cohort": "California practicing dentists",
+    "topics": [
+      "Dentistry",
+      "Public Health",
+      "Sugar Taxes"
+    ],
+    "questions": [
+      {
+        "label": "Table 3 · Effectiveness of Reducing Sugar Intake for Caries Prevention",
+        "text": "“How effective do you think reducing sugar consumption is for reducing dental caries risk?”",
+        "type": "categorical",
+        "total": 624,
+        "options": [
+          {
+            "label": "Very effective",
+            "pct": 76.1
+          },
+          {
+            "label": "Somewhat effective",
+            "pct": 22.1
+          },
+          {
+            "label": "Not effective",
+            "pct": 1.8
+          }
+        ]
+      },
+      {
+        "label": "Table 3 · Effectiveness of Sugary Beverage Taxes for Caries Reduction",
+        "text": "“How effective do you think sugary beverage taxes are in reducing dental caries rates?”",
+        "type": "categorical",
+        "total": 624,
+        "options": [
+          {
+            "label": "Not effective",
+            "pct": 47.8
+          },
+          {
+            "label": "Somewhat effective",
+            "pct": 39.9
+          },
+          {
+            "label": "Very effective",
+            "pct": 12.4
+          }
+        ]
+      },
+      {
+        "label": "Table 3 · Professional Responsibility to Discuss Sugars with Patients",
+        "text": "Dentists’ agreement that discussing added sugars and sugary beverages with patients is part of their professional responsibility.",
+        "type": "categorical",
+        "total": 624,
+        "options": [
+          {
+            "label": "Strongly agree",
+            "pct": 68.9
+          },
+          {
+            "label": "Somewhat agree",
+            "pct": 23.5
+          },
+          {
+            "label": "Somewhat or strongly disagree",
+            "pct": 7.5
+          }
+        ]
+      },
+      {
+        "label": "Table 3 · Health Harmfulness of Added Sugars in Foods & Drinks",
+        "text": "“How harmful do you think added sugars in foods or drinks are to health?”",
+        "type": "categorical",
+        "total": 624,
+        "options": [
+          {
+            "label": "Very or extremely harmful (47.2% very · 25.1% extremely)",
+            "pct": 72.3
+          },
+          {
+            "label": "Somewhat, slightly, or not at all harmful",
+            "pct": 27.7
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Veterinarian Attitudes Toward Human Physician-Assisted Dying & Euthanasia",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10763301/",
+    "date": "January 3, 2024",
+    "panel": "Norwegian Veterinarians (Assisted Dying)",
+    "discipline": "Biology, Neuroscience & Bioethics",
+    "source": "Dalum et al. (2024, BMC Medical Ethics / NORVET)",
+    "sourceType": "practitioner",
+    "cohort": "Norwegian veterinarians",
+    "topics": [
+      "Bioethics",
+      "Veterinary Ethics",
+      "End-of-Life Policy"
+    ],
+    "questions": [
+      {
+        "label": "Table 2 · Physician-Assisted Suicide for Fatal Illness",
+        "text": "“Physician-assisted suicide should be allowed for persons who have a fatal disease with a short remaining life expectancy.” (N = 2,555)",
+        "consensus": {
+          "total": 2555,
+          "sa": 805,
+          "a": 815,
+          "u": 317,
+          "d": 197,
+          "sd": 419,
+          "no": 0,
+          "dna": 0,
+          "p_sa": 31.5,
+          "p_a": 31.9,
+          "p_u": 12.4,
+          "p_d": 7.7,
+          "p_sd": 16.4,
+          "p_no": 0,
+          "p_dna": 0,
+          "maj": "Agree"
+        }
+      },
+      {
+        "label": "Table 2 · Euthanasia for Fatal Illness",
+        "text": "“Euthanasia should be allowed for persons who have a fatal disease with a short remaining life expectancy.” (N = 2,555)",
+        "consensus": {
+          "total": 2555,
+          "sa": 667,
+          "a": 738,
+          "u": 399,
+          "d": 253,
+          "sd": 501,
+          "no": 0,
+          "dna": 0,
+          "p_sa": 26.1,
+          "p_a": 28.9,
+          "p_u": 15.6,
+          "p_d": 9.9,
+          "p_sd": 19.6,
+          "p_no": 0,
+          "p_dna": 0,
+          "maj": "Agree"
+        }
+      },
+      {
+        "label": "Table 2 · Assisted Dying for Non-Terminal Chronic Illness",
+        "text": "“Assisted dying should also be allowed for persons who suffer from an incurable, chronic disease, but who are not dying.” (N = 2,548)",
+        "consensus": {
+          "total": 2548,
+          "sa": 413,
+          "a": 691,
+          "u": 545,
+          "d": 308,
+          "sd": 591,
+          "no": 0,
+          "dna": 0,
+          "p_sa": 16.2,
+          "p_a": 27.1,
+          "p_u": 21.4,
+          "p_d": 12.1,
+          "p_sd": 23.2,
+          "p_no": 0,
+          "p_dna": 0,
+          "maj": "Mixed"
+        }
+      },
+      {
+        "label": "Table 2 · Moral Permissibility Despite Statutory Prohibition",
+        "text": "“In certain cases it might be morally defensible for a doctor to provide assisted dying, even though this is illegal.” (N = 2,555)",
+        "consensus": {
+          "total": 2555,
+          "sa": 524,
+          "a": 787,
+          "u": 432,
+          "d": 243,
+          "sd": 567,
+          "no": 0,
+          "dna": 0,
+          "p_sa": 20.5,
+          "p_a": 30.8,
+          "p_u": 16.9,
+          "p_d": 9.5,
+          "p_sd": 22.2,
+          "p_no": 0,
+          "p_dna": 0,
+          "maj": "Agree"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Critical Barriers to Sustainable Construction Practices in Infrastructure Projects",
+    "url": "https://www.preprints.org/manuscript/202501.2152/v1",
+    "date": "January 29, 2025",
+    "panel": "Infrastructure Sustainability Engineers",
+    "discipline": "Engineering, Energy & Climate Policy",
+    "source": "Preprints.org (2025 Survey of Built-Environment & Infrastructure Professionals)",
+    "sourceType": "practitioner",
+    "cohort": "AEC infrastructure professionals",
+    "topics": [
+      "Civil Engineering",
+      "Sustainable Construction",
+      "Infrastructure"
+    ],
+    "questions": [
+      {
+        "label": "Table 3 · Higher Upfront Costs of Sustainable Building Processes (1–5 Importance)",
+        "text": "Rated significance of higher capital/process costs as a barrier to adopting sustainable construction practices (1 = Not significant, 5 = Extremely significant; test value μ = 3.5, t = 6.286, p < 0.001).",
+        "type": "rating",
+        "total": 193,
+        "rating": {
+          "mean": 3.84,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1 Not Significant",
+          "midLabel": "3 Moderate",
+          "maxLabel": "5 Critical Barrier",
+          "maj": "Agree",
+          "breakdownLabel": "Top-Ranked Barriers in Table 3 (Mean / 5.0)",
+          "breakdown": [
+            {
+              "label": "CH1 Higher costs of sustainable building processes (SD 0.75)",
+              "pct": 3.84
+            },
+            {
+              "label": "CH2 Lack of information on sustainable products (SD 0.76)",
+              "pct": 3.83
+            },
+            {
+              "label": "CH3 Higher costs of sustainable materials (SD 0.80)",
+              "pct": 3.83
+            },
+            {
+              "label": "CH4 Lack of knowledge on sustainable technology (SD 0.72)",
+              "pct": 3.82
+            },
+            {
+              "label": "CH5 Stakeholder resistance to leaving traditional PM (SD 0.84)",
+              "pct": 3.82
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Work-Visa Design, Wage Effects & Economic Impact of Guest Worker Reform",
+    "url": "https://www.hoover.org/research/survey-immigration-experts-designing-better-work-visa",
+    "date": "November 14, 2014",
+    "panel": "US Immigration Experts (Hoover)",
+    "discipline": "Economics",
+    "source": "Kane (2014, Hoover Institution Survey of US Immigration Experts)",
+    "sourceType": "academic",
+    "cohort": "US immigration scholars & policy experts",
+    "topics": [
+      "Economics",
+      "Immigration",
+      "Labor Markets"
+    ],
+    "questions": [
+      {
+        "label": "Wage & Employment Effects of Temporary Low-Skill Work Visas (Multi-Select)",
+        "text": "“Regarding low-skill work visas, what are the net effects of increasing the supply of temporary immigrant workers to the United States?”",
+        "type": "categorical",
+        "total": 35,
+        "multiSelect": true,
+        "options": [
+          {
+            "label": "Reduces equilibrium wages for SOME American workers in the SHORT term",
+            "pct": 80,
+            "count": 28
+          },
+          {
+            "label": "Reduces equilibrium wages for SOME American workers in the LONG term",
+            "pct": 34,
+            "count": 12
+          },
+          {
+            "label": "Crowds out net job opportunities for American workers",
+            "pct": 17,
+            "count": 6
+          },
+          {
+            "label": "None of the above",
+            "pct": 14,
+            "count": 5
+          },
+          {
+            "label": "Reduces equilibrium wages for ALL American workers in the SHORT term",
+            "pct": 3,
+            "count": 1
+          }
+        ]
+      },
+      {
+        "label": "Five-Year Impact · Expanded Guest Worker Program on US GDP",
+        "text": "Likely five-year effect of an expanded and more efficient US guest worker program for all skill levels on United States gross domestic product (GDP).",
+        "consensus": {
+          "total": 35,
+          "sa": 1,
+          "a": 32,
+          "u": 2,
+          "d": 0,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "p_sa": 3,
+          "p_a": 91,
+          "p_u": 6,
+          "p_d": 0,
+          "p_sd": 0,
+          "p_no": 0,
+          "p_dna": 0,
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Five-Year Impact · Expanded Guest Worker Program Decreases Illegal Border Crossings",
+        "text": "Likely five-year effect of an expanded legal guest worker program on illegal border crossings (re-coded toward agreement that it decreases crossings: 20% strongly decrease, 60% decrease).",
+        "consensus": {
+          "total": 35,
+          "sa": 7,
+          "a": 21,
+          "u": 3,
+          "d": 3,
+          "sd": 1,
+          "no": 0,
+          "dna": 0,
+          "p_sa": 20,
+          "p_a": 60,
+          "p_u": 9,
+          "p_d": 9,
+          "p_sd": 3,
+          "p_no": 0,
+          "p_dna": 0,
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Recommended Features for a Temporary Work-Visa Program (Multi-Select)",
+        "text": "“If the United States were to develop a new visa program for temporary immigrant workers, which features would you recommend?”",
+        "type": "categorical",
+        "total": 35,
+        "multiSelect": true,
+        "options": [
+          {
+            "label": "Portable visas allowing workers to change US employers",
+            "pct": 97,
+            "count": 34
+          },
+          {
+            "label": "Allow immediate family members to work in the US during term",
+            "pct": 60,
+            "count": 21
+          },
+          {
+            "label": "Individual penalty for overstaying includes denial of future citizenship",
+            "pct": 51,
+            "count": 18
+          },
+          {
+            "label": "Employer bond forfeited if worker overstays term",
+            "pct": 49,
+            "count": 17
+          },
+          {
+            "label": "No automatic citizenship for US-born children during temporary term",
+            "pct": 40,
+            "count": 14
+          },
+          {
+            "label": "Unlimited temporary work visas",
+            "pct": 34,
+            "count": 12
+          },
+          {
+            "label": "Conditional on employer certifying inability to hire US citizen",
+            "pct": 20,
+            "count": 7
+          },
+          {
+            "label": "Employer must guarantee nondisplacement of any US employee",
+            "pct": 14,
+            "count": 5
+          },
+          {
+            "label": "Welfare access (food stamps, subsidies, EITC) for temporary migrant workers",
+            "pct": 6,
+            "count": 2
+          }
+        ]
+      },
+      {
+        "label": "Visa Reform Proposal · Reduce H-2 Visa Bureaucracy",
+        "text": "Experts’ evaluation of reducing regulatory and compliance bureaucracy in the H-2 temporary work-visa programs.",
+        "consensus": {
+          "total": 35,
+          "sa": 22,
+          "a": 8,
+          "u": 0,
+          "d": 2,
+          "sd": 3,
+          "no": 0,
+          "dna": 0,
+          "p_sa": 63,
+          "p_a": 23,
+          "p_u": 0,
+          "p_d": 6,
+          "p_sd": 9,
+          "p_no": 0,
+          "p_dna": 0,
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Visa Reform Proposal · Unlimited High-Skill Work Visas",
+        "text": "Experts’ evaluation of removing numerical caps to allow unlimited high-skill work visas.",
+        "consensus": {
+          "total": 35,
+          "sa": 18,
+          "a": 5,
+          "u": 0,
+          "d": 9,
+          "sd": 3,
+          "no": 0,
+          "dna": 0,
+          "p_sa": 51,
+          "p_a": 14,
+          "p_u": 0,
+          "p_d": 26,
+          "p_sd": 9,
+          "p_no": 0,
+          "p_dna": 0,
+          "maj": "Agree"
+        }
+      },
+      {
+        "label": "Visa Reform Proposal · Increase the H-2B Nonagricultural Visa Cap",
+        "text": "Experts’ evaluation of increasing the annual H-2B low-skill nonagricultural work visa cap.",
+        "consensus": {
+          "total": 35,
+          "sa": 16,
+          "a": 11,
+          "u": 0,
+          "d": 3,
+          "sd": 4,
+          "no": 0,
+          "dna": 0,
+          "p_sa": 47,
+          "p_a": 32,
+          "p_u": 0,
+          "p_d": 9,
+          "p_sd": 12,
+          "p_no": 0,
+          "p_dna": 0,
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Visa Reform Proposal · Mandatory National E-Verify",
+        "text": "Experts’ evaluation of requiring national E-Verify work authorization checks across all states.",
+        "consensus": {
+          "total": 35,
+          "sa": 13,
+          "a": 13,
+          "u": 0,
+          "d": 4,
+          "sd": 5,
+          "no": 0,
+          "dna": 0,
+          "p_sa": 36,
+          "p_a": 36,
+          "p_u": 0,
+          "p_d": 12,
+          "p_sd": 15,
+          "p_no": 0,
+          "p_dna": 0,
+          "maj": "Strong Agree"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Generalist Judges’ Understanding of Economic Issues in Antitrust Litigation",
+    "url": "https://www.ftc.gov/sites/default/files/documents/public_statements/antitrust-courts-specialists-versus-generalists/130722ginsburg_wright.pdf",
+    "date": "August 1, 2006",
+    "panel": "Antitrust Economists (ABA Task Force)",
+    "discipline": "Economics",
+    "source": "ABA Antitrust Section Task Force on Economic Evidence (cited in Ginsburg & Wright FTC 2013)",
+    "sourceType": "practitioner",
+    "cohort": "antitrust economists",
+    "topics": [
+      "Economics",
+      "Antitrust & Competition",
+      "Courts"
+    ],
+    "questions": [
+      {
+        "label": "ABA Task Force Survey · Do Generalist Judges Usually Understand Antitrust Economics?",
+        "text": "Share of surveyed antitrust economists (N = 42) who believe federal generalist judges “usually” understand the economic issues in an antitrust case.",
+        "type": "categorical",
+        "total": 42,
+        "options": [
+          {
+            "label": "No — do not usually understand the economic issues",
+            "pct": 76
+          },
+          {
+            "label": "Yes — usually understand the economic issues",
+            "pct": 24
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Emotion Science Consensus: Universals, Discrete vs. Constructed Emotion & Specific Disorders",
+    "url": "https://www.paulekman.com/wp-content/uploads/2013/07/What-Scientists-Who-Study-Emotion-Agree-About.pdf",
+    "date": "January 1, 2016",
+    "panel": "Emotion Scientists (Ekman Survey)",
+    "discipline": "Psychology & Behavioral Science",
+    "source": "Ekman (2016, Perspectives on Psychological Science — 60% of 248 Scientists)",
+    "sourceType": "academic",
+    "cohort": "quantitative emotion scientists",
+    "topics": [
+      "Psychology",
+      "Emotion Science",
+      "Affective Neuroscience"
+    ],
+    "questions": [
+      {
+        "label": "Q1 · Compelling Empirical Evidence for Universals in Emotion",
+        "text": "Share of quantitative emotion scientists endorsing the existence of “compelling evidence for universals in any aspect of emotion.”",
+        "type": "categorical",
+        "total": 149,
+        "options": [
+          {
+            "label": "Yes — compelling evidence for universals",
+            "pct": 88
+          },
+          {
+            "label": "No",
+            "pct": 12
+          }
+        ]
+      },
+      {
+        "label": "Q2 · Which Aspects of Emotion Show Compelling Evidence of Universality? (Multi-Select)",
+        "text": "Percent of surveyed emotion scientists endorsing compelling evidence for universals in each emotional component.",
+        "type": "categorical",
+        "total": 149,
+        "multiSelect": true,
+        "options": [
+          {
+            "label": "Emotional signals (face or voice)",
+            "pct": 80
+          },
+          {
+            "label": "Events that trigger an emotion",
+            "pct": 66
+          },
+          {
+            "label": "Physiology of emotion",
+            "pct": 51
+          },
+          {
+            "label": "Appraisal mechanisms",
+            "pct": 44
+          }
+        ]
+      },
+      {
+        "label": "Q3 · Which Discrete Emotions Have Strong Empirical Consensus? (Multi-Select)",
+        "text": "Empirical support among emotion scientists for distinct, empirically established emotions.",
+        "type": "categorical",
+        "total": 149,
+        "multiSelect": true,
+        "options": [
+          {
+            "label": "Anger",
+            "pct": 91
+          },
+          {
+            "label": "Fear",
+            "pct": 90
+          },
+          {
+            "label": "Disgust",
+            "pct": 86
+          },
+          {
+            "label": "Sadness",
+            "pct": 80
+          },
+          {
+            "label": "Happiness",
+            "pct": 76
+          },
+          {
+            "label": "Guilt",
+            "pct": 37
+          },
+          {
+            "label": "Contempt",
+            "pct": 34
+          },
+          {
+            "label": "Love",
+            "pct": 32
+          },
+          {
+            "label": "Awe",
+            "pct": 31
+          },
+          {
+            "label": "Pain / Envy",
+            "pct": 28
+          },
+          {
+            "label": "Compassion",
+            "pct": 20
+          },
+          {
+            "label": "Pride",
+            "pct": 9
+          },
+          {
+            "label": "Gratitude",
+            "pct": 6
+          }
+        ]
+      },
+      {
+        "label": "Q4 · Theoretical Orientation: Discrete Modules vs. Social Construction",
+        "text": "“Which of the following best captures your orientation toward emotion in your research?”",
+        "type": "categorical",
+        "total": 149,
+        "options": [
+          {
+            "label": "Discrete emotions combining biological and social influences",
+            "pct": 49
+          },
+          {
+            "label": "Both discrete and constructed approaches",
+            "pct": 30
+          },
+          {
+            "label": "Socially or psychologically constructed emotions",
+            "pct": 11
+          },
+          {
+            "label": "Other orientation",
+            "pct": 10
+          }
+        ]
+      },
+      {
+        "label": "Q5 · Link Between Specific Emotions & Specific Psychological Disorders",
+        "text": "Share agreeing that specific emotional disorders are related in a specific way to particular emotions (e.g., disgust to anorexia).",
+        "type": "categorical",
+        "total": 149,
+        "options": [
+          {
+            "label": "Agree — specific emotions relate to specific disorders",
+            "pct": 75
+          },
+          {
+            "label": "Disagree / uncertain",
+            "pct": 25
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Memory Science Myths: Cognitive Scientists vs. Eyewitness Belief Claims (Psychonomics Sample)",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0022757",
+    "date": "August 3, 2011",
+    "panel": "Memory Science vs. Clinicians",
+    "discipline": "Psychology & Behavioral Science",
+    "source": "Simons & Chabris (2011, PLOS ONE — Psychonomics Society N = 73 & Memory Experts N = 16)",
+    "sourceType": "academic",
+    "cohort": "cognitive memory scientists (Psychonomics)",
+    "topics": [
+      "Psychology",
+      "Memory Science",
+      "Eyewitness Evidence"
+    ],
+    "questions": [
+      {
+        "label": "Table 2 · Human Memory Works Like a Video Camera (0% Scientist Agreement)",
+        "text": "“Human memory works like a video camera, accurately recording the events we see and hear so that we can review and inspect them later.” (Memory Experts N = 16: 93.8% SD / 6.2% MD.)",
+        "consensus": {
+          "total": 73,
+          "sa": 0,
+          "a": 0,
+          "u": 0,
+          "d": 2,
+          "sd": 71,
+          "no": 0,
+          "dna": 0,
+          "p_sa": 0,
+          "p_a": 0,
+          "p_u": 0,
+          "p_d": 2.7,
+          "p_sd": 97.3,
+          "p_no": 0,
+          "p_dna": 0,
+          "maj": "Strong Disagree"
+        }
+      },
+      {
+        "label": "Table 2 · Permanent Memory Trace Does Not Change After Experience",
+        "text": "“Once you have experienced an event and formed a memory of it, that memory does not change.” (Memory Experts N = 16: 93.8% SD / 6.2% DK.)",
+        "consensus": {
+          "total": 73,
+          "sa": 0,
+          "a": 0,
+          "u": 0,
+          "d": 5,
+          "sd": 67,
+          "no": 1,
+          "dna": 0,
+          "p_sa": 0,
+          "p_a": 0,
+          "p_u": 0,
+          "p_d": 6.8,
+          "p_sd": 91.8,
+          "p_no": 1.4,
+          "p_dna": 0,
+          "maj": "Strong Disagree"
+        }
+      },
+      {
+        "label": "Table 2 · One Confident Eyewitness Is Enough to Convict",
+        "text": "“In my opinion, the testimony of one confident eyewitness should be enough evidence to convict a defendant of a crime.” (Memory Experts N = 16: 93.8% SD / 6.2% MD.)",
+        "consensus": {
+          "total": 73,
+          "sa": 0,
+          "a": 0,
+          "u": 0,
+          "d": 8,
+          "sd": 64,
+          "no": 1,
+          "dna": 0,
+          "p_sa": 0,
+          "p_a": 0,
+          "p_u": 0,
+          "p_d": 11,
+          "p_sd": 87.7,
+          "p_no": 1.4,
+          "p_dna": 0,
+          "maj": "Strong Disagree"
+        }
+      },
+      {
+        "label": "Table 2 · Amnesia Typically Erases Personal Name & Identity",
+        "text": "“People suffering from amnesia typically cannot recall their own name or identity.” (Memory Experts N = 16: 87.5% SD / 12.5% MD.)",
+        "consensus": {
+          "total": 73,
+          "sa": 0,
+          "a": 1,
+          "u": 0,
+          "d": 23,
+          "sd": 42,
+          "no": 7,
+          "dna": 0,
+          "p_sa": 0,
+          "p_a": 1.4,
+          "p_u": 0,
+          "p_d": 31.5,
+          "p_sd": 57.5,
+          "p_no": 9.6,
+          "p_dna": 0,
+          "maj": "Strong Disagree"
+        }
+      },
+      {
+        "label": "Table 2 · Hypnosis Reliably Helps Witnesses Recall Crime Details",
+        "text": "“Hypnosis is useful in helping witnesses accurately recall details of crimes.” (Memory Experts N = 16: 68.8% SD / 18.8% MD / 12.5% DK.)",
+        "consensus": {
+          "total": 73,
+          "sa": 0,
+          "a": 0,
+          "u": 0,
+          "d": 11,
+          "sd": 51,
+          "no": 11,
+          "dna": 0,
+          "p_sa": 0,
+          "p_a": 0,
+          "p_u": 0,
+          "p_d": 15.1,
+          "p_sd": 69.9,
+          "p_no": 15.1,
+          "p_dna": 0,
+          "maj": "Strong Disagree"
+        }
+      },
+      {
+        "label": "Table 2 · People Generally Notice Unexpected Objects Outside Attention",
+        "text": "“People generally notice when something unexpected enters their field of view, even when they’re paying attention to something else.” (Memory Experts N = 16: 50.0% SD / 31.2% MD / 18.8% MA.)",
+        "consensus": {
+          "total": 73,
+          "sa": 2,
+          "a": 11,
+          "u": 0,
+          "d": 26,
+          "sd": 32,
+          "no": 2,
+          "dna": 0,
+          "p_sa": 2.7,
+          "p_a": 15.1,
+          "p_u": 0,
+          "p_d": 35.6,
+          "p_sd": 43.8,
+          "p_no": 2.7,
+          "p_dna": 0,
+          "maj": "Strong Disagree"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Memory Science Myths: Representative U.S. Public Baseline Comparison",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0022757#public-baseline",
+    "date": "August 3, 2011",
+    "panel": "Memory Science vs. Clinicians",
+    "discipline": "Psychology & Behavioral Science",
+    "source": "Simons & Chabris (2011, PLOS ONE — Weighted US Public SurveyUSA Sample)",
+    "sourceType": "academic",
+    "cohort": "representative US adult public",
+    "topics": [
+      "Psychology",
+      "Memory Science",
+      "Public Misconceptions"
+    ],
+    "questions": [
+      {
+        "label": "Table 2 · Human Memory Works Like a Video Camera (63% Public vs. 0% Scientists)",
+        "text": "“Human memory works like a video camera, accurately recording the events we see and hear so that we can review and inspect them later.” (US Public N = 1,500 weighted.)",
+        "consensus": {
+          "total": 1500,
+          "sa": 359,
+          "a": 587,
+          "u": 0,
+          "d": 351,
+          "sd": 170,
+          "no": 36,
+          "dna": 0,
+          "p_sa": 23.9,
+          "p_a": 39.1,
+          "p_u": 0,
+          "p_d": 23.4,
+          "p_sd": 11.3,
+          "p_no": 2.4,
+          "p_dna": 0,
+          "maj": "Agree"
+        }
+      },
+      {
+        "label": "Table 2 · Permanent Memory Trace Does Not Change (47.6% Public Agree)",
+        "text": "“Once you have experienced an event and formed a memory of it, that memory does not change.” (US Public N = 1,500 weighted.)",
+        "consensus": {
+          "total": 1500,
+          "sa": 248,
+          "a": 467,
+          "u": 0,
+          "d": 521,
+          "sd": 212,
+          "no": 54,
+          "dna": 0,
+          "p_sa": 16.5,
+          "p_a": 31.1,
+          "p_u": 0,
+          "p_d": 34.7,
+          "p_sd": 14.1,
+          "p_no": 3.6,
+          "p_dna": 0,
+          "maj": "Disagree"
+        }
+      },
+      {
+        "label": "Table 2 · One Confident Eyewitness Is Enough to Convict (37.1% Public Agree)",
+        "text": "“In my opinion, the testimony of one confident eyewitness should be enough evidence to convict a defendant of a crime.” (US Public N = 1,500 weighted.)",
+        "consensus": {
+          "total": 1500,
+          "sa": 168,
+          "a": 389,
+          "u": 0,
+          "d": 527,
+          "sd": 371,
+          "no": 47,
+          "dna": 0,
+          "p_sa": 11.2,
+          "p_a": 25.9,
+          "p_u": 0,
+          "p_d": 35.1,
+          "p_sd": 24.7,
+          "p_no": 3.1,
+          "p_dna": 0,
+          "maj": "Disagree"
+        }
+      },
+      {
+        "label": "Table 2 · Amnesia Typically Erases Personal Name & Identity (82.7% Public Agree)",
+        "text": "“People suffering from amnesia typically cannot recall their own name or identity.” (US Public N = 1,500 weighted.)",
+        "consensus": {
+          "total": 1500,
+          "sa": 717,
+          "a": 524,
+          "u": 0,
+          "d": 152,
+          "sd": 56,
+          "no": 56,
+          "dna": 0,
+          "p_sa": 47.8,
+          "p_a": 34.9,
+          "p_u": 0,
+          "p_d": 10.1,
+          "p_sd": 3.7,
+          "p_no": 3.7,
+          "p_dna": 0,
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Table 2 · Hypnosis Reliably Helps Witnesses Recall Crimes (54.6% Public Agree)",
+        "text": "“Hypnosis is useful in helping witnesses accurately recall details of crimes.” (US Public N = 1,500 weighted.)",
+        "consensus": {
+          "total": 1500,
+          "sa": 225,
+          "a": 594,
+          "u": 0,
+          "d": 404,
+          "sd": 156,
+          "no": 122,
+          "dna": 0,
+          "p_sa": 15,
+          "p_a": 39.6,
+          "p_u": 0,
+          "p_d": 26.9,
+          "p_sd": 10.4,
+          "p_no": 8.1,
+          "p_dna": 0,
+          "maj": "Agree"
+        }
+      },
+      {
+        "label": "Table 2 · People Notice Unexpected Objects Outside Attention (77.5% Public Agree)",
+        "text": "“People generally notice when something unexpected enters their field of view, even when they’re paying attention to something else.” (US Public N = 1,500 weighted.)",
+        "consensus": {
+          "total": 1500,
+          "sa": 408,
+          "a": 755,
+          "u": 0,
+          "d": 275,
+          "sd": 32,
+          "no": 32,
+          "dna": 0,
+          "p_sa": 27.2,
+          "p_a": 50.3,
+          "p_u": 0,
+          "p_d": 18.3,
+          "p_sd": 2.1,
+          "p_no": 2.1,
+          "p_dna": 0,
+          "maj": "Strong Agree"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Topical Skincare Ingredients Recommended Across Skin Concerns (JAAD Delphi Consensus)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40233838/",
+    "date": "December 1, 2025",
+    "panel": "Academic Dermatologists (JAAD Delphi)",
+    "discipline": "Medicine, Health & Nutrition",
+    "source": "Alvarez, Alam et al. (2025, JAAD — Northwestern & 43 US Dermatology Centers)",
+    "sourceType": "practitioner",
+    "cohort": "academic cosmetic dermatologists",
+    "topics": [
+      "Dermatology",
+      "Skincare Evidence",
+      "Clinical Guidelines"
+    ],
+    "questions": [
+      {
+        "label": "Fine Lines & Wrinkles · Expert-Recommended Ingredients (% Voting ≥7/9)",
+        "text": "Two-round Delphi consensus (N = 62 academic cosmetic dermatologists across 43 centers, ≥70% cutoff on 1–9 scale) for ingredients treating fine lines and wrinkles. Peptides, DNA repair enzymes, aloe vera, and green tea failed consensus.",
+        "type": "categorical",
+        "total": 62,
+        "multiSelect": true,
+        "options": [
+          {
+            "label": "Mineral sunscreen (zinc oxide / titanium dioxide)",
+            "pct": 96.8
+          },
+          {
+            "label": "Retinoids (vitamin A derivatives)",
+            "pct": 96.8
+          },
+          {
+            "label": "Vitamin C (ascorbic acid)",
+            "pct": 88.7
+          },
+          {
+            "label": "Chemical sunscreen",
+            "pct": 82.3
+          }
+        ]
+      },
+      {
+        "label": "Acne & Oily Skin · Expert-Recommended Ingredients (% Consensus)",
+        "text": "Ingredients reaching ≥70% Delphi consensus among cosmetic dermatologists for acne (and large pores / oily skin).",
+        "type": "categorical",
+        "total": 62,
+        "multiSelect": true,
+        "options": [
+          {
+            "label": "Retinoids (for acne · 93.6% for large pores & oily skin)",
+            "pct": 96.8
+          },
+          {
+            "label": "Benzoyl peroxide (for acne)",
+            "pct": 95.2
+          },
+          {
+            "label": "Salicylic acid (for acne)",
+            "pct": 93.6
+          },
+          {
+            "label": "Azelaic acid (for acne)",
+            "pct": 87.1
+          }
+        ]
+      },
+      {
+        "label": "Dark Spots (Hyperpigmentation) · Expert-Recommended Ingredients (% Consensus)",
+        "text": "Ingredients reaching ≥70% Delphi consensus among cosmetic dermatologists for dark spots / hyperpigmentation.",
+        "type": "categorical",
+        "total": 62,
+        "multiSelect": true,
+        "options": [
+          {
+            "label": "Hydroquinone",
+            "pct": 98.4
+          },
+          {
+            "label": "Retinoids",
+            "pct": 96.8
+          },
+          {
+            "label": "Kojic acid",
+            "pct": 93.6
+          },
+          {
+            "label": "Glycolic acid",
+            "pct": 91.9
+          },
+          {
+            "label": "Vitamin C",
+            "pct": 87.1
+          },
+          {
+            "label": "Tranexamic acid",
+            "pct": 87.1
+          }
+        ]
+      },
+      {
+        "label": "Dry Skin & Redness · Expert-Recommended Barrier & Anti-Redness Ingredients",
+        "text": "Ingredients reaching ≥70% Delphi consensus for dry skin (petrolatum, ceramides, hyaluronic acid) and facial redness (mineral sunscreen, sulfacetamide-sulfur).",
+        "type": "categorical",
+        "total": 62,
+        "multiSelect": true,
+        "options": [
+          {
+            "label": "Mineral sunscreen (for redness)",
+            "pct": 95.2
+          },
+          {
+            "label": "Petrolatum (for dry skin)",
+            "pct": 85.5
+          },
+          {
+            "label": "Sulfacetamide-sulfur (for redness)",
+            "pct": 82.3
+          },
+          {
+            "label": "Ceramides (for dry skin)",
+            "pct": 82.1
+          },
+          {
+            "label": "Hyaluronic acid (for dry skin · tied with urea)",
+            "pct": 79
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Dermocosmetic Appropriateness for Darker Phototypes (Fitzpatrick III–V RAND/UCLA Consensus)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12936241/",
+    "date": "January 15, 2026",
+    "panel": "Academic Dermatologists (JAAD Delphi)",
+    "discipline": "Medicine, Health & Nutrition",
+    "source": "Egyptian National Consensus / RAND-UCLA Dermatologists (PMC12936241)",
+    "sourceType": "practitioner",
+    "cohort": "practicing & panel dermatologists (n = 601 / 16)",
+    "topics": [
+      "Dermatology",
+      "Fitzpatrick III-V",
+      "Clinical Guidelines"
+    ],
+    "questions": [
+      {
+        "label": "Across 300 Ingredient × Clinical Scenarios · Final Appropriateness Split",
+        "text": "Round 2 RAND/UCLA appropriateness ratings (N = 601 national survey R1, N = 16 expert panel R2) across 30 dermocosmetic ingredients × 10 clinical scenarios for skin phototypes III–V (iron-oxide tinted SPF foundational; retinoids inappropriate post-procedure/breastfeeding).",
+        "type": "categorical",
+        "total": 601,
+        "options": [
+          {
+            "label": "Appropriate (median ≥ 7/9, DI ≤ 1.0)",
+            "pct": 52.7
+          },
+          {
+            "label": "Uncertain (including 15.7% disagreement)",
+            "pct": 45
+          },
+          {
+            "label": "Inappropriate (median 1–3/9)",
+            "pct": 2.3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "US Pediatricians on Corporal Punishment / Spanking: Attitudes, Norms & Outcomes",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12811998/",
+    "date": "September 1, 2018",
+    "panel": "US Pediatricians (Spanking & Fever)",
+    "discipline": "Medicine, Health & Nutrition",
+    "source": "Taylor et al. (2018, Child Abuse & Neglect / PMC12811998)",
+    "sourceType": "practitioner",
+    "cohort": "US practicing pediatricians",
+    "topics": [
+      "Pediatrics",
+      "Parenting Policy",
+      "Child Development"
+    ],
+    "questions": [
+      {
+        "label": "Table 2 · Positive Attitudes Toward Corporal Punishment / Spanking (1–5 Scale)",
+        "text": "National random sample of US pediatricians (N = 783 answered; mean 1.86, SD 0.97 on 1–5 scale).",
+        "type": "categorical",
+        "total": 783,
+        "options": [
+          {
+            "label": "Disagree / Strongly Disagree with spanking",
+            "pct": 74
+          },
+          {
+            "label": "Neutral",
+            "pct": 19.5
+          },
+          {
+            "label": "Agree / Strongly Agree",
+            "pct": 6.6
+          }
+        ]
+      },
+      {
+        "label": "Table 2 · Expected Positive Outcomes From Using Spanking",
+        "text": "How often pediatricians expect positive disciplinary outcomes from parents spanking children (N = 777; mean 2.03, SD 0.64).",
+        "type": "categorical",
+        "total": 777,
+        "options": [
+          {
+            "label": "Never or Seldom",
+            "pct": 78.4
+          },
+          {
+            "label": "Some of the time",
+            "pct": 19.1
+          },
+          {
+            "label": "Always or Most of the time",
+            "pct": 2.5
+          }
+        ]
+      },
+      {
+        "label": "Table 2 · Expected Negative Outcomes From Using Spanking",
+        "text": "How often pediatricians expect negative developmental outcomes from parents spanking children (N = 760; mean 2.79, SD 0.63).",
+        "type": "categorical",
+        "total": 760,
+        "options": [
+          {
+            "label": "Some of the time",
+            "pct": 64.4
+          },
+          {
+            "label": "Never or Seldom",
+            "pct": 26
+          },
+          {
+            "label": "Always or Most of the time",
+            "pct": 9.6
+          }
+        ]
+      },
+      {
+        "label": "Table 2 · Perceived Colleague Approval (Injunctive Norms)",
+        "text": "Pediatricians’ perception of whether fellow pediatricians approve of corporal punishment (N = 747; mean 2.07, SD 0.86).",
+        "type": "categorical",
+        "total": 747,
+        "options": [
+          {
+            "label": "Perceive colleagues Disagree / Strongly Disagree",
+            "pct": 63.7
+          },
+          {
+            "label": "Neutral",
+            "pct": 31.9
+          },
+          {
+            "label": "Perceive colleagues Agree",
+            "pct": 4.5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Managing Childhood Fever: Targeting Discomfort Over Temperature Suppression",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13534207/",
+    "date": "September 2, 2026",
+    "panel": "US Pediatricians (Spanking & Fever)",
+    "discipline": "Medicine, Health & Nutrition",
+    "source": "International Pediatric Fever Discomfort Delphi (2026, PMC13534207)",
+    "sourceType": "practitioner",
+    "cohort": "international pediatric fever experts",
+    "topics": [
+      "Pediatrics",
+      "Fever Management",
+      "Clinical Guidelines"
+    ],
+    "questions": [
+      {
+        "label": "Table 1 · Traffic Light System Grouping Fever Discomfort & Treatment Thresholds",
+        "text": "Round 3 consensus (N = 7 international experts; mean 4.43/5) approving the Traffic Light clinical framework: treat febrile children to relieve Amber/Red discomfort rather than targeting temperature alone.",
+        "type": "categorical",
+        "total": 7,
+        "options": [
+          {
+            "label": "Agree — Traffic Light discomfort-targeted framework",
+            "pct": 100
+          },
+          {
+            "label": "Disagree",
+            "pct": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Priorities for Deprescribing Medications in Older Adults: Modified Delphi Rankings",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4388504/",
+    "date": "April 7, 2015",
+    "panel": "Geriatric Deprescribing Panel",
+    "discipline": "Medicine, Health & Nutrition",
+    "source": "Farrell et al. (2015, PLOS ONE / PMC4388504)",
+    "sourceType": "practitioner",
+    "cohort": "geriatric pharmacists, physicians & nurse practitioners",
+    "topics": [
+      "Geriatrics",
+      "Deprescribing",
+      "Polypharmacy"
+    ],
+    "questions": [
+      {
+        "label": "Table 2 · Drug Classes Prioritized for Deprescribing Guidelines (% Endorsing Utility)",
+        "text": "Share of geriatric clinicians & pharmacists (Round 1, N = 64) rating evidence-based deprescribing guidelines as probably or definitely useful (≥70% cutoff across 14 classes).",
+        "type": "categorical",
+        "total": 64,
+        "multiSelect": true,
+        "options": [
+          {
+            "label": "Benzodiazepines (mean 4.63/5)",
+            "pct": 92,
+            "count": 59
+          },
+          {
+            "label": "Atypical antipsychotics (mean 4.55/5)",
+            "pct": 92,
+            "count": 59
+          },
+          {
+            "label": "Proton-pump inhibitors (mean 4.44/5)",
+            "pct": 88,
+            "count": 56
+          },
+          {
+            "label": "Typical antipsychotics (mean 4.38/5)",
+            "pct": 88,
+            "count": 56
+          },
+          {
+            "label": "Zopiclone (mean 4.41/5)",
+            "pct": 86,
+            "count": 55
+          },
+          {
+            "label": "Opioids (mean 4.22/5)",
+            "pct": 83,
+            "count": 53
+          },
+          {
+            "label": "Statins (mean 4.25/5)",
+            "pct": 81,
+            "count": 52
+          },
+          {
+            "label": "Urinary anticholinergics (mean 4.19/5)",
+            "pct": 81,
+            "count": 52
+          },
+          {
+            "label": "Tricyclic antidepressants (mean 4.17/5)",
+            "pct": 77,
+            "count": 49
+          },
+          {
+            "label": "Beta blockers (mean 4.11/5)",
+            "pct": 77,
+            "count": 49
+          },
+          {
+            "label": "Cholinesterase inhibitors (mean 4.16/5)",
+            "pct": 73,
+            "count": 47
+          },
+          {
+            "label": "Antiplatelets (mean 3.94/5)",
+            "pct": 73,
+            "count": 47
+          },
+          {
+            "label": "SSRIs (mean 3.98/5)",
+            "pct": 72,
+            "count": 46
+          },
+          {
+            "label": "Trazodone (mean 4.09/5)",
+            "pct": 72,
+            "count": 46
+          }
+        ]
+      },
+      {
+        "label": "Table 2 · Mean Need-for-Deprescribing Rating Across Top Drug Classes (1–5)",
+        "text": "1–5 mean usefulness rating across top high-priority drug classes for geriatric deprescribing guidelines (N = 64 clinicians).",
+        "type": "rating",
+        "total": 64,
+        "rating": {
+          "mean": 4.42,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1 Not Useful",
+          "midLabel": "3 Neutral",
+          "maxLabel": "5 Definitely Useful",
+          "maj": "Strong Agree",
+          "breakdownLabel": "Mean Priority Rating (1–5)",
+          "breakdown": [
+            {
+              "label": "Benzodiazepines (SD 0.96)",
+              "pct": 4.63
+            },
+            {
+              "label": "Atypical antipsychotics (SD 0.77)",
+              "pct": 4.55
+            },
+            {
+              "label": "Proton-pump inhibitors (SD 0.75)",
+              "pct": 4.44
+            },
+            {
+              "label": "Zopiclone (SD 0.86)",
+              "pct": 4.41
+            },
+            {
+              "label": "Statins (SD 0.94)",
+              "pct": 4.25
+            },
+            {
+              "label": "Opioids (SD 0.80)",
+              "pct": 4.22
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Older Adults’ Willingness to Stop Preventive vs. Symptom-Relief Medicines on Doctor Advice",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9588518/",
+    "date": "June 6, 2022",
+    "panel": "Geriatric Deprescribing Panel",
+    "discipline": "Medicine, Health & Nutrition",
+    "source": "Weir et al. (2022, JAGS / PMC9588518 — US National Survey of Adults ≥65)",
+    "sourceType": "practitioner",
+    "cohort": "US older adults (age ≥65)",
+    "topics": [
+      "Geriatrics",
+      "Deprescribing",
+      "Patient Preferences"
+    ],
+    "questions": [
+      {
+        "label": "Vignette 1 · Willingness to Stop Preventive Medicine (e.g., Statin) If Recommended",
+        "text": "National US survey of older adults (N = 835, mean age 73) asked whether they would stop a preventive medicine if their doctor recommended doing so.",
+        "type": "categorical",
+        "total": 835,
+        "options": [
+          {
+            "label": "Yes — willing to stop preventive medicine",
+            "pct": 61,
+            "count": 507
+          },
+          {
+            "label": "Maybe willing",
+            "pct": 33,
+            "count": 276
+          },
+          {
+            "label": "No — unwilling (derived residual)",
+            "pct": 6,
+            "count": 52
+          }
+        ]
+      },
+      {
+        "label": "Vignette 2 · Willingness to Stop Symptom-Relief Medicine If Recommended",
+        "text": "Older adults asked whether they would stop a symptom-relief medicine if their doctor recommended doing so (N = 835).",
+        "type": "categorical",
+        "total": 835,
+        "options": [
+          {
+            "label": "Yes — willing to stop symptom-relief medicine",
+            "pct": 50,
+            "count": 419
+          },
+          {
+            "label": "Maybe willing",
+            "pct": 46,
+            "count": 380
+          },
+          {
+            "label": "No — unwilling (derived residual)",
+            "pct": 4,
+            "count": 36
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Choosing Surgery vs. Nonoperative Care When RCTs Show No Surgical Advantage",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5560206/",
+    "date": "October 1, 2017",
+    "panel": "Orthopedic & Surgical Panels",
+    "discipline": "Medicine, Health & Nutrition",
+    "source": "Swedish Orthopedic Surgeons National Survey (2017, Acta Orthopaedica / PMC5560206)",
+    "sourceType": "practitioner",
+    "cohort": "Swedish orthopedic surgeons",
+    "topics": [
+      "Orthopedic Surgery",
+      "Evidence-Based Medicine",
+      "Clinical Decision-Making"
+    ],
+    "questions": [
+      {
+        "label": "Table 1 · Vignette: Healthy 64-Year-Old Tennis Player (4-Fragment Shoulder Fracture)",
+        "text": "Treatment chosen by 354 orthopedic surgeons across 62 hospitals for a 4-fragment proximal humeral fracture where randomized trials show no advantage of surgery over nonoperative care.",
+        "type": "categorical",
+        "total": 354,
+        "options": [
+          {
+            "label": "Osteosynthesis (surgical internal fixation)",
+            "pct": 76
+          },
+          {
+            "label": "Non-operative treatment",
+            "pct": 18
+          },
+          {
+            "label": "Hemi-arthroplasty (surgical)",
+            "pct": 3
+          },
+          {
+            "label": "Reverse shoulder prosthesis (surgical)",
+            "pct": 3
+          }
+        ]
+      },
+      {
+        "label": "Table 1 · Non-Operative Care Selected Across 5 Patient Ages (Multi-Vignette Share)",
+        "text": "Percentage of 354 orthopedic surgeons recommending non-operative treatment as patient age and comorbidity increase.",
+        "type": "categorical",
+        "total": 354,
+        "multiSelect": true,
+        "options": [
+          {
+            "label": "64-yr healthy patient",
+            "pct": 18
+          },
+          {
+            "label": "69-yr patient with oral diabetes",
+            "pct": 34
+          },
+          {
+            "label": "73-yr golfer with mild hypertension",
+            "pct": 45
+          },
+          {
+            "label": "80-yr healthy patient living alone",
+            "pct": 62
+          },
+          {
+            "label": "83-yr patient with slight post-stroke arm disability",
+            "pct": 65
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Perioperative Bone Health Optimization in Elective Joint Arthroplasty (7-Society Delphi)",
+    "url": "https://www.ifmrs.org/wp-content/uploads/2025/07/Peri-operative-bone-optimisation-for-arthroplasty-candidates-%E2%80%94-AMMOM-FEMECOT-ACOMM-SCCOT-SECOT-SEFRAOS-SEIOMM-%E2%80%93-2025.pdf",
+    "date": "July 1, 2025",
+    "panel": "Orthopedic & Surgical Panels",
+    "discipline": "Medicine, Health & Nutrition",
+    "source": "FEMECOT / AMMOM / ACOMM / SCCOT / SECOT / SEFRAOS / SEIOMM Joint Position Paper (2025)",
+    "sourceType": "practitioner",
+    "cohort": "orthopedic & bone metabolism experts (7 societies)",
+    "topics": [
+      "Orthopedic Surgery",
+      "Osteoporosis",
+      "Clinical Guidelines"
+    ],
+    "questions": [
+      {
+        "label": "Recs 1–5 · Expert Consensus Across 5 Arthroplasty Bone-Health Rules (N = 24 Panel)",
+        "text": "Share of 24 orthopedic, endocrinology, geriatric, and densitometry experts agreeing with each formal perioperative bone health recommendation (70% consensus cutoff).",
+        "type": "categorical",
+        "total": 24,
+        "multiSelect": true,
+        "options": [
+          {
+            "label": "Rec 1: Patients scheduled for elective arthroplasty should undergo a bone health assessment (BHA)",
+            "pct": 100
+          },
+          {
+            "label": "Rec 4: Osteoporosis / LBMD diagnosis should NOT delay elective arthroplasty surgery",
+            "pct": 100
+          },
+          {
+            "label": "Rec 3: Start osteoporosis treatment before or immediately after arthroplasty when detected",
+            "pct": 90.5
+          },
+          {
+            "label": "Rec 5: Monitor central & periprosthetic BMD via DXA in at-risk patients",
+            "pct": 83.3
+          },
+          {
+            "label": "Rec 2: Full BHA including DXA is imperative if poor bone quality is discovered intra-operatively",
+            "pct": 71.4
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Fear of Malpractice & Anxiety Drivers Among Practicing Rhinoplasty Surgeons",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13141317/",
+    "date": "March 26, 2026",
+    "panel": "Orthopedic & Surgical Panels",
+    "discipline": "Medicine, Health & Nutrition",
+    "source": "Turkish ENT & Plastic Rhinoplasty Surgeons Survey (2026, PMC13141317)",
+    "sourceType": "practitioner",
+    "cohort": "ENT & plastic rhinoplasty surgeons",
+    "topics": [
+      "Surgery",
+      "Defensive Medicine",
+      "Malpractice Fear"
+    ],
+    "questions": [
+      {
+        "label": "Fig. 1 · Distribution of Malpractice Fear Levels Among Surgeons (N = 188)",
+        "text": "Proportion of ENT and plastic surgeons performing rhinoplasty reporting high, moderate, or low malpractice fear (positively correlated with defensive medicine ρ = 0.32, p = 0.001).",
+        "type": "categorical",
+        "total": 188,
+        "options": [
+          {
+            "label": "High malpractice fear",
+            "pct": 57.4
+          },
+          {
+            "label": "Moderate malpractice fear",
+            "pct": 24.5
+          },
+          {
+            "label": "Low malpractice fear",
+            "pct": 18.1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Veterinary Dog Handling & Restraint During Routine Examinations (US & Canada)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12400514/",
+    "date": "August 15, 2025",
+    "panel": "Veterinary & Animal Welfare Specialists",
+    "discipline": "Biology, Neuroscience & Bioethics",
+    "source": "Frontiers in Veterinary Science (2025 Survey of Veterinary Professionals, PMC12400514)",
+    "sourceType": "practitioner",
+    "cohort": "US & Canadian veterinary professionals",
+    "topics": [
+      "Veterinary Medicine",
+      "Animal Welfare",
+      "Clinical Practice"
+    ],
+    "questions": [
+      {
+        "label": "Minimal Restraint Use by Dog Behavior State",
+        "text": "Share of US and Canadian veterinary professionals (N = 691; 271 veterinarians, 420 technicians/staff) reporting minimal restraint use across calm, fearful, and aggressive dogs.",
+        "type": "categorical",
+        "total": 684,
+        "multiSelect": true,
+        "options": [
+          {
+            "label": "Calm dogs (566/684)",
+            "pct": 82.7
+          },
+          {
+            "label": "Fearful dogs (499/683)",
+            "pct": 73.1
+          },
+          {
+            "label": "Aggressive dogs (352/678)",
+            "pct": 51.9
+          }
+        ]
+      },
+      {
+        "label": "Full-Body Restraint Use by Dog Behavior State",
+        "text": "Share of veterinary professionals reporting full-body restraint use across calm, fearful, and aggressive dogs.",
+        "type": "categorical",
+        "total": 684,
+        "multiSelect": true,
+        "options": [
+          {
+            "label": "Aggressive dogs (465/678)",
+            "pct": 68.6
+          },
+          {
+            "label": "Fearful dogs (434/679)",
+            "pct": 63.9
+          },
+          {
+            "label": "Calm dogs (400/684)",
+            "pct": 58.5
+          }
+        ]
+      },
+      {
+        "label": "Response When a Dog Struggles During Veterinary Restraint",
+        "text": "“How do you typically respond if a dog begins struggling during restraint?” (N = 685 respondents.)",
+        "type": "categorical",
+        "total": 685,
+        "options": [
+          {
+            "label": "Release restraint and allow the dog to calm down before reattempting",
+            "pct": 68.8,
+            "count": 471
+          },
+          {
+            "label": "Apply a more restrictive restraint or tool",
+            "pct": 15.6,
+            "count": 107
+          },
+          {
+            "label": "Tighten grip on the current restraint",
+            "pct": 15.6,
+            "count": 107
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "UK Farmed Livestock Welfare Priorities & US Animal-Science Appropriateness Ratings",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6967597/",
+    "date": "January 1, 2020",
+    "panel": "Veterinary & Animal Welfare Specialists",
+    "discipline": "Biology, Neuroscience & Bioethics",
+    "source": "UK Livestock Welfare Delphi (PMC6967597, N = 58 experts) & MDPI Animal-Science Survey (2022, N = 624)",
+    "sourceType": "practitioner",
+    "cohort": "livestock veterinarians, welfare researchers & animal-science trainees",
+    "topics": [
+      "Animal Welfare",
+      "Livestock Science",
+      "Veterinary Policy"
+    ],
+    "questions": [
+      {
+        "label": "UK Livestock Delphi · Priority Severe Welfare Gaps Reaching High Expert Consensus",
+        "text": "Expert consensus rates from the UK Modified Delphi (N = 58 cattle, pig, poultry & sheep veterinarians/researchers) on severe welfare failures.",
+        "type": "categorical",
+        "total": 58,
+        "multiSelect": true,
+        "options": [
+          {
+            "label": "Sheep / small ruminants: severity of lameness",
+            "pct": 86
+          },
+          {
+            "label": "Sheep / small ruminants: lack of suitable analgesics",
+            "pct": 79
+          },
+          {
+            "label": "Poultry: severity of poor foot and leg health",
+            "pct": 78
+          },
+          {
+            "label": "Poultry: keel bone fractures & artificial lighting/housing",
+            "pct": 75
+          }
+        ]
+      },
+      {
+        "label": "US Animal Science (N = 624) · Do Predominant Farming Methods Provide Appropriate Welfare?",
+        "text": "Share of 624 US animal-science trainees across 24 universities agreeing current predominant production systems provide appropriate animal welfare (vs. ≥97% agreeing animal welfare is important overall).",
+        "type": "categorical",
+        "total": 624,
+        "multiSelect": true,
+        "options": [
+          {
+            "label": "Dairy cattle (425/624)",
+            "pct": 68.1,
+            "count": 425
+          },
+          {
+            "label": "Beef cattle (421/624)",
+            "pct": 67.5,
+            "count": 421
+          },
+          {
+            "label": "Swine (325/624)",
+            "pct": 52.1,
+            "count": 325
+          },
+          {
+            "label": "Poultry (268/624)",
+            "pct": 43,
+            "count": 268
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Regenerative Agriculture in Root Crops: Effectiveness, Feasibility & Method Dispersion",
+    "url": "https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2026.1759305/full",
+    "date": "April 1, 2026",
+    "panel": "Agronomy & Soil Science Experts",
+    "discipline": "Engineering, Energy & Climate Policy",
+    "source": "Bidaye (2026, Frontiers in Sustainable Food Systems)",
+    "sourceType": "practitioner",
+    "cohort": "UK agronomists & root-crop specialists",
+    "topics": [
+      "Agronomy",
+      "Regenerative Agriculture",
+      "Soil Science"
+    ],
+    "questions": [
+      {
+        "label": "Top-Ranked vs. Overall Effectiveness Across 57 Regenerative Practices (1–5 Scale)",
+        "text": "Mean expert effectiveness scores across 57 regenerative agricultural practices (N = 11 UK farmers, agronomists & soil academics; grand mean 3.70 effectiveness vs. 2.80 feasibility).",
+        "type": "rating",
+        "total": 11,
+        "rating": {
+          "mean": 3.7,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1 Strongly Disagree Effective",
+          "midLabel": "3 Neutral",
+          "maxLabel": "5 Strongly Agree Effective",
+          "maj": "Agree",
+          "breakdownLabel": "Highest-Scoring Consensus Practices (Mean / 5.0)",
+          "breakdown": [
+            {
+              "label": "Nutrient budgeting of soil & crops (feasibility 4.82)",
+              "pct": 4.91
+            },
+            {
+              "label": "Nutrient analysis (feasibility 4.64)",
+              "pct": 4.73
+            },
+            {
+              "label": "Diversified crop rotations (feasibility 4.45)",
+              "pct": 4.73
+            },
+            {
+              "label": "Hedgerows",
+              "pct": 4.73
+            }
+          ]
+        }
+      },
+      {
+        "label": "Why Experts Split on No-Till & Residue Practices (Coefficient of Variation %)",
+        "text": "Highest expert dispersion (coefficient of variation) across contested regenerative practices—driven by soil type (sandy vs. silty-loam) and organic vs. conservation tillage trade-offs.",
+        "type": "categorical",
+        "total": 11,
+        "multiSelect": true,
+        "options": [
+          {
+            "label": "Delayed residue incorporation (CV = 71%)",
+            "pct": 71
+          },
+          {
+            "label": "No-till farming systems (CV = 54%)",
+            "pct": 54
+          },
+          {
+            "label": "Narrow herbicide strips (CV = 53%)",
+            "pct": 53
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Clinical Trial Statisticians on p-Values, Bayesian Posteriors & Clinical Importance",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11520448/",
+    "date": "October 29, 2024",
+    "panel": "Clinical Trial Statisticians (Hemming et al.)",
+    "discipline": "Mathematics & Computer Science",
+    "source": "Hemming et al. (2024, BMC Medical Research Methodology / PMC11520448)",
+    "sourceType": "academic",
+    "cohort": "clinical trial statisticians (UK, Australia & Canada)",
+    "topics": [
+      "Statistics",
+      "p-Values",
+      "Bayesian Methods"
+    ],
+    "questions": [
+      {
+        "label": "Table 4 · Stop Reporting p-Values in Clinical Trials",
+        "text": "Would stopping reporting p-values help mitigate misinterpretation of statistical findings in full-scale randomized trials? (N = 100 responded.)",
+        "type": "categorical",
+        "total": 100,
+        "options": [
+          {
+            "label": "No — keep reporting p-values",
+            "pct": 42,
+            "count": 42
+          },
+          {
+            "label": "Possibly",
+            "pct": 38,
+            "count": 38
+          },
+          {
+            "label": "Yes — do not report p-values",
+            "pct": 20,
+            "count": 20
+          }
+        ]
+      },
+      {
+        "label": "Table 4 · Reporting Bayesian Posterior Probabilities Alongside or Instead",
+        "text": "Would reporting Bayesian posterior probabilities help mitigate misinterpretation of statistical findings in randomized trials? (N = 99 responded.)",
+        "type": "categorical",
+        "total": 99,
+        "options": [
+          {
+            "label": "Possibly",
+            "pct": 42.4,
+            "count": 42
+          },
+          {
+            "label": "No",
+            "pct": 36.4,
+            "count": 36
+          },
+          {
+            "label": "Yes",
+            "pct": 21.2,
+            "count": 21
+          }
+        ]
+      },
+      {
+        "label": "Table 4 · Reporting Confidence Intervals",
+        "text": "Would reporting confidence intervals help mitigate misinterpretation of statistical findings in randomized trials? (N = 100 responded.)",
+        "type": "categorical",
+        "total": 100,
+        "options": [
+          {
+            "label": "Yes",
+            "pct": 72,
+            "count": 72
+          },
+          {
+            "label": "Possibly",
+            "pct": 22,
+            "count": 22
+          },
+          {
+            "label": "No",
+            "pct": 6,
+            "count": 6
+          }
+        ]
+      },
+      {
+        "label": "Table 2 · Factoring Minimally Clinically Important Difference Into Interpretation",
+        "text": "Should the minimally important clinical difference be factored into interpreting statistical findings rather than relying solely on statistical significance? (N = 100 responded.)",
+        "type": "categorical",
+        "total": 100,
+        "options": [
+          {
+            "label": "Very important",
+            "pct": 93,
+            "count": 93
+          },
+          {
+            "label": "Of limited importance",
+            "pct": 7,
+            "count": 7
+          },
+          {
+            "label": "Rarely important",
+            "pct": 0,
+            "count": 0
+          }
+        ]
+      },
+      {
+        "label": "Table 2 & 3 · Quantifying Minimal Clinical Importance: Difficulty vs. Practice",
+        "text": "Practical gap noted by trial statisticians: difficulty determining minimally important differences for binary outcomes vs. frequently factoring them into final interpretation.",
+        "type": "categorical",
+        "total": 101,
+        "multiSelect": true,
+        "options": [
+          {
+            "label": "Often difficult to determine minimally important difference (binary outcomes)",
+            "pct": 61.4,
+            "count": 62
+          },
+          {
+            "label": "Frequently factored into final trial interpretation in practice",
+            "pct": 54,
+            "count": 54
+          },
+          {
+            "label": "Strict statistical significance needed to prevent Type-1 error (Very important)",
+            "pct": 38.4,
+            "count": 38
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Complex Contrast Training Programming: Loads, Exercises, Sets & Reps (Elite S&C Delphi)",
+    "url": "https://research-repository.griffith.edu.au/server/api/core/bitstreams/f41213d5-53e7-4d03-8d59-8a8a65bf578f/content",
+    "date": "August 1, 2024",
+    "panel": "Elite S&C Coaches (Luders Delphi)",
+    "discipline": "Medicine, Health & Nutrition",
+    "source": "Luders, Gleadhill, Garrett & Bennett (2024, Int. J. Sports Science & Coaching)",
+    "sourceType": "practitioner",
+    "cohort": "elite strength & conditioning coaches (N = 38)",
+    "topics": [
+      "Strength & Conditioning",
+      "Sports Science",
+      "Contrast Training"
+    ],
+    "questions": [
+      {
+        "label": "Table 2 (Q2–Q4) · Optimal Contrast Pairings & Exercise Selection (% Agree 7–9/9)",
+        "text": "Share of elite team-sport S&C coaches agreeing (7–9 on 9-point scale, ≥80% consensus threshold) on heavy and power exercise patterns for complex contrast training.",
+        "type": "categorical",
+        "total": 37,
+        "multiSelect": true,
+        "options": [
+          {
+            "label": "Heavy exercise: Bilateral squat pattern (mean 8.65/9)",
+            "pct": 100,
+            "count": 37
+          },
+          {
+            "label": "Power exercise: Bilateral vertical jumps (mean 8.73/9)",
+            "pct": 100,
+            "count": 37
+          },
+          {
+            "label": "Pairing: Squat pattern + Vertical jumps (mean 8.57/9)",
+            "pct": 97.3,
+            "count": 36
+          },
+          {
+            "label": "Heavy exercise: Hip hinge pattern (mean 8.38/9)",
+            "pct": 97.3,
+            "count": 36
+          },
+          {
+            "label": "Heavy exercise: Upper body horizontal push (mean 8.32/9)",
+            "pct": 91.9,
+            "count": 34
+          },
+          {
+            "label": "Pairing: Upper horizontal push + Horizontal push (mean 8.03/9)",
+            "pct": 89.2,
+            "count": 33
+          },
+          {
+            "label": "Pairing: Hip hinge + Horizontal jumps (mean 8.00/9)",
+            "pct": 86.5,
+            "count": 32
+          }
+        ]
+      },
+      {
+        "label": "Table 2 (Q5–Q13) · Sets, Reps, 1RM Loads & Proximity to Failure Rules",
+        "text": "Optimal prescription parameters reaching ≥80% consensus among elite S&C coaches (vs. 70.6% disagreeing with training heavy sets to failure).",
+        "type": "categorical",
+        "total": 37,
+        "multiSelect": true,
+        "options": [
+          {
+            "label": "Power load: 20%–30% 1RM (mean 7.47/9)",
+            "pct": 91.2,
+            "count": 31
+          },
+          {
+            "label": "Power load: 10%–20% 1RM (mean 7.59/9)",
+            "pct": 89.2,
+            "count": 33
+          },
+          {
+            "label": "Sets per pairing: 4 sets (mean 7.81/9)",
+            "pct": 89.2,
+            "count": 33
+          },
+          {
+            "label": "Heavy reps: 3–4 reps per set (mean 8.11 / 7.54)",
+            "pct": 89.2,
+            "count": 33
+          },
+          {
+            "label": "Heavy load: 85%–90% 1RM (mean 7.65/9)",
+            "pct": 86.5,
+            "count": 32
+          },
+          {
+            "label": "Proximity to failure: 2 reps in reserve (vs. 70.6% rejecting failure)",
+            "pct": 83.8,
+            "count": 31
+          },
+          {
+            "label": "Movement velocity more important than load on power exercise",
+            "pct": 83.8,
+            "count": 31
+          },
+          {
+            "label": "Power load: Body weight (mean 7.73/9)",
+            "pct": 81.1,
+            "count": 30
+          }
+        ]
+      },
+      {
+        "label": "Table 2 (Q9) · Training Heavy Strength Sets to Muscular Failure (Rejected)",
+        "text": "Optimal proximity to failure for the heavy strength exercise within a contrast pairing: training to muscular failure (1–3 = Disagree, 4–6 = Neutral, 7–9 = Agree).",
+        "type": "categorical",
+        "total": 34,
+        "options": [
+          {
+            "label": "Disagree (scores 1–3/9; prefer 2 reps in reserve)",
+            "pct": 70.6,
+            "count": 24
+          },
+          {
+            "label": "Neutral (scores 4–6/9)",
+            "pct": 14.7,
+            "count": 5
+          },
+          {
+            "label": "Agree (scores 7–9/9)",
+            "pct": 14.7,
+            "count": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Post-ACS Lipid-Lowering Strategy: High-Intensity Statins, PCSK9i & Older Adults",
+    "url": "https://annals.edu.sg/singapore-acs-lipid-lowering-strategies/",
+    "date": "June 1, 2026",
+    "panel": "Cardiologists (Singapore ACS Consensus)",
+    "discipline": "Medicine, Health & Nutrition",
+    "source": "Annals, Academy of Medicine Singapore (2026 ACS Lipid-Lowering Delphi Panel)",
+    "sourceType": "practitioner",
+    "cohort": "cardiology consensus panel (10 specialists)",
+    "topics": [
+      "Cardiology",
+      "Lipid Lowering",
+      "Statins & PCSK9i"
+    ],
+    "questions": [
+      {
+        "label": "Statements 2, 9, 12 · Immediate High-Intensity Statins, <55 mg/dL Target & PCSK9i Plaque Regression",
+        "text": "Core clinical cardiology recommendations achieving 100% concordance across the Singapore ACS Delphi panel (LDL-C target <55 mg/dL & ≥50% reduction; immediate high-intensity statins in statin-naive ACS regardless of baseline LDL-C; statin + PCSK9i plaque stabilization by 12 months).",
+        "type": "categorical",
+        "total": 10,
+        "multiSelect": true,
+        "options": [
+          {
+            "label": "Statin + PCSK9i combination stabilizes & regresses coronary plaque by 12 mo (Statement 12)",
+            "pct": 100
+          },
+          {
+            "label": "Start high-intensity statins ASAP regardless of baseline LDL-C (Statement 9)",
+            "pct": 100
+          },
+          {
+            "label": "Target ≥50% LDL-C reduction and <55 mg/dL (1.4 mmol/L) (Statement 2)",
+            "pct": 100
+          },
+          {
+            "label": "Upfront combination therapy recommended when statin alone unlikely to reach goal (Statement 10)",
+            "pct": 100
+          }
+        ]
+      },
+      {
+        "label": "Statements 20, 3, 11, 16 · Efficacy at Age ≥75, Intensive Targets & Residual Inflammation",
+        "text": "Cardiologist agreement across secondary clinical controversies (age ≥75 treatment efficacy, recurrent-event <40 mg/dL target, discharge PCSK9i, vs. low consensus 44% on escalating therapy purely for elevated hsCRP/apoB when LDL-C is at goal).",
+        "type": "categorical",
+        "total": 10,
+        "multiSelect": true,
+        "options": [
+          {
+            "label": "Lipid-lowering therapy equally effective in ACS patients aged ≥75 years (Statement 20)",
+            "pct": 89
+          },
+          {
+            "label": "Target LDL-C <40 mg/dL after a second vascular event within 2 years (Statement 3)",
+            "pct": 78
+          },
+          {
+            "label": "Discharge PCSK9 inhibitor if LDL-C >1.4 mmol/L despite statin + ezetimibe (Statement 11)",
+            "pct": 78
+          },
+          {
+            "label": "Escalate lipid therapy solely for hsCRP >2 mg/L or apoB when LDL-C at goal (Statements 16–17)",
+            "pct": 44
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Do Plants Exhibit Intelligence? Botanists & Biologists Rate 9 Behavioral Benchmarks",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9153103/",
+    "date": "May 30, 2022",
+    "panel": "Plant Scientists (Plant Intelligence Survey)",
+    "discipline": "Biology, Neuroscience & Bioethics",
+    "source": "Journal of Ethnobiology and Ethnomedicine (2022 Survey of Plant Biologists & Ecologists, PMC9153103)",
+    "sourceType": "academic",
+    "cohort": "plant biologists, ecologists & ethnobotanists",
+    "topics": [
+      "Botany",
+      "Plant Cognition",
+      "Biology"
+    ],
+    "questions": [
+      {
+        "label": "Table 1 · Pea Plant (Pisum sativum) Classical Conditioned Learning (1–6 Scale)",
+        "text": "Do plant biologists/ecologists consider associative Pavlovian light/fan conditioning in pea seedlings to represent plant intelligence? (1 = Not intelligent to 6 = Very intelligent; 16.5% rated 1, 9.9% = 2, 14.0% = 3, 22.3% = 4, 21.5% = 5, 15.7% = 6; N = 121.)",
+        "type": "rating",
+        "total": 121,
+        "rating": {
+          "mean": 3.7,
+          "min": 1,
+          "max": 6,
+          "mid": 3.5,
+          "minLabel": "1 Not Intelligent",
+          "midLabel": "3.5",
+          "maxLabel": "6 Very Intelligent",
+          "maj": "Agree",
+          "breakdownLabel": "Related 6- & 4-Point Plant Intelligence Means",
+          "breakdown": [
+            {
+              "label": "Pisum sativum conditioned learning (1–6 scale, N=121)",
+              "pct": 3.7
+            },
+            {
+              "label": "Mimosa pudica drop habituation (1–6 scale, N=123)",
+              "pct": 3.4
+            },
+            {
+              "label": "Venus flytrap counting to 5 (1–4 scale, N=114)",
+              "pct": 2.7
+            },
+            {
+              "label": "Dodder (Cuscuta) volatile host selection (1–4 scale, N=116)",
+              "pct": 2.5
+            },
+            {
+              "label": "Arabidopsis root salinity avoidance (1–4 scale, N=116)",
+              "pct": 2.5
+            },
+            {
+              "label": "Tomato caterpillar-cannibalism defense (1–4 scale, N=114)",
+              "pct": 2.4
+            }
+          ]
+        }
+      },
+      {
+        "label": "Table 3 · Comparative Benchmark: Plant vs. Animal Camouflage & Foraging (1–6 Scale)",
+        "text": "Mean intelligence ratings given by botanists/ecologists when evaluating equivalent adaptive foraging and camouflage behaviors in animals vs. plants (1 = Not intelligent to 6 = Very intelligent).",
+        "type": "rating",
+        "total": 111,
+        "rating": {
+          "mean": 2.55,
+          "min": 1,
+          "max": 6,
+          "mid": 3.5,
+          "minLabel": "1 Not Intelligent",
+          "midLabel": "3.5",
+          "maxLabel": "6 Very Intelligent",
+          "maj": "Disagree",
+          "breakdownLabel": "Animal vs. Plant Behavior Intelligence Means",
+          "breakdown": [
+            {
+              "label": "Macaque (Macaca arctoides) foraging (1–6, N=118)",
+              "pct": 4.7
+            },
+            {
+              "label": "Cephalopod camouflage (1–6, N=116)",
+              "pct": 4.2
+            },
+            {
+              "label": "Climbing Syngonium plant light-foraging (1–6, N=111)",
+              "pct": 2.6
+            },
+            {
+              "label": "Corydalis hemidicentra plant camouflage (1–6, N=111)",
+              "pct": 2.5
+            }
+          ]
         }
       }
     ]
