@@ -14,9 +14,9 @@ A lot of the best expert consensus surveys and empirical policy clearinghouses a
 
 ## Archive Coverage
 
-Currently consolidates **897 surveys**, **2,579 propositions & causal policy evaluations**, and **3,611 expert quotes** across **14 disciplines** and **103 panels** (excluding short-term macro/market forecasts and personal tool-adoption status items):
+Currently consolidates **920 surveys**, **2,622 propositions & causal policy evaluations**, and **3,611 expert quotes** across **14 disciplines** and **107 panels** (excluding short-term macro/market forecasts and personal tool-adoption status items):
 
-### 1. Economics (19 Panels)
+### 1. Economics (23 Panels)
 - **US, Europe, and Finance** — [Kent A. Clark Center Forum (IGM)](https://kentclarkcenter.org/) *(timeless policy & causal claims; short-term calendar forecasts excluded)*
 - **FT–Booth Policy** — [FT–Booth US Macroeconomists Survey](https://kentclarkcenter.org/surveys/ft-booth-us-macroeconomists-survey/)
 - **AEA Policy Surveys (1990–2021)** — [Geide-Stevenson & La Parra-Pérez (2021)](https://www.aeaweb.org/conference/2022/preliminary/paper/HBhGyFD7), [Whaples (2009)](https://econjwatch.org/articles/the-policy-views-of-american-economic-association-members-the-results-of-a-new-survey), and [Davis & Figgins (2009)](https://econjwatch.org/articles/do-economists-believe-american-democracy-is-working)
@@ -24,9 +24,13 @@ Currently consolidates **897 surveys**, **2,579 propositions & causal policy eva
 - **Social Discounting Survey** — [Drupp, Freeman, Groom & Nesje (2018, *AEJ: Economic Policy*)](https://www.aeaweb.org/articles?id=10.1257/pol.20150294) *(N=185 intergenerational discounting specialists)*
 - **Cross-National Economists (1984 AER)** — [Frey, Pommerehne, Schneider & Gilbert (1984, *American Economic Review*)](https://www.jstor.org/stable/556) *(N=936 economists across US, Germany, Switzerland, France & Austria)*
 - **Global Economists (19-Country Survey)** — [Javdani & Chang (2023, *Cambridge Journal of Economics*)](https://academic.oup.com/cje/article/47/2/309/7059535) *(N=2,425 economists across 19 countries on content vs. source objectivity)*
-- **Environmental & Resource Economists** — [Kosnik & Banerjee (2025, UNL / Global ENRE Survey)](https://sassa.unl.edu/do-environmental-and-natural-resource-economists-around-world-agree-more-you-might-think/) *(N=193 specialists worldwide)*
+- **Environmental & Resource Economists** — [Kosnik & Banerjee (2025, UNL / Global ENRE Survey)](https://sassa.unl.edu/do-environmental-and-natural-resource-economists-around-world-agree-more-you-might-think/) *(N=193 specialists worldwide)* & [Frey, Schneider & Pommerehne (1983, *ZfU*, N=711 across US, Germany, France, Switzerland & Austria on effluent taxes)](https://www.bsfrey.ch/wp-content/uploads/2021/08/effluent-taxes-and-economists-a-love-affaire.pdf)
 - **UK** — [CfM–NIESR Survey](https://www.cfmsurvey.org/surveys)
-- **Germany** — [ifo–F.A.Z. Ökonomenpanel](https://www.ifo.de/umfrage/oekonomenpanel) *(translated into English)*
+- **Germany** — [ifo–F.A.Z. Ökonomenpanel](https://www.ifo.de/umfrage/oekonomenpanel) *(including [51st Survey EN, May 2025, N=179](https://www.ifo.de/en/facts/2025-05-20/economists-examine-black-red-coalition-agreement))*
+- **Finland (Ekonomistikone)** — [Ekonomistikone Finnish Economists Panel](https://www.ekonomistikone.fi/) *(13 propositions on inheritance tax, rent control, robot tax, NATO, Euro & carbon transfers)*
+- **Netherlands (Me Judice)** — [Me Judice Economenpanel](https://www.mejudice.nl/economenpanel) *(labor flexibilization, pensions, inequality, EU ETS floor, housing & bank bailouts)*
+- **France (TSE / Wasmer-Mayer)** — [Gollier, Van der Straeten & Zheng (TSE WP 1799, Nov 2026)](https://www.tse-fr.eu/sites/default/files/TSE/documents/doc/document/wp_tse_1799.pdf) & [Wasmer & Mayer (2009 AFSE, N=305)](https://mpra.ub.uni-muenchen.de/18584/1/MPRA_paper_18584.pdf)
+- **Sweden (IFN Social Scientists)** — [Berggren, Jordahl & Stern (IFN WP 711, N=1,512 across 7 disciplines)](https://www.ifn.se/wfiles/wp/wp711.pdf)
 - **Switzerland** — [KOF–NZZ Economists Survey (ETH Zurich)](https://kof.ethz.ch/en/surveys/experts-surveys/economists-surveys.html)
 - **Australia** — [ESA National Economic Panel](https://esacentral.org.au/polls)
 - **New Zealand** — [New Zealand Economics Experts Survey (NZEES)](https://www.nzae.org.nz/news/new-zealand-economics-experts-survey/)

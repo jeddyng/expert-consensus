@@ -90927,5 +90927,1419 @@
         }
       }
     ]
+  },
+  {
+    "title": "Inheritance Tax Efficiency vs. Other Taxes",
+    "url": "https://www.ekonomistikone.fi/kysymys-perinto/",
+    "date": "November 21, 2017",
+    "panel": "Finland (Ekonomistikone)",
+    "discipline": "Economics",
+    "source": "Ekonomistikone (Finnish Economists Panel)",
+    "sourceType": "academic",
+    "cohort": "Finnish academic economists",
+    "topics": [
+      "Economics",
+      "Taxation",
+      "Inheritance Tax"
+    ],
+    "questions": [
+      {
+        "label": "Ekonomistikone · Inheritance Tax vs. Other Taxes",
+        "text": "The inheritance tax is less harmful to economic growth than other taxes. (\"Perintövero on talouskasvun kannalta muita veroja vähemmän haitallinen.\")",
+        "consensus": {
+          "total": 55,
+          "sa": 8,
+          "a": 27,
+          "u": 8,
+          "d": 7,
+          "sd": 0,
+          "no": 5,
+          "dna": 0,
+          "p_sa": 15,
+          "p_a": 49,
+          "p_u": 15,
+          "p_d": 13,
+          "p_sd": 0,
+          "p_no": 9,
+          "p_dna": 0,
+          "maj": "Strong Agree"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Robot Tax to Finance Social Security",
+    "url": "https://www.ekonomistikone.fi/ekonomistien-enemmisto-torjuu-robottiveron/",
+    "date": "November 21, 2017",
+    "panel": "Finland (Ekonomistikone)",
+    "discipline": "Economics",
+    "source": "Ekonomistikone (Finnish Economists Panel)",
+    "sourceType": "academic",
+    "cohort": "Finnish academic economists",
+    "topics": [
+      "Economics",
+      "Automation & AI",
+      "Taxation"
+    ],
+    "questions": [
+      {
+        "label": "Ekonomistikone · Robot Tax Necessity",
+        "text": "A robot tax is a necessary future way to finance social security. (\"Robottivero on tulevaisuudessa välttämätön keino rahoittaa sosiaaliturvaa.\")",
+        "consensus": {
+          "total": 55,
+          "sa": 0,
+          "a": 4,
+          "u": 10,
+          "d": 23,
+          "sd": 14,
+          "no": 4,
+          "dna": 0,
+          "p_sa": 0,
+          "p_a": 7,
+          "p_u": 18,
+          "p_d": 42,
+          "p_sd": 25,
+          "p_no": 7,
+          "p_dna": 0,
+          "maj": "Strong Disagree"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Rent Control & Rental Housing Supply",
+    "url": "https://www.ekonomistikone.fi/vuokrasaantelylla-pitaisi-pyrkia-hillitsemaan-vuokrien-nousua-vaikka-se-tarkoittaisi-vuokra-asuntotarjonnan-pienenemista/",
+    "date": "November 21, 2017",
+    "panel": "Finland (Ekonomistikone)",
+    "discipline": "Economics",
+    "source": "Ekonomistikone (Finnish Economists Panel)",
+    "sourceType": "academic",
+    "cohort": "Finnish academic economists",
+    "topics": [
+      "Economics",
+      "Rent Control",
+      "Housing"
+    ],
+    "questions": [
+      {
+        "label": "Ekonomistikone · Rent Control Trade-Off",
+        "text": "Rent regulation should be used to curb rising rents even if it reduces the supply of rental housing. (\"Vuokrasääntelyllä pitäisi pyrkiä hillitsemään vuokrien nousua, vaikka se tarkoittaisi vuokra-asuntotarjonnan pienenemistä.\")",
+        "consensus": {
+          "total": 56,
+          "sa": 0,
+          "a": 1,
+          "u": 2,
+          "d": 24,
+          "sd": 29,
+          "no": 0,
+          "dna": 0,
+          "p_sa": 0,
+          "p_a": 2,
+          "p_u": 4,
+          "p_d": 43,
+          "p_sd": 52,
+          "p_no": 0,
+          "p_dna": 0,
+          "maj": "Strong Disagree"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Economic Effects of Finland Joining NATO",
+    "url": "https://www.ekonomistikone.fi/nato-jasenyys-hyodyttaisi-suomen-kansantaloutta/",
+    "date": "April 1, 2022",
+    "panel": "Finland (Ekonomistikone)",
+    "discipline": "Economics",
+    "source": "Ekonomistikone (Finnish Economists Panel)",
+    "sourceType": "academic",
+    "cohort": "Finnish academic economists",
+    "topics": [
+      "Economics",
+      "National Security",
+      "Finland"
+    ],
+    "questions": [
+      {
+        "label": "Ekonomistikone · Economic Impact of NATO Accession",
+        "text": "Finland joining NATO would have more positive than negative effects on the Finnish economy. (\"Suomen liittymisellä Natoon olisi enemmän myönteisiä kuin kielteisiä vaikutuksia Suomen kansantalouteen.\")",
+        "consensus": {
+          "total": 49,
+          "sa": 8,
+          "a": 32,
+          "u": 7,
+          "d": 0,
+          "sd": 0,
+          "no": 2,
+          "dna": 0,
+          "p_sa": 16,
+          "p_a": 65,
+          "p_u": 14,
+          "p_d": 0,
+          "p_sd": 0,
+          "p_no": 4,
+          "p_dna": 0,
+          "maj": "Strong Agree"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Import Tariffs vs. Embargoes on Russian Energy Exports",
+    "url": "https://www.ekonomistikone.fi/tullimaksut-ovat-tuontikieltoja-parempi-keino-rajoittaa-venajan-vientituloja-energiasta/",
+    "date": "April 1, 2022",
+    "panel": "Finland (Ekonomistikone)",
+    "discipline": "Economics",
+    "source": "Ekonomistikone (Finnish Economists Panel)",
+    "sourceType": "academic",
+    "cohort": "Finnish academic economists",
+    "topics": [
+      "Economics",
+      "Trade & Sanctions",
+      "Energy Policy"
+    ],
+    "questions": [
+      {
+        "label": "Ekonomistikone · Tariffs vs. Import Bans",
+        "text": "To restrict Russia’s ability to finance war through oil and gas export revenues, import tariffs are a better instrument than quotas or import bans. (\"tullimaksut ovat siihen parempi keino kuin määrärajoitukset tai tuontikiellot.\")",
+        "consensus": {
+          "total": 50,
+          "sa": 6,
+          "a": 22,
+          "u": 14,
+          "d": 3,
+          "sd": 1,
+          "no": 4,
+          "dna": 0,
+          "p_sa": 12,
+          "p_a": 44,
+          "p_u": 28,
+          "p_d": 6,
+          "p_sd": 2,
+          "p_no": 8,
+          "p_dna": 0,
+          "maj": "Agree"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Compensating Households for Carbon & Climate Policy Costs",
+    "url": "https://www.ekonomistikone.fi/ymparistopolitiikan-kustannusten-kompensointi-jakaa-taloustieteilijoiden-mielipiteet/",
+    "date": "June 7, 2022",
+    "panel": "Finland (Ekonomistikone)",
+    "discipline": "Economics",
+    "source": "Ekonomistikone (Finnish Economists Panel)",
+    "sourceType": "academic",
+    "cohort": "Finnish academic economists",
+    "topics": [
+      "Economics",
+      "Climate Policy",
+      "Carbon Tax"
+    ],
+    "questions": [
+      {
+        "label": "Ekonomistikone · Targeted Transfers for Climate Price Hikes",
+        "text": "Price increases caused by environmental policies (e.g., carbon taxes) should be compensated to the hardest-hit consumers or regions via targeted subsidies. (\"Ympäristöpoliittisista toimista aiheutuvat hinnannousut tulisi kompensoida...\")",
+        "consensus": {
+          "total": 53,
+          "sa": 0,
+          "a": 16,
+          "u": 15,
+          "d": 16,
+          "sd": 3,
+          "no": 3,
+          "dna": 0,
+          "p_sa": 0,
+          "p_a": 30,
+          "p_u": 28,
+          "p_d": 30,
+          "p_sd": 6,
+          "p_no": 6,
+          "p_dna": 0,
+          "maj": "Mixed"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Public-Provider Competition in Healthcare Reform",
+    "url": "https://www.ekonomistikone.fi/sotessa-kilpailu-myos-julkisten-toimijoiden-kesken-voi-tuoda-hyotyja/",
+    "date": "December 16, 2021",
+    "panel": "Finland (Ekonomistikone)",
+    "discipline": "Economics",
+    "source": "Ekonomistikone (Finnish Economists Panel)",
+    "sourceType": "academic",
+    "cohort": "Finnish academic economists",
+    "topics": [
+      "Economics",
+      "Healthcare Policy",
+      "Public Sector"
+    ],
+    "questions": [
+      {
+        "label": "Ekonomistikone · Competition Among Public Healthcare Providers",
+        "text": "Social and healthcare reform needs stronger competitive elements among public providers. (\"Sote-uudistus tarvitsee lisää kilpailullisia elementtejä julkisten toimijoiden kesken.\")",
+        "consensus": {
+          "total": 48,
+          "sa": 3,
+          "a": 14,
+          "u": 14,
+          "d": 6,
+          "sd": 2,
+          "no": 9,
+          "dna": 0,
+          "p_sa": 6,
+          "p_a": 29,
+          "p_u": 29,
+          "p_d": 13,
+          "p_sd": 4,
+          "p_no": 19,
+          "p_dna": 0,
+          "maj": "Lean Agree"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Public Healthcare Wage Harmonization & Regional Labor Supply",
+    "url": "https://www.ekonomistikone.fi/palkkaharmonisointi-voi-heikentaa-sotetyomarkkinoiden-toimivuutta/",
+    "date": "April 28, 2022",
+    "panel": "Finland (Ekonomistikone)",
+    "discipline": "Economics",
+    "source": "Ekonomistikone (Finnish Economists Panel)",
+    "sourceType": "academic",
+    "cohort": "Finnish academic economists",
+    "topics": [
+      "Economics",
+      "Labor Markets",
+      "Healthcare Policy"
+    ],
+    "questions": [
+      {
+        "label": "Ekonomistikone · Wage Harmonization Effects",
+        "text": "Wage harmonization in public social and healthcare services weakens labor availability in regions facing recruitment challenges. (\"Julkisen sosiaali- ja terveydenhuollon palkkaharmonisaatio heikentää työvoiman saatavuutta...\")",
+        "consensus": {
+          "total": 42,
+          "sa": 4,
+          "a": 16,
+          "u": 16,
+          "d": 3,
+          "sd": 0,
+          "no": 3,
+          "dna": 0,
+          "p_sa": 10,
+          "p_a": 38,
+          "p_u": 38,
+          "p_d": 7,
+          "p_sd": 0,
+          "p_no": 7,
+          "p_dna": 0,
+          "maj": "Agree"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Net Economic Benefit of Eurozone Membership for Finland",
+    "url": "https://www.ekonomistikone.fi/eurosta-on-tahan-mennessa-ollut-suomelle-enemman-hyotya-kuin-haittaa/",
+    "date": "November 21, 2017",
+    "panel": "Finland (Ekonomistikone)",
+    "discipline": "Economics",
+    "source": "Ekonomistikone (Finnish Economists Panel)",
+    "sourceType": "academic",
+    "cohort": "Finnish academic economists",
+    "topics": [
+      "Economics",
+      "Currency Union",
+      "Euro"
+    ],
+    "questions": [
+      {
+        "label": "Ekonomistikone · Benefits vs. Costs of the Euro",
+        "text": "So far, the Euro has brought Finland more benefits than harm. (\"Eurosta on tähän mennessä ollut Suomelle enemmän hyötyä kuin haittaa.\")",
+        "consensus": {
+          "total": 53,
+          "sa": 9,
+          "a": 25,
+          "u": 8,
+          "d": 6,
+          "sd": 1,
+          "no": 4,
+          "dna": 0,
+          "p_sa": 17,
+          "p_a": 47,
+          "p_u": 15,
+          "p_d": 11,
+          "p_sd": 2,
+          "p_no": 8,
+          "p_dna": 0,
+          "maj": "Agree"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Privatizing Non-Strategic State-Owned Enterprises",
+    "url": "https://www.ekonomistikone.fi/koska-on-epatodennakoista-etta-valtionyhtiot-voisivat-jatkuvasti-parjata-yksityisesti-omistettuja-yhtioita-paremmin-on-niiden-myynti-perusteltua-ei-koske-huoltovarmuuden-kannalta-elintarkeita-yhtio/",
+    "date": "November 21, 2017",
+    "panel": "Finland (Ekonomistikone)",
+    "discipline": "Economics",
+    "source": "Ekonomistikone (Finnish Economists Panel)",
+    "sourceType": "academic",
+    "cohort": "Finnish academic economists",
+    "topics": [
+      "Economics",
+      "Privatization",
+      "State-Owned Enterprises"
+    ],
+    "questions": [
+      {
+        "label": "Ekonomistikone · Privatization of Non-Essential SOEs",
+        "text": "Because state-owned enterprises are unlikely to consistently outperform private companies, selling them is justified (excluding firms vital for security of supply).",
+        "consensus": {
+          "total": 53,
+          "sa": 7,
+          "a": 20,
+          "u": 3,
+          "d": 15,
+          "sd": 4,
+          "no": 4,
+          "dna": 0,
+          "p_sa": 13,
+          "p_a": 38,
+          "p_u": 6,
+          "p_d": 28,
+          "p_sd": 8,
+          "p_no": 8,
+          "p_dna": 0,
+          "maj": "Agree"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Self-Financing Fiscal Stimulus & Debt-to-GDP",
+    "url": "https://www.ekonomistikone.fi/voimakkaampi-finanssipolitiikan-keventaminen-verojen-alentaminen-valtion-menojen-lisaaminen-olisi-viime-vuosina-elvytysvaikutusten-takia-pienentanyt-valtion-velkaa-suhteessa-bruttokansantuotteeseen/",
+    "date": "November 21, 2017",
+    "panel": "Finland (Ekonomistikone)",
+    "discipline": "Economics",
+    "source": "Ekonomistikone (Finnish Economists Panel)",
+    "sourceType": "academic",
+    "cohort": "Finnish academic economists",
+    "topics": [
+      "Economics",
+      "Fiscal Policy",
+      "Public Debt"
+    ],
+    "questions": [
+      {
+        "label": "Ekonomistikone · Expansionary Fiscal Policy Reducing Debt/GDP",
+        "text": "Stronger fiscal easing (tax cuts or higher public spending) in recent years would have reduced government debt-to-GDP through stimulus effects.",
+        "consensus": {
+          "total": 54,
+          "sa": 2,
+          "a": 2,
+          "u": 9,
+          "d": 26,
+          "sd": 7,
+          "no": 8,
+          "dna": 0,
+          "p_sa": 4,
+          "p_a": 4,
+          "p_u": 17,
+          "p_d": 48,
+          "p_sd": 13,
+          "p_no": 15,
+          "p_dna": 0,
+          "maj": "Strong Disagree"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Domestic Service Tax Credits vs. the Shadow Economy",
+    "url": "https://www.ekonomistikone.fi/kotitalousvahennys-on-tehokas-tapa-torjua-harmaata-taloutta/",
+    "date": "November 21, 2017",
+    "panel": "Finland (Ekonomistikone)",
+    "discipline": "Economics",
+    "source": "Ekonomistikone (Finnish Economists Panel)",
+    "sourceType": "academic",
+    "cohort": "Finnish academic economists",
+    "topics": [
+      "Economics",
+      "Taxation",
+      "Informal Economy"
+    ],
+    "questions": [
+      {
+        "label": "Ekonomistikone · Household Tax Deduction & Shadow Economy",
+        "text": "The household tax credit for domestic services is an effective way to combat the shadow economy (unweighted counts N = 54; confidence-weighted chart shows ~75% agree). (\"Kotitalousvähennys on tehokas tapa torjua harmaata taloutta.\")",
+        "consensus": {
+          "total": 54,
+          "sa": 3,
+          "a": 38,
+          "u": 8,
+          "d": 2,
+          "sd": 2,
+          "no": 1,
+          "dna": 0,
+          "p_sa": 5.6,
+          "p_a": 70.4,
+          "p_u": 14.8,
+          "p_d": 3.7,
+          "p_sd": 3.7,
+          "p_no": 1.9,
+          "p_dna": 0,
+          "maj": "Strong Agree"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Regional Structural-Change Subsidies vs. Economic Adjustment",
+    "url": "https://www.ekonomistikone.fi/akillisen-rakennemuutoksen-alueille-suunnatut-tuet-hidastavat-rakennemuutosta-ja-ovat-siksi-haitallisia/",
+    "date": "November 21, 2017",
+    "panel": "Finland (Ekonomistikone)",
+    "discipline": "Economics",
+    "source": "Ekonomistikone (Finnish Economists Panel)",
+    "sourceType": "academic",
+    "cohort": "Finnish academic economists",
+    "topics": [
+      "Economics",
+      "Industrial Policy",
+      "Regional Economics"
+    ],
+    "questions": [
+      {
+        "label": "Ekonomistikone · Place-Based Structural Adjustment Subsidies",
+        "text": "Targeted subsidies for regions hit by sudden industrial restructuring slow economic restructuring and are therefore harmful.",
+        "consensus": {
+          "total": 54,
+          "sa": 2,
+          "a": 13,
+          "u": 11,
+          "d": 25,
+          "sd": 0,
+          "no": 3,
+          "dna": 0,
+          "p_sa": 4,
+          "p_a": 24,
+          "p_u": 20,
+          "p_d": 46,
+          "p_sd": 0,
+          "p_no": 6,
+          "p_dna": 0,
+          "maj": "Mixed"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Labor Market Flexibilization, Dismissal Protection & Dual Contracts",
+    "url": "https://www.mejudice.nl/economenpanel/peiling/flexibilisering-op-de-arbeidsmarkt",
+    "date": "July 3, 2017",
+    "panel": "Netherlands (Me Judice)",
+    "discipline": "Economics",
+    "source": "Me Judice Economenpanel (Dutch Economists Panel)",
+    "sourceType": "academic",
+    "cohort": "Dutch academic economists",
+    "topics": [
+      "Economics",
+      "Labor Markets",
+      "Employment Protection"
+    ],
+    "questions": [
+      {
+        "label": "Stelling 1 · Globalization & Technological Drivers of Flexibilization",
+        "text": "Labor market flexibilization is an inevitable consequence of globalization and technological change (expertise-weighted agree: 41.7% vs. 40.2% disagree).",
+        "consensus": {
+          "total": 34,
+          "sa": 1,
+          "a": 14,
+          "u": 7,
+          "d": 9,
+          "sd": 3,
+          "no": 0,
+          "dna": 0,
+          "p_sa": 2.9,
+          "p_a": 41.2,
+          "p_u": 20.6,
+          "p_d": 26.5,
+          "p_sd": 8.8,
+          "p_no": 0,
+          "p_dna": 0,
+          "maj": "Mixed"
+        }
+      },
+      {
+        "label": "Stelling 2 · Permanent vs. Temporary Dismissal Protection Gap Drives Flex Work",
+        "text": "The growth of flexible work in the Netherlands is mainly driven by the wide gap in dismissal protection between permanent and temporary contracts (weighted agree: 53.3%).",
+        "consensus": {
+          "total": 34,
+          "sa": 4,
+          "a": 15,
+          "u": 9,
+          "d": 3,
+          "sd": 2,
+          "no": 1,
+          "dna": 0,
+          "p_sa": 11.8,
+          "p_a": 44.1,
+          "p_u": 26.5,
+          "p_d": 8.8,
+          "p_sd": 5.9,
+          "p_no": 2.9,
+          "p_dna": 0,
+          "maj": "Agree"
+        }
+      },
+      {
+        "label": "Stelling 3 · Flexibilization Shifts Risk Unfairly Onto Flex Workers",
+        "text": "Flexibilization creates an undesirable dual labor market where employment and income insecurity are largely borne by flexible workers (weighted agree: 81.8%).",
+        "consensus": {
+          "total": 34,
+          "sa": 6,
+          "a": 20,
+          "u": 5,
+          "d": 3,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "p_sa": 17.6,
+          "p_a": 58.8,
+          "p_u": 14.7,
+          "p_d": 8.8,
+          "p_sd": 0,
+          "p_no": 0,
+          "p_dna": 0,
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Stelling 4 · Tenure-Indexed Employment Protection Contract",
+        "text": "The best way to prevent a divide between permanent and flexible workers is a contract where dismissal protection gradually increases with years of service (weighted: 38.4% agree vs. 47.0% disagree).",
+        "consensus": {
+          "total": 34,
+          "sa": 2,
+          "a": 11,
+          "u": 5,
+          "d": 11,
+          "sd": 4,
+          "no": 1,
+          "dna": 0,
+          "p_sa": 5.9,
+          "p_a": 32.4,
+          "p_u": 14.7,
+          "p_d": 32.4,
+          "p_sd": 11.8,
+          "p_no": 2.9,
+          "p_dna": 0,
+          "maj": "Mixed"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Pension Reform: Raising & Flexibilizing the Statutory Retirement Age",
+    "url": "https://www.mejudice.nl/economenpanel/peiling/aow-hervormingen-ter-discussie",
+    "date": "March 5, 2017",
+    "panel": "Netherlands (Me Judice)",
+    "discipline": "Economics",
+    "source": "Me Judice Economenpanel (Dutch Economists Panel)",
+    "sourceType": "academic",
+    "cohort": "Dutch academic economists",
+    "topics": [
+      "Economics",
+      "Pensions",
+      "Social Security"
+    ],
+    "questions": [
+      {
+        "label": "Stelling 1 · Returning State Pension Age to 65 Harms Macroeconomy",
+        "text": "Lowering the statutory pension (AOW) age back to 65—while preserving prosperity-indexed benefits—would have negative macroeconomic consequences (weighted agree: 93.7%).",
+        "consensus": {
+          "total": 44,
+          "sa": 21,
+          "a": 19,
+          "u": 3,
+          "d": 0,
+          "sd": 0,
+          "no": 1,
+          "dna": 0,
+          "p_sa": 47.7,
+          "p_a": 43.2,
+          "p_u": 6.8,
+          "p_d": 0,
+          "p_sd": 0,
+          "p_no": 2.3,
+          "p_dna": 0,
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Stelling 2 · Actuarially Neutral Flexible Retirement at Age 65",
+        "text": "Making the state pension age flexible—allowing exit at 65 on an actuarially neutral basis—is a desirable addition to pension law (weighted agree: 70.0%).",
+        "consensus": {
+          "total": 44,
+          "sa": 8,
+          "a": 22,
+          "u": 6,
+          "d": 8,
+          "sd": 0,
+          "no": 0,
+          "dna": 0,
+          "p_sa": 18.2,
+          "p_a": 50,
+          "p_u": 13.6,
+          "p_d": 18.2,
+          "p_sd": 0,
+          "p_no": 0,
+          "p_dna": 0,
+          "maj": "Agree"
+        }
+      },
+      {
+        "label": "Stelling 3 · Pace of Pension-Age Increases Too Fast & Uncertain",
+        "text": "The pace at which the state pension age is being raised is too fast and too uncertain for citizens to account for in retirement planning (weighted disagree: 67.5%).",
+        "consensus": {
+          "total": 44,
+          "sa": 2,
+          "a": 10,
+          "u": 1,
+          "d": 20,
+          "sd": 11,
+          "no": 0,
+          "dna": 0,
+          "p_sa": 4.5,
+          "p_a": 22.7,
+          "p_u": 2.3,
+          "p_d": 45.5,
+          "p_sd": 25,
+          "p_no": 0,
+          "p_dna": 0,
+          "maj": "Strong Disagree"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Income Inequality, Top Marginal Tax Rates & Routine Job Polarization",
+    "url": "https://www.mejudice.nl/economenpanel/peiling/sleutelen-aan-de-inkomensverdeling",
+    "date": "March 3, 2014",
+    "panel": "Netherlands (Me Judice)",
+    "discipline": "Economics",
+    "source": "Me Judice Economenpanel (Dutch Economists Panel)",
+    "sourceType": "academic",
+    "cohort": "Dutch academic economists",
+    "topics": [
+      "Economics",
+      "Inequality",
+      "Taxation"
+    ],
+    "questions": [
+      {
+        "label": "Stelling 1 · Rising Income Inequality Is a Worrying Trend",
+        "text": "The growth of income inequality in the Netherlands is a worrying development (weighted agree: 56.2%).",
+        "consensus": {
+          "total": 46,
+          "sa": 5,
+          "a": 20,
+          "u": 12,
+          "d": 7,
+          "sd": 2,
+          "no": 0,
+          "dna": 0,
+          "p_sa": 10.9,
+          "p_a": 43.5,
+          "p_u": 26.1,
+          "p_d": 15.2,
+          "p_sd": 4.3,
+          "p_no": 0,
+          "p_dna": 0,
+          "maj": "Agree"
+        }
+      },
+      {
+        "label": "Stelling 2 · Raising Top Income Tax Rate Reduces National Income",
+        "text": "Increasing the top marginal income tax rate will lead to a decline in national income (weighted: 48.3% agree vs. 35.0% disagree).",
+        "consensus": {
+          "total": 46,
+          "sa": 3,
+          "a": 17,
+          "u": 9,
+          "d": 12,
+          "sd": 3,
+          "no": 2,
+          "dna": 0,
+          "p_sa": 6.5,
+          "p_a": 37,
+          "p_u": 19.6,
+          "p_d": 26.1,
+          "p_sd": 6.5,
+          "p_no": 4.3,
+          "p_dna": 0,
+          "maj": "Mixed"
+        }
+      },
+      {
+        "label": "Stelling 3 · Raising Bottom Earning Capacity Beats Redistribution Alone",
+        "text": "Income policy is most effective when focused on expanding earning opportunities at the bottom of the income distribution (weighted agree: 58.2%).",
+        "consensus": {
+          "total": 46,
+          "sa": 7,
+          "a": 18,
+          "u": 9,
+          "d": 8,
+          "sd": 2,
+          "no": 2,
+          "dna": 0,
+          "p_sa": 15.2,
+          "p_a": 39.1,
+          "p_u": 19.6,
+          "p_d": 17.4,
+          "p_sd": 4.3,
+          "p_no": 4.3,
+          "p_dna": 0,
+          "maj": "Agree"
+        }
+      },
+      {
+        "label": "Stelling 4 · Technological Change Hollows Out Middle-Class Routine Jobs",
+        "text": "The labor market position of skilled workers performing routine jobs will be strongly eroded by technological progress (weighted agree: 62.7%).",
+        "consensus": {
+          "total": 46,
+          "sa": 7,
+          "a": 20,
+          "u": 8,
+          "d": 10,
+          "sd": 0,
+          "no": 1,
+          "dna": 0,
+          "p_sa": 15.2,
+          "p_a": 43.5,
+          "p_u": 17.4,
+          "p_d": 21.7,
+          "p_sd": 0,
+          "p_no": 2.2,
+          "p_dna": 0,
+          "maj": "Agree"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Environmental Dilemmas: Growth Trade-Off, Carbon Floor & Green GDP",
+    "url": "https://www.mejudice.nl/economenpanel/peiling/hardnekkige-milieudilemmas",
+    "date": "March 25, 2013",
+    "panel": "Netherlands (Me Judice)",
+    "discipline": "Economics",
+    "source": "Me Judice Economenpanel (Dutch Economists Panel)",
+    "sourceType": "academic",
+    "cohort": "Dutch academic economists",
+    "topics": [
+      "Economics",
+      "Climate Policy",
+      "Carbon Pricing"
+    ],
+    "questions": [
+      {
+        "label": "Stelling 1 · Economic Growth vs. Environmental Conservation Trade-Off",
+        "text": "Promoting economic growth in practice comes at the expense of preserving the environment (weighted agree: 53.7%).",
+        "consensus": {
+          "total": 45,
+          "sa": 2,
+          "a": 20,
+          "u": 10,
+          "d": 7,
+          "sd": 3,
+          "no": 3,
+          "dna": 0,
+          "p_sa": 4.4,
+          "p_a": 44.4,
+          "p_u": 22.2,
+          "p_d": 15.6,
+          "p_sd": 6.7,
+          "p_no": 6.7,
+          "p_dna": 0,
+          "maj": "Agree"
+        }
+      },
+      {
+        "label": "Stelling 2 · EU Emissions Trading System Requires a CO2 Price Floor",
+        "text": "The EU Emissions Trading System (ETS) can only play an effective role in reducing CO2 emissions if a carbon price floor is established (weighted agree: 62.0%).",
+        "consensus": {
+          "total": 45,
+          "sa": 5,
+          "a": 14,
+          "u": 4,
+          "d": 6,
+          "sd": 3,
+          "no": 13,
+          "dna": 0,
+          "p_sa": 11.1,
+          "p_a": 31.1,
+          "p_u": 8.9,
+          "p_d": 13.3,
+          "p_sd": 6.7,
+          "p_no": 28.9,
+          "p_dna": 0,
+          "maj": "Agree"
+        }
+      },
+      {
+        "label": "Stelling 4 · Publishing Green GDP Motivates Stronger Climate Policy",
+        "text": "If governments publish a “Green GDP,” policymakers will exert greater effort to protect the environment and curb global warming (weighted: 34.5% agree vs. 47.5% disagree).",
+        "consensus": {
+          "total": 45,
+          "sa": 0,
+          "a": 15,
+          "u": 8,
+          "d": 15,
+          "sd": 4,
+          "no": 3,
+          "dna": 0,
+          "p_sa": 0,
+          "p_a": 33.3,
+          "p_u": 17.8,
+          "p_d": 33.3,
+          "p_sd": 8.9,
+          "p_no": 6.7,
+          "p_dna": 0,
+          "maj": "Mixed"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Housing Market Turnover & Financial Crisis Bank Bailouts",
+    "url": "https://www.mejudice.nl/economenpanel/peiling/lessen-van-de-crisis",
+    "date": "September 16, 2016",
+    "panel": "Netherlands (Me Judice)",
+    "discipline": "Economics",
+    "source": "Me Judice Economenpanel (Dutch Economists Panel)",
+    "sourceType": "academic",
+    "cohort": "Dutch academic economists",
+    "topics": [
+      "Economics",
+      "Financial Crises",
+      "Banking Regulation"
+    ],
+    "questions": [
+      {
+        "label": "Bailout 1 · Lehman Brothers Should Have Been Rescued in 2008",
+        "text": "The investment bank Lehman Brothers should have been rescued by the U.S. government in September 2008.",
+        "consensus": {
+          "total": 45,
+          "sa": 3,
+          "a": 13,
+          "u": 10,
+          "d": 11,
+          "sd": 2,
+          "no": 6,
+          "dna": 0,
+          "p_sa": 6.7,
+          "p_a": 28.9,
+          "p_u": 22.2,
+          "p_d": 24.4,
+          "p_sd": 4.4,
+          "p_no": 13.3,
+          "p_dna": 0,
+          "maj": "Mixed"
+        }
+      },
+      {
+        "label": "Bailout 2 · Dutch State Bailout of ABN Amro Was Justified",
+        "text": "ABN Amro was rightly rescued by the Dutch government in 2008 (95.6% agree).",
+        "consensus": {
+          "total": 45,
+          "sa": 13,
+          "a": 30,
+          "u": 1,
+          "d": 0,
+          "sd": 0,
+          "no": 1,
+          "dna": 0,
+          "p_sa": 28.9,
+          "p_a": 66.7,
+          "p_u": 2.2,
+          "p_d": 0,
+          "p_sd": 0,
+          "p_no": 2.2,
+          "p_dna": 0,
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Banking Cleanup · Rapid vs. Gradual Post-Crisis Bank Restructuring",
+        "text": "After a banking crisis, rapid balance-sheet adjustment is preferable to a gradual multi-year workout.",
+        "consensus": {
+          "total": 47,
+          "sa": 11,
+          "a": 15,
+          "u": 8,
+          "d": 9,
+          "sd": 2,
+          "no": 2,
+          "dna": 0,
+          "p_sa": 23.4,
+          "p_a": 31.9,
+          "p_u": 17,
+          "p_d": 19.1,
+          "p_sd": 4.3,
+          "p_no": 4.3,
+          "p_dna": 0,
+          "maj": "Agree"
+        }
+      },
+      {
+        "label": "Post-Crisis Banking Rules · Regulatory Tightening Sufficient for Bank Health",
+        "text": "Agreed banking regulation reforms after the financial crisis are sufficient to make the banking sector financially sound.",
+        "consensus": {
+          "total": 45,
+          "sa": 0,
+          "a": 6,
+          "u": 6,
+          "d": 23,
+          "sd": 5,
+          "no": 5,
+          "dna": 0,
+          "p_sa": 0,
+          "p_a": 13.3,
+          "p_u": 13.3,
+          "p_d": 51.1,
+          "p_sd": 11.1,
+          "p_no": 11.1,
+          "p_dna": 0,
+          "maj": "Disagree"
+        }
+      },
+      {
+        "label": "Housing Stelling 1 (2013 Wave, N = 48) · Higher Rents Stimulate Rental-to-Buyer Mobility",
+        "text": "Raising regulated rents stimulates housing-market mobility from the rental sector into owner-occupied housing (weighted agree: 72.5%).",
+        "consensus": {
+          "total": 48,
+          "sa": 4,
+          "a": 29,
+          "u": 7,
+          "d": 5,
+          "sd": 1,
+          "no": 2,
+          "dna": 0,
+          "p_sa": 8.3,
+          "p_a": 60.4,
+          "p_u": 14.6,
+          "p_d": 10.4,
+          "p_sd": 2.1,
+          "p_no": 4.2,
+          "p_dna": 0,
+          "maj": "Strong Agree"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Trade Agreements (TTIP): Economic Value, Labor Standards & Referendums",
+    "url": "https://www.mejudice.nl/economenpanel/peiling/het-belang-van-het-vrijhandelsverdrag-ttip",
+    "date": "June 9, 2016",
+    "panel": "Netherlands (Me Judice)",
+    "discipline": "Economics",
+    "source": "Me Judice Economenpanel (Dutch Economists Panel)",
+    "sourceType": "academic",
+    "cohort": "Dutch academic economists",
+    "topics": [
+      "Economics",
+      "International Trade",
+      "Trade Agreements"
+    ],
+    "questions": [
+      {
+        "label": "Stelling 1 · Value of Transatlantic Free-Trade Agreement (TTIP)",
+        "text": "A transatlantic free-trade agreement (TTIP) is important for the European/Dutch economy.",
+        "consensus": {
+          "total": 35,
+          "sa": 4,
+          "a": 21,
+          "u": 5,
+          "d": 1,
+          "sd": 2,
+          "no": 2,
+          "dna": 0,
+          "p_sa": 11.4,
+          "p_a": 60,
+          "p_u": 14.3,
+          "p_d": 2.9,
+          "p_sd": 5.7,
+          "p_no": 5.7,
+          "p_dna": 0,
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Stelling 3 · Impact on European Environmental & Food Safety Standards",
+        "text": "A comprehensive free-trade deal like TTIP will negatively affect European environmental, food-safety, and climate standards.",
+        "consensus": {
+          "total": 35,
+          "sa": 0,
+          "a": 11,
+          "u": 15,
+          "d": 5,
+          "sd": 2,
+          "no": 2,
+          "dna": 0,
+          "p_sa": 0,
+          "p_a": 31.4,
+          "p_u": 42.9,
+          "p_d": 14.3,
+          "p_sd": 5.7,
+          "p_no": 5.7,
+          "p_dna": 0,
+          "maj": "Uncertain"
+        }
+      },
+      {
+        "label": "Stelling 5 · Referendum Requirement for International Trade Treaties",
+        "text": "A national referendum should be held on approving transatlantic trade agreements like TTIP (74.3% disagree).",
+        "consensus": {
+          "total": 35,
+          "sa": 3,
+          "a": 3,
+          "u": 0,
+          "d": 8,
+          "sd": 18,
+          "no": 3,
+          "dna": 0,
+          "p_sa": 8.6,
+          "p_a": 8.6,
+          "p_u": 0,
+          "p_d": 22.9,
+          "p_sd": 51.4,
+          "p_no": 8.6,
+          "p_dna": 0,
+          "maj": "Strong Disagree"
+        }
+      }
+    ]
+  },
+  {
+    "title": "When Economists Disagree: Inequality Beliefs vs. Efficiency Costs in France",
+    "url": "https://www.tse-fr.eu/sites/default/files/TSE/documents/doc/document/wp_tse_1799.pdf",
+    "date": "November 1, 2026",
+    "panel": "France (TSE / Wasmer-Mayer)",
+    "discipline": "Economics",
+    "source": "Gollier, Van der Straeten & Zheng (Nov 2026, Toulouse School of Economics WP 1799)",
+    "sourceType": "academic",
+    "cohort": "French academic economists (TSE survey)",
+    "topics": [
+      "Economics",
+      "Inequality",
+      "Redistribution"
+    ],
+    "questions": [
+      {
+        "label": "Table 1 · Efficiency–Equity Cost of Redistribution (0–10 Scale)",
+        "text": "French economists who opposed the 2024 Nouveau Front Populaire program rated the efficiency cost of redistribution far higher (mean 6.03/10, N = 30) than endorsers (2.33/10, N = 36, p < 0.001).",
+        "type": "rating",
+        "total": 66,
+        "rating": {
+          "mean": 4.01,
+          "min": 0,
+          "max": 10,
+          "mid": 5,
+          "minLabel": "0 Low Efficiency Cost",
+          "midLabel": "5",
+          "maxLabel": "10 High Efficiency Cost",
+          "maj": "Mixed",
+          "breakdownLabel": "Mean Ratings Across Sub-Cohorts (0–10)",
+          "breakdown": [
+            {
+              "label": "Non-endorsers: Efficiency-equity trade-off cost (N=30)",
+              "pct": 6.03
+            },
+            {
+              "label": "Endorsers: Efficiency-equity trade-off cost (N=36)",
+              "pct": 2.33
+            },
+            {
+              "label": "Endorsers: Priority for reducing inequality (N=36)",
+              "pct": 8.83
+            },
+            {
+              "label": "Non-endorsers: Priority for reducing inequality (N=30)",
+              "pct": 3.97
+            },
+            {
+              "label": "Endorsers: Inequality aversion leaky-bucket (N=48)",
+              "pct": 7.54
+            },
+            {
+              "label": "Non-endorsers: Inequality aversion leaky-bucket (N=37)",
+              "pct": 4.54
+            }
+          ]
+        }
+      },
+      {
+        "label": "AFSE 2009 Benchmark (Wasmer & Mayer, N = 305) · Consensus vs. Polarization Across 82 Questions",
+        "text": "Across 82 positive and normative economic policy questions posed to 305 French Economists (AFSE), fair consensus existed on only 25% of questions and strong disagreement on 10% (pooled distribution: 18.1% SA, 24.1% A, 20.0% U, 20.0% D, 17.9% SD).",
+        "consensus": {
+          "total": 305,
+          "sa": 55,
+          "a": 74,
+          "u": 61,
+          "d": 61,
+          "sd": 55,
+          "no": 0,
+          "dna": 0,
+          "p_sa": 18.1,
+          "p_a": 24.1,
+          "p_u": 20,
+          "p_d": 20,
+          "p_sd": 17.9,
+          "p_no": 0,
+          "p_dna": 0,
+          "maj": "Mixed"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Ideological & Economic Policy Splits Across Seven Social-Science Disciplines in Sweden",
+    "url": "https://www.ifn.se/wfiles/wp/wp711.pdf",
+    "date": "July 1, 2007",
+    "panel": "Sweden (IFN Social Scientists)",
+    "discipline": "Economics",
+    "source": "Berggren, Jordahl & Stern (IFN Working Paper 711 — 1,512 Swedish Academics)",
+    "sourceType": "academic",
+    "cohort": "Swedish academic economists & social scientists",
+    "topics": [
+      "Economics",
+      "Academic Ideology",
+      "Tax & Welfare Policy"
+    ],
+    "questions": [
+      {
+        "label": "Table 1 · Left–Right Ideological Placement by Discipline (1–10 Scale)",
+        "text": "Mean self-reported left-right political placement (1 = Far Left to 10 = Far Right; overall N = 1,512 across 25 Swedish universities, average 5.35). Economists (6.15) and business scholars (6.30) sit well to the right of sociologists (3.46) and gender studies scholars (3.19).",
+        "type": "rating",
+        "total": 1512,
+        "rating": {
+          "mean": 5.35,
+          "min": 1,
+          "max": 10,
+          "mid": 5.5,
+          "minLabel": "1 Far Left",
+          "midLabel": "5.5",
+          "maxLabel": "10 Far Right",
+          "maj": "Mixed",
+          "breakdownLabel": "Mean Position by Discipline (1–10 Scale)",
+          "breakdown": [
+            {
+              "label": "Business Administration (SD 2.01)",
+              "pct": 6.3
+            },
+            {
+              "label": "Economics (SD 1.95)",
+              "pct": 6.15
+            },
+            {
+              "label": "Law (SD 2.44)",
+              "pct": 5.83
+            },
+            {
+              "label": "Political Science (SD 2.09)",
+              "pct": 4.82
+            },
+            {
+              "label": "Economic History (SD 2.39)",
+              "pct": 4.75
+            },
+            {
+              "label": "Sociology (SD 1.79)",
+              "pct": 3.46
+            },
+            {
+              "label": "Gender Studies (SD 1.72)",
+              "pct": 3.19
+            }
+          ]
+        }
+      },
+      {
+        "label": "Table 3 · Support for Cutting Taxes vs. Raising Tariffs Across Disciplines (1–5 Scale)",
+        "text": "Mean support across Swedish economists vs. sociologists on economic reforms (1 = Very bad proposal to 5 = Very good proposal): Economists favored tax cuts (3.66 vs. 2.21) and downsizing the public sector (3.37 vs. 1.86) while strongly rejecting higher tariffs (1.27 vs. 1.77).",
+        "type": "rating",
+        "total": 1512,
+        "rating": {
+          "mean": 3.23,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1 Very Bad Proposal",
+          "midLabel": "3 Neutral",
+          "maxLabel": "5 Very Good Proposal",
+          "maj": "Mixed",
+          "breakdownLabel": "Economists vs. Sociologists Mean (1–5)",
+          "breakdown": [
+            {
+              "label": "Undertake tax cuts: Economists (vs. Sociologists 2.21)",
+              "pct": 3.66
+            },
+            {
+              "label": "More private healthcare: Economists (vs. Sociologists 2.37)",
+              "pct": 3.62
+            },
+            {
+              "label": "Downsize public sector: Economists (vs. Sociologists 1.86)",
+              "pct": 3.37
+            },
+            {
+              "label": "Abolish union boycotts: Economists (vs. Sociologists 2.09)",
+              "pct": 3.11
+            },
+            {
+              "label": "Cut welfare benefits: Economists (vs. Sociologists 1.83)",
+              "pct": 2.95
+            },
+            {
+              "label": "Raise tariffs: Economists (vs. Sociologists 1.77)",
+              "pct": 1.27
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "51st ifo/FAZ Panel: Tax Depreciation, Subsidies, Pensions & Digital Ministry",
+    "url": "https://www.ifo.de/en/facts/2025-05-20/economists-examine-black-red-coalition-agreement",
+    "date": "May 20, 2025",
+    "panel": "Germany",
+    "discipline": "Economics",
+    "source": "ifo Institute & FAZ Economists Panel (51st Survey, N = 179 Professors)",
+    "sourceType": "academic",
+    "cohort": "German academic economics professors",
+    "topics": [
+      "Economics",
+      "Fiscal Policy",
+      "Germany"
+    ],
+    "questions": [
+      {
+        "label": "Coalition Measures Rated Positive (% Good or Very Good)",
+        "text": "Shares of 179 German economics professors rating proposed structural and fiscal measures as “good” or “very good.”",
+        "type": "categorical",
+        "total": 179,
+        "multiSelect": true,
+        "options": [
+          {
+            "label": "30% declining-balance equipment investment depreciation",
+            "pct": 84
+          },
+          {
+            "label": "8% job reduction in federal administration",
+            "pct": 66
+          },
+          {
+            "label": "Reform citizen’s benefit into jobseeker basic income support",
+            "pct": 61
+          },
+          {
+            "label": "Create a dedicated Ministry for Digital & State Modernization",
+            "pct": 58
+          },
+          {
+            "label": "Prospective corporate tax reduction from 2028",
+            "pct": 56
+          }
+        ]
+      },
+      {
+        "label": "Coalition Subsidies & Transfers Rejected (% Bad or Very Bad)",
+        "text": "Shares of 179 German economics professors rating spending/tax-preference proposals as “bad” or “very bad.”",
+        "type": "categorical",
+        "total": 179,
+        "multiSelect": true,
+        "options": [
+          {
+            "label": "Reintroduce agricultural diesel subsidies",
+            "pct": 89
+          },
+          {
+            "label": "Expand “mothers’ pension” points unconditionally",
+            "pct": 84
+          },
+          {
+            "label": "Reduce VAT rate specifically for the hospitality sector",
+            "pct": 79
+          },
+          {
+            "label": "Increase commuter tax allowance from first kilometer",
+            "pct": 66
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Effluent Taxes vs. Pollution Ceilings Across 5 Countries & 3 Economist Sectors",
+    "url": "https://www.bsfrey.ch/wp-content/uploads/2021/08/effluent-taxes-and-economists-a-love-affaire.pdf",
+    "date": "June 1, 1983",
+    "panel": "Environmental & Resource Economists",
+    "discipline": "Economics",
+    "source": "Frey, Schneider & Pommerehne (1983, ZfU / N = 711 Economists)",
+    "sourceType": "academic",
+    "cohort": "US, German, French, Swiss & Austrian economists",
+    "topics": [
+      "Economics",
+      "Environmental Policy",
+      "Carbon & Effluent Pricing"
+    ],
+    "questions": [
+      {
+        "label": "Table 3 · Support for Effluent Taxes Over Pollution Ceilings by Country",
+        "text": "“Effluent taxes represent a better approach to pollution control than imposition of pollution ceilings.” Full agreement (%) across five national economist cohorts (combined with provisos: US 78%, Germany 67%, France 58%, Switzerland 57%, Austria 43%).",
+        "type": "categorical",
+        "total": 711,
+        "multiSelect": true,
+        "options": [
+          {
+            "label": "United States (N=126): 45% agree · 33% w/ provisos · 22% disagree",
+            "pct": 78
+          },
+          {
+            "label": "West Germany (N=215): 36% agree · 31% w/ provisos · 33% disagree",
+            "pct": 67
+          },
+          {
+            "label": "France (N=128): 27% agree · 31% w/ provisos · 42% disagree",
+            "pct": 58
+          },
+          {
+            "label": "Switzerland (N=172): 21% agree · 36% w/ provisos · 43% disagree",
+            "pct": 57
+          },
+          {
+            "label": "Austria (N=70): 19% agree · 24% w/ provisos · 57% disagree",
+            "pct": 43
+          }
+        ]
+      },
+      {
+        "label": "Table 1 & 2 · Pooled Five-Nation Consensus & Academic vs. Private/Gov Split",
+        "text": "Across all 711 economists, 31% generally agreed, 32% agreed with provisions, and 37% disagreed—with virtually identical distributions across Full Professors (32/33/35), Public Administration (29/30/41), and Private Economists (31/32/37).",
+        "proviso": {
+          "total": 711,
+          "a": 220,
+          "ap": 228,
+          "d": 263,
+          "p_a": 31,
+          "p_ap": 32,
+          "p_d": 37,
+          "maj": "Mixed"
+        },
+        "type": "proviso"
+      }
+    ]
   }
 ]

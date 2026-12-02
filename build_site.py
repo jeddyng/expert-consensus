@@ -124,6 +124,10 @@ PANEL_COHORTS = {
     'Elite S&C Coaches (Luders Delphi)': 'elite strength & conditioning coaches',
     'Cardiologists (Singapore ACS Consensus)': 'interventional & clinical cardiologists',
     'Plant Scientists (Plant Intelligence Survey)': 'plant biologists & ecologists',
+    'Finland (Ekonomistikone)': 'Finnish academic economists',
+    'Netherlands (Me Judice)': 'Dutch academic economists',
+    'France (TSE / Wasmer-Mayer)': 'French academic economists',
+    'Sweden (IFN Social Scientists)': 'Swedish academic economists & social scientists',
 }
 
 PANEL_SOURCE_TYPES = {
@@ -1664,6 +1668,10 @@ const PANEL_LABELS = {
   'Elite S&C Coaches (Luders Delphi)': 'Elite S&C Coaches (Complex Contrast Training Delphi)',
   'Cardiologists (Singapore ACS Consensus)': 'Cardiologists (Singapore Post-ACS Lipid Consensus)',
   'Plant Scientists (Plant Intelligence Survey)': 'Plant Scientists (Plant Intelligence Survey)',
+  'Finland (Ekonomistikone)': 'Finland (Ekonomistikone Economists Panel)',
+  'Netherlands (Me Judice)': 'Netherlands (Me Judice Economenpanel)',
+  'France (TSE / Wasmer-Mayer)': 'France (TSE / AFSE Academic Economists)',
+  'Sweden (IFN Social Scientists)': 'Sweden (IFN Social Scientists Across 7 Disciplines)',
 };
 
 const PANEL_COHORTS = __PANEL_COHORTS_JSON__;
