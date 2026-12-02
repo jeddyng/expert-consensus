@@ -87259,47 +87259,99 @@
         ]
       },
       {
-        "label": "Table 3 · Expert Effectiveness Rating of High-Value Security Advice (Group B, 1–5)",
-        "text": "Mean perceived effectiveness ratings (1–5 scale) assigned by security experts (Group B split-scale subsample) for core practices where effectiveness far exceeded perceived real-world feasibility.",
+        "label": "Be suspicious of links · Expert Effectiveness Rating (1–5 Scale)",
+        "text": "Mean perceived effectiveness rating (Group B security experts; realism μr = 3.35) vs. lower perceived real-world feasibility.",
         "type": "rating",
         "total": 75,
-        "cohort": "IT security experts (Group B rating scale)",
         "rating": {
-          "mean": 4.58,
+          "mean": 4.71,
           "min": 1,
           "max": 5,
           "mid": 3,
           "minLabel": "1 Not Effective",
           "midLabel": "3 Neutral",
           "maxLabel": "5 Very Effective",
-          "maj": "Strong Agree",
-          "breakdownLabel": "Mean Effectiveness Rating by Practice (μe / 5.0)",
-          "breakdown": [
-            {
-              "label": "Be suspicious of links (realism μr = 3.35)",
-              "pct": 4.71
-            },
-            {
-              "label": "Use unique passwords (realism μr = 2.77)",
-              "pct": 4.68
-            },
-            {
-              "label": "Do not enter password via email links (μr = 3.55)",
-              "pct": 4.68
-            },
-            {
-              "label": "Use a password manager (realism μr = 3.48)",
-              "pct": 4.6
-            },
-            {
-              "label": "Use two-factor authentication (realism μr = 2.97)",
-              "pct": 4.52
-            },
-            {
-              "label": "Update applications (realism μr = 3.52)",
-              "pct": 4.51
-            }
-          ]
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Use unique passwords · Expert Effectiveness Rating (1–5 Scale)",
+        "text": "Mean perceived effectiveness rating (Group B security experts; realism μr = 2.77) vs. lower perceived real-world feasibility.",
+        "type": "rating",
+        "total": 75,
+        "rating": {
+          "mean": 4.68,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1 Not Effective",
+          "midLabel": "3 Neutral",
+          "maxLabel": "5 Very Effective",
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Do not enter password via email links · Expert Effectiveness Rating (1–5 Scale)",
+        "text": "Mean perceived effectiveness rating (Group B security experts; μr = 3.55) vs. lower perceived real-world feasibility.",
+        "type": "rating",
+        "total": 75,
+        "rating": {
+          "mean": 4.68,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1 Not Effective",
+          "midLabel": "3 Neutral",
+          "maxLabel": "5 Very Effective",
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Use a password manager · Expert Effectiveness Rating (1–5 Scale)",
+        "text": "Mean perceived effectiveness rating (Group B security experts; realism μr = 3.48) vs. lower perceived real-world feasibility.",
+        "type": "rating",
+        "total": 75,
+        "rating": {
+          "mean": 4.6,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1 Not Effective",
+          "midLabel": "3 Neutral",
+          "maxLabel": "5 Very Effective",
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Use two-factor authentication · Expert Effectiveness Rating (1–5 Scale)",
+        "text": "Mean perceived effectiveness rating (Group B security experts; realism μr = 2.97) vs. lower perceived real-world feasibility.",
+        "type": "rating",
+        "total": 75,
+        "rating": {
+          "mean": 4.52,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1 Not Effective",
+          "midLabel": "3 Neutral",
+          "maxLabel": "5 Very Effective",
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Update applications · Expert Effectiveness Rating (1–5 Scale)",
+        "text": "Mean perceived effectiveness rating (Group B security experts; realism μr = 3.52) vs. lower perceived real-world feasibility.",
+        "type": "rating",
+        "total": 75,
+        "rating": {
+          "mean": 4.51,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1 Not Effective",
+          "midLabel": "3 Neutral",
+          "maxLabel": "5 Very Effective",
+          "maj": "Strong Agree"
         }
       }
     ]
@@ -87767,8 +87819,40 @@
         ]
       },
       {
-        "label": "Table 1 · Estimated Share of Medical Care That Is Unnecessary (%)",
-        "text": "Median physician estimate of the proportion of all U.S. medical care—and specific care categories—that is clinically unnecessary (0–100% scale; 64.7% estimated ≥15–30%).",
+        "label": "Diagnostic tests · Median Estimated Share Unnecessary (%)",
+        "text": "Median U.S. physician estimate of the share of diagnostic tests that is clinically unnecessary (N = 2,106 respondents; 64.7% estimated ≥15–30% overall).",
+        "type": "rating",
+        "total": 2106,
+        "rating": {
+          "mean": 24.9,
+          "min": 0,
+          "max": 100,
+          "mid": 50,
+          "minLabel": "0% Unnecessary",
+          "midLabel": "50%",
+          "maxLabel": "100% Unnecessary",
+          "maj": "24.9% Unnecessary"
+        }
+      },
+      {
+        "label": "Prescription medications · Median Estimated Share Unnecessary (%)",
+        "text": "Median U.S. physician estimate of the share of prescription medications that is clinically unnecessary (N = 2,106 respondents; 64.7% estimated ≥15–30% overall).",
+        "type": "rating",
+        "total": 2106,
+        "rating": {
+          "mean": 22,
+          "min": 0,
+          "max": 100,
+          "mid": 50,
+          "minLabel": "0% Unnecessary",
+          "midLabel": "50%",
+          "maxLabel": "100% Unnecessary",
+          "maj": "22.0% Unnecessary"
+        }
+      },
+      {
+        "label": "Overall medical care · Median Estimated Share Unnecessary (%)",
+        "text": "Median U.S. physician estimate of the share of overall medical care that is clinically unnecessary (N = 2,106 respondents; 64.7% estimated ≥15–30% overall).",
         "type": "rating",
         "total": 2106,
         "rating": {
@@ -87779,26 +87863,23 @@
           "minLabel": "0% Unnecessary",
           "midLabel": "50%",
           "maxLabel": "100% Unnecessary",
-          "maj": "Mixed",
-          "breakdownLabel": "Median Estimated % Unnecessary by Category",
-          "breakdown": [
-            {
-              "label": "Diagnostic tests",
-              "pct": 24.9
-            },
-            {
-              "label": "Prescription medications",
-              "pct": 22
-            },
-            {
-              "label": "Overall medical care",
-              "pct": 20.6
-            },
-            {
-              "label": "Medical procedures",
-              "pct": 11.1
-            }
-          ]
+          "maj": "20.6% Unnecessary"
+        }
+      },
+      {
+        "label": "Medical procedures · Median Estimated Share Unnecessary (%)",
+        "text": "Median U.S. physician estimate of the share of medical procedures that is clinically unnecessary (N = 2,106 respondents; 64.7% estimated ≥15–30% overall).",
+        "type": "rating",
+        "total": 2106,
+        "rating": {
+          "mean": 11.1,
+          "min": 0,
+          "max": 100,
+          "mid": 50,
+          "minLabel": "0% Unnecessary",
+          "midLabel": "50%",
+          "maxLabel": "100% Unnecessary",
+          "maj": "11.1% Unnecessary"
         }
       }
     ]
@@ -88131,8 +88212,8 @@
     ],
     "questions": [
       {
-        "label": "Table 3 · Higher Upfront Costs of Sustainable Building Processes (1–5 Importance)",
-        "text": "Rated significance of higher capital/process costs as a barrier to adopting sustainable construction practices (1 = Not significant, 5 = Extremely significant; test value μ = 3.5, t = 6.286, p < 0.001).",
+        "label": "CH1 Higher costs of sustainable building processes · Barrier Significance (1–5 Scale)",
+        "text": "Rated significance (1 = Not significant, 5 = Extremely significant, SD 0.75) among 193 infrastructure sustainability engineers (Table 3).",
         "type": "rating",
         "total": 193,
         "rating": {
@@ -88143,30 +88224,71 @@
           "minLabel": "1 Not Significant",
           "midLabel": "3 Moderate",
           "maxLabel": "5 Critical Barrier",
-          "maj": "Agree",
-          "breakdownLabel": "Top-Ranked Barriers in Table 3 (Mean / 5.0)",
-          "breakdown": [
-            {
-              "label": "CH1 Higher costs of sustainable building processes (SD 0.75)",
-              "pct": 3.84
-            },
-            {
-              "label": "CH2 Lack of information on sustainable products (SD 0.76)",
-              "pct": 3.83
-            },
-            {
-              "label": "CH3 Higher costs of sustainable materials (SD 0.80)",
-              "pct": 3.83
-            },
-            {
-              "label": "CH4 Lack of knowledge on sustainable technology (SD 0.72)",
-              "pct": 3.82
-            },
-            {
-              "label": "CH5 Stakeholder resistance to leaving traditional PM (SD 0.84)",
-              "pct": 3.82
-            }
-          ]
+          "maj": "Significant Barrier"
+        }
+      },
+      {
+        "label": "CH2 Lack of information on sustainable products · Barrier Significance (1–5 Scale)",
+        "text": "Rated significance (1 = Not significant, 5 = Extremely significant, SD 0.76) among 193 infrastructure sustainability engineers (Table 3).",
+        "type": "rating",
+        "total": 193,
+        "rating": {
+          "mean": 3.83,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1 Not Significant",
+          "midLabel": "3 Moderate",
+          "maxLabel": "5 Critical Barrier",
+          "maj": "Significant Barrier"
+        }
+      },
+      {
+        "label": "CH3 Higher costs of sustainable materials · Barrier Significance (1–5 Scale)",
+        "text": "Rated significance (1 = Not significant, 5 = Extremely significant, SD 0.80) among 193 infrastructure sustainability engineers (Table 3).",
+        "type": "rating",
+        "total": 193,
+        "rating": {
+          "mean": 3.83,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1 Not Significant",
+          "midLabel": "3 Moderate",
+          "maxLabel": "5 Critical Barrier",
+          "maj": "Significant Barrier"
+        }
+      },
+      {
+        "label": "CH4 Lack of knowledge on sustainable technology · Barrier Significance (1–5 Scale)",
+        "text": "Rated significance (1 = Not significant, 5 = Extremely significant, SD 0.72) among 193 infrastructure sustainability engineers (Table 3).",
+        "type": "rating",
+        "total": 193,
+        "rating": {
+          "mean": 3.82,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1 Not Significant",
+          "midLabel": "3 Moderate",
+          "maxLabel": "5 Critical Barrier",
+          "maj": "Significant Barrier"
+        }
+      },
+      {
+        "label": "CH5 Stakeholder resistance to leaving traditional PM · Barrier Significance (1–5 Scale)",
+        "text": "Rated significance (1 = Not significant, 5 = Extremely significant, SD 0.84) among 193 infrastructure sustainability engineers (Table 3).",
+        "type": "rating",
+        "total": 193,
+        "rating": {
+          "mean": 3.82,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1 Not Significant",
+          "midLabel": "3 Moderate",
+          "maxLabel": "5 Critical Barrier",
+          "maj": "Significant Barrier"
         }
       }
     ]
@@ -89140,46 +89262,99 @@
         ]
       },
       {
-        "label": "Table 2 · Mean Need-for-Deprescribing Rating Across Top Drug Classes (1–5)",
-        "text": "1–5 mean usefulness rating across top high-priority drug classes for geriatric deprescribing guidelines (N = 64 clinicians).",
+        "label": "Benzodiazepines · Need for Deprescribing Guidelines (1–5 Scale)",
+        "text": "Mean clinical usefulness rating for geriatric deprescribing guidelines (SD 0.96; 1 = Not useful, 5 = Definitely useful) across 64 clinicians.",
         "type": "rating",
         "total": 64,
         "rating": {
-          "mean": 4.42,
+          "mean": 4.63,
           "min": 1,
           "max": 5,
           "mid": 3,
           "minLabel": "1 Not Useful",
           "midLabel": "3 Neutral",
           "maxLabel": "5 Definitely Useful",
-          "maj": "Strong Agree",
-          "breakdownLabel": "Mean Priority Rating (1–5)",
-          "breakdown": [
-            {
-              "label": "Benzodiazepines (SD 0.96)",
-              "pct": 4.63
-            },
-            {
-              "label": "Atypical antipsychotics (SD 0.77)",
-              "pct": 4.55
-            },
-            {
-              "label": "Proton-pump inhibitors (SD 0.75)",
-              "pct": 4.44
-            },
-            {
-              "label": "Zopiclone (SD 0.86)",
-              "pct": 4.41
-            },
-            {
-              "label": "Statins (SD 0.94)",
-              "pct": 4.25
-            },
-            {
-              "label": "Opioids (SD 0.80)",
-              "pct": 4.22
-            }
-          ]
+          "maj": "High Priority"
+        }
+      },
+      {
+        "label": "Atypical antipsychotics · Need for Deprescribing Guidelines (1–5 Scale)",
+        "text": "Mean clinical usefulness rating for geriatric deprescribing guidelines (SD 0.77; 1 = Not useful, 5 = Definitely useful) across 64 clinicians.",
+        "type": "rating",
+        "total": 64,
+        "rating": {
+          "mean": 4.55,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1 Not Useful",
+          "midLabel": "3 Neutral",
+          "maxLabel": "5 Definitely Useful",
+          "maj": "High Priority"
+        }
+      },
+      {
+        "label": "Proton-pump inhibitors · Need for Deprescribing Guidelines (1–5 Scale)",
+        "text": "Mean clinical usefulness rating for geriatric deprescribing guidelines (SD 0.75; 1 = Not useful, 5 = Definitely useful) across 64 clinicians.",
+        "type": "rating",
+        "total": 64,
+        "rating": {
+          "mean": 4.44,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1 Not Useful",
+          "midLabel": "3 Neutral",
+          "maxLabel": "5 Definitely Useful",
+          "maj": "High Priority"
+        }
+      },
+      {
+        "label": "Zopiclone · Need for Deprescribing Guidelines (1–5 Scale)",
+        "text": "Mean clinical usefulness rating for geriatric deprescribing guidelines (SD 0.86; 1 = Not useful, 5 = Definitely useful) across 64 clinicians.",
+        "type": "rating",
+        "total": 64,
+        "rating": {
+          "mean": 4.41,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1 Not Useful",
+          "midLabel": "3 Neutral",
+          "maxLabel": "5 Definitely Useful",
+          "maj": "High Priority"
+        }
+      },
+      {
+        "label": "Statins · Need for Deprescribing Guidelines (1–5 Scale)",
+        "text": "Mean clinical usefulness rating for geriatric deprescribing guidelines (SD 0.94; 1 = Not useful, 5 = Definitely useful) across 64 clinicians.",
+        "type": "rating",
+        "total": 64,
+        "rating": {
+          "mean": 4.25,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1 Not Useful",
+          "midLabel": "3 Neutral",
+          "maxLabel": "5 Definitely Useful",
+          "maj": "High Priority"
+        }
+      },
+      {
+        "label": "Opioids · Need for Deprescribing Guidelines (1–5 Scale)",
+        "text": "Mean clinical usefulness rating for geriatric deprescribing guidelines (SD 0.80; 1 = Not useful, 5 = Definitely useful) across 64 clinicians.",
+        "type": "rating",
+        "total": 64,
+        "rating": {
+          "mean": 4.22,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1 Not Useful",
+          "midLabel": "3 Neutral",
+          "maxLabel": "5 Definitely Useful",
+          "maj": "High Priority"
         }
       }
     ]
@@ -89367,8 +89542,8 @@
     ],
     "questions": [
       {
-        "label": "Top-Ranked vs. Overall Effectiveness Across 57 Regenerative Practices (1–5 Scale)",
-        "text": "Mean expert effectiveness scores across 57 regenerative agricultural practices (N = 11 UK farmers, agronomists & soil academics; grand mean 3.70 effectiveness vs. 2.80 feasibility).",
+        "label": "Overall Mean Effectiveness Across All 57 Regenerative Practices (1–5 Scale)",
+        "text": "Grand mean effectiveness score across all 57 regenerative agricultural practices rated by 11 UK farmers, agronomists & soil academics (grand mean 3.70 effectiveness vs. 2.80 feasibility).",
         "type": "rating",
         "total": 11,
         "rating": {
@@ -89379,26 +89554,71 @@
           "minLabel": "1 Strongly Disagree Effective",
           "midLabel": "3 Neutral",
           "maxLabel": "5 Strongly Agree Effective",
-          "maj": "Agree",
-          "breakdownLabel": "Highest-Scoring Consensus Practices (Mean / 5.0)",
-          "breakdown": [
-            {
-              "label": "Nutrient budgeting of soil & crops (feasibility 4.82)",
-              "pct": 4.91
-            },
-            {
-              "label": "Nutrient analysis (feasibility 4.64)",
-              "pct": 4.73
-            },
-            {
-              "label": "Diversified crop rotations (feasibility 4.45)",
-              "pct": 4.73
-            },
-            {
-              "label": "Hedgerows",
-              "pct": 4.73
-            }
-          ]
+          "maj": "Agree"
+        }
+      },
+      {
+        "label": "Nutrient budgeting of soil & crops · Effectiveness Rating (1–5 Scale)",
+        "text": "Consensus effectiveness rating (4.91/5; feasibility 4.82) among 11 UK agronomists, farmers & root-crop specialists.",
+        "type": "rating",
+        "total": 11,
+        "rating": {
+          "mean": 4.91,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1 Strongly Disagree Effective",
+          "midLabel": "3 Neutral",
+          "maxLabel": "5 Strongly Agree Effective",
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Nutrient analysis · Effectiveness Rating (1–5 Scale)",
+        "text": "Consensus effectiveness rating (4.73/5; feasibility 4.64) among 11 UK agronomists, farmers & root-crop specialists.",
+        "type": "rating",
+        "total": 11,
+        "rating": {
+          "mean": 4.73,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1 Strongly Disagree Effective",
+          "midLabel": "3 Neutral",
+          "maxLabel": "5 Strongly Agree Effective",
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Diversified crop rotations · Effectiveness Rating (1–5 Scale)",
+        "text": "Consensus effectiveness rating (4.73/5; feasibility 4.45) among 11 UK agronomists, farmers & root-crop specialists.",
+        "type": "rating",
+        "total": 11,
+        "rating": {
+          "mean": 4.73,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1 Strongly Disagree Effective",
+          "midLabel": "3 Neutral",
+          "maxLabel": "5 Strongly Agree Effective",
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Hedgerows · Effectiveness Rating (1–5 Scale)",
+        "text": "Consensus effectiveness rating (4.73/5) among 11 UK agronomists, farmers & root-crop specialists.",
+        "type": "rating",
+        "total": 11,
+        "rating": {
+          "mean": 4.73,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1 Strongly Disagree Effective",
+          "midLabel": "3 Neutral",
+          "maxLabel": "5 Strongly Agree Effective",
+          "maj": "Strong Agree"
         }
       },
       {
@@ -100604,44 +100824,6 @@
     ]
   },
   {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11873903/",
-    "title": "Selecting Resistance Training Exercises for Novices: Expert Delphi (Abstract Summary)",
-    "panel": "Strength & Hypertrophy Expert Panels",
-    "source": "PMC11873903 (2025, Expert Delphi on 77 Strength Exercises — Abstract Data)",
-    "discipline": "Medicine, Health & Nutrition",
-    "topic": "Novice Resistance Training Exercise Selection",
-    "date": "2025-02-01",
-    "cohort": "strength & exercise experts evaluating 77 exercises (≥70% agreement)",
-    "questions": [
-      {
-        "label": "Abstract · Share of 77 Strength Exercises Rated Appropriate for Novices (≥70% Cutoff)",
-        "text": "Among 77 candidate resistance training exercises, 17 experts reached ≥70% consensus on 41 exercises (53.2%) for general novices and 32 exercises (41.6%) for novice adults over age 60.",
-        "type": "rating",
-        "total": 17,
-        "rating": {
-          "mean": 47.4,
-          "min": 0,
-          "max": 100,
-          "mid": 50,
-          "minLabel": "0% Exercises",
-          "midLabel": "50%",
-          "maxLabel": "100% Exercises",
-          "breakdownLabel": "Approved Share of 77 Candidate Exercises (%)",
-          "groups": [
-            {
-              "label": "Appropriate for general novices (41/77)",
-              "mean": 53.2
-            },
-            {
-              "label": "Appropriate for novice adults >60 (32/77)",
-              "mean": 41.6
-            }
-          ]
-        }
-      }
-    ]
-  },
-  {
     "url": "https://pubmed.ncbi.nlm.nih.gov/42476526/",
     "title": "Warm-Up Protocols in Exercise and Sport: International Delphi Consensus (Abstract Summary)",
     "panel": "Strength & Hypertrophy Expert Panels",
@@ -100651,24 +100833,6 @@
     "date": "2026-09-01",
     "cohort": "warm-up experts across 12 countries (3 rounds, ≥80% consensus cutoff)",
     "questions": [
-      {
-        "label": "Overall Delphi Consensus Rate · 72 / 122 Statements Reached ≥80% Agreement",
-        "text": "Twenty-three international warm-up experts across 12 countries evaluated 122 statements over 3 rounds, reaching ≥80% consensus on 72 items (60%).",
-        "type": "evidence",
-        "total": 23,
-        "evidence": {
-          "metric": "Delphi Consensus Rate",
-          "scoreText": "60% (72 / 122 Agreed)",
-          "barPct": 60,
-          "scaleLeft": "0%",
-          "scaleMid": "50%",
-          "scaleRight": "100%",
-          "verdict": "60% Consensus",
-          "tone": "agree",
-          "summary": "Agreement spanned warm-up structure, active + passive strategies, and monitoring athlete readiness.",
-          "metaRight": "PMID 42476526 · N = 23 (12 Countries)"
-        }
-      },
       {
         "label": "Structure & Readiness · Three-Layer Active + Passive Warm-Up Model",
         "text": "Panel defined warm-up as a structured, context-dependent protocol integrating general exercises, sport-specific drills, and conditioning activities (PAPE) with readiness monitoring.",
@@ -103815,35 +103979,104 @@
         ]
       },
       {
-        "label": "Table 1 (1–6 Scale) · Plant Learning: Pea Conditioning (3.7) & Mimosa Habituation (3.4)",
-        "text": "Mean intelligence ratings (1 = Not intelligent to 6 = Very intelligent; expected neutral = 3.5) for classical associative learning in Pisum sativum (n=121) and non-fatigue habituation in Mimosa pudica (n=123).",
+        "label": "(2) Pisum sativum associative light/fan conditioning · Plant Intelligence Rating (1–6 Scale)",
+        "text": "Mean intelligence rating among plant scientists ((2) Pisum sativum associative light/fan conditioning (n=121); 1 = Not intelligent, 6 = Very intelligent, expected neutral = 3.5).",
         "type": "rating",
         "total": 121,
         "rating": {
-          "mean": 3.55,
+          "mean": 3.7,
           "min": 1,
           "max": 6,
           "mid": 3.5,
           "minLabel": "1 Not Intelligent",
           "midLabel": "3.5 Neutral",
           "maxLabel": "6 Very Intelligent",
-          "maj": "Lean Agree",
-          "breakdownLabel": "6-Point Plant Learning Items (Expected Neutral = 3.5)",
-          "breakdown": [
-            {
-              "label": "(2) Pisum sativum associative light/fan conditioning (n=121)",
-              "mean": 3.7
-            },
-            {
-              "label": "(1) Mimosa pudica 1-month drop-habituation (n=123)",
-              "mean": 3.4
-            }
-          ]
+          "maj": "Lean Intelligent"
         }
       },
       {
-        "label": "Table 1 (1–4 Scale) · Seven Plant Memory, Foraging & Defense Benchmarks (n = 114–116)",
-        "text": "Ratings (1 = Not intelligent to 4 = Very intelligent; neutral = 2.5). Venus flytrap counting to 5 (2.7) and nectar modification for ants (2.6) scored highest, while parasitic mimicry scored lowest (2.3).",
+        "label": "(1) Mimosa pudica 1-month drop-habituation · Plant Intelligence Rating (1–6 Scale)",
+        "text": "Mean intelligence rating among plant scientists ((1) Mimosa pudica 1-month drop-habituation (n=123); 1 = Not intelligent, 6 = Very intelligent, expected neutral = 3.5).",
+        "type": "rating",
+        "total": 123,
+        "rating": {
+          "mean": 3.4,
+          "min": 1,
+          "max": 6,
+          "mid": 3.5,
+          "minLabel": "1 Not Intelligent",
+          "midLabel": "3.5 Neutral",
+          "maxLabel": "6 Very Intelligent",
+          "maj": "Mixed"
+        }
+      },
+      {
+        "label": "(9) Venus flytrap counting/short-term memory · Plant Intelligence Rating (1–4 Scale)",
+        "text": "Mean intelligence rating among plant scientists ((9) Venus flytrap counting/short-term memory (n=114); 1 = Not intelligent, 4 = Very intelligent, expected neutral = 2.5).",
+        "type": "rating",
+        "total": 114,
+        "rating": {
+          "mean": 2.7,
+          "min": 1,
+          "max": 4,
+          "mid": 2.5,
+          "minLabel": "1 Not Intelligent",
+          "midLabel": "2.5 Midpoint",
+          "maxLabel": "4 Very Intelligent",
+          "maj": "Lean Intelligent"
+        }
+      },
+      {
+        "label": "(6) Custom nectar manipulation for ants · Plant Intelligence Rating (1–4 Scale)",
+        "text": "Mean intelligence rating among plant scientists ((6) Custom nectar manipulation for ants (n=115); 1 = Not intelligent, 4 = Very intelligent, expected neutral = 2.5).",
+        "type": "rating",
+        "total": 115,
+        "rating": {
+          "mean": 2.6,
+          "min": 1,
+          "max": 4,
+          "mid": 2.5,
+          "minLabel": "1 Not Intelligent",
+          "midLabel": "2.5 Midpoint",
+          "maxLabel": "4 Very Intelligent",
+          "maj": "Mixed"
+        }
+      },
+      {
+        "label": "(3) Arabidopsis root salt avoidance · Plant Intelligence Rating (1–4 Scale)",
+        "text": "Mean intelligence rating among plant scientists ((3) Arabidopsis root salt avoidance (n=116); 1 = Not intelligent, 4 = Very intelligent, expected neutral = 2.5).",
+        "type": "rating",
+        "total": 116,
+        "rating": {
+          "mean": 2.5,
+          "min": 1,
+          "max": 4,
+          "mid": 2.5,
+          "minLabel": "1 Not Intelligent",
+          "midLabel": "2.5 Midpoint",
+          "maxLabel": "4 Very Intelligent",
+          "maj": "Mixed"
+        }
+      },
+      {
+        "label": "(4) Dodder volatile-based host preference · Plant Intelligence Rating (1–4 Scale)",
+        "text": "Mean intelligence rating among plant scientists ((4) Dodder volatile-based host preference (n=116); 1 = Not intelligent, 4 = Very intelligent, expected neutral = 2.5).",
+        "type": "rating",
+        "total": 116,
+        "rating": {
+          "mean": 2.5,
+          "min": 1,
+          "max": 4,
+          "mid": 2.5,
+          "minLabel": "1 Not Intelligent",
+          "midLabel": "2.5 Midpoint",
+          "maxLabel": "4 Very Intelligent",
+          "maj": "Mixed"
+        }
+      },
+      {
+        "label": "(7) Pea root anticipatory patch foraging · Plant Intelligence Rating (1–4 Scale)",
+        "text": "Mean intelligence rating among plant scientists ((7) Pea root anticipatory patch foraging (n=115); 1 = Not intelligent, 4 = Very intelligent, expected neutral = 2.5).",
         "type": "rating",
         "total": 115,
         "rating": {
@@ -103854,38 +104087,39 @@
           "minLabel": "1 Not Intelligent",
           "midLabel": "2.5 Midpoint",
           "maxLabel": "4 Very Intelligent",
-          "maj": "Mixed",
-          "breakdownLabel": "4-Point Plant Behavior Benchmarks (Table 1)",
-          "breakdown": [
-            {
-              "label": "(9) Venus flytrap counting/short-term memory (n=114)",
-              "mean": 2.7
-            },
-            {
-              "label": "(6) Custom nectar manipulation for ants (n=115)",
-              "mean": 2.6
-            },
-            {
-              "label": "(3) Arabidopsis root salt avoidance (n=116)",
-              "mean": 2.5
-            },
-            {
-              "label": "(4) Dodder volatile-based host preference (n=116)",
-              "mean": 2.5
-            },
-            {
-              "label": "(7) Pea root anticipatory patch foraging (n=115)",
-              "mean": 2.5
-            },
-            {
-              "label": "(8) Tomato leaf chemical inducing caterpillar cannibalism (n=114)",
-              "mean": 2.4
-            },
-            {
-              "label": "(5) Mycoheterotrophic fungal mimicry (control; n=115)",
-              "mean": 2.3
-            }
-          ]
+          "maj": "Mixed"
+        }
+      },
+      {
+        "label": "(8) Tomato leaf chemical inducing caterpillar cannibalism · Plant Intelligence Rating (1–4 Scale)",
+        "text": "Mean intelligence rating among plant scientists ((8) Tomato leaf chemical inducing caterpillar cannibalism (n=114); 1 = Not intelligent, 4 = Very intelligent, expected neutral = 2.5).",
+        "type": "rating",
+        "total": 114,
+        "rating": {
+          "mean": 2.4,
+          "min": 1,
+          "max": 4,
+          "mid": 2.5,
+          "minLabel": "1 Not Intelligent",
+          "midLabel": "2.5 Midpoint",
+          "maxLabel": "4 Very Intelligent",
+          "maj": "Mixed"
+        }
+      },
+      {
+        "label": "(5) Mycoheterotrophic fungal mimicry · Plant Intelligence Rating (1–4 Scale)",
+        "text": "Mean intelligence rating among plant scientists ((5) Mycoheterotrophic fungal mimicry (control; n=115); 1 = Not intelligent, 4 = Very intelligent, expected neutral = 2.5).",
+        "type": "rating",
+        "total": 115,
+        "rating": {
+          "mean": 2.3,
+          "min": 1,
+          "max": 4,
+          "mid": 2.5,
+          "minLabel": "1 Not Intelligent",
+          "midLabel": "2.5 Midpoint",
+          "maxLabel": "4 Very Intelligent",
+          "maj": "Lean Not Intelligent"
         }
       }
     ]
@@ -103906,30 +104140,35 @@
     ],
     "questions": [
       {
-        "label": "Table 3 · Identical Camouflage & Foraging Rated Higher in Animals (4.2–4.7/6) Than Plants (2.5–2.6/4)",
-        "text": "32% of plant scientists shifted from calling camouflage/foraging \"intelligent\" in animals (cephalopods 4.2, macaques 4.7) to \"not intelligent\" when exhibited analogously by plants (Corydalis 2.5, Syngonium 2.6).",
+        "label": "Plant light foraging (Syngonium climbing/descending, n=111) · Analogous Behavior Intelligence Rating (1–4 Scale)",
+        "text": "Rated 2.5–2.6/4 in plants versus 4.2–4.7/6 when exhibited by animals (32% shifted from calling identical behavior intelligent in animals to not intelligent in plants; PMC9153103).",
         "type": "rating",
         "total": 111,
         "rating": {
-          "mean": 2.55,
+          "mean": 2.6,
           "min": 1,
           "max": 4,
           "mid": 2.5,
           "minLabel": "1 Not Intelligent",
           "midLabel": "2.5 Midpoint",
           "maxLabel": "4 Very Intelligent",
-          "maj": "Mixed",
-          "breakdownLabel": "Analogous Plant Behaviors (1–4 Scale, Neutral = 2.5)",
-          "breakdown": [
-            {
-              "label": "Plant light foraging (Syngonium climbing/descending, n=111)",
-              "mean": 2.6
-            },
-            {
-              "label": "Plant camouflaging (Corydalis background matching, n=111)",
-              "mean": 2.5
-            }
-          ]
+          "maj": "Mixed"
+        }
+      },
+      {
+        "label": "Plant camouflaging (Corydalis background matching, n=111) · Analogous Behavior Intelligence Rating (1–4 Scale)",
+        "text": "Rated 2.5–2.6/4 in plants versus 4.2–4.7/6 when exhibited by animals (32% shifted from calling identical behavior intelligent in animals to not intelligent in plants; PMC9153103).",
+        "type": "rating",
+        "total": 111,
+        "rating": {
+          "mean": 2.5,
+          "min": 1,
+          "max": 4,
+          "mid": 2.5,
+          "minLabel": "1 Not Intelligent",
+          "midLabel": "2.5 Midpoint",
+          "maxLabel": "4 Very Intelligent",
+          "maj": "Mixed"
         }
       },
       {
@@ -104158,8 +104397,7 @@
           "midLabel": "4.00 Moderate",
           "maxLabel": "7.00 Essential",
           "maj": "Strong Agree",
-          "breakdownLabel": "Mean Societal Relevance Score by Group (/ 7.00)",
-          "breakdown": [
+          "groups": [
             {
               "label": "Evangelical graduate scholars",
               "mean": 6.16
@@ -104215,92 +104453,11 @@
     ]
   },
   {
-    "title": "UK Farmed Livestock Welfare Priorities (Modified Delphi, N = 58)",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6967597/",
-    "date": "January 1, 2020",
-    "panel": "Veterinary & Animal Welfare Specialists",
-    "discipline": "Biology, Neuroscience & Bioethics",
-    "source": "Rioja-Lang et al. (2020, Frontiers in Veterinary Science, PMC6967597, N = 58 Experts)",
-    "sourceType": "practitioner",
-    "cohort": "livestock veterinarians, welfare researchers & NGO specialists",
-    "topics": [
-      "Animal Welfare",
-      "Livestock Science",
-      "Veterinary Policy"
-    ],
-    "questions": [
-      {
-        "label": "Sheep & Poultry Welfare Gaps · Highest Expert Consensus Priorities (%)",
-        "text": "Percentage of species-specific UK Delphi experts (16 cattle, 15 pig, 15 sheep, 12 poultry) rating severe welfare failures as highest priority.",
-        "type": "categorical",
-        "total": 58,
-        "multiSelect": true,
-        "options": [
-          {
-            "label": "Sheep / small ruminants: severity of lameness",
-            "pct": 86
-          },
-          {
-            "label": "Sheep / small ruminants: lack of suitable analgesics",
-            "pct": 79
-          },
-          {
-            "label": "Poultry: severity of poor foot and leg health",
-            "pct": 78
-          },
-          {
-            "label": "Poultry: keel bone fractures & artificial lighting/housing",
-            "pct": 75
-          }
-        ]
-      },
-      {
-        "label": "Table 2a · Commercial Pig Welfare Severity & Prevalence Top Rankings (Mean Rank)",
-        "text": "Top-ranked welfare challenges across commercial pig production (n = 15 experts; lower rank score = higher severity/prevalence).",
-        "type": "rating",
-        "total": 15,
-        "rating": {
-          "mean": 4.58,
-          "min": 1,
-          "max": 6,
-          "mid": 3.5,
-          "minLabel": "1.0 Low Priority",
-          "midLabel": "3.5 Moderate",
-          "maxLabel": "6.0 Highest Concern",
-          "maj": "Strong Agree",
-          "breakdownLabel": "Top Pig Welfare Concerns (Mean Severity / Prevalence Score)",
-          "breakdown": [
-            {
-              "label": "Severity #1: Delayed euthanasia (SD 1.16)",
-              "mean": 4.96
-            },
-            {
-              "label": "Prevalence #1: Underutilization of NSAID pain relief (SD 0.90)",
-              "mean": 4.92
-            },
-            {
-              "label": "Prevalence #2: Lack of veterinary undergraduate training in pigs",
-              "mean": 4.85
-            },
-            {
-              "label": "Severity #2: Tail biting outbreaks (Prevalence 3.86)",
-              "mean": 4.74
-            },
-            {
-              "label": "Prevalence #3: Confinement in farrowing crates",
-              "mean": 4.43
-            }
-          ]
-        }
-      }
-    ]
-  },
-  {
     "title": "Ways to Greater Happiness: National Policy Strategies (3-Round Delphi)",
     "url": "https://www.eur.nl/sites/corporate/files/2019-07/DelphiStudyGreaterHappiness_EHERO-WorkingPaper2017-1_.DelphiStudy-GreaterHappiness.pdf#policy-strategies",
     "source": "Buettner, Nelson & Veenhoven (2017 EHERO WP / J. Happiness Studies, N = 14 Experts)",
     "panel": "Happiness Research (Delphi)",
-    "discipline": "Psychology & Psychiatry",
+    "discipline": "Psychology & Behavioral Science",
     "cohort": "empirical happiness researchers (3-round Delphi)",
     "sourceType": "academic",
     "date": "July 1, 2019",
@@ -104311,8 +104468,40 @@
     ],
     "questions": [
       {
-        "label": "Top Policy Strategies · Combined Effectiveness + Feasibility (2–10 Scale)",
-        "text": "Expert Delphi ratings (sum of 1–5 Effectiveness and 1–5 Feasibility means) for the highest-ranked national policies to raise population happiness.",
+        "label": "#1 Look for what works for whom · Combined Effectiveness + Feasibility (2–10 Scale)",
+        "text": "3-Round Delphi rating (Eff 4.5, Feas 3.8) among 14 empirical happiness researchers for national policy strategies (56 total policies; grand mean = 6.6).",
+        "type": "rating",
+        "total": 14,
+        "rating": {
+          "mean": 8.5,
+          "min": 2,
+          "max": 10,
+          "mid": 6,
+          "minLabel": "2.0 Ineffective / Unfeasible",
+          "midLabel": "6.0 Moderate",
+          "maxLabel": "10.0 Max Eff. + Feas.",
+          "maj": "High Consensus"
+        }
+      },
+      {
+        "label": "#2 Promote voluntary work & civil service · Combined Effectiveness + Feasibility (2–10 Scale)",
+        "text": "3-Round Delphi rating (Eff 4.3, Feas 4.0) among 14 empirical happiness researchers for national policy strategies (56 total policies; grand mean = 6.6).",
+        "type": "rating",
+        "total": 14,
+        "rating": {
+          "mean": 8.3,
+          "min": 2,
+          "max": 10,
+          "mid": 6,
+          "minLabel": "2.0 Ineffective / Unfeasible",
+          "midLabel": "6.0 Moderate",
+          "maxLabel": "10.0 Max Eff. + Feas.",
+          "maj": "High Consensus"
+        }
+      },
+      {
+        "label": "#3 Assess optimal policy dose · Combined Effectiveness + Feasibility (2–10 Scale)",
+        "text": "3-Round Delphi rating (Eff 4.1, Feas 3.9) among 14 empirical happiness researchers for national policy strategies (56 total policies; grand mean = 6.6).",
         "type": "rating",
         "total": 14,
         "rating": {
@@ -104323,39 +104512,92 @@
           "minLabel": "2.0 Ineffective / Unfeasible",
           "midLabel": "6.0 Moderate",
           "maxLabel": "10.0 Max Eff. + Feas.",
-          "maj": "Strong Agree",
-          "breakdownLabel": "Top Policy Strategies (Eff + Feas Sum / 10)",
-          "breakdown": [
-            {
-              "label": "#1 Look for what works for whom (Eff 4.5, Feas 3.8)",
-              "mean": 8.5
-            },
-            {
-              "label": "#2 Promote voluntary work & civil service (Eff 4.3, Feas 4.0)",
-              "mean": 8.3
-            },
-            {
-              "label": "#3 Assess optimal policy dose (Eff 4.1, Feas 3.9)",
-              "mean": 8.1
-            },
-            {
-              "label": "#4 Reduce loneliness (Eff 4.5, Feas 3.6)",
-              "mean": 8.1
-            },
-            {
-              "label": "#5 Monitor national happiness (Eff 4.0, Feas 4.1)",
-              "mean": 8.1
-            },
-            {
-              "label": "#6 Focus on the least happy (Eff 4.4, Feas 3.3)",
-              "mean": 7.8
-            }
-          ]
+          "maj": "High Consensus"
         }
       },
       {
-        "label": "Bottom Policy Strategies · Lower Combined Ratings (2–10 Scale)",
-        "text": "Macro policies receiving lower combined effectiveness and feasibility scores in Round 3 (panel mean across all 56 proposals = 6.6).",
+        "label": "#4 Reduce loneliness · Combined Effectiveness + Feasibility (2–10 Scale)",
+        "text": "3-Round Delphi rating (Eff 4.5, Feas 3.6) among 14 empirical happiness researchers for national policy strategies (56 total policies; grand mean = 6.6).",
+        "type": "rating",
+        "total": 14,
+        "rating": {
+          "mean": 8.1,
+          "min": 2,
+          "max": 10,
+          "mid": 6,
+          "minLabel": "2.0 Ineffective / Unfeasible",
+          "midLabel": "6.0 Moderate",
+          "maxLabel": "10.0 Max Eff. + Feas.",
+          "maj": "High Consensus"
+        }
+      },
+      {
+        "label": "#5 Monitor national happiness · Combined Effectiveness + Feasibility (2–10 Scale)",
+        "text": "3-Round Delphi rating (Eff 4.0, Feas 4.1) among 14 empirical happiness researchers for national policy strategies (56 total policies; grand mean = 6.6).",
+        "type": "rating",
+        "total": 14,
+        "rating": {
+          "mean": 8.1,
+          "min": 2,
+          "max": 10,
+          "mid": 6,
+          "minLabel": "2.0 Ineffective / Unfeasible",
+          "midLabel": "6.0 Moderate",
+          "maxLabel": "10.0 Max Eff. + Feas.",
+          "maj": "High Consensus"
+        }
+      },
+      {
+        "label": "#6 Focus on the least happy · Combined Effectiveness + Feasibility (2–10 Scale)",
+        "text": "3-Round Delphi rating (Eff 4.4, Feas 3.3) among 14 empirical happiness researchers for national policy strategies (56 total policies; grand mean = 6.6).",
+        "type": "rating",
+        "total": 14,
+        "rating": {
+          "mean": 7.8,
+          "min": 2,
+          "max": 10,
+          "mid": 6,
+          "minLabel": "2.0 Ineffective / Unfeasible",
+          "midLabel": "6.0 Moderate",
+          "maxLabel": "10.0 Max Eff. + Feas.",
+          "maj": "Moderate-High"
+        }
+      },
+      {
+        "label": "Favor economic stability over growth · Combined Effectiveness + Feasibility (2–10 Scale)",
+        "text": "3-Round Delphi rating (Eff 3.9, Feas 2.4) among 14 empirical happiness researchers for national policy strategies (56 total policies; grand mean = 6.6).",
+        "type": "rating",
+        "total": 14,
+        "rating": {
+          "mean": 6.3,
+          "min": 2,
+          "max": 10,
+          "mid": 6,
+          "minLabel": "2.0 Low",
+          "midLabel": "6.0 Midpoint",
+          "maxLabel": "10.0 High",
+          "maj": "Moderate"
+        }
+      },
+      {
+        "label": "Provide free healthcare · Combined Effectiveness + Feasibility (2–10 Scale)",
+        "text": "3-Round Delphi rating (Eff 4.5, Feas 2.5) among 14 empirical happiness researchers for national policy strategies (56 total policies; grand mean = 6.6).",
+        "type": "rating",
+        "total": 14,
+        "rating": {
+          "mean": 6.9,
+          "min": 2,
+          "max": 10,
+          "mid": 6,
+          "minLabel": "2.0 Low",
+          "midLabel": "6.0 Midpoint",
+          "maxLabel": "10.0 High",
+          "maj": "Moderate"
+        }
+      },
+      {
+        "label": "Foster economic growth · Combined Effectiveness + Feasibility (2–10 Scale)",
+        "text": "3-Round Delphi rating (Eff 2.5, Feas 3.0) among 14 empirical happiness researchers for national policy strategies (56 total policies; grand mean = 6.6).",
         "type": "rating",
         "total": 14,
         "rating": {
@@ -104366,34 +104608,55 @@
           "minLabel": "2.0 Low",
           "midLabel": "6.0 Midpoint",
           "maxLabel": "10.0 High",
-          "maj": "Mixed",
-          "breakdownLabel": "Lower-Ranked & Contested Policies (Sum / 10)",
-          "breakdown": [
-            {
-              "label": "Favor economic stability over growth (Eff 3.9, Feas 2.4)",
-              "mean": 6.3
-            },
-            {
-              "label": "Provide free healthcare (Eff 4.5, Feas 2.5)",
-              "mean": 6.9
-            },
-            {
-              "label": "Foster economic growth (Eff 2.5, Feas 3.0)",
-              "mean": 5.5
-            },
-            {
-              "label": "Reduce income inequality (Eff 3.2, Feas 2.3)",
-              "mean": 5.5
-            },
-            {
-              "label": "Reduce use of cars (Eff 2.5, Feas 2.2)",
-              "mean": 4.7
-            },
-            {
-              "label": "Counterbalance global capitalism (Eff 2.6, Feas 1.6)",
-              "mean": 4.2
-            }
-          ]
+          "maj": "Low"
+        }
+      },
+      {
+        "label": "Reduce income inequality · Combined Effectiveness + Feasibility (2–10 Scale)",
+        "text": "3-Round Delphi rating (Eff 3.2, Feas 2.3) among 14 empirical happiness researchers for national policy strategies (56 total policies; grand mean = 6.6).",
+        "type": "rating",
+        "total": 14,
+        "rating": {
+          "mean": 5.5,
+          "min": 2,
+          "max": 10,
+          "mid": 6,
+          "minLabel": "2.0 Low",
+          "midLabel": "6.0 Midpoint",
+          "maxLabel": "10.0 High",
+          "maj": "Low"
+        }
+      },
+      {
+        "label": "Reduce use of cars · Combined Effectiveness + Feasibility (2–10 Scale)",
+        "text": "3-Round Delphi rating (Eff 2.5, Feas 2.2) among 14 empirical happiness researchers for national policy strategies (56 total policies; grand mean = 6.6).",
+        "type": "rating",
+        "total": 14,
+        "rating": {
+          "mean": 4.7,
+          "min": 2,
+          "max": 10,
+          "mid": 6,
+          "minLabel": "2.0 Low",
+          "midLabel": "6.0 Midpoint",
+          "maxLabel": "10.0 High",
+          "maj": "Low"
+        }
+      },
+      {
+        "label": "Counterbalance global capitalism · Combined Effectiveness + Feasibility (2–10 Scale)",
+        "text": "3-Round Delphi rating (Eff 2.6, Feas 1.6) among 14 empirical happiness researchers for national policy strategies (56 total policies; grand mean = 6.6).",
+        "type": "rating",
+        "total": 14,
+        "rating": {
+          "mean": 4.2,
+          "min": 2,
+          "max": 10,
+          "mid": 6,
+          "minLabel": "2.0 Low",
+          "midLabel": "6.0 Midpoint",
+          "maxLabel": "10.0 High",
+          "maj": "Low"
         }
       }
     ]
@@ -104403,7 +104666,7 @@
     "url": "https://www.eur.nl/sites/corporate/files/2019-07/DelphiStudyGreaterHappiness_EHERO-WorkingPaper2017-1_.DelphiStudy-GreaterHappiness.pdf#individual-strategies",
     "source": "Buettner, Nelson & Veenhoven (2017 EHERO WP / J. Happiness Studies, N = 14 Experts)",
     "panel": "Happiness Research (Delphi)",
-    "discipline": "Psychology & Psychiatry",
+    "discipline": "Psychology & Behavioral Science",
     "cohort": "empirical happiness researchers (3-round Delphi)",
     "sourceType": "academic",
     "date": "July 1, 2019",
@@ -104414,93 +104677,211 @@
     ],
     "questions": [
       {
-        "label": "Top Individual Strategies · Combined Effectiveness + Feasibility (2–10 Scale)",
-        "text": "Highest-rated personal habits and social investments out of 68 strategies proposed by happiness researchers (grand mean = 6.7).",
+        "label": "#1 Invest in friends & family · Combined Effectiveness + Feasibility (2–10 Scale)",
+        "text": "3-Round Delphi rating (Eff 4.7, Feas 4.2) among 14 empirical happiness researchers for individual lifestyle strategies (68 total strategies; grand mean = 6.7).",
         "type": "rating",
         "total": 14,
         "rating": {
-          "mean": 8.1,
+          "mean": 9,
           "min": 2,
           "max": 10,
           "mid": 6,
           "minLabel": "2.0 Low",
           "midLabel": "6.0 Midpoint",
           "maxLabel": "10.0 Max Eff. + Feas.",
-          "maj": "Strong Agree",
-          "breakdownLabel": "Top-Ranked Individual Strategies (Sum / 10)",
-          "breakdown": [
-            {
-              "label": "#1 Invest in friends & family (Eff 4.7, Feas 4.2)",
-              "mean": 9
-            },
-            {
-              "label": "#2 Join a club (Eff 4.1, Feas 4.3)",
-              "mean": 8.5
-            },
-            {
-              "label": "#3 Be active physically & mentally (Eff 4.5, Feas 3.8)",
-              "mean": 8.4
-            },
-            {
-              "label": "#4 Practice religion (Eff 4.0, Feas 4.0)",
-              "mean": 8.2
-            },
-            {
-              "label": "#5 Get physical exercise (Eff 4.1, Feas 3.7)",
-              "mean": 8
-            },
-            {
-              "label": "#18 Regular & ample sleep (Eff 4.3, Feas 3.2)",
-              "mean": 7.5
-            },
-            {
-              "label": "#20 Accept yourself (Eff 4.5, Feas 3.0)",
-              "mean": 7.4
-            }
-          ]
+          "maj": "High Consensus"
         }
       },
       {
-        "label": "Lowest-Rated Individual Habits & Material Pursuits (2–10 Scale)",
-        "text": "Strategies rated least effective or feasible by happiness experts (e.g., passive social media use, building wealth, decluttering, veganism).",
+        "label": "#2 Join a club · Combined Effectiveness + Feasibility (2–10 Scale)",
+        "text": "3-Round Delphi rating (Eff 4.1, Feas 4.3) among 14 empirical happiness researchers for individual lifestyle strategies (68 total strategies; grand mean = 6.7).",
         "type": "rating",
         "total": 14,
         "rating": {
-          "mean": 5.5,
+          "mean": 8.5,
+          "min": 2,
+          "max": 10,
+          "mid": 6,
+          "minLabel": "2.0 Low",
+          "midLabel": "6.0 Midpoint",
+          "maxLabel": "10.0 Max Eff. + Feas.",
+          "maj": "High Consensus"
+        }
+      },
+      {
+        "label": "#3 Be active physically & mentally · Combined Effectiveness + Feasibility (2–10 Scale)",
+        "text": "3-Round Delphi rating (Eff 4.5, Feas 3.8) among 14 empirical happiness researchers for individual lifestyle strategies (68 total strategies; grand mean = 6.7).",
+        "type": "rating",
+        "total": 14,
+        "rating": {
+          "mean": 8.4,
+          "min": 2,
+          "max": 10,
+          "mid": 6,
+          "minLabel": "2.0 Low",
+          "midLabel": "6.0 Midpoint",
+          "maxLabel": "10.0 Max Eff. + Feas.",
+          "maj": "High Consensus"
+        }
+      },
+      {
+        "label": "#4 Practice religion · Combined Effectiveness + Feasibility (2–10 Scale)",
+        "text": "3-Round Delphi rating (Eff 4.0, Feas 4.0) among 14 empirical happiness researchers for individual lifestyle strategies (68 total strategies; grand mean = 6.7).",
+        "type": "rating",
+        "total": 14,
+        "rating": {
+          "mean": 8.2,
+          "min": 2,
+          "max": 10,
+          "mid": 6,
+          "minLabel": "2.0 Low",
+          "midLabel": "6.0 Midpoint",
+          "maxLabel": "10.0 Max Eff. + Feas.",
+          "maj": "High Consensus"
+        }
+      },
+      {
+        "label": "#5 Get physical exercise · Combined Effectiveness + Feasibility (2–10 Scale)",
+        "text": "3-Round Delphi rating (Eff 4.1, Feas 3.7) among 14 empirical happiness researchers for individual lifestyle strategies (68 total strategies; grand mean = 6.7).",
+        "type": "rating",
+        "total": 14,
+        "rating": {
+          "mean": 8,
+          "min": 2,
+          "max": 10,
+          "mid": 6,
+          "minLabel": "2.0 Low",
+          "midLabel": "6.0 Midpoint",
+          "maxLabel": "10.0 Max Eff. + Feas.",
+          "maj": "High Consensus"
+        }
+      },
+      {
+        "label": "#18 Regular & ample sleep · Combined Effectiveness + Feasibility (2–10 Scale)",
+        "text": "3-Round Delphi rating (Eff 4.3, Feas 3.2) among 14 empirical happiness researchers for individual lifestyle strategies (68 total strategies; grand mean = 6.7).",
+        "type": "rating",
+        "total": 14,
+        "rating": {
+          "mean": 7.5,
+          "min": 2,
+          "max": 10,
+          "mid": 6,
+          "minLabel": "2.0 Low",
+          "midLabel": "6.0 Midpoint",
+          "maxLabel": "10.0 Max Eff. + Feas.",
+          "maj": "Moderate-High"
+        }
+      },
+      {
+        "label": "#20 Accept yourself · Combined Effectiveness + Feasibility (2–10 Scale)",
+        "text": "3-Round Delphi rating (Eff 4.5, Feas 3.0) among 14 empirical happiness researchers for individual lifestyle strategies (68 total strategies; grand mean = 6.7).",
+        "type": "rating",
+        "total": 14,
+        "rating": {
+          "mean": 7.4,
+          "min": 2,
+          "max": 10,
+          "mid": 6,
+          "minLabel": "2.0 Low",
+          "midLabel": "6.0 Midpoint",
+          "maxLabel": "10.0 Max Eff. + Feas.",
+          "maj": "Moderate-High"
+        }
+      },
+      {
+        "label": "Invest in experiences · Combined Effectiveness + Feasibility (2–10 Scale)",
+        "text": "3-Round Delphi rating (Eff 3.3, Feas 3.7) among 14 empirical happiness researchers for individual lifestyle strategies (68 total strategies; grand mean = 6.7).",
+        "type": "rating",
+        "total": 14,
+        "rating": {
+          "mean": 6.8,
           "min": 2,
           "max": 10,
           "mid": 6,
           "minLabel": "2.0 Low",
           "midLabel": "6.0 Midpoint",
           "maxLabel": "10.0 High",
-          "maj": "Mixed",
-          "breakdownLabel": "Lower-Ranked Strategies (Sum / 10)",
-          "breakdown": [
-            {
-              "label": "Invest in experiences (Eff 3.3, Feas 3.7)",
-              "mean": 6.8
-            },
-            {
-              "label": "Use/learn social media (Eff 2.4, Feas 3.9)",
-              "mean": 6.3
-            },
-            {
-              "label": "Have children (Eff 2.7, Feas 3.1)",
-              "mean": 5.7
-            },
-            {
-              "label": "De-clutter home (Eff 2.9, Feas 2.8)",
-              "mean": 5.7
-            },
-            {
-              "label": "Build wealth (Eff 2.8, Feas 2.4)",
-              "mean": 5.3
-            },
-            {
-              "label": "Become a vegan (Eff 1.5, Feas 2.3)",
-              "mean": 3.9
-            }
-          ]
+          "maj": "Moderate"
+        }
+      },
+      {
+        "label": "Use/learn social media · Combined Effectiveness + Feasibility (2–10 Scale)",
+        "text": "3-Round Delphi rating (Eff 2.4, Feas 3.9) among 14 empirical happiness researchers for individual lifestyle strategies (68 total strategies; grand mean = 6.7).",
+        "type": "rating",
+        "total": 14,
+        "rating": {
+          "mean": 6.3,
+          "min": 2,
+          "max": 10,
+          "mid": 6,
+          "minLabel": "2.0 Low",
+          "midLabel": "6.0 Midpoint",
+          "maxLabel": "10.0 High",
+          "maj": "Moderate"
+        }
+      },
+      {
+        "label": "Have children · Combined Effectiveness + Feasibility (2–10 Scale)",
+        "text": "3-Round Delphi rating (Eff 2.7, Feas 3.1) among 14 empirical happiness researchers for individual lifestyle strategies (68 total strategies; grand mean = 6.7).",
+        "type": "rating",
+        "total": 14,
+        "rating": {
+          "mean": 5.7,
+          "min": 2,
+          "max": 10,
+          "mid": 6,
+          "minLabel": "2.0 Low",
+          "midLabel": "6.0 Midpoint",
+          "maxLabel": "10.0 High",
+          "maj": "Low"
+        }
+      },
+      {
+        "label": "De-clutter home · Combined Effectiveness + Feasibility (2–10 Scale)",
+        "text": "3-Round Delphi rating (Eff 2.9, Feas 2.8) among 14 empirical happiness researchers for individual lifestyle strategies (68 total strategies; grand mean = 6.7).",
+        "type": "rating",
+        "total": 14,
+        "rating": {
+          "mean": 5.7,
+          "min": 2,
+          "max": 10,
+          "mid": 6,
+          "minLabel": "2.0 Low",
+          "midLabel": "6.0 Midpoint",
+          "maxLabel": "10.0 High",
+          "maj": "Low"
+        }
+      },
+      {
+        "label": "Build wealth · Combined Effectiveness + Feasibility (2–10 Scale)",
+        "text": "3-Round Delphi rating (Eff 2.8, Feas 2.4) among 14 empirical happiness researchers for individual lifestyle strategies (68 total strategies; grand mean = 6.7).",
+        "type": "rating",
+        "total": 14,
+        "rating": {
+          "mean": 5.3,
+          "min": 2,
+          "max": 10,
+          "mid": 6,
+          "minLabel": "2.0 Low",
+          "midLabel": "6.0 Midpoint",
+          "maxLabel": "10.0 High",
+          "maj": "Low"
+        }
+      },
+      {
+        "label": "Become a vegan · Combined Effectiveness + Feasibility (2–10 Scale)",
+        "text": "3-Round Delphi rating (Eff 1.5, Feas 2.3) among 14 empirical happiness researchers for individual lifestyle strategies (68 total strategies; grand mean = 6.7).",
+        "type": "rating",
+        "total": 14,
+        "rating": {
+          "mean": 3.9,
+          "min": 2,
+          "max": 10,
+          "mid": 6,
+          "minLabel": "2.0 Low",
+          "midLabel": "6.0 Midpoint",
+          "maxLabel": "10.0 High",
+          "maj": "Low"
         }
       }
     ]
@@ -104510,7 +104891,7 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/37474838/",
     "source": "Folk & Dunn (July 2023, Nature Human Behaviour, PMID 37474838, 57 Pre-Registered Experiments)",
     "panel": "Well-Being & Income Research",
-    "discipline": "Psychology & Psychiatry",
+    "discipline": "Psychology & Behavioral Science",
     "cohort": "systematic review of well-powered pre-registered experiments",
     "sourceType": "clearinghouse",
     "date": "July 20, 2023",
@@ -104536,23 +104917,6 @@
           "metaRight": "Folk & Dunn 2023 · Nat. Hum. Behav."
         },
         "quotes": []
-      },
-      {
-        "label": "Interventions Evaluated Across 57 Pre-Registered Studies",
-        "text": "Which common happiness strategies were audited across positive affect, negative affect, and life satisfaction outcomes?",
-        "type": "evidence",
-        "total": 57,
-        "evidence": {
-          "display": "verdict",
-          "barPct": null,
-          "metric": "5 Media Strategies Audited",
-          "scoreText": "Gratitude, Sociability, Exercise, Mindfulness, Nature",
-          "verdict": "Open Question Requiring Larger RCTs",
-          "tone": "uncertain",
-          "summary": "Public wellness advice outpaced rigorous causal trials; well-powered pre-registered experiments remain urgent before claiming reliable benefits.",
-          "metaRight": "PMID 37474838"
-        },
-        "quotes": []
       }
     ]
   },
@@ -104561,7 +104925,7 @@
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10013834/",
     "source": "Killingsworth, Kahneman & Mellers (2023, PNAS, N = 33,391 Employed US Adults / 1.73M Reports)",
     "panel": "Well-Being & Income Research",
-    "discipline": "Psychology & Psychiatry",
+    "discipline": "Psychology & Behavioral Science",
     "cohort": "adversarial collaboration researchers & 33,391 experience-sampling adults",
     "sourceType": "academic",
     "consensusShift": true,
@@ -104776,7 +105140,7 @@
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8549827/",
     "source": "Koudenburg et al. (2021, PLOS / Opinion Polarization Index Expert Study, PMC8549827)",
     "panel": "Political Polarization Intervention Mega-Study",
-    "discipline": "Psychology & Psychiatry",
+    "discipline": "Psychology & Behavioral Science",
     "cohort": "social psychology & political polarization scholars",
     "sourceType": "academic",
     "date": "October 27, 2021",
@@ -104828,7 +105192,7 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/34968080/",
     "source": "Sackett, Zhang, Berry & Lievens (2022, Journal of Applied Psychology, PMID 34968080)",
     "panel": "I/O Psychology (Sackett & Selection Panels)",
-    "discipline": "Psychology & Psychiatry",
+    "discipline": "Psychology & Behavioral Science",
     "cohort": "I/O meta-analytic methodology researchers",
     "sourceType": "clearinghouse",
     "consensusShift": true,
@@ -104840,42 +105204,83 @@
     ],
     "questions": [
       {
-        "label": "Corrected Mean Operational Validities (r, Downward Revision by 0.10–0.20)",
-        "text": "Recalculated criterion-related validity estimates for top job-performance predictors after eliminating artifact-distribution range-restriction overcorrections (superseding Schmidt & Hunter 1998 r ≈ 0.51–0.55 benchmarks).",
+        "label": "Structured employment interviews · Revised Operational Validity (r)",
+        "text": "Recalculated criterion-related validity estimate after fixing range-restriction overcorrection (#1 ranked; Sackett et al. 2022).",
         "type": "rating",
         "total": 100,
         "rating": {
-          "mean": 0.37,
+          "mean": 0.42,
           "min": 0,
           "max": 0.6,
           "mid": 0.3,
           "minLabel": "r = 0.00",
           "midLabel": "0.30 Moderate",
           "maxLabel": "0.60 Strong Validity",
-          "maj": "Agree",
-          "breakdownLabel": "Revised Mean Validity Estimates (r) vs. Legacy .50+",
-          "breakdown": [
-            {
-              "label": "Structured employment interviews (#1 ranked)",
-              "mean": 0.42
-            },
-            {
-              "label": "Job knowledge tests",
-              "mean": 0.4
-            },
-            {
-              "label": "Integrity tests",
-              "mean": 0.4
-            },
-            {
-              "label": "Work sample tests",
-              "mean": 0.33
-            },
-            {
-              "label": "General cognitive ability (GCA) tests (revised down from ~.51)",
-              "mean": 0.31
-            }
-          ]
+          "maj": "r = 0.42"
+        }
+      },
+      {
+        "label": "Job knowledge tests · Revised Operational Validity (r)",
+        "text": "Recalculated criterion-related validity estimate after fixing range-restriction overcorrection (superseding legacy .50+ estimates; Sackett et al. 2022).",
+        "type": "rating",
+        "total": 100,
+        "rating": {
+          "mean": 0.4,
+          "min": 0,
+          "max": 0.6,
+          "mid": 0.3,
+          "minLabel": "r = 0.00",
+          "midLabel": "0.30 Moderate",
+          "maxLabel": "0.60 Strong Validity",
+          "maj": "r = 0.40"
+        }
+      },
+      {
+        "label": "Integrity tests · Revised Operational Validity (r)",
+        "text": "Recalculated criterion-related validity estimate after fixing range-restriction overcorrection (superseding legacy .50+ estimates; Sackett et al. 2022).",
+        "type": "rating",
+        "total": 100,
+        "rating": {
+          "mean": 0.4,
+          "min": 0,
+          "max": 0.6,
+          "mid": 0.3,
+          "minLabel": "r = 0.00",
+          "midLabel": "0.30 Moderate",
+          "maxLabel": "0.60 Strong Validity",
+          "maj": "r = 0.40"
+        }
+      },
+      {
+        "label": "Work sample tests · Revised Operational Validity (r)",
+        "text": "Recalculated criterion-related validity estimate after fixing range-restriction overcorrection (superseding legacy .50+ estimates; Sackett et al. 2022).",
+        "type": "rating",
+        "total": 100,
+        "rating": {
+          "mean": 0.33,
+          "min": 0,
+          "max": 0.6,
+          "mid": 0.3,
+          "minLabel": "r = 0.00",
+          "midLabel": "0.30 Moderate",
+          "maxLabel": "0.60 Strong Validity",
+          "maj": "r = 0.33"
+        }
+      },
+      {
+        "label": "General cognitive ability (GCA) tests · Revised Operational Validity (r)",
+        "text": "Recalculated criterion-related validity estimate after fixing range-restriction overcorrection (revised down from ~.51; Sackett et al. 2022).",
+        "type": "rating",
+        "total": 100,
+        "rating": {
+          "mean": 0.31,
+          "min": 0,
+          "max": 0.6,
+          "mid": 0.3,
+          "minLabel": "r = 0.00",
+          "midLabel": "0.30 Moderate",
+          "maxLabel": "0.60 Strong Validity",
+          "maj": "r = 0.31"
         }
       },
       {
@@ -104898,143 +105303,11 @@
     ]
   },
   {
-    "title": "HR Selection Myths: Widening Research–Practice Gap (2002 vs. 2020 Replication)",
-    "url": "https://www.pewresearch.org/wp-content/uploads/2026/fisher-io-selection-myths-2020",
-    "source": "Fisher et al. (2020/2021, N = 453 Contemporary HR vs. Rynes et al. 2002 N = 959, Table 2)",
-    "panel": "I/O Psychology (Sackett & Selection Panels)",
-    "discipline": "Psychology & Psychiatry",
-    "cohort": "HR managers, talent leaders & I/O practitioners",
-    "sourceType": "practitioner",
-    "consensusShift": true,
-    "date": "January 1, 2021",
-    "topics": [
-      "Personnel Selection",
-      "HR Myths",
-      "Psychometrics"
-    ],
-    "questions": [
-      {
-        "label": "Myth 6 · \"Most Valid Interviews Are Designed Around Applicant’s Unique Background\" (FALSE)",
-        "text": "Share of HR professionals correctly rejecting unstructured bespoke interviews vs. 2002 baseline (dropped sharply from 70% to 24.6%, p < .001, d = .99; 17.3% uncertain).",
-        "type": "categorical",
-        "total": 453,
-        "options": [
-          {
-            "label": "Correctly identified FALSE (24.6% vs. 70% in 2002)",
-            "pct": 24.6
-          },
-          {
-            "label": "Believed myth or uncertain (75.4%)",
-            "pct": 75.4
-          }
-        ],
-        "quotes": []
-      },
-      {
-        "label": "Myth 1 · \"Only Four Personality Dimensions Captured by Myers-Briggs (MBTI)\" (FALSE)",
-        "text": "Share correctly rejecting the MBTI four-dimension myth (fell from 49% in 2002 to 20.1% in contemporary HR sample, p < .001; 30.2% uncertain).",
-        "type": "categorical",
-        "total": 453,
-        "options": [
-          {
-            "label": "Correctly identified FALSE (20.1% vs. 49% in 2002)",
-            "pct": 20.1
-          },
-          {
-            "label": "Believed MBTI myth or uncertain (79.9%)",
-            "pct": 79.9
-          }
-        ],
-        "quotes": []
-      },
-      {
-        "label": "Myth 2 · \"Conscientiousness Predicts Performance Better Than General Mental Ability\" (FALSE)",
-        "text": "Share correctly rejecting this claim (19.6% vs. 18% in 2002; 25.6% uncertain), while 52.7% also wrongly believed EI beats IQ.",
-        "type": "categorical",
-        "total": 453,
-        "options": [
-          {
-            "label": "Correctly identified FALSE (19.6%)",
-            "pct": 19.6
-          },
-          {
-            "label": "Believed myth or uncertain (80.4%)",
-            "pct": 80.4
-          }
-        ],
-        "quotes": []
-      },
-      {
-        "label": "Myth 10 · \"Skilled Graphologist / Handwriting Helps Predict Job Performance\" (FALSE)",
-        "text": "Share correctly rejecting handwriting analysis in hiring (47.0% rejected, 30.7% uncertain, 22.3% endorsed graphology).",
-        "type": "categorical",
-        "total": 453,
-        "options": [
-          {
-            "label": "Correctly identified FALSE (47.0%)",
-            "pct": 47
-          },
-          {
-            "label": "Endorsed graphology or uncertain (53.0%)",
-            "pct": 53
-          }
-        ],
-        "quotes": []
-      }
-    ]
-  },
-  {
-    "title": "Cultural Determinants of Evidence-Based HRM Beliefs Across 5 Countries",
-    "url": "https://journals.pan.pl/dlibra/publication/141608/edition/124208/content",
-    "source": "Sienkiewicz (2022, Poland N = 121 MBA/HR vs. Finland, South Korea, Spain & US benchmarks, Table 3)",
-    "panel": "I/O Psychology (Sackett & Selection Panels)",
-    "discipline": "Psychology & Psychiatry",
-    "cohort": "international HR & MBA managers across 5 countries",
-    "sourceType": "practitioner",
-    "date": "January 1, 2022",
-    "topics": [
-      "Personnel Selection",
-      "Cross-Cultural",
-      "HR Practices"
-    ],
-    "questions": [
-      {
-        "label": "Share Correctly Answering Evidence-Based HRM Items Across 5 Countries (%)",
-        "text": "Percentage of managers correctly identifying scientifically established vs. debunked staffing and management propositions (Poland Table 3 vs. US reference).",
-        "type": "categorical",
-        "total": 121,
-        "multiSelect": true,
-        "options": [
-          {
-            "label": "Poland: \"Leaders are born, not made\" is FALSE (US: 96%, FI: 94%)",
-            "pct": 86
-          },
-          {
-            "label": "Poland: Cross-functional teams solve complex problems better (TRUE; US: 88%)",
-            "pct": 90
-          },
-          {
-            "label": "Poland: Most valid interviews follow unique applicant background (FALSE; US: 70%)",
-            "pct": 28
-          },
-          {
-            "label": "Poland: Integrity tests fail due to faking (FALSE; US: 32%, KR: 12%)",
-            "pct": 23
-          },
-          {
-            "label": "Poland: Conscientiousness beats intelligence for performance (FALSE; US: 18%)",
-            "pct": 12
-          }
-        ]
-      }
-    ]
-  },
-  {
     "title": "Primacy of General Cognitive Ability (g): Intelligence Experts vs. Applied Psychologists",
     "url": "https://gwern.net/doc/iq/2008-reeve.pdf",
     "source": "Reeve & Charles (2008, Intelligence, N = 30 Doctoral Experts vs. N = 141 Applied Psychologists, Table 1)",
     "panel": "Intelligence Research",
-    "discipline": "Psychology & Psychiatry",
+    "discipline": "Psychology & Behavioral Science",
     "cohort": "doctoral intelligence researchers & applied I/O psychologists",
     "sourceType": "academic",
     "consensusShift": true,
@@ -105136,7 +105409,7 @@
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5608941/",
     "source": "Der & Deary (Sept 2017, Intelligence, West of Scotland Twenty-07 Study, N = 2,196)",
     "panel": "Intelligence Research",
-    "discipline": "Psychology & Psychiatry",
+    "discipline": "Psychology & Behavioral Science",
     "cohort": "population cognitive-aging cohort study (N = 2,196 at ages 30, 50, 69)",
     "sourceType": "clearinghouse",
     "date": "September 1, 2017",
@@ -105187,7 +105460,7 @@
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8024237/",
     "source": "Marr, Otgaar, Sauerland, Quaedflieg & Hope (2021, Psychological Research, N = 73 Experts vs. 109 Lay)",
     "panel": "Eyewitness Psychology",
-    "discipline": "Psychology & Psychiatry",
+    "discipline": "Psychology & Behavioral Science",
     "cohort": "eyewitness experts (37), fundamental memory experts (36) & laypeople (109)",
     "sourceType": "academic",
     "date": "April 7, 2021",
@@ -105284,104 +105557,20 @@
     ]
   },
   {
-    "title": "Belonging, Defined: International Delphi Consensus Framework (2026)",
-    "url": "https://open-publishing.org/journals/index.php/jutlp/article/download/2418/1241/12858",
-    "source": "Ma, Li, Chaaban, Wu, Chen & Byrom (May 2026, JUTLP, N = 59–79 Experts & Students)",
+    "title": "Loneliness Interventions Meta-Analysis: Maladaptive Social Cognition (CBT) vs. Social Access",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3865701/",
+    "source": "Masi et al. (2011, Personality and Social Psychology Review, PMC3865701, 20 RCTs)",
     "panel": "Loneliness & Social Isolation Delphi",
-    "discipline": "Psychology & Psychiatry",
-    "cohort": "international higher-education wellbeing experts & student panelists",
-    "sourceType": "academic",
-    "date": "May 25, 2026",
-    "topics": [
-      "Belonging",
-      "Mental Health",
-      "Higher Education"
-    ],
-    "questions": [
-      {
-        "label": "Round 2–3 Consensus Core Descriptors Retained (% Panelists Retaining)",
-        "text": "Out of 25 candidate descriptors in the 3-round Delphi (N1=79, N2=69, N3=59), 12 core descriptors reached ≥80% retention consensus while \"fitting in\" and conformity items were excluded.",
-        "type": "categorical",
-        "total": 69,
-        "multiSelect": true,
-        "options": [
-          {
-            "label": "Being or feeling accepted",
-            "pct": 97
-          },
-          {
-            "label": "Being or feeling connected",
-            "pct": 97
-          },
-          {
-            "label": "Being acknowledged or recognized (\"feeling seen\")",
-            "pct": 97
-          },
-          {
-            "label": "Being or feeling cared about / Building meaningful relationships",
-            "pct": 96
-          },
-          {
-            "label": "Being or feeling included / Safe, comfortable and at home",
-            "pct": 94
-          },
-          {
-            "label": "Feeling as if you matter / Being or feeling respected",
-            "pct": 91
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "title": "Social Isolation Assessment, Social Prescribing Delphi & Loneliness CBT",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10351285/",
-    "source": "Muhl et al. (2023 BMJ Open, N = 48); PLOS One (2025, N = 23); Masi et al. (2011 Meta-Analysis)",
-    "panel": "Loneliness & Social Isolation Delphi",
-    "discipline": "Medicine, Health & Nutrition",
-    "cohort": "global social prescribing & geriatric isolation Delphi panels",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "randomized loneliness-intervention trials (Masi et al. meta-analysis)",
     "sourceType": "clearinghouse",
-    "date": "July 14, 2023",
+    "date": "January 1, 2011",
     "topics": [
       "Loneliness",
       "Social Prescribing",
       "CBT"
     ],
     "questions": [
-      {
-        "label": "BMJ Open Social Prescribing Delphi · Conceptual & Operational Items Accepted (69/104 ≥78%)",
-        "text": "Across 48 multidisciplinary experts from 26 countries (threshold ≥80% / within 2pp), 69 of 104 conceptual & operational items achieved consensus for the Common Understanding of Social Prescribing (CUSP) framework.",
-        "type": "categorical",
-        "total": 48,
-        "options": [
-          {
-            "label": "Consensus items retained (69/104; 63 ≥80%, 6 at 78%)",
-            "pct": 66.3
-          },
-          {
-            "label": "Items excluded (≤75% agreement, 35/104)",
-            "pct": 33.7
-          }
-        ],
-        "quotes": []
-      },
-      {
-        "label": "Older-Adult Social Isolation Scale Delphi (PLOS One 2025, N = 23)",
-        "text": "Consensus validity ratio (CVR) achieved across 30 refined items measuring physical and perceived isolation in older adults.",
-        "type": "evidence",
-        "total": 23,
-        "evidence": {
-          "display": "verdict",
-          "barPct": null,
-          "metric": "Modified Delphi CVR",
-          "scoreText": "CVR = 0.87 (30 items · Convergence 0.87)",
-          "verdict": "High Panel Validity Consensus",
-          "tone": "agree",
-          "summary": "Panel of 23 OT/PT/nursing/social-work experts refined 35 items to 30 validated SISN items (CVR = 0.87, stability = 0.12).",
-          "metaRight": "PLOS One May 2025"
-        },
-        "quotes": []
-      },
       {
         "label": "Loneliness Intervention Meta-Analysis · Addressing Maladaptive Social Cognition (Masi PMC3865701)",
         "text": "Among randomized interventions to reduce loneliness, which psychological mechanism yielded the largest mean effect size?",
@@ -105402,86 +105591,11 @@
     ]
   },
   {
-    "title": "General Pediatricians on Caring for Transgender Youth: Readiness & Knowledge Gaps",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5689121/",
-    "source": "Vance et al. (2015/2017, LGBT Health / PMC5689121, N = 21 General Pediatricians)",
-    "panel": "Gender-Affirming & Pediatric Clinicians",
-    "discipline": "Medicine, Health & Nutrition",
-    "cohort": "practicing general pediatricians",
-    "sourceType": "practitioner",
-    "date": "November 1, 2017",
-    "topics": [
-      "Pediatric Care",
-      "Transgender Health",
-      "Training Gaps"
-    ],
-    "questions": [
-      {
-        "label": "Tables 1–2 · Clinical Comfort, Familiarity & Confidence With Gender-Affirming Care (%)",
-        "text": "General pediatricians’ self-reported routine care capability vs. specific endocrine readiness and barriers.",
-        "type": "categorical",
-        "total": 21,
-        "multiSelect": true,
-        "options": [
-          {
-            "label": "Ever counseled patient/family on gender identity",
-            "pct": 72.7
-          },
-          {
-            "label": "Barrier: Lack training (61.9%) & Lack visit time (61.9%)",
-            "pct": 61.9
-          },
-          {
-            "label": "Feels capable providing routine medical care to trans youth",
-            "pct": 57.1
-          },
-          {
-            "label": "Willing to learn GnRH/HT management if given opportunity",
-            "pct": 30
-          },
-          {
-            "label": "Familiar with GnRH analogue (33.3%) or hormone therapy regimens (23.8%)",
-            "pct": 23.8
-          },
-          {
-            "label": "Confident in knowledge of GnRH/HT risks and benefits",
-            "pct": 14.3
-          }
-        ]
-      },
-      {
-        "label": "Table 3 · Clinician Knowledge of Puberty Blocker & Hormone Initiation Criteria",
-        "text": "Share answering \"I do not know\" when asked when GnRH puberty blockers (76.2%) or cross-sex hormone therapy (80.0%) can begin (4.8%–5.0% oppose ever prescribing).",
-        "type": "categorical",
-        "total": 21,
-        "multiSelect": true,
-        "options": [
-          {
-            "label": "Did not know when cross-sex hormone therapy can begin",
-            "pct": 80
-          },
-          {
-            "label": "Did not know when puberty blockers (GnRH) should begin",
-            "pct": 76.2
-          },
-          {
-            "label": "Did not know who can prescribe GnRH / hormone therapy",
-            "pct": 60
-          },
-          {
-            "label": "Said puberty blockers should never be prescribed (4.8%) / HT never (5.0%)",
-            "pct": 5
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "title": "WPATH SOC-8 Consensus & Historic DSM-II / ICD-11 Depathologization Shifts",
+    "title": "Historic Psychiatric Depathologization Shifts: DSM-II (1973) & WHO ICD-11 (2019)",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11272317/",
     "source": "WPATH SOC-8 (2022, PMID 36121402); Drescher (2015, PMC4695779); Robles et al. (ICD-11, PMC11272317)",
     "panel": "Gender-Affirming & Pediatric Clinicians",
-    "discipline": "Psychology & Psychiatry",
+    "discipline": "Medicine, Health & Nutrition",
     "cohort": "international psychiatric & transgender clinical guideline committees",
     "sourceType": "clearinghouse",
     "consensusShift": true,
@@ -105524,23 +105638,6 @@
           "tone": "agree",
           "summary": "Used by 70.1% of psychiatrists (44 countries) and 51% of psychologists (23 nations), ICD-11 moved Gender Incongruence to Sexual Health.",
           "metaRight": "Robles et al. · PMC11272317"
-        },
-        "quotes": []
-      },
-      {
-        "label": "WPATH Standards of Care Version 8 (2022) · Multidisciplinary Delphi Threshold",
-        "text": "Threshold required for all final clinical recommendations across the 18 WPATH SOC-8 guideline chapters.",
-        "type": "evidence",
-        "total": 100,
-        "evidence": {
-          "display": "verdict",
-          "barPct": null,
-          "metric": "Delphi Consensus Threshold",
-          "scoreText": "≥75% Committee Approval Required",
-          "verdict": "Adopted Multidisciplinary Standards",
-          "tone": "agree",
-          "summary": "WPATH SOC-8 moved beyond narrow diagnostic gates to whole-person gender-affirming care; every final statement required ≥75% Delphi agreement.",
-          "metaRight": "Coleman et al. · Int. J. Transgend. Health"
         },
         "quotes": []
       }
@@ -105645,60 +105742,6 @@
           }
         ],
         "quotes": []
-      }
-    ]
-  },
-  {
-    "title": "Neuromyths in Education: 25-Country Meta-Analysis of Teachers & Trainees (N = 23,424)",
-    "url": "https://iqmetrics.org/research/neuromyths-by-country/",
-    "source": "IQ Metrics Research Meta-Analysis (Oct 2026, 41 Surveys / 23,424 Teachers) & Macdonald et al. (2017)",
-    "panel": "Education & Neuromyths Panel",
-    "discipline": "Psychology & Psychiatry",
-    "cohort": "K–12 teachers & trainee teachers across 25 countries",
-    "sourceType": "practitioner",
-    "date": "October 22, 2026",
-    "topics": [
-      "Education",
-      "Neuromyths",
-      "Cognitive Science"
-    ],
-    "questions": [
-      {
-        "label": "Pooled Prevalence of Endorsed Neuromyths Among Teachers (41 Surveys, 25 Countries)",
-        "text": "Random-effects pooled percentage of teachers and trainees agreeing with common debunked claims about the brain (2012–2026; e.g., Macdonald 2017 found 10% brain myth dropped 33%->14% with neuroscience courses, yet learning styles held steady 76% vs 78%).",
-        "type": "categorical",
-        "total": 23424,
-        "multiSelect": true,
-        "options": [
-          {
-            "label": "Pupils learn better in preferred learning style (37 surveys, n=20,838)",
-            "pct": 93
-          },
-          {
-            "label": "Multiple intelligences / Enriched early environments (5 surveys)",
-            "pct": 92
-          },
-          {
-            "label": "Short Brain Gym exercises integrate hemispheres (35 surveys)",
-            "pct": 79
-          },
-          {
-            "label": "Left-brain / right-brain dominance explains learner differences (38 surveys)",
-            "pct": 70
-          },
-          {
-            "label": "Sugar causes attention problems / Mozart effect raises IQ (6+ surveys)",
-            "pct": 51
-          },
-          {
-            "label": "We only use 10% of our brain (36 surveys, n=21,652)",
-            "pct": 46
-          },
-          {
-            "label": "Mental capacity is hereditary and cannot change (fixed IQ; 16 surveys)",
-            "pct": 8
-          }
-        ]
       }
     ]
   },
@@ -105876,7 +105919,7 @@
     "url": "https://web.csulb.edu/~cwallis/100/larson.html",
     "source": "Larson & Witham (1998, Nature Vol. 394 p. 313, NAS Natural Scientists N = 517 Sent, >50% Return)",
     "panel": "Elite Scientists Religion Survey (NAS)",
-    "discipline": "Philosophy, Religion & Law",
+    "discipline": "Physics & Natural Sciences",
     "cohort": "National Academy of Sciences biological & physical scientists",
     "sourceType": "academic",
     "consensusShift": true,
@@ -106095,7 +106138,7 @@
     "url": "https://obamawhitehouse.archives.gov/sites/default/files/microsites/ostp/PCAST/pcast_forensic_science_report_final.pdf",
     "source": "President's Council of Advisors on Science and Technology (2016) & Ibaviosa/Chin (2022 OSF 42b3g)",
     "panel": "Forensic Science Validity (PCAST & Jurors)",
-    "discipline": "Philosophy, Religion & Law",
+    "discipline": "Law & Legal Theory",
     "cohort": "PCAST federal scientific advisory panel & forensic juror perception synthesis",
     "sourceType": "clearinghouse",
     "date": "September 20, 2016",
@@ -106170,69 +106213,6 @@
           "tone": "disagree",
           "summary": "CPI-based complex DNA mixtures lack foundational validity; firearms analysis has only 1 black-box study, falling short of reproducibility criteria.",
           "metaRight": "PCAST Findings 3 & 6"
-        },
-        "quotes": []
-      }
-    ]
-  },
-  {
-    "title": "Canine-Assisted Psychotherapy Minimum Standards & UK Canine Welfare Priorities (2024)",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10930943/",
-    "source": "Jones et al. (Feb 2024 CAP Delphi, PMC10930943, N = 40) & Skipper et al. (Dec 2024 UK Canine, PMC11616890, N > 50)",
-    "panel": "Canine Therapy & Welfare Specialists",
-    "discipline": "Medicine, Health & Nutrition",
-    "cohort": "animal-assisted psychotherapy experts (40) & UK veterinary/welfare specialists (50+)",
-    "sourceType": "practitioner",
-    "date": "February 23, 2024",
-    "topics": [
-      "Animal-Assisted Therapy",
-      "Canine Welfare",
-      "Delphi Consensus"
-    ],
-    "questions": [
-      {
-        "label": "CAP Adolescent Mental Health Delphi · Health, Safety & Welfare Standards Agreed (32/49 Items, N = 40)",
-        "text": "Percentage of global animal-assisted psychotherapy experts rating each standard as important or essential (≥80% threshold; note fecal parasite tests, raw-diet bans & rigid 1-hr shifts did not pass).",
-        "type": "categorical",
-        "total": 40,
-        "multiSelect": true,
-        "options": [
-          {
-            "label": "Providers trained in zoonoses, canine welfare/body language & venue risk (100%)",
-            "pct": 100
-          },
-          {
-            "label": "Canines up to date on vaccines/parasite control & excused if ill/unwilling",
-            "pct": 100
-          },
-          {
-            "label": "6–12 monthly vet clearance & equal importance for human/animal welfare",
-            "pct": 96.4
-          },
-          {
-            "label": "Canines free to engage, disengage, or rest off-lead during sessions",
-            "pct": 96.3
-          },
-          {
-            "label": "Clients use hand hygiene before/after contact (92.8%) & canine groomed daily",
-            "pct": 92.8
-          }
-        ]
-      },
-      {
-        "label": "UK Canine Welfare Research Priorities vs. Historical Charity Funding (PMC11616890, 2012–2022)",
-        "text": "Which top-ranked Delphi priorities (1–4 scale, 1 = highest) suffered the largest underfunding ratios?",
-        "type": "evidence",
-        "total": 50,
-        "evidence": {
-          "display": "verdict",
-          "barPct": null,
-          "metric": "Priority Score (1=Top) vs. Historical Grants",
-          "scoreText": "1.00 Healthy Breeding Supply (£0) · 1.00 Bites (£17K)",
-          "verdict": "Severe Underfunding in Breeding & Behaviour",
-          "tone": "disagree",
-          "summary": "Healthy well-bred supply (priority 1.00, £0), dog bite attacks (1.00, £17K), and human lifestyle impacts (1.00) led UK welfare Delphi gaps.",
-          "metaRight": "Skipper et al. 2024 · N > 50"
         },
         "quotes": []
       }
@@ -107562,132 +107542,291 @@
     ],
     "questions": [
       {
-        "label": "Table 3 · Methodology & Neoclassical Adequacy (1 = Strongly Disagree to 5 = Strongly Agree)",
-        "text": "Turkish economists show substantial consensus for interdisciplinarity (4.16) and against neoclassical sufficiency (2.28, ε=0.80) or market competitiveness (2.45).",
+        "label": "Table 3 · #7 Economics should benefit more from other disciplines",
+        "text": "Turkish academic economists survey (Çevik & Umutlu Dec 2024, n = 438; scale 1–5; Substantial, ε=0.69).",
         "type": "rating",
         "total": 438,
         "rating": {
-          "mean": 3.09,
+          "mean": 4.16,
           "min": 1,
           "max": 5,
           "mid": 3,
           "minLabel": "1.0 Strongly Disagree",
           "midLabel": "3.0 Neutral",
           "maxLabel": "5.0 Strongly Agree",
-          "maj": "Mixed",
-          "breakdownLabel": "Methodological Propositions (Tables 2–3)",
-          "breakdown": [
-            {
-              "label": "#7 Economics should benefit more from other disciplines (Substantial, ε=0.69)",
-              "mean": 4.16
-            },
-            {
-              "label": "#12 GDP is an insufficient measure of overall performance (Modest, ε=0.82)",
-              "mean": 3.52
-            },
-            {
-              "label": "#8 Economics too dependent on unrealistic math models (No consensus)",
-              "mean": 3.49
-            },
-            {
-              "label": "#13 Representative rational agent macro models accurate (Modest)",
-              "mean": 2.85
-            },
-            {
-              "label": "#14 Market economies meet competitiveness conditions (Substantial, ε=0.78)",
-              "mean": 2.45
-            },
-            {
-              "label": "#15 Neoclassical economics is sufficient for basic predictions (Substantial)",
-              "mean": 2.28
-            }
-          ]
+          "maj": "Strong Agree"
         }
       },
       {
-        "label": "Table 4 · Importance of Cognate Disciplines to Economics (1–5 Importance Scale)",
-        "text": "Sociology (4.53) and psychology (4.34) outrank econometrics (4.31) and mathematics (4.29) with strong/substantial consensus.",
+        "label": "Table 3 · #12 GDP is an insufficient measure of overall performance",
+        "text": "Turkish academic economists survey (Çevik & Umutlu Dec 2024, n = 438; scale 1–5; Modest, ε=0.82).",
         "type": "rating",
         "total": 438,
         "rating": {
-          "mean": 4.28,
+          "mean": 3.52,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1.0 Strongly Disagree",
+          "midLabel": "3.0 Neutral",
+          "maxLabel": "5.0 Strongly Agree",
+          "maj": "Agree"
+        }
+      },
+      {
+        "label": "Table 3 · #8 Economics too dependent on unrealistic math models",
+        "text": "Turkish academic economists survey (Çevik & Umutlu Dec 2024, n = 438; scale 1–5; No consensus).",
+        "type": "rating",
+        "total": 438,
+        "rating": {
+          "mean": 3.49,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1.0 Strongly Disagree",
+          "midLabel": "3.0 Neutral",
+          "maxLabel": "5.0 Strongly Agree",
+          "maj": "Agree"
+        }
+      },
+      {
+        "label": "Table 3 · #13 Representative rational agent macro models accurate",
+        "text": "Turkish academic economists survey (Çevik & Umutlu Dec 2024, n = 438; scale 1–5; Modest).",
+        "type": "rating",
+        "total": 438,
+        "rating": {
+          "mean": 2.85,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1.0 Strongly Disagree",
+          "midLabel": "3.0 Neutral",
+          "maxLabel": "5.0 Strongly Agree",
+          "maj": "Mixed"
+        }
+      },
+      {
+        "label": "Table 3 · #14 Market economies meet competitiveness conditions",
+        "text": "Turkish academic economists survey (Çevik & Umutlu Dec 2024, n = 438; scale 1–5; Substantial, ε=0.78).",
+        "type": "rating",
+        "total": 438,
+        "rating": {
+          "mean": 2.45,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1.0 Strongly Disagree",
+          "midLabel": "3.0 Neutral",
+          "maxLabel": "5.0 Strongly Agree",
+          "maj": "Disagree"
+        }
+      },
+      {
+        "label": "Table 3 · #15 Neoclassical economics is sufficient for basic predictions",
+        "text": "Turkish academic economists survey (Çevik & Umutlu Dec 2024, n = 438; scale 1–5; Substantial).",
+        "type": "rating",
+        "total": 438,
+        "rating": {
+          "mean": 2.28,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1.0 Strongly Disagree",
+          "midLabel": "3.0 Neutral",
+          "maxLabel": "5.0 Strongly Agree",
+          "maj": "Disagree"
+        }
+      },
+      {
+        "label": "Table 4 · Sociology",
+        "text": "Turkish academic economists survey (Çevik & Umutlu Dec 2024, n = 438; scale 1–5; Strong consensus, ε=0.60).",
+        "type": "rating",
+        "total": 438,
+        "rating": {
+          "mean": 4.53,
           "min": 1,
           "max": 5,
           "mid": 3,
           "minLabel": "1 Unimportant",
           "midLabel": "3 Neutral",
           "maxLabel": "5 Very Important",
-          "maj": "Strong Agree",
-          "breakdownLabel": "Table 4 Interdisciplinary Importance Means",
-          "breakdown": [
-            {
-              "label": "Sociology (Strong consensus, ε=0.60)",
-              "mean": 4.53
-            },
-            {
-              "label": "Psychology (Strong consensus, ε=0.58)",
-              "mean": 4.34
-            },
-            {
-              "label": "Political science (Substantial, ε=0.70)",
-              "mean": 4.32
-            },
-            {
-              "label": "Econometrics & Statistics (Substantial, ε=0.67)",
-              "mean": 4.31
-            },
-            {
-              "label": "Mathematics (Substantial, ε=0.68)",
-              "mean": 4.29
-            },
-            {
-              "label": "History (Strong consensus, ε=0.65)",
-              "mean": 4.24
-            }
-          ]
+          "maj": "Strong Consensus"
         }
       },
       {
-        "label": "Table 2 · Realism of Homo Economicus Behavioral Assumptions (1–4 Scale)",
-        "text": "Respondents reject perfect information (1.85/4, substantial consensus) and full cost-benefit calculation (2.22/4), while splitting on rationality (2.80/4).",
+        "label": "Table 4 · Psychology",
+        "text": "Turkish academic economists survey (Çevik & Umutlu Dec 2024, n = 438; scale 1–5; Strong consensus, ε=0.58).",
         "type": "rating",
         "total": 438,
         "rating": {
-          "mean": 2.37,
+          "mean": 4.34,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1 Unimportant",
+          "midLabel": "3 Neutral",
+          "maxLabel": "5 Very Important",
+          "maj": "Strong Consensus"
+        }
+      },
+      {
+        "label": "Table 4 · Political science",
+        "text": "Turkish academic economists survey (Çevik & Umutlu Dec 2024, n = 438; scale 1–5; Substantial, ε=0.70).",
+        "type": "rating",
+        "total": 438,
+        "rating": {
+          "mean": 4.32,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1 Unimportant",
+          "midLabel": "3 Neutral",
+          "maxLabel": "5 Very Important",
+          "maj": "Strong Consensus"
+        }
+      },
+      {
+        "label": "Table 4 · Econometrics & Statistics",
+        "text": "Turkish academic economists survey (Çevik & Umutlu Dec 2024, n = 438; scale 1–5; Substantial, ε=0.67).",
+        "type": "rating",
+        "total": 438,
+        "rating": {
+          "mean": 4.31,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1 Unimportant",
+          "midLabel": "3 Neutral",
+          "maxLabel": "5 Very Important",
+          "maj": "Strong Consensus"
+        }
+      },
+      {
+        "label": "Table 4 · Mathematics",
+        "text": "Turkish academic economists survey (Çevik & Umutlu Dec 2024, n = 438; scale 1–5; Substantial, ε=0.68).",
+        "type": "rating",
+        "total": 438,
+        "rating": {
+          "mean": 4.29,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1 Unimportant",
+          "midLabel": "3 Neutral",
+          "maxLabel": "5 Very Important",
+          "maj": "Strong Consensus"
+        }
+      },
+      {
+        "label": "Table 4 · History",
+        "text": "Turkish academic economists survey (Çevik & Umutlu Dec 2024, n = 438; scale 1–5; Strong consensus, ε=0.65).",
+        "type": "rating",
+        "total": 438,
+        "rating": {
+          "mean": 4.24,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1 Unimportant",
+          "midLabel": "3 Neutral",
+          "maxLabel": "5 Very Important",
+          "maj": "Strong Consensus"
+        }
+      },
+      {
+        "label": "Table 2 · #1 Individuals are rational utility maximizers",
+        "text": "Turkish academic economists survey (Çevik & Umutlu Dec 2024, n = 438; scale 1–4).",
+        "type": "rating",
+        "total": 438,
+        "rating": {
+          "mean": 2.8,
           "min": 1,
           "max": 4,
           "mid": 2.5,
           "minLabel": "1.0 Unrealistic",
           "midLabel": "2.5 Midpoint",
           "maxLabel": "4.0 Realistic",
-          "maj": "Disagree",
-          "breakdownLabel": "Homo Economicus Realism Means (/ 4.0)",
-          "breakdown": [
-            {
-              "label": "#1 Individuals are rational utility maximizers",
-              "mean": 2.8
-            },
-            {
-              "label": "#3 Human needs are unlimited",
-              "mean": 2.8
-            },
-            {
-              "label": "#5 Individuals are solitary decision makers",
-              "mean": 2.29
-            },
-            {
-              "label": "#2 Self-interest maximizes societal interest",
-              "mean": 2.25
-            },
-            {
-              "label": "#6 Full cost-benefit calculation capacity",
-              "mean": 2.22
-            },
-            {
-              "label": "#4 Perfect information in decisions (Substantial consensus)",
-              "mean": 1.85
-            }
-          ]
+          "maj": "Agree"
+        }
+      },
+      {
+        "label": "Table 2 · #3 Human needs are unlimited",
+        "text": "Turkish academic economists survey (Çevik & Umutlu Dec 2024, n = 438; scale 1–4).",
+        "type": "rating",
+        "total": 438,
+        "rating": {
+          "mean": 2.8,
+          "min": 1,
+          "max": 4,
+          "mid": 2.5,
+          "minLabel": "1.0 Unrealistic",
+          "midLabel": "2.5 Midpoint",
+          "maxLabel": "4.0 Realistic",
+          "maj": "Agree"
+        }
+      },
+      {
+        "label": "Table 2 · #5 Individuals are solitary decision makers",
+        "text": "Turkish academic economists survey (Çevik & Umutlu Dec 2024, n = 438; scale 1–4).",
+        "type": "rating",
+        "total": 438,
+        "rating": {
+          "mean": 2.29,
+          "min": 1,
+          "max": 4,
+          "mid": 2.5,
+          "minLabel": "1.0 Unrealistic",
+          "midLabel": "2.5 Midpoint",
+          "maxLabel": "4.0 Realistic",
+          "maj": "Lean Disagree"
+        }
+      },
+      {
+        "label": "Table 2 · #2 Self-interest maximizes societal interest",
+        "text": "Turkish academic economists survey (Çevik & Umutlu Dec 2024, n = 438; scale 1–4).",
+        "type": "rating",
+        "total": 438,
+        "rating": {
+          "mean": 2.25,
+          "min": 1,
+          "max": 4,
+          "mid": 2.5,
+          "minLabel": "1.0 Unrealistic",
+          "midLabel": "2.5 Midpoint",
+          "maxLabel": "4.0 Realistic",
+          "maj": "Disagree"
+        }
+      },
+      {
+        "label": "Table 2 · #6 Full cost-benefit calculation capacity",
+        "text": "Turkish academic economists survey (Çevik & Umutlu Dec 2024, n = 438; scale 1–4).",
+        "type": "rating",
+        "total": 438,
+        "rating": {
+          "mean": 2.22,
+          "min": 1,
+          "max": 4,
+          "mid": 2.5,
+          "minLabel": "1.0 Unrealistic",
+          "midLabel": "2.5 Midpoint",
+          "maxLabel": "4.0 Realistic",
+          "maj": "Disagree"
+        }
+      },
+      {
+        "label": "Table 2 · #4 Perfect information in decisions",
+        "text": "Turkish academic economists survey (Çevik & Umutlu Dec 2024, n = 438; scale 1–4; Substantial consensus).",
+        "type": "rating",
+        "total": 438,
+        "rating": {
+          "mean": 1.85,
+          "min": 1,
+          "max": 4,
+          "mid": 2.5,
+          "minLabel": "1.0 Unrealistic",
+          "midLabel": "2.5 Midpoint",
+          "maxLabel": "4.0 Realistic",
+          "maj": "Disagree"
         }
       }
     ]
@@ -107708,132 +107847,291 @@
     ],
     "questions": [
       {
-        "label": "Table 9 · Government Intervention, Redistribution & Tax Policy (1–5 Agreement Scale)",
-        "text": "Strong/substantial support for income redistribution (4.00–4.14) and strict high-risk financial regulation (3.95), plus opposition to lower tax on capital gains vs. labor (1.97).",
+        "label": "Table 9 · #60 Income distribution in Turkey should be more equal",
+        "text": "Turkish academic economists survey (Çevik & Umutlu Dec 2024, n = 438; scale 1–5; Substantial).",
         "type": "rating",
         "total": 438,
         "rating": {
-          "mean": 3.31,
+          "mean": 4.14,
           "min": 1,
           "max": 5,
           "mid": 3,
           "minLabel": "1.0 Strongly Disagree",
           "midLabel": "3.0 Neutral",
           "maxLabel": "5.0 Strongly Agree",
-          "maj": "Agree",
-          "breakdownLabel": "Table 9 Economic Policy Means (1–5)",
-          "breakdown": [
-            {
-              "label": "#60 Income distribution in Turkey should be more equal (Substantial)",
-              "mean": 4.14
-            },
-            {
-              "label": "#59 Redistribution of income is a legitimate government task (Substantial)",
-              "mean": 4
-            },
-            {
-              "label": "#57 High-risk financial transactions require stricter regulation (Substantial)",
-              "mean": 3.95
-            },
-            {
-              "label": "#56 Developing economies need active state development guide (Modest)",
-              "mean": 3.67
-            },
-            {
-              "label": "#58 Antitrust laws should be used vigorously (Modest)",
-              "mean": 3.61
-            },
-            {
-              "label": "#52 Minimum wage increases youth/unskilled unemployment (No consensus)",
-              "mean": 2.62
-            },
-            {
-              "label": "#65 Tax dividends/capital gains lower than labor income (Modest)",
-              "mean": 1.97
-            }
-          ]
+          "maj": "Strong Agree"
         }
       },
       {
-        "label": "Table 7 · Government vs. Individual Responsibility (1 = State Responsibility to 10 = Individual)",
-        "text": "Strong consensus for public responsibility in primary/secondary education (2.08/10, ε=0.57) and healthcare (2.56/10, ε=0.71), shifting toward mixed responsibility on housing (5.11/10).",
+        "label": "Table 9 · #59 Redistribution of income is a legitimate government task",
+        "text": "Turkish academic economists survey (Çevik & Umutlu Dec 2024, n = 438; scale 1–5; Substantial).",
         "type": "rating",
         "total": 438,
         "rating": {
-          "mean": 3.62,
+          "mean": 4,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1.0 Strongly Disagree",
+          "midLabel": "3.0 Neutral",
+          "maxLabel": "5.0 Strongly Agree",
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Table 9 · #57 High-risk financial transactions require stricter regulation",
+        "text": "Turkish academic economists survey (Çevik & Umutlu Dec 2024, n = 438; scale 1–5; Substantial).",
+        "type": "rating",
+        "total": 438,
+        "rating": {
+          "mean": 3.95,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1.0 Strongly Disagree",
+          "midLabel": "3.0 Neutral",
+          "maxLabel": "5.0 Strongly Agree",
+          "maj": "Agree"
+        }
+      },
+      {
+        "label": "Table 9 · #56 Developing economies need active state development guide",
+        "text": "Turkish academic economists survey (Çevik & Umutlu Dec 2024, n = 438; scale 1–5; Modest).",
+        "type": "rating",
+        "total": 438,
+        "rating": {
+          "mean": 3.67,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1.0 Strongly Disagree",
+          "midLabel": "3.0 Neutral",
+          "maxLabel": "5.0 Strongly Agree",
+          "maj": "Agree"
+        }
+      },
+      {
+        "label": "Table 9 · #58 Antitrust laws should be used vigorously",
+        "text": "Turkish academic economists survey (Çevik & Umutlu Dec 2024, n = 438; scale 1–5; Modest).",
+        "type": "rating",
+        "total": 438,
+        "rating": {
+          "mean": 3.61,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1.0 Strongly Disagree",
+          "midLabel": "3.0 Neutral",
+          "maxLabel": "5.0 Strongly Agree",
+          "maj": "Agree"
+        }
+      },
+      {
+        "label": "Table 9 · #52 Minimum wage increases youth/unskilled unemployment",
+        "text": "Turkish academic economists survey (Çevik & Umutlu Dec 2024, n = 438; scale 1–5; No consensus).",
+        "type": "rating",
+        "total": 438,
+        "rating": {
+          "mean": 2.62,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1.0 Strongly Disagree",
+          "midLabel": "3.0 Neutral",
+          "maxLabel": "5.0 Strongly Agree",
+          "maj": "Disagree"
+        }
+      },
+      {
+        "label": "Table 9 · #65 Tax dividends/capital gains lower than labor income",
+        "text": "Turkish academic economists survey (Çevik & Umutlu Dec 2024, n = 438; scale 1–5; Modest).",
+        "type": "rating",
+        "total": 438,
+        "rating": {
+          "mean": 1.97,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1.0 Strongly Disagree",
+          "midLabel": "3.0 Neutral",
+          "maxLabel": "5.0 Strongly Agree",
+          "maj": "Strong Disagree"
+        }
+      },
+      {
+        "label": "Table 7 · #36 Primary / secondary education",
+        "text": "Turkish academic economists survey (Çevik & Umutlu Dec 2024, n = 438; scale 1–10; Strong pro-state consensus).",
+        "type": "rating",
+        "total": 438,
+        "rating": {
+          "mean": 2.08,
           "min": 1,
           "max": 10,
           "mid": 5.5,
           "minLabel": "1.0 State Responsibility",
           "midLabel": "5.5 Shared",
           "maxLabel": "10.0 Individual Resp.",
-          "maj": "Disagree",
-          "breakdownLabel": "Table 7 Service Responsibility Means (/ 10)",
-          "breakdown": [
-            {
-              "label": "#36 Primary / secondary education (Strong pro-state consensus)",
-              "mean": 2.08
-            },
-            {
-              "label": "#37 Healthcare (Substantial pro-state consensus)",
-              "mean": 2.56
-            },
-            {
-              "label": "#38 Pensions (Pro-state average, no consensus)",
-              "mean": 3.42
-            },
-            {
-              "label": "#40 Job security / #39 Higher education (4.28)",
-              "mean": 4.24
-            },
-            {
-              "label": "#41 Housing",
-              "mean": 5.11
-            }
-          ]
+          "maj": "Pro-State Consensus"
         }
       },
       {
-        "label": "Table 8 · Policy Trade-Offs vs. Economic Growth (1 = Social Goal Very Important, 5 = Growth)",
-        "text": "Across every policy pair (excluding 10%–17% seeing no trade-off), Turkish economists prioritize living conditions (1.95) and worker rights (2.01) over raw growth.",
+        "label": "Table 7 · #37 Healthcare",
+        "text": "Turkish academic economists survey (Çevik & Umutlu Dec 2024, n = 438; scale 1–10; Substantial pro-state consensus).",
         "type": "rating",
         "total": 438,
         "rating": {
-          "mean": 2.26,
+          "mean": 2.56,
+          "min": 1,
+          "max": 10,
+          "mid": 5.5,
+          "minLabel": "1.0 State Responsibility",
+          "midLabel": "5.5 Shared",
+          "maxLabel": "10.0 Individual Resp.",
+          "maj": "Pro-State Consensus"
+        }
+      },
+      {
+        "label": "Table 7 · #38 Pensions",
+        "text": "Turkish academic economists survey (Çevik & Umutlu Dec 2024, n = 438; scale 1–10; Pro-state average, no consensus).",
+        "type": "rating",
+        "total": 438,
+        "rating": {
+          "mean": 3.42,
+          "min": 1,
+          "max": 10,
+          "mid": 5.5,
+          "minLabel": "1.0 State Responsibility",
+          "midLabel": "5.5 Shared",
+          "maxLabel": "10.0 Individual Resp.",
+          "maj": "Mixed / Leaning State"
+        }
+      },
+      {
+        "label": "Table 7 · #40 Job security / #39 Higher education",
+        "text": "Turkish academic economists survey (Çevik & Umutlu Dec 2024, n = 438; scale 1–10; 4.28).",
+        "type": "rating",
+        "total": 438,
+        "rating": {
+          "mean": 4.24,
+          "min": 1,
+          "max": 10,
+          "mid": 5.5,
+          "minLabel": "1.0 State Responsibility",
+          "midLabel": "5.5 Shared",
+          "maxLabel": "10.0 Individual Resp.",
+          "maj": "Mixed / Leaning State"
+        }
+      },
+      {
+        "label": "Table 7 · #41 Housing",
+        "text": "Turkish academic economists survey (Çevik & Umutlu Dec 2024, n = 438; scale 1–10).",
+        "type": "rating",
+        "total": 438,
+        "rating": {
+          "mean": 5.11,
+          "min": 1,
+          "max": 10,
+          "mid": 5.5,
+          "minLabel": "1.0 State Responsibility",
+          "midLabel": "5.5 Shared",
+          "maxLabel": "10.0 Individual Resp.",
+          "maj": "Mixed / Leaning State"
+        }
+      },
+      {
+        "label": "Table 8 · #42 Living conditions over growth",
+        "text": "Turkish academic economists survey (Çevik & Umutlu Dec 2024, n = 438; scale 1–5; Substantial).",
+        "type": "rating",
+        "total": 438,
+        "rating": {
+          "mean": 1.95,
           "min": 1,
           "max": 5,
           "mid": 3,
           "minLabel": "1.0 Non-Growth Goal",
           "midLabel": "3.0 Equal",
           "maxLabel": "5.0 Economic Growth",
-          "maj": "Disagree",
-          "breakdownLabel": "Trade-Off Means vs. Growth (Lower = Prioritize Social Goal)",
-          "breakdown": [
-            {
-              "label": "#42 Living conditions over growth (Substantial)",
-              "mean": 1.95
-            },
-            {
-              "label": "#43 Worker rights over growth (Substantial)",
-              "mean": 2.01
-            },
-            {
-              "label": "#44 Environmental protection (Modest)",
-              "mean": 2.2
-            },
-            {
-              "label": "#45 Income redistribution (Modest)",
-              "mean": 2.28
-            },
-            {
-              "label": "#46 Consumer rights (Modest)",
-              "mean": 2.35
-            },
-            {
-              "label": "#47 Social assistance vs. growth",
-              "mean": 2.76
-            }
-          ]
+          "maj": "Prioritize Social Goal"
+        }
+      },
+      {
+        "label": "Table 8 · #43 Worker rights over growth",
+        "text": "Turkish academic economists survey (Çevik & Umutlu Dec 2024, n = 438; scale 1–5; Substantial).",
+        "type": "rating",
+        "total": 438,
+        "rating": {
+          "mean": 2.01,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1.0 Non-Growth Goal",
+          "midLabel": "3.0 Equal",
+          "maxLabel": "5.0 Economic Growth",
+          "maj": "Prioritize Social Goal"
+        }
+      },
+      {
+        "label": "Table 8 · #44 Environmental protection",
+        "text": "Turkish academic economists survey (Çevik & Umutlu Dec 2024, n = 438; scale 1–5; Modest).",
+        "type": "rating",
+        "total": 438,
+        "rating": {
+          "mean": 2.2,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1.0 Non-Growth Goal",
+          "midLabel": "3.0 Equal",
+          "maxLabel": "5.0 Economic Growth",
+          "maj": "Prioritize Social Goal"
+        }
+      },
+      {
+        "label": "Table 8 · #45 Income redistribution",
+        "text": "Turkish academic economists survey (Çevik & Umutlu Dec 2024, n = 438; scale 1–5; Modest).",
+        "type": "rating",
+        "total": 438,
+        "rating": {
+          "mean": 2.28,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1.0 Non-Growth Goal",
+          "midLabel": "3.0 Equal",
+          "maxLabel": "5.0 Economic Growth",
+          "maj": "Prioritize Social Goal"
+        }
+      },
+      {
+        "label": "Table 8 · #46 Consumer rights",
+        "text": "Turkish academic economists survey (Çevik & Umutlu Dec 2024, n = 438; scale 1–5; Modest).",
+        "type": "rating",
+        "total": 438,
+        "rating": {
+          "mean": 2.35,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1.0 Non-Growth Goal",
+          "midLabel": "3.0 Equal",
+          "maxLabel": "5.0 Economic Growth",
+          "maj": "Lean Social Goal"
+        }
+      },
+      {
+        "label": "Table 8 · #47 Social assistance vs. growth",
+        "text": "Turkish academic economists survey (Çevik & Umutlu Dec 2024, n = 438; scale 1–5).",
+        "type": "rating",
+        "total": 438,
+        "rating": {
+          "mean": 2.76,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1.0 Non-Growth Goal",
+          "midLabel": "3.0 Equal",
+          "maxLabel": "5.0 Economic Growth",
+          "maj": "Lean Social Goal"
         }
       }
     ]
@@ -108119,12 +108417,12 @@
         }
       },
       {
-        "label": "Q3–Q4 · U.S.–China Competition Benefit (Split ~3.0) & Geopolitics as Primary Driver (Mean ~3.4)",
-        "text": "Strategic rivalry divided respondents (Western allies mean 3.06/5, Other 2.93/5), while geopolitical dynamics rated moderately high as a tech driver (Western 3.56 vs. Other 3.29).",
+        "label": "Q4 · \"Geopolitical Dynamics Are the Primary Driver of Innovation\" (Mean ~3.4/5)",
+        "text": "Global think-tank analysts rate geopolitical dynamics moderately high as a primary driver of technology innovation (Western allies 3.56/5 vs. Non-Western 3.29/5).",
         "type": "rating",
         "total": 32,
         "rating": {
-          "mean": 3.22,
+          "mean": 3.43,
           "min": 1,
           "max": 5,
           "mid": 3,
@@ -108132,22 +108430,39 @@
           "midLabel": "3.0 Neutral",
           "maxLabel": "5.0 Strongly Agree",
           "maj": "Lean Agree",
-          "breakdownLabel": "Country-Group Score Splits (1–5)",
-          "breakdown": [
+          "groups": [
             {
-              "label": "Q4 Geopolitics is primary driver — Western Allies",
+              "label": "Western Allies Think Tanks",
               "mean": 3.56
             },
             {
-              "label": "Q4 Geopolitics is primary driver — Non-Western Countries",
+              "label": "Non-Western Think Tanks",
               "mean": 3.29
-            },
+            }
+          ]
+        }
+      },
+      {
+        "label": "Q3 · \"U.S.–China Strategic Competition Benefits the World Economy\" (Split ~3.0/5)",
+        "text": "Global think-tank analysts are evenly split on whether U.S.–China strategic competition benefits the global economy (Western allies 3.06/5 vs. Non-Western 2.93/5).",
+        "type": "rating",
+        "total": 32,
+        "rating": {
+          "mean": 3,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1.0 Strongly Disagree",
+          "midLabel": "3.0 Neutral",
+          "maxLabel": "5.0 Strongly Agree",
+          "maj": "Mixed",
+          "groups": [
             {
-              "label": "Q3 US–China competition benefits world economy — Allies",
+              "label": "Western Allies Think Tanks",
               "mean": 3.06
             },
             {
-              "label": "Q3 US–China competition benefits world economy — Other",
+              "label": "Non-Western Think Tanks",
               "mean": 2.93
             }
           ]
@@ -108160,7 +108475,7 @@
     "url": "https://itif.org/publications/2026/09/14/innovation-optimism-collides-with-geopolitics-in-global-think-tank-survey/#frontier-tech",
     "source": "ITIF & GTIPA Global Survey (Sept 14, 2026, Q6–Q11, N = 32 Think Tanks)",
     "panel": "ITIF / GTIPA Think Tanks",
-    "discipline": "Technology & AI Policy",
+    "discipline": "Economics",
     "cohort": "global pro-innovation policy think tanks (N = 32 across 25 countries)",
     "sourceType": "academic",
     "date": "2026-09-14",
@@ -108213,12 +108528,12 @@
         }
       },
       {
-        "label": "Q6 & Q10 · Frontier Divergence: AI–Biotech Transformative & Commercial Fusion Within 15 Years",
-        "text": "Non-Western think tanks are much more bullish than Western allies on AI–biotech convergence (4.43 vs. 3.72; 93% vs. 67% agree) and 15-yr fusion (4.29 vs. 3.33; 86% vs. 44% agree).",
+        "label": "Q6 · \"Biotech + AI Convergence Will Be Most Transformative Tech Innovation\"",
+        "text": "Non-Western think tanks are strongly bullish on AI–biotech convergence (mean 4.43/5; 50% SA + 43% A) compared with Western allies (3.72/5; 6% SA + 61% A).",
         "type": "rating",
         "total": 32,
         "rating": {
-          "mean": 3.91,
+          "mean": 4.03,
           "min": 1,
           "max": 5,
           "mid": 3,
@@ -108226,22 +108541,39 @@
           "midLabel": "3.0 Neutral",
           "maxLabel": "5.0 Strongly Agree",
           "maj": "Agree",
-          "breakdownLabel": "Frontier Optimism Gap (Non-Western vs. Western Allies)",
-          "breakdown": [
+          "groups": [
             {
-              "label": "Q6 Biotech + AI most transformative — Other Countries (50% SA + 43% A)",
+              "label": "Non-Western Think Tanks",
               "mean": 4.43
             },
             {
-              "label": "Q6 Biotech + AI most transformative — Western Allies (6% SA + 61% A)",
+              "label": "Western Allies Think Tanks",
               "mean": 3.72
-            },
+            }
+          ]
+        }
+      },
+      {
+        "label": "Q10 · \"Commercial Nuclear Fusion Viable Within 15 Years\" (4.29 vs. 3.33)",
+        "text": "86% of non-Western think tanks agree commercial nuclear fusion will arrive within 15 years (mean 4.29/5) vs. 44% of Western allies (3.33/5; 39% neutral, 17% disagree).",
+        "type": "rating",
+        "total": 32,
+        "rating": {
+          "mean": 3.75,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1.0 Strongly Disagree",
+          "midLabel": "3.0 Neutral",
+          "maxLabel": "5.0 Strongly Agree",
+          "maj": "Lean Agree",
+          "groups": [
             {
-              "label": "Q10 Commercial fusion within 15 yrs — Other Countries (86% agree)",
+              "label": "Non-Western Think Tanks",
               "mean": 4.29
             },
             {
-              "label": "Q10 Commercial fusion within 15 yrs — Western Allies (44% A, 39% N, 17% D)",
+              "label": "Western Allies Think Tanks",
               "mean": 3.33
             }
           ]
@@ -108688,12 +109020,12 @@
     ]
   },
   {
-    "title": "U.S. Public K–12 Teachers vs. Teens: AI Tools, ChatGPT & Classroom Cellphones (2024)",
+    "title": "U.S. Public K–12 Teachers: AI Tools, ChatGPT & Classroom Cellphones (2024)",
     "url": "https://www.pewresearch.org/short-reads/2024/05/15/a-quarter-of-u-s-teachers-say-ai-tools-do-more-harm-than-good-in-k-12-education/",
-    "source": "Pew Research Center (May–June 2024, RAND Panel N = 2,531 Teachers & Ipsos N = 1,453 Teens)",
+    "source": "Pew Research Center K–12 Public School Teachers Survey (2024, N = 2,531 Teachers)",
     "panel": "U.S. K–12 Teachers (Pew Research)",
-    "discipline": "Technology & AI Policy",
-    "cohort": "U.S. public K–12 teachers (n = 2,531) vs. U.S. teens",
+    "discipline": "Higher Education & Media",
+    "cohort": "U.S. public K–12 teachers",
     "sourceType": "practitioner",
     "date": "May 15, 2024",
     "topics": [
@@ -108727,8 +109059,8 @@
         ]
       },
       {
-        "label": "Cellphone Distraction in Classrooms (72% High School Teachers vs. 45% Teens Saying Helpful)",
-        "text": "One-third of all K–12 teachers—and 72% of high school teachers (vs. 33% middle, 6% elementary)—call cellphone distraction a major problem; 60% of high school teachers struggle to enforce bans, while 70% of teens say phones bring more benefits and 45% say they help schoolwork.",
+        "label": "Cellphone Distraction in Classrooms (72% High School Teachers Say Major Problem)",
+        "text": "72% of U.S. public high school teachers (vs. 33% of all K–12 and 6% of elementary teachers) say students being distracted by cellphones is a major problem in class; 82% say their school has a cellphone policy.",
         "type": "categorical",
         "total": 2531,
         "multiSelect": true,
@@ -108746,37 +109078,16 @@
             "pct": 60
           }
         ]
-      },
-      {
-        "label": "Teens Who Heard of ChatGPT · Acceptability for School Tasks (N = 1,453 Teens)",
-        "text": "Two-thirds of teens have heard of ChatGPT and 19% used it for schoolwork; acceptability diverges sharply by task.",
-        "type": "categorical",
-        "total": 1453,
-        "multiSelect": true,
-        "options": [
-          {
-            "label": "Acceptable to use ChatGPT to research new topics",
-            "pct": 69
-          },
-          {
-            "label": "Acceptable to use ChatGPT to solve math problems",
-            "pct": 39
-          },
-          {
-            "label": "Acceptable to use ChatGPT to write essays",
-            "pct": 20
-          }
-        ]
       }
     ]
   },
   {
-    "title": "U.S. Military Veterans vs. Public on Iraq, Afghanistan & Syria Interventions (2019)",
+    "title": "U.S. Military Veterans on Iraq, Afghanistan & Syria Interventions (2019)",
     "url": "https://www.pewresearch.org/wp-content/uploads/2019/07/PEW-RESEARCH-CENTER-2019-VETERANS-SURVEY-TOPLINE.pdf",
-    "source": "Pew Research Center Veterans Survey Topline (May–June 2019, N = 1,284 Veterans vs. 1,087 Public)",
+    "source": "Pew Research Center Veterans Survey Topline (May–June 2019, N = 1,284 U.S. Veterans)",
     "panel": "U.S. Military Veterans (Pew Research)",
     "discipline": "Political Science & IR",
-    "cohort": "U.S. military veterans (n = 1,284) vs. U.S. public",
+    "cohort": "U.S. military veterans",
     "sourceType": "practitioner",
     "date": "July 10, 2019",
     "topics": [
@@ -108786,61 +109097,61 @@
     ],
     "questions": [
       {
-        "label": "Iraq War · \"Considering Costs vs. Benefits, Was War in Iraq Worth Fighting?\" (64% Vets Not Worth It)",
-        "text": "Majorities of both U.S. veterans (64% not worth fighting vs. 33% worth) and the public (62% not worth vs. 32% worth) say the Iraq War was not worth fighting.",
+        "label": "Iraq War · \"Considering Costs vs. Benefits, Was War in Iraq Worth Fighting?\" (64% Not Worth It)",
+        "text": "64% of U.S. military veterans say the war in Iraq was not worth fighting, compared with 33% who say it was worth fighting (3% no answer).",
         "type": "categorical",
         "total": 1284,
         "options": [
           {
-            "label": "Not worth fighting (Public: 62%)",
+            "label": "Not worth fighting",
             "pct": 64
           },
           {
-            "label": "Worth fighting (Public: 32%)",
+            "label": "Worth fighting",
             "pct": 33
           },
           {
-            "label": "No answer (Public: 6%)",
+            "label": "No answer",
             "pct": 3
           }
         ]
       },
       {
-        "label": "Afghanistan War · \"Has War in Afghanistan Been Worth Fighting?\" (58% Vets Not Worth It)",
-        "text": "58% of veterans (59% public) say the war in Afghanistan was not worth fighting vs. 38% worth fighting (36% public).",
+        "label": "Afghanistan War · \"Has War in Afghanistan Been Worth Fighting?\" (58% Not Worth It)",
+        "text": "58% of U.S. military veterans say the war in Afghanistan has not been worth fighting, compared with 38% who say it has been worth fighting (4% no answer).",
         "type": "categorical",
         "total": 1284,
         "options": [
           {
-            "label": "Not worth fighting (Public: 59%)",
+            "label": "Not worth fighting",
             "pct": 58
           },
           {
-            "label": "Worth fighting (Public: 36%)",
+            "label": "Worth fighting",
             "pct": 38
           },
           {
-            "label": "No answer (Public: 5%)",
+            "label": "No answer",
             "pct": 4
           }
         ]
       },
       {
-        "label": "Syria Campaign · \"Has U.S. Military Campaign in Syria Been Worth It?\" (55% Vets Not Worth It)",
-        "text": "55% of veterans say the Syria campaign was not worth it (42% worth it), closely paralleling the public (58% not worth it, 36% worth it).",
+        "label": "Syria Campaign · \"Has U.S. Military Campaign in Syria Been Worth It?\" (55% Not Worth It)",
+        "text": "55% of U.S. military veterans say the U.S. military campaign in Syria has not been worth it, compared with 42% who say it has been worth it (3% no answer).",
         "type": "categorical",
         "total": 1284,
         "options": [
           {
-            "label": "Not worth it (Public: 58%)",
+            "label": "Not worth it",
             "pct": 55
           },
           {
-            "label": "Worth it (Public: 36%)",
+            "label": "Worth it",
             "pct": 42
           },
           {
-            "label": "No answer (Public: 6%)",
+            "label": "No answer",
             "pct": 3
           }
         ]
@@ -109005,7 +109316,7 @@
     "url": "https://www.insidehighered.com/sites/default/files/media/IHE_2019_CAO_Survey.pdf",
     "source": "Gallup & Inside Higher Ed Survey of Chief Academic Officers (2019, N = 475 Provosts)",
     "panel": "U.S. College Provosts (Gallup / IHE)",
-    "discipline": "Economics",
+    "discipline": "Higher Education & Media",
     "cohort": "U.S. college & university provosts / chief academic officers (n = 475)",
     "sourceType": "practitioner",
     "consensusShift": true,
@@ -109082,7 +109393,7 @@
     "url": "https://www.insidehighered.com/sites/default/files/media/IHE_2019_CAO_Survey.pdf#sexual-misconduct",
     "source": "Gallup & Inside Higher Ed Survey of Chief Academic Officers (2019, pp. 34–36, N = 475)",
     "panel": "U.S. College Provosts (Gallup / IHE)",
-    "discipline": "Philosophy, Religion & Law",
+    "discipline": "Higher Education & Media",
     "cohort": "U.S. college & university provosts / chief academic officers (n = 475)",
     "sourceType": "practitioner",
     "date": "January 1, 2019",

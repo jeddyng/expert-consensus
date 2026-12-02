@@ -14,9 +14,9 @@ A lot of the best expert consensus surveys and empirical policy clearinghouses a
 
 ## Archive Coverage
 
-Currently consolidates **1,063 surveys**, **3,186 propositions & causal policy evaluations**, and **3,748 expert quotes** across **14 discipline sections** and **172 unique panels** (strictly experts-only; short-term calendar forecasts and lay/public/patient samples excluded):
+Currently consolidates **1,055 surveys**, **3,252 propositions & causal policy evaluations**, and **3,748 expert quotes** across **14 disciplines** and **169 unique panels** (strictly experts-only; short-term calendar forecasts and lay/public/patient samples excluded):
 
-### 1. Economics (34 Panels)
+### 1. Economics (33 Panels)
 - **US, Europe, and Finance** — [Kent A. Clark Center Forum (IGM)](https://kentclarkcenter.org/) *(timeless policy & causal claims; short-term calendar forecasts excluded)*
 - **FT–Booth Macro** — [FT–Booth US Macroeconomists Survey](https://kentclarkcenter.org/ft-booth-us-macroeconomists-survey/) *(substantive monetary, fiscal & regulatory waves across 2021–2026; pure GDP/inflation/rate forecasts excluded)*
 - **AEA Policy Surveys (1990–2021)** — [Geide-Stevenson & La Parra-Pérez (2021)](https://www.aeaweb.org/conference/2022/preliminary/paper/HBhGyFD7), [Whaples (2009)](https://econjwatch.org/articles/the-policy-views-of-american-economic-association-members-the-results-of-a-new-survey), and [Davis & Figgins (2009)](https://econjwatch.org/articles/do-economists-believe-american-democracy-is-working)
@@ -58,12 +58,12 @@ Currently consolidates **1,063 surveys**, **3,186 propositions & causal policy e
 - **SMU Fair Value Survey** — [SMU / ISCA / IVAS *In Fair Value We Trust, or Not?* (2016, N>700)](https://news.smu.edu.sg/news/2016/11/09/fair-value-we-trust-or-not)
 - **Accounting Faculty (KPMG–AAA)** — [US Accounting Faculty on IFRS vs. US GAAP (N=232)](https://www.cpajournal.com/2010/06/01/why-are-accounting-professors-hesitant-to-implement-ifrs/)
 
-### 3. Political Science & International Relations (8 Panels)
+### 3. Political Science & International Relations (9 Panels)
 - **Foreign Affairs** — [Foreign Affairs *Ask the Experts*](https://www.foreignaffairs.com/browse/ask-the-experts) *(with named scholar quotes)*
 - **Bright Line Watch** — [Bright Line Watch US Political Scientist Surveys](https://brightlinewatch.org/survey-data-and-replication-material/)
 - **TRIP IR Panel** — [William & Mary TRIP Snap Polls & 2006–2017 U.S. Faculty Surveys](https://trip.wm.edu/research/snap-polls) *(IR paradigm shifts across Realism, Constructivism & Liberalism plus Snap Poll XXIV foreign-policy crises)*
 - **Council on Foreign Relations (Pew / CFR)** — [Pew & CFR *America's Place in the World VI* (2013, N=1,838 vs. U.S. public)](https://www.pewresearch.org/politics/2013/12/03/section-6-views-of-council-on-foreign-relations-members/) *(global leadership, NSA surveillance, Snowden leaks & Middle East stability)*
-- **U.S. Military Veterans (Pew Research)** — [Pew Research Veterans Survey (2019, N=1,284 veterans vs. public)](https://www.pewresearch.org/social-trends/2019/07/10/trump-draws-stronger-support-from-veterans-than-from-the-public-on-leadership-of-u-s-military/) *(Afghanistan, Iraq & Syria wars, NATO alliances & border deployment)*
+- **U.S. Military Veterans (Pew Research)** — [Pew Research Veterans Survey (2019, N=1,284 veterans)](https://www.pewresearch.org/wp-content/uploads/2019/07/PEW-RESEARCH-CENTER-2019-VETERANS-SURVEY-TOPLINE.pdf) *(Iraq, Afghanistan & Syria wars)*
 - **Middle East Scholar Barometer** — [UMD Critical Issues Poll & GWU POMEPS](https://criticalissues.umd.edu/middle-east-scholar-barometer)
 - **CSIS ChinaPower Expert Survey** — 2022, 2024 & 2026 Taiwan/China expert panels (incl. dual U.S. vs. Taiwan expert tracks)
 - **Defense Priorities Taiwan Survey** — [Kavanagh (Sep 2025, N=51 US security & defense experts on Taiwan intervention trade-offs, nuclear risk & strategic stakes)](https://www.defensepriorities.org/explainers/will-the-us-go-to-war-over-taiwan-interpreting-the-results-of-an-expert-survey/)
@@ -106,13 +106,12 @@ Currently consolidates **1,063 surveys**, **3,186 propositions & causal policy e
 - **IUSSP Global Demographers** — [Van Dalen & Henkens (2012, N=950)](https://www.demographic-research.org/volumes/vol26/16/)
 - **NIJ CrimeSolutions (Empirical Clearinghouse)** — National Institute of Justice evidence evaluations across criminal justice & deterrence programs
 
-### 9. Psychology & Behavioral Science (15 Panels)
+### 9. Psychology & Behavioral Science (13 Panels)
 - **Happiness Research (Delphi)** — [Veenhoven *Ways to Greater Happiness* (3-round Delphi, n=14)](https://www.eur.nl/sites/corporate/files/2019-07/DelphiStudyGreaterHappiness_EHERO-WorkingPaper2017-1_.DelphiStudy-GreaterHappiness.pdf) *(policy & individual happiness effectiveness)*
-- **Well-Being & Income Research** — [Folk & Dunn (2023) preregistered interventions & Killingsworth/Kahneman/Mellers (2023, *PNAS*) income–happiness adversarial collaboration](https://www.pnas.org/doi/10.1073/pnas.2208661120)
+- **Well-Being & Income Research** — [Folk & Dunn (2023) preregistered experiments & Killingsworth/Kahneman/Mellers (2023, *PNAS*) income–happiness adversarial collaboration](https://www.pnas.org/doi/10.1073/pnas.2208661120)
 - **Political Polarization Intervention Mega-Study** — [Voelkel et al. (2024, *Science*, N=32,059 across 25 interventions) & partisan animosity Delphi (`PMC8549827`)](https://www.science.org/doi/10.1126/science.adh4764)
-- **I/O Psychology (Sackett & Selection Panels)** — [Sackett et al. (2022, *JAP*), Fisher et al. (2020) & Sienkiewicz et al. (2022) on personnel selection validity](https://pubmed.ncbi.nlm.nih.gov/34968080/)
-- **Loneliness & Social Isolation Delphi** — [International Belonging Delphi (2026), PLOS Isolation Delphi (2025, N=23), Social Prescribing (`PMC10351285`) & Masi meta-analysis (`PMC3865701`)](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0322455)
-- **Education & Neuromyths Panel** — [Macdonald et al. (2017) & IQMetrics educational neuromyths across educators vs. neuroscientists](https://pmc.ncbi.nlm.nih.gov/articles/PMC5605165/)
+- **I/O Psychology (Sackett & Selection Panels)** — [Sackett et al. (2022, *JAP*, `PMID 34968080`)](https://pubmed.ncbi.nlm.nih.gov/34968080/) *(revised operational personnel selection validities after fixing range-restriction overcorrection)*
+- **Loneliness & Social Isolation Delphi** — [Masi et al. (2011, *PSPR*, `PMC3865701`, 20 RCTs)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3865701/) *(CBT & maladaptive social cognition meta-analysis)*
 - **Eyewitness Psychology** — [Kassin et al. (2001)](https://doi.org/10.1037/0003-066X.56.5.405) and [Seale-Carlisle et al. (2024/2025 update, `PMC12408934`, N=76)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12408934/)
 - **Teen Digital Tech Panel** — [Capraro, Gentzkow, Haidt, Van Bavel et al. (2025)](https://osf.io/preprints/psyarxiv/b94dy)
 - **Emotion Scientists (Ekman Survey)** — [Paul Ekman (2016, *Perspectives on Psychological Science*, 60% of 248 scientists)](https://www.paulekman.com/wp-content/uploads/2013/07/What-Scientists-Who-Study-Emotion-Agree-About.pdf)
@@ -124,7 +123,7 @@ Currently consolidates **1,063 surveys**, **3,186 propositions & causal policy e
 
 ### 10. Higher Education & Media (12 Panels)
 - **U.S. College Provosts (Gallup / IHE)** — [2019 Survey of College & University Chief Academic Officers (N=475)](https://www.insidehighered.com/news/survey/2019-survey-college-and-university-chief-academic-officers) *(liberal arts decline, competency-based education & faculty sexual misconduct policy)*
-- **U.S. K–12 Teachers (Pew Research)** — [Pew Research K–12 Public School Teachers vs. Teens (2024, N=2,531 teachers vs. 1,453 teens)](https://www.pewresearch.org/social-trends/2024/04/04/what-public-k-12-teachers-say-about-their-work/) *(cellphone bans, AI tools & behavioral challenges)*
+- **U.S. K–12 Teachers (Pew Research)** — [Pew Research K–12 Public School Teachers Survey (2024, N=2,531 teachers)](https://www.pewresearch.org/short-reads/2024/05/15/a-quarter-of-u-s-teachers-say-ai-tools-do-more-harm-than-good-in-k-12-education/) *(AI tools/ChatGPT & classroom cellphone distraction)*
 - **Worlds of Journalism Study (WJS3)** — [*Journalism Under Duress* (Nov 2025 Global Report, N=32,354 journalists across 75 countries — Ethical orientations, 10 reporting dilemmas, epistemologies, monitorial roles & newsroom automation)](https://www.worldsofjournalism.org/wp-content/uploads/WJS3-Report-final2_191125.pdf)
 - **Pew Research Journalists Survey** — [U.S. Journalists vs. U.S. Public (2022, Journalists N=11,889 paired with U.S. Adults N=9,388 / 10,441 on "bothsidesism," objectivity, false public statements & licensing)](https://www.pewresearch.org/journalism/2022/06/14/journalists-sense-turmoil-in-their-industry-amid-continued-passion-for-their-work/)
 - **The American Journalist Study** — [2022 American Journalist Survey (Newhouse / Indiana, N=1,600 on government watchdog norms, leaks & deceptive reporting methods)](https://www.theamericanjournalist.org/post/key-findings-from-the-2022-american-journalist-study)
@@ -136,15 +135,13 @@ Currently consolidates **1,063 surveys**, **3,186 propositions & causal policy e
 - **US Faculty on AI (AAC&U / Elon)** — [The AI Challenge (Jan 2026, N=1,057)](https://imaginingthedigitalfuture.org/collaborations/the-ai-challenge-how-college-faculty-assess-the-present-and-future-of-higher-education-in-the-age-of-ai/)
 - **HKS Misinformation Experts** — *Harvard Kennedy School Misinformation Review* (2023, Mar 2026 N=92 & Jul 2026 N=54 multi-cohort academics, fact-checkers & journalists)
 
-### 11. Biology, Neuroscience & Bioethics (16 Panels)
+### 11. Biology, Neuroscience & Bioethics (13 Panels)
 - **Academic Biologists (Life Beginning Survey)** — [Jacobs (2021, *Issues in Law & Medicine*, PMID 36629778, N=5,577 biologists)](https://pubmed.ncbi.nlm.nih.gov/36629778/)
-- **Canine Therapy & Welfare Specialists** — [Canine-assisted psychotherapy minimum standards (`PMC10930943`) & UK canine welfare Delphi (`PMC11616890`)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10930943/)
 - **Biomarkers of Aging Delphi** — [Geroscience Biomarkers of Aging Consensus (`PMC11979094`, 116 R1 / 60 R3 — 14/19 biomarkers passed ≥70% vs. 5 failed incl. HbA1c & telomere length)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11979094/)
 - **Global Neuroscientists** — [Navarro-Peña et al. (2026, *PNAS*, N=2,657)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13389498/) & [Zeleznikow-Johnston et al. (2025, *PLOS ONE*, N=312)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12186944/)
 - **Consciousness Scientists (ASSC)** — Consciousness researchers on IIT vs. GNWT theories, machine consciousness & animal sentience
 - **Animal Behavior & Consciousness Researchers** — [Zipple et al. (Nov 2024, *Royal Society Open Science*, `PMC11558068`, N=100)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11558068/)
 - **Plant Scientists (Plant Intelligence Survey)** — [*Journal of Ethnobiology and Ethnomedicine* (May 2022, `PMC9153103`, N=123)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9153103/)
-- **Veterinary & Animal Welfare Specialists** — [UK Livestock Welfare Delphi (`PMC6967597`, N=58 agricultural & veterinary academics across laying hens, broiler chickens, dairy cattle & pigs)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6967597/)
 - **Global Physicians (17-Country Survey)** — [Ramadass et al. (Nov 2025, *Cureus*, `PMC12638040`, N=107 on assisted dying)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12638040/)
 - **Medscape Physician Ethics** — [Medscape Physician Ethics Report on Assisted Dying (2020, N>5,000 US physicians)](https://www.medscape.com/slideshow/2020-ethics-report-life-death-6013311)
 - **Norwegian Veterinarians (Assisted Dying)** — [Dalum et al. (Jan 2024, *BMC Medical Ethics*, `PMC10763301`, N=2,555)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10763301/)
@@ -153,13 +150,13 @@ Currently consolidates **1,063 surveys**, **3,186 propositions & causal policy e
 - **Invasion & Conservation Biology** — [Shackleton et al. (2022, N=439)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9805150/)
 - **Life Science Biosecurity Editors** — [Patrone, Resnik & Chin (2012, N=127)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3440065/)
 
-### 12. Medicine, Health & Nutrition (40 Panels)
+### 12. Medicine, Health & Nutrition (38 Panels)
 - **Cornell Health Policy Insight Panel** — [Cornell Health Policy Center Panels (2026, n=63 US health-policy scholars)](https://healthpolicycenter.cornell.edu/chpc/insight-panel/) *(6 surveys covering Medicaid H.R. 1, hospital pricing, clinical AI / H.R. 238 prescribing, ACA subsidies & VICP vaccines)*
-- **Gender-Affirming & Pediatric Clinicians** — [Pediatricians on gender care (`PMC5689121`), WPATH SOC-8 consensus, plus DSM-II (1973) & ICD-11 (`PMC11272317`) depathologization shifts](https://pmc.ncbi.nlm.nih.gov/articles/PMC11272317/)
+- **Gender-Affirming & Pediatric Clinicians** — [Historic Psychiatric Depathologization Shifts: DSM-II (1973) & WHO ICD-11 (`PMC11272317`)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11272317/)
 - **Medical Reversals Clearinghouse (eLife / BMJ)** — [396 Medical Reversals Across 3,017 *NEJM*/*JAMA*/*Lancet* RCTs (Herrera-Perez et al., *eLife* 45183)](https://elifesciences.org/articles/45183) & [25 COVID-19 Reversals (*BMJ Open*, `PMC11667299`)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11667299/)
 - **Choosing Wisely Canada & NICE (UK) Do Not Do** — [Choosing Wisely Canada (64 specialties: Internal Medicine, Family Medicine, EM & Cardiology)](https://choosingwiselycanada.org/recommendations/) & [NICE UK "Do Not Do" Archive](https://www.nice.org.uk/savingsandproductivity/collection)
 - **Sports Medicine & Concussion Panels** — [IOC FAIR Female Athlete Injury Prevention Consensus (2025, 118/142 consensus vs. 24 "no consensus")](https://bjsm.bmj.com/content/59/22/1546) & [6th Amsterdam Concussion Consensus (2023, N=31 panel)](https://bjsm.bmj.com/content/57/11/695)
-- **Sports Science Position Stands (ISSN / IUSCA) & Strength/Warm-Up Panels** — [ISSN Creatine (`PMC2048496`)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2048496/), [ISSN Nutrient Timing (2017)](https://jissn.biomedcentral.com/articles/10.1186/s12970-017-0189-4), [IUSCA Hypertrophy (`N=8`)](https://doi.org/10.47206/ijsc.v1i1.81), [Pro S&C Coaches 8-League Review (`PMC9331342`, N=318)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9331342/), [Novice Exercises (`PMC11873903`, N=17)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11873903/), & Warm-Up Delphi (`PMID 42476526`, N=23)
+- **Sports Science Position Stands (ISSN / IUSCA) & Strength/Warm-Up Panels** — [ISSN Creatine (`PMC2048496`)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2048496/), [ISSN Nutrient Timing (2017)](https://jissn.biomedcentral.com/articles/10.1186/s12970-017-0189-4), [IUSCA Hypertrophy (`N=8`)](https://doi.org/10.47206/ijsc.v1i1.81), [Pro S&C Coaches 8-League Review (`PMC9331342`, N=318)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9331342/), & Warm-Up Delphi (`PMID 42476526`, N=23)
 - **National Sleep Foundation, Vaping, Psychiatry & Childhood Fluoride Delphis** — [NSF Lifespan Sleep Consensus (`N=18`)](https://www.sleephealthjournal.org/article/S2352-7218(15)00015-7/fulltext), [Swiss E-Cigarette Delphi (`PMC4401841`, N=40)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4401841/), [APAC Anhedonia (`PMC10920342`)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10920342/), [DMDD Irritability (`fpsyt.2023.1166228`)](https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2023.1166228/full), & [Childhood Fluoride Programs (`medRxiv`, n=21)](https://www.medrxiv.org/content/10.1101/2024.03.05.24303843v1.full-text)
 - **Drug Harms MCDA Panels** — [Crépault et al. (Feb 2026, Canada, N=20 specialists scoring 16 drugs across 16 harm dimensions)](https://www.antoniocasella.eu/archila/Crepault_feb26.pdf)
 - **Food Science & Nutrition Delphis** — [Raber Healthy Cooking Framework (`PMC4929050`, 59 studies + >90% consensus)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4929050/), [Cullerton et al. (2019, `PMC6705832`)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6705832/), [Unwin et al. (May 2025, UPFA Delphi, N=40)](https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2025.1542905/full), and [Denniss et al. (Feb 2026, *BJN*, Sustainable Healthy Diets & UPF ≤10% Delphi)](https://www.cambridge.org/core/journals/british-journal-of-nutrition/article/modified-delphi-to-inform-development-of-a-multidimensional-diet-quality-score-for-a-sustainable-healthy-diet/21A7C28C0DBAF47CDA553DF69EB27C3E)
