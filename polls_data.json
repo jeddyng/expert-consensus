@@ -70095,6 +70095,40 @@
           }
         ],
         "quotes": []
+      },
+      {
+        "label": "Prior Experience Conducting Biosecurity Peer Review (11 of 127 Editors)",
+        "text": "Despite 74.8% endorsing biosecurity responsibility, only 8.7% (11/127) of chief editors had prior direct experience with biosecurity review.",
+        "type": "categorical",
+        "total": 127,
+        "options": [
+          {
+            "label": "Had prior biosecurity review experience (11/127)",
+            "pct": 8.7
+          },
+          {
+            "label": "No prior biosecurity review experience (116/127)",
+            "pct": 91.3
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Ever Rejected a Manuscript on Biosecurity Grounds (0 of 127 Editors)",
+        "text": "Zero surveyed chief editors (0/127) reported ever refusing a manuscript submission on dual-use biosecurity grounds, highlighting the lack of shared review standards.",
+        "type": "categorical",
+        "total": 127,
+        "options": [
+          {
+            "label": "Ever refused a manuscript on biosecurity grounds (0/127)",
+            "pct": 0
+          },
+          {
+            "label": "Never rejected a manuscript on biosecurity grounds (127/127)",
+            "pct": 100
+          }
+        ],
+        "quotes": []
       }
     ]
   },
@@ -89034,6 +89068,108 @@
             "pct": 2.3
           }
         ]
+      },
+      {
+        "label": "Photoprotection · Broad-Spectrum & Visible-Light Tinted SPF",
+        "text": "Appropriateness of broad-spectrum and iron-oxide tinted photoprotection across darker phototype (Fitzpatrick III–V) clinical scenarios.",
+        "type": "evidence",
+        "total": 16,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "RAND/UCLA Table 1",
+          "scoreText": "Foundational Across Almost All Scenarios",
+          "verdict": "Appropriate (Foundational)",
+          "tone": "strong-agree",
+          "summary": "Broad-spectrum SPF is foundational across almost all scenarios, with iron-oxide visible-light tinted formulas preferred when dyschromia is present.",
+          "metaRight": "Table 1 · PMC12936241"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Pigment Modulators · Tranexamic Acid, Arbutin, Niacinamide, Vitamin C & Glabridin",
+        "text": "Scenario appropriateness for pigment-modulating brighteners in Fitzpatrick III–V patients.",
+        "type": "evidence",
+        "total": 16,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "RAND/UCLA Table 1",
+          "scoreText": "Appropriate When Pigmentation Dominates",
+          "verdict": "Scenario-Dependent Appropriate",
+          "tone": "agree",
+          "summary": "Tranexamic acid, arbutin, niacinamide, vitamin C, and glabridin are appropriate whenever melasma, PIH, or chronic photodamage dominates.",
+          "metaRight": "Table 1 · PMC12936241"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Hydration & Barrier Repair · Hyaluronic Acid, Ceramides, Peptides & Squalane",
+        "text": "Appropriateness of barrier-restorative moisturizers across stress-aging and post-procedure settings.",
+        "type": "evidence",
+        "total": 16,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "RAND/UCLA Table 1",
+          "scoreText": "Prioritized in Stress-Aging & Recovery",
+          "verdict": "Barrier-First Priority",
+          "tone": "strong-agree",
+          "summary": "Hyaluronic acid, ceramides, peptides, and squalane are prioritized for stress-aging and post-procedure recovery with few exceptions.",
+          "metaRight": "Table 1 · PMC12936241"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Classical Retinoids vs. Gentle Retinoid Esters (Granactive Retinoid)",
+        "text": "Timing-dependent appropriateness of classical retinoids vs. esters across sensitive or post-procedure skin.",
+        "type": "evidence",
+        "total": 16,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "RAND/UCLA Table 1",
+          "scoreText": "Contraindicated Immediately Post-Procedure",
+          "verdict": "Timing-Dependent / Cautious",
+          "tone": "uncertain",
+          "summary": "Classical retinoids are inappropriate in lactation and right after procedures; gentler retinoid esters are selectively endorsed when tolerability matters.",
+          "metaRight": "Table 1 · PMC12936241"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Exfoliants · Glycolic, Salicylic, Azelaic & Kojic Acids",
+        "text": "Balance of acne/PIH efficacy vs. irritation and rebound hyperpigmentation risk in skin of color.",
+        "type": "evidence",
+        "total": 16,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "RAND/UCLA Table 1",
+          "scoreText": "Mixed (PIH-Rebound Caution)",
+          "verdict": "Mixed / Uncertain on Fragile Barriers",
+          "tone": "uncertain",
+          "summary": "Useful in acne and PIH (azelaic most favorable), yet often uncertain or inappropriate on sensitive, postpartum, or freshly treated barriers.",
+          "metaRight": "Table 1 · PMC12936241"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Botanicals (Arnica, Aloe, Tea Tree, Snail, Centella) & Topical Vitamin K",
+        "text": "Appropriateness of botanical extracts and topical vitamin K in evidence-based dermatology for darker phototypes.",
+        "type": "evidence",
+        "total": 16,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "RAND/UCLA Table 1",
+          "scoreText": "Generally Low / Niche Adjunct Only",
+          "verdict": "Low Appropriateness Overall",
+          "tone": "disagree",
+          "summary": "Botanicals scored generally low due to weak trials and dermatitis risk; vitamin K was deemed optional only for post-laser bruising or lentigines.",
+          "metaRight": "Table 1 · PMC12936241"
+        },
+        "quotes": []
       }
     ]
   },
@@ -89164,6 +89300,96 @@
             "pct": 0
           }
         ]
+      },
+      {
+        "label": "Statement 1 · Fever Discomfort Is Multidimensional (100% Agree, Mean 4.86/5)",
+        "text": "Round 1 unanimous agreement (100%, Mean 4.86/5) that fever-associated discomfort cannot be defined by a single sign but comprises multiple concurrent or independent indicators.",
+        "type": "rating",
+        "total": 7,
+        "rating": {
+          "mean": 4.86,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1.0 Strongly Disagree",
+          "midLabel": "3.0 Neutral",
+          "maxLabel": "5.0 Strongly Agree",
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Statement 4 · Evaluate Localized Pain Separately With Validated Pain Scales (100% Agree)",
+        "text": "Unanimous consensus (100%, Mean 4.57/5 in Round 2) that localized pain (e.g., otalgia or pharyngodynia) should be assessed via validated pain scales rather than conflated with discomfort.",
+        "type": "rating",
+        "total": 7,
+        "rating": {
+          "mean": 4.57,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1.0 Strongly Disagree",
+          "midLabel": "3.0 Neutral",
+          "maxLabel": "5.0 Strongly Agree",
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Statement 11 · Treat Fever Discomfort Therapeutically Only, Not Preventively (85.7%)",
+        "text": "85.7% consensus (Mean 4.57/5) that antipyretic or comfort management in febrile children should be strictly therapeutic, never preventive.",
+        "type": "rating",
+        "total": 7,
+        "rating": {
+          "mean": 4.57,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1.0 Strongly Disagree",
+          "midLabel": "3.0 Neutral",
+          "maxLabel": "5.0 Strongly Agree",
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Statement 7 · Fixed WHO >37.5°C Temperature Definition Rejected (0% Agree in R1)",
+        "text": "Panelists unanimously rejected tying discomfort to a rigid WHO axillary >37.5°C cutoff (0% agree, Mean 1.71/5 in Round 1), deferring fever thresholds to local/national protocols.",
+        "type": "rating",
+        "total": 7,
+        "rating": {
+          "mean": 1.71,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1.0 Strongly Disagree",
+          "midLabel": "3.0 Neutral",
+          "maxLabel": "5.0 Strongly Agree",
+          "maj": "Strong Disagree"
+        }
+      },
+      {
+        "label": "Statements 2 & 12 · Amber/Red Indicator Trigger & Post-Therapy Reassessment (85.7% Each)",
+        "text": "85.7% agreement both to consider significant discomfort if any Amber/Red indicator appears (Mean 4.14/5) and to reassess discomfort after administering therapy (Mean 4.57/5).",
+        "type": "rating",
+        "total": 7,
+        "rating": {
+          "mean": 4.36,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1.0 Strongly Disagree",
+          "midLabel": "3.0 Neutral",
+          "maxLabel": "5.0 Strongly Agree",
+          "maj": "Strong Agree",
+          "groups": [
+            {
+              "label": "Stmt 12 · Reassess discomfort post-therapy (85.7% agree)",
+              "mean": 4.57
+            },
+            {
+              "label": "Stmt 2 · Amber/Red sign triggers management (85.7% agree)",
+              "mean": 4.14
+            }
+          ]
+        }
       }
     ]
   },
@@ -102123,6 +102349,74 @@
             }
           ]
         }
+      },
+      {
+        "label": "Clinical Concept · DSM-5 Definition Insufficiency & Recognition Gap",
+        "text": "Do APAC psychiatry panelists agree DSM-5 inadequately captures multifaceted anhedonia in major depressive disorder?",
+        "type": "evidence",
+        "total": 12,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Table 2 Delphi Consensus",
+          "scoreText": "89 / 103 Statements Passed (Median ≥8/9)",
+          "verdict": "DSM-5 Definition Insufficient",
+          "tone": "agree",
+          "summary": "Panelists agreed anhedonia is multifaceted and under-recognized, and DSM-5 coverage of only motivational and consummatory facets is insufficient.",
+          "metaRight": "Table 2 · PMC10920342"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Diagnosis · Lack of Established Diagnostic Criteria & Clinical Scale Use",
+        "text": "Consensus on diagnostic barriers and clinical adoption of scales (SHAPS, DARS) for MDD with anhedonia.",
+        "type": "evidence",
+        "total": 12,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Table 2 Delphi Consensus",
+          "scoreText": "Scales Confined Mostly to Research",
+          "verdict": "Diagnostic Tools Lacking in Practice",
+          "tone": "uncertain",
+          "summary": "Diagnosis remains subjective without established interview criteria; SHAPS and DARS are useful but confined mainly to research settings.",
+          "metaRight": "Table 2 · PMC10920342"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Patient Impact · Poorer Clinical Outcomes & Psychosocial Impairment",
+        "text": "Expert consensus on how persistent anhedonia alters depression prognosis, social relationships, and productivity.",
+        "type": "evidence",
+        "total": 12,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Table 2 Delphi Consensus",
+          "scoreText": "Persistent Impairment Consensus (Median ≥8)",
+          "verdict": "Predicts Poorer Outcomes & Burden",
+          "tone": "strong-agree",
+          "summary": "Persistent anhedonia severity predicts worse overall MDD clinical outcomes, impaired psychosocial functioning, and substantial productivity loss.",
+          "metaRight": "Table 2 · PMC10920342"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Treatment & Novel Therapies · Targeted Pharmacology & Emotional Blunting Gaps",
+        "text": "Consensus on pharmacological efficacy, emotional blunting overlap, and clinical-trial comparators.",
+        "type": "evidence",
+        "total": 12,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Table 2 Delphi Consensus",
+          "scoreText": "Comparator Consensus Not Achieved",
+          "verdict": "Lacks Effective Targeted Agents",
+          "tone": "disagree",
+          "summary": "Treatment is limited by a lack of effective anhedonia-targeting drugs and established guidelines, plus difficulty separating emotional blunting.",
+          "metaRight": "Table 2 · PMC10920342"
+        },
+        "quotes": []
       }
     ]
   },
@@ -102137,50 +102431,136 @@
     "cohort": "pediatric mental health experts (23 R1 / 15 R3)",
     "questions": [
       {
-        "label": "Validated Consensus (122/127) vs. Explicitly Rejected Pharmacotherapies (% Agreement / % Rejection)",
-        "text": "Experts validated 122 of 127 propositions endorsing comprehensive evaluation and psychosocial therapies (PCIT, CBT, DBT-C/A) while 75%–90% rejected five medications.",
-        "type": "rating",
-        "total": 15,
-        "rating": {
-          "mean": 85,
-          "min": 0,
-          "max": 100,
-          "mid": 70,
-          "minLabel": "0%",
-          "midLabel": "70% Cutoff",
-          "maxLabel": "100%",
-          "breakdownLabel": "Top Validated Interventions & Explicitly Rejected Drugs (%)",
-          "groups": [
-            {
-              "label": "Validated · DSM-5, mania/suicide screen, PCIT & school liaison",
-              "mean": 100
-            },
-            {
-              "label": "Validated · CBT & Parent Management Training (PMT)",
-              "mean": 94
-            },
-            {
-              "label": "Validated · ARI irritability scale (93%) & DBT-C/A (92%)",
-              "mean": 93
-            },
-            {
-              "label": "Agreed · Not enough pharmacologic evidence yet",
-              "mean": 73
-            },
-            {
-              "label": "REJECTED · Sodium valproate (90% rejected)",
-              "mean": 90
-            },
-            {
-              "label": "REJECTED · Levomepromazine & Cyamemazine (89% rejected)",
-              "mean": 89
-            },
-            {
-              "label": "REJECTED · Lithium (80% rejected) & Oxcarbazepine (75% rejected)",
-              "mean": 80
-            }
-          ]
-        }
+        "label": "First-Line Psychosocial & Family Interventions (Table 2, % Consensus)",
+        "text": "Multidisciplinary child-psychiatry Delphi consensus on psychosocial and family interventions for pediatric severe irritability and DMDD (Tables 1–2, ≥70% cutoff).",
+        "type": "categorical",
+        "total": 18,
+        "multiSelect": true,
+        "options": [
+          {
+            "label": "Foster parent psychoeducation",
+            "pct": 100
+          },
+          {
+            "label": "Teach emotion regulation strategies",
+            "pct": 100
+          },
+          {
+            "label": "Encourage regular sports or art activities",
+            "pct": 100
+          },
+          {
+            "label": "Foster Parent Management Training (PMT)",
+            "pct": 94
+          },
+          {
+            "label": "Improve distress & frustration tolerance",
+            "pct": 94
+          },
+          {
+            "label": "Recognize disorder as involuntary, not directed at adults",
+            "pct": 88
+          }
+        ]
+      },
+      {
+        "label": "Pharmacological Sequencing & Restraint Rules (Table 2, % Consensus)",
+        "text": "Expert consensus on cautious medication sequencing for DMDD: prioritize comorbidities, reserve antipsychotics as last resort, and note insufficient trial evidence.",
+        "type": "categorical",
+        "total": 18,
+        "multiSelect": true,
+        "options": [
+          {
+            "label": "Monitor closely for adverse events exacerbating dysregulation",
+            "pct": 100
+          },
+          {
+            "label": "Treat comorbidities first with appropriate medications",
+            "pct": 93
+          },
+          {
+            "label": "Start SSRI if no comorbid ADHD",
+            "pct": 90
+          },
+          {
+            "label": "Optimize stimulants first if comorbid ADHD, then add SSRI",
+            "pct": 83
+          },
+          {
+            "label": "Consider atypical antipsychotics only as last resort",
+            "pct": 83
+          },
+          {
+            "label": "Acknowledge insufficient scientific evidence for pharmacotherapy",
+            "pct": 73
+          },
+          {
+            "label": "Consider risperidone (73%) or aripiprazole (70%) in severe cases",
+            "pct": 73
+          }
+        ]
+      },
+      {
+        "label": "Explicitly Rejected Medications for DMDD (Table 2, % Panel Rejecting)",
+        "text": "Mood stabilizers and neuroleptics explicitly rejected by consensus vote as non-indicated for routine DMDD treatment.",
+        "type": "categorical",
+        "total": 18,
+        "multiSelect": true,
+        "options": [
+          {
+            "label": "Sodium valproate (10 mg/kg) — REJECTED",
+            "pct": 90
+          },
+          {
+            "label": "Cyamemazine (Tercian) — REJECTED",
+            "pct": 89
+          },
+          {
+            "label": "Levomepromazine (Nozinan) — REJECTED",
+            "pct": 89
+          },
+          {
+            "label": "Lithium — REJECTED",
+            "pct": 80
+          },
+          {
+            "label": "Oxcarbazepine (Trileptal) — REJECTED",
+            "pct": 75
+          }
+        ]
+      },
+      {
+        "label": "Diagnostic Controversies & Misdiagnosis Concerns (Table 3, % Consensus)",
+        "text": "High panel agreement that DMDD remains clinically controversial, overlaps with trauma/ODD, and suffers from poor differential diagnosis in practice.",
+        "type": "categorical",
+        "total": 18,
+        "multiSelect": true,
+        "options": [
+          {
+            "label": "Explore complex PTSD & transition to borderline PD",
+            "pct": 94
+          },
+          {
+            "label": "Explore childhood trauma, attachment & parental mental illness",
+            "pct": 88
+          },
+          {
+            "label": "Review over-diagnosis of pre-pubertal bipolar disorder",
+            "pct": 87
+          },
+          {
+            "label": "Most DMDD diagnoses fail to abide by DSM differential rules",
+            "pct": 86
+          },
+          {
+            "label": "ICD-11 ODD with emotion dysregulation should be reviewed (87%)",
+            "pct": 87
+          },
+          {
+            "label": "DMDD construct is still controversial overall",
+            "pct": 80
+          }
+        ]
       }
     ]
   },
