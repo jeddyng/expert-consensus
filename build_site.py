@@ -69,7 +69,6 @@ PANEL_COHORTS = {
     'US Bioethicists (VIBeS)': 'US bioethicists',
     'Human Genetics & Gene Editing': 'genetics & CRISPR specialists',
     'Invasion & Conservation Biology': 'invasion & conservation biologists',
-    'Life Science Biosecurity Editors': 'life-science journal editors',
     'Animal Behavior & Consciousness Researchers': 'animal-behavior researchers',
     'US Physicians (JAMA Cost Control)': 'US physicians',
     'Global Physicians (17-Country Survey)': 'physicians across 17 countries',
@@ -193,6 +192,11 @@ PANEL_COHORTS = {
     'U.S. Military Veterans (Pew Research)': 'U.S. military veterans (N = 1,284)',
     'INET International Economists': 'international economists across 19 countries (N = 2,263–2,396)',
     'U.S. College Provosts (Gallup / IHE)': 'U.S. college and university chief academic officers / provosts (N = 475)',
+    'Private Equity & Venture Capital Investors (Gompers et al.)': 'private equity buyout partners (N = 79 firms) and institutional venture capitalists (N = 885 VCs)',
+    'Institutional Investors (Governance & Climate)': 'institutional investors, finance faculty & regulators on governance and climate risk (N = 143–861)',
+    'Asset Pricing Investor Field Tests (Choi et al.)': 'U.S. millionaire (N = 2,484) and representative retail equity investors (N = 1,013) testing asset pricing',
+    'Investment Banking Fairness & M&A Audits': 'SEC fairness opinions (N = 899 targets) and M&A advisory track records (15,344 deals / 143 banks)',
+    'Investment Bankers & IPO Practitioners': 'IPO CEOs/CFOs (N = 46), M&A financial advisors (N = 10–20) & investment bankers (N = 140)',
 }
 
 PANEL_SOURCE_TYPES = {
@@ -299,6 +303,11 @@ PANEL_SOURCE_TYPES = {
     'U.S. Military Veterans (Pew Research)': 'practitioner',
     'INET International Economists': 'academic',
     'U.S. College Provosts (Gallup / IHE)': 'practitioner',
+    'Private Equity & Venture Capital Investors (Gompers et al.)': 'practitioner',
+    'Institutional Investors (Governance & Climate)': 'practitioner',
+    'Asset Pricing Investor Field Tests (Choi et al.)': 'practitioner',
+    'Investment Banking Fairness & M&A Audits': 'clearinghouse',
+    'Investment Bankers & IPO Practitioners': 'practitioner',
 }
 
 
@@ -1868,7 +1877,6 @@ const PANEL_LABELS = {
   'US Bioethicists (VIBeS)': 'US Bioethicists (VIBeS Survey)',
   'Human Genetics & Gene Editing': 'Clinical Genetics & CRISPR Societies',
   'Invasion & Conservation Biology': 'Invasion & Conservation Biologists',
-  'Life Science Biosecurity Editors': 'Life Science Journal Chief Editors (DURC)',
   'Animal Behavior & Consciousness Researchers': 'Animal Behavior & Consciousness Scientists (Zipple et al.)',
   'US Physicians (JAMA Cost Control)': 'US Physicians on Cost Control (Tilburt et al. JAMA)',
   'Global Physicians (17-Country Survey)': 'Global Physicians on Assisted Dying (17 Countries)',
@@ -1986,6 +1994,11 @@ const PANEL_LABELS = {
   'U.S. Military Veterans (Pew Research)': 'Pew Research U.S. Military Veterans (2019)',
   'INET International Economists': 'INET International Economists on Pew Propositions (2025)',
   'U.S. College Provosts (Gallup / IHE)': 'Gallup & Inside Higher Ed Provosts Survey (2019)',
+  'Private Equity & Venture Capital Investors (Gompers et al.)': 'PE & VC Decision-Making Surveys (Gompers, Kaplan et al.)',
+  'Institutional Investors (Governance & Climate)': 'Institutional Investors: Governance, Activism & Climate Risk',
+  'Asset Pricing Investor Field Tests (Choi et al.)': 'Asset Pricing Field Tests (Millionaires & Retail Investors)',
+  'Investment Banking Fairness & M&A Audits': 'SEC Fairness Opinions & M&A Advisory Empirical Audits',
+  'Investment Bankers & IPO Practitioners': 'Investment Bankers, Financial Advisors & IPO Executives',
 };
 
 const PANEL_COHORTS = __PANEL_COHORTS_JSON__;

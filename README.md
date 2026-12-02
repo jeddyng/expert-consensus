@@ -14,7 +14,7 @@ A lot of the best expert consensus surveys and empirical policy clearinghouses a
 
 ## Archive Coverage
 
-Currently consolidates **1,059 surveys**, **3,355 propositions & causal policy evaluations**, and **3,748 expert quotes** across **14 disciplines** and **169 unique panels** (strictly experts-only; short-term calendar forecasts and lay/public/patient samples excluded):
+Currently consolidates **1,075 surveys**, **3,478 propositions & causal policy evaluations**, and **3,748 expert quotes** across **14 disciplines** and **173 unique panels** (strictly experts-only; short-term calendar forecasts and lay/public/patient samples excluded):
 
 ### 1. Economics (33 Panels)
 - **US, Europe, and Finance** — [Kent A. Clark Center Forum (IGM)](https://kentclarkcenter.org/) *(timeless policy & causal claims; short-term calendar forecasts excluded)*
@@ -49,10 +49,15 @@ Currently consolidates **1,059 surveys**, **3,355 propositions & causal policy e
 - **US Immigration Experts (Hoover)** — [Tim Kane (Hoover Institution, 2014, N=35 US immigration scholars)](https://www.hoover.org/research/survey-immigration-experts-designing-better-work-visa)
 - **Antitrust Economists (ABA Task Force)** — [ABA Economic Evidence Task Force / FTC (N=42 antitrust economists on generalist judges)](https://www.ftc.gov/sites/default/files/documents/public_statements/antitrust-courts-specialists-versus-generalists/130722ginsburg_wright.pdf)
 
-### 2. Business, Finance & Accounting (7 Panels)
-- **CEO Pay Survey (Edmans, Gosling & Jenter)** — [Edmans, Gosling & Jenter (2023, *JFE*)](https://doi.org/10.1016/j.jfineco.2023.103718) *(split cohort: 203 FTSE corporate directors vs. 159 institutional investors)*
+### 2. Business, Finance & Accounting (12 Panels)
+- **CEO Pay Survey (Edmans, Gosling & Jenter)** — [Edmans, Gosling & Jenter (2023, *JFE*)](https://doi.org/10.1016/j.jfineco.2023.103718) *(split cohort across 9 tables: 203 FTSE corporate directors vs. 159 institutional investors on pay goals, controversy, 1/3 pay cuts, CEO motivation, long-termism & relative performance)*
 - **Corporate Directors (ECGI)** — Corporate governance & stakeholder capitalism board surveys
-- **Corporate Financial Executives (Graham et al.)** — [Graham & Harvey (2001, *JFE*, N=392 CFOs on NPV/IRR/Payback)](https://doi.org/10.1016/S0304-405X(01)00044-7), [Brav, Graham, Harvey & Michaely (2005, *JFE*, N=384 executives on payout rigidity)](https://doi.org/10.1016/j.jfineco.2004.07.004), and [Graham, Harvey & Rajgopal (2005, *JAE*, N=401 executives on earnings smoothing vs. value)](https://doi.org/10.1016/j.jacceco.2005.01.002)
+- **Corporate Financial Executives (Graham et al.)** — [Graham & Harvey (2001, *JFE*, N=392)](https://doi.org/10.1016/S0304-405X(01)00044-7), [Graham (2022, *JF* Presidential Address, N=461)](https://malcolmwardlaw.com/static/pdf/afa/2022-graham.pdf), [Graham, Harvey & Puri (2015, *JFE*, N>1,000)](https://people.duke.edu/~charvey/Research/Published_Papers/P117_Capital_allocation_and.pdf), [Brav, Graham, Harvey & Michaely (2005, *JFE*, N=384)](https://doi.org/10.1016/j.jfineco.2004.07.004), [Graham, Harvey & Rajgopal (2005, *JAE*, N=401)](https://doi.org/10.1016/j.jacceco.2005.01.002), [Dichev, Graham, Harvey & Rajgopal (2013, *JAE*, N=375)](https://people.duke.edu/~charvey/Research/Published_Papers/P114_Earnings_quality_evidence.pdf), [Graham, Harvey, Grennan & Rajgopal (2022, *JFE*, N=1,348)](https://people.duke.edu/~charvey/Research/Published_Papers/P159_Corporate_culture_evidence.pdf), and [Brounen, de Jong & Koedijk (2004, *FM*, N=313 European vs. 392 U.S. CFOs)](https://repub.eur.nl/pub/1111/ERS%202004%20002%20F&A.pdf)
+- **Private Equity & Venture Capital Investors (Gompers et al.)** — [Gompers, Kaplan & Mukharlyamov (2016, *JFE*, N=79 PE firms)](https://www.hbs.edu/ris/Publication%20Files/15-081_9baffe73-8ec2-404f-9d62-ee0d825ca5b5.pdf) and [Gompers, Gornall, Kaplan & Strebulaev (2020, *JFE*, N=885 VCs)](https://www.nber.org/system/files/working_papers/w22587/w22587.pdf)
+- **Institutional Investors (Governance & Climate)** — [McCahery, Sautner & Starks (2016, *JF*, N=143)](http://abfer.org/media/abfer-events-2015/annual-conference/corporate-finance/behind-the-scenes-the-corporate-governance-preferences-of-institutional-investors.pdf), [Krueger, Sautner & Starks (2020, *RFS*, N=439)](https://doi.org/10.1093/rfs/hhz137), and [Stroebel & Wurgler (2021, *JFE*, N=861)](https://doi.org/10.1016/j.jfineco.2021.08.004)
+- **Asset Pricing Investor Field Tests (Choi et al.)** — [Bender, Choi, Dyson & Robertson (2022, *JFE* / NBER w27969, N=2,484 U.S. millionaires)](https://www.nber.org/papers/w27969) and [Choi & Robertson (2020, *JF* / NBER w25019, N=1,013 U.S. decision-makers)](https://www.nber.org/papers/w25019)
+- **Investment Banking Fairness & M&A Audits** — [Eaton, Guo, Liu & Tu (2025, *JFQA*, N=899 SEC M&A fairness opinions)](https://doi.org/10.1017/S0022109024000851) and [Bao & Edmans (2011, *RFS*, 15,344 M&A deals / 143 banks)](https://doi.org/10.1093/rfs/hhr014)
+- **Investment Bankers & IPO Practitioners** — [van den Assem, van der Sar & Versijp (2017, *De Economist*, N=46 IPO CEOs/CFOs)](https://repub.eur.nl/pub/100993/s10645-017-9302-y.pdf), [Woo & Kang (*APJFS*, N=140 investment bankers vs. 212 controls)](https://www.e-apjfs.org/journal/view.php?number=302), and [Bruner et al. (1998, N=10) / Miliani (2022 LUISS, N=20 advisors)](https://tesi.luiss.it/34816/1/239981_MILIANI_FRANCESCO%20SAVER.pdf)
 - **Valuation Specialists (Mukhlynina & Nyborg)** — [Mukhlynina & Nyborg (2020, *Critical Finance Review*, N=276)](https://doi.org/10.1561/104.00000083)
 - **CFA Institute** — [Dual-Class Shares APAC Survey (2018, N=454)](https://rpc.cfainstitute.org/research/surveys/dual-class-shares-survey-2018) & [Investor Perspectives: Quarterly Reporting (2026, N>2,500)](https://rpc.cfainstitute.org/research/surveys/investor-perspectives-quarterly-reporting)
 - **SMU Fair Value Survey** — [SMU / ISCA / IVAS *In Fair Value We Trust, or Not?* (2016, N>700)](https://news.smu.edu.sg/news/2016/11/09/fair-value-we-trust-or-not)
@@ -135,7 +140,7 @@ Currently consolidates **1,059 surveys**, **3,355 propositions & causal policy e
 - **US Faculty on AI (AAC&U / Elon)** — [The AI Challenge (Jan 2026, N=1,057)](https://imaginingthedigitalfuture.org/collaborations/the-ai-challenge-how-college-faculty-assess-the-present-and-future-of-higher-education-in-the-age-of-ai/)
 - **HKS Misinformation Experts** — *Harvard Kennedy School Misinformation Review* (2023, Mar 2026 N=92 & Jul 2026 N=54 multi-cohort academics, fact-checkers & journalists)
 
-### 11. Biology, Neuroscience & Bioethics (13 Panels)
+### 11. Biology, Neuroscience & Bioethics (12 Panels)
 - **Academic Biologists (Life Beginning Survey)** — [Jacobs (2021, *Issues in Law & Medicine*, PMID 36629778, N=5,577 biologists)](https://pubmed.ncbi.nlm.nih.gov/36629778/)
 - **Biomarkers of Aging Delphi** — [Geroscience Biomarkers of Aging Consensus (`PMC11979094`, 116 R1 / 60 R3 — 14/19 biomarkers passed ≥70% vs. 5 failed incl. HbA1c & telomere length)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11979094/)
 - **Global Neuroscientists** — [Navarro-Peña et al. (2026, *PNAS*, N=2,657)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13389498/) & [Zeleznikow-Johnston et al. (2025, *PLOS ONE*, N=312)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12186944/)
@@ -148,7 +153,6 @@ Currently consolidates **1,059 surveys**, **3,355 propositions & causal policy e
 - **US Bioethicists (VIBeS)** — [Pierson et al. (2024, N=515)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12064880/)
 - **Human Genetics & Gene Editing** — [Armsby et al. (2019, N=500)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6791481/) & [Howard & Borry (2013, N=124)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3706958/)
 - **Invasion & Conservation Biology** — [Shackleton et al. (2022, N=439)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9805150/)
-- **Life Science Biosecurity Editors** — [Patrone, Resnik & Chin (2012, N=127)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3440065/)
 
 ### 12. Medicine, Health & Nutrition (38 Panels)
 - **Cornell Health Policy Insight Panel** — [Cornell Health Policy Center Panels (2026, n=63 US health-policy scholars)](https://healthpolicycenter.cornell.edu/chpc/insight-panel/) *(6 surveys covering Medicaid H.R. 1, hospital pricing, clinical AI / H.R. 238 prescribing, ACA subsidies & VICP vaccines)*

@@ -70064,75 +70064,6 @@
     ]
   },
   {
-    "title": "Dual-Use Research of Concern (DURC) & Biosecurity Peer-Review Oversight",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3440065/",
-    "date": "September 1, 2012",
-    "discipline": "Biology, Neuroscience & Bioethics",
-    "panel": "Life Science Biosecurity Editors",
-    "source": "Patrone, Resnik & Chin (2012, Biosecurity and Bioterrorism — 27 Countries)",
-    "topics": [
-      "Biosecurity & DURC",
-      "Scientific Publishing",
-      "Dual-Use Governance"
-    ],
-    "questions": [
-      {
-        "label": "Editorial Responsibility for Biosecurity Risks",
-        "text": "Chief editors of life science journals have an ethical and professional responsibility to consider dual-use biosecurity risks (potential harm to national security, public health, or the environment) during peer review.",
-        "type": "categorical",
-        "multiSelect": false,
-        "total": 127,
-        "options": [
-          {
-            "label": "Agree",
-            "pct": 74.8,
-            "count": 95
-          },
-          {
-            "label": "Neutral or disagree",
-            "pct": 25.2,
-            "count": 32
-          }
-        ],
-        "quotes": []
-      },
-      {
-        "label": "Prior Experience Conducting Biosecurity Peer Review (11 of 127 Editors)",
-        "text": "Despite 74.8% endorsing biosecurity responsibility, only 8.7% (11/127) of chief editors had prior direct experience with biosecurity review.",
-        "type": "categorical",
-        "total": 127,
-        "options": [
-          {
-            "label": "Had prior biosecurity review experience (11/127)",
-            "pct": 8.7
-          },
-          {
-            "label": "No prior biosecurity review experience (116/127)",
-            "pct": 91.3
-          }
-        ],
-        "quotes": []
-      },
-      {
-        "label": "Ever Rejected a Manuscript on Biosecurity Grounds (0 of 127 Editors)",
-        "text": "Zero surveyed chief editors (0/127) reported ever refusing a manuscript submission on dual-use biosecurity grounds, highlighting the lack of shared review standards.",
-        "type": "categorical",
-        "total": 127,
-        "options": [
-          {
-            "label": "Ever refused a manuscript on biosecurity grounds (0/127)",
-            "pct": 0
-          },
-          {
-            "label": "Never rejected a manuscript on biosecurity grounds (127/127)",
-            "pct": 100
-          }
-        ],
-        "quotes": []
-      }
-    ]
-  },
-  {
     "title": "Evolutionary Biology, Genetics & the \"Blank Slate\" in Sociological Theory",
     "url": "https://doi.org/10.1080/02732173.2014.947451",
     "date": "November 1, 2014",
@@ -78652,32 +78583,214 @@
     "url": "https://doi.org/10.2139/ssrn.3931304",
     "panel": "Global Law Professors",
     "discipline": "Law & Legal Theory",
-    "source": "Martínez & Winter (2021, Global Survey of Legal Academics, N = 516 Across 7 Jurisdictions)",
+    "source": "Martínez & Winter (2021, LPP WP 1-2021, SSRN 3931304, N = 516 Law Professors Across 7 Jurisdictions)",
     "topics": [
       "Future Generations",
       "Longtermist Law",
+      "Legal Standing",
       "Comparative Jurisprudence"
     ],
     "questions": [
       {
-        "label": "Feasibility of Legal Mechanisms to Protect the Long-Term Future",
-        "text": "Legal mechanisms are among the most predictable and feasible mechanisms through which society can positively influence the long-term future.",
-        "type": "categorical",
+        "label": "Philosophical Level · Current vs. Desired Legal Protection for Far-Future Humans (100+ Yrs)",
+        "text": "On a 0–100 scale across 9 legal groups, law professors give far-future humans (100+ years) the largest protection gap: 22/100 current protection vs. 68/100 desired protection (>3x increase).",
+        "type": "rating",
         "total": 516,
+        "cohort": "global law professors",
+        "rating": {
+          "mean": 45,
+          "min": 0,
+          "max": 100,
+          "mid": 50,
+          "minLabel": "0 Minimal Protection",
+          "midLabel": "50 Moderate",
+          "maxLabel": "100 Full Protection",
+          "maj": "Mixed",
+          "groups": [
+            {
+              "label": "Desired legal protection for far-future humans (100+ yrs, 95% CI 66.6–71.6)",
+              "mean": 68
+            },
+            {
+              "label": "Current legal protection for far-future humans (100+ yrs, 95% CI 20.4–24.7)",
+              "mean": 22
+            }
+          ]
+        }
+      },
+      {
+        "label": "Philosophical Level · Feasibility of Law Protecting the Long-Term Future",
+        "text": "Share agreeing (>= 5 on 1–7 scale) that legal mechanisms provide predictable, feasible ways to influence the far future across 100+ year and 1,000+ year horizons (N = 516).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 516,
+        "cohort": "global law professors",
         "options": [
           {
-            "label": "Agree",
-            "pct": 72,
-            "count": 372
+            "label": "Law has feasible/predictable mechanisms to influence 100+ yrs",
+            "pct": 74.5
           },
           {
-            "label": "Neutral or disagree",
-            "pct": 28,
-            "count": 144
+            "label": "Law is among the MOST predictable & feasible ways to shape future",
+            "pct": 72.8
+          },
+          {
+            "label": "Agree-or-neutral that law can influence 1,000+ yr future (40.9% agree)",
+            "pct": 61.4
+          },
+          {
+            "label": "Explicitly agree law can feasibly influence 1,000+ yr future",
+            "pct": 40.9
           }
         ]
+      },
+      {
+        "label": "Doctrinal Level · Legal Basis for Standing (Locus Standi) Across 9 Entities (N = 136)",
+        "text": "Share of law professors who accept or lean towards recognizing a plausible doctrinal legal basis for standing (locus standi) in the legal system (Fig. 3, N = 136).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 136,
+        "cohort": "global law professors (standing module)",
+        "options": [
+          {
+            "label": "Humans inside the jurisdiction",
+            "pct": 99.2
+          },
+          {
+            "label": "Labor unions",
+            "pct": 97.5
+          },
+          {
+            "label": "Corporations",
+            "pct": 91.6
+          },
+          {
+            "label": "Humans outside the jurisdiction",
+            "pct": 90.4
+          },
+          {
+            "label": "The environment",
+            "pct": 74.3
+          },
+          {
+            "label": "Near-future humans (0–100 years)",
+            "pct": 67.7
+          },
+          {
+            "label": "Non-human animals",
+            "pct": 59.4
+          },
+          {
+            "label": "Far-future humans (100+ years)",
+            "pct": 51.2
+          },
+          {
+            "label": "Sentient Artificial Intelligence",
+            "pct": 34.2
+          }
+        ]
+      },
+      {
+        "label": "Applied Level (Fig. 4) · Areas of Law Able to Influence Far-Future Welfare (100+ Yrs)",
+        "text": "Share agreeing (>= 5 on 1–7 scale) that each area of law provides feasible mechanisms to improve the welfare of humans 100+ years from now (at 1,000+ yrs: Environmental 54.6%, Criminal 32.1%).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 516,
+        "cohort": "global law professors",
+        "options": [
+          {
+            "label": "Environmental law (54.6% at 1,000+ yrs)",
+            "pct": 86.1
+          },
+          {
+            "label": "Constitutional law",
+            "pct": 81.6
+          },
+          {
+            "label": "Property law",
+            "pct": 78.4
+          },
+          {
+            "label": "International law",
+            "pct": 77.3
+          },
+          {
+            "label": "Tort / civil liability law",
+            "pct": 72.8
+          },
+          {
+            "label": "Administrative law",
+            "pct": 72.3
+          },
+          {
+            "label": "Contract law",
+            "pct": 64.1
+          },
+          {
+            "label": "Criminal law (32.1% at 1,000+ yrs)",
+            "pct": 62.9
+          }
+        ]
+      },
+      {
+        "label": "Applied Level · Feasibility of Law Mitigating Climate vs. AI Catastrophic Risks (100+ Yrs)",
+        "text": "Share agreeing law can feasibly and predictably address long-term catastrophic risks from climate change versus artificial intelligence over a 100+ year horizon.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 516,
+        "cohort": "global law professors",
+        "options": [
+          {
+            "label": "Climate change long-term risks (100+ yrs)",
+            "pct": 83.9
+          },
+          {
+            "label": "Artificial intelligence long-term risks (100+ yrs)",
+            "pct": 56.3
+          }
+        ]
+      },
+      {
+        "label": "Applied Level (Fig. 6) · Perceived Efficacy of Constitutional Mechanisms (1–7 Scale)",
+        "text": "Mean judged efficacy of 5 constitutional mechanisms for protecting future generations (1 = Not at all, 4 = To some extent, 7 = Very large extent; all 5 score > 4/7 midpoint).",
+        "type": "rating",
+        "total": 516,
+        "cohort": "global law professors",
+        "rating": {
+          "mean": 4.38,
+          "min": 1,
+          "max": 7,
+          "mid": 4,
+          "minLabel": "1.0 Not at all",
+          "midLabel": "4.0 To some extent",
+          "maxLabel": "7.0 Very large extent",
+          "maj": "Lean Agree",
+          "groups": [
+            {
+              "label": "Constitutional 1% GDP commitment to mitigate existential risks",
+              "mean": 4.76
+            },
+            {
+              "label": "Constitutional protection against discrimination vs future generations",
+              "mean": 4.62
+            },
+            {
+              "label": "Constitutional provision granting standing to future generations",
+              "mean": 4.22
+            },
+            {
+              "label": "Constitutional state goal / directive protecting future generations",
+              "mean": 4.15
+            },
+            {
+              "label": "Independent Commission / Ombudsperson for future generations",
+              "mean": 4.13
+            }
+          ]
+        }
       }
-    ]
+    ],
+    "cohort": "global law professors (UK, Canada, Australia, NZ, India, South Africa, Bangladesh)"
   },
   {
     "title": "PhilPapers 2020 Survey (Part I): Metaphysics, Mind-Independent Kinds & Time",
@@ -82082,64 +82195,246 @@
     "date": "December 1, 2023",
     "panel": "CEO Pay Survey (Edmans, Gosling & Jenter)",
     "discipline": "Business, Finance & Accounting",
-    "source": "Edmans, Gosling & Jenter (Journal of Financial Economics)",
+    "cohort": "FTSE non-executive directors (N = 203) vs. institutional investors (N = 159)",
+    "source": "Edmans, Gosling & Jenter (2023, Journal of Financial Economics, N = 203 Directors vs. 159 Investors)",
     "sourceType": "practitioner",
-    "cohort": "directors & institutional investors",
     "topics": [
       "Executive Compensation",
-      "Corporate Governance"
+      "Corporate Governance",
+      "Institutional Investors",
+      "Incentives"
     ],
     "questions": [
       {
-        "label": "FTSE Directors · Primary Goal of CEO Pay",
-        "text": "Primary priority in setting CEO compensation among public-company non-executive directors: attracting/retaining the right CEO vs. designing motivational incentive structure.",
+        "label": "Table 2 · Directors vs. Investors: Primary (#1) Goal of CEO Pay Design",
+        "text": "When ranking the goals of CEO pay (Attract/Retain, Motivate, Keep Pay Down), 65% of FTSE directors rank attracting/retaining #1 whereas 51% of institutional investors rank motivating performance #1. Both groups rank keeping pay levels down dead last (91% Dir / 85% Inv rank it #3).",
         "type": "categorical",
-        "total": 203,
-        "cohort": "FTSE corporate directors",
+        "multiSelect": true,
+        "total": 362,
+        "cohort": "203 FTSE directors vs. 159 institutional investors",
         "options": [
           {
-            "label": "Attracting & retaining the right CEO (participation constraint)",
+            "label": "Directors Rank #1: Attract & Retain Right CEO (vs. 44% Investors)",
             "pct": 65
           },
           {
-            "label": "Designing structure that motivates the CEO (incentive constraint)",
-            "pct": 34
-          }
-        ]
-      },
-      {
-        "label": "Institutional Investors · Primary Goal of CEO Pay",
-        "text": "Primary priority in setting CEO compensation among institutional equity investors: motivating the CEO vs. attracting/retaining the CEO.",
-        "type": "categorical",
-        "total": 159,
-        "cohort": "institutional investors",
-        "options": [
-          {
-            "label": "Designing structure that motivates the CEO (incentive constraint)",
+            "label": "Investors Rank #1: Motivate CEO to Drive Performance (vs. 34% Directors)",
             "pct": 51
           },
           {
-            "label": "Attracting & retaining the right CEO (participation constraint)",
-            "pct": 44
+            "label": "Directors Rank #3 (Last): Keep CEO Pay Level Down (Investors 85% #3)",
+            "pct": 91
           }
-        ]
+        ],
+        "quotes": []
       },
       {
-        "label": "Directors · Sacrificing Value to Avoid Pay Controversy",
-        "text": "Corporate directors would sacrifice shareholder value in setting CEO pay in order to avoid public, media, or proxy-advisor controversy.",
+        "label": "Table 3A · Sacrificing Optimal Pay Design to Avoid Controversy (Directors vs. Investors)",
+        "text": "Share acknowledging boards sacrifice shareholder-value optimality in CEO pay to avoid external controversy (Directors 67%: 44% small, 20% moderate, 3% large sacrifice; Investors 56%: 40% small, 13% moderate, 3% large). Avoiding controversy with employees (82% Inv) and customers (75% Inv) weighs heavily.",
         "type": "categorical",
-        "total": 203,
-        "cohort": "FTSE corporate directors",
+        "multiSelect": true,
+        "total": 350,
+        "cohort": "197 FTSE directors vs. 153 institutional investors",
         "options": [
           {
-            "label": "Agree would sacrifice shareholder value to avoid controversy",
+            "label": "Directors: Any Sacrifice to Avoid Controversy (44% small + 20% mod + 3% large)",
             "pct": 67
           },
           {
-            "label": "Neutral or disagree",
-            "pct": 33
+            "label": "Investors: Any Sacrifice Observed (40% small + 13% mod + 3% large)",
+            "pct": 56
+          },
+          {
+            "label": "Directors Important to Avoid Controversy With Investors (88%) & Employees (62%)",
+            "pct": 88
+          },
+          {
+            "label": "Investors Important to Avoid Controversy With Employees (82%) & Customers (75%)",
+            "pct": 82
           }
-        ]
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Tables 4-5 · Have Directors Ever Offered Lower CEO Pay Than Optimal Due to Constraints?",
+        "text": "Share of FTSE directors reporting they offered a lower quantum of CEO pay than they believed appropriate due to constraints (principally investor opposition 60%, proxy advisor dissent 53%, stated pay policy 44%, or controversy fear 37%) — with 69% saying constraints caused herding toward market practice and 42% a less-motivated CEO.",
+        "type": "categorical",
+        "total": 203,
+        "options": [
+          {
+            "label": "Yes — Offered lower pay than optimal due to constraints (77%)",
+            "pct": 77
+          },
+          {
+            "label": "No (23%)",
+            "pct": 23
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table 9 · Consequences of a Hypothetical 1/3 Industry-Wide CEO Pay Cut (Directors vs. Investors)",
+        "text": "Directors and investors diverge sharply on what would happen if CEO pay across their industry were cut by one-third (N = 182 directors vs. 140 investors).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 322,
+        "cohort": "182 FTSE directors vs. 140 institutional investors",
+        "options": [
+          {
+            "label": "Lower-Quality CEOs / Attrition — Directors 59% vs. Investors 18%",
+            "pct": 59
+          },
+          {
+            "label": "Undesirable Pay Compression — Directors 51% vs. Investors 16%",
+            "pct": 51
+          },
+          {
+            "label": "Negative Signal to Market — Directors 50% vs. Investors 21%",
+            "pct": 50
+          },
+          {
+            "label": "Less Motivated CEO — Directors 46% vs. Investors 23%",
+            "pct": 46
+          },
+          {
+            "label": "Strained Board-CEO Relationship — Directors 45% vs. Investors 12%",
+            "pct": 45
+          },
+          {
+            "label": "No Adverse Consequences — Investors 32% vs. Directors 10%",
+            "pct": 32
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table 10 · What Actually Motivates CEOs to Perform Strongly? (Directors vs. Investors)",
+        "text": "Percent rating each factor important (+1/+2 on -2 to +2 scale) in motivating strong CEO performance (N = 181 directors vs. 139 investors). Intrinsic motivation and personal reputation dominate financial incentives and firing threat.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 320,
+        "cohort": "181 FTSE directors vs. 139 institutional investors",
+        "options": [
+          {
+            "label": "Personal Reputation (Investors 96%, mean 1.60; Directors 91%, mean 1.40)",
+            "pct": 96
+          },
+          {
+            "label": "Intrinsic Motivation (Directors 92%, mean 1.55; Investors 91%, mean 1.50)",
+            "pct": 92
+          },
+          {
+            "label": "Bonuses, LTIPs & Equity Incentives (Directors 76%, mean 0.98; Investors 67%, 0.83)",
+            "pct": 76
+          },
+          {
+            "label": "Industry Competition (Investors 67%, mean 0.82; Directors 62%, mean 0.62)",
+            "pct": 67
+          },
+          {
+            "label": "Quantum of Pay (Directors 55%, mean 0.55; Investors 37%, mean 0.21)",
+            "pct": 55
+          },
+          {
+            "label": "Risk of Being Fired (Investors 25%, mean -0.20; Directors 11%, mean -0.88)",
+            "pct": 25
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table 11 · Why Offer Variable Pay? (-2 Disagree to +2 Agree, Directors vs. Investors)",
+        "text": "Both directors (N = 179) and investors (N = 137) strongly agree variable pay motivates long-term value (89% Dir / 86% Inv) and risk-sharing (85% Dir / 79% Inv), but clash on matching peers (48% Dir agree vs. 15% Inv agree).",
+        "type": "rating",
+        "total": 316,
+        "cohort": "179 directors vs. 137 investors (long-term value rationale)",
+        "rating": {
+          "mean": 1.42,
+          "min": -2,
+          "max": 2,
+          "mid": 0,
+          "minLabel": "-2 = Strongly disagree",
+          "midLabel": "0 = Neutral",
+          "maxLabel": "+2 = Strongly agree",
+          "maj": "Strong Agree",
+          "groups": [
+            {
+              "label": "Directors — Motivate LT value (89% agree)",
+              "mean": 1.46
+            },
+            {
+              "label": "Investors — Motivate LT value (86% agree)",
+              "mean": 1.36
+            },
+            {
+              "label": "Directors — Match peers (48% agree)",
+              "mean": 0.37
+            },
+            {
+              "label": "Investors — Match peers (15% agree)",
+              "mean": -0.45
+            }
+          ]
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 13 · Making CEO Incentives More Long-Term: Directors vs. Investors Clash",
+        "text": "Percent expecting each outcome if companies shifted CEO incentives substantially further toward the long term (N = 177 directors vs. 135 investors). Directors fear lost effectiveness and pay inflation; investors expect better decisions.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 312,
+        "cohort": "177 FTSE directors vs. 135 institutional investors",
+        "options": [
+          {
+            "label": "Investors: CEO Would Make Better Decisions (78% vs. 22% Directors)",
+            "pct": 78
+          },
+          {
+            "label": "Directors: Incentives Would Lose Effectiveness (44% vs. 5% Investors)",
+            "pct": 44
+          },
+          {
+            "label": "Directors: Unable to Attract/Retain Desired CEO (39% vs. 5% Investors)",
+            "pct": 39
+          },
+          {
+            "label": "Directors: Higher Pay Required Outweighs Benefits (38% vs. 6% Investors)",
+            "pct": 38
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table 14 & Appendix OA6 · Relative Performance Evaluation (RPE) & Excessive Pay Advisors",
+        "text": "Contrary to Holmstrom (1979) optimal-contracting theory, only 37% of directors filter out industry conditions from all pay metrics and only 25% of investors think boards should (75% No). In OA6, 72% of directors blame proxy advisors while 70% of investors blame pay consultants.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 310,
+        "cohort": "175 directors vs. 135 investors",
+        "options": [
+          {
+            "label": "OA6: Directors View Proxy Advisors as Excessive Influence",
+            "pct": 72
+          },
+          {
+            "label": "OA6: Investors View Compensation Consultants as Excessive Influence",
+            "pct": 70
+          },
+          {
+            "label": "OA6: Investors View CEOs as Having Excessive Pay Influence",
+            "pct": 64
+          },
+          {
+            "label": "Table 14: Directors Filter Industry Conditions From All Pay Metrics (37% Yes)",
+            "pct": 37
+          },
+          {
+            "label": "Table 14: Investors Believe Boards Should Filter Industry Conditions (25% Yes)",
+            "pct": 25
+          }
+        ],
+        "quotes": []
       }
     ]
   },
@@ -82149,28 +82444,337 @@
     "date": "December 1, 2005",
     "panel": "Corporate Financial Executives (Graham et al.)",
     "discipline": "Business, Finance & Accounting",
-    "source": "Graham, Harvey & Rajgopal (Journal of Accounting & Economics)",
+    "source": "Graham, Harvey & Rajgopal (2005, JAE 40:3–73, N = 401 CFOs; 312 Public Firms)",
     "sourceType": "practitioner",
-    "cohort": "financial executives & CFOs",
+    "cohort": "corporate CFOs (312 public, 89 private)",
     "topics": [
       "Corporate Reporting",
-      "Short-Termism"
+      "Short-Termism",
+      "Earnings Quality",
+      "Voluntary Disclosure"
     ],
     "questions": [
       {
-        "label": "Table 9 · Sacrificing Long-Term Value to Smooth Earnings",
-        "text": "Would you sacrifice real long-term economic value (such as delaying positive-NPV R&D or maintenance projects) to deliver a smooth, predictable short-term earnings path?",
+        "label": "Table 2 · Top Performance Measure Reported to Outsiders (1st-Place Share)",
+        "text": "Which performance metric is the single most important number reported to outsiders (N = 305 public CFOs)? Earnings wins 51% of #1 rankings (mean rank score 2.10 pts).",
         "type": "categorical",
-        "total": 401,
-        "cohort": "financial executives",
+        "multiSelect": false,
+        "total": 305,
+        "cohort": "public-company CFOs",
         "options": [
           {
-            "label": "Agree would sacrifice economic value for smooth earnings",
-            "pct": 78
+            "label": "Earnings / EPS (159 #1 ranks; avg score 2.10)",
+            "pct": 51,
+            "count": 159
           },
           {
-            "label": "Neutral or disagree",
+            "label": "Revenues (36 #1 ranks; avg score 1.24)",
+            "pct": 12,
+            "count": 36
+          },
+          {
+            "label": "Cash flows from operations (36 #1 ranks; avg score 1.13)",
+            "pct": 12,
+            "count": 36
+          },
+          {
+            "label": "Pro-forma earnings (38 #1 ranks; avg score 0.52)",
+            "pct": 12,
+            "count": 38
+          },
+          {
+            "label": "Free cash flows (30 #1 ranks; avg score 0.70)",
+            "pct": 10,
+            "count": 30
+          },
+          {
+            "label": "Other (2%) / EVA (1%, 2 #1 ranks, avg 0.06)",
+            "pct": 3
+          }
+        ]
+      },
+      {
+        "label": "Table 3 · Most Important Quarterly Earnings Benchmarks (% Agree/Strongly Agree)",
+        "text": "How important is each benchmark when reporting quarterly earnings (N = 273–276 public CFOs; -2 to +2 scale)?",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 276,
+        "cohort": "public-company CFOs",
+        "options": [
+          {
+            "label": "Same quarter last year EPS (+1.28 mean; 6.9% disagree)",
+            "pct": 85.1
+          },
+          {
+            "label": "Analyst consensus EPS estimate (+0.96 mean; 10.2% disagree)",
+            "pct": 73.5
+          },
+          {
+            "label": "Reporting a profit / EPS > $0 (+0.84 mean; 12.0% disagree)",
+            "pct": 65.2
+          },
+          {
+            "label": "Previous quarter EPS (+0.49 mean; 20.1% disagree)",
+            "pct": 54.2
+          }
+        ]
+      },
+      {
+        "label": "Table 4 · Why CFOs Strive to Meet Earnings Benchmarks (% Agree/Strongly Agree)",
+        "text": "Motivations for meeting quarterly earnings benchmarks (N = 304–307). Capital-market credibility and stock price dominate bonus contracts and debt covenants.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 307,
+        "cohort": "public-company CFOs",
+        "options": [
+          {
+            "label": "Build credibility with the capital market (+1.17 mean)",
+            "pct": 86.3
+          },
+          {
+            "label": "Maintain or increase stock price (+1.06 mean)",
+            "pct": 82.2
+          },
+          {
+            "label": "Maintain/increase external reputation of management (+0.95 mean)",
+            "pct": 77.4
+          },
+          {
+            "label": "Convey future growth prospects to investors (+0.90 mean)",
+            "pct": 74.1
+          },
+          {
+            "label": "Achieve or preserve desired stock volatility (+0.74 mean)",
+            "pct": 66.6
+          },
+          {
+            "label": "Assure customers and suppliers business is stable (+0.50 mean)",
+            "pct": 58.5
+          },
+          {
+            "label": "Employees achieve bonuses (+0.06 mean; 30.3% disagree)",
+            "pct": 40.1
+          },
+          {
+            "label": "Preserve desired credit rating (+0.07 mean; 28.8% disagree)",
+            "pct": 39.5
+          },
+          {
+            "label": "Avoid violating debt covenants (-0.28 mean; 41.5% disagree)",
+            "pct": 26.5
+          }
+        ]
+      },
+      {
+        "label": "Table 5 · Perceived Consequences of Failing to Meet Benchmarks (% Agree/SA)",
+        "text": "Expected market and managerial consequences when a firm misses its earnings target (N = 305–307).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 307,
+        "cohort": "public-company CFOs",
+        "options": [
+          {
+            "label": "Creates uncertainty about our future prospects",
+            "pct": 80.7
+          },
+          {
+            "label": "Outsiders suspect deeper, previously unknown problems",
+            "pct": 60
+          },
+          {
+            "label": "Must spend a lot of time explaining why we missed",
+            "pct": 58.2
+          },
+          {
+            "label": "Leads to increased scrutiny of all aspects of business",
+            "pct": 37.6
+          },
+          {
+            "label": "Outsiders think firm lacks flexibility because it couldn’t hit target",
+            "pct": 28.1
+          },
+          {
+            "label": "Increases the possibility of lawsuits",
+            "pct": 25.7
+          }
+        ]
+      },
+      {
+        "label": "Table 6 · Real Economic vs. Accounting Actions Taken Near Quarter-End to Hit EPS Target",
+        "text": "Actions CFOs would take to avoid missing an earnings target (N = 298–304). Strikingly, ~80% cut real discretionary spending while only 7.9% alter accounting assumptions.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 304,
+        "cohort": "public-company CFOs",
+        "options": [
+          {
+            "label": "Decrease discretionary spending (R&D, advertising, maintenance) (+1.00)",
+            "pct": 79.9
+          },
+          {
+            "label": "Delay starting a new positive-value project (+0.33 mean)",
+            "pct": 55.3
+          },
+          {
+            "label": "Provide incentives for customers to buy earlier this quarter",
+            "pct": 39.1
+          },
+          {
+            "label": "Book revenues now rather than next quarter (if justified)",
+            "pct": 40.4
+          },
+          {
+            "label": "Draw down on reserves previously set aside (50.5% disagree)",
+            "pct": 27.9
+          },
+          {
+            "label": "Postpone taking an accounting charge (62.7% disagree)",
+            "pct": 21.3
+          },
+          {
+            "label": "Sell investments or assets to recognize gains (61.3% disagree)",
+            "pct": 20.2
+          },
+          {
+            "label": "Repurchase common shares (68.5% disagree)",
+            "pct": 12.4
+          },
+          {
+            "label": "Alter accounting assumptions (-1.22 mean; 78.2% disagree)",
+            "pct": 7.9
+          }
+        ]
+      },
+      {
+        "label": "Table 7 · Probability of Accepting a +NPV Project (16% IRR vs 12% Cost of Capital) by EPS Impact",
+        "text": "Hypothetical 10-year +NPV project (16% IRR vs 12% hurdle) lowers current-quarter EPS by $0.10 against a $1.90 consensus. Average stated likelihood of accepting falls sharply if taking it misses consensus (N = 284).",
+        "type": "rating",
+        "total": 284,
+        "cohort": "public-company CFOs",
+        "rating": {
+          "mean": 61.5,
+          "min": 0,
+          "max": 100,
+          "mid": 50,
+          "minLabel": "0% Accept",
+          "midLabel": "50% Toss-up",
+          "maxLabel": "100% Accept",
+          "maj": "Mixed",
+          "groups": [
+            {
+              "label": "EPS $2.00 -> $1.90 (still meets $1.90 consensus)",
+              "mean": 80
+            },
+            {
+              "label": "EPS $1.90 -> $1.80 (misses consensus by $0.10)",
+              "mean": 59
+            },
+            {
+              "label": "EPS $1.80 -> $1.70 (misses consensus by $0.20)",
+              "mean": 55
+            },
+            {
+              "label": "EPS $1.40 -> $1.30 (misses consensus by $0.50)",
+              "mean": 52
+            }
+          ]
+        }
+      },
+      {
+        "label": "Table 9 · Sacrificing Long-Term Economic Value to Smooth Earnings (N = 302)",
+        "text": "Holding cash flows constant, 96.9% of CFOs prefer a smooth earnings path over a bumpy path—and 78.0% say they would give up at least small real economic value to deliver smooth earnings.",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 302,
+        "cohort": "public-company CFOs",
+        "options": [
+          {
+            "label": "Moderate or Large sacrifice (24.0% Moderate, 2.0% Large)",
+            "pct": 26
+          },
+          {
+            "label": "Small sacrifice of economic value",
+            "pct": 52
+          },
+          {
+            "label": "None (would not sacrifice any economic value)",
             "pct": 22
+          }
+        ]
+      },
+      {
+        "label": "Tables 8 & 10 · Why Firms Smooth Earnings & Who Sets the Marginal Stock Price",
+        "text": "CFO motives for delivering smooth earnings (Table 8, N ≈ 303); separately, in Table 10 (N = 312), CFOs identify institutional investors (53%) and analysts (36%) as marginal stock-price setters vs. individuals (7%) or hedge funds (2%).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 303,
+        "cohort": "public-company CFOs",
+        "options": [
+          {
+            "label": "Smooth earnings -> perceived as less risky by investors",
+            "pct": 88.7
+          },
+          {
+            "label": "Smooth earnings -> makes it easier for analysts to predict future earnings",
+            "pct": 79.7
+          },
+          {
+            "label": "Smooth earnings -> assures customers & suppliers business is stable",
+            "pct": 66.2
+          },
+          {
+            "label": "Smooth earnings -> promotes reputation for transparent reporting",
+            "pct": 46.5
+          },
+          {
+            "label": "Smooth earnings -> achieves/preserves desired credit rating",
+            "pct": 42.2
+          },
+          {
+            "label": "Smooth earnings -> clarifies true economic performance (26.0% disagree)",
+            "pct": 24.3
+          },
+          {
+            "label": "Smooth earnings -> increases executive bonuses (42.5% disagree)",
+            "pct": 15.6
+          }
+        ]
+      },
+      {
+        "label": "Tables 11–13 · Voluntary Disclosure Motives, Constraints & News Timing (N = 303–306)",
+        "text": "Drivers and deterrents of voluntary disclosure. On timing (Table 13), 52.9% report no speed difference between good vs. bad news, 26.6% release bad news faster (transparency/lawsuits), and 20.5% release good news faster.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 306,
+        "cohort": "public-company CFOs",
+        "options": [
+          {
+            "label": "Motive: Promote reputation for transparent, accurate reporting",
+            "pct": 92.1
+          },
+          {
+            "label": "Motive: Reduce the “information risk” investors assign to our stock",
+            "pct": 81.9
+          },
+          {
+            "label": "Motive: Mandatory GAAP reports miss important economic info",
+            "pct": 72.1
+          },
+          {
+            "label": "Constraint: Avoid setting a disclosure precedent hard to maintain",
+            "pct": 69.6
+          },
+          {
+            "label": "Constraint: Avoid giving away sensitive info to competitors",
+            "pct": 58.8
+          },
+          {
+            "label": "Constraint: Avoid potential lawsuits if forecasts miss",
+            "pct": 46.4
+          },
+          {
+            "label": "Motive: Reduce cost of capital (vs 48.4% correct undervaluation)",
+            "pct": 39.3
           }
         ]
       }
@@ -82182,79 +82786,589 @@
     "date": "September 1, 2005",
     "panel": "Corporate Financial Executives (Graham et al.)",
     "discipline": "Business, Finance & Accounting",
-    "source": "Brav, Graham, Harvey & Michaely (Journal of Financial Economics)",
+    "source": "Brav, Graham, Harvey & Michaely (2005, JFE 77:483–527, N = 384 CFOs: 166 Div Payers, 167 Repurchasers)",
     "sourceType": "practitioner",
-    "cohort": "financial executives & CFOs",
+    "cohort": "financial executives & CFOs (div payers, repurchasers & non-payers)",
     "topics": [
       "Dividends",
-      "Share Buybacks"
+      "Share Buybacks",
+      "Payout Policy",
+      "Tax & Signaling"
     ],
     "questions": [
       {
-        "label": "Financial Executive Agreement on Dividend Rigidity",
-        "text": "Share of financial executives agreeing or strongly agreeing with foundational dividend policy rules.",
+        "label": "Tables 2 & 3 · Dividends (n = 166) vs. Repurchases (n = 167): Flexibility & Cutting Penalties",
+        "text": "Direct comparison of CFO attitudes (% agree or strongly agree, -2 to +2 scale) showing why managers treat dividends as a rigid commitment and buybacks as flexible residual payout.",
         "type": "categorical",
-        "total": 384,
         "multiSelect": true,
-        "cohort": "financial executives",
+        "total": 333,
+        "cohort": "dividend payers (166) vs. repurchasers (167)",
         "options": [
           {
-            "label": "Try to avoid reducing dividends per share",
+            "label": "DIVIDENDS: Negative consequences to reducing payout (+1.4 mean)",
+            "pct": 88.1
+          },
+          {
+            "label": "REPURCHASES: Negative consequences to reducing payout (-0.5 mean)",
+            "pct": 22.5
+          },
+          {
+            "label": "REPURCHASES: Make payout decision AFTER investment plans (+1.0 mean)",
+            "pct": 78.8
+          },
+          {
+            "label": "DIVIDENDS: Make payout decision AFTER investment plans (-0.3 mean)",
+            "pct": 33.1
+          },
+          {
+            "label": "DIVIDENDS: Raise external funds rather than cut payout for +NPV project (+0.7)",
+            "pct": 65.4
+          },
+          {
+            "label": "REPURCHASES: Raise external funds rather than cut payout (-0.8 mean)",
+            "pct": 15.9
+          },
+          {
+            "label": "Both: Payout decisions convey information to investors (Div 80.0% / Rep 85.4%)",
+            "pct": 85.4
+          },
+          {
+            "label": "Costly signaling: Use payout to show we can bear costs (Div 4.4% / Rep 2.7%)",
+            "pct": 4.4
+          }
+        ]
+      },
+      {
+        "label": "Table 4 · Dividend Conservatism & Rejection of Academic Costly Signaling (n = 166)",
+        "text": "Share of dividend-paying CFOs agreeing with Lintner (1956) smoothing rules versus costly academic signaling hypotheses (burning cash via external capital, taxes, or forgone investments).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 166,
+        "cohort": "dividend-paying CFOs",
+        "options": [
+          {
+            "label": "Try to avoid reducing dividends per share (+1.6 mean)",
             "pct": 93.8
           },
           {
-            "label": "Try to maintain a smooth dividend stream year to year",
+            "label": "Try to maintain a smooth dividend stream year-to-year (+1.3 mean)",
             "pct": 89.6
           },
           {
-            "label": "Consider the level of dividends per share paid in recent quarters",
+            "label": "Consider the level of dividends per share paid in recent quarters (+1.3)",
             "pct": 88.2
           },
           {
-            "label": "Reluctant to make dividend changes that might have to be reversed",
+            "label": "Reluctant to make dividend changes that might have to be reversed (+1.0)",
             "pct": 77.9
           },
           {
-            "label": "Would raise new external funds rather than cut dividends for +NPV projects",
-            "pct": 65
+            "label": "Consider change or growth in dividends per share (+0.8)",
+            "pct": 66.7
+          },
+          {
+            "label": "Raising external capital is cheaper than cutting dividends (+0.2)",
+            "pct": 42.8
+          },
+          {
+            "label": "Prudent-man institutional restrictions affect dividend policy (+0.2)",
+            "pct": 41.7
+          },
+          {
+            "label": "REJECTED · Signal strength by paying div & raising external capital (-0.6)",
+            "pct": 17.9
+          },
+          {
+            "label": "REJECTED · Signal by showing firm can bear investor tax penalty (-0.6)",
+            "pct": 16.6
+          },
+          {
+            "label": "REJECTED · Signal by paying div even if passing up good projects (-1.0)",
+            "pct": 9
+          }
+        ]
+      },
+      {
+        "label": "Table 5 · Factors Driving Dividend Policy Decisions (% Important or Very Important)",
+        "text": "Importance of competing theoretical determinants for dividend decisions among payers (n = 166). Historic consistency dominates tax clienteles and agency discipline.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 166,
+        "cohort": "dividend-paying CFOs",
+        "options": [
+          {
+            "label": "Maintaining consistency with our historic dividend policy",
+            "pct": 84.1
+          },
+          {
+            "label": "Stability of future earnings",
+            "pct": 71.9
+          },
+          {
+            "label": "A sustainable change in earnings",
+            "pct": 67.1
+          },
+          {
+            "label": "Attracting institutional investors to purchase our stock",
+            "pct": 52.5
+          },
+          {
+            "label": "Influence of our institutional shareholders",
+            "pct": 52.4
+          },
+          {
+            "label": "Availability of good investment opportunities to pursue",
+            "pct": 47.6
+          },
+          {
+            "label": "Attracting retail investors (vs. 22.6% for repurchases)",
+            "pct": 44.5
+          },
+          {
+            "label": "Personal taxes our stockholders pay when receiving dividends",
+            "pct": 21.1
+          },
+          {
+            "label": "Discipline: Having extra cash causes us to invest inefficiently",
+            "pct": 13.2
+          },
+          {
+            "label": "A temporary change in earnings",
+            "pct": 8.4
+          }
+        ]
+      },
+      {
+        "label": "Tables 6 & 8 · Drivers of Share Repurchases (% Important or Very Important, n = 167)",
+        "text": "What motivates CFOs to buy back stock? Undervaluation, investment availability, EPS accretion, and offsetting option dilution dwarf agency and tax explanations.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 167,
+        "cohort": "share-repurchasing CFOs",
+        "options": [
+          {
+            "label": "Market price of our stock (if our stock is a good value / undervalued)",
+            "pct": 86.4
+          },
+          {
+            "label": "Availability of good investment opportunities for our firm",
+            "pct": 80.3
+          },
+          {
+            "label": "Whether our stock is a good investment relative to its true value",
+            "pct": 78.9
+          },
+          {
+            "label": "Increasing earnings per share (EPS)",
+            "pct": 76.1
+          },
+          {
+            "label": "Merger & acquisition strategy",
+            "pct": 72.3
+          },
+          {
+            "label": "Offsetting dilution from stock-option or bonus plans",
+            "pct": 67.6
+          },
+          {
+            "label": "Stability of future earnings",
+            "pct": 65.6
+          },
+          {
+            "label": "Having extra cash / liquid assets relative to desired holdings",
+            "pct": 61.9
+          },
+          {
+            "label": "Stock float / overall liquidity",
+            "pct": 51.4
+          },
+          {
+            "label": "Investors pay lower taxes on repurchases vs. dividends (29.1% unprompted)",
+            "pct": 41.8
+          },
+          {
+            "label": "A temporary change in earnings",
+            "pct": 35
+          },
+          {
+            "label": "Agency discipline: Extra cash might cause inefficient investing",
+            "pct": 20.3
+          }
+        ]
+      },
+      {
+        "label": "Table 9 & Sec. 5.1 · Non-Payers’ Initiation Outlook & Impact of the 2003 Dividend Tax Cut",
+        "text": "Among non-payers (n = 77), 77.0% say they may never initiate dividends and >66% choose repurchases only for a first payout (vs. 22% dividends only). Following the June 2003 dividend tax cut, 70% of payers and 87% of non-payers said it would not change dividend policy.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 384,
+        "cohort": "non-payers (77) & payers (166)",
+        "options": [
+          {
+            "label": "Non-payers: June 2003 dividend tax cut will NOT alter dividend policy",
+            "pct": 87
+          },
+          {
+            "label": "Non-payers: Might \"possibly never\" initiate dividends",
+            "pct": 77
+          },
+          {
+            "label": "Dividend payers: June 2003 dividend tax cut will NOT change dividends",
+            "pct": 70
+          },
+          {
+            "label": "Non-payers: First payout choice would be repurchases ONLY (vs 22% div)",
+            "pct": 66
+          },
+          {
+            "label": "Non-payers: Might \"possibly never\" initiate any payout (div or rep)",
+            "pct": 58.4
+          },
+          {
+            "label": "Non-payers: Might \"possibly never\" initiate repurchases",
+            "pct": 55.7
           }
         ]
       }
     ]
   },
   {
-    "title": "Theory & Practice of Corporate Finance: Capital Budgeting Methodology (NPV, IRR & Payback)",
+    "title": "Theory & Practice of Corporate Finance: Capital Budgeting, Cost of Capital & Capital Structure",
     "url": "https://doi.org/10.1016/S0304-405X(01)00044-7",
     "date": "May 1, 2001",
     "panel": "Corporate Financial Executives (Graham et al.)",
     "discipline": "Business, Finance & Accounting",
-    "source": "Graham & Harvey (Journal of Financial Economics)",
+    "source": "Graham & Harvey (2001, JFE 60:187–243, N = 392 U.S. & Canadian CFOs)",
     "sourceType": "practitioner",
-    "cohort": "corporate CFOs",
+    "cohort": "corporate CFOs (large & small firms)",
     "topics": [
       "Capital Budgeting",
-      "Corporate Finance"
+      "Corporate Finance",
+      "Cost of Capital",
+      "Capital Structure"
     ],
     "questions": [
       {
-        "label": "Table 2 · Capital Budgeting Techniques Used \"Always or Almost Always\"",
-        "text": "Share of surveyed CFOs who always or almost always apply each capital budgeting evaluation method when deciding which projects or acquisitions to pursue.",
+        "label": "Table 2 · Capital Budgeting Evaluation Techniques (% Always or Almost Always)",
+        "text": "Frequency of use (3–4 on 0–4 scale) across all 12 capital budgeting techniques (N = 392 CFOs). Large firms favor NPV/IRR, while small firms rely nearly as heavily on simple payback.",
         "type": "categorical",
-        "total": 392,
         "multiSelect": true,
+        "total": 392,
         "cohort": "corporate CFOs",
         "options": [
           {
-            "label": "Internal Rate of Return (IRR)",
+            "label": "Internal Rate of Return / IRR (mean 3.09)",
             "pct": 75.6
           },
           {
-            "label": "Net Present Value (NPV)",
+            "label": "Net Present Value / NPV (mean 3.08; Large 3.42 vs Small 2.83)",
             "pct": 74.9
           },
           {
-            "label": "Payback Period rule",
+            "label": "Hurdle rate (mean 2.48)",
+            "pct": 56.9
+          },
+          {
+            "label": "Payback period (mean 2.53; Small 2.72 vs Large 2.25)",
             "pct": 56.7
+          },
+          {
+            "label": "Sensitivity analysis (mean 2.31)",
+            "pct": 51.5
+          },
+          {
+            "label": "Earnings multiples approach (mean 1.89)",
+            "pct": 38.9
+          },
+          {
+            "label": "Discounted payback period (mean 1.56)",
+            "pct": 29.5
+          },
+          {
+            "label": "Real options / incorporate flexibility (mean 1.47)",
+            "pct": 26.6
+          },
+          {
+            "label": "Accounting rate of return (mean 1.34)",
+            "pct": 20.3
+          },
+          {
+            "label": "Value at Risk or simulation analysis (mean 0.95)",
+            "pct": 13.7
+          },
+          {
+            "label": "Profitability index (mean 0.83)",
+            "pct": 11.9
+          },
+          {
+            "label": "Adjusted Present Value / APV (mean 0.85)",
+            "pct": 10.8
+          }
+        ]
+      },
+      {
+        "label": "Table 3 · Methods Used to Estimate Cost of Equity Capital (% Always/Almost Always)",
+        "text": "How CFOs calculate the cost of equity capital (0–4 scale). Single-factor CAPM dominates (Large 3.27 vs Small 2.49).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 392,
+        "cohort": "corporate CFOs",
+        "options": [
+          {
+            "label": "Capital Asset Pricing Model / CAPM (\"beta\" approach, mean 2.92)",
+            "pct": 73.5
+          },
+          {
+            "label": "Average historical returns on common stock (mean 1.72)",
+            "pct": 39.4
+          },
+          {
+            "label": "CAPM including extra risk factors / multibeta CAPM (mean 1.56)",
+            "pct": 34.3
+          },
+          {
+            "label": "Backed out from discounted dividend/earnings model (mean 0.91)",
+            "pct": 15.7
+          },
+          {
+            "label": "Whatever our investors tell us they require (mean 0.86)",
+            "pct": 13.9
+          },
+          {
+            "label": "By regulatory decisions (mean 0.44)",
+            "pct": 7
+          }
+        ]
+      },
+      {
+        "label": "Table 5 · Project vs. Company-Wide Discount Rate for New International Markets",
+        "text": "Despite textbook rules requiring project-specific discount rates, 58.8% of CFOs use a single company-wide discount rate vs. 51.0% using a risk-matched rate (Large 2.36 vs Small 1.86).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 392,
+        "cohort": "corporate CFOs",
+        "options": [
+          {
+            "label": "Discount rate for entire company (mean 2.50)",
+            "pct": 58.8
+          },
+          {
+            "label": "Risk-matched discount rate for particular project (mean 2.09)",
+            "pct": 51
+          },
+          {
+            "label": "Discount rate for the overseas market / country (mean 1.65)",
+            "pct": 34.5
+          },
+          {
+            "label": "Divisional discount rate (mean 0.95)",
+            "pct": 15.6
+          },
+          {
+            "label": "Different discount rate for each component cash flow (mean 0.66)",
+            "pct": 9.9
+          }
+        ]
+      },
+      {
+        "label": "Table 4 · Non-Market Risk Factors Adjusted in Discount Rate or Cash Flows (%)",
+        "text": "Share of CFOs adjusting either discount rates or cash flows for macro/asset-pricing risk factors beyond market beta.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 392,
+        "cohort": "corporate CFOs",
+        "options": [
+          {
+            "label": "Interest rate risk (change in general level of interest rates)",
+            "pct": 48.7
+          },
+          {
+            "label": "Foreign exchange risk (Large firms 61.7%)",
+            "pct": 44.9
+          },
+          {
+            "label": "GDP or business-cycle risk",
+            "pct": 44.4
+          },
+          {
+            "label": "Unexpected inflation risk",
+            "pct": 38.2
+          },
+          {
+            "label": "Firm size (small firms earn higher returns)",
+            "pct": 34
+          },
+          {
+            "label": "Commodity price risk",
+            "pct": 32.6
+          },
+          {
+            "label": "Term structure / inflation spread (24.9%) & Distress (18.5%)",
+            "pct": 24.9
+          },
+          {
+            "label": "Market-to-book (13.1%) & Momentum (11.1%)",
+            "pct": 13.1
+          }
+        ]
+      },
+      {
+        "label": "Fig. 6 · Do Firms Have a Target Debt-to-Equity Ratio?",
+        "text": "Distribution of CFO responses on whether the firm maintains a strict vs. flexible target leverage ratio (test of trade-off vs. pecking-order theories).",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 392,
+        "cohort": "corporate CFOs",
+        "options": [
+          {
+            "label": "Flexible target range",
+            "pct": 37
+          },
+          {
+            "label": "Somewhat tight target / range",
+            "pct": 34
+          },
+          {
+            "label": "No target ratio or range",
+            "pct": 19
+          },
+          {
+            "label": "Very strict target debt ratio",
+            "pct": 10
+          }
+        ]
+      },
+      {
+        "label": "Tables 6 & 9 · Determinants of Corporate Debt Policy (% Important/Very Important)",
+        "text": "What drives borrowing decisions? Financial flexibility and credit ratings top tax shields, while academic agency models (Jensen free cash flow, employee bargaining) receive < 2% support.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 392,
+        "cohort": "corporate CFOs",
+        "options": [
+          {
+            "label": "Financial flexibility (mean 2.59)",
+            "pct": 59.4
+          },
+          {
+            "label": "Credit rating (mean 2.46; Large firms 3.14)",
+            "pct": 57.1
+          },
+          {
+            "label": "Earnings and cash-flow volatility (mean 2.32)",
+            "pct": 48.1
+          },
+          {
+            "label": "Insufficient internal funds / pecking order (Table 9, mean 2.13)",
+            "pct": 46.8
+          },
+          {
+            "label": "Issuing debt when interest rates are particularly low (Table 9)",
+            "pct": 46.4
+          },
+          {
+            "label": "Tax advantage of interest deductibility (mean 2.07)",
+            "pct": 44.9
+          },
+          {
+            "label": "Transaction costs and fees (mean 1.95)",
+            "pct": 33.5
+          },
+          {
+            "label": "Debt levels of other firms in our industry (mean 1.49)",
+            "pct": 23.4
+          },
+          {
+            "label": "Potential costs of bankruptcy / near-bankruptcy (mean 1.24)",
+            "pct": 21.4
+          },
+          {
+            "label": "Underinvestment concerns (12.6%), Personal taxes (4.8%), Jensen FCF (1.7%)",
+            "pct": 12.6
+          }
+        ]
+      },
+      {
+        "label": "Table 8 · Factors Affecting Decisions to Issue Common Stock (% Important/Very Important)",
+        "text": "EPS dilution and equity market-timing dominate textbook static trade-off considerations when issuing new equity.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 392,
+        "cohort": "corporate CFOs (common stock issuers)",
+        "options": [
+          {
+            "label": "Earnings-per-share dilution (mean 2.84; Public firms 3.18)",
+            "pct": 68.6
+          },
+          {
+            "label": "Magnitude by which our stock is undervalued or overvalued (2.69)",
+            "pct": 66.9
+          },
+          {
+            "label": "Recent stock price increase (\"window of opportunity\", 2.53)",
+            "pct": 62.6
+          },
+          {
+            "label": "Providing shares to employee bonus / stock-option plans (2.34)",
+            "pct": 53.3
+          },
+          {
+            "label": "Maintaining a target debt-to-equity ratio (mean 2.26)",
+            "pct": 51.6
+          },
+          {
+            "label": "Diluting holdings of certain shareholders (mean 2.14)",
+            "pct": 50.4
+          },
+          {
+            "label": "Inability to obtain funds via debt, convertibles, or other sources",
+            "pct": 15.6
+          },
+          {
+            "label": "Stock is our “cheapest” source of funds (14.1%) / Capital gains tax (5.0%)",
+            "pct": 14.1
+          }
+        ]
+      },
+      {
+        "label": "Tables 7, 10 & 11 · Debt Maturity, Foreign Debt & Convertible Bonds (% Important)",
+        "text": "Determinants of debt maturity (matching asset life 63.3%, avoiding bad-times refinancing 48.8% vs. asset substitution 4.0%), foreign debt (85.8% natural FX hedge), and convertibles (58.1% delayed equity).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 392,
+        "cohort": "corporate CFOs",
+        "options": [
+          {
+            "label": "Foreign debt: Natural hedge against foreign currency fluctuations",
+            "pct": 85.8
+          },
+          {
+            "label": "Foreign debt: Keep funding source close to use of funds",
+            "pct": 63.4
+          },
+          {
+            "label": "Maturity: Match debt maturity with maturity of our assets",
+            "pct": 63.3
+          },
+          {
+            "label": "Convertibles: Inexpensive way to issue “delayed” common stock",
+            "pct": 58.1
+          },
+          {
+            "label": "Convertibles: Ability to call/force conversion if stock rises (48.0%)",
+            "pct": 50.7
+          },
+          {
+            "label": "Maturity: Long-term minimizes having to refinance in “bad times”",
+            "pct": 48.8
+          },
+          {
+            "label": "Maturity: Issue short-term when short rates are low vs long rates",
+            "pct": 35.9
+          },
+          {
+            "label": "Maturity: Underinvestment (9.5%) / Asset substitution risk (4.0%)",
+            "pct": 9.5
           }
         ]
       }
@@ -82266,31 +83380,364 @@
     "date": "July 1, 2020",
     "panel": "Valuation Specialists (Mukhlynina & Nyborg)",
     "discipline": "Business, Finance & Accounting",
-    "source": "Mukhlynina & Nyborg (Critical Finance Review)",
+    "source": "Mukhlynina & Nyborg (2020, Critical Finance Review 9:201–265, N = 272 Valuation Professionals)",
     "sourceType": "practitioner",
-    "cohort": "valuation practitioners",
+    "cohort": "valuation practitioners (113 consulting, 72 IB, 58 PE, 29 AM)",
     "topics": [
       "Corporate Valuation",
-      "DCF & Multiples"
+      "DCF & Multiples",
+      "WACC & Cost of Capital",
+      "Theory vs Practice"
     ],
     "questions": [
       {
-        "label": "Core Corporate Valuation Practices",
-        "text": "Share of practicing valuation professionals (IB, PE, consulting, asset management) using EV/EBITDA when running multiples and CAPM/DCF methods.",
+        "label": "Table 2 · Valuation Methodology Choice (% Almost Always or Always, 0–4 Scale)",
+        "text": "Share of valuation professionals who almost always or always use each approach (3–4 on 0–4 scale). Top reason for skipping DCF: cash-flow uncertainty (51%, mean 2.27; AM 3.13), cost-of-capital uncertainty (39%), time cost (34%).",
         "type": "categorical",
-        "total": 276,
         "multiSelect": true,
+        "total": 194,
+        "cohort": "valuation practitioners (Cons, IB, PE, AM)",
+        "options": [
+          {
+            "label": "Both Multiples & DCF together (mean 2.97; Cons 3.29, PE 2.03)",
+            "pct": 76
+          },
+          {
+            "label": "Sensitivity analysis (mean 2.82)",
+            "pct": 68
+          },
+          {
+            "label": "Scenario analysis (mean 2.46)",
+            "pct": 57
+          },
+          {
+            "label": "Both, but primarily Multiples (mean 2.18)",
+            "pct": 47
+          },
+          {
+            "label": "Both, but primarily DCF (mean 2.12; PE 0.90)",
+            "pct": 46
+          },
+          {
+            "label": "Sum-of-the-parts valuation (mean 2.08; IB 2.53)",
+            "pct": 39
+          },
+          {
+            "label": "Multiples only (mean 1.59)",
+            "pct": 26
+          },
+          {
+            "label": "DCF only (mean 1.28; PE 0.65)",
+            "pct": 17
+          }
+        ]
+      },
+      {
+        "label": "Table 3A · Relative Valuation Multiples Used (% Almost Always or Always)",
+        "text": "Share of valuation practitioners using each multiple almost always/always (3–4 on 0–4 scale). On timing (Table 3B), 80% use 12-month forward forecasts vs. 55% trailing (PE 3.05 mean) and 37% 24-month forward.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 272,
         "cohort": "valuation practitioners",
         "options": [
           {
-            "label": "Use EV/EBITDA always or almost always among multiples",
+            "label": "EV / EBITDA (mean 3.34; Cons 3.62, PE 3.41, IB 3.09, AM 2.75)",
             "pct": 84
           },
           {
-            "label": "Use CAPM / DCF methodology",
-            "pct": 76
+            "label": "EV / EBIT (mean 2.55)",
+            "pct": 59
+          },
+          {
+            "label": "EV / EBITA (mean 2.32)",
+            "pct": 51
+          },
+          {
+            "label": "P / E (mean 2.26; IB 3.11, AM 2.93, PE 1.30)",
+            "pct": 49
+          },
+          {
+            "label": "Industry-specific multiple (mean 2.27)",
+            "pct": 47
+          },
+          {
+            "label": "Price / Cash Flow (mean 1.75)",
+            "pct": 31
+          },
+          {
+            "label": "EV / Sales (mean 1.70)",
+            "pct": 28
+          },
+          {
+            "label": "Price / Book (mean 1.50)",
+            "pct": 24
+          },
+          {
+            "label": "PEG ratio (mean 1.38)",
+            "pct": 21
+          },
+          {
+            "label": "Price / Sales (mean 1.09)",
+            "pct": 14
           }
         ]
+      },
+      {
+        "label": "Table 5 · Selecting Comparable Companies (% Important/Always; Avg = 8.30 Comps)",
+        "text": "Criteria used to choose peer comparables (n = 186 report average 8.30 comps: Cons 9.13, IB 8.21, AM 7.33, PE 6.76).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 272,
+        "cohort": "valuation practitioners",
+        "options": [
+          {
+            "label": "Industry rivals / competitors (mean 3.48; IB 3.68)",
+            "pct": 91
+          },
+          {
+            "label": "Same industry (mean 3.45)",
+            "pct": 89
+          },
+          {
+            "label": "Firm size (mean 2.49)",
+            "pct": 55
+          },
+          {
+            "label": "Expected growth rate (mean 2.34)",
+            "pct": 50
+          },
+          {
+            "label": "Return on invested capital / ROIC (mean 1.83; AM 2.70)",
+            "pct": 31
+          },
+          {
+            "label": "Stock liquidity (mean 1.58)",
+            "pct": 24
+          },
+          {
+            "label": "Bloomberg default peer group (mean 1.11)",
+            "pct": 16
+          },
+          {
+            "label": "Company age (mean 1.10)",
+            "pct": 9
+          }
+        ]
+      },
+      {
+        "label": "Table 6A & 6B · Multiperiod Valuation Models & DCF Variants (% Almost Always/Always)",
+        "text": "Adoption of multiperiod valuation frameworks (6A) and specific DCF implementations (6B).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 272,
+        "cohort": "valuation practitioners",
+        "options": [
+          {
+            "label": "Within DCF: WACC-based Free Cash Flow (mean 3.25)",
+            "pct": 82
+          },
+          {
+            "label": "Within DCF: Net Present Value / NPV (mean 3.17)",
+            "pct": 80
+          },
+          {
+            "label": "Overall Model: Discounted Cash Flow / DCF (mean 3.20; PE 2.06)",
+            "pct": 76
+          },
+          {
+            "label": "Overall Model: Internal Rate of Return / IRR (mean 2.25; PE 3.10)",
+            "pct": 47
+          },
+          {
+            "label": "Within DCF: Flows to Equity (mean 1.29)",
+            "pct": 23
+          },
+          {
+            "label": "Overall Model: Economic Value Added / EVA (mean 1.35)",
+            "pct": 19
+          },
+          {
+            "label": "Overall Model: Dividend Discount Model / DDM (mean 1.31)",
+            "pct": 18
+          },
+          {
+            "label": "Within DCF: Adjusted Present Value / APV (mean 1.09)",
+            "pct": 15
+          },
+          {
+            "label": "Within DCF: Capital Cash Flows / CCF (mean 1.00)",
+            "pct": 14
+          },
+          {
+            "label": "Overall Model: Residual Income Model / RIM (mean 0.87)",
+            "pct": 9
+          }
+        ]
+      },
+      {
+        "label": "Table 7A · Explicit Cash-Flow Forecasting Horizon in DCF",
+        "text": "Length of the explicit cash-flow forecast period before terminal value (n = 222). IB modal choice is 10 years (26/62), while a 5-year horizon + 2% growth places 69%–77% of firm value in terminal value (Table 8).",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 222,
+        "cohort": "valuation practitioners using DCF",
+        "options": [
+          {
+            "label": "5 years",
+            "pct": 55,
+            "count": 122
+          },
+          {
+            "label": "10 years (IB modal horizon)",
+            "pct": 21.2,
+            "count": 47
+          },
+          {
+            "label": "8 years",
+            "pct": 12.6,
+            "count": 28
+          },
+          {
+            "label": "Other horizon",
+            "pct": 11.3,
+            "count": 25
+          }
+        ]
+      },
+      {
+        "label": "Table 7B · Terminal Value Estimation Method & Perpetuity Growth Choices",
+        "text": "Method used to calculate DCF terminal value (% almost always/always): Gordon growth dominates overall (IB 3.54, Cons 3.31), whereas PE favors exit multiples (2.60 vs. Gordon 1.73).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 272,
+        "cohort": "valuation practitioners",
+        "options": [
+          {
+            "label": "Gordon growth perpetuity formula (mean 2.99; PE 1.73)",
+            "pct": 78
+          },
+          {
+            "label": "Gordon g benchmark: 2% nominal (mean 2.29)",
+            "pct": 56
+          },
+          {
+            "label": "Gordon g benchmark: Expected inflation (mean 2.16; PE 2.36)",
+            "pct": 54
+          },
+          {
+            "label": "Gordon g benchmark: GDP growth (mean 1.96; CFA 2.38)",
+            "pct": 47
+          },
+          {
+            "label": "Exit multiples other than P/B (mean 1.98; PE 2.60)",
+            "pct": 46
+          },
+          {
+            "label": "Invested capital multiple (13%) / Price-to-Book (13%)",
+            "pct": 13
+          },
+          {
+            "label": "Liquidation value (9%) / Replacement cost (6%)",
+            "pct": 9
+          }
+        ]
+      },
+      {
+        "label": "Table 9 · Cost of Equity, Risk-Free Rate & Cost of Debt Inputs (% Almost Always/Always)",
+        "text": "How practitioners estimate discount-rate components (average Market Risk Premium used = 5.41%, n = 120: PE 5.69%, AM 4.58%).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 272,
+        "cohort": "valuation practitioners",
+        "options": [
+          {
+            "label": "Cost of equity: Single-factor CAPM (mean 2.98; Cons 3.46, PE 2.13)",
+            "pct": 76
+          },
+          {
+            "label": "Cost of debt: Risk-free rate + credit spread (mean 2.77)",
+            "pct": 72
+          },
+          {
+            "label": "Risk-free proxy: Long-term Treasury yield (mean 2.74; IB 3.31)",
+            "pct": 70
+          },
+          {
+            "label": "Cost of debt: Debt CAPM (mean 1.80)",
+            "pct": 41
+          },
+          {
+            "label": "Cost of debt: Yield to maturity on existing bonds (mean 1.77)",
+            "pct": 38
+          },
+          {
+            "label": "Risk-free proxy: Cash-flow matched (28%) / LIBOR (25%) / 3m T-bill (16%)",
+            "pct": 28
+          },
+          {
+            "label": "Cost of equity: Other multifactor model (mean 0.55)",
+            "pct": 8
+          },
+          {
+            "label": "Cost of equity: Fama-French 3-factor model (mean 0.36)",
+            "pct": 4
+          }
+        ]
+      },
+      {
+        "label": "Tables 10 & 11 · WACC Weighting Mistakes & Leverage Adjustment Practice",
+        "text": "Textbook finance requires market weights when unlevering comparables and target weights for the valued firm—and adjusting WACC or using APV when leverage changes—yet theory-vs-practice gaps are large.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 201,
+        "cohort": "valuation practitioners (WACC module)",
+        "options": [
+          {
+            "label": "Comparables WACC: Correctly use market weights (141/201)",
+            "pct": 70.1
+          },
+          {
+            "label": "Valued firm WACC: Correctly use target weights (99/197)",
+            "pct": 50.3
+          },
+          {
+            "label": "Valued firm WACC ERROR: Wrongly use market weights (92/197)",
+            "pct": 46.7
+          },
+          {
+            "label": "Always/almost always ignore changing future capital structure (WACC never adjusted)",
+            "pct": 40
+          },
+          {
+            "label": "Adjust WACC when capital structure changes over time",
+            "pct": 31
+          },
+          {
+            "label": "Comparables WACC ERROR: Wrongly use target weights (57/201)",
+            "pct": 28.4
+          },
+          {
+            "label": "Include personal taxes in present value of tax shields (25% ever)",
+            "pct": 5
+          }
+        ]
+      },
+      {
+        "label": "Table 12 · Profession vs. Education (Does an MBA, CFA, or PhD Matter?)",
+        "text": "What explains cross-practitioner differences in valuation methods and WACC mistakes—industry socialization (Cons/IB/PE/AM) or formal education?",
+        "type": "evidence",
+        "total": 272,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Table 12 · 98 Regressions",
+          "scoreText": "Profession: 80 Sig. Coeffs vs. Education: 26",
+          "verdict": "Profession Dominates Education",
+          "tone": "strong",
+          "summary": "Valuation habits trace to job role (Cons/IB/PE/AM) rather than degrees; MBA, CFA, and PhD training fail to reduce WACC weighting errors.",
+          "metaRight": "Mukhlynina & Nyborg 2020 · CFR"
+        },
+        "quotes": []
       }
     ]
   },
@@ -105269,32 +106716,134 @@
   {
     "title": "Strength of Experimental Evidence for Mainstream Happiness Advice (Nature Human Behaviour)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/37474838/",
-    "source": "Folk & Dunn (July 2023, Nature Human Behaviour, PMID 37474838, 57 Pre-Registered Experiments)",
+    "source": "Folk & Dunn (July 2023, Nature Human Behaviour, PMID 37474838, 494 Papers / 532 Experiments -> 57 Pre-Registered/Powered Trials)",
     "panel": "Well-Being & Income Research",
     "discipline": "Psychology & Behavioral Science",
-    "cohort": "systematic review of well-powered pre-registered experiments",
+    "cohort": "systematic audit of 532 non-clinical happiness experiments",
     "sourceType": "clearinghouse",
     "date": "July 20, 2023",
     "topics": [
       "Positive Psychology",
       "Replication",
-      "Methodology"
+      "Methodology",
+      "Gratitude",
+      "Mindfulness",
+      "Exercise"
     ],
     "questions": [
       {
-        "label": "Mainstream Media Top-5 Strategies · Overall Evidence Quality",
-        "text": "Do well-powered, pre-registered non-clinical experiments strongly substantiate the five most common media happiness prescriptions (gratitude, sociability, exercise, mindfulness, nature)?",
+        "label": "All 532 Happiness Trials · Pre-Registration & Statistical Power",
+        "text": "Share of 532 non-clinical experiments across 5 mainstream happiness strategies meeting pre-registration and/or statistical power (n >= 86/cell between or n >= 45 within for d = 0.43; median effect across 57 rigorous trials is d = 0.25).",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 532,
+        "cohort": "non-clinical happiness experiments (494 papers)",
+        "options": [
+          {
+            "label": "Neither pre-registered nor sufficiently powered (475 trials)",
+            "pct": 89.3,
+            "count": 475
+          },
+          {
+            "label": "Sufficiently powered only, not pre-registered (51 trials)",
+            "pct": 9.6,
+            "count": 51
+          },
+          {
+            "label": "Both pre-registered AND sufficiently powered (4 trials)",
+            "pct": 0.8,
+            "count": 4
+          },
+          {
+            "label": "Pre-registered only, underpowered (2 trials)",
+            "pct": 0.4,
+            "count": 2
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Strategy 1 · Expressing Gratitude (89 Total -> 26 Rigorous Trials)",
+        "text": "Does expressing gratitude improve positive affect and well-being in non-clinical experiments?",
         "type": "evidence",
-        "total": 57,
+        "total": 89,
         "evidence": {
           "display": "verdict",
           "barPct": null,
-          "metric": "Systematic Review",
-          "scoreText": "57 Rigorous Trials · Evidence Lacking",
+          "metric": "89 Trials · 2 Powered + Pre-Reg",
+          "scoreText": "2 Powered & Pre-Reg · 24 Powered Only",
+          "verdict": "Short-Term PA Boost (Lists > Letters)",
+          "tone": "lean-agree",
+          "summary": "Both pre-registered trials boosted short-term PA before fading; gratitude lists worked across cultures, while only 2/9 powered letter trials had clear gains.",
+          "metaRight": "Table 1 · 63/89 lacked power & pre-reg"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Strategy 2 · Social Interaction & Sociability (24 Total -> 5 Rigorous Trials)",
+        "text": "Does increasing social interaction (talking to strangers or acting extraverted) increase happiness in non-clinical experiments?",
+        "type": "evidence",
+        "total": 24,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "24 Trials · 2 Powered + Pre-Reg",
+          "scoreText": "2 Powered & Pre-Reg · 1 Pre-Reg · 2 Powered",
+          "verdict": "Consistent Short-Term Mood Boost",
+          "tone": "agree",
+          "summary": "Both powered pre-registered trials found talking to strangers boosted mood (lab d = 1.08; commute); 2 trials backed acting extraverted and thanking a bus driver.",
+          "metaRight": "Table 1 · Close-tie RCTs remain scarce"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Strategy 3 · Mindfulness & Meditation (195 Total -> 9 Rigorous Trials)",
+        "text": "Do well-powered, pre-registered non-clinical trials substantiate mindfulness or meditation for general happiness?",
+        "type": "evidence",
+        "total": 195,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "195 Trials · 0 Powered + Pre-Reg",
+          "scoreText": "0 Powered & Pre-Reg · 1 Pre-Reg (Null) · 8 Powered",
           "verdict": "Insufficient Pre-Registered Proof",
           "tone": "uncertain",
-          "summary": "Strong empirical foundations are lacking across mainstream happiness prescriptions due to historically underpowered, non-preregistered trials.",
-          "metaRight": "Folk & Dunn 2023 · Nat. Hum. Behav."
+          "summary": "Zero trials were powered and pre-registered; the sole pre-reg study (Headspace vs sham) was null, and only 1/3 powered active-control trials showed clear gains.",
+          "metaRight": "Table 1 · 186/195 lacked power & pre-reg"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Strategy 4 · Exercise & Physical Activity (178 Total -> 12 Rigorous Trials)",
+        "text": "Does regular exercise or single-bout activity reliably raise subjective well-being in rigorous non-clinical trials?",
+        "type": "evidence",
+        "total": 178,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "178 Trials · 0 Powered + Pre-Reg",
+          "scoreText": "0 Powered & Pre-Reg · 12 Powered Only",
+          "verdict": "Single-Bout Lift Only; Long-Term Null (5/6)",
+          "tone": "mixed",
+          "summary": "Zero pre-registered trials; 5/6 single-bout studies lifted mood vs passive controls, yet 5/6 multi-week to 1-year exercise programs failed to raise happiness.",
+          "metaRight": "Table 1 · 166/178 lacked power & pre-reg"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Strategy 5 · Nature Exposure (46 Total -> 5 Rigorous Trials)",
+        "text": "Does exposure to nature boost happiness in well-powered, pre-registered non-clinical experiments?",
+        "type": "evidence",
+        "total": 46,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "46 Trials · 0 Powered + Pre-Reg",
+          "scoreText": "0 Powered & Pre-Reg · 5 Powered Only",
+          "verdict": "Very Weak Rigor (0 Pre-Registered)",
+          "tone": "uncertain",
+          "summary": "Zero pre-registered studies; 3 within-subject experiments showed gains with demand risk, while a UK phone-prompt noticing-nature RCT favored built settings.",
+          "metaRight": "Table 1 · 41/46 lacked power & pre-reg"
         },
         "quotes": []
       }
@@ -111582,6 +113131,2848 @@
             "pct": 41
           }
         ]
+      }
+    ]
+  },
+  {
+    "title": "Corporate Finance and Reality (20-Year Sequel to Graham & Harvey)",
+    "url": "https://malcolmwardlaw.com/static/pdf/afa/2022-graham.pdf",
+    "date": "August 1, 2022",
+    "panel": "Corporate Financial Executives (Graham et al.)",
+    "discipline": "Business, Finance & Accounting",
+    "cohort": "Chief Financial Officers (N = 461 CapBudg / 385 Debt / 220 Hurdle / 128 Payout)",
+    "source": "Graham (2022, Journal of Finance Presidential Address, N = 461 CFOs; 2001 vs. 2022)",
+    "sourceType": "practitioner",
+    "consensusShift": true,
+    "topics": [
+      "Capital Budgeting",
+      "Hurdle Rates",
+      "Capital Structure",
+      "Payout Policy",
+      "Stakeholder Focus"
+    ],
+    "questions": [
+      {
+        "label": "Table I (2001 -> 2022) · Capital Budgeting Methods Used Always/Almost Always (Large CFOs)",
+        "text": "Share of large-firm CFOs reporting each capital budgeting technique is always or almost always used (N = 161 large / 378 total in 2001 vs. 85 large / 461 total in 2022). Overall mean payback rose from 2.53 to 2.80 (0-4 scale), surpassing NPV (2.04) and IRR (2.10).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 461,
+        "cohort": "CFOs (2001 -> 2022 shift across large vs. small firms)",
+        "options": [
+          {
+            "label": "Net Present Value (Large: 84.5% -> 77.4%; Small: 67.9% -> 40.2%)",
+            "pct": 77.4
+          },
+          {
+            "label": "Internal Rate of Return / Hurdle Rate (Large: 84.8% -> 75.0%; Small: 68.7% -> 39.7%)",
+            "pct": 75
+          },
+          {
+            "label": "Scenario Analysis (Large: 58.7% -> 68.7%; Small: 46.4% -> 51.8%)",
+            "pct": 68.7
+          },
+          {
+            "label": "Payback Period (Large: 45.9% -> 63.9%; Small: 64.3% -> 66.4%)",
+            "pct": 63.9
+          },
+          {
+            "label": "Return on Invested Capital / Book Return (Large: 18.2% -> 56.8%)",
+            "pct": 56.8
+          },
+          {
+            "label": "P/E Valuation Multiples (Large: 41.0% -> 48.8%; Small: 37.5% -> 41.2%)",
+            "pct": 48.8
+          },
+          {
+            "label": "Profitability Index (Large: 8.0% -> 38.8%; Small: 14.5% -> 30.6%)",
+            "pct": 38.8
+          },
+          {
+            "label": "Real Options (Large: 28.0% -> 37.5%; Small: 25.6% -> 40.3%)",
+            "pct": 37.5
+          },
+          {
+            "label": "Simulation / VaR (Large: 16.1% -> 35.8%; Small: 11.9% -> 17.7%)",
+            "pct": 35.8
+          },
+          {
+            "label": "Adjusted Present Value (Large: 7.3% -> 18.8%; Small: 13.2% -> 14.9%)",
+            "pct": 18.8
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table II & Footnote 28 · Hurdle Rate vs. WACC Buffer (N = 220)",
+        "text": "How do corporate project hurdle rates compare to firms' estimated weighted average cost of capital (WACC)?",
+        "type": "evidence",
+        "total": 220,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "15.02% Hurdle vs. 9.04% WACC",
+          "scoreText": "+5.98pp Mean Buffer (+7.06pp Small)",
+          "verdict": "Large Sticky Hurdle-Rate Buffer Above WACC",
+          "tone": "strong",
+          "summary": "CFOs set hurdle rates ~6pp above WACC: Small 16.15% vs 9.10% (+7.06pp) and Large 13.11% vs 8.95% (+4.16pp); ~60% changed rates <=1x in 10 yrs.",
+          "metaRight": "Table II · June 2017: 20% accept all >hurdle"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table III (2001 -> 2022) · Cost of Equity Models Among Large Firms",
+        "text": "Share of large-firm CFOs using each method always or almost always to estimate cost of equity capital (2001 N = 231 vs. 2022 N = 138; small-firm CAPM dropped from 61.9% to 26.6%).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 138,
+        "cohort": "large-firm CFOs (2022 vs. 2001)",
+        "options": [
+          {
+            "label": "CAPM / Beta Approach (Large: 83.1% -> 82.6%; Small: 61.9% -> 26.6%)",
+            "pct": 82.6
+          },
+          {
+            "label": "Multi-Factor Beta Model (Large: 37.8% -> 69.1%; Small: 30.3% -> 28.8%)",
+            "pct": 69.1
+          },
+          {
+            "label": "Historical Average Stock Returns (Large: 38.0% -> 32.6%; Small: 41.1% -> 17.3%)",
+            "pct": 32.6
+          },
+          {
+            "label": "Investor Return Expectations (Large: 6.6% -> 29.6%; Small: 22.1% -> 18.2%)",
+            "pct": 29.6
+          },
+          {
+            "label": "Dividend Discount Model (Large: 15.7% -> 17.5%; Small: 15.8% -> 13.3%)",
+            "pct": 17.5
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table IV & Table V · Primary Debt Metric (#1 Choice) vs. Academic Theory (N = 374)",
+        "text": "Which debt ratio or metric do CFOs use as their primary (#1) capital-structure yardstick? (Contrast: 86% of Journal of Finance papers use Debt/Assets, while firms without any debt target rose from 9.7% in 2001 to 27.5% in 2022.)",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 374,
+        "cohort": "corporate CFOs (374 Debt Metric / 385 Target Debt)",
+        "options": [
+          {
+            "label": "Debt / EBITDA (37.8% #1 overall; 65.9% top-3; 49% #1 at large firms)",
+            "pct": 37.8
+          },
+          {
+            "label": "Debt / Assets (16.2% #1)",
+            "pct": 16.2
+          },
+          {
+            "label": "Interest Coverage Ratio (11.9% #1)",
+            "pct": 11.9
+          },
+          {
+            "label": "Debt / Book Equity (10.0% #1)",
+            "pct": 10
+          },
+          {
+            "label": "Liabilities / Assets (7.8% #1)",
+            "pct": 7.8
+          },
+          {
+            "label": "Credit Rating (7.3% #1; 37.8% top-3 overall)",
+            "pct": 7.3
+          },
+          {
+            "label": "Debt / Market Value (4.9% #1)",
+            "pct": 4.9
+          },
+          {
+            "label": "Other / Off-balance-sheet metric (4.1% residual)",
+            "pct": 4.1
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table VII & VIII · Debt Policy Drivers in 2022 vs. 2001 (Large CFOs, N = 369)",
+        "text": "Share of large-firm CFOs rating each factor important or very important for debt policy in 2022 compared with 2001 (N = 367 vs. 369). Interest tax shield importance fell sharply post-2017 TCJA rate cut and low-rate era.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 369,
+        "cohort": "large-firm CFOs (2022)",
+        "options": [
+          {
+            "label": "Financial Flexibility (Large: 59.9% -> 87.4%; Small: 59.0% -> 78.2%)",
+            "pct": 87.4
+          },
+          {
+            "label": "Credit Rating (Large: 81.7% -> 63.5%; Small: 38.8% -> 21.4%)",
+            "pct": 63.5
+          },
+          {
+            "label": "Level of Interest Rates (Large: 51.0% -> 55.3%; Small: 42.9% -> 50.8%)",
+            "pct": 55.3
+          },
+          {
+            "label": "Earnings & Cash-Flow Volatility (Large: 48.1% -> 53.3%; Small: 48.1% -> 54.8%)",
+            "pct": 53.3
+          },
+          {
+            "label": "Insufficient Internal Funds (Large: 39.3% -> 37.3%; Small: 52.2% -> 60.4%)",
+            "pct": 37.3
+          },
+          {
+            "label": "Corporate Interest Tax Savings (Large: 60.3% -> 24.0%; Small: 33.7% -> 17.1%)",
+            "pct": 24
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Section V (Table IXB) · Dividend Rigidity: Would CFOs Cut Dividends to Fund High-ROIC Projects?",
+        "text": "Share of dividend-paying CFOs stating they would NOT cut dividends regardless of project ROIC (N = 128 dividend payers; vs. only 23% unwilling to cut share repurchases at any ROIC; 77.3% prioritize maintaining historic dividends).",
+        "type": "categorical",
+        "total": 128,
+        "options": [
+          {
+            "label": "Never cut dividends regardless of ROIC (61.0%)",
+            "pct": 61
+          },
+          {
+            "label": "Would cut above ~19% mean hurdle ROIC (39.0%)",
+            "pct": 39
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Section III & VI · Planning Horizon, Forecast Calibration & Stakeholder Shift",
+        "text": "How accurately do CFOs forecast S&P returns and revenues, and how has corporate objective focus shifted since 2010?",
+        "type": "evidence",
+        "total": 461,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "2-Yr Horizon · 26% S&P in 80% CI · Index 31->41",
+          "scoreText": "Miscalibration + Stakeholder Shift",
+          "verdict": "Short Planning Windows & Rising Stakeholder Focus",
+          "tone": "mixed",
+          "summary": "Reliable planning shrank from 3 yrs (2013) to 2 yrs (2018); only 26% of S&P 500 returns landed in 80% CI. Stakeholder index rose 31 to 41 (2010->2022).",
+          "metaRight": "Figs. 7-9, 22-23 · Revenue accuracy 22.9%"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Capital Allocation and Delegation of Decision-Making Authority Within Firms",
+    "url": "https://people.duke.edu/~charvey/Research/Published_Papers/P117_Capital_allocation_and.pdf",
+    "date": "March 1, 2015",
+    "panel": "Corporate Financial Executives (Graham et al.)",
+    "discipline": "Business, Finance & Accounting",
+    "cohort": "CEOs & CFOs in U.S., Europe & Asia (N = 950 U.S. CEOs, 525 U.S. CFOs + Intl)",
+    "source": "Graham, Harvey & Puri (2015, Journal of Financial Economics, N > 1,000 CEOs & CFOs)",
+    "sourceType": "practitioner",
+    "topics": [
+      "Capital Allocation",
+      "Delegation",
+      "Corporate Governance",
+      "Corporate Politics",
+      "M&A"
+    ],
+    "questions": [
+      {
+        "label": "Table 3 · Decisions Where CEO Retains Strict Control (1-2 on 1-7 Delegation Scale)",
+        "text": "Share of U.S. CEOs reporting they make each major corporate decision mostly alone (1-2 on 1 = CEO decides to 7 = completely delegated; N = 950 U.S. CEOs). Full delegation (6-7) occurred in only 2.5% to 4.7% of firms.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 950,
+        "cohort": "U.S. CEOs (N = 950; vs. N = 525 U.S. CFOs)",
+        "options": [
+          {
+            "label": "Mergers & Acquisitions (46.5% CEO dominates; 2.5% fully delegated)",
+            "pct": 46.5
+          },
+          {
+            "label": "Capital Structure / Debt-Equity Policy (39.5% CEO dominates; 3.5% delegated)",
+            "pct": 39.5
+          },
+          {
+            "label": "Payout Policy / Dividends & Buybacks (38.7% CEO dominates; 3.9% delegated)",
+            "pct": 38.7
+          },
+          {
+            "label": "Capital Allocation Across Divisions (38.1% CEO dominates; 4.2% delegated)",
+            "pct": 38.1
+          },
+          {
+            "label": "Capital Investment Level (36.3% CEO dominates; 4.7% delegated)",
+            "pct": 36.3
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table 4 · Firm & CEO Determinants of Delegation (Ordered Logit Odds)",
+        "text": "What organizational and executive traits predict whether a CEO delegates capital allocation and investment decisions?",
+        "type": "evidence",
+        "total": 950,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Firm Size +118% · Finance CEO -25%",
+          "scoreText": "Complexity Increases, Finance Background Cuts Delegation",
+          "verdict": "Larger/Multi-Segment Firms Delegate More",
+          "tone": "agree",
+          "summary": "Larger firms (+118% odds) and multi-segment firms (+49%) delegate significantly more; longer tenure (-33%) and finance/MBA CEOs (-25%) delegate less.",
+          "metaRight": "Table 4 · Incentive pay cuts delegation"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 6 Panel A · U.S. CEOs: Factors Driving Internal Capital Allocation (% Important 4-5)",
+        "text": "Percent of U.S. CEOs rating each criterion 4 or 5 (important / very important on 1-5 scale) when allocating capital across corporate divisions (compare U.S. CFOs: Cash-flow timing 77.3%, Manager reputation 76.2%, NPV 74.6%).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 950,
+        "cohort": "U.S. CEOs (compare U.S. CFOs & Non-U.S. execs)",
+        "options": [
+          {
+            "label": "NPV Ranking (US CEO: 78.6%, US CFO: 74.6%, Non-US CEO: 93.5%)",
+            "pct": 78.6
+          },
+          {
+            "label": "Divisional Manager Reputation (US CEO: 71.3%, US CFO: 76.2%)",
+            "pct": 71.3
+          },
+          {
+            "label": "Confidence in Divisional Manager (US CEO: 68.8%, US CFO: 65.0%)",
+            "pct": 68.8
+          },
+          {
+            "label": "Timing of Cash Flows (US CEO: 65.3%, US CFO: 77.3%)",
+            "pct": 65.3
+          },
+          {
+            "label": "Protecting Market Share (US CEO: 52.9%, US CFO: 58.0%)",
+            "pct": 52.9
+          },
+          {
+            "label": "Previous Project Returns (US CEO: 51.2%, US CFO: 63.9%)",
+            "pct": 51.2
+          },
+          {
+            "label": "Senior Management \"Gut Feel\" (US CEO: 48.2%, US CFO: 40.9%)",
+            "pct": 48.2
+          },
+          {
+            "label": "Corporate Politics (US CEO: 9.5%, US CFO: 23.2%, Non-US CFO: 35.8%)",
+            "pct": 9.5
+          },
+          {
+            "label": "Balanced / \"Corporate Socialism\" (US CEO: 6.9%, Non-US CFO: 17.9%)",
+            "pct": 6.9
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table 6 Panel A · Senior Management \"Gut Feel\" Mean Rating (1-5 Scale) by Role & Region",
+        "text": "Average importance (1 = not important to 5 = very important) assigned to senior management \"gut feel\" in capital allocation: U.S. CEOs vs. U.S. CFOs (small-firm CEOs 49% vs. large-firm CEOs 38% rating 4-5).",
+        "type": "rating",
+        "total": 1475,
+        "cohort": "U.S. CEOs & CFOs vs. European/Asian executives",
+        "rating": {
+          "mean": 3.2,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1 = Not important",
+          "midLabel": "3 = Moderate",
+          "maxLabel": "5 = Very important",
+          "maj": "Mixed",
+          "groups": [
+            {
+              "label": "U.S. CEOs (48.2% top-2)",
+              "mean": 3.3
+            },
+            {
+              "label": "U.S. CFOs (40.9% top-2)",
+              "mean": 3.1
+            }
+          ]
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 6 · CFOs vs. CEOs & Non-U.S. vs. U.S.: Corporate Politics & \"Corporate Socialism\"",
+        "text": "Percent rating \"Corporate politics\" (bottom bars) and \"Balanced allocation across divisions\" (\"corporate socialism\") as 4-5 important in internal capital markets across CEOs, CFOs, and U.S. vs. Europe/Asia.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 1475,
+        "cohort": "CEOs & CFOs in U.S., Europe & Asia",
+        "options": [
+          {
+            "label": "Non-U.S. CFOs: Corporate Politics Important",
+            "pct": 35.8
+          },
+          {
+            "label": "U.S. CFOs: Corporate Politics Important",
+            "pct": 23.2
+          },
+          {
+            "label": "Non-U.S. CEOs: Corporate Politics Important",
+            "pct": 21
+          },
+          {
+            "label": "U.S. CEOs: Corporate Politics Important (self-report)",
+            "pct": 9.5
+          },
+          {
+            "label": "Non-U.S. CFOs: \"Corporate Socialism\" Balanced Allocation",
+            "pct": 17.9
+          },
+          {
+            "label": "Non-U.S. CEOs: \"Corporate Socialism\" Balanced Allocation",
+            "pct": 13.6
+          },
+          {
+            "label": "U.S. CEOs: \"Corporate Socialism\" Balanced Allocation",
+            "pct": 6.9
+          },
+          {
+            "label": "U.S. CFOs: \"Corporate Socialism\" Balanced Allocation",
+            "pct": 5.8
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Earnings Quality: Evidence from the Field",
+    "url": "https://people.duke.edu/~charvey/Research/Published_Papers/P114_Earnings_quality_evidence.pdf",
+    "date": "December 1, 2013",
+    "panel": "Corporate Financial Executives (Graham et al.)",
+    "discipline": "Business, Finance & Accounting",
+    "cohort": "Public-company (N = 169) & private-company (N = 206) CFOs",
+    "source": "Dichev, Graham, Harvey & Rajgopal (2013, Journal of Accounting and Economics, N = 375 CFOs)",
+    "sourceType": "practitioner",
+    "topics": [
+      "Earnings Quality",
+      "Financial Reporting",
+      "Accruals",
+      "Earnings Management",
+      "GAAP"
+    ],
+    "questions": [
+      {
+        "label": "Table 2 · How Stakeholders Actually Use Reported Earnings (Public CFOs, N = 169)",
+        "text": "Share of public-firm CFOs rating each use of reported earnings as 4 or 5 (important / very important on 1-5 scale; N = 169 public vs. 206 private CFOs).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 169,
+        "cohort": "public-company CFOs (N = 169)",
+        "options": [
+          {
+            "label": "Investors Valuing the Company (Public 94.7%; Private 75.0%)",
+            "pct": 94.7
+          },
+          {
+            "label": "Use in Debt Contracts / Covenants",
+            "pct": 82.2
+          },
+          {
+            "label": "Internal Management Decision-Making",
+            "pct": 80.5
+          },
+          {
+            "label": "Executive Compensation Contracts",
+            "pct": 78.7
+          },
+          {
+            "label": "Evaluating Management Performance",
+            "pct": 62.7
+          },
+          {
+            "label": "Employee Decision-Making",
+            "pct": 45.2
+          },
+          {
+            "label": "Suppliers Evaluating Firm Health",
+            "pct": 41.4
+          },
+          {
+            "label": "Customers Evaluating Firm Health",
+            "pct": 40.2
+          },
+          {
+            "label": "Labor Contract Negotiations",
+            "pct": 32.7
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table 4 · CFO Consensus on Defining Traits of High-Quality Earnings (N = 169)",
+        "text": "Percent of public CFOs agreeing (4-5 on 1-5 scale) that each attribute defines high-quality earnings. Consistent reporting choices (mean 4.49) and sustainability (4.25) dominate; having fewer accruals ranks dead last (20.8%).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 169,
+        "cohort": "public-company CFOs (N = 169; mirrored by N = 206 private CFOs)",
+        "options": [
+          {
+            "label": "Consistent Reporting Choices Over Time (mean 4.49; Private 90.2%)",
+            "pct": 94.1
+          },
+          {
+            "label": "Avoid Long-Term Estimates as Much as Possible (mean 4.28; Priv 83.4%)",
+            "pct": 86.4
+          },
+          {
+            "label": "Sustainable Earnings (mean 4.25; Private 80.8%)",
+            "pct": 80.5
+          },
+          {
+            "label": "Useful Predictors of Future Earnings (mean 4.07)",
+            "pct": 78.6
+          },
+          {
+            "label": "Useful Predictors of Future Cash Flows / Accruals Realized as CF",
+            "pct": 75.7
+          },
+          {
+            "label": "Exclude One-Time or Special Items (mean 3.92)",
+            "pct": 71.4
+          },
+          {
+            "label": "Require Fewer Explanations in Communications (mean 3.80)",
+            "pct": 69.2
+          },
+          {
+            "label": "Conservative Recognition of Assets/Liabilities (mean 3.64)",
+            "pct": 59.3
+          },
+          {
+            "label": "Recognize Losses More Timely Than Gains (mean 3.40)",
+            "pct": 49.7
+          },
+          {
+            "label": "Less Volatile Than Cash Flows (mean 3.15)",
+            "pct": 40.2
+          },
+          {
+            "label": "Have Fewer Accruals (mean 2.60)",
+            "pct": 20.8
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table 5 · Primary Determinants of Earnings Quality (Public CFOs, N = 169)",
+        "text": "Percent of public CFOs rating each factor 4 or 5 in determining earnings quality. Economic fundamentals (business model, industry, macro) outweigh litigation and SEC enforcement.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 169,
+        "cohort": "public-company CFOs (N = 169)",
+        "options": [
+          {
+            "label": "Firm Business Model (74.0%)",
+            "pct": 74
+          },
+          {
+            "label": "Accounting Standards / GAAP Rules (60.4%)",
+            "pct": 60.4
+          },
+          {
+            "label": "Industry Structure (56.8%)",
+            "pct": 56.8
+          },
+          {
+            "label": "Macroeconomic Conditions (55.0%)",
+            "pct": 55
+          },
+          {
+            "label": "Internal Controls (50.0%)",
+            "pct": 50
+          },
+          {
+            "label": "Board of Directors (47.9%)",
+            "pct": 47.9
+          },
+          {
+            "label": "Reporting Choices (43.2%) & Firm Operating Cycle (40.2%)",
+            "pct": 43.2
+          },
+          {
+            "label": "Audit Committee (40.2%) & External Auditor (38.7%)",
+            "pct": 40.2
+          },
+          {
+            "label": "SEC Enforcement (29.8%) & Risk of Litigation (22.6%)",
+            "pct": 29.8
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Tables 10-12 · Prevalence, Magnitude & Direction of Within-GAAP Misrepresentation",
+        "text": "In a typical year, what share of firms misrepresent earnings using within-GAAP discretion, and by how much?",
+        "type": "evidence",
+        "total": 357,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "18.4% Firms · 9.85c/EPS · 58.8% Upward",
+          "scoreText": "18.4% Public / 30.4% Private Each Year",
+          "verdict": "Widespread Within-GAAP Earnings Management (~10% EPS)",
+          "tone": "strong",
+          "summary": "Public CFOs estimate 18.4% of firms (30.4% private) misrepresent earnings in a given year by 9.85 cents (~10% of $1 EPS); 58.8% income-increasing.",
+          "metaRight": "Tables 10-12 · N = 163 pub / 194 priv"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 13 · Motivations Behind Earnings Misrepresentation (Public CFOs)",
+        "text": "Percent of CFOs rating each incentive important (4-5) in driving within-GAAP earnings misrepresentation.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 169,
+        "cohort": "public-company CFOs",
+        "options": [
+          {
+            "label": "Influence Stock Price",
+            "pct": 93.5
+          },
+          {
+            "label": "Outside Pressure to Hit Earnings Benchmarks",
+            "pct": 92.9
+          },
+          {
+            "label": "Inside Pressure to Hit Benchmarks",
+            "pct": 91
+          },
+          {
+            "label": "Executive Compensation Incentives",
+            "pct": 88.6
+          },
+          {
+            "label": "Fear Adverse Career Consequences",
+            "pct": 80.4
+          },
+          {
+            "label": "Avoid Violating Debt Covenants",
+            "pct": 72.5
+          },
+          {
+            "label": "Smooth Volatility in Reported Earnings",
+            "pct": 69.1
+          },
+          {
+            "label": "Believe Misrepresentation Goes Undetected",
+            "pct": 60.1
+          },
+          {
+            "label": "Manager Overconfidence / Optimism",
+            "pct": 49.4
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table 14 · Top CFO Red Flags Signaling Earnings Misrepresentation",
+        "text": "Which observable financial-statement patterns do CFOs themselves rely on most to spot distorted earnings?",
+        "type": "evidence",
+        "total": 169,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "GAAP-CFO Divergence (58) · Peer Gap (40)",
+          "scoreText": "Open-Ended CFO Diagnostic Signals",
+          "verdict": "Cash-Flow Divergence & Peer Outliers Lead Red Flags",
+          "tone": "agree",
+          "summary": "Top free-text red flags (public CFOs): GAAP vs cash-flow divergence (58 mentions), peer deviations (40), always hitting targets (29), special items (28).",
+          "metaRight": "Table 14 · Accruals 25, Smoothness 24"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Corporate Culture: Evidence from the Field",
+    "url": "https://people.duke.edu/~charvey/Research/Published_Papers/P159_Corporate_culture_evidence.pdf",
+    "date": "November 1, 2022",
+    "panel": "Corporate Financial Executives (Graham et al.)",
+    "discipline": "Business, Finance & Accounting",
+    "cohort": "North American CEOs & CFOs (N = 1,348 executives across public & private firms)",
+    "source": "Graham, Harvey, Grennan & Rajgopal (2022, Journal of Financial Economics, N = 1,348)",
+    "sourceType": "practitioner",
+    "topics": [
+      "Corporate Culture",
+      "M&A",
+      "Compensation",
+      "Short-Termism",
+      "Corporate Ethics"
+    ],
+    "questions": [
+      {
+        "label": "Table 4 (Q2 & Q4c) · Does Corporate Culture Directly Affect Firm Value?",
+        "text": "Share of 1,335 North American CEOs and CFOs rating corporate culture as Important (25.4%) or Very Important (65.5%) in driving firm value; 78.5% rank it a Top-5 value driver and 91.9% (N = 1,104) say improving culture increases firm value.",
+        "type": "categorical",
+        "total": 1335,
+        "options": [
+          {
+            "label": "Important or Very Important (90.9%)",
+            "pct": 90.9
+          },
+          {
+            "label": "Moderately / Not Important (9.1%)",
+            "pct": 9.1
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table 4 (Q11) · M&A Target Culture Clash: Offer Discount or Walk Away? (N = 1,000)",
+        "text": "When evaluating a potential M&A acquisition target whose corporate culture is misaligned with the buyer's culture, what share of executives walk away completely vs. demand a valuation discount?",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 1000,
+        "cohort": "North American executives (N = 1,000)",
+        "options": [
+          {
+            "label": "Would walk away / make NO offer (53.6%)",
+            "pct": 53.6
+          },
+          {
+            "label": "Discount offer price by 20% (13.8%)",
+            "pct": 13.8
+          },
+          {
+            "label": "Discount offer price by 10% (10.5%)",
+            "pct": 10.5
+          },
+          {
+            "label": "Make the SAME offer price anyway (10.3%)",
+            "pct": 10.3
+          },
+          {
+            "label": "Discount offer price by 30% or more (8.8%)",
+            "pct": 8.8
+          },
+          {
+            "label": "Discount offer price by 5% (3.0%)",
+            "pct": 3
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table 1 Panel C · Formal Institutions Reinforcing (+1) vs. Working Against (-1) Culture",
+        "text": "Share of executives reporting each formal organizational lever reinforces their firm's desired culture (contrast: 17% say leadership and 17% say incentive compensation actively work AGAINST culture).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 1348,
+        "cohort": "North American CEOs & CFOs (N = 1,348)",
+        "options": [
+          {
+            "label": "Leadership Modeling (65% reinforce vs. 17% work against)",
+            "pct": 65
+          },
+          {
+            "label": "Hiring, Firing & Promotion Practices (52% reinforce vs. 13% against)",
+            "pct": 52
+          },
+          {
+            "label": "Incentive Compensation (50% reinforce, 33% neutral, 17% work against)",
+            "pct": 50
+          },
+          {
+            "label": "Corporate Governance & Board (48% reinforce vs. 9% against)",
+            "pct": 48
+          },
+          {
+            "label": "Finance Function & Controls (43% reinforce vs. 7% against)",
+            "pct": 43
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table 1 Panel B & D · Cultural Norms Helping Value & Outcomes Most Affected",
+        "text": "Share of executives stating key cultural norms help value creation (top items) and outcomes on which culture exerts a Moderate or Big effect (Compliance 77%, Financial Reporting Quality 69%, Tax Aggressiveness 35%).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 1348,
+        "cohort": "North American CEOs & CFOs (N = 1,348)",
+        "options": [
+          {
+            "label": "Outcome: Compliance with Rules/Laws (77% moderate/big effect: 30%+47%)",
+            "pct": 77
+          },
+          {
+            "label": "Norm Helping Value: Trust Among Employees (76%)",
+            "pct": 76
+          },
+          {
+            "label": "Outcome: Financial Reporting Quality (69% moderate/big effect: 33%+36%)",
+            "pct": 69
+          },
+          {
+            "label": "Norm Helping Value: Coordination & Teamwork (67%)",
+            "pct": 67
+          },
+          {
+            "label": "Norm Helping Value: Long-Term Decision-Making Orientation (63%)",
+            "pct": 63
+          },
+          {
+            "label": "Norm Helping Value: Goal Agreement (62%) & Psychological Safety (54%)",
+            "pct": 62
+          },
+          {
+            "label": "Outcome: Tax Aggressiveness (35% moderate/big effect: 25%+10%)",
+            "pct": 35
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table 5 (Q8) · Higher-NPV Long-Term Project vs. Short-Term Cash-Flow Project (N = 1,025)",
+        "text": "When forced to choose between Project A (higher NPV, slower near-term cash flows) and Project B (lower NPV, boosts short-term earnings), 59.4% pick Project A (80.0% cite culture) while 40.6% pick short-term Project B.",
+        "type": "categorical",
+        "total": 1025,
+        "options": [
+          {
+            "label": "Choose higher-NPV long-term Project A (59.4%)",
+            "pct": 59.4
+          },
+          {
+            "label": "Choose lower-NPV short-term Project B (40.6%)",
+            "pct": 40.6
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table 5 (Q10) · Does Ineffective Culture Increase Unethical or Illegal Behavior? (N = 1,126)",
+        "text": "Share of 1,126 executives answering YES that an ineffective corporate culture leads employees to act unethically or even illegally (while 55.5% in Q12 say effective culture curbs quarter-end project-delay myopia).",
+        "type": "categorical",
+        "total": 1126,
+        "options": [
+          {
+            "label": "Yes — Ineffective culture raises unethical/illegal acts (84.5%)",
+            "pct": 84.5
+          },
+          {
+            "label": "No (15.5%)",
+            "pct": 15.5
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Corporate Finance in Europe: Confronting Theory with Practice",
+    "url": "https://repub.eur.nl/pub/1111/ERS%202004%20002%20F&A.pdf",
+    "date": "January 1, 2004",
+    "panel": "Corporate Financial Executives (Graham et al.)",
+    "discipline": "Business, Finance & Accounting",
+    "cohort": "European CFOs (N = 313: 68 UK, 52 NL, 132 Germany, 61 France) benchmarked vs. 392 U.S. CFOs",
+    "source": "Brounen, de Jong & Koedijk (2004, Financial Management / ERIM, N = 313 Europe vs. 392 U.S.)",
+    "sourceType": "practitioner",
+    "topics": [
+      "Capital Budgeting",
+      "CAPM",
+      "Capital Structure",
+      "Corporate Governance",
+      "International Finance"
+    ],
+    "questions": [
+      {
+        "label": "Table 2 · Payback Period vs. DCF Adoption Across UK, Netherlands, Germany, France & U.S.",
+        "text": "Percent of CFOs always or almost always using Payback Period (UK 69.2%, NL 64.7%, FR 50.9%, GER 50.0% vs. US 56.7%) and NPV (NL 70.0%, GER 47.6%, UK 47.0%, FR 35.1% vs. US 74.9%; IRR: US 75.6%, NL 56.0%, UK 53.1%, FR 44.1%, GER 42.2%).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 313,
+        "cohort": "UK (68), Netherlands (52), Germany (132), France (61)",
+        "options": [
+          {
+            "label": "Payback Period — UK (69.2% vs. NPV 47.0%)",
+            "pct": 69.2
+          },
+          {
+            "label": "Payback Period — Netherlands (64.7% vs. NPV 70.0%)",
+            "pct": 64.7
+          },
+          {
+            "label": "Payback Period — France (50.9% vs. NPV 35.1%)",
+            "pct": 50.9
+          },
+          {
+            "label": "Payback Period — Germany (50.0% vs. NPV 47.6%)",
+            "pct": 50
+          },
+          {
+            "label": "NPV — Netherlands (70.0%, closest to U.S. 74.9%)",
+            "pct": 70
+          },
+          {
+            "label": "NPV — Germany (47.6%) & UK (47.0%)",
+            "pct": 47.6
+          },
+          {
+            "label": "NPV — France (35.1%; IRR 44.1%; Real Options 53.1%)",
+            "pct": 35.1
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table 3 & Table 5 · CAPM Usage & Company-Wide vs. Risk-Matched Discount Rates",
+        "text": "Share of CFOs using CAPM to estimate cost of equity across countries (private European firms instead rely on \"whatever investors tell us\": NL 44.8%, GER 39.2%, FR 34.4%, UK 18.8% vs. US 13.9%).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 313,
+        "cohort": "European (N = 313) & U.S. (N = 392) CFOs",
+        "options": [
+          {
+            "label": "CAPM Used — U.S. Benchmark (73.5%)",
+            "pct": 73.5
+          },
+          {
+            "label": "CAPM Used — Netherlands (55.6%)",
+            "pct": 55.6
+          },
+          {
+            "label": "CAPM Used — United Kingdom (47.1%)",
+            "pct": 47.1
+          },
+          {
+            "label": "CAPM Used — France (45.2%)",
+            "pct": 45.2
+          },
+          {
+            "label": "CAPM Used — Germany (34.0%)",
+            "pct": 34
+          },
+          {
+            "label": "Project Risk-Matched Overseas Discount Rate (US 51.0% vs. EU 23.7%-27.3%)",
+            "pct": 27.3
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table 7 · Capital Structure Drivers Across Europe vs. U.S. (% Important / Very Important)",
+        "text": "Financial flexibility is the #1 debt factor across all 5 countries; corporate tax advantage matters less in Europe (especially Germany 21.1% vs. U.S. 44.9%), while Jensen free-cash-flow agency (<=7.3%) and employee bargaining (<=0.9%) are rejected.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 313,
+        "cohort": "European (N = 313) & U.S. (N = 392) CFOs",
+        "options": [
+          {
+            "label": "Financial Flexibility (US 59.4%, NL 51.1%, UK 50.0%, GER 47.8%, FR 37.3%)",
+            "pct": 51.1
+          },
+          {
+            "label": "Credit Rating (US 57.1%, GER 38.6%, NL 34.0%, FR 30.2%, UK 27.4%)",
+            "pct": 38.6
+          },
+          {
+            "label": "Earnings / Cash-Flow Volatility (NL 42.6%, UK 35.5%, FR 34.8%, GER 31.0%)",
+            "pct": 42.6
+          },
+          {
+            "label": "Interest Tax Advantage of Debt (US 44.9%, NL 37.5%, UK 30.2%, GER 21.1%)",
+            "pct": 37.5
+          },
+          {
+            "label": "Bankruptcy Costs (UK 30.2%, NL 27.1%, FR 24.1% vs. GER 7.1%)",
+            "pct": 30.2
+          },
+          {
+            "label": "Jensen Free-Cash-Flow Discipline (<=7.3% everywhere; Employee bargaining <=0.9%)",
+            "pct": 7.3
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table 1 & Fig. 1B · Shareholder vs. Stakeholder Primacy & Target Debt Ratios",
+        "text": "Anglo-Dutch CFOs strongly prioritize shareholder wealth maximization (UK 90%, Netherlands 87%), whereas Continental CFOs balance multiple stakeholders (Germany 53%, France 53%); strict/flexible target debt ratios also vary (US 81% vs. FR 35%).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 313,
+        "cohort": "European CFOs (UK 68, NL 52, GER 132, FR 61)",
+        "options": [
+          {
+            "label": "Shareholder Wealth Primacy — United Kingdom (90%)",
+            "pct": 90
+          },
+          {
+            "label": "Shareholder Wealth Primacy — Netherlands (87%)",
+            "pct": 87
+          },
+          {
+            "label": "Shareholder Wealth Primacy — Germany & France (53% each)",
+            "pct": 53
+          },
+          {
+            "label": "Maintains Target Debt Ratio — Netherlands (73%) & Germany (70%)",
+            "pct": 73
+          },
+          {
+            "label": "Maintains Target Debt Ratio — United Kingdom (59%) & France (35%)",
+            "pct": 59
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "What Do Private Equity Firms Say They Do?",
+    "url": "https://www.hbs.edu/ris/Publication%20Files/15-081_9baffe73-8ec2-404f-9d62-ee0d825ca5b5.pdf",
+    "date": "September 1, 2016",
+    "panel": "Private Equity & Venture Capital Investors (Gompers et al.)",
+    "discipline": "Business, Finance & Accounting",
+    "cohort": "79 private equity firms (> $750B combined AUM; mean $9.55B)",
+    "source": "Gompers, Kaplan & Mukharlyamov (2016, Journal of Financial Economics, N = 79 PE Firms)",
+    "sourceType": "practitioner",
+    "topics": [
+      "Private Equity",
+      "LBO",
+      "Valuation",
+      "DCF vs Multiples",
+      "Corporate Governance"
+    ],
+    "questions": [
+      {
+        "label": "Table 5a · Deal Evaluation Metrics Used in LBO Models (% of Deals, N = 67 Firms)",
+        "text": "Average percentage of buyout deals in which PE investors evaluate transactions using each metric. Multiple of Invested Capital (94.8%) and Gross IRR (92.7%) dominate; textbook CAPM/WACC DCF is used in only 10.9% of deals (median 0%).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 67,
+        "cohort": "private equity deal teams (N = 67)",
+        "options": [
+          {
+            "label": "Multiple of Invested Capital / MOIC (94.8% of deals; median 100%)",
+            "pct": 94.8
+          },
+          {
+            "label": "Gross Internal Rate of Return / IRR (92.7% of deals; median 100%)",
+            "pct": 92.7
+          },
+          {
+            "label": "Comparable Company EBITDA Multiples (71.7% of deals; median 100%)",
+            "pct": 71.7
+          },
+          {
+            "label": "Free Cash Flow Return to Equity (43.8% of deals)",
+            "pct": 43.8
+          },
+          {
+            "label": "WACC-Based Discounted Cash Flow / DCF (10.9% of deals; median 0%)",
+            "pct": 10.9
+          },
+          {
+            "label": "Adjusted Present Value / APV DCF (9.3% of deals; median 0%)",
+            "pct": 9.3
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table 7a · Methods Used to Estimate Terminal / Exit Value (N = 67 Firms)",
+        "text": "How private equity firms calculate terminal exit value at the end of a typical 5-year buyout forecast horizon.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 67,
+        "cohort": "private equity firms (N = 67)",
+        "options": [
+          {
+            "label": "Comparable Public Company Multiples (81.4%)",
+            "pct": 81.4
+          },
+          {
+            "label": "Comparable M&A Transaction Multiples (71.4%)",
+            "pct": 71.4
+          },
+          {
+            "label": "Gordon Growth / Perpetuity DCF Method (27.3%)",
+            "pct": 27.3
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Tables 8a, 9, 10 & 12 · PE Return Targets (27% IRR / 2.85x MOIC), Leverage & LP Benchmarks",
+        "text": "What hurdle IRRs, equity multiples, closing leverage, and LP performance benchmarks drive LBO underwriting?",
+        "type": "evidence",
+        "total": 62,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "27.0% IRR · 2.85x MOIC · 3.9x D/EBITDA",
+          "scoreText": "55.7% D/C · LP Rank: Net MOIC 38.1%",
+          "verdict": "High Absolute Hurdle Rates & ~60% Median Leverage",
+          "tone": "strong",
+          "summary": "Mean targets are 27.0% Gross IRR (25% med) & 2.85x MOIC (2.5x med); closing leverage is 55.7% D/C (3.9x D/EBITDA). Top LP yardstick: Net MOIC (38.1%).",
+          "metaRight": "Tables 8-12 · Risk adj 86.2%"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 13a · Factors Determining LBO Capital Structure & Debt Capacity (N = 64 Firms)",
+        "text": "Share of PE firms rating each consideration important in setting buyout debt levels (% of firms). Market credit conditions and debt serviceability outweigh classic Jensen (1989) operational discipline (39.1%).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 64,
+        "cohort": "private equity firms (N = 64)",
+        "options": [
+          {
+            "label": "Portfolio Company Industry Characteristics (96.9%)",
+            "pct": 96.9
+          },
+          {
+            "label": "Current Interest Rates & Cash-Flow Debt Service Ability (95.3%)",
+            "pct": 95.3
+          },
+          {
+            "label": "Tax Benefits vs. Financial Distress Trade-Off (67.2%)",
+            "pct": 67.2
+          },
+          {
+            "label": "Raise As Much Debt As Debt Markets Will Bear (65.6%)",
+            "pct": 65.6
+          },
+          {
+            "label": "Operational Discipline Imposed by Leverage (39.1%)",
+            "pct": 39.1
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Tables 14, 16 & 18 · Governance, Active Advising & CEO Replacement",
+        "text": "How concentrated is PE equity ownership and how frequently do sponsors replace portfolio CEOs?",
+        "type": "evidence",
+        "total": 79,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "79.6% PE Equity · 87.5% Active · 33.3% Replace CEO",
+          "scoreText": "15.2% Mgmt Equity · 57.8% Recruit Own Mgmt",
+          "verdict": "Hands-On Governance & Active Management Upgrades",
+          "tone": "strong",
+          "summary": "PE holds 79.6% equity (CEO 8.0%, mgmt 7.2%), advises 87.5% of deals, replaces CEOs post-close in 33.3%, and recruits own team in 57.8% (31% pre / 50% post).",
+          "metaRight": "Tables 14, 16, 18 · Active PE model"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 22a · Sources of Value Creation in Closed Buyout Deals (N = 71 Firms)",
+        "text": "Share of PE investors identifying each lever as an important driver of portfolio company value creation (% of firms). Operational engineering and growth surpass financial leverage and multiple expansion.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 71,
+        "cohort": "private equity firms (N = 71)",
+        "options": [
+          {
+            "label": "Underlying Business / Revenue Growth (100.0%)",
+            "pct": 100
+          },
+          {
+            "label": "Operational & Cost Improvements (97.2%)",
+            "pct": 97.2
+          },
+          {
+            "label": "Financial Leverage / Debt Paydown (76.1%)",
+            "pct": 76.1
+          },
+          {
+            "label": "Industry-Wide Multiple Expansion (64.8%)",
+            "pct": 64.8
+          },
+          {
+            "label": "Opportunistic Refinancing (36.6%)",
+            "pct": 36.6
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Tables 19 & 20 · Deal Sourcing Funnel (6.1% Close Rate) & Proprietary Deal Flow",
+        "text": "What fraction of screened buyout opportunities reach closing, and where do closed PE deals originate?",
+        "type": "evidence",
+        "total": 71,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "6.1% Close Rate (4.0% Median) · 47.9% Proprietary",
+          "scoreText": "100% Screened -> 61.8% IC -> 23.7% DD -> 6.1% Closed",
+          "verdict": "Selective Funnel Split Between Self-Sourced & IB Deals",
+          "tone": "agree",
+          "summary": "Per 100 screened deals, 23.7 enter DD, 13.6 reach LOI, and 6.1 close (4% med). Sources: 35.6% proactive self-sourced, 33.3% IB, 8.6% brokers, 7.4% inbound.",
+          "metaRight": "Tables 19-20 · N = 71 firms"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "How Do Venture Capitalists Make Decisions?",
+    "url": "https://www.nber.org/system/files/working_papers/w22587/w22587.pdf",
+    "date": "January 1, 2020",
+    "panel": "Private Equity & Venture Capital Investors (Gompers et al.)",
+    "discipline": "Business, Finance & Accounting",
+    "cohort": "885 institutional venture capitalists across 681 VC firms globally (mean ~560 per table)",
+    "source": "Gompers, Gornall, Kaplan & Strebulaev (2020, Journal of Financial Economics, N = 885 VCs)",
+    "sourceType": "practitioner",
+    "topics": [
+      "Venture Capital",
+      "Startups",
+      "Valuation",
+      "Deal Selection",
+      "Unicorns"
+    ],
+    "questions": [
+      {
+        "label": "Table 7 · \"Jockey vs. Horse\": Founding Team vs. Business Model in Deal Selection (N = 558)",
+        "text": "Percent of VCs ranking each factor as the SINGLE MOST IMPORTANT criterion when choosing startup investments (overall 95% mark Team important; 47% name Team #1 overall — rising to 53% in early-stage VC — vs. just 1% for Valuation).",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 558,
+        "cohort": "institutional VCs (N = 558)",
+        "options": [
+          {
+            "label": "Founding Management Team (47% #1; 95% important; 53% early-stage)",
+            "pct": 47
+          },
+          {
+            "label": "VC Firm Fit (14% #1; 50% important)",
+            "pct": 14
+          },
+          {
+            "label": "Product / Technology (13% #1; 74% important)",
+            "pct": 13
+          },
+          {
+            "label": "Business Model / Unit Economics (10% #1; 83% important)",
+            "pct": 10
+          },
+          {
+            "label": "Total Addressable Market (8% #1; 68% important)",
+            "pct": 8
+          },
+          {
+            "label": "Industry (6% #1; 31% important)",
+            "pct": 6
+          },
+          {
+            "label": "Ability to Add Value (2% #1) & Valuation (1% #1; 56% important)",
+            "pct": 3
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Tables 26 & 27 · Post-Mortem: Team Dominates Both Successful (56%) and Failed (55%) Deals",
+        "text": "Even retrospectively looking at outcomes, VCs rank Management Team as the #1 factor behind investment successes (56% #1, 96% important; Luck 56% imp / 6% #1; Timing 67% imp / 12% #1) AND failures (55% #1, 92% important).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 513,
+        "cohort": "institutional VCs (N = 513 success / 511 failure)",
+        "options": [
+          {
+            "label": "Success #1 Factor: Management Team (96% imp, 56% #1; Early 64%)",
+            "pct": 56
+          },
+          {
+            "label": "Failure #1 Factor: Management Team (92% imp, 55% #1; Early 60%)",
+            "pct": 55
+          },
+          {
+            "label": "Success Factors Marked Important: Timing (67%) & Industry (59%)",
+            "pct": 67
+          },
+          {
+            "label": "Success Factors Marked Important: Luck (56%) & Board (29%)",
+            "pct": 56
+          },
+          {
+            "label": "Failure Factors Marked Important: Industry (58%), Business Model (57%) & Timing (49%)",
+            "pct": 58
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Tables 10, 12, 13 & 14 · VC Financial Metrics, \"Gut\" Decisions (44%) & Required Hurdles",
+        "text": "VCs emphasize Cash-on-Cash MOIC (63%) and IRR (42%) over NPV (22%) — while 9% use NO financial metrics (17% at early-stage) and 44% often make \"gut\" decisions. Only 11% quantitatively analyze historical portfolio performance.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 550,
+        "cohort": "institutional VCs (mean required 31% IRR / 5.5x MOIC)",
+        "options": [
+          {
+            "label": "Use Cash-on-Cash Return / MOIC (63%)",
+            "pct": 63
+          },
+          {
+            "label": "Often Make Investment Decisions Based on \"Gut\" Feel (44%)",
+            "pct": 44
+          },
+          {
+            "label": "Use Internal Rate of Return / IRR (42%; Mean target IRR 31%, med 30%)",
+            "pct": 42
+          },
+          {
+            "label": "Use Net Present Value / NPV (22%)",
+            "pct": 22
+          },
+          {
+            "label": "Quantitatively Analyze Past Deal Performance vs. Projections (11%)",
+            "pct": 11
+          },
+          {
+            "label": "Use NO Financial Valuation Metrics At All (9% overall; 17% early-stage)",
+            "pct": 9
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table 16 · Were Late-Stage Startups & \"Unicorns\" Overvalued?",
+        "text": "Overwhelming VC consensus that unicorns ($1B+ private startups) were overvalued at the time of the survey — shared identically even by the unicorn investors themselves (92%).",
+        "type": "categorical",
+        "total": 540,
+        "options": [
+          {
+            "label": "Yes — Unicorns are overvalued (91%; 92% among unicorn investors)",
+            "pct": 91
+          },
+          {
+            "label": "Fairly valued or undervalued (9%)",
+            "pct": 9
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Tables 5, 6 & 25 · Sourcing Channels (Only 10% Cold Inbound), Funnel & Value Drivers",
+        "text": "Of 200 startups considered, VCs meet 50, advance 20 to partners, conduct DD on 12, issue 5.5 term sheets, and close 4.0 (~1% funnel in 4/200). Deal selection (49%) outranks value-add (27%) and deal flow (23%) as #1 value driver.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 446,
+        "cohort": "institutional VCs (N = 446)",
+        "options": [
+          {
+            "label": "Deal Source: Professional Network (31%)",
+            "pct": 31
+          },
+          {
+            "label": "Deal Source: Proactively Self-Generated (28%; 42% late-stage)",
+            "pct": 28
+          },
+          {
+            "label": "Deal Source: Other Investor Referrals (20%) & Portfolio Cos (8%)",
+            "pct": 20
+          },
+          {
+            "label": "Deal Source: Cold Inbound from Founders (10%) & Quant (2%)",
+            "pct": 10
+          },
+          {
+            "label": "#1 Value Creation Pillar: Deal Selection (49% vs. Value-Add 27%, Sourcing 23%)",
+            "pct": 49
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Tables 17, 22, 30 & 31 · Contract Terms, Post-Deal Value-Add & Weekly Time Allocation",
+        "text": "Standard VC term-sheet protections (Pro-rata 81%, Participation 53%, Redemption 45%), active post-deal support across a 54.7 hr/week workweek (18.3 hrs advising, 15.2 hrs sourcing, 4.8 board seats), and 74% individual carry attribution.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 444,
+        "cohort": "institutional VCs (N = 444)",
+        "options": [
+          {
+            "label": "Post-Deal Value Add: Strategic Guidance (87%)",
+            "pct": 87
+          },
+          {
+            "label": "Term Sheet Usage: Pro-Rata Follow-On Rights (81%)",
+            "pct": 81
+          },
+          {
+            "label": "Post-Deal Value Add: Connect Investors (72%) & Customers (69%)",
+            "pct": 72
+          },
+          {
+            "label": "Operational Guidance (65%), Hire Board (58%) & Hire Staff (46%)",
+            "pct": 65
+          },
+          {
+            "label": "Investor-Friendly Terms: Participation (53%), Redemption (45%), >=2x Liq Pref (19%)",
+            "pct": 53
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Behind the Scenes: The Corporate Governance Preferences of Institutional Investors",
+    "url": "http://abfer.org/media/abfer-events-2015/annual-conference/corporate-finance/behind-the-scenes-the-corporate-governance-preferences-of-institutional-investors.pdf",
+    "date": "December 1, 2016",
+    "panel": "Institutional Investors (Governance & Climate)",
+    "discipline": "Business, Finance & Accounting",
+    "cohort": "Global institutional investors (N = 143 funds, pension plans & asset managers)",
+    "source": "McCahery, Sautner & Starks (2016, Journal of Finance, N = 143 Institutional Investors)",
+    "sourceType": "practitioner",
+    "topics": [
+      "Corporate Governance",
+      "Shareholder Activism",
+      "Institutional Investors",
+      "Proxy Advisors",
+      "Exit vs Voice"
+    ],
+    "questions": [
+      {
+        "label": "Table II · Voice vs. Exit Governance Channels Used in the Past 5 Years (N = 142)",
+        "text": "Share of institutional investors using each engagement (\"Voice\") or divestment (\"Exit\") mechanism over the prior five years. Private behind-the-scenes discussions (63%) top formal votes and public activism; Table III confirms Exit and Voice are complements (+1.70***).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 142,
+        "cohort": "institutional investors (N = 142)",
+        "options": [
+          {
+            "label": "Behind-the-Scenes Discussions with Management (63%)",
+            "pct": 63
+          },
+          {
+            "label": "Voting Against Management on Proposals (53%)",
+            "pct": 53
+          },
+          {
+            "label": "Exit / Selling Shares Over Dissatisfaction with Performance (49%)",
+            "pct": 49
+          },
+          {
+            "label": "Behind-the-Scenes Discussions with Board of Directors (45%)",
+            "pct": 45
+          },
+          {
+            "label": "Exit / Selling Shares Over Corporate Governance (39%)",
+            "pct": 39
+          },
+          {
+            "label": "Proposing Specific Action to Management (35%)",
+            "pct": 35
+          },
+          {
+            "label": "Aggressively Questioning Management on Earnings Calls (30%)",
+            "pct": 30
+          },
+          {
+            "label": "Criticizing at AGM (18%), Shareholder Proposal (16%), Lawsuit (15%), Media (13%)",
+            "pct": 18
+          },
+          {
+            "label": "Took No Governance Actions in Past 5 Years (19%)",
+            "pct": 19
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Tables III & IV · Engagement Prior to Exit (78%) & When Threat of Exit Disciplines Management",
+        "text": "Among exiters (n = 89), 78% try behind-the-scenes engagement before selling (27% often, 51% sometimes, 22% never). On whether threat of exit works (n = 105): 42% Yes, 34% No, 24% Don't Know — working best when other investors also sell (72%) and executives hold high equity (70%).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 105,
+        "cohort": "institutional investors (N = 89-105)",
+        "options": [
+          {
+            "label": "Engage Behind the Scenes Before Exiting (78%: 27% often, 51% sometimes)",
+            "pct": 78
+          },
+          {
+            "label": "Exit Threat Effective When Other Investors Sell Too (72%, mean 3.87/5)",
+            "pct": 72
+          },
+          {
+            "label": "Exit Threat Effective When Management Owns Significant Equity (70%, mean 3.76)",
+            "pct": 70
+          },
+          {
+            "label": "Exit Threat Effective When Firm Has Other Large Blockholders (67%, mean 3.69)",
+            "pct": 67
+          },
+          {
+            "label": "Overall Believe Threat of Exit Disciplines Management (42% Yes vs. 34% No)",
+            "pct": 42
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table VI · Governance & Strategic Failures Triggering Shareholder Activism (N = 55-57)",
+        "text": "Share of engaged institutional investors reporting each issue triggers activist intervention (% rating trigger likely/very likely). Governance, strategy, fraud, and excessive executive pay tie near 90%.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 57,
+        "cohort": "active institutional investors (N = 55-57)",
+        "options": [
+          {
+            "label": "Accounting Fraud / Irregularities (89%)",
+            "pct": 89
+          },
+          {
+            "label": "Poor Corporate Strategy (89%)",
+            "pct": 89
+          },
+          {
+            "label": "Inadequate Corporate Governance (88%; 81% Top-4 trigger)",
+            "pct": 88
+          },
+          {
+            "label": "Excessive Executive Compensation (88%)",
+            "pct": 88
+          },
+          {
+            "label": "Large Diversifying Acquisition / Value-Destroying M&A (82%)",
+            "pct": 82
+          },
+          {
+            "label": "Large Equity Issuance / Dilution (82%)",
+            "pct": 82
+          },
+          {
+            "label": "Poor Absolute (80%) or Peer-Relative Performance (79%) & Related-Party Deals (79%)",
+            "pct": 80
+          },
+          {
+            "label": "Socially Irresponsible Behavior (72%) & Low Payouts With Excess Cash (71%)",
+            "pct": 72
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table V · Major Impediments Limiting Shareholder Activism",
+        "text": "Percent rating each friction as important (4-5 on 1-5 scale) in holding back formal shareholder activism.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 143,
+        "cohort": "institutional investors (N = 143)",
+        "options": [
+          {
+            "label": "Expected Benefits Too Small Relative to Costs (61%)",
+            "pct": 61
+          },
+          {
+            "label": "Equity Stake Too Small to Influence Outcome (61%; 51% Top-4)",
+            "pct": 61
+          },
+          {
+            "label": "Limited Internal Personnel / Engagement Bandwidth (54%; 56% Top-4)",
+            "pct": 54
+          },
+          {
+            "label": "Holdings Spread Across Too Many Portfolio Firms (45%)",
+            "pct": 45
+          },
+          {
+            "label": "Management / Insider Voting Control Blocks Change (45%)",
+            "pct": 45
+          },
+          {
+            "label": "Regulatory \"Acting-in-Concert\" Legal Restrictions (44%)",
+            "pct": 44
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Tables VII & VIII · Proxy Advisors: Usage (61%), Vote Quality (55%) & Conflicts (52%)",
+        "text": "Across 95-99 respondents, 61% subscribe to at least one proxy advisor (32% one, 28% >1, 39% none). A slim majority agree proxy advisors improve voting decisions (55%, mean 5.22/7), while 52% simultaneously agree they suffer from conflicts of interest (mean 5.29/7).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 99,
+        "cohort": "institutional investors (N = 95-99)",
+        "options": [
+          {
+            "label": "Use At Least One Proxy Advisory Firm (61%: 32% one, 28% multiple)",
+            "pct": 61
+          },
+          {
+            "label": "Agree Proxy Advisors Enable Better-Informed Voting (55%, mean 5.22/7)",
+            "pct": 55
+          },
+          {
+            "label": "Agree Proxy Advisors Have Conflicts of Interest (52%, mean 5.29/7)",
+            "pct": 52
+          },
+          {
+            "label": "Agree Recommendations Are Too Standardized (30%) & Should Be Regulated (22%)",
+            "pct": 30
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "What Do You Think About Climate Finance?",
+    "url": "https://doi.org/10.1016/j.jfineco.2021.08.004",
+    "date": "August 8, 2021",
+    "panel": "Institutional Investors (Governance & Climate)",
+    "discipline": "Business, Finance & Accounting",
+    "cohort": "861 finance academics (55%), private-sector practitioners (36%) & regulators/central bankers (9%)",
+    "source": "Stroebel & Wurgler (2021, Journal of Financial Economics, N = 861 Finance Experts)",
+    "sourceType": "academic",
+    "topics": [
+      "Climate Finance",
+      "Asset Pricing",
+      "Transition Risk",
+      "Social Discount Rate",
+      "Carbon Pricing"
+    ],
+    "questions": [
+      {
+        "label": "Table 2 · Horizon Flip: 5-Year Regulatory Risk (#1) vs. 30-Year Physical Climate Risk (#1)",
+        "text": "Mean importance rank across 5 climate risk categories (1 = Most Important to 5 = Least Important; N = 861). Regulatory/transition risk dominates the 5-year horizon (1.9), whereas physical climate risk takes #1 over 30 years (2.2).",
+        "type": "rating",
+        "total": 861,
+        "cohort": "finance faculty, practitioners & central bank economists (lower rank = more important)",
+        "rating": {
+          "mean": 2.05,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1 = Most important",
+          "midLabel": "3 = Middle rank",
+          "maxLabel": "5 = Least important",
+          "maj": "Strong Agree",
+          "groups": [
+            {
+              "label": "Next 5 Yrs: Regulatory Risk (#1, rank 1.9; Stakeholder 2.9, Physical 3.1)",
+              "mean": 1.9
+            },
+            {
+              "label": "Next 30 Yrs: Physical Risk (#1, rank 2.2; Regulatory 2.6, Tech 3.0)",
+              "mean": 2.2
+            }
+          ]
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 3 · Do Asset Markets Underprice Climate Risk? (20:1 Equities, 67:1 Real Estate)",
+        "text": "Share answering \"Not enough\" (underpriced) vs. \"Too much\" (overpriced): Stocks 60% vs 3% (20:1 ratio; Private sector 73% vs Faculty 51%), Real Estate 67% vs 1% (67:1), Insurance 42% vs 2% (21:1).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 861,
+        "cohort": "finance faculty (55%), practitioners (36%) & regulators (9%)",
+        "options": [
+          {
+            "label": "Real Estate Underprices Climate Risk — Pooled (67% vs. 1% too much, 21% RE correct)",
+            "pct": 67
+          },
+          {
+            "label": "Stock Markets Underprice Climate Risk — Pooled (60% vs. 3% too much, 21% correct)",
+            "pct": 60
+          },
+          {
+            "label": "Stock Markets Underprice — Private Sector (73%) vs. Faculty (51%)",
+            "pct": 73
+          },
+          {
+            "label": "Insurance Markets Underprice Climate Risk — Pooled (42% vs. 2% too much, 25% correct)",
+            "pct": 42
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table 4 · Climate Beta Debate: When Do Mitigation Investments Pay Off? (N = 861)",
+        "text": "Tests Nordhaus (pays off in good economic times -> positive risk premium) vs. Barro/Weitzman (bad times -> negative hedge premium). 55% expect payoffs independent of business cycles; 32% say good times vs. 13% bad times (2.5:1 Nordhaus tilt; median 50-yr social discount rates 4% risk-free / 7% uncertain = 3% climate risk premium).",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 861,
+        "cohort": "finance experts (N = 861)",
+        "options": [
+          {
+            "label": "Equally in Good and Bad Economic Times (55% pooled; 59% Europe)",
+            "pct": 55
+          },
+          {
+            "label": "Primarily in Good Economic Times — Positive Risk Premium (32% pooled; 43% Asia)",
+            "pct": 32
+          },
+          {
+            "label": "Primarily in Bad Economic Times — Disaster Hedge (13% pooled; 19% Public Sector)",
+            "pct": 13
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table 5 · Most Powerful Forces Moving Firms to Cut Carbon Footprints (% Top-3)",
+        "text": "Respondents picked up to 3 mechanisms most likely to drive corporate decarbonization. Carbon taxes (52%) and institutional investors (48%; #1 at 56% among private sector) lead; corporate voluntary pledges score 0%.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 861,
+        "cohort": "pooled sample (N = 861)",
+        "options": [
+          {
+            "label": "Carbon Taxes & Emissions Trading (52% pooled; 65% public sector, 37% private)",
+            "pct": 52
+          },
+          {
+            "label": "Institutional Investor Pressure (48% pooled; 56% private sector #1)",
+            "pct": 48
+          },
+          {
+            "label": "Government Clean-Tech Subsidies (43%)",
+            "pct": 43
+          },
+          {
+            "label": "Customer Preferences (41% pooled; 53% private sector)",
+            "pct": 41
+          },
+          {
+            "label": "Non-Financial Regulation (27%) & Financial Regulation (22%)",
+            "pct": 27
+          },
+          {
+            "label": "Banks/Creditors (16%), Employees (6%), Retail Investors (5%) & Voluntary Pledges (0%)",
+            "pct": 16
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table 6 & Section 3.5 · Climate Research Priorities vs. Actual SSRN Finance Output (r = 0.85)",
+        "text": "Does academic SSRN finance research match what climate-finance experts consider the highest-priority topics?",
+        "type": "evidence",
+        "total": 861,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Spearman r = 0.85 (Insiders 0.91 · Public 0.52)",
+          "scoreText": "420 SSRN Papers vs. 861 Survey Votes",
+          "verdict": "Strong Overall Alignment, Systemic Risk & Insurance Lag",
+          "tone": "agree",
+          "summary": "Top survey topics match SSRN papers (r=0.85): Gov Incentives (35% vs 22% SSRN) & Asset Pricing (34% vs 36%), though Systemic Risk (28% vs 15%) lags.",
+          "metaRight": "Table 6 · Pearson r = 0.86"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "The Importance of Climate Risks for Institutional Investors",
+    "url": "https://doi.org/10.1093/rfs/hhz137",
+    "date": "March 1, 2020",
+    "panel": "Institutional Investors (Governance & Climate)",
+    "discipline": "Business, Finance & Accounting",
+    "cohort": "Global institutional investors (N = 439 CIOs, CEOs, PMs & ESG leads; 11% >$100B AUM)",
+    "source": "Krueger, Sautner & Starks (2020, Review of Financial Studies, N = 439 Institutional Investors)",
+    "sourceType": "practitioner",
+    "topics": [
+      "Climate Risk",
+      "Institutional Investors",
+      "Stranded Assets",
+      "ESG Engagement",
+      "Divestment"
+    ],
+    "questions": [
+      {
+        "label": "Figure 1A & Figure 2 · End-of-Century Temperature Expectations & Climate vs. Financial Risk Rank",
+        "text": "40% of institutional investors expect warming exceeding the 2°C Paris target (12% >3°C; only 3% expect zero rise). Yet in portfolio ranking (Fig 2A), traditional financial risks place #1 (51%) while climate risks rank 5th (10% #1, mean rank 4.0/6), despite 3.5-3.8/5 materiality (Fig 2B).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 439,
+        "cohort": "institutional investors (N = 439)",
+        "options": [
+          {
+            "label": "Rank Financial Risk #1 Risk Overall (51%, mean rank 2.2/6)",
+            "pct": 51
+          },
+          {
+            "label": "Expect Global Warming Exceeding 2°C Paris Target (40%; incl. 12% >3°C)",
+            "pct": 40
+          },
+          {
+            "label": "Rank Operating (15%) or Governance Risk (12%) as #1 Risk",
+            "pct": 15
+          },
+          {
+            "label": "Rank Climate Risk #1 Overall (10%, mean rank 4.0/6; Materiality 3.5-3.8/5)",
+            "pct": 10
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Figure 3 · Motivations for Incorporating Climate Risk (% Strongly Agree)",
+        "text": "Share of institutional investors selecting 5 (\"strongly agree\") on 1-5 scale for each motivation. Reputation protection (30%), moral obligation (27.5%), and fiduciary duty (27%) slightly edge pure return/risk benefits (25% / 24%).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 439,
+        "cohort": "institutional investors (N = 439)",
+        "options": [
+          {
+            "label": "Protects Firm Reputation (30.0% strongly agree)",
+            "pct": 30
+          },
+          {
+            "label": "Moral / Ethical Obligation (27.5% strongly agree)",
+            "pct": 27.5
+          },
+          {
+            "label": "Legal Obligation / Fiduciary Duty (27.0% strongly agree)",
+            "pct": 27
+          },
+          {
+            "label": "Beneficial to Investment Returns (25.0% strongly agree)",
+            "pct": 25
+          },
+          {
+            "label": "Reduces Overall Portfolio Risk (24.0%) & Tail Risk (21.0%)",
+            "pct": 24
+          },
+          {
+            "label": "Reflects Asset Owner Preferences (23.0%) & Attracts Flows (18.0%)",
+            "pct": 23
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Figure 4A & 5A · Climate Risk Management & Measurement Tools Adopted",
+        "text": "Actions taken in the past 5 years to manage portfolio climate risk (Fig 4A) and evaluate portfolio impact (Fig 5A: 47% measure carbon footprint & return impact, 39% run stress tests/scenarios). Divestment is the least favored active tool (20%).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 439,
+        "cohort": "institutional investors (N = 439)",
+        "options": [
+          {
+            "label": "Measure Carbon Footprint / Return Impact (47% evaluate; 38% actively manage)",
+            "pct": 47
+          },
+          {
+            "label": "Run Climate Scenario Analysis & Stress Tests (39%)",
+            "pct": 39
+          },
+          {
+            "label": "Analyze Stranded Asset Risk (35%) & General Diversification (34%)",
+            "pct": 35
+          },
+          {
+            "label": "ESG Integration (32%) & Reducing Portfolio Carbon Footprint (29%)",
+            "pct": 32
+          },
+          {
+            "label": "Incorporate Climate in Valuation Models (26%) & Hedge Climate Risk (25%)",
+            "pct": 26
+          },
+          {
+            "label": "Full Divestment from Fossil / Carbon-Intensive Assets (20%; Only 7% take no action)",
+            "pct": 20
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Figures 6A & 7 · Direct Portfolio-Firm Engagement on Climate Risk & Corporate Responses",
+        "text": "Share engaging companies over climate risks (43% hold management discussions, 30% vote against management, 29.8% submit proposals), and corporate response outcomes (71% responded in Fig 7A; vs. 29% did not respond).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 439,
+        "cohort": "institutional investors (N = 439)",
+        "options": [
+          {
+            "label": "Management Typically Responded to Climate Engagement (71% vs. 29% ignored)",
+            "pct": 71
+          },
+          {
+            "label": "Hold Discussions With Portfolio Firm Management (43%)",
+            "pct": 43
+          },
+          {
+            "label": "Propose Specific Climate Actions to Management (32%)",
+            "pct": 32
+          },
+          {
+            "label": "Vote Against Management (30.0%) & Submit Shareholder Proposals (29.8%)",
+            "pct": 30
+          },
+          {
+            "label": "If Resisted: Escalate Engagement (23%) or Divest (21%) vs. No Further Action (40%)",
+            "pct": 23
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table 6 & Figure 8A · Perceived Equity Overvaluation (Underpricing of Climate Risk) & Stranded Assets",
+        "text": "Across all industry sectors, mean equity mispricing exceeds 0 (+0.38 pooled on -2 too low to +2 too high scale), peaking around ~0.5 in Oil, Traditional Autos & Electric Utilities — yet only 25.1% rate Coal stranded-asset risk \"very high\".",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 439,
+        "cohort": "institutional investors (N = 439)",
+        "options": [
+          {
+            "label": "Stranded Asset Risk \"Very High\" — Coal Producers (25.1%)",
+            "pct": 25.1
+          },
+          {
+            "label": "Stranded Asset Risk \"Very High\" — Unconventional Oil / Tar Sands / Fracking (21.3%)",
+            "pct": 21.3
+          },
+          {
+            "label": "Stranded Asset Risk \"Very High\" — Conventional Oil Producers (16.7%)",
+            "pct": 16.7
+          },
+          {
+            "label": "Stranded Asset Risk \"Very High\" — Natural Gas (11.9%) & Iron/Steel (11.7%)",
+            "pct": 11.9
+          },
+          {
+            "label": "Stranded Asset Risk \"Very High\" — Conventional Electricity Producers (10.5%)",
+            "pct": 10.5
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Millionaires Speak: What Drives Their Personal Investment Decisions?",
+    "url": "https://www.nber.org/papers/w27969",
+    "date": "October 1, 2020",
+    "panel": "Asset Pricing Investor Field Tests (Choi et al.)",
+    "discipline": "Business, Finance & Accounting",
+    "cohort": "U.S. millionaire investors with >=$1M investable assets (N = 2,484: 1,662 quarterly + 822 one-off)",
+    "source": "Bender, Choi, Dyson & Robertson (NBER w27969 / JFE 2022, N = 2,484 U.S. Millionaires)",
+    "sourceType": "practitioner",
+    "topics": [
+      "Asset Pricing",
+      "Portfolio Choice",
+      "Active Management",
+      "Value vs Growth",
+      "Behavioral Finance"
+    ],
+    "questions": [
+      {
+        "label": "Table 3 · Top vs. Bottom Drivers of Total Portfolio Equity Share Among Millionaires (N = 1,662)",
+        "text": "Share rating each academic theory \"very or extremely important\" in setting total equity share (53.3% mean stock allocation). Financial advice, retirement horizon, personal return experience, rare disasters, and health costs outrank CCAPM, loss aversion, and habit.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 1662,
+        "cohort": "U.S. millionaire investors (N = 1,662)",
+        "options": [
+          {
+            "label": "Advice From Professional Financial Advisor (33.2%)",
+            "pct": 33.2
+          },
+          {
+            "label": "Years Left Until Retirement (25.8% employed; n = 670)",
+            "pct": 25.8
+          },
+          {
+            "label": "Personal Experience Investing in Stocks (23.6%) & Living Through Returns (22.9%)",
+            "pct": 23.6
+          },
+          {
+            "label": "Rare Disaster Risk (>10% GDP Drop; 22.9%)",
+            "pct": 22.9
+          },
+          {
+            "label": "Risk of Illness / Injury Expenses (20.0%) & Routine Cash Needs (19.3%)",
+            "pct": 20
+          },
+          {
+            "label": "MU of Money Covariance (14.6%) & Long-Run Consumption Risk (14.3%)",
+            "pct": 14.6
+          },
+          {
+            "label": "CCAPM Return Covariance With Marginal Utility of Consumption (8.8%)",
+            "pct": 8.8
+          },
+          {
+            "label": "Loss Aversion (7.2%), External Habit (6.3%) & Keeping Up With Rich (5.7%)",
+            "pct": 7.2
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table 13 · Beliefs on Factor Anomalies: Value, Momentum, Profitability & Investment (N = 822)",
+        "text": "Tests rational risk explanations of cross-sectional anomalies. Millionaires view Value stocks as LESS risky (47.1% vs 12.7%) with lower/equal returns (24.3% lower vs 21.7% higher), Profitability as higher return + lower risk, and Momentum as riskier + lower return.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 822,
+        "cohort": "U.S. millionaire investors (N = 822 one-off survey)",
+        "options": [
+          {
+            "label": "Value Stocks Are LESS Risky Than Growth (47.1% vs. 12.7% riskier)",
+            "pct": 47.1
+          },
+          {
+            "label": "Value Stocks Have Lower (24.3%) or Same (39.4%) Returns vs. Higher (21.7%)",
+            "pct": 21.7
+          },
+          {
+            "label": "High-Profitability Stocks Have HIGHER Returns (33.8% vs. 10.6% lower)",
+            "pct": 33.8
+          },
+          {
+            "label": "High-Profitability Stocks Are LESS Risky (38.0% vs. 7.7% riskier)",
+            "pct": 38
+          },
+          {
+            "label": "High-Momentum Stocks Have LOWER Returns (27.1% vs. 10.5% higher) & More Risk (28.0%)",
+            "pct": 27.1
+          },
+          {
+            "label": "High-Investment Firms Have More Risk (26.4% vs. 12.2%) & Lower Returns (24.1%)",
+            "pct": 26.4
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Tables 14 & 15 · Active Fund Motives & Field Test of Berk-Green (2004) Assumptions (N = 822)",
+        "text": "45% have invested in an active equity fund/manager — led by advisor recommendation (45.0%) and expecting higher average returns (43.7%). Across all 822 millionaires, only 19.5% endorse BOTH Berk-Green equilibrium assumptions.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 822,
+        "cohort": "371 active fund users (Table 14) & 822 millionaires (Table 15)",
+        "options": [
+          {
+            "label": "Active Motive: Advisor Recommendation (45.0% very/ext imp)",
+            "pct": 45
+          },
+          {
+            "label": "Active Motive: Expect Higher Average Return Than Passive (43.7%)",
+            "pct": 43.7
+          },
+          {
+            "label": "Active Motive: Downturn Hedging Demand (23.2%)",
+            "pct": 23.2
+          },
+          {
+            "label": "Berk-Green Test 1: Past Performance Proves Stock-Picking Skill (42.0% agree)",
+            "pct": 42
+          },
+          {
+            "label": "Berk-Green Test 2: Decreasing Returns to Fund Scale (33.5% agree)",
+            "pct": 33.5
+          },
+          {
+            "label": "Agree With BOTH Berk-Green Assumptions Simultaneously (19.5% overall; 25.6% active)",
+            "pct": 19.5
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table 16 & Section 5 · Why Wealthy Investors Hold Concentrated Single-Stock Stakes (N = 256)",
+        "text": "15% hold >10% of net worth in a single stock (256 respondents). Of those, 67% say their concentrated stake has NO effect on total portfolio equity share (contradicting diversification theory), driven chiefly by overconfidence in higher return (45.7%) and lower risk (33.2%).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 256,
+        "cohort": "U.S. millionaires holding >10% net worth in a single stock (N = 256)",
+        "options": [
+          {
+            "label": "Say Concentrated Stake Has No Effect on Total Equity Share (67.0%)",
+            "pct": 67
+          },
+          {
+            "label": "Belief Overweighted Stock Delivers Higher Average Returns (45.7%)",
+            "pct": 45.7
+          },
+          {
+            "label": "Belief Overweighted Stock Has Lower Risk Than Market (33.2%)",
+            "pct": 33.2
+          },
+          {
+            "label": "Personal or Family Association With Company (25.8%)",
+            "pct": 25.8
+          },
+          {
+            "label": "Lockup (16.8%), Signaling Confidence (14.1%), Bequest (13.3%), Voting (12.1%)",
+            "pct": 16.8
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "What Matters to Individual Investors? Evidence from the Horse's Mouth",
+    "url": "https://www.nber.org/papers/w25019",
+    "date": "August 1, 2020",
+    "panel": "Asset Pricing Investor Field Tests (Choi et al.)",
+    "discipline": "Business, Finance & Accounting",
+    "cohort": "Representative sample of U.S. primary household financial decision-makers (N = 1,013)",
+    "source": "Choi & Robertson (2020, Journal of Finance / NBER w25019, N = 1,013 U.S. Decision-Makers)",
+    "sourceType": "practitioner",
+    "topics": [
+      "Household Finance",
+      "Asset Pricing",
+      "Market Participation",
+      "Mutual Funds",
+      "Behavioral Finance"
+    ],
+    "questions": [
+      {
+        "label": "Table 1 & Table 4 · Top Factors Driving Household Portfolio Equity Share (N = 1,013)",
+        "text": "Percent rating each factor \"very or extremely important\" (sampling-weighted). Practical constraints (fixed participation wealth barrier 48.9% among non-participants, retirement horizon 47.5%, health/injury expenses 47.3%, routine cash 47.2%) lead.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 1013,
+        "cohort": "representative U.S. financial decision-makers (N = 1,013)",
+        "options": [
+          {
+            "label": "Wealth Too Small to Invest in Stocks (48.9% of non-participants, n = 342)",
+            "pct": 48.9
+          },
+          {
+            "label": "Years Left Until Retirement (47.5% employed, n = 715)",
+            "pct": 47.5
+          },
+          {
+            "label": "Risk of Illness / Injury Medical Expenses (47.3%)",
+            "pct": 47.3
+          },
+          {
+            "label": "Need Cash on Hand for Routine Expenses (47.2%)",
+            "pct": 47.2
+          },
+          {
+            "label": "Rare Economic Disaster Risk (>10% GDP Drop; 45.5%)",
+            "pct": 45.5
+          },
+          {
+            "label": "Labor Income / Unemployment Risk (41.6% employed)",
+            "pct": 41.6
+          },
+          {
+            "label": "Low Trust in Market Participants (37.5%) & Lack of Knowledge (36.2%)",
+            "pct": 37.5
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Tables 2 & 3 · Empirical Support for Neoclassical Asset-Pricing Models (N = 1,013)",
+        "text": "Share rating each representative-agent asset-pricing mechanism \"very or extremely important\" for equity share. Rare disasters (45.5%) outperform habit, CCAPM consumption covariance (29.1%), and long-run volatility; among consumption-commitment believers, 45.1% reduce equity vs 13.0% increase when fixed expenses rise.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 1013,
+        "cohort": "representative U.S. adults (N = 1,013)",
+        "options": [
+          {
+            "label": "Rare Economic Disaster Risk (Barro/Rietz; 45.5%)",
+            "pct": 45.5
+          },
+          {
+            "label": "Consumption Commitments / Fixed Expenses (Chetty-Szeidl; 35.5%)",
+            "pct": 35.5
+          },
+          {
+            "label": "Return Covariance With Marginal Utility of Money (35.2%)",
+            "pct": 35.2
+          },
+          {
+            "label": "Short-Run (30.3%) & Long-Run Aggregate Consumption Risk (29.8%)",
+            "pct": 30.3
+          },
+          {
+            "label": "CCAPM Covariance With Own Marginal Utility of Consumption (29.1%)",
+            "pct": 29.1
+          },
+          {
+            "label": "Loss Aversion (28.2%), Internal Habit (26.9%) & External Habit (16.3%)",
+            "pct": 28.2
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table 11 · What Drives Fixed Costs of Stock Market Non-Participation?",
+        "text": "Among non-participants rating \"wealth too small\" as very/extremely important, ongoing and upfront information costs beat tax complexity and housing crowd-out.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 342,
+        "cohort": "U.S. stock non-participants citing insufficient wealth",
+        "options": [
+          {
+            "label": "Ongoing Costs of Staying Up-to-Date on Stocks (45.0%)",
+            "pct": 45
+          },
+          {
+            "label": "Upfront Cost of Learning About Stocks (41.0%)",
+            "pct": 41
+          },
+          {
+            "label": "Cost of Hiring (39.0%) & Maintaining (37.0%) an Investment Adviser",
+            "pct": 39
+          },
+          {
+            "label": "Maintaining an Account (37.0%) vs. Setting One Up (31.0%)",
+            "pct": 37
+          },
+          {
+            "label": "Tax Return Complexity (28.0%) & Home Purchase Crowd-Out (27.0% owners)",
+            "pct": 28
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Tables 14 & 15 · Active Mutual Funds, Berk-Green (2004) & Value vs. Momentum Beliefs",
+        "text": "35% ever bought an active equity mutual fund — citing expected higher returns (51.1%) and adviser advice (47.9%). On Berk-Green: 46.0% see past returns as skill vs. just 18.2% seeing diminishing returns to scale. Value stocks are widely judged LESS risky (43.9% vs. 14.0%).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 1013,
+        "cohort": "459 active fund buyers (Panel A) & 1,013 total (Panels B & Table 15)",
+        "options": [
+          {
+            "label": "Active Fund Motive: Expect Higher Returns Than Passive (51.1%)",
+            "pct": 51.1
+          },
+          {
+            "label": "Active Fund Motive: Investment Adviser Recommendation (47.9%; Hedging 27.3%)",
+            "pct": 47.9
+          },
+          {
+            "label": "Berk-Green: Past Outperformance Proves Stock-Picking Skill (46.0%)",
+            "pct": 46
+          },
+          {
+            "label": "Berk-Green: Decreasing Returns to Scale in Active Funds (18.2%)",
+            "pct": 18.2
+          },
+          {
+            "label": "Value vs. Growth Risk: Value Is LESS Risky (43.9% vs. 14.0% riskier)",
+            "pct": 43.9
+          },
+          {
+            "label": "Value Expected Return: Higher (24.7%) vs. Lower Than Growth (28.1%)",
+            "pct": 24.7
+          },
+          {
+            "label": "Momentum Expected Return: Higher Returns (24.3% vs. 14.2% lower; Riskier 24.7%)",
+            "pct": 24.3
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "The Cost of Equity: Evidence from Investment Banking Valuations (899 M&A Fairness Opinions)",
+    "url": "https://doi.org/10.1017/S0022109024000851",
+    "date": "November 1, 2025",
+    "panel": "Investment Banking Fairness & M&A Audits",
+    "discipline": "Business, Finance & Accounting",
+    "cohort": "Hand-collected SEC EDGAR M&A fairness opinions across 899 U.S. public targets (1993–2017)",
+    "source": "Eaton, Guo, Liu & Tu (2025, JFQA, N = 899 M&A Fairness Opinions on SEC EDGAR)",
+    "sourceType": "clearinghouse",
+    "topics": [
+      "Investment Banking",
+      "Fairness Opinions",
+      "Cost of Equity",
+      "M&A",
+      "MBO Conflicts"
+    ],
+    "questions": [
+      {
+        "label": "Table 3 · Bank Fairness-Opinion Cost of Equity (15.25%) vs. CAPM (11.78%) & FF3 (14.49%)",
+        "text": "How do investment banks' disclosed M&A DCF discount rates compare with academic asset-pricing models?",
+        "type": "evidence",
+        "total": 899,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "15.25% Mean COE (+3.46pp vs. CAPM***)",
+          "scoreText": "Med 13.50% · r = 0.29 CAPM / 0.10 FF3",
+          "verdict": "Higher Than CAPM & Low Correlation With Models",
+          "tone": "strong",
+          "summary": "Bank COE averages 15.25% (13.50% med) vs CAPM 11.78% (+3.46pp***) and FF3 14.49% (+0.75pp**); ~10% mention CAPM and model correlations are only 0.10-0.29.",
+          "metaRight": "Table 3 · N = 899 targets (1993-2017)"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Tables 4 & 5 · Risk Proxies Used vs. Contradicting Empirical Asset-Pricing Puzzles",
+        "text": "Which firm characteristics drive investment banks' COE inputs vs. what academic return anomalies predict?",
+        "type": "evidence",
+        "total": 861,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Beta +1.67*** · Small +5.07*** · Distress +***",
+          "scoreText": "M/B, Investment & Profitability Null",
+          "verdict": "Banks Load Positive on Distress & Volatility",
+          "tone": "mixed",
+          "summary": "Banks raise COE w/ beta (+1.67***) & small size (+5.07***, 19.07% vs 11.81%) and ignore M/B, but load positive on distress & volatility against anomalies.",
+          "metaRight": "Tables 4-5 · Adj R2 0.40-0.50"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 7 · Do Contingent Advisory Fees Bias Fairness-Opinion Discount Rates? (83% Contingent)",
+        "text": "Do investment banks earning deal-completion fees inflate target discount rates to make bid prices look attractive?",
+        "type": "evidence",
+        "total": 974,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "29 Dual-Bank Deals: 13.19% vs. 13.31%",
+          "scoreText": "No Upward Contingent-Fee COE Bias",
+          "verdict": "Refutes Contingent-Fee Discount Rate Manipulation",
+          "tone": "disagree",
+          "summary": "While 83% earn contingent fees vs 17% fixed-fee opinions, regressions show no upward COE bias; in 29 paired dual-bank deals, COEs match (13.19% vs 13.31%).",
+          "metaRight": "Table 7 · Reputational deterrence holds"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 8 · Management Buyout (MBO) Conflict of Interest (+4.1 to +5.6pp Higher COE)",
+        "text": "In management buyouts where managers act as buyers, do target fairness opinions inflate discount rates?",
+        "type": "evidence",
+        "total": 899,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "+4.12pp** to +5.58pp*** Higher MBO COE",
+          "scoreText": "Depresses Target DCF Fair Value",
+          "verdict": "Substantial MBO Discount-Rate Inflation",
+          "tone": "strong",
+          "summary": "With risk, industry & year FE controls, banks assign +4.12pp to +5.58pp higher COE in MBOs (p<0.01), unlike non-MBO buyouts — depressing target DCF values.",
+          "metaRight": "Table 8 · N = 899 deals"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Tables 4B & 9 · Top-5 Bank Reputation Effect (-1.0 to -1.4pp) & Industry COE Dispersion",
+        "text": "How do top-tier investment banks and target industries differ in M&A fairness-opinion discount rates?",
+        "type": "evidence",
+        "total": 965,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Top-5 Bank -1.09pp*** · Utilities 10.99% vs. Health 17.95%",
+          "scoreText": "GS, MS, CS, JPM, Citi Lower COE",
+          "verdict": "Top-5 Banks Assign ~1.1pp Lower Discount Rates",
+          "tone": "agree",
+          "summary": "Top-5 M&A advisors assign 1.00pp to 1.41pp lower COE (p<0.01); target industry COEs range from Utilities (10.99%) to Tech (16.93%) & Healthcare (17.95%).",
+          "metaRight": "Tables 4B & 9 · N = 965-1,015 obs"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Do Investment Banks Matter for M&A Returns? (15,344 Deals Across 143 Advisors)",
+    "url": "https://doi.org/10.1093/rfs/hhr014",
+    "date": "July 1, 2011",
+    "panel": "Investment Banking Fairness & M&A Audits",
+    "discipline": "Business, Finance & Accounting",
+    "cohort": "15,344 U.S. acquirer M&A deals advised by 143 investment banks (1980–2007)",
+    "source": "Bao & Edmans (2011, Review of Financial Studies, 15,344 M&A Deals / 143 Banks)",
+    "sourceType": "clearinghouse",
+    "topics": [
+      "Investment Banking",
+      "M&A",
+      "Advisor Quality",
+      "Performance Persistence",
+      "Conflicts of Interest"
+    ],
+    "questions": [
+      {
+        "label": "Table 3 · Investment Bank Fixed Effects in Acquirer M&A Returns (143 Banks)",
+        "text": "Does advisor identity systematically predict bidder 3-day (-1, +1) announcement CARs across 15,344 M&A deals?",
+        "type": "evidence",
+        "total": 15344,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "IQR 1.26% (p < 0.0001) · 0.94-1.23% Controlled",
+          "scoreText": "Top-42 Active Banks IQR 0.74%***",
+          "verdict": "Significant Investment Bank Fixed Effects Confirmed",
+          "tone": "strong",
+          "summary": "Bank fixed effects are jointly significant at 1% (F=1.47-1.65); 75th-25th percentile bank spread is 1.26% (0.94-1.23% w/ acquirer controls) vs 0.72% mean CAR.",
+          "metaRight": "Table 3 · Refutes passive-execution view"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Tables 5 & 6 · Persistence in Advisor Performance (Past Returns Predict Future Returns)",
+        "text": "Do investment banks that generated higher past acquirer CARs continue outperforming on future M&A mandates?",
+        "type": "evidence",
+        "total": 15344,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Q5 - Q1 Spread: +0.94%*** (2yr/2yr)",
+          "scoreText": "Significant in 8/9 Windows & Residual CAR",
+          "verdict": "Persistent Differences in Bank Advisory Quality",
+          "tone": "strong",
+          "summary": "Sorting banks by past 2-yr CAR, Q5 beats Q1 by +0.94%*** over next 2 yrs (+0.92%*** residual; Q5 71.6% vs Q1 26.5% positive-CAR deals in 1-yr window).",
+          "metaRight": "Tables 5-6 · Holds in large & small banks"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Tables 4 & 6 · League-Table Market Share Negatively Predicts Future Acquirer Returns",
+        "text": "Do high-market-share bulge-bracket league-table leaders deliver superior acquirer M&A announcement returns?",
+        "type": "evidence",
+        "total": 15344,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Past SHARE Coeff: -0.035*** to -0.042***",
+          "scoreText": "GS +0.07% / MS +0.09% vs. BofA +1.47%",
+          "verdict": "Higher Market Share Predicts Lower Future Deal Returns",
+          "tone": "disagree",
+          "summary": "Past M&A market share negatively predicts future CARs (p<0.01) across 1-3yr windows, contrasting BofA (+1.47% CAR) & DB (+1.04%) vs UBS (-0.12%) & GS (+0.07%).",
+          "metaRight": "Tables 4 & 6 · N = 897-993 bank-yrs"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Tables 7 & 8 · Clients Do Not Chase Past Returns — Costly Loyalty to Poor Past Advisors",
+        "text": "Do corporate acquirers switch away from advisors with negative past returns, and what is the cost of loyalty?",
+        "type": "evidence",
+        "total": 8084,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "-0.79pp*** Penalty Retaining Negative-CAR Advisor",
+          "scoreText": "Past RET Doesn't Drive Share; Past SHARE Does",
+          "verdict": "Relationships & Market Share Lock In Poor Advisors",
+          "tone": "strong",
+          "summary": "Past CAR fails to predict future share (Table 7), whereas loyalty hurts: repeat buyers keeping negative-CAR banks earn -0.33% vs +0.46% (-0.79pp*** gap).",
+          "metaRight": "Tables 7-8 · N = 8,084 repeat deals"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "CEOs and CFOs on IPOs: The Process and Success of Going Public",
+    "url": "https://repub.eur.nl/pub/100993/s10645-017-9302-y.pdf",
+    "date": "January 1, 2017",
+    "panel": "Investment Bankers & IPO Practitioners",
+    "discipline": "Business, Finance & Accounting",
+    "cohort": "CEOs (61%) & CFOs (35%) of 46 Dutch IPOs (57% of entire national IPO population)",
+    "source": "van den Assem, van der Sar & Versijp (2017, De Economist, N = 46 IPO CEOs & CFOs)",
+    "sourceType": "practitioner",
+    "topics": [
+      "IPOs",
+      "Investment Banking",
+      "Underpricing",
+      "Bookbuilding",
+      "Syndicate Formation"
+    ],
+    "questions": [
+      {
+        "label": "Table 2 · Why Issuing Executives Choose Their Lead Underwriter (N = 46)",
+        "text": "Percent of IPO CEOs/CFOs citing each consideration in selecting the lead manager. Pre-existing banking relationships (30.4%) and bank reputation/expertise dominate; fees (4.3%) and preliminary valuation pitches (2.2%) barely register (analyst coverage: 0%).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 46,
+        "cohort": "IPO CEOs & CFOs (N = 46)",
+        "options": [
+          {
+            "label": "Pre-Existing Banking / Personal Relationship (30.4%)",
+            "pct": 30.4
+          },
+          {
+            "label": "Investment Bank Reputation & Professionalism (23.9%; 77% say boosts offer price)",
+            "pct": 23.9
+          },
+          {
+            "label": "Specific Industry Expertise / Similar IPOs (21.7%)",
+            "pct": 21.7
+          },
+          {
+            "label": "Investor Client Base & Distribution (21.7%)",
+            "pct": 21.7
+          },
+          {
+            "label": "Favorable Balance of Power / Commitment (21.7%) & Fit (17.4%)",
+            "pct": 21.7
+          },
+          {
+            "label": "Fees/Costs (4.3%), Preliminary Valuation (2.2%) & Analyst Coverage (0%)",
+            "pct": 4.3
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Section 3.3 & Table 4 · Pricing Debates, Conflicts With Bankers & What Moves Offer Price (N = 42)",
+        "text": "86% engaged in medium-to-strong pricing debates with the lead underwriter, 69% recognized a pricing conflict of interest, and 88% negotiated gross underwriting fees down (0.25-2pp). Offer price updates were driven mainly by valuation models (76.2%) and pre-marketing (73.8%).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 46,
+        "cohort": "IPO CEOs & CFOs (N = 42-46)",
+        "options": [
+          {
+            "label": "Negotiated Gross Spread Fees Down With Lead Banker (88.0%)",
+            "pct": 88
+          },
+          {
+            "label": "Engaged in Medium-to-Strong Pricing Debate (86.0%; 33% strong, 30% considerable)",
+            "pct": 86
+          },
+          {
+            "label": "What Moved Offer Price: Valuation Models / Peer Multiples (76.2%, n = 42)",
+            "pct": 76.2
+          },
+          {
+            "label": "What Moved Offer Price: Pre-Marketing Institutional Feedback (73.8%, n = 42)",
+            "pct": 73.8
+          },
+          {
+            "label": "Aware of Principal-Agent Conflict Over Offer Price With Banker (69.0%)",
+            "pct": 69
+          },
+          {
+            "label": "What Moved Offer Price: Market Sentiment (38.1%) & Negotiations (35.7%)",
+            "pct": 38.1
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Tables 3 & 5 · Syndicate Selection Criteria & Drivers of Book-Built Price Range Width",
+        "text": "92% of issuers shaped syndicate composition (N = 33), prioritizing investor client base (82%) and pre-existing ties (54.5%). Price-range width (N = 32) reflected valuation/market uncertainty (56% combined) and banker disagreements (21.9%).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 33,
+        "cohort": "IPO CEOs involved in syndicate & range decisions (N = 32-33)",
+        "options": [
+          {
+            "label": "Syndicate Selection: Investor Client Base (82% combined; 33.3% general)",
+            "pct": 82
+          },
+          {
+            "label": "Syndicate Selection: Pre-Existing Bank Relationship (54.5%)",
+            "pct": 54.5
+          },
+          {
+            "label": "Syndicate Selection: Beauty Contest Impression (27.3%; 41% w/ contest)",
+            "pct": 27.3
+          },
+          {
+            "label": "Range Width Driven by Pre-Marketing Uncertainty (28.1%) & Market Risk (28.1%)",
+            "pct": 28.1
+          },
+          {
+            "label": "Range Width Driven by Negotiations/Disagreements With Lead Manager (21.9%)",
+            "pct": 21.9
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Tables 6 & 7 · Overall Post-IPO Success (82.6%) & Primary Success Drivers",
+        "text": "Two years post-listing, 82.6% rated their IPO \"Good\" (43.5%) or \"Very Good\" (39.1%, mean 4.09/5). Open-ended drivers centered on equity financing access (47.5%), media visibility (37.5%), and staffing retention/recruitment (35.0%).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 46,
+        "cohort": "IPO CEOs & CFOs (N = 46 success / N = 40 drivers)",
+        "options": [
+          {
+            "label": "Rated IPO Overall Success \"Good\" or \"Very Good\" (82.6%, mean 4.09/5)",
+            "pct": 82.6
+          },
+          {
+            "label": "Top Driver: Access to Equity Finance & M&A Currency (47.5%)",
+            "pct": 47.5
+          },
+          {
+            "label": "Visibility, Media Attention & Credibility (37.5%; ordered probit p <= 0.01)",
+            "pct": 37.5
+          },
+          {
+            "label": "Staffing Retention & Recruitment Boost (35.0%; ordered probit p = 0.001)",
+            "pct": 35
+          },
+          {
+            "label": "Stock Price Performance (25.0%) & Customer/Supplier Confidence (22.5%)",
+            "pct": 25
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "What Designs Investment Bankers? Economic & Psychological Risk Attitudes by Desk Function",
+    "url": "https://www.e-apjfs.org/journal/view.php?number=302",
+    "date": "January 1, 2016",
+    "panel": "Investment Bankers & IPO Practitioners",
+    "discipline": "Business, Finance & Accounting",
+    "cohort": "Investment bankers (N = 140: 45 traders, 49 sales, 22 analysts, 24 corp finance) vs. 58 CPAs, 93 other pros & 61 students",
+    "source": "Woo & Kang (Asia-Pacific Journal of Financial Studies, N = 352; 140 Investment Bankers)",
+    "sourceType": "practitioner",
+    "topics": [
+      "Investment Banking",
+      "Risk Attitudes",
+      "Traders",
+      "Behavioral Finance",
+      "Compensation & Culture"
+    ],
+    "questions": [
+      {
+        "label": "Table 5 · Economic Risk-Taking (Incentivized Holt-Laury Lotteries) by Investment Bank Desk",
+        "text": "Mean number of risky lottery choices out of 10 (6.0 = risk neutrality, <6 = risk-averse, N = 140 investment bankers). Across occupations overall (Table 4), I-bankers (4.77) did NOT differ significantly from CPAs (4.33), other pros (4.47), or students (4.57) — but WITHIN banking, traders (5.47) and analysts (5.23) are near risk-neutral while corporate finance bankers (3.71) are strongly risk-averse (+1.76**, p = 0.009).",
+        "type": "rating",
+        "total": 140,
+        "cohort": "45 traders, 49 sales, 22 research analysts, 24 corporate finance bankers",
+        "rating": {
+          "mean": 4.78,
+          "min": 0,
+          "max": 10,
+          "mid": 6,
+          "minLabel": "0 = Max risk-averse",
+          "midLabel": "6 = Risk-neutral",
+          "maxLabel": "10 = Max risk-seeking",
+          "maj": "Mixed",
+          "groups": [
+            {
+              "label": "Traders (n = 45, SD 1.63)",
+              "mean": 5.47
+            },
+            {
+              "label": "Research Analysts (n = 22, SD 2.05)",
+              "mean": 5.23
+            },
+            {
+              "label": "Institutional Sales (n = 49, SD 2.06)",
+              "mean": 4.45
+            },
+            {
+              "label": "Corporate Finance / IB (n = 24, SD 2.49)",
+              "mean": 3.71
+            }
+          ]
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 7 · Instrumental (Goal-Oriented) vs. Stimulating (Thrill) Risk-Taking vs. Other Occupations",
+        "text": "7-point Zaleskiewicz risk scale across 352 subjects. Investment bankers score significantly higher on calculated Instrumental Risk Taking (4.76 vs. 4.38 CPAs/Others & 4.24 students, ANOVA p = 0.001), but show ZERO elevation on thrill-seeking Stimulating Risk (4.22 vs. 4.14/4.01/3.98, p = 0.177).",
+        "type": "rating",
+        "total": 352,
+        "cohort": "140 I-Bankers vs. 58 CPAs, 93 other professionals & 61 students (IRT 1-7 scale)",
+        "rating": {
+          "mean": 4.51,
+          "min": 1,
+          "max": 7,
+          "mid": 4,
+          "minLabel": "1 = Low instrumental risk",
+          "midLabel": "4 = Midpoint",
+          "maxLabel": "7 = High instrumental risk",
+          "maj": "Lean Agree",
+          "groups": [
+            {
+              "label": "Investment Bankers (IRT; p=0.001)",
+              "mean": 4.76
+            },
+            {
+              "label": "CPAs (IRT)",
+              "mean": 4.38
+            },
+            {
+              "label": "Other Professionals (IRT)",
+              "mean": 4.38
+            },
+            {
+              "label": "Full-Time Students (IRT)",
+              "mean": 4.24
+            }
+          ]
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 2 · Key Performance Evaluation Factors Across Investment Banking Desks (1-7 Scale)",
+        "text": "How 140 investment bankers weight core job-performance drivers (ANOVA p <= 0.013 across all four factors). Traders prioritize market news (6.31), market prediction (6.20), and financial knowledge (6.13); Sales (6.20) and Corporate Finance (5.92) prioritize interpersonal relationships.",
+        "type": "rating",
+        "total": 140,
+        "cohort": "140 investment bankers across 4 desks",
+        "rating": {
+          "mean": 5.7,
+          "min": 1,
+          "max": 7,
+          "mid": 4,
+          "minLabel": "1 = Unimportant",
+          "midLabel": "4 = Moderate",
+          "maxLabel": "7 = Crucial",
+          "maj": "Strong Agree",
+          "groups": [
+            {
+              "label": "Market News (Traders 6.31, Sales 5.92, CorpFin 5.29)",
+              "mean": 5.86
+            },
+            {
+              "label": "Interpersonal Relations (Sales 6.20, CorpFin 5.92, Traders 5.42)",
+              "mean": 5.8
+            },
+            {
+              "label": "Implement Financial Knowledge (Traders 6.13, Analysts 5.95, Sales 5.10)",
+              "mean": 5.59
+            },
+            {
+              "label": "Market Prediction (Traders 6.20, Sales 5.35, CorpFin 5.13)",
+              "mean": 5.54
+            }
+          ]
+        },
+        "quotes": []
+      },
+      {
+        "label": "Tables 5 & 6 · Socialization vs. Pay: Tenure & Technical Skill Predict Banker Risk Tolerance",
+        "text": "Are investment bankers' lower risk aversions driven purely by bonuses, or by desk role and socialization?",
+        "type": "evidence",
+        "total": 140,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Traders +1.32** · Skill +0.25* · Tenure +0.10*",
+          "scoreText": "Income Null/Negative (-0.03*) in Model D",
+          "verdict": "Role Function & Socialization Outweigh Income",
+          "tone": "agree",
+          "summary": "In OLS across 140 I-bankers (Model D), trading (+1.32**), research (+1.11*), financial skill (+0.25*), and desk tenure (+0.10*) lift risk appetite; income doesn't.",
+          "metaRight": "Table 6 · 4.76 IRT vs. 4.22 SRT"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Financial Advisors on Valuation & Cost of Capital: Bruner et al. (1998) vs. 2022 Replication",
+    "url": "https://tesi.luiss.it/34816/1/239981_MILIANI_FRANCESCO%20SAVER.pdf",
+    "date": "June 1, 2022",
+    "panel": "Investment Bankers & IPO Practitioners",
+    "discipline": "Business, Finance & Accounting",
+    "cohort": "Leading M&A financial advisors: Bruner et al. (1998, N = 10 U.S.) vs. Miliani (2022, N = 20 Italian/U.S./European)",
+    "source": "Bruner, Eades, Harris & Higgins (1998, FPE, N = 10) & Miliani (2022 LUISS Table 3, N = 20 Advisors)",
+    "sourceType": "practitioner",
+    "consensusShift": true,
+    "topics": [
+      "Valuation",
+      "WACC",
+      "CAPM",
+      "Cost of Capital",
+      "Investment Banking"
+    ],
+    "questions": [
+      {
+        "label": "Table 3 (1998 -> 2022) · DCF as Primary Valuation Tool vs. Multiples Blend",
+        "text": "In Bruner et al. (1998, N = 10 advisors), 80% weighted DCF alongside comparable transactions/multiples and only 10% treated DCF as primary; in the 2022 replication (N = 20 M&A advisors), 60% use DCF as their primary tool (40% secondary, 0% unused).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 30,
+        "cohort": "1998 U.S. advisors (N = 10) vs. 2022 M&A advisors (N = 20)",
+        "options": [
+          {
+            "label": "2022 Advisors: DCF Is Primary Tool (60%; 40% secondary, 0% unused)",
+            "pct": 60
+          },
+          {
+            "label": "2022 Advisors: Always Combine Debt & Equity in WACC (80% always, 20% sometimes)",
+            "pct": 80
+          },
+          {
+            "label": "1998 Advisors: Weighted DCF + Comps/Trading Multiples by Deal Type (80%)",
+            "pct": 80
+          },
+          {
+            "label": "1998 Advisors: DCF Alone as Primary Valuation Tool (10%; 10% check only)",
+            "pct": 10
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table 3 (1998 -> 2022) · CAPM Cost-of-Equity & Beta Sources Among M&A Advisors",
+        "text": "100% of 2022 M&A advisors (vs. 90% in 1998) follow a CAPM-consistent framework (risk-free + beta * ERP), split evenly between pure CAPM (50%) and modified CAPM (50%; vs. 80% pure / 20% modified in 1998). Published betas rose from 40% (1998) to 60% (2022).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 30,
+        "cohort": "financial advisors (1998 N = 10 -> 2022 N = 20)",
+        "options": [
+          {
+            "label": "2022: Approach Consistent With Conventional CAPM Framework (100% vs. 90% in 1998)",
+            "pct": 100
+          },
+          {
+            "label": "2022: Use Pure Unmodified CAPM (50%; down from 80% in 1998)",
+            "pct": 50
+          },
+          {
+            "label": "2022: Use Modified / Adjusted CAPM (50%; up from 20% in 1998)",
+            "pct": 50
+          },
+          {
+            "label": "2022: Pull Beta From Published Source (60% vs. 40% published + 30% Barra in 1998)",
+            "pct": 60
+          },
+          {
+            "label": "2022: Self-Calculate Beta Directly (40% vs. 20% in 1998)",
+            "pct": 40
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table 3 (1998 -> 2022) · Market Risk Premium & Terminal Value Shifts",
+        "text": "In 1998, 50% of financial advisors plugged a fixed 7.0%-7.4% equity risk premium; by 2022, practices diversified toward Damodaran tables (30%), other fixed rates (25%), and blended historical/implied premia (15%). For terminal value, fixed Multiples+Perpetuity fell from 70% to 30% (45% \"it depends\").",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 30,
+        "cohort": "financial advisors (1998 N = 10 -> 2022 N = 20)",
+        "options": [
+          {
+            "label": "2022 ERP: Prof. Damodaran's Published Table (30%) or Other Fixed Rate (25%)",
+            "pct": 30
+          },
+          {
+            "label": "2022 ERP: Historical+Implied Blend (15%), Arithmetic Mean (10%) or Treasury Spread (10%)",
+            "pct": 15
+          },
+          {
+            "label": "1998 ERP: Fixed Rate of 7.0%-7.4% (50%)",
+            "pct": 50
+          },
+          {
+            "label": "2022 Terminal Value: \"It Depends\" (45%), Multiples+Perpetuity (30% vs. 70% in 1998)",
+            "pct": 45
+          },
+          {
+            "label": "2022 WACC Weights: Market Weights (90% vs. 100% in 1998) & Target D/E (75% vs. 90%)",
+            "pct": 90
+          }
+        ],
+        "quotes": []
       }
     ]
   }
