@@ -105572,19 +105572,87 @@
     ],
     "questions": [
       {
-        "label": "Loneliness Intervention Meta-Analysis · Addressing Maladaptive Social Cognition (Masi PMC3865701)",
-        "text": "Among randomized interventions to reduce loneliness, which psychological mechanism yielded the largest mean effect size?",
+        "label": "Maladaptive Social Cognition / CBT (4 RCTs)",
+        "text": "Does cognitive-behavioral / social-cognition retraining reduce loneliness more strongly than other randomized interventions?",
         "type": "evidence",
         "total": 20,
         "evidence": {
           "display": "verdict",
           "barPct": null,
-          "metric": "RCT Subgroup Effect Size (d)",
-          "scoreText": "ES = -0.598 (CBT / Social Cognition)",
-          "verdict": "CBT / Maladaptive Cognition Most Effective",
+          "metric": "RCT Subgroup Effect Size",
+          "scoreText": "ES = -0.598 (p = 0.001 · 4 RCTs)",
+          "verdict": "Strongest Loneliness Reduction",
+          "tone": "strong-agree",
+          "summary": "Social cognitive training achieved the largest randomized loneliness reduction (-0.598, p = 0.001), outperforming support, skills, and social access.",
+          "metaRight": "4 RCTs · Q_b p = 0.05"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Enhancing Social Support (12 RCTs)",
+        "text": "How effective are randomized interventions designed to enhance social support at reducing loneliness?",
+        "type": "evidence",
+        "total": 20,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "RCT Subgroup Effect Size",
+          "scoreText": "ES = -0.162 (p = 0.003 · 12 RCTs)",
+          "verdict": "Small Significant Reduction",
           "tone": "agree",
-          "summary": "Interventions targeting maladaptive social cognition (e.g., CBT) outperformed social access or social skills training in RCTs.",
-          "metaRight": "Masi et al. · PMC3865701"
+          "summary": "Twelve randomized trials enhancing social support produced a statistically significant but small effect size (-0.162, p = 0.003).",
+          "metaRight": "12 RCTs · PMC3865701"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Increasing Opportunities for Social Interaction (2 RCTs)",
+        "text": "Do randomized interventions that solely increase social access or interaction opportunities significantly reduce loneliness?",
+        "type": "evidence",
+        "total": 20,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "RCT Subgroup Effect Size",
+          "scoreText": "ES = -0.062 (p = 0.67 · 2 RCTs)",
+          "verdict": "Null / Non-Significant Effect",
+          "tone": "disagree",
+          "summary": "Randomized trials merely increasing opportunities for social contact showed no statistically significant reduction (-0.062, p = 0.67).",
+          "metaRight": "2 RCTs · PMC3865701"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Improving Social Skills (2 RCTs)",
+        "text": "Do randomized social-skills training interventions reduce loneliness in controlled comparisons?",
+        "type": "evidence",
+        "total": 20,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "RCT Subgroup Effect Size",
+          "scoreText": "ES = +0.017 (p = 0.90 · 2 RCTs)",
+          "verdict": "Null / Non-Significant Effect",
+          "tone": "disagree",
+          "summary": "Social-skills training RCTs yielded near-zero effect (+0.017, p = 0.90) with no advantage over control groups.",
+          "metaRight": "2 RCTs · PMC3865701"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Pooled 20 Randomized Trials vs. Non-Randomized Designs (Table 3)",
+        "text": "How large is the pooled loneliness intervention effect across all 20 randomized trials compared with non-randomized designs?",
+        "type": "evidence",
+        "total": 20,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Table 3 Pooled RCT Effect",
+          "scoreText": "ES = -0.198 (95% CI -0.32 to -0.08)",
+          "verdict": "Small Pooled RCT Effect",
+          "tone": "agree",
+          "summary": "All 20 RCTs averaged ES = -0.198 (I2 = 12.25%), far smaller than non-randomized group (-0.459) and single-group pre-post (-0.367) studies.",
+          "metaRight": "N = 20 RCTs · Table 3"
         },
         "quotes": []
       }
@@ -109486,6 +109554,1654 @@
           "total": 475,
           "maj": "Mixed"
         }
+      }
+    ]
+  },
+  {
+    "title": "Novice Resistance Training Complexity (Machines): 13 Exercises Rated by S&C Experts",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11873903/#machines",
+    "source": "PMC11873903 (2025, 79-Exercise Delphi Consensus, N = 17 S&C Experts, Table 2)",
+    "panel": "Strength & Hypertrophy Expert Panels",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "strength & exercise experts rating 79 exercises",
+    "sourceType": "academic",
+    "date": "2025-02-01",
+    "topics": [
+      "Strength Training",
+      "Novice Exercise Selection",
+      "Delphi Consensus"
+    ],
+    "questions": [
+      {
+        "label": "Leg extension · Majority: Low Complexity (Mean 1.71)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 1.71 (SD 1.53); 100% Low, 0% Moderate, 0% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 100
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 0
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 0
+          }
+        ]
+      },
+      {
+        "label": "Calf raises (machine) · Majority: Low Complexity (Mean 2.06)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 2.06 (SD 1.56); 82% Low, 18% Moderate, 0% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 82
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 18
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 0
+          }
+        ]
+      },
+      {
+        "label": "Leg press · Majority: Low Complexity (Mean 2.88)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 2.88 (SD 1.90); 59% Low, 41% Moderate, 0% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 59
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 41
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 0
+          }
+        ]
+      },
+      {
+        "label": "Cable curls · Majority: Low Complexity (Mean 3.00)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 3.00 (SD 1.84); 71% Low, 29% Moderate, 0% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 71
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 29
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 0
+          }
+        ]
+      },
+      {
+        "label": "Cable triceps push down · Majority: Low Complexity (Mean 3.29)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 3.29 (SD 1.83); 53% Low, 41% Moderate, 6% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 53
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 41
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 6
+          }
+        ]
+      },
+      {
+        "label": "Machine chest press · Majority: Low Complexity (Mean 3.36)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 3.36 (SD 2.03); 63% Low, 31% Moderate, 6% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 63
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 31
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 6
+          }
+        ]
+      },
+      {
+        "label": "Pec fly · Majority: Low Complexity (Mean 3.58)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 3.58 (SD 2.15); 59% Low, 41% Moderate, 0% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 59
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 41
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 0
+          }
+        ]
+      },
+      {
+        "label": "Machine shoulder press · Majority: Low Complexity (Mean 3.65)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 3.65 (SD 1.69); 53% Low, 47% Moderate, 0% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 53
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 47
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 0
+          }
+        ]
+      },
+      {
+        "label": "Machine reverse fly · Majority: Low Complexity (Mean 3.81)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 3.81 (SD 2.40); 59% Low, 29% Moderate, 12% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 59
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 29
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 12
+          }
+        ]
+      },
+      {
+        "label": "Lat pull down · Majority: Moderate Complexity (Mean 4.71)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 4.71 (SD 1.92); 29% Low, 59% Moderate, 12% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 29
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 59
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 12
+          }
+        ]
+      },
+      {
+        "label": "Cable row · Majority: Moderate Complexity (Mean 5.18)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 5.18 (SD 2.19); 18% Low, 53% Moderate, 29% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 18
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 53
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 29
+          }
+        ]
+      },
+      {
+        "label": "Smith machine squat · Majority: Moderate Complexity (Mean 5.58)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 5.58 (SD 1.70); 0% Low, 71% Moderate, 29% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 0
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 71
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 29
+          }
+        ]
+      },
+      {
+        "label": "Hack squat · Majority: Moderate Complexity (Mean 5.58)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 5.58 (SD 1.28); 6% Low, 88% Moderate, 6% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 6
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 88
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Novice Resistance Training Complexity (Dumbbells): 36 Exercises Rated by S&C Experts",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11873903/#dumbbells",
+    "source": "PMC11873903 (2025, 79-Exercise Delphi Consensus, N = 17 S&C Experts, Table 2)",
+    "panel": "Strength & Hypertrophy Expert Panels",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "strength & exercise experts rating 79 exercises",
+    "sourceType": "academic",
+    "date": "2025-02-01",
+    "topics": [
+      "Strength Training",
+      "Novice Exercise Selection",
+      "Delphi Consensus"
+    ],
+    "questions": [
+      {
+        "label": "Dumbbell calf raise · Majority: Low Complexity (Mean 2.24)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 2.24 (SD 1.71); 88% Low, 12% Moderate, 0% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 88
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 12
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 0
+          }
+        ]
+      },
+      {
+        "label": "Dumbbell shrug · Majority: Low Complexity (Mean 2.35)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 2.35 (SD 1.87); 71% Low, 29% Moderate, 0% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 71
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 29
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 0
+          }
+        ]
+      },
+      {
+        "label": "Dumbbell curl · Majority: Low Complexity (Mean 2.76)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 2.76 (SD 1.64); 76% Low, 24% Moderate, 0% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 76
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 24
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 0
+          }
+        ]
+      },
+      {
+        "label": "Dumbbell front raise · Majority: Low Complexity (Mean 3.12)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 3.12 (SD 1.93); 65% Low, 35% Moderate, 0% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 65
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 35
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 0
+          }
+        ]
+      },
+      {
+        "label": "Dumbbell lateral raise · Majority: Low Complexity (Mean 3.29)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 3.29 (SD 1.72); 65% Low, 35% Moderate, 0% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 65
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 35
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 0
+          }
+        ]
+      },
+      {
+        "label": "Dumbbell kick back · Majority: Low Complexity (Mean 3.35)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 3.35 (SD 1.94); 65% Low, 35% Moderate, 0% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 65
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 35
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 0
+          }
+        ]
+      },
+      {
+        "label": "Dumbbell floor press · Majority: Moderate Complexity (Mean 4.35)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 4.35 (SD 1.62); 12% Low, 88% Moderate, 0% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 12
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 88
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 0
+          }
+        ]
+      },
+      {
+        "label": "Skull crushers · Majority: Moderate Complexity (Mean 4.59)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 4.59 (SD 1.54); 18% Low, 76% Moderate, 6% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 18
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 76
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 6
+          }
+        ]
+      },
+      {
+        "label": "Dumbbell upright row · Majority: Moderate Complexity (Mean 4.82)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 4.82 (SD 1.59); 29% Low, 65% Moderate, 6% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 29
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 65
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 6
+          }
+        ]
+      },
+      {
+        "label": "Dumbbell chest supported reverse fly · Majority: Moderate Complexity (Mean 4.94)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 4.94 (SD 1.85); 18% Low, 70% Moderate, 12% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 18
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 70
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 12
+          }
+        ]
+      },
+      {
+        "label": "Dumbbell row (knee and hand on bench) · Majority: Moderate Complexity (Mean 5.06)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 5.06 (SD 1.78); 24% Low, 70% Moderate, 6% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 24
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 70
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 6
+          }
+        ]
+      },
+      {
+        "label": "Chest supported row · Majority: Moderate Complexity (Mean 5.12)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 5.12 (SD 1.69); 29% Low, 71% Moderate, 0% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 29
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 71
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 0
+          }
+        ]
+      },
+      {
+        "label": "Goblet squat to box · Majority: Moderate Complexity (Mean 5.17)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 5.17 (SD 1.70); 12% Low, 70% Moderate, 18% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 12
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 70
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 18
+          }
+        ]
+      },
+      {
+        "label": "Dumbbell chest press · Majority: Moderate Complexity (Mean 5.24)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 5.24 (SD 1.30); 12% Low, 82% Moderate, 6% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 12
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 82
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 6
+          }
+        ]
+      },
+      {
+        "label": "Dumbbell squat · Majority: Moderate Complexity (Mean 5.41)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 5.41 (SD 2.18); 12% Low, 76% Moderate, 12% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 12
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 76
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 12
+          }
+        ]
+      },
+      {
+        "label": "Step up · Majority: Moderate Complexity (Mean 5.41)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 5.41 (SD 1.58); 23% Low, 65% Moderate, 12% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 23
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 65
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 12
+          }
+        ]
+      },
+      {
+        "label": "Dumbbell flys · Majority: Moderate Complexity (Mean 5.41)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 5.41 (SD 1.54); 12% Low, 82% Moderate, 6% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 12
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 82
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 6
+          }
+        ]
+      },
+      {
+        "label": "Dumbbell incline press · Majority: Moderate Complexity (Mean 5.53)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 5.53 (SD 1.18); 12% Low, 82% Moderate, 6% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 12
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 82
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 6
+          }
+        ]
+      },
+      {
+        "label": "Seated dumbbell overhead press · Majority: Moderate Complexity (Mean 5.53)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 5.53 (SD 1.50); 18% Low, 65% Moderate, 17% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 18
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 65
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 17
+          }
+        ]
+      },
+      {
+        "label": "Split stance lunge · Majority: Moderate Complexity (Mean 5.71)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 5.71 (SD 1.86); 6% Low, 71% Moderate, 23% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 6
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 71
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 23
+          }
+        ]
+      },
+      {
+        "label": "Single arm dumbbell chest press · Majority: Moderate Complexity (Mean 5.76)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 5.76 (SD 1.56); 6% Low, 82% Moderate, 12% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 6
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 82
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 12
+          }
+        ]
+      },
+      {
+        "label": "Dumbbell pull over · Majority: Moderate Complexity (Mean 5.82)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 5.82 (SD 1.70); 12% Low, 47% Moderate, 41% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 12
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 47
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 41
+          }
+        ]
+      },
+      {
+        "label": "Dumbbell row (hand on bench) · Majority: Moderate Complexity (Mean 5.88)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 5.88 (SD 1.90); 12% Low, 76% Moderate, 12% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 12
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 76
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 12
+          }
+        ]
+      },
+      {
+        "label": "Dumbbell bent over reverse fly · Majority: Moderate Complexity (Mean 5.88)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 5.88 (SD 1.41); 0% Low, 75% Moderate, 25% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 0
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 75
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 25
+          }
+        ]
+      },
+      {
+        "label": "Goblet squat · Majority: Moderate Complexity (Mean 6.12)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 6.12 (SD 1.58); 6% Low, 59% Moderate, 35% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 6
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 59
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 35
+          }
+        ]
+      },
+      {
+        "label": "Reverse lunge · Majority: Moderate Complexity (Mean 6.24)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 6.24 (SD 1.56); 6% Low, 53% Moderate, 41% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 6
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 53
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 41
+          }
+        ]
+      },
+      {
+        "label": "Forward lunge · Majority: Moderate Complexity (Mean 6.59)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 6.59 (SD 1.37); 0% Low, 53% Moderate, 47% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 0
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 53
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 47
+          }
+        ]
+      },
+      {
+        "label": "Curtsy lunge · Majority: Moderate Complexity (Mean 6.65)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 6.65 (SD 1.46); 6% Low, 59% Moderate, 35% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 6
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 59
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 35
+          }
+        ]
+      },
+      {
+        "label": "Dumbbell bent over row · Majority: Moderate Complexity (Mean 6.65)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 6.65 (SD 1.66); 6% Low, 65% Moderate, 29% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 6
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 65
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 29
+          }
+        ]
+      },
+      {
+        "label": "Sumo dumbbell deadlift · Majority: Moderate Complexity (Mean 6.71)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 6.71 (SD 1.21); 0% Low, 59% Moderate, 41% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 0
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 59
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 41
+          }
+        ]
+      },
+      {
+        "label": "Dumbbell deadlift · Majority: Moderate Complexity (Mean 6.75)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 6.75 (SD 1.29); 6% Low, 63% Moderate, 31% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 6
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 63
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 31
+          }
+        ]
+      },
+      {
+        "label": "Standing dumbbell overhead press · Majority: Moderate Complexity (Mean 6.76)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 6.76 (SD 1.64); 0% Low, 59% Moderate, 41% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 0
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 59
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 41
+          }
+        ]
+      },
+      {
+        "label": "Side lunge · Majority: Moderate Complexity (Mean 6.82)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 6.82 (SD 1.38); 0% Low, 53% Moderate, 47% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 0
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 53
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 47
+          }
+        ]
+      },
+      {
+        "label": "Dumbbell Romanian deadlift · Majority: Moderate Complexity (Mean 6.82)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 6.82 (SD 1.51); 6% Low, 53% Moderate, 41% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 6
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 53
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 41
+          }
+        ]
+      },
+      {
+        "label": "Bulgarian Split squat · Majority: High Complexity (Mean 7.00)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 7.00 (SD 1.17); 0% Low, 41% Moderate, 59% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 0
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 41
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 59
+          }
+        ]
+      },
+      {
+        "label": "Single leg Romanian deadlift · Majority: High Complexity (Mean 8.29)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 8.29 (SD 1.49); 0% Low, 24% Moderate, 76% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 0
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 24
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 76
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Novice Resistance Training Complexity (Bodyweight): 11 Exercises Rated by S&C Experts",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11873903/#bodyweight",
+    "source": "PMC11873903 (2025, 79-Exercise Delphi Consensus, N = 17 S&C Experts, Table 2)",
+    "panel": "Strength & Hypertrophy Expert Panels",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "strength & exercise experts rating 79 exercises",
+    "sourceType": "academic",
+    "date": "2025-02-01",
+    "topics": [
+      "Strength Training",
+      "Novice Exercise Selection",
+      "Delphi Consensus"
+    ],
+    "questions": [
+      {
+        "label": "Wall sit · Majority: Low Complexity (Mean 2.47)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 2.47 (SD 1.74); 94% Low, 6% Moderate, 0% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 94
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 6
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 0
+          }
+        ]
+      },
+      {
+        "label": "Crunch · Majority: Low Complexity (Mean 2.64)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 2.64 (SD 1.62); 71% Low, 29% Moderate, 0% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 71
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 29
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 0
+          }
+        ]
+      },
+      {
+        "label": "Sit up · Majority: Low Complexity (Mean 3.06)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 3.06 (SD 1.78); 53% Low, 47% Moderate, 0% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 53
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 47
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 0
+          }
+        ]
+      },
+      {
+        "label": "Floor hip abduction · Majority: Low Complexity (Mean 3.41)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 3.41 (SD 2.35); 69% Low, 35% Moderate, 6% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 69
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 35
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 6
+          }
+        ]
+      },
+      {
+        "label": "Ab bike · Majority: Low Complexity (Mean 3.53)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 3.53 (SD 2.21); 59% Low, 29% Moderate, 12% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 59
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 29
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 12
+          }
+        ]
+      },
+      {
+        "label": "Russian twist · Majority: Moderate Complexity (Mean 3.76)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 3.76 (SD 1.99); 35% Low, 59% Moderate, 6% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 35
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 59
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 6
+          }
+        ]
+      },
+      {
+        "label": "Chair dips · Majority: Moderate Complexity (Mean 4.12)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 4.12 (SD 2.11); 29% Low, 59% Moderate, 12% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 29
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 59
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 12
+          }
+        ]
+      },
+      {
+        "label": "Plank · Majority: Moderate Complexity (Mean 4.35)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 4.35 (SD 2.21); 23% Low, 47% Moderate, 30% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 23
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 47
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 30
+          }
+        ]
+      },
+      {
+        "label": "Deadbug · Majority: Moderate Complexity (Mean 5.18)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 5.18 (SD 2.58); 24% Low, 41% Moderate, 35% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 24
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 41
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 35
+          }
+        ]
+      },
+      {
+        "label": "Push-up · Majority: Moderate Complexity (Mean 5.47)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 5.47 (SD 1.91); 24% Low, 47% Moderate, 29% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 24
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 47
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 29
+          }
+        ]
+      },
+      {
+        "label": "Chin ups · Majority: High Complexity (Mean 6.53)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 6.53 (SD 2.81); 0% Low, 47% Moderate, 53% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 0
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 47
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 53
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Novice Resistance Training Complexity (Resistance Bands): 19 Exercises Rated by S&C Experts",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11873903/#bands",
+    "source": "PMC11873903 (2025, 79-Exercise Delphi Consensus, N = 17 S&C Experts, Table 2)",
+    "panel": "Strength & Hypertrophy Expert Panels",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "strength & exercise experts rating 79 exercises",
+    "sourceType": "academic",
+    "date": "2025-02-01",
+    "topics": [
+      "Strength Training",
+      "Novice Exercise Selection",
+      "Delphi Consensus"
+    ],
+    "questions": [
+      {
+        "label": "Resistance band curl · Majority: Low Complexity (Mean 2.82)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 2.82 (SD 1.81); 82% Low, 18% Moderate, 0% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 82
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 18
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 0
+          }
+        ]
+      },
+      {
+        "label": "Band side bend · Majority: Low Complexity (Mean 3.06)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 3.06 (SD 2.05); 63% Low, 31% Moderate, 6% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 63
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 31
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 6
+          }
+        ]
+      },
+      {
+        "label": "Mini band bridge · Majority: Low Complexity (Mean 3.06)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 3.06 (SD 2.24); 75% Low, 19% Moderate, 6% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 75
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 19
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 6
+          }
+        ]
+      },
+      {
+        "label": "Resistance band pull apart · Majority: Low Complexity (Mean 3.18)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 3.18 (SD 2.01); 59% Low, 41% Moderate, 0% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 59
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 41
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 0
+          }
+        ]
+      },
+      {
+        "label": "Band lateral raise · Majority: Low Complexity (Mean 3.18)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 3.18 (SD 2.01); 76% Low, 18% Moderate, 6% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 76
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 18
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 6
+          }
+        ]
+      },
+      {
+        "label": "Lying down resistance band chest press · Majority: Low Complexity (Mean 3.24)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 3.24 (SD 1.75); 56% Low, 44% Moderate, 0% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 56
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 44
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 0
+          }
+        ]
+      },
+      {
+        "label": "Mini band clam shells · Majority: Low Complexity (Mean 3.24)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 3.24 (SD 2.36); 71% Low, 23% Moderate, 6% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 71
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 23
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 6
+          }
+        ]
+      },
+      {
+        "label": "Mini band lateral walk · Majority: Low Complexity (Mean 3.47)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 3.47 (SD 2.27); 59% Low, 35% Moderate, 6% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 59
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 35
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 6
+          }
+        ]
+      },
+      {
+        "label": "Resistance band upright rows · Majority: Moderate Complexity (Mean 3.65)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 3.65 (SD 2.03); 35% Low, 59% Moderate, 6% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 35
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 59
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 6
+          }
+        ]
+      },
+      {
+        "label": "Seated band row · Majority: Moderate Complexity (Mean 3.76)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 3.76 (SD 1.68); 35% Low, 65% Moderate, 0% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 35
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 65
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 0
+          }
+        ]
+      },
+      {
+        "label": "Band chest fly · Majority: Moderate Complexity (Mean 3.94)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 3.94 (SD 1.91); 25% Low, 75% Moderate, 0% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 25
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 75
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 0
+          }
+        ]
+      },
+      {
+        "label": "Standing resistance band chest press · Majority: Moderate Complexity (Mean 4.13)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 4.13 (SD 2.00); 38% Low, 56% Moderate, 6% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 38
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 56
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 6
+          }
+        ]
+      },
+      {
+        "label": "Resistance band lat pull down · Majority: Moderate Complexity (Mean 4.24)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 4.24 (SD 2.19); 29% Low, 59% Moderate, 12% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 29
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 59
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 12
+          }
+        ]
+      },
+      {
+        "label": "Mini band squat · Majority: Moderate Complexity (Mean 4.82)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 4.82 (SD 2.30); 29% Low, 47% Moderate, 24% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 29
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 47
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 24
+          }
+        ]
+      },
+      {
+        "label": "Band overhead press · Majority: Moderate Complexity (Mean 4.94)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 4.94 (SD 2.25); 18% Low, 65% Moderate, 18% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 18
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 65
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 18
+          }
+        ]
+      },
+      {
+        "label": "Band bent over row · Majority: Moderate Complexity (Mean 5.44)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 5.44 (SD 1.36); 13% Low, 63% Moderate, 25% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 13
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 63
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 25
+          }
+        ]
+      },
+      {
+        "label": "Band cross body chop · Majority: Moderate Complexity (Mean 5.53)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 5.53 (SD 2.10); 12% Low, 59% Moderate, 29% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 12
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 59
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 29
+          }
+        ]
+      },
+      {
+        "label": "Band split lunge · Majority: Moderate Complexity (Mean 5.63)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 5.63 (SD 1.09); 0% Low, 75% Moderate, 25% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 0
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 75
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 25
+          }
+        ]
+      },
+      {
+        "label": "Band Romanian deadlift · Majority: Moderate Complexity (Mean 6.12)",
+        "text": "Expert complexity rating across 17 S&C experts (Table 2, 0–10 scale): Mean 6.12 (SD 1.58); 6% Low, 53% Moderate, 41% High complexity.",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Low Complexity (Novice-Friendly)",
+            "pct": 6
+          },
+          {
+            "label": "Moderate Complexity",
+            "pct": 53
+          },
+          {
+            "label": "High Complexity (Advanced)",
+            "pct": 41
+          }
+        ]
       }
     ]
   }
