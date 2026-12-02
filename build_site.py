@@ -1277,6 +1277,80 @@ a:hover {
   font-weight: 600;
 }
 
+/* Qualitative verdict cards & crisp readable evidence summaries */
+.ev-verdict-box {
+  margin: 0.35rem 0 0.25rem;
+  padding: 0.72rem 0.92rem;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  border-left-width: 3.5px;
+  background: var(--surface-subtle);
+}
+
+.ev-verdict-box.ev-tone-strong-agree {
+  border-left-color: var(--sa);
+  background: #f3faf5;
+}
+
+.ev-verdict-box.ev-tone-agree {
+  border-left-color: var(--a);
+  background: #f6fbf7;
+}
+
+.ev-verdict-box.ev-tone-disagree {
+  border-left-color: var(--d);
+  background: #fef6f6;
+}
+
+.ev-verdict-box.ev-tone-mixed {
+  border-left-color: var(--u);
+  background: #fffbeb;
+}
+
+.ev-verdict-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 0.75rem;
+  flex-wrap: wrap;
+}
+
+.ev-verdict-pill {
+  display: inline-block;
+  padding: 0.14rem 0.54rem;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  color: #ffffff;
+  background: var(--accent);
+}
+
+.ev-verdict-pill.ev-strong-agree { background: var(--sa); }
+.ev-verdict-pill.ev-agree { background: var(--a); }
+.ev-verdict-pill.ev-disagree { background: var(--d); }
+.ev-verdict-pill.ev-mixed { background: var(--u); }
+
+.ev-verdict-metric {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.ev-meta-right {
+  margin-left: auto;
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+}
+
+.ev-summary-line {
+  font-size: 0.88rem;
+  color: #1e293b;
+  line-height: 1.55;
+  max-width: 78ch;
+  margin-top: 0.42rem;
+}
+
 .rating-group-list {
   display: flex;
   flex-direction: column;
@@ -1911,6 +1985,13 @@ function getCohort(q, d) {
   return (q && q.cohort) || (d && d.cohort) || (d && PANEL_COHORTS[d.panel]) || 'experts';
 }
 
+function formatCohortFooter(total, cohort) {
+  const c = (cohort || 'experts').trim();
+  if (!total) return escapeHtml(c);
+  if (/^\d/.test(c)) return escapeHtml(c);
+  return `${Number(total).toLocaleString()} ${escapeHtml(c)}`;
+}
+
 function getQuoteCount(q) {
   if (!q) return 0;
   if (typeof q.qc === 'number') return q.qc;
@@ -1956,7 +2037,7 @@ function renderBar(stats, totalRespondents, cohort) {
   ).join('');
 
   return `<div class="bar-track">${bar}</div>
-    <div class="bar-footer"><div class="bar-legend">${legend}</div><span>${(totalRespondents || 0).toLocaleString()} ${escapeHtml(cohort || 'experts')}</span></div>`;
+    <div class="bar-footer"><div class="bar-legend">${legend}</div><span>${formatCohortFooter(totalRespondents, cohort)}</span></div>`;
 }
 
 function getSharePair(q) {
@@ -2009,17 +2090,20 @@ function renderCategorical(q, cohort) {
       `<span class="legend-item"><span class="legend-dot ${s.k}"></span>${escapeHtml(s.l)} ${s.p}%</span>`
     ).join('');
     return `<div class="bar-track">${bar}</div>
-      <div class="bar-footer"><div class="bar-legend">${legend}</div><span>${(q.total || 0).toLocaleString()} ${who}</span></div>`;
+      <div class="bar-footer"><div class="bar-legend">${legend}</div><span>${formatCohortFooter(q.total, cohort)}</span></div>`;
   }
 
   const opts = (q.options || []).slice(0, 10);
   if (!opts.length) return '';
-  const rows = opts.map((o, idx) => {
-    const width = Math.max(0.8, Math.min(100, o.pct || 0));
+  const maxPct = Math.max(...opts.map(o => Number(o.pct) || 0));
+  const rows = opts.map(o => {
+    const pVal = Number(o.pct) || 0;
+    const width = Math.max(0.8, Math.min(100, pVal));
+    const isTop = pVal === maxPct && maxPct > 0;
     const valHtml = o.count != null
       ? `${o.pct}% <span class="cat-count">(${o.count.toLocaleString()})</span>`
       : `${o.pct}%`;
-    return `<div class="cat-row${idx === 0 ? ' is-top' : ''}">
+    return `<div class="cat-row${isTop ? ' is-top' : ''}">
       <div class="cat-label">${escapeHtml(o.label)}</div>
       <div class="cat-bar-line">
         <div class="cat-track" title="${escapeHtml(o.label)}: ${o.pct}%"><div class="cat-fill" style="width:${width}%"></div></div>
@@ -2027,9 +2111,10 @@ function renderCategorical(q, cohort) {
       </div>
     </div>`;
   }).join('');
+  const cohortNote = formatCohortFooter(q.total, cohort);
   const note = q.multiSelect
-    ? `${(q.total || 0).toLocaleString()} ${who} · multiple selections allowed`
-    : `${(q.total || 0).toLocaleString()} ${who}`;
+    ? `${cohortNote} · multiple selections allowed`
+    : cohortNote;
   return `<div class="cat-chart">
     <div class="cat-list">${rows}</div>
     <div class="cat-axis"><span>0%</span><span>25%</span><span>50%</span><span>75%</span><span>100%</span></div>
@@ -2061,7 +2146,7 @@ function renderProviso(q, cohort) {
   }
 
   return `<div class="bar-track">${bar}</div>
-    <div class="bar-footer"><div class="bar-legend">${legend}</div><span>${(q.total || p.total || 0).toLocaleString()} ${escapeHtml(cohort || 'experts')}</span></div>
+    <div class="bar-footer"><div class="bar-legend">${legend}</div><span>${formatCohortFooter(q.total || p.total, cohort)}</span></div>
     ${histHtml}`;
 }
 
@@ -2145,7 +2230,7 @@ function renderRating(q, cohort) {
       ${ticksHtml}
       <div class="rating-breakdown">
         <span>${extraStr ? extraStr : `<strong>Group comparison</strong> (${r.groups.length} cohorts)`}</span>
-        <span>${(q.total || 0).toLocaleString()} ${who}</span>
+        <span>${formatCohortFooter(q.total, cohort)}</span>
       </div>
     </div>`;
   }
@@ -2164,7 +2249,7 @@ function renderRating(q, cohort) {
       ${ticksHtml}
       <div class="rating-breakdown">
         <span><strong>Mean ${escapeHtml(meanStr)}</strong>${extraStr ? ' · ' + extraStr : ''}</span>
-        <span>${(q.total || 0).toLocaleString()} ${who}</span>
+        <span>${formatCohortFooter(q.total, cohort)}</span>
       </div>
     </div>`;
   }
@@ -2194,7 +2279,7 @@ function renderRating(q, cohort) {
     ${ticksHtml}
     <div class="rating-breakdown">
       <span><strong>Mean ${escapeHtml(meanStr)}</strong>${extraStr ? ' · ' + extraStr : ''}</span>
-      <span>${(q.total || 0).toLocaleString()} ${who}</span>
+      <span>${formatCohortFooter(q.total, cohort)}</span>
     </div>
   </div>`;
 }
@@ -2202,14 +2287,30 @@ function renderRating(q, cohort) {
 function renderEvidence(q, cohort) {
   const ev = q.evidence;
   if (!ev) return '';
-  const pct = Math.max(2, Math.min(100, Number(ev.barPct) || 0));
-  const inside = pct >= 26;
   const fillCls = ev.tone === 'strong-agree' ? 'ev-strong-agree'
     : ev.tone === 'agree' ? 'ev-agree'
     : ev.tone === 'disagree' ? 'ev-disagree'
     : 'ev-mixed';
+  const toneCls = ev.tone === 'strong-agree' ? 'ev-tone-strong-agree'
+    : ev.tone === 'agree' ? 'ev-tone-agree'
+    : ev.tone === 'disagree' ? 'ev-tone-disagree'
+    : 'ev-tone-mixed';
+  const metaRight = ev.metaRight || formatCohortFooter(q.total, cohort);
+
+  if (ev.display === 'verdict' || ev.barPct == null) {
+    return `<div class="ev-verdict-box ${toneCls}">
+      <div class="ev-verdict-head">
+        <span class="ev-verdict-pill ${fillCls}">${escapeHtml(ev.scoreText || ev.verdict || '')}</span>
+        ${ev.metric ? `<span class="ev-verdict-metric">${escapeHtml(ev.metric)}</span>` : ''}
+        <span class="ev-meta-right">${escapeHtml(metaRight)}</span>
+      </div>
+      ${ev.summary ? `<div class="ev-summary-line">${escapeHtml(ev.summary)}</div>` : ''}
+    </div>`;
+  }
+
+  const pct = Math.max(2, Math.min(100, Number(ev.barPct) || 0));
+  const inside = pct >= 26;
   const breakevenPct = ev.breakevenPct != null ? ev.breakevenPct : null;
-  const metaRight = ev.metaRight || ((q.total ? q.total.toLocaleString() + ' ' : '') + cohort);
 
   return `<div class="rating-wrap">
     <div class="rating-scale-labels">
@@ -2222,8 +2323,9 @@ function renderEvidence(q, cohort) {
       <div class="rating-bar-fill ${fillCls}" style="width:${pct.toFixed(1)}%">${inside ? escapeHtml(ev.scoreText) : ''}</div>
       ${inside ? '' : `<span class="rating-bar-callout" style="left:${pct.toFixed(1)}%">${escapeHtml(ev.scoreText)}</span>`}
     </div>
+    ${ev.summary ? `<div class="ev-summary-line">${escapeHtml(ev.summary)}</div>` : ''}
     <div class="rating-breakdown">
-      <span><strong>${escapeHtml(ev.metric)}: ${escapeHtml(ev.scoreText)}</strong>${ev.summary ? ' · ' + escapeHtml(ev.summary) : ''}</span>
+      <span><strong>${escapeHtml(ev.metric)}: ${escapeHtml(ev.scoreText)}</strong></span>
       <span>${escapeHtml(metaRight)}</span>
     </div>
   </div>`;
@@ -2560,9 +2662,16 @@ function renderPolls(highlightSlug = '') {
           verdictText = `${pair.pos.pct}% ${verb}`;
           vCls = pair.pos.pct >= 70 ? 'verdict-strong-agree' : (pair.pos.pct >= 50 ? 'verdict-agree' : 'verdict-na');
         } else {
-          const topLbl = q.options && q.options[0] ? q.options[0].label : 'Multi-choice';
+          const opts = q.options || [];
+          const maxPct = opts.length ? Math.max(...opts.map(o => Number(o.pct) || 0)) : 0;
+          const tiedCount = opts.filter(o => (Number(o.pct) || 0) === maxPct).length;
+          const topLbl = opts[0] ? opts[0].label : 'Multi-choice';
           const shortTop = topLbl.length > 42 ? topLbl.slice(0, 42) + '...' : topLbl;
-          verdictText = q.multiSelect ? `Multi-select · Top: ${shortTop}` : `Top choice: ${shortTop}`;
+          if (q.multiSelect && tiedCount >= 2 && maxPct > 0) {
+            verdictText = `Multi-select · ${tiedCount} tied at ${maxPct}%`;
+          } else {
+            verdictText = q.multiSelect ? `Multi-select · Top: ${shortTop}` : `Top choice: ${shortTop}`;
+          }
         }
         return `<div class="question-item">
           <div class="q-head">
@@ -2578,7 +2687,7 @@ function renderPolls(highlightSlug = '') {
         return `<div class="question-item">
           <div class="q-head">
             <span class="q-label">${escapeHtml(q.label || 'Open-ended panel poll')}</span>
-            <span class="verdict verdict-open">${(q.total || getQuoteCount(q)).toLocaleString()} ${escapeHtml(cohort)}</span>
+            <span class="verdict verdict-open">${formatCohortFooter(q.total || getQuoteCount(q), cohort)}</span>
           </div>
           <div class="q-statement">${escapeHtml(q.text || 'Question text unavailable')}</div>
           ${renderQuotes(q, `${d._slug}-${qIdx}`, true)}

@@ -82366,26 +82366,55 @@
         ]
       },
       {
-        "label": "Mandatory Investor Protection Safeguards",
-        "text": "Support for investor safeguards if dual-class share listings are permitted.",
+        "label": "Safeguard 1 · Additional Regulatory Protections If Permitted",
+        "text": "Stock exchanges that permit dual-class share listings should require additional regulatory investor safeguards.",
         "type": "categorical",
         "total": 454,
-        "multiSelect": true,
-        "cohort": "CFA charterholders",
         "options": [
           {
-            "label": "Require additional regulatory safeguards if permitted",
+            "label": "Support safeguard",
             "pct": 97
           },
           {
-            "label": "Mandate time-based sunset clauses",
+            "label": "Neutral or oppose",
+            "pct": 3
+          }
+        ],
+        "cohort": "CFA charterholders"
+      },
+      {
+        "label": "Safeguard 2 · Mandatory Time-Based Sunset Clauses",
+        "text": "Dual-class share structures should include mandatory time-based sunset provisions converting super-voting shares.",
+        "type": "categorical",
+        "total": 454,
+        "options": [
+          {
+            "label": "Support safeguard",
             "pct": 94
           },
           {
-            "label": "Require cap & one-share-one-vote on related-party deals",
-            "pct": 93
+            "label": "Neutral or oppose",
+            "pct": 6
           }
-        ]
+        ],
+        "cohort": "CFA charterholders"
+      },
+      {
+        "label": "Safeguard 3 · Voting Caps & One-Share-One-Vote on Related-Party Deals",
+        "text": "Voting differentials should be capped and major related-party transactions should require one-share-one-vote approval.",
+        "type": "categorical",
+        "total": 454,
+        "options": [
+          {
+            "label": "Support safeguard",
+            "pct": 93
+          },
+          {
+            "label": "Neutral or oppose",
+            "pct": 7
+          }
+        ],
+        "cohort": "CFA charterholders"
       }
     ]
   },
@@ -82421,26 +82450,55 @@
         ]
       },
       {
-        "label": "Switching to Semiannual for Smaller Firms & Voluntary Option",
-        "text": "CFA Institute member support for specific reporting-frequency policy options.",
+        "label": "Option 1 · Permit Voluntary Quarterly Filing If Semiannual Mandated",
+        "text": "Even if regulators mandate semiannual reporting, public companies should be permitted to report quarterly on a voluntary basis.",
         "type": "categorical",
         "total": 2500,
-        "multiSelect": true,
-        "cohort": "CFA investment professionals",
         "options": [
           {
-            "label": "Support permitting voluntary quarterly if semiannual mandated",
+            "label": "Support option",
             "pct": 82
           },
           {
-            "label": "Support semiannual option for smaller/recent IPOs",
+            "label": "Neutral or oppose",
+            "pct": 18
+          }
+        ],
+        "cohort": "CFA investment professionals"
+      },
+      {
+        "label": "Option 2 · Semiannual Option for Smaller Firms or Recent IPOs",
+        "text": "Smaller public firms or recent IPOs should have the option to shift from quarterly to semiannual earnings reporting.",
+        "type": "categorical",
+        "total": 2500,
+        "options": [
+          {
+            "label": "Support option",
             "pct": 36
           },
           {
-            "label": "Expect firms would voluntarily keep quarterly if optional",
-            "pct": 32
+            "label": "Neutral or oppose",
+            "pct": 64
           }
-        ]
+        ],
+        "cohort": "CFA investment professionals"
+      },
+      {
+        "label": "Expectation · Firms Voluntarily Keeping Quarterly Reporting",
+        "text": "If reporting frequency were made optional, do investment professionals expect most companies would voluntarily keep quarterly reporting?",
+        "type": "categorical",
+        "total": 2500,
+        "options": [
+          {
+            "label": "Expect yes",
+            "pct": 32
+          },
+          {
+            "label": "Neutral or no",
+            "pct": 68
+          }
+        ],
+        "cohort": "CFA investment professionals"
       }
     ]
   },
@@ -89353,31 +89411,82 @@
     ],
     "questions": [
       {
-        "label": "Recs 1–5 · Expert Consensus Across 5 Arthroplasty Bone-Health Rules (N = 24 Panel)",
-        "text": "Share of 24 orthopedic, endocrinology, geriatric, and densitometry experts agreeing with each formal perioperative bone health recommendation (70% consensus cutoff).",
+        "label": "Rec 1 · Preoperative Bone Health Assessment",
+        "text": "Patients scheduled for elective arthroplasty should undergo a formal bone health assessment (BHA).",
         "type": "categorical",
         "total": 24,
-        "multiSelect": true,
         "options": [
           {
-            "label": "Rec 1: Patients scheduled for elective arthroplasty should undergo a bone health assessment (BHA)",
+            "label": "Agree",
             "pct": 100
           },
           {
-            "label": "Rec 4: Osteoporosis / LBMD diagnosis should NOT delay elective arthroplasty surgery",
-            "pct": 100
+            "label": "Undecided or disagree",
+            "pct": 0
+          }
+        ]
+      },
+      {
+        "label": "Rec 2 · Mandatory Full BHA If Poor Intra-Operative Bone Quality",
+        "text": "A full bone health assessment including DXA is imperative if poor bone quality is discovered intra-operatively.",
+        "type": "categorical",
+        "total": 24,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 71.4
           },
           {
-            "label": "Rec 3: Start osteoporosis treatment before or immediately after arthroplasty when detected",
+            "label": "Undecided or disagree",
+            "pct": 28.6
+          }
+        ]
+      },
+      {
+        "label": "Rec 3 · Immediate Perioperative Osteoporosis Treatment",
+        "text": "Osteoporosis treatment should be started before or immediately after arthroplasty when low bone density is detected.",
+        "type": "categorical",
+        "total": 24,
+        "options": [
+          {
+            "label": "Agree",
             "pct": 90.5
           },
           {
-            "label": "Rec 5: Monitor central & periprosthetic BMD via DXA in at-risk patients",
+            "label": "Undecided or disagree",
+            "pct": 9.5
+          }
+        ]
+      },
+      {
+        "label": "Rec 4 · Do Not Delay Arthroplasty for Osteoporosis / LBMD",
+        "text": "An osteoporosis or low bone mineral density diagnosis should NOT delay elective joint arthroplasty surgery.",
+        "type": "categorical",
+        "total": 24,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 100
+          },
+          {
+            "label": "Undecided or disagree",
+            "pct": 0
+          }
+        ]
+      },
+      {
+        "label": "Rec 5 · Post-Op Central & Periprosthetic DXA Monitoring",
+        "text": "Clinicians should monitor central and periprosthetic bone mineral density via DXA in at-risk arthroplasty patients.",
+        "type": "categorical",
+        "total": 24,
+        "options": [
+          {
+            "label": "Agree",
             "pct": 83.3
           },
           {
-            "label": "Rec 2: Full BHA including DXA is imperative if poor bone quality is discovered intra-operatively",
-            "pct": 71.4
+            "label": "Undecided or disagree",
+            "pct": 16.7
           }
         ]
       }
@@ -89765,8 +89874,8 @@
     ]
   },
   {
-    "title": "Post-ACS Lipid-Lowering Strategy: High-Intensity Statins, PCSK9i & Older Adults",
-    "url": "https://annals.edu.sg/singapore-acs-lipid-lowering-strategies/",
+    "title": "Post-ACS Lipid-Lowering Strategy: Core Unanimous Recommendations (Singapore ACS Delphi)",
+    "url": "https://annals.edu.sg/singapore-acs-lipid-lowering-strategies/#core-unanimous",
     "date": "June 1, 2026",
     "panel": "Cardiologists (Singapore ACS Consensus)",
     "discipline": "Medicine, Health & Nutrition",
@@ -89780,52 +89889,147 @@
     ],
     "questions": [
       {
-        "label": "Statements 2, 9, 12 · Immediate High-Intensity Statins, <55 mg/dL Target & PCSK9i Plaque Regression",
-        "text": "Core clinical cardiology recommendations achieving 100% concordance across the Singapore ACS Delphi panel (LDL-C target <55 mg/dL & ≥50% reduction; immediate high-intensity statins in statin-naive ACS regardless of baseline LDL-C; statin + PCSK9i plaque stabilization by 12 months).",
+        "label": "Statement 2 · LDL-C Reduction Target (<55 mg/dL & ≥50% Drop)",
+        "text": "After acute coronary syndrome, clinicians should target ≥50% LDL-C reduction and an absolute LDL-C below 55 mg/dL (1.4 mmol/L).",
         "type": "categorical",
         "total": 10,
-        "multiSelect": true,
         "options": [
           {
-            "label": "Statin + PCSK9i combination stabilizes & regresses coronary plaque by 12 mo (Statement 12)",
+            "label": "Agree",
             "pct": 100
           },
           {
-            "label": "Start high-intensity statins ASAP regardless of baseline LDL-C (Statement 9)",
-            "pct": 100
-          },
-          {
-            "label": "Target ≥50% LDL-C reduction and <55 mg/dL (1.4 mmol/L) (Statement 2)",
-            "pct": 100
-          },
-          {
-            "label": "Upfront combination therapy recommended when statin alone unlikely to reach goal (Statement 10)",
-            "pct": 100
+            "label": "Undecided or disagree",
+            "pct": 0
           }
         ]
       },
       {
-        "label": "Statements 20, 3, 11, 16 · Efficacy at Age ≥75, Intensive Targets & Residual Inflammation",
-        "text": "Cardiologist agreement across secondary clinical controversies (age ≥75 treatment efficacy, recurrent-event <40 mg/dL target, discharge PCSK9i, vs. low consensus 44% on escalating therapy purely for elevated hsCRP/apoB when LDL-C is at goal).",
+        "label": "Statement 9 · Immediate High-Intensity Statin Initiation",
+        "text": "High-intensity statins should be started as soon as possible in statin-naive ACS patients regardless of baseline LDL-C.",
         "type": "categorical",
         "total": 10,
-        "multiSelect": true,
         "options": [
           {
-            "label": "Lipid-lowering therapy equally effective in ACS patients aged ≥75 years (Statement 20)",
+            "label": "Agree",
+            "pct": 100
+          },
+          {
+            "label": "Undecided or disagree",
+            "pct": 0
+          }
+        ]
+      },
+      {
+        "label": "Statement 10 · Upfront Combination Lipid Therapy",
+        "text": "Upfront combination therapy should be used when statin monotherapy alone is unlikely to achieve the LDL-C goal.",
+        "type": "categorical",
+        "total": 10,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 100
+          },
+          {
+            "label": "Undecided or disagree",
+            "pct": 0
+          }
+        ]
+      },
+      {
+        "label": "Statement 12 · Statin + PCSK9i Coronary Plaque Regression",
+        "text": "Combining a statin with a PCSK9 inhibitor stabilizes and regresses coronary atherosclerotic plaque by 12 months.",
+        "type": "categorical",
+        "total": 10,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 100
+          },
+          {
+            "label": "Undecided or disagree",
+            "pct": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Post-ACS Lipid-Lowering Strategy: Older Adults (≥75), Intensive Targets & Residual Risk",
+    "url": "https://annals.edu.sg/singapore-acs-lipid-lowering-strategies/#older-adults-intensive-targets",
+    "date": "June 1, 2026",
+    "panel": "Cardiologists (Singapore ACS Consensus)",
+    "discipline": "Medicine, Health & Nutrition",
+    "source": "Annals, Academy of Medicine Singapore (2026 ACS Lipid-Lowering Delphi Panel)",
+    "sourceType": "practitioner",
+    "cohort": "cardiology consensus panel (10 specialists)",
+    "topics": [
+      "Cardiology",
+      "Lipid Lowering",
+      "Statins & PCSK9i"
+    ],
+    "questions": [
+      {
+        "label": "Statement 20 · Efficacy in Older ACS Patients Aged ≥75 Years",
+        "text": "Lipid-lowering therapy is equally effective in post-ACS patients aged 75 years and older as in younger patients.",
+        "type": "categorical",
+        "total": 10,
+        "options": [
+          {
+            "label": "Agree",
             "pct": 89
           },
           {
-            "label": "Target LDL-C <40 mg/dL after a second vascular event within 2 years (Statement 3)",
+            "label": "Undecided or disagree",
+            "pct": 11
+          }
+        ]
+      },
+      {
+        "label": "Statement 3 · <40 mg/dL Target After Recurrent Vascular Event",
+        "text": "Clinicians should target LDL-C <40 mg/dL after a second vascular event occurring within two years.",
+        "type": "categorical",
+        "total": 10,
+        "options": [
+          {
+            "label": "Agree",
             "pct": 78
           },
           {
-            "label": "Discharge PCSK9 inhibitor if LDL-C >1.4 mmol/L despite statin + ezetimibe (Statement 11)",
+            "label": "Undecided or disagree",
+            "pct": 22
+          }
+        ]
+      },
+      {
+        "label": "Statement 11 · Discharge PCSK9i If Statin + Ezetimibe Insufficient",
+        "text": "A PCSK9 inhibitor should be prescribed at discharge if LDL-C remains >1.4 mmol/L despite statin plus ezetimibe.",
+        "type": "categorical",
+        "total": 10,
+        "options": [
+          {
+            "label": "Agree",
             "pct": 78
           },
           {
-            "label": "Escalate lipid therapy solely for hsCRP >2 mg/L or apoB when LDL-C at goal (Statements 16–17)",
+            "label": "Undecided or disagree",
+            "pct": 22
+          }
+        ]
+      },
+      {
+        "label": "Statements 16–17 · Escalating Therapy Solely for hsCRP >2 mg/L or apoB",
+        "text": "Lipid-lowering therapy should be escalated solely for elevated hsCRP (>2 mg/L) or apoB when LDL-C is already at goal.",
+        "type": "categorical",
+        "total": 10,
+        "options": [
+          {
+            "label": "Agree",
             "pct": 44
+          },
+          {
+            "label": "Undecided or disagree",
+            "pct": 56
           }
         ]
       }
@@ -99021,7 +99225,7 @@
     "discipline": "Medicine, Health & Nutrition",
     "topic": "Drug Policy & Harm Reduction",
     "date": "2026-02-01",
-    "cohort": "20 Canadian drug policy, pharmacology, clinical & law enforcement experts",
+    "cohort": "Canadian drug policy, pharmacology, clinical & law enforcement experts",
     "questions": [
       {
         "label": "Fig. 2 · Alcohol Overall Harm & Harm-to-Users vs. Harm-to-Others (0–100 MCDA)",
@@ -99271,7 +99475,7 @@
     "discipline": "Medicine, Health & Nutrition",
     "topic": "Toxicology & Chemical Risk",
     "date": "2009-06-01",
-    "cohort": "937 full members of the Society of Toxicology",
+    "cohort": "full members of the Society of Toxicology",
     "questions": [
       {
         "label": "Q1 · Organic or “Natural” Products Are Inherently Safer Than Others",
@@ -99417,7 +99621,7 @@
     "discipline": "Medicine, Health & Nutrition",
     "topic": "Toxicology & Chemical Risk",
     "date": "2009-06-01",
-    "cohort": "937 full members of the Society of Toxicology",
+    "cohort": "full members of the Society of Toxicology",
     "questions": [
       {
         "label": "Page 3 · Top Substances Rated as “High Health Risk” by Toxicologists (% High Risk)",
@@ -99911,7 +100115,7 @@
     "discipline": "Medicine, Health & Nutrition",
     "topic": "Ultra-Processed Foods & Addiction",
     "date": "2025-05-01",
-    "cohort": "40 clinicians, researchers & academics without food/pharma industry ties across 10 countries",
+    "cohort": "clinicians, researchers & academics across 10 countries (no industry ties)",
     "questions": [
       {
         "label": "Master Consensus · Ultra-Processed Food Addiction (UPFA) as a Substance-Use Disorder",
@@ -100047,7 +100251,7 @@
     "discipline": "Political Science & IR",
     "topic": "Taiwan Strait & Deterrence",
     "date": "2025-09-15",
-    "cohort": "51 U.S. national security, military strategy & China experts (31% response rate)",
+    "cohort": "U.S. national security, military strategy & China experts (31% response rate)",
     "questions": [
       {
         "label": "Page 8 · Q10 Preferred U.S. Response to a Taiwan Invasion (Assuming U.S. Bases Not Attacked)",
@@ -100190,57 +100394,99 @@
     "cohort": "UTHealth public health nutrition faculty consensus (>90% threshold) synthesizing 59 studies (34 obs, 25 exp)",
     "questions": [
       {
-        "label": "Consensus (+ Positive) · Core Scratch Cooking, Oils, Produce & Flavoring Practices",
-        "text": "Constructs reaching >90% expert agreement as evidence-based healthy cooking practices reducing obesity, CVD, diabetes, and cancer risk.",
+        "label": "Consensus (+) · Scratch Cooking vs. Packaged & Ultra-Processed Bases",
+        "text": "Cooking from scratch using whole or minimally processed ingredients rather than packaged stocks, mixes, or ultra-processed foods reached >90% expert consensus.",
         "type": "evidence",
         "total": 1,
         "evidence": {
-          "metric": "Expert Consensus",
-          "scoreText": ">90% Agreement (Validated)",
-          "barPct": 95,
-          "scaleLeft": "Contraindicated / Unsupported",
-          "scaleMid": "Uncertain / Selective",
-          "scaleRight": "Strong Consensus",
-          "verdict": "Consensus (+)",
+          "display": "verdict",
+          "metric": "Raber Delphi (>90%)",
+          "scoreText": "Consensus Positive (+)",
+          "barPct": null,
+          "verdict": "Validated Healthy",
           "tone": "strong-agree",
-          "summary": "Includes cooking from scratch (over packaged stocks/UPFs), steaming/baking/boiling, olive/liquid plant oils over lard/butter/shortening, fresh/frozen produce in mains, whole grains, and herbs/spices/citrus/alliums over salt.",
-          "metaRight": "Raber et al. · PMC4929050 (59 studies)"
+          "summary": "Anchor construct across 59 nutrition studies linking home preparation to chronic disease prevention.",
+          "metaRight": "PMC4929050 · Frequency & Prep"
         }
       },
       {
-        "label": "Consensus (− Avoid) · High-Heat / Well-Done Red Meat, Deep Frying & Processed Meat Flavoring",
-        "text": "Cooking methods with >90% consensus to avoid or limit due to carcinogen formation (HCAs/PAHs) and elevated chronic disease risk.",
+        "label": "Consensus (+) · Moist/Moderate Cooking Methods (Steaming, Baking, Boiling)",
+        "text": "Favoring gentle thermal preparation such as steaming, baking, and boiling over high-temperature browning or deep frying reached >90% expert agreement.",
         "type": "evidence",
         "total": 1,
         "evidence": {
-          "metric": "Expert Consensus",
-          "scoreText": ">90% Avoid / Limit",
-          "barPct": 10,
-          "scaleLeft": "Contraindicated / Unsupported",
-          "scaleMid": "Uncertain / Selective",
-          "scaleRight": "Strong Consensus",
-          "verdict": "Avoid (−)",
+          "display": "verdict",
+          "metric": "Raber Delphi (>90%)",
+          "scoreText": "Consensus Positive (+)",
+          "barPct": null,
+          "verdict": "Validated Healthy",
+          "tone": "strong-agree",
+          "summary": "Minimizes carcinogenic heterocyclic amines (HCAs) and advanced glycation end products.",
+          "metaRight": "PMC4929050 · Cooking Techniques"
+        }
+      },
+      {
+        "label": "Consensus (+) · Liquid Plant Oils Over Animal Fats & Shortening",
+        "text": "Replacing lard, butter, and solid shortening with olive oil or liquid unsaturated plant oils achieved >90% focus group consensus.",
+        "type": "evidence",
+        "total": 1,
+        "evidence": {
+          "display": "verdict",
+          "metric": "Raber Delphi (>90%)",
+          "scoreText": "Consensus Positive (+)",
+          "barPct": null,
+          "verdict": "Validated Healthy",
+          "tone": "strong-agree",
+          "summary": "Supported across observational and experimental studies for cardiovascular risk reduction.",
+          "metaRight": "PMC4929050 · Lipid Substitution"
+        }
+      },
+      {
+        "label": "Consensus (+) · Herbs, Spices, Citrus & Alliums Instead of Salt/Cream",
+        "text": "Flavoring dishes with fresh or dried herbs, spices, citrus, and alliums (garlic/onions) instead of excess salt, bacon, or cream sauces passed >90% consensus.",
+        "type": "evidence",
+        "total": 1,
+        "evidence": {
+          "display": "verdict",
+          "metric": "Raber Delphi (>90%)",
+          "scoreText": "Consensus Positive (+)",
+          "barPct": null,
+          "verdict": "Validated Healthy",
+          "tone": "strong-agree",
+          "summary": "Improves palatability of whole foods and vegetables without excess sodium or saturated fat.",
+          "metaRight": "PMC4929050 · Healthy Flavoring"
+        }
+      },
+      {
+        "label": "Consensus (−) · Avoid Deep Frying & Heavily Browned / Well-Done Red Meat",
+        "text": "High-heat charring/well-done red meat (grilling, BBQ, broiling, pan-frying) and deep frying achieved >90% consensus as practices to avoid or minimize.",
+        "type": "evidence",
+        "total": 1,
+        "evidence": {
+          "display": "verdict",
+          "metric": "Raber Delphi (>90%)",
+          "scoreText": "Consensus Avoid (−)",
+          "barPct": null,
+          "verdict": "Avoid Practice",
           "tone": "disagree",
-          "summary": "Experts flagged avoiding high-heat or heavily browned/well-done red meat (grilling, BBQ, broiling, pan-frying), avoiding deep frying, limiting red meat/animal fats/added sugar, and avoiding bacon/margarine/cream sauces on vegetables.",
-          "metaRight": "Raber et al. · PMC4929050"
+          "summary": "Driven by HCA/PAH formation in charred red meat and oxidized fats from deep frying.",
+          "metaRight": "PMC4929050 · Carcinogen Risk"
         }
       },
       {
-        "label": "Excluded Behaviors · Behaviors Dropped for Lacking >90% Focus Group Consensus",
-        "text": "Candidate cooking practices tested in the expert review that were removed because they did not meet the >90% consensus threshold.",
+        "label": "Excluded (<90%) · Behaviors Dropped for Lacking Expert Focus-Group Consensus",
+        "text": "Trimming poultry skin, draining ground beef, specifying canola oil, banning butter strictly, commercial low-fat swaps, and artificial sweeteners all failed the >90% cutoff.",
         "type": "evidence",
         "total": 1,
         "evidence": {
-          "metric": "Expert Consensus",
-          "scoreText": "<90% (Removed)",
-          "barPct": 45,
-          "scaleLeft": "Contraindicated / Unsupported",
-          "scaleMid": "Uncertain / Selective",
-          "scaleRight": "Strong Consensus",
-          "verdict": "No Consensus",
+          "display": "verdict",
+          "metric": "Raber Delphi (<90%)",
+          "scoreText": "No Consensus (Removed)",
+          "barPct": null,
+          "verdict": "Excluded Item",
           "tone": "mixed",
-          "summary": "Removed for lacking >90% consensus: trimming poultry skin/draining ground beef, recommending canola oil specifically, adding extra whole grains, avoiding butter specifically, using low-sodium/low-fat commercial alternatives, and artificial sweeteners.",
-          "metaRight": "Raber et al. · <90% Excluded"
+          "summary": "Excluded from the validated conceptual model for insufficient expert agreement or evidence.",
+          "metaRight": "PMC4929050 · Dropped Rules"
         }
       }
     ]
@@ -100256,56 +100502,66 @@
     "cohort": "ISSN Research Committee official 9-point Society Position Statement",
     "questions": [
       {
-        "label": "Points 1 & 5 · Most Effective Ergogenic Supplement & Monohydrate Superiority",
-        "text": "Official ISSN position comparing creatine monohydrate against alternative creatine formulations and other legal nutritional supplements.",
+        "label": "Points 1 & 5 · Ergogenic Efficacy & Creatine Monohydrate Superiority",
+        "text": "Creatine monohydrate is the most effective and most extensively studied ergogenic nutritional supplement for high-intensity exercise capacity and lean body mass.",
         "type": "evidence",
         "total": 1,
         "evidence": {
-          "metric": "ISSN Position",
-          "scoreText": "Approved (Points 1 & 5)",
-          "barPct": 95,
-          "scaleLeft": "Contraindicated / Unsupported",
-          "scaleMid": "Uncertain / Selective",
-          "scaleRight": "Strong Consensus",
+          "display": "verdict",
+          "metric": "ISSN Position (Pts 1 & 5)",
+          "scoreText": "Approved Position",
+          "barPct": null,
           "verdict": "Consensus Yes",
           "tone": "strong-agree",
-          "summary": "Creatine monohydrate is the most effective ergogenic nutritional supplement currently available to athletes for increasing high-intensity exercise capacity and lean body mass during training, and remains the most extensively studied and clinically effective form.",
-          "metaRight": "ISSN · 9-Point Position Stand"
+          "summary": "No newer alternative creatine formulation surpasses monohydrate for muscle uptake or performance.",
+          "metaRight": "ISSN · PMC2048496"
         }
       },
       {
-        "label": "Points 2, 3 & 4 · Short- and Long-Term Safety Across Healthy & Adolescent Populations",
-        "text": "Safety assessment evaluating myths around renal distress, cramping, dehydration, and use under supervision in young athletes.",
+        "label": "Point 3 · Short- and Long-Term Safety in Healthy Individuals",
+        "text": "No scientific evidence indicates that short- or long-term creatine monohydrate supplementation causes detrimental effects (renal distress, cramping, dehydration) in healthy people.",
         "type": "evidence",
         "total": 1,
         "evidence": {
-          "metric": "ISSN Position",
-          "scoreText": "No Detriment (Points 2–4)",
-          "barPct": 92,
-          "scaleLeft": "Contraindicated / Unsupported",
-          "scaleMid": "Uncertain / Selective",
-          "scaleRight": "Strong Consensus",
-          "verdict": "Safe Within Guidelines",
+          "display": "verdict",
+          "metric": "ISSN Position (Pt 3)",
+          "scoreText": "Safe Within Guidelines",
+          "barPct": null,
+          "verdict": "No Detriment",
           "tone": "strong-agree",
-          "summary": "No scientific evidence indicates short- or long-term creatine monohydrate use has detrimental effects on healthy individuals; with proper supervision it is acceptable for young athletes as a nutritional alternative to anabolic drugs.",
-          "metaRight": "ISSN · Safety Evaluation"
+          "summary": "Clinical trials refute anecdotal media myths linking creatine to cramping or kidney injury.",
+          "metaRight": "ISSN · Safety Stand"
         }
       },
       {
-        "label": "Points 6 & 7 · Optimal Loading (~0.3 g/kg/d) vs. Low-Dose (2–3 g/d) Protocols",
-        "text": "Practical dosing consensus for saturating skeletal muscle creatine and phosphocreatine stores.",
+        "label": "Point 4 · Acceptable Supervised Use in Young Athletes",
+        "text": "With proper precautions and supervision, creatine supplementation in young athletes is acceptable as a safe nutritional alternative to dangerous anabolic drugs.",
         "type": "evidence",
         "total": 1,
         "evidence": {
-          "metric": "ISSN Position",
-          "scoreText": "~0.3 g/kg/d + 3–5 g/d",
-          "barPct": 90,
-          "scaleLeft": "Contraindicated / Unsupported",
-          "scaleMid": "Uncertain / Selective",
-          "scaleRight": "Strong Consensus",
-          "verdict": "Fastest Saturation",
+          "display": "verdict",
+          "metric": "ISSN Position (Pt 4)",
+          "scoreText": "Acceptable (Supervised)",
+          "barPct": null,
+          "verdict": "Conditionally Approved",
           "tone": "agree",
-          "summary": "Fastest protocol: ~0.3 g/kg/day creatine monohydrate for ≥3 days followed by 3–5 g/day maintenance (CHO or CHO+PRO aids muscular retention). Ingesting 2–3 g/d raises stores over 3–4 weeks with less supported acute performance effects.",
+          "summary": "Contingent on balanced diet, adherence to recommended dosages, and adult/medical oversight.",
+          "metaRight": "ISSN · Youth Athletes"
+        }
+      },
+      {
+        "label": "Points 6 & 7 · Rapid Loading (~0.3 g/kg/d) vs. Low-Dose (2–3 g/d)",
+        "text": "Fastest saturation uses ~0.3 g/kg/d for ≥3 days then 3–5 g/d maintenance (enhanced by CHO or CHO+PRO); 2–3 g/d fills stores in 3–4 weeks with weaker acute ergogenic data.",
+        "type": "evidence",
+        "total": 1,
+        "evidence": {
+          "display": "verdict",
+          "metric": "ISSN Position (Pts 6–7)",
+          "scoreText": "~0.3 g/kg/d -> 3–5 g/d",
+          "barPct": null,
+          "verdict": "Recommended Protocol",
+          "tone": "agree",
+          "summary": "Maintenance of 3–5 g/day sustains elevated intramuscular phosphocreatine indefinitely.",
           "metaRight": "ISSN · Dosing Protocol"
         }
       }
@@ -100322,39 +100578,67 @@
     "cohort": "ISSN Research Committee official 12-point Society Position Statement",
     "questions": [
       {
-        "label": "Points 6, 8 & 10 · Total Daily Protein (1.4–2.0 g/kg/d) & Spacing Over Narrow Window",
-        "text": "Position on daily protein intake and feeding frequency relative to the post-exercise \"anabolic window\".",
+        "label": "Points 6 & 8 · Total Daily Protein (1.4–2.0 g/kg/d) Over Narrow Timing Window",
+        "text": "Meeting total daily protein needs (1.4–2.0 g/kg/d) outweighs obsessing over a narrow post-workout timing window for body composition and hypertrophy.",
         "type": "evidence",
         "total": 1,
         "evidence": {
-          "metric": "ISSN Position",
-          "scoreText": "20–40 g every 3–4 h",
-          "barPct": 92,
-          "scaleLeft": "Contraindicated / Unsupported",
-          "scaleMid": "Uncertain / Selective",
-          "scaleRight": "Strong Consensus",
+          "display": "verdict",
+          "metric": "ISSN Position (2017)",
+          "scoreText": "1.4–2.0 g/kg/day Priority",
+          "barPct": null,
           "verdict": "Total Intake Priority",
           "tone": "strong-agree",
-          "summary": "Meeting total daily protein (1.4–2.0 g/kg/d) matters more than rigid narrow timing; 20–40 g high-quality protein (~10 g EAA) every 3–4 h maximizes muscle protein synthesis, and 30–40 g pre-sleep casein boosts overnight MPS without blunting lipolysis.",
-          "metaRight": "ISSN · Nutrient Timing (2017)"
+          "summary": "Practical daily protein sufficiency drives adaptation whether ingested pre- or post-exercise.",
+          "metaRight": "JISSN 2017 · Protein"
         }
       },
       {
-        "label": "Points 1, 2 & 3 · Carbohydrate Targets & Rapid (<4h) Glycogen Resynthesis",
-        "text": "Consensus macronutrient dosing for prolonged endurance and rapid twice-daily glycogen replenishment.",
+        "label": "Point 8 & 10 · Even Protein Bolus Spacing (20–40 g) & Pre-Sleep Casein",
+        "text": "Ingesting 20–40 g high-quality protein (~10 g EAA) every 3–4 hours maximizes MPS, while 30–40 g pre-sleep casein boosts overnight MPS without blunting fat oxidation.",
         "type": "evidence",
         "total": 1,
         "evidence": {
-          "metric": "ISSN Position",
-          "scoreText": "8–12 g/kg/d · 1.2 g/kg/h",
-          "barPct": 90,
-          "scaleLeft": "Contraindicated / Unsupported",
-          "scaleMid": "Uncertain / Selective",
-          "scaleRight": "Strong Consensus",
-          "verdict": "High-CHO Protocol",
+          "display": "verdict",
+          "metric": "ISSN Position (2017)",
+          "scoreText": "20–40 g Every 3–4h",
+          "barPct": null,
+          "verdict": "Approved Protocol",
+          "tone": "strong-agree",
+          "summary": "Pre-sleep casein offers an effective additional feeding window for recovering athletes.",
+          "metaRight": "JISSN 2017 · MPS Spacing"
+        }
+      },
+      {
+        "label": "Points 1 & 2 · High-Volume Endurance Carbohydrate Guidelines",
+        "text": "Athletes performing high-volume training require 8–12 g/kg/d carbohydrates and 30–60 g/h (in 6–8% solution) during bouts exceeding 60 minutes.",
+        "type": "evidence",
+        "total": 1,
+        "evidence": {
+          "display": "verdict",
+          "metric": "ISSN Position (2017)",
+          "scoreText": "8–12 g/kg/d · 30–60 g/h",
+          "barPct": null,
+          "verdict": "Endurance Protocol",
           "tone": "agree",
-          "summary": "High-volume training benefits from 8–12 g/kg/d carbohydrates and 30–60 g/h in a 6–8% solution beyond 60 min; rapid <4h recovery requires 1.2 g/kg/h high-GI CHO (or 0.8 g/kg/h CHO + 0.2–0.4 g/kg/h PRO) with optional 3–8 mg/kg caffeine.",
-          "metaRight": "ISSN · Glycogen Recovery"
+          "summary": "Sustains exogenous carbohydrate oxidation and delays central/peripheral fatigue.",
+          "metaRight": "JISSN 2017 · Endurance"
+        }
+      },
+      {
+        "label": "Point 3 · Rapid Post-Exercise Glycogen Resynthesis (<4h Recovery)",
+        "text": "When rapid glycogen restoration is required within 4 hours, consume 1.2 g/kg/h high-GI carbohydrates (or 0.8 g/kg/h CHO + 0.2–0.4 g/kg/h protein) ± 3–8 mg/kg caffeine.",
+        "type": "evidence",
+        "total": 1,
+        "evidence": {
+          "display": "verdict",
+          "metric": "ISSN Position (2017)",
+          "scoreText": "1.2 g/kg/h High-GI CHO",
+          "barPct": null,
+          "verdict": "Rapid Recovery Protocol",
+          "tone": "agree",
+          "summary": "Most critical for multi-session same-day competition or two-a-day tournament schedules.",
+          "metaRight": "JISSN 2017 · Glycogen"
         }
       }
     ]
@@ -100367,59 +100651,85 @@
     "discipline": "Medicine, Health & Nutrition",
     "topic": "Hypertrophy Programming & Mechanics",
     "date": "2021-08-16",
-    "cohort": "8 sports & hypertrophy researchers (IUSCA Expert Consensus Position Stand)",
+    "cohort": "sports & hypertrophy researchers (IUSCA Consensus Position Stand)",
     "questions": [
       {
-        "label": "Table 1 · Wide Loading Spectrum (≥40% 1RM) & ~10 Sets/Muscle/Week Minimum",
-        "text": "IUSCA consensus across load, weekly volume, and frequency in hypertrophy-oriented resistance training.",
+        "label": "Loading Zones · Wide Hypertrophy Spectrum Above ~40% 1RM Threshold",
+        "text": "Comparable muscle hypertrophy occurs across light, moderate, and heavy loads when sets are equated near failure, provided loads exceed a ~40% 1RM lower threshold.",
         "type": "evidence",
         "total": 1,
         "evidence": {
-          "metric": "IUSCA Consensus",
-          "scoreText": "≥40% 1RM · ~10 sets/wk",
-          "barPct": 90,
-          "scaleLeft": "Contraindicated / Unsupported",
-          "scaleMid": "Uncertain / Selective",
-          "scaleRight": "Strong Consensus",
+          "display": "verdict",
+          "metric": "IUSCA Table 1 (N = 8)",
+          "scoreText": "≥40% 1RM Spectrum",
+          "barPct": null,
           "verdict": "Volume-Equated Parity",
           "tone": "strong-agree",
-          "summary": "Comparable hypertrophy occurs across a wide spectrum of loading zones (above a ~40% 1RM lower threshold vs. 20% 1RM), prioritizing moderate loads practically; ~10 sets/muscle/week is a general minimum (≤20% volume jumps per ~4-week cycle; cap ~10 sets/session per muscle).",
-          "metaRight": "IUSCA · N = 8 Authors"
+          "summary": "Moderate loads (~60–80% 1RM) remain practically optimal; ≤20% 1RM produces inferior growth.",
+          "metaRight": "IUSCA Position Stand · Load"
         }
       },
       {
-        "label": "Table 1 · Proximity to Failure, Long Muscle Lengths & ≥2 Min Multi-Joint Rest",
-        "text": "Consensus on set endpoint, biomechanical exercise selection, and inter-set rest intervals.",
+        "label": "Weekly Volume · ~10 Sets/Muscle/Week Minimum & ≤20% Progression Cap",
+        "text": "A starting target of ~10 sets per muscle group per week maximizes hypertrophy for most lifters, capping single-session per-muscle volume around ~10 sets and cycle jumps ≤20%.",
         "type": "evidence",
         "total": 1,
         "evidence": {
-          "metric": "IUSCA Consensus",
-          "scoreText": "Sparingly at Failure · ≥2 min",
-          "barPct": 88,
-          "scaleLeft": "Contraindicated / Unsupported",
-          "scaleMid": "Uncertain / Selective",
-          "scaleRight": "Strong Consensus",
+          "display": "verdict",
+          "metric": "IUSCA Table 1 (N = 8)",
+          "scoreText": "~10 Sets / Muscle / Wk",
+          "barPct": null,
+          "verdict": "Consensus Guideline",
+          "tone": "strong-agree",
+          "summary": "Higher volumes can benefit advanced trainees if escalated gradually every ~4 weeks.",
+          "metaRight": "IUSCA Position Stand · Volume"
+        }
+      },
+      {
+        "label": "Proximity to Failure · Train Hard Without Mandatory Failure on Every Set",
+        "text": "Novices achieve maximal hypertrophy well short of failure; trained lifters may apply momentary failure sparingly (last sets, isolation, or machine lifts) to manage fatigue.",
+        "type": "evidence",
+        "total": 1,
+        "evidence": {
+          "display": "verdict",
+          "metric": "IUSCA Table 1 (N = 8)",
+          "scoreText": "Selective Failure Only",
+          "barPct": null,
           "verdict": "Targeted Application",
           "tone": "agree",
-          "summary": "Novices grow robustly shy of failure; trained lifters may take select sets to momentary failure sparingly (last sets / single-joint & machine exercises); select exercises spanning multiple planes including long muscle lengths; rest ≥2 min on multi-joint lifts (60–90 s single-joint).",
-          "metaRight": "IUSCA · Table 1 Recommendations"
+          "summary": "Excessive failure training impairs recovery and total weekly volume capacity.",
+          "metaRight": "IUSCA Position Stand · RIR"
         }
       },
       {
-        "label": "Pages 3–5 · Does Hypertrophy Cause Strength Gains? (\"Jury Is Still Out\" Debate)",
-        "text": "Expert consensus evaluation of the mechanistic causal debate between hypertrophy and maximal strength.",
+        "label": "Exercise Selection & Rest · Multi-Planar, Long Lengths & ≥2 Min Compound Rest",
+        "text": "Include exercises training muscles at long lengths across anatomical planes, resting ≥2 minutes after multi-joint compound lifts (60–90 s for single-joint/isolation).",
         "type": "evidence",
         "total": 1,
         "evidence": {
-          "metric": "Expert Consensus",
-          "scoreText": "Contested / Unsettled",
-          "barPct": 50,
-          "scaleLeft": "Contraindicated / Unsupported",
-          "scaleMid": "Uncertain / Selective",
-          "scaleRight": "Strong Consensus",
-          "verdict": "Open Debate",
+          "display": "verdict",
+          "metric": "IUSCA Table 1 (N = 8)",
+          "scoreText": "Long Lengths · ≥2 Min Rest",
+          "barPct": null,
+          "verdict": "Approved Strategy",
+          "tone": "agree",
+          "summary": "Sufficient inter-set rest preserves mechanical tension across successive working sets.",
+          "metaRight": "IUSCA Position Stand · Rest"
+        }
+      },
+      {
+        "label": "Mechanistic Debate · Does Hypertrophy Directly Cause Strength Gains?",
+        "text": "Consensus notes hypertrophy is neither necessary nor sufficient for strength gain; whether hypertrophy is a contributory cause remains actively debated (\"the jury is still out\").",
+        "type": "evidence",
+        "total": 1,
+        "evidence": {
+          "display": "verdict",
+          "metric": "IUSCA Mechanistic Debate",
+          "scoreText": "Contested / Open",
+          "barPct": null,
+          "verdict": "No Consensus",
           "tone": "mixed",
-          "summary": "Authors note general agreement that hypertrophy is neither necessary nor sufficient for strength gain, while whether hypertrophy is a contributory cause remains hotly debated (\"the jury is still out\"), though specific strength stability makes zero additive effect implausible.",
+          "summary": "Even skeptics view zero additive contribution from cross-sectional area growth as unlikely.",
           "metaRight": "IUSCA · pp. 3–5"
         }
       }
@@ -100433,7 +100743,7 @@
     "discipline": "Medicine, Health & Nutrition",
     "topic": "Elite Strength & Conditioning Programming",
     "date": "2022-03-16",
-    "cohort": "318 professional S&C coaches (NFL 26, NHL 23, MLB 21, NBA 20, Iran Wrestling 100, Rugby Union 43, Soccer 52, Cricket 33)",
+    "cohort": "professional S&C coaches across 8 pro leagues",
     "questions": [
       {
         "label": "Table 3 · Use of Periodization Strategies Across Professional Sports (% of Coaches)",
@@ -100579,7 +100889,7 @@
     "discipline": "Medicine, Health & Nutrition",
     "topic": "Novice Resistance Training Exercise Selection",
     "date": "2025-02-01",
-    "cohort": "17 strength & exercise experts evaluating 77 exercises (≥70% agreement threshold; abstract summary)",
+    "cohort": "strength & exercise experts evaluating 77 exercises (≥70% agreement)",
     "questions": [
       {
         "label": "Abstract · Share of 77 Strength Exercises Rated Appropriate for Novices (≥70% Cutoff)",
@@ -100617,24 +100927,56 @@
     "discipline": "Medicine, Health & Nutrition",
     "topic": "Warm-Up Physiology & Acute Injury Risk",
     "date": "2026-09-01",
-    "cohort": "23 experts across 12 countries, 3 rounds on 122 statements (≥80% agreement threshold; abstract summary)",
+    "cohort": "warm-up experts across 12 countries (3 rounds, ≥80% consensus cutoff)",
     "questions": [
       {
-        "label": "Abstract · Warm-Up Consensus Rate (72/122 = 60%) & Rejection of Acute Injury Protection",
-        "text": "International Delphi (N = 23, 12 countries, ≥80% cutoff) reached consensus on 72 of 122 statements (60%), leaving 50 non-consensus/rejected.",
+        "label": "Overall Delphi Consensus Rate · 72 / 122 Statements Reached ≥80% Agreement",
+        "text": "Twenty-three international warm-up experts across 12 countries evaluated 122 statements over 3 rounds, reaching ≥80% consensus on 72 items (60%).",
+        "type": "evidence",
+        "total": 23,
+        "evidence": {
+          "metric": "Delphi Consensus Rate",
+          "scoreText": "60% (72 / 122 Agreed)",
+          "barPct": 60,
+          "scaleLeft": "0%",
+          "scaleMid": "50%",
+          "scaleRight": "100%",
+          "verdict": "60% Consensus",
+          "tone": "agree",
+          "summary": "Agreement spanned warm-up structure, active + passive strategies, and monitoring athlete readiness.",
+          "metaRight": "PMID 42476526 · N = 23 (12 Countries)"
+        }
+      },
+      {
+        "label": "Structure & Readiness · Three-Layer Active + Passive Warm-Up Model",
+        "text": "Panel defined warm-up as a structured, context-dependent protocol integrating general exercises, sport-specific drills, and conditioning activities (PAPE) with readiness monitoring.",
         "type": "evidence",
         "total": 1,
         "evidence": {
-          "metric": "Delphi Consensus",
-          "scoreText": "72/122 Agreed (60%)",
-          "barPct": 60,
-          "scaleLeft": "Contraindicated / Unsupported",
-          "scaleMid": "Uncertain / Selective",
-          "scaleRight": "Strong Consensus",
-          "verdict": "No Acute Protection",
-          "tone": "mixed",
-          "summary": "While affirming warm-ups reduce long-term injury risk, experts explicitly found no support for acute injury protection during the immediately following session despite 50 rejected/non-consensus claims.",
-          "metaRight": "PMID 42476526 · N = 23 (12 Countries)"
+          "display": "verdict",
+          "metric": "Warm-Up Framework",
+          "scoreText": "≥80% Consensus",
+          "barPct": null,
+          "verdict": "Endorsed Model",
+          "tone": "strong-agree",
+          "summary": "Voluntary high-intensity conditioning activities can induce postactivation performance enhancement.",
+          "metaRight": "PMID 42476526 · Domains 1–3"
+        }
+      },
+      {
+        "label": "Injury Prevention Claim · No Support for Acute Same-Session Injury Protection",
+        "text": "While targeted warm-up exercises may lower long-term injury risk, experts found no consensus support for warm-ups protecting against acute injuries in the immediately following session.",
+        "type": "evidence",
+        "total": 1,
+        "evidence": {
+          "display": "verdict",
+          "metric": "Acute Injury Claim",
+          "scoreText": "No Consensus Support",
+          "barPct": null,
+          "verdict": "Unsupported Claim",
+          "tone": "disagree",
+          "summary": "Long-term adaptation from targeted exercises differs from acute same-day injury prevention.",
+          "metaRight": "PMID 42476526 · Domain 4"
         }
       }
     ]
@@ -100647,11 +100989,11 @@
     "discipline": "Medicine, Health & Nutrition",
     "topic": "Female Athlete Injury Prevention & Risk Factors",
     "date": "2025-11-15",
-    "cohort": "109 authors; voting panel N = 25 invited (23 voters across Rounds 1–2; ≥70% 7–9 and ≤15% 1–3 threshold)",
+    "cohort": "IOC FAIR Consensus voters across Rounds 1–2 (109 review authors)",
     "questions": [
       {
         "label": "Round 2 Votes · Top Mandatory Policy & PPE Recommendations (% Scoring 7–9 Critical)",
-        "text": "Of 142 voted items, 118 (83%) reached consensus (condensed into 56 FAIR recommendations). Neuromuscular warm-up policy, referee head-contact enforcement, mouthguards, sports bras, and not using knee braces for first-time ACL prevention scored 95%–100%.",
+        "text": "Of 142 voted items, 118 (83%) reached Round 2 consensus (condensed into 56 FAIR recommendations) spanning NMT warm-ups, contact rules, and PPE.",
         "type": "rating",
         "total": 23,
         "rating": {
@@ -100751,11 +101093,11 @@
     "discipline": "Medicine, Health & Nutrition",
     "topic": "Sport-Related Concussion Prevention, Rest & Return to Sport",
     "date": "2023-06-01",
-    "cohort": "31 international expert panellists (27–29 active voters in e-voting; ≥80% consensus threshold)",
+    "cohort": "international concussion consensus panellists (≥80% threshold)",
     "questions": [
       {
         "label": "Figure 2 · Expert Panel Topic Votes Across Amsterdam & Zoom Meetings (% Agree)",
-        "text": "At the ≥80% pre-specified threshold, Prevention (100%), Rehab (100%), SCOAT6 (100%), Rest & Exercise (96.4%), Recovery (96.4%), RTS/RTL (96.4–100%), and Long-Term Effects (93%) passed, whereas Modified Berlin SRC definition (78.6% R2) fell just shy of 80%.",
+        "text": "At the ≥80% consensus threshold, Prevention, Rehab, SCOAT6, Rest/Exercise, RTS/RTL, and Long-Term Effects passed; the Modified Berlin SRC definition (78.6%) fell shy.",
         "type": "rating",
         "total": 28,
         "rating": {
@@ -100804,94 +101146,334 @@
         }
       },
       {
-        "label": "Prevention, Relative Rest (24–48h) & Graduated 6-Step RTS (Mean 19.8 Days)",
-        "text": "Substantive clinical shifts endorsed in the 6th Amsterdam Consensus Statement.",
+        "label": "REDUCE · Primary Concussion Prevention (Youth Checking, Mouthguards, Contact Caps)",
+        "text": "Disallowing body checking in child/adolescent ice hockey (-58% concussions), mouthguards in youth ice hockey (-28%), and limiting contact football practices (-64%) passed unanimously (28/28).",
         "type": "evidence",
         "total": 1,
         "evidence": {
-          "metric": "Concussion Protocol",
-          "scoreText": "24–48h Relative Rest · 6 Steps",
-          "barPct": 96,
-          "scaleLeft": "Contraindicated / Unsupported",
-          "scaleMid": "Uncertain / Selective",
-          "scaleRight": "Strong Consensus",
-          "verdict": "Unanimous Prevention",
+          "display": "verdict",
+          "metric": "Amsterdam Consensus (100%)",
+          "scoreText": "28 / 28 Unanimous",
+          "barPct": null,
+          "verdict": "Strong Consensus",
           "tone": "strong-agree",
-          "summary": "Endorses mouthguards in youth ice hockey (-28% concussions), disallowing youth ice-hockey body checking (-58%), and limiting contact football practices (-64%). Replaces strict dark-room rest with 24–48h relative rest + walking and subsymptom aerobic exercise (2–10d); 4-step RTL (93% full by 10d) & 6-step RTS (pooled mean 19.8 days).",
-          "metaRight": "BJSM 57/11/695 · N = 31 Panel"
+          "summary": "Evidence confirms banning youth checking reduces concussions without increasing injury rates later.",
+          "metaRight": "BJSM 57/11/695 · REDUCE"
+        }
+      },
+      {
+        "label": "REST & Exercise · Replace Dark-Room \"Cocooning\" With 24–48h Relative Rest",
+        "text": "Strict rest until total symptom resolution is harmful; instead prescribe 24–48h relative rest (light walking, limited screens) followed by subsymptom aerobic exercise within 2–10 days.",
+        "type": "evidence",
+        "total": 1,
+        "evidence": {
+          "display": "verdict",
+          "metric": "Amsterdam Consensus (96.4%)",
+          "scoreText": "27 / 28 Agreed",
+          "barPct": null,
+          "verdict": "Guideline Reversal",
+          "tone": "strong-agree",
+          "summary": "Clinicians advance aerobic intensity using symptom exacerbation rules (HRt threshold testing).",
+          "metaRight": "BJSM 57/11/695 · REST"
+        }
+      },
+      {
+        "label": "RTL & RTS · Graduated Return-to-Learn & 6-Step Return-to-Sport",
+        "text": "Recommends structured 4-step Return-to-Learn (93% full by day 10) and 6-step Return-to-Sport (pooled recovery mean 19.8 days), noting immediate continued play prolongs recovery.",
+        "type": "evidence",
+        "total": 1,
+        "evidence": {
+          "display": "verdict",
+          "metric": "Amsterdam Consensus (96.5%)",
+          "scoreText": "28 / 29 Agreed",
+          "barPct": null,
+          "verdict": "Standard Protocol",
+          "tone": "strong-agree",
+          "summary": "Biomarkers remain research tools only; clinical recovery incorporates symptoms, VOR/OM, and balance.",
+          "metaRight": "BJSM 57/11/695 · RTS/RTL"
         }
       }
     ]
   },
   {
-    "url": "https://choosingwiselycanada.org/recommendations/",
-    "title": "Choosing Wisely Canada: Specialty \"Tests and Treatments to Question\" (64 Specialties)",
+    "url": "https://choosingwiselycanada.org/recommendations/#internal-medicine",
+    "title": "Choosing Wisely Canada: Internal Medicine (CSIM) \"Do Not Do\" Recommendations",
     "panel": "Choosing Wisely Canada",
     "source": "Choosing Wisely Canada (CSIM, CFPC, CAEP & CCS Specialty Lists)",
     "discipline": "Medicine, Health & Nutrition",
     "topic": "Low-Value Care & Medical Overtreatment",
     "date": "2026-08-01",
-    "cohort": "64 Canadian clinical specialty societies (e.g., CSIM N = 20 committee ranking, CFPC, CAEP, CCS)",
+    "cohort": "Canadian Society of Internal Medicine (CSIM) 20-member clinician committee",
     "questions": [
       {
-        "label": "Internal Medicine (CSIM, 19 Items) · Unnecessary Inpatient Labs, Catheters & Low-Risk Pre-Op Tests",
-        "text": "Canadian Society of Internal Medicine (committee of 20 general internists) low-value practices to avoid.",
+        "label": "CSIM #1 · Neuro-Imaging in Simple Syncope",
+        "text": "Don’t routinely obtain neuro-imaging studies (CT, MRI, or carotid dopplers) in the evaluation of simple syncope in patients with a normal neurological examination.",
         "type": "evidence",
         "total": 1,
         "evidence": {
-          "metric": "Choosing Wisely",
-          "scoreText": "19 Do-Not-Do Items (N = 20)",
-          "barPct": 10,
-          "scaleLeft": "Contraindicated / Unsupported",
-          "scaleMid": "Uncertain / Selective",
-          "scaleRight": "Strong Consensus",
-          "verdict": "Do Not Order Routinely",
+          "display": "verdict",
+          "metric": "Choosing Wisely (CSIM)",
+          "scoreText": "Do Not Order Routinely",
+          "barPct": null,
+          "verdict": "Do Not Do",
           "tone": "disagree",
-          "summary": "Don’t order neuro-imaging for simple syncope with normal neuro exam; don’t leave urinary catheters without indication; don’t transfuse RBCs at arbitrary thresholds; don’t repeat daily inpatient CBC/chemistry when stable; don’t prescribe IV antibiotics when safe oral options exist (carbon footprint).",
-          "metaRight": "CSIM · Last updated Aug 2026"
+          "summary": "Low diagnostic yield in uncomplicated vasovagal/simple syncope with a normal exam.",
+          "metaRight": "CSIM · Updated Aug 2026"
         }
       },
       {
-        "label": "Family Medicine (CFPC, 15 Items) · Annual Physicals, Asymptomatic Vitamin D, Thyroid & Dental Abscesses",
-        "text": "College of Family Physicians of Canada consensus recommendations against unnecessary primary care testing/prescribing.",
+        "label": "CSIM #2 · Indwelling Urinary Catheters",
+        "text": "Don’t place, or leave in place, urinary catheters without an acceptable indication (such as critical illness, obstruction, or palliative care).",
         "type": "evidence",
         "total": 1,
         "evidence": {
-          "metric": "Choosing Wisely",
-          "scoreText": "15 Do-Not-Do Items",
-          "barPct": 12,
-          "scaleLeft": "Contraindicated / Unsupported",
-          "scaleMid": "Uncertain / Selective",
-          "scaleRight": "Strong Consensus",
-          "verdict": "Recommend Against",
+          "display": "verdict",
+          "metric": "Choosing Wisely (CSIM)",
+          "scoreText": "Do Not Place / Leave",
+          "barPct": null,
+          "verdict": "Do Not Do",
           "tone": "disagree",
-          "summary": "Don’t do annual physical exams on asymptomatic low-risk adults; don’t routinely measure Vitamin D in low-risk adults; don’t screen thyroid in asymptomatic nonpregnant adults; don’t test urine in older delirium without infection evidence; don’t prescribe antibiotics for toothache/dental abscess.",
-          "metaRight": "CFPC · Last updated Feb 2026"
+          "summary": "Unindicated catheters increase catheter-associated UTIs and hospital complications.",
+          "metaRight": "CSIM · N = 20 Panel"
         }
       },
       {
-        "label": "Emergency Medicine & Cardiology (15 EM + 14 CCS Items) · Decision Rules & Cardiac Imaging",
-        "text": "CAEP (10 adult + 5 paediatric) and Canadian Cardiovascular Society (14) overtesting prohibitions.",
+        "label": "CSIM #3 · Arbitrary-Threshold RBC Transfusions",
+        "text": "Don’t transfuse red blood cells for arbitrary hemoglobin or hematocrit thresholds in the absence of symptoms, active coronary disease, heart failure, or stroke.",
         "type": "evidence",
         "total": 1,
         "evidence": {
-          "metric": "Choosing Wisely",
-          "scoreText": "29 Do-Not-Do Items",
-          "barPct": 10,
-          "scaleLeft": "Contraindicated / Unsupported",
-          "scaleMid": "Uncertain / Selective",
-          "scaleRight": "Strong Consensus",
-          "verdict": "Apply Clinical Rules First",
+          "display": "verdict",
+          "metric": "Choosing Wisely (CSIM)",
+          "scoreText": "Restrictive Strategy",
+          "barPct": null,
+          "verdict": "Do Not Do",
           "tone": "disagree",
-          "summary": "EM: Don’t order head CTs/C-spine/ankle X-rays when validated rules are negative, CT-PA for PE before D-dimer/risk rule, antibiotics for bronchitis/otitis media, or radiographs for paediatric bronchiolitis/croup/asthma. Cardiology: Don’t order annual ECGs or stress imaging in low-risk asymptomatic patients, and replace CK-MB/myoglobin with troponin.",
-          "metaRight": "CAEP & CCS · Choosing Wisely"
+          "summary": "Trial evidence supports restrictive transfusion thresholds over arbitrary lab triggers.",
+          "metaRight": "CSIM · N = 20 Panel"
+        }
+      },
+      {
+        "label": "CSIM #4 · Daily Routine Inpatient Bloodwork",
+        "text": "In the inpatient setting, don’t order repeated CBC and chemistry testing in the face of clinical and laboratory stability.",
+        "type": "evidence",
+        "total": 1,
+        "evidence": {
+          "display": "verdict",
+          "metric": "Choosing Wisely (CSIM)",
+          "scoreText": "Avoid Daily Labs",
+          "barPct": null,
+          "verdict": "Do Not Do",
+          "tone": "disagree",
+          "summary": "Unnecessary daily draws cause iatrogenic anemia, patient discomfort, and excess cost.",
+          "metaRight": "CSIM · N = 20 Panel"
+        }
+      },
+      {
+        "label": "CSIM #5 · Pre-Op Testing for Low-Risk Surgery",
+        "text": "Don’t routinely perform preoperative testing (such as chest X-rays, echocardiograms, or cardiac stress tests) for patients undergoing low-risk surgeries.",
+        "type": "evidence",
+        "total": 1,
+        "evidence": {
+          "display": "verdict",
+          "metric": "Choosing Wisely (CSIM)",
+          "scoreText": "Do Not Order Routinely",
+          "barPct": null,
+          "verdict": "Do Not Do",
+          "tone": "disagree",
+          "summary": "Routine low-risk pre-op tests rarely change management and delay surgical care.",
+          "metaRight": "CSIM · Updated Aug 2026"
         }
       }
     ]
   },
   {
-    "url": "https://www.nice.org.uk/savingsandproductivity/collection",
-    "title": "NICE (UK) Clinical \"Do Not Do\" Guideline Recommendations Across Mental Health & Neuropsychiatry",
+    "url": "https://choosingwiselycanada.org/recommendations/#family-medicine",
+    "title": "Choosing Wisely Canada: Family Medicine (CFPC) \"Do Not Do\" Recommendations",
+    "panel": "Choosing Wisely Canada",
+    "source": "Choosing Wisely Canada (CSIM, CFPC, CAEP & CCS Specialty Lists)",
+    "discipline": "Medicine, Health & Nutrition",
+    "topic": "Low-Value Care & Medical Overtreatment",
+    "date": "2026-08-01",
+    "cohort": "College of Family Physicians of Canada (CFPC) clinical consensus committee",
+    "questions": [
+      {
+        "label": "CFPC #1 · Urine Testing in Older Delirium Without Infection Signs",
+        "text": "Don’t test urine in older patients with a change in mental status unless there is clear evidence of urinary tract infection.",
+        "type": "evidence",
+        "total": 1,
+        "evidence": {
+          "display": "verdict",
+          "metric": "Choosing Wisely (CFPC)",
+          "scoreText": "Recommend Against",
+          "barPct": null,
+          "verdict": "Do Not Do",
+          "tone": "disagree",
+          "summary": "Asymptomatic bacteriuria is common in older adults and antibiotics do not resolve delirium.",
+          "metaRight": "CFPC · Updated Feb 2026"
+        }
+      },
+      {
+        "label": "CFPC #4 · Annual Physicals for Asymptomatic Low-Risk Adults",
+        "text": "Don’t do annual physical exams on asymptomatic adults with no significant risk factors.",
+        "type": "evidence",
+        "total": 1,
+        "evidence": {
+          "display": "verdict",
+          "metric": "Choosing Wisely (CFPC)",
+          "scoreText": "Recommend Against",
+          "barPct": null,
+          "verdict": "Do Not Do",
+          "tone": "disagree",
+          "summary": "Annual head-to-toe exams in healthy adults add unnecessary tests without reducing mortality.",
+          "metaRight": "CFPC · Primary Care"
+        }
+      },
+      {
+        "label": "CFPC #7 · Thyroid Screening in Asymptomatic Nonpregnant Adults",
+        "text": "Don’t screen for thyroid dysfunction in asymptomatic nonpregnant adults.",
+        "type": "evidence",
+        "total": 1,
+        "evidence": {
+          "display": "verdict",
+          "metric": "Choosing Wisely (CFPC)",
+          "scoreText": "Do Not Screen",
+          "barPct": null,
+          "verdict": "Do Not Do",
+          "tone": "disagree",
+          "summary": "Population screening triggers overtreatment of transient or subclinical TSH elevations.",
+          "metaRight": "CFPC · Primary Care"
+        }
+      },
+      {
+        "label": "CFPC #13 · Routine Vitamin D Blood Testing",
+        "text": "Don’t routinely measure Vitamin D in low-risk adults.",
+        "type": "evidence",
+        "total": 1,
+        "evidence": {
+          "display": "verdict",
+          "metric": "Choosing Wisely (CFPC)",
+          "scoreText": "Do Not Measure",
+          "barPct": null,
+          "verdict": "Do Not Do",
+          "tone": "disagree",
+          "summary": "Testing adds laboratory expense when routine supplementation guidance applies.",
+          "metaRight": "CFPC · Primary Care"
+        }
+      },
+      {
+        "label": "CFPC #15 · Antibiotics for Toothache or Localized Dental Abscess",
+        "text": "Don’t prescribe antibiotics for toothache or localized dental abscess.",
+        "type": "evidence",
+        "total": 1,
+        "evidence": {
+          "display": "verdict",
+          "metric": "Choosing Wisely (CSIM / CFPC)",
+          "scoreText": "Avoid Antibiotics",
+          "barPct": null,
+          "verdict": "Do Not Do",
+          "tone": "disagree",
+          "summary": "Dental drainage/definitive dental care is required; systemic antibiotics drive resistance.",
+          "metaRight": "CFPC · Primary Care"
+        }
+      }
+    ]
+  },
+  {
+    "url": "https://choosingwiselycanada.org/recommendations/#emergency-cardiology",
+    "title": "Choosing Wisely Canada: Emergency Medicine (CAEP) & Cardiology (CCS) \"Do Not Do\" Rules",
+    "panel": "Choosing Wisely Canada",
+    "source": "Choosing Wisely Canada (CSIM, CFPC, CAEP & CCS Specialty Lists)",
+    "discipline": "Medicine, Health & Nutrition",
+    "topic": "Low-Value Care & Medical Overtreatment",
+    "date": "2026-08-01",
+    "cohort": "Canadian Association of Emergency Physicians (CAEP) & Canadian Cardiovascular Society (CCS)",
+    "questions": [
+      {
+        "label": "CAEP #1 · Head CT in Minor Head Injury",
+        "text": "Don’t order CT head scans in adults and children who have suffered minor head injuries unless positive for a validated clinical decision rule.",
+        "type": "evidence",
+        "total": 1,
+        "evidence": {
+          "display": "verdict",
+          "metric": "Choosing Wisely (CAEP)",
+          "scoreText": "Apply Clinical Rule First",
+          "barPct": null,
+          "verdict": "Do Not Do",
+          "tone": "disagree",
+          "summary": "Validated decision rules identify patients needing imaging without excess radiation.",
+          "metaRight": "CAEP · Emergency Medicine"
+        }
+      },
+      {
+        "label": "CAEP #4 & #9 · C-Spine & Ankle X-Rays After Negative Decision Rules",
+        "text": "Don’t order neck or ankle/foot radiographs in patients with negative examinations under the Canadian C-spine or Ottawa ankle rules.",
+        "type": "evidence",
+        "total": 1,
+        "evidence": {
+          "display": "verdict",
+          "metric": "Choosing Wisely (CAEP)",
+          "scoreText": "Apply Decision Rule First",
+          "barPct": null,
+          "verdict": "Do Not Do",
+          "tone": "disagree",
+          "summary": "Validated Ottawa & Canadian C-spine rules safely rule out clinically significant fractures.",
+          "metaRight": "CAEP · Emergency Medicine"
+        }
+      },
+      {
+        "label": "CAEP #7 · CT-PA or VQ Scans for Suspected PE",
+        "text": "Don’t order CT pulmonary angiograms or VQ scans for suspected pulmonary embolism before risk stratification and indicated D-dimer testing.",
+        "type": "evidence",
+        "total": 1,
+        "evidence": {
+          "display": "verdict",
+          "metric": "Choosing Wisely (CAEP)",
+          "scoreText": "Risk-Stratify First",
+          "barPct": null,
+          "verdict": "Do Not Do",
+          "tone": "disagree",
+          "summary": "Pre-test clinical rules + D-dimer avoid unnecessary contrast and radiation exposure.",
+          "metaRight": "CAEP · Emergency Medicine"
+        }
+      },
+      {
+        "label": "CAEP Paediatric #1 · Radiographs in Bronchiolitis, Croup or Asthma",
+        "text": "Do not obtain routine chest radiographs in children presenting with typical bronchiolitis, croup, asthma, or first-time wheezing.",
+        "type": "evidence",
+        "total": 1,
+        "evidence": {
+          "display": "verdict",
+          "metric": "Choosing Wisely (CAEP)",
+          "scoreText": "Do Not Order Routinely",
+          "barPct": null,
+          "verdict": "Do Not Do",
+          "tone": "disagree",
+          "summary": "Chest X-rays rarely change clinical care and lead to overdiagnosis of bacterial pneumonia.",
+          "metaRight": "CAEP · Paediatric EM"
+        }
+      },
+      {
+        "label": "CCS Cardiology · Low-Risk Stress Imaging & CK-MB Testing",
+        "text": "Don’t order annual ECGs or stress cardiac imaging in low-risk asymptomatic patients, and replace CK-MB/myoglobin with troponin for AMI.",
+        "type": "evidence",
+        "total": 1,
+        "evidence": {
+          "display": "verdict",
+          "metric": "Choosing Wisely (CCS)",
+          "scoreText": "Do Not Order / Replace",
+          "barPct": null,
+          "verdict": "Do Not Do",
+          "tone": "disagree",
+          "summary": "Troponin I/T offers superior diagnostic accuracy; asymptomatic imaging triggers false positives.",
+          "metaRight": "CCS · 14 Cardiology Items"
+        }
+      }
+    ]
+  },
+  {
+    "url": "https://www.nice.org.uk/savingsandproductivity/collection#self-harm-mood-ptsd",
+    "title": "NICE (UK) Clinical \"Do Not Do\": Self-Harm, Depression, Panic Disorder & PTSD",
     "panel": "NICE Do Not Do Recommendations",
     "source": "National Institute for Health and Care Excellence (UK NICE Do Not Do Archive, 22pp)",
     "discipline": "Medicine, Health & Nutrition",
@@ -100900,74 +101482,176 @@
     "cohort": "UK NICE multidisciplinary guideline development committees",
     "questions": [
       {
-        "label": "Self-Harm (CG133) · Do Not Use Risk Assessment Scales to Predict Future Suicide or Determine Discharge",
-        "text": "Explicit NICE clinical prohibition on suicide/self-harm risk-prediction scales and high-toxicity tricyclic antidepressants.",
+        "label": "CG133 · Suicide Risk Assessment Tools After Self-Harm",
+        "text": "Do not use risk assessment tools and scales to predict future suicide or repetition of self-harm, or to determine treatment or hospital discharge.",
         "type": "evidence",
         "total": 1,
         "evidence": {
-          "metric": "NICE Do Not Do",
-          "scoreText": "Contraindicated (CG133)",
-          "barPct": 5,
-          "scaleLeft": "Contraindicated / Unsupported",
-          "scaleMid": "Uncertain / Selective",
-          "scaleRight": "Strong Consensus",
+          "display": "verdict",
+          "metric": "NICE Do Not Do (CG133)",
+          "scoreText": "Contraindicated",
+          "barPct": null,
           "verdict": "Do Not Do",
           "tone": "disagree",
-          "summary": "NICE states: Do not use risk assessment tools and scales to predict future suicide or repetition of self-harm, or to determine treatment/hospital discharge; do not offer TCAs (especially dosulepin) after self-harm due to lethality in overdose.",
+          "summary": "Actuarial risk tools lack predictive validity and must not determine care decisions.",
           "metaRight": "NICE CG133 · Self-Harm"
         }
       },
       {
-        "label": "Depression, GAD & PTSD (CG90/123, CG113, CG26) · Avoid Routine Antidepressants in Mild Depression, Benzos in Panic & Debriefing",
-        "text": "De-implementation rules against over-medicalizing mild depression, panic disorder, and acute trauma.",
+        "label": "CG133 · Tricyclic Antidepressants (TCAs) After Self-Harm",
+        "text": "Do not offer tricyclic antidepressants (especially dosulepin) for people who have self-harmed due to high toxicity and lethality in overdose.",
         "type": "evidence",
         "total": 1,
         "evidence": {
-          "metric": "NICE Do Not Do",
-          "scoreText": "Do Not Routinely Offer",
-          "barPct": 10,
-          "scaleLeft": "Contraindicated / Unsupported",
-          "scaleMid": "Uncertain / Selective",
-          "scaleRight": "Strong Consensus",
+          "display": "verdict",
+          "metric": "NICE Do Not Do (CG133)",
+          "scoreText": "Contraindicated",
+          "barPct": null,
           "verdict": "Do Not Do",
           "tone": "disagree",
-          "summary": "Do not routinely offer antidepressants for persistent subthreshold or mild depression (CG90/123) or St John’s wort; do not prescribe benzodiazepines, sedating antihistamines, or antipsychotics for panic disorder (CG113); do not offer single-session debriefing or first-line drugs over trauma-focused therapy for PTSD (CG26).",
-          "metaRight": "NICE CG90 · CG113 · CG26"
+          "summary": "TCAs carry severe cardiotoxic overdose mortality risk compared with safer alternatives.",
+          "metaRight": "NICE CG133 · Self-Harm"
         }
       },
       {
-        "label": "Adult Autism (CG142), ADHD (CG72), Alcohol (CG115) & Psychosis (CG82/TA136)",
-        "text": "NICE exclusions across neurodevelopmental, substance-use, and psychotic disorders.",
+        "label": "CG90 / CG123 · Antidepressants for Mild or Subthreshold Depression",
+        "text": "Do not routinely use antidepressants to treat persistent subthreshold depressive symptoms or mild depression.",
         "type": "evidence",
         "total": 1,
         "evidence": {
-          "metric": "NICE Do Not Do",
-          "scoreText": "Do Not Use / Offer",
-          "barPct": 8,
-          "scaleLeft": "Contraindicated / Unsupported",
-          "scaleMid": "Uncertain / Selective",
-          "scaleRight": "Strong Consensus",
+          "display": "verdict",
+          "metric": "NICE Do Not Do (CG90)",
+          "scoreText": "Do Not Routinely Offer",
+          "barPct": null,
           "verdict": "Do Not Do",
           "tone": "disagree",
-          "summary": "Adult autism (CG142): Do not use facilitated communication, hyperbaric oxygen, chelation, exclusion diets, secretin, oxytocin, antipsychotics, or testosterone regulation. ADHD (CG72): No universal school screening, dietary fatty acids, pre-school drugs, or antipsychotics. Alcohol (CG115): No routine SSRIs alone or GHB. First-episode psychosis (TA136): No routine MRI/CT or rapid neuroleptisation.",
-          "metaRight": "NICE CG142 · CG72 · CG115 · TA136"
+          "summary": "Risk-benefit ratio is poor in mild cases; NICE also advises against St John’s wort.",
+          "metaRight": "NICE CG90 · Depression"
+        }
+      },
+      {
+        "label": "CG113 · Benzodiazepines & Antipsychotics in Panic Disorder",
+        "text": "Do not prescribe benzodiazepines, sedating antihistamines, or antipsychotics for the treatment of panic disorder.",
+        "type": "evidence",
+        "total": 1,
+        "evidence": {
+          "display": "verdict",
+          "metric": "NICE Do Not Do (CG113)",
+          "scoreText": "Contraindicated",
+          "barPct": null,
+          "verdict": "Do Not Do",
+          "tone": "disagree",
+          "summary": "Associated with poorer long-term outcomes, dependence, and adverse drug effects.",
+          "metaRight": "NICE CG113 · Panic & GAD"
+        }
+      },
+      {
+        "label": "CG26 · Single-Session Psychological Debriefing for PTSD",
+        "text": "Do not routinely offer single-session debriefing focused on the traumatic incident after trauma, nor drugs as routine first-line treatment over trauma-focused therapy.",
+        "type": "evidence",
+        "total": 1,
+        "evidence": {
+          "display": "verdict",
+          "metric": "NICE Do Not Do (CG26)",
+          "scoreText": "Do Not Offer",
+          "barPct": null,
+          "verdict": "Do Not Do",
+          "tone": "disagree",
+          "summary": "Brief single-session debriefing is ineffective and can hinder natural trauma recovery.",
+          "metaRight": "NICE CG26 · PTSD"
         }
       }
     ]
   },
   {
-    "url": "https://elifesciences.org/articles/45183",
-    "title": "396 Medical Reversals Identified Across JAMA, The Lancet & NEJM RCTs",
+    "url": "https://www.nice.org.uk/savingsandproductivity/collection#neurodevelopmental-psychosis",
+    "title": "NICE (UK) Clinical \"Do Not Do\": Autism, ADHD, Alcohol Dependence & First-Episode Psychosis",
+    "panel": "NICE Do Not Do Recommendations",
+    "source": "National Institute for Health and Care Excellence (UK NICE Do Not Do Archive, 22pp)",
+    "discipline": "Medicine, Health & Nutrition",
+    "topic": "Clinical De-Implementation & Contraindicated Care",
+    "date": "2024-01-01",
+    "cohort": "UK NICE multidisciplinary guideline development committees",
+    "questions": [
+      {
+        "label": "CG142 · Unproven Biological & Diet Interventions in Adult Autism",
+        "text": "Do not use facilitated communication, hyperbaric oxygen therapy, chelation, exclusion diets, secretin, oxytocin, or testosterone regulation for core autism symptoms.",
+        "type": "evidence",
+        "total": 1,
+        "evidence": {
+          "display": "verdict",
+          "metric": "NICE Do Not Do (CG142)",
+          "scoreText": "Do Not Use",
+          "barPct": null,
+          "verdict": "Do Not Do",
+          "tone": "disagree",
+          "summary": "NICE also prohibits antipsychotics for core autism symptoms due to lack of efficacy and harm.",
+          "metaRight": "NICE CG142 · Adult Autism"
+        }
+      },
+      {
+        "label": "CG72 · Pre-School Medication & Universal Screening for ADHD",
+        "text": "Do not offer universal school screening for ADHD, pre-school drug treatment, dietary fatty acids, or antipsychotics for ADHD.",
+        "type": "evidence",
+        "total": 1,
+        "evidence": {
+          "display": "verdict",
+          "metric": "NICE Do Not Do (CG72)",
+          "scoreText": "Do Not Offer",
+          "barPct": null,
+          "verdict": "Do Not Do",
+          "tone": "disagree",
+          "summary": "Parent-training/psychological support precedes medication; antipsychotics lack ADHD benefit.",
+          "metaRight": "NICE CG72 · ADHD"
+        }
+      },
+      {
+        "label": "CG115 · Routine SSRIs Alone or GHB for Alcohol Dependence",
+        "text": "Do not offer selective serotonin reuptake inhibitors (SSRIs) routinely as standalone treatment for alcohol misuse, nor prescribe gamma-hydroxybutyrate (GHB).",
+        "type": "evidence",
+        "total": 1,
+        "evidence": {
+          "display": "verdict",
+          "metric": "NICE Do Not Do (CG115)",
+          "scoreText": "Do Not Offer",
+          "barPct": null,
+          "verdict": "Do Not Do",
+          "tone": "disagree",
+          "summary": "Treat coexisting depression after alcohol withdrawal rather than prescribing SSRIs routinely.",
+          "metaRight": "NICE CG115 · Alcohol"
+        }
+      },
+      {
+        "label": "CG82 / TA136 · Routine Brain MRI/CT & Rapid Neuroleptisation in Psychosis",
+        "text": "Do not routinely perform structural MRI/CT neuroimaging in first-episode psychosis unless organic pathology is suspected, and avoid rapid neuroleptisation.",
+        "type": "evidence",
+        "total": 1,
+        "evidence": {
+          "display": "verdict",
+          "metric": "NICE Do Not Do (TA136)",
+          "scoreText": "Do Not Use Routinely",
+          "barPct": null,
+          "verdict": "Do Not Do",
+          "tone": "disagree",
+          "summary": "Low diagnostic yield in uncomplicated first-episode psychosis without focal neurological signs.",
+          "metaRight": "NICE CG82 / TA136 · Psychosis"
+        }
+      }
+    ]
+  },
+  {
+    "url": "https://elifesciences.org/articles/45183#cardio-critical-care",
+    "title": "396 Medical Reversals in JAMA, Lancet & NEJM: Overview & Cardiovascular / Critical Care RCTs",
     "panel": "Medical Reversals Clearinghouse (eLife / BMJ)",
     "source": "Herrera-Perez et al. (2019, eLife 8:e45183 / PMC6559784 — 3,017 RCTs Reviewed)",
     "discipline": "Medicine, Health & Nutrition",
     "topic": "Medical Reversals & Evidence-Based Medicine",
     "date": "2019-06-11",
-    "cohort": "7,036 articles -> 3,017 original RCTs in JAMA (2003–17), Lancet (2003–17), and NEJM (2011–17)",
+    "cohort": "systematic review of 3,017 original RCTs in JAMA (2003–17), Lancet (2003–17) & NEJM (2011–17)",
     "questions": [
       {
         "label": "Results · 396 Medical Reversals (13% of 3,017 RCTs) by Intervention Class & Specialty (%)",
-        "text": "Of 3,017 RCTs, 396 (13%) overturned established clinical practices (154 JAMA, 129 NEJM, 113 Lancet; 53% systematic-review confirmed; 92% high-income settings). Medications (33%) and procedures (20%) led interventions.",
+        "text": "Systematic audit of 3,017 original RCTs across JAMA, The Lancet, and NEJM found 396 (13%) overturned standard-of-care clinical practices.",
         "type": "rating",
         "total": 396,
         "rating": {
@@ -101016,21 +101700,159 @@
         }
       },
       {
-        "label": "Table 2 · Landmark Contradicted Practices Overturned by Definitive RCTs",
-        "text": "Representative high-profile standard-of-care practices shown ineffective or harmful in landmark RCTs.",
+        "label": "JAMA 2006 · Automated LDB-CPR Devices in Out-of-Hospital Cardiac Arrest",
+        "text": "Automated load-distributing band CPR (AutoPulse) lowered hospital survival (5.8% vs. 9.9%) and good cerebral outcomes (3.1% vs. 7.5%, p=0.006) vs. manual CPR.",
         "type": "evidence",
         "total": 1,
         "evidence": {
-          "metric": "RCT Reversal Rate",
-          "scoreText": "13% (396 / 3,017 RCTs)",
-          "barPct": 13,
-          "scaleLeft": "Contraindicated / Unsupported",
-          "scaleMid": "Uncertain / Selective",
-          "scaleRight": "Strong Consensus",
-          "verdict": "Practice Overturned",
+          "display": "verdict",
+          "metric": "Medical Reversal (Hallstrom 2006)",
+          "scoreText": "Practice Overturned",
+          "barPct": null,
+          "verdict": "Reversed by RCT",
           "tone": "disagree",
-          "summary": "Reversed practices in Table 2: Wearable activity trackers for weight loss (Jakicic 2016 JAMA: 3.5 kg vs. 5.9 kg control, p=0.002), automated LDB-CPR (Hallstrom 2006 JAMA: 5.8% vs. 9.9% manual survival, CPC 3.1% vs. 7.5% p=0.006), external hip protectors (Schoor 2003), universal ICU gloves/gowns for MRSA/VRE (Harris 2013), epidural steroids for lumbar stenosis (Friedly 2014), arthroscopic meniscectomy vs. PT (Katz 2013), pregnancy NRT patches (Coleman 2012), early neonatal vitamin A (Edmond 2015), and WHI menopausal HRT (Manson 2013).",
-          "metaRight": "Herrera-Perez et al. · eLife 45183"
+          "summary": "Manual chest compressions outperformed FDA-cleared automated LDB-CPR devices.",
+          "metaRight": "JAMA 295:2620 · eLife Table 2"
+        }
+      },
+      {
+        "label": "NEJM 2017 · Off-Pump Coronary Artery Bypass Surgery (5-Year Follow-Up)",
+        "text": "Beating-heart off-pump CABG increased 5-year all-cause mortality (RR 1.28, p=0.02) and major adverse cardiac events (RR 1.14, p=0.046) vs. on-pump CABG (n=2,203).",
+        "type": "evidence",
+        "total": 1,
+        "evidence": {
+          "display": "verdict",
+          "metric": "Medical Reversal (Shroyer 2017)",
+          "scoreText": "Practice Overturned",
+          "barPct": null,
+          "verdict": "Reversed by RCT",
+          "tone": "disagree",
+          "summary": "On-pump CABG remained superior on 5-year survival and completeness of revascularization.",
+          "metaRight": "NEJM 377:623 · eLife Table 2"
+        }
+      },
+      {
+        "label": "JAMA 2005 (ESCAPE) · Pulmonary Artery Catheterization in Heart Failure",
+        "text": "Routine pulmonary artery catheterization (PAC) in congestive heart failure did not improve 6-month survival or hospital days and nearly doubled adverse events (21.9% vs. 11.5%).",
+        "type": "evidence",
+        "total": 1,
+        "evidence": {
+          "display": "verdict",
+          "metric": "Medical Reversal (Binanay 2005)",
+          "scoreText": "Practice Overturned",
+          "barPct": null,
+          "verdict": "Reversed by RCT",
+          "tone": "disagree",
+          "summary": "Clinical assessment alone matched outcomes without catheter-related complications.",
+          "metaRight": "JAMA 294:1625 · eLife Table 2"
+        }
+      },
+      {
+        "label": "JAMA 2013 · Universal ICU Glove & Gown Use for MRSA / VRE Prevention",
+        "text": "Requiring healthcare workers to wear gloves and gowns for all ICU patient contacts did not significantly reduce MRSA or VRE acquisition (−1.71 per 1,000 person-days, p=0.57).",
+        "type": "evidence",
+        "total": 1,
+        "evidence": {
+          "display": "verdict",
+          "metric": "Medical Reversal (Harris 2013)",
+          "scoreText": "Practice Overturned",
+          "barPct": null,
+          "verdict": "Reversed by RCT",
+          "tone": "disagree",
+          "summary": "No significant reduction across 20 randomized ICUs in the primary composite outcome.",
+          "metaRight": "JAMA 310:1571 · eLife Table 2"
+        }
+      }
+    ]
+  },
+  {
+    "url": "https://elifesciences.org/articles/45183#preventive-orthopedic-obgyn",
+    "title": "396 Medical Reversals in JAMA, Lancet & NEJM: Preventive Care, Orthopedics & OB/GYN RCTs",
+    "panel": "Medical Reversals Clearinghouse (eLife / BMJ)",
+    "source": "Herrera-Perez et al. (2019, eLife 8:e45183 / PMC6559784 — 3,017 RCTs Reviewed)",
+    "discipline": "Medicine, Health & Nutrition",
+    "topic": "Medical Reversals & Evidence-Based Medicine",
+    "date": "2019-06-11",
+    "cohort": "landmark contradicted practices confirmed across NEJM, JAMA, Lancet & Cochrane reviews",
+    "questions": [
+      {
+        "label": "JAMA 2016 (IDEA) · Wearable Activity Trackers Added to Weight-Loss Programs",
+        "text": "Adding a wearable activity tracker led to less 24-month weight loss (3.5 kg vs. 5.9 kg control, p=0.002) among 470 adults in a lifestyle intervention.",
+        "type": "evidence",
+        "total": 1,
+        "evidence": {
+          "display": "verdict",
+          "metric": "Medical Reversal (Jakicic 2016)",
+          "scoreText": "Practice Overturned",
+          "barPct": null,
+          "verdict": "Reversed by RCT",
+          "tone": "disagree",
+          "summary": "Standard behavioral self-monitoring outperformed wearable-enhanced tracking at 2 years.",
+          "metaRight": "JAMA 316:1161 · eLife Table 2"
+        }
+      },
+      {
+        "label": "NEJM 2013 (METEOR) · Arthroscopic Partial Meniscectomy vs. Physical Therapy",
+        "text": "Arthroscopic partial meniscectomy offered no functional advantage over physical therapy at 6 months (WOMAC 20.9 vs. 18.5, p=NS) in patients ≥45 with meniscal tear and OA.",
+        "type": "evidence",
+        "total": 1,
+        "evidence": {
+          "display": "verdict",
+          "metric": "Medical Reversal (Katz 2013)",
+          "scoreText": "Practice Overturned",
+          "barPct": null,
+          "verdict": "Reversed by RCT",
+          "tone": "disagree",
+          "summary": "Overturned routine surgical meniscectomy in favor of initial non-operative physical therapy.",
+          "metaRight": "NEJM 368:1675 · eLife Table 2"
+        }
+      },
+      {
+        "label": "NEJM 2014 (LESS) · Epidural Glucocorticoid Injections for Spinal Stenosis",
+        "text": "Epidural glucocorticoid + lidocaine offered no meaningful pain or disability benefit over lidocaine alone at 6 weeks (RMDQ diff −1.0, p=0.07; N=441).",
+        "type": "evidence",
+        "total": 1,
+        "evidence": {
+          "display": "verdict",
+          "metric": "Medical Reversal (Friedly 2014)",
+          "scoreText": "Practice Overturned",
+          "barPct": null,
+          "verdict": "Reversed by RCT",
+          "tone": "disagree",
+          "summary": "Contradicted widespread use of steroid epidural injections for lumbar spinal stenosis.",
+          "metaRight": "NEJM 374:11 · eLife Table 2"
+        }
+      },
+      {
+        "label": "JAMA 2013 (WHI) · Menopausal Hormone Therapy for Chronic Disease Prevention",
+        "text": "Women’s Health Initiative randomized trials demonstrated complex risk-benefit patterns, ruling out HRT as an appropriate chronic-disease preventive intervention.",
+        "type": "evidence",
+        "total": 1,
+        "evidence": {
+          "display": "verdict",
+          "metric": "Medical Reversal (Manson 2013)",
+          "scoreText": "Practice Overturned",
+          "barPct": null,
+          "verdict": "Reversed by RCT",
+          "tone": "disagree",
+          "summary": "Reversed decades-long preventive prescribing of combined hormone replacement therapy.",
+          "metaRight": "JAMA 310:1353 · eLife Table 2"
+        }
+      },
+      {
+        "label": "Lancet 2015 / 2016 · Early Neonatal Vitamin A & Immediate PPROM Delivery",
+        "text": "Two Lancet RCTs overturned early neonatal Vitamin A in Ghana (RR 1.12, p=0.18; n=22,955) and immediate delivery vs. expectant care in near-term PPROM (p=0.37).",
+        "type": "evidence",
+        "total": 1,
+        "evidence": {
+          "display": "verdict",
+          "metric": "Medical Reversals (Edmond & Morris)",
+          "scoreText": "Practices Overturned",
+          "barPct": null,
+          "verdict": "Reversed by RCT",
+          "tone": "disagree",
+          "summary": "Expectant PPROM management lowered neonatal respiratory distress (p=0.008) vs. immediate birth.",
+          "metaRight": "Lancet 385 / 387 · eLife Table 2"
         }
       }
     ]
@@ -101046,21 +101868,69 @@
     "cohort": "systematic audit of 332 NIH/FDA COVID-19 recommendations (224 for, 85 against, 23 continue standard care)",
     "questions": [
       {
-        "label": "Results · 34.7% Reversal Rate Among RCT-Tested Pandemic Recommendations (25 / 72)",
-        "text": "Only 72 of 224 recommendations in favor of a COVID-19 practice (32.1%) were ever tested in RCTs, and 25 of those 72 (34.7%) proved to be medical reversals across 50 RCTs.",
+        "label": "Overview · 34.7% Reversal Rate Across RCT-Tested NIH/FDA Pandemic Recommendations",
+        "text": "Only 72 of 224 recommendations favoring a COVID-19 intervention (32.1%) underwent RCT testing, and 25 of those 72 (34.7%) proved to be medical reversals across 50 trials.",
+        "type": "evidence",
+        "total": 72,
+        "evidence": {
+          "metric": "COVID-19 Reversal Rate",
+          "scoreText": "34.7% (25 / 72 Tested)",
+          "barPct": 35,
+          "scaleLeft": "0%",
+          "scaleMid": "50%",
+          "scaleRight": "100%",
+          "verdict": "34.7% Reversed",
+          "tone": "disagree",
+          "summary": "84% of the 25 reversals were medications (68% repurposed), alongside procedures (8%), convalescent plasma (4%), and devices (4%).",
+          "metaRight": "BMJ Open e085210 · PMC11667299"
+        }
+      },
+      {
+        "label": "Repurposed Oral Drugs · Hydroxychloroquine, Ivermectin & Azithromycin",
+        "text": "Early pandemic approvals or widespread guideline endorsements of hydroxychloroquine, ivermectin, azithromycin, lopinavir/ritonavir, and colchicine failed randomized trials.",
         "type": "evidence",
         "total": 1,
         "evidence": {
-          "metric": "COVID-19 Reversals",
-          "scoreText": "34.7% (25 / 72 Tested)",
-          "barPct": 35,
-          "scaleLeft": "Contraindicated / Unsupported",
-          "scaleMid": "Uncertain / Selective",
-          "scaleRight": "Strong Consensus",
-          "verdict": "Reversed by RCTs",
+          "display": "verdict",
+          "metric": "COVID-19 Drug Reversals",
+          "scoreText": "Reversed by RCTs",
+          "barPct": null,
+          "verdict": "Practice Overturned",
           "tone": "disagree",
-          "summary": "84% of the 25 reversals were medications (68% repurposed), plus procedures (8%), convalescent plasma (4%), and devices (4%): hydroxychloroquine, ivermectin, lopinavir/ritonavir, azithromycin, colchicine, convalescent plasma (n=11,558), remdesivir in non-intubated/ventilated, awake prone positioning (n=2,324), and therapeutic anticoagulation.",
-          "metaRight": "BMJ Open e085210 · PMC11667299"
+          "summary": "Large RCTs showed no mortality or clinical recovery benefit and risked drug shortages or harm.",
+          "metaRight": "PMC11667299 · Medications (84%)"
+        }
+      },
+      {
+        "label": "Convalescent Plasma · High-Volume Antibody Transfusion (n = 11,558)",
+        "text": "FDA Emergency Use Authorization and inpatient use of COVID-19 convalescent plasma were contradicted by definitive trials including RECOVERY (n=11,558).",
+        "type": "evidence",
+        "total": 1,
+        "evidence": {
+          "display": "verdict",
+          "metric": "COVID-19 Plasma Reversal",
+          "scoreText": "Reversed by RCTs",
+          "barPct": null,
+          "verdict": "Practice Overturned",
+          "tone": "disagree",
+          "summary": "No survival benefit observed across hospitalized COVID-19 patients in large randomized trials.",
+          "metaRight": "PMC11667299 · Convalescent Plasma"
+        }
+      },
+      {
+        "label": "Hospital Protocols · Awake Prone Positioning (n = 2,324) & Remdesivir Subgroups",
+        "text": "Expanded guideline recommendations for routine awake prone positioning and remdesivir in non-intubated or ventilated patients were contradicted in subsequent RCTs.",
+        "type": "evidence",
+        "total": 1,
+        "evidence": {
+          "display": "verdict",
+          "metric": "COVID-19 Protocol Reversals",
+          "scoreText": "Reversed by RCTs",
+          "barPct": null,
+          "verdict": "Practice Overturned",
+          "tone": "disagree",
+          "summary": "Illustrates the hazard of adopting broad supportive/antiviral mandates before definitive RCT data.",
+          "metaRight": "PMC11667299 · Procedures & Antivirals"
         }
       }
     ]
@@ -101073,11 +101943,11 @@
     "discipline": "Medicine, Health & Nutrition",
     "topic": "Sleep Duration & Lifespan Health",
     "date": "2015-03-01",
-    "cohort": "18 multidisciplinary sleep & medical experts (2-round RAND/UCLA Appropriateness Method)",
+    "cohort": "multidisciplinary sleep & medical experts (RAND/UCLA Panel)",
     "questions": [
       {
         "label": "NSF Consensus · Recommended Daily Sleep Hours Across the Lifespan (Midpoint & Range, N = 18)",
-        "text": "Panel consensus recommended hours/day across 9 age groups: Newborns 14–17h, Infants 12–15h, Toddlers 11–14h, Preschoolers 10–13h, School-age 9–11h, Teenagers 8–10h, Young adults 7–9h, Adults 7–9h, Older adults 7–8h.",
+        "text": "Recommended daily sleep duration (hours per 24h) across 9 lifespan age groups from the National Sleep Foundation RAND/UCLA expert panel (N = 18).",
         "type": "rating",
         "total": 18,
         "rating": {
@@ -101139,24 +102009,88 @@
     "discipline": "Biology, Neuroscience & Bioethics",
     "topic": "Geroscience & Clinical Aging Biomarkers",
     "date": "2025-03-01",
-    "cohort": "460 invited -> 116 R1 -> 87 R2 -> 60 R3 international aging researchers (≥70% consensus cutoff)",
+    "cohort": "international aging researchers across 3 Delphi rounds (N = 116 R1 / 60 R3)",
     "questions": [
       {
-        "label": "14 / 19 Biomarkers Reached ≥70% Consensus (vs. 5 Excluded: Glucose, Cholesterol, TNF-α, HbA1c, Telomere Length)",
-        "text": "Of 475 finalized statements, 363 (76%) reached ≥70% consensus (318 Yes, 45 No). After merging DNAm and epigenetic clocks, 14 of 19 candidate biomarkers passed.",
+        "label": "Overall Biomarker Validation · 14 of 19 Candidate Biomarkers Reached ≥70% Consensus",
+        "text": "Across 3 Delphi rounds (N = 116 R1 -> 60 R3), aging researchers reached ≥70% consensus on 363 of 475 finalized statements, validating 14 candidate biomarkers after merging DNAm/clocks.",
+        "type": "evidence",
+        "total": 60,
+        "evidence": {
+          "metric": "Biomarkers Validated",
+          "scoreText": "14 / 19 Passed (≥70%)",
+          "barPct": 74,
+          "scaleLeft": "0%",
+          "scaleMid": "50%",
+          "scaleRight": "100%",
+          "verdict": "14 Validated · 5 Rejected",
+          "tone": "agree",
+          "summary": "Validates 14 biomarkers spanning molecular, inflammatory, physiological, and functional aging domains.",
+          "metaRight": "PMC11979094 · N = 60 R3"
+        }
+      },
+      {
+        "label": "Molecular & Endocrine Biomarkers Validated · DNA Methylation, IGF-1 & GDF-15",
+        "text": "DNA methylation / epigenetic clocks, insulin-like growth factor 1 (IGF-1), and growth differentiation factor 15 (GDF-15) passed the ≥70% consensus threshold.",
         "type": "evidence",
         "total": 1,
         "evidence": {
-          "metric": "Biomarker Consensus",
-          "scoreText": "14 / 19 Passed (≥70%)",
-          "barPct": 74,
-          "scaleLeft": "Contraindicated / Unsupported",
-          "scaleMid": "Uncertain / Selective",
-          "scaleRight": "Strong Consensus",
-          "verdict": "14 Validated · 5 Rejected",
-          "tone": "agree",
-          "summary": "14 passed ≥70%: DNA methylation/epigenetic clocks, IGF-1, GDF-15, hsCRP, IL-6, muscle mass, muscle strength, hand grip strength, Timed Up and Go (TUG), gait speed, standing balance, frailty index, cognitive health, blood pressure. 5 failed: glucose & cholesterol (≤50% R2); TNF-α, HbA1c, and telomere length (51%–69% R3).",
-          "metaRight": "PMC11979094 · N = 60 R3 (≥70%)"
+          "display": "verdict",
+          "metric": "Molecular Domain (3/14)",
+          "scoreText": "Passed (≥70% Consensus)",
+          "barPct": null,
+          "verdict": "Validated",
+          "tone": "strong-agree",
+          "summary": "Recommended for inclusion as outcome biomarkers in human geroscience intervention trials.",
+          "metaRight": "PMC11979094 · Molecular"
+        }
+      },
+      {
+        "label": "Inflammatory & Clinical Cardiometabolic · hsCRP, IL-6 & Blood Pressure",
+        "text": "High-sensitivity C-reactive protein (hsCRP), interleukin-6 (IL-6), and blood pressure achieved ≥70% consensus as valid aging intervention biomarkers.",
+        "type": "evidence",
+        "total": 1,
+        "evidence": {
+          "display": "verdict",
+          "metric": "Inflammatory & Vascular",
+          "scoreText": "Passed (≥70% Consensus)",
+          "barPct": null,
+          "verdict": "Validated",
+          "tone": "strong-agree",
+          "summary": "Captures chronic low-grade inflammation (\"inflammaging\") and vascular aging trajectories.",
+          "metaRight": "PMC11979094 · Inflammatory"
+        }
+      },
+      {
+        "label": "Functional, Muscle & Cognitive Biomarkers · 8 Validated Measures",
+        "text": "Muscle mass, muscle strength, hand grip strength, gait speed, Timed Up and Go (TUG), standing balance, frailty index, and cognitive health all cleared ≥70%.",
+        "type": "evidence",
+        "total": 1,
+        "evidence": {
+          "display": "verdict",
+          "metric": "Functional Domain (8/14)",
+          "scoreText": "Passed (≥70% Consensus)",
+          "barPct": null,
+          "verdict": "Validated",
+          "tone": "strong-agree",
+          "summary": "Physical and cognitive function tests saw the broadest expert consensus for trial deployment.",
+          "metaRight": "PMC11979094 · Functional"
+        }
+      },
+      {
+        "label": "Explicitly Excluded (<70%) · Glucose, Cholesterol, TNF-α, HbA1c & Telomere Length",
+        "text": "Fasting glucose and cholesterol were eliminated in Round 2 (≤50% consensus), while TNF-α, HbA1c, and leukocyte telomere length failed in Round 3 (51%–69%).",
+        "type": "evidence",
+        "total": 1,
+        "evidence": {
+          "display": "verdict",
+          "metric": "Excluded Biomarkers (5/19)",
+          "scoreText": "Failed (<70% Cutoff)",
+          "barPct": null,
+          "verdict": "Rejected by Panel",
+          "tone": "disagree",
+          "summary": "Researchers judged traditional metabolic labs and telomere length too non-specific for trials.",
+          "metaRight": "PMC11979094 · 5 Excluded"
         }
       }
     ]
@@ -101169,24 +102103,86 @@
     "discipline": "Medicine, Health & Nutrition",
     "topic": "E-Cigarettes, Harm Reduction & Nicotine Policy",
     "date": "2015-04-01",
-    "cohort": "40 Swiss medical, public health & tobacco-control experts (4 rounds, 95% retention; 0–10 scale)",
+    "cohort": "Swiss medical, public health & tobacco-control experts (4 rounds, 95% retention)",
     "questions": [
       {
-        "label": "Consensus Regulation · Ban Public Vaping, Youth Sales & Ads — Yet Do Not Regulate Identically to Cigarettes",
-        "text": "Four-round Delphi balancing precautionary youth/advertising bans against harm reduction for adult smokers.",
+        "label": "Availability & Safety Standards · Permit Nicotine E-Cigarettes With Quality Controls",
+        "text": "Experts reached consensus that nicotine e-cigarettes should be legally available to adults under strict product quality standards, nicotine caps, and ingredient disclosure.",
         "type": "evidence",
         "total": 1,
         "evidence": {
-          "metric": "Delphi (0–10 Scale)",
-          "scoreText": "High Support (8–10) vs. Parity Rejected (1–3)",
-          "barPct": 75,
-          "scaleLeft": "Contraindicated / Unsupported",
-          "scaleMid": "Uncertain / Selective",
-          "scaleRight": "Strong Consensus",
-          "verdict": "Differentiated Harm-Reduction Policy",
+          "display": "verdict",
+          "metric": "Swiss Delphi (0–10)",
+          "scoreText": "Consensus Supported",
+          "barPct": null,
+          "verdict": "Regulate & Permit",
+          "tone": "strong-agree",
+          "summary": "Reflects the \"reality principle\" that smokers already seek alternatives while requiring product safety.",
+          "metaRight": "PMC4401841 · N = 40 (95% Ret.)"
+        }
+      },
+      {
+        "label": "Youth & Advertising Restrictions · Ban Sales to Minors & Media Marketing",
+        "text": "Strong consensus (mean 8–10 on 0–10 scale) supported prohibiting nicotine e-cigarette sales to minors and banning mass-media advertising.",
+        "type": "evidence",
+        "total": 1,
+        "evidence": {
+          "display": "verdict",
+          "metric": "Swiss Delphi (Mean 8–10)",
+          "scoreText": "Strong Consensus",
+          "barPct": null,
+          "verdict": "Restrict Youth & Ads",
+          "tone": "strong-agree",
+          "summary": "Applies precautionary protection to prevent nicotine initiation among adolescents and non-smokers.",
+          "metaRight": "PMC4401841 · Precautionary Principle"
+        }
+      },
+      {
+        "label": "Indoor Air Rules · Ban Nicotine E-Cigarette Use in Public Places",
+        "text": "Panellists strongly agreed (mean 8–10) that using nicotine e-cigarettes in enclosed public places should be prohibited.",
+        "type": "evidence",
+        "total": 1,
+        "evidence": {
+          "display": "verdict",
+          "metric": "Swiss Delphi (Mean 8–10)",
+          "scoreText": "Strong Consensus",
+          "barPct": null,
+          "verdict": "Ban Public Vaping",
+          "tone": "strong-agree",
+          "summary": "Avoids bystander aerosol exposure and prevents renormalizing smoking in indoor public spaces.",
+          "metaRight": "PMC4401841 · Public Places"
+        }
+      },
+      {
+        "label": "Clinical Cessation · Do Not Recommend as First-Line Smoking Cessation",
+        "text": "Experts agreed clinicians should not recommend e-cigarettes as a first-line cessation therapy ahead of established, trial-proven NRT or cessation pharmacotherapy.",
+        "type": "evidence",
+        "total": 1,
+        "evidence": {
+          "display": "verdict",
+          "metric": "Swiss Delphi (Mean 8–10)",
+          "scoreText": "Strong Consensus",
+          "barPct": null,
+          "verdict": "Not First-Line Aid",
           "tone": "agree",
-          "summary": "Strong consensus (mean 8–10) to ban nicotine e-cigarettes in public places, ban sales to minors, ban media advertising, not recommend as first-line smoking cessation, and regulate as medication or dedicated nicotine category — YET rejected regulating identically to combustible cigarettes (mean 1–3) and judged lower-risk for current smokers.",
-          "metaRight": "PMC4401841 · N = 40 (95% Retention)"
+          "summary": "Distinguishes adult harm-reduction switching from approved first-line clinical cessation tools.",
+          "metaRight": "PMC4401841 · Clinical Use"
+        }
+      },
+      {
+        "label": "Regulatory Parity Rejected · Do Not Regulate Identically to Combustible Cigarettes",
+        "text": "Experts explicitly rejected regulating e-cigarettes identically to tobacco cigarettes (mean 1–3 on 0–10), judging vaping substantially lower-risk for current smokers.",
+        "type": "evidence",
+        "total": 1,
+        "evidence": {
+          "display": "verdict",
+          "metric": "Swiss Delphi (Mean 1–3)",
+          "scoreText": "Parity Rejected",
+          "barPct": null,
+          "verdict": "Differentiated Policy",
+          "tone": "disagree",
+          "summary": "Endorses risk-proportionate regulation rather than treating vaping identically to combustible tobacco.",
+          "metaRight": "PMC4401841 · Harm Reduction"
         }
       }
     ]
@@ -101199,7 +102195,7 @@
     "discipline": "Medicine, Health & Nutrition",
     "topic": "Major Depressive Disorder & Anhedonia",
     "date": "2024-03-01",
-    "cohort": "12 senior psychiatrists across 6 APAC markets (consensus: median ≥8)",
+    "cohort": "senior psychiatrists across 6 APAC markets (consensus: median ≥8)",
     "questions": [
       {
         "label": "Prevalence Estimates · Expert-Estimated MDD Anhedonia Prevalence Across 6 APAC Markets (Mean 57%)",
@@ -101249,11 +102245,11 @@
     "discipline": "Medicine, Health & Nutrition",
     "topic": "Pediatric Irritability, DMDD & Psychopharmacology",
     "date": "2023-06-01",
-    "cohort": "23 pediatric mental health experts R1 (15 R3; 122 of 127 propositions validated)",
+    "cohort": "pediatric mental health experts (23 R1 / 15 R3)",
     "questions": [
       {
         "label": "Validated Consensus (122/127) vs. Explicitly Rejected Pharmacotherapies (% Agreement / % Rejection)",
-        "text": "Experts unanimously endorsed DSM-5 evaluation, bipolar/manic rule-out, suicide screening, ADHD comorbidity workup (100%), ARI scale (93%), PCIT/school liaison/parent psychoeducation (100%), CBT/PMT (94%), and DBT-C/A (92%), while 73% agreed drug evidence is insufficient and 75%–90% rejected 5 medications.",
+        "text": "Experts validated 122 of 127 propositions endorsing comprehensive evaluation and psychosocial therapies (PCIT, CBT, DBT-C/A) while 75%–90% rejected five medications.",
         "type": "rating",
         "total": 15,
         "rating": {
@@ -101307,11 +102303,11 @@
     "discipline": "Medicine, Health & Nutrition",
     "topic": "Preventive Dentistry & Global Fluoride Policy",
     "date": "2024-03-07",
-    "cohort": "21 international dental public health experts (Round 1 ranking) and 15 experts (Round 2 policy vote)",
+    "cohort": "international dental public health experts (21 R1 / 15 R2)",
     "questions": [
       {
         "label": "Figures 2–4 · % Ranking Supervised Toothbrushing #1 Priority Across Effectiveness & Feasibility (n = 21)",
-        "text": "Experts ranked supervised fluoridated toothbrushing #1 across effectiveness/safety (86%, with 100% 1st/2nd), high-income feasibility (90%, with 100% 1st/2nd), and LMIC feasibility (76%, 95% top-2), ahead of fluoride varnish (90% top-2 effectiveness, 71% HIC feasibility, 38% LMIC feasibility).",
+        "text": "Share of international dental public health experts ranking supervised toothbrushing or fluoride varnish as #1 / top-2 priority across income settings (n = 21).",
         "type": "rating",
         "total": 21,
         "rating": {
@@ -101353,7 +102349,7 @@
       },
       {
         "label": "Round 2 Policy Consensus · Universal Toothbrushing, Questioning Fluoridated Salt & Evidence Gaps (n = 15)",
-        "text": "100% agreed fluoridated salt should be questioned (hypertension/NCD risk), 87% endorsed universal early-years supervised toothbrushing, 80% favored varnish in high-deprivation areas, 67% cited insufficient mouthrinse evidence, while varnish atop brushing lacked consensus (47% unsure).",
+        "text": "Round 2 agreement across 15 experts on salt fluoridation risks, universal supervised toothbrushing, varnish deployment, and mouthrinse evidence gaps.",
         "type": "rating",
         "total": 15,
         "rating": {
@@ -101403,7 +102399,7 @@
     "discipline": "Higher Education & Media",
     "topic": "Journalism Ethics & Reporting Dilemmas",
     "date": "2025-11-19",
-    "cohort": "32,354 working journalists across 75 countries (Tables 15 & 16; 99% valid response on ethics items)",
+    "cohort": "working journalists across 75 countries (WJS3 Tables 15 & 16)",
     "questions": [
       {
         "label": "Table 15 · Four Ethical Orientations Globally: WJS2 vs. WJS3 Mean Agreement (1–5 Scale)",
@@ -101561,7 +102557,7 @@
     "discipline": "Higher Education & Media",
     "topic": "Epistemology, Neutrality, Watchdog Roles & Newsroom AI",
     "date": "2025-11-19",
-    "cohort": "32,354 working journalists across 75 countries (1–5 agreement/importance scales & newsroom tech %)",
+    "cohort": "working journalists across 75 countries (WJS3 scales & tech items)",
     "questions": [
       {
         "label": "Tables 13 & 14 · Global Journalistic Epistemologies: Verification, Interpretation & Subjectivity (1–5 Scale)",
@@ -101715,7 +102711,7 @@
     "discipline": "Higher Education & Media",
     "topic": "Bothsidesism, Objectivity & Press-Public Divide",
     "date": "2022-06-14",
-    "cohort": "11,889 U.S. journalists (Feb–Mar 2022) paired with 9,388 and 10,441 U.S. adults (American Trends Panel)",
+    "cohort": "U.S. journalists (N = 11,889) vs. U.S. adults (N = 9,388 / 10,441)",
     "questions": [
       {
         "label": "JEQUAL · Equal Coverage (\"Bothsidesism\"): U.S. Journalists Overall (N = 11,889)",
@@ -101945,7 +102941,7 @@
     "discipline": "Higher Education & Media",
     "topic": "Investigative Norms, Deceptive Methods & Role Evolution",
     "date": "2022-09-01",
-    "cohort": "1,600 full-time U.S. journalists (half-century decennial series: 1971, 1982, 1992, 2002, 2013, 2022; MoE ±3%)",
+    "cohort": "full-time U.S. journalists (decennial series: 1971–2022)",
     "questions": [
       {
         "label": "Sections 12–15 · Perceived Core Functions Rated \"Extremely Important\" (2022 vs. 2013/1992/1971, %)",
@@ -102033,7 +103029,7 @@
     "discipline": "Higher Education & Media",
     "topic": "Science Journalism Ethics, Uncertainty & False Balance",
     "date": "2024-08-01",
-    "cohort": "505 science journalists across 82 countries (LatAm 40%, Europe/Russia 22%, USA/Canada 13%, Asia/Pac 10%, Sub-Saharan Africa 8%, MENA 7%)",
+    "cohort": "science journalists across 82 countries (LatAm 40%, Eur 22%, NAm 13%, Asia 10%)",
     "questions": [
       {
         "label": "Figure 12 · Should Scientific Findings Be Reported as Certainties? (n = 499)",
@@ -102245,7 +103241,7 @@
     "discipline": "Higher Education & Media",
     "topic": "AI Disclosure, Journalism Boundaries & Press Independence",
     "date": "2025-03-01",
-    "cohort": "433 journalists across 63 countries (Oct–Dec 2024; 38% Global North, 62% Global South; 6 languages coded)",
+    "cohort": "journalists across 63 countries (38% Global North, 62% Global South)",
     "questions": [
       {
         "label": "Pages 33–35 · Expected Effect of AI on Enabling an Informed Public (Overall, N = 433)",
@@ -102382,7 +103378,7 @@
     "discipline": "Higher Education & Media",
     "topic": "Press Norms, Source Transparency & Democratic Role",
     "date": "2018-06-01",
-    "cohort": "1,127 U.S./Canadian newsroom journalists paired with 2,019 U.S. adults (AmeriSpeak probability panel)",
+    "cohort": "U.S./Canadian newsroom journalists (1,127) vs. U.S. adults (2,019)",
     "questions": [
       {
         "label": "Page 5 · Core Press Responsibilities Rated \"Very\" or \"Extremely Important\": Journalists vs. Public (%)",
@@ -102524,7 +103520,7 @@
     "discipline": "Higher Education & Media",
     "topic": "Fact-Checking Ethics, AI Governance & Deepfakes",
     "date": "2026-02-15",
-    "cohort": "141 verified IFCN Code of Principles signatory fact-checking organizations across 71 countries",
+    "cohort": "IFCN Code of Principles signatory fact-checking organizations across 71 countries",
     "questions": [
       {
         "label": "Page 11 · AI Workflow Integration, Formal Governance & Reader Disclosure Norms (n = 130–137)",
