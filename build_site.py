@@ -128,6 +128,50 @@ PANEL_COHORTS = {
     'Netherlands (Me Judice)': 'Dutch academic economists',
     'France (TSE / Wasmer-Mayer)': 'French academic economists',
     'Sweden (IFN Social Scientists)': 'Swedish academic economists & social scientists',
+    'Consciousness Scientists (ASSC)': 'consciousness scientists',
+    'Gun Policy Experts (RAND)': 'gun policy experts',
+    'Corporate Directors (ECGI)': 'corporate directors across 23 countries',
+    'AI Researchers (AI Impacts ESPAI)': 'published AI researchers',
+    'IPCC Climate Scientists (Guardian)': 'IPCC climate lead authors & review editors',
+    'USPSTF Clinical Evidence': 'USPSTF clinical evidence reviews',
+    'EEF Teaching & Learning Toolkit': 'EEF meta-analytic education reviews',
+    'Social Programs That Work': 'RCT-backed social program evaluations',
+    'NIJ CrimeSolutions': 'NIJ CrimeSolutions program evaluations',
+    'CDC Community Guide (CPSTF)': 'CPSTF public health systematic reviews',
+    'Growth vs. Environment Scientists': 'researchers across 7 disciplines (economics & environmental sci)',
+    'Economics Observatory (Clark vs. Public)': 'Clark Center economists vs. US public',
+    'CSIS ChinaPower Expert Survey': 'former USG officials, China scholars & policy analysts',
+    'NYU Policy Integrity Climate Economists': 'PhD climate-economics journal authors',
+    'Uruguay Economists Survey (UdelaR)': 'Uruguayan economics graduates',
+    'NABE Economic Policy Survey': 'NABE business & policy economists',
+    'GovAI Safety & Governance Survey': 'AGI lab, academic & civil society experts',
+    'HKS Misinformation Experts': 'misinformation researchers, fact checkers & journalists',
+    'Chatham House / UNEP Plastics Delphi': 'UNEP INC-3 nominated chemical & plastics experts',
+    'AI Reliability & Security Research Delphi': 'AI reliability & security researchers',
+    'RAND Back Pain Appropriateness Panel': 'multidisciplinary spinal pain specialists',
+    'NBER SNAP Nutrition Experts': 'economics & public health researchers',
+    'Drug Harms MCDA Panels': 'addiction psychiatrists, toxicologists & harm-reduction experts',
+    'Food Science & Nutrition Delphis': 'public health nutrition researchers & policy experts',
+    'Society of Toxicology (GMU CMPA)': 'Society of Toxicology members (N = 937)',
+    'Defense Priorities Taiwan Survey': 'U.S. national security & defense experts (N = 51)',
+    'Sports Science Position Stands (ISSN / IUSCA)': 'exercise physiologists, sports nutritionists & hypertrophy researchers',
+    'Strength & Hypertrophy Expert Panels': 'pro S&C coaches & resistance-training Delphi panelists',
+    'Sports Medicine & Concussion Panels': 'IOC injury-prevention & sports concussion consensus panelists',
+    'Choosing Wisely Canada': 'Canadian medical specialty societies & clinical committees',
+    'NICE Do Not Do Recommendations': 'UK NICE clinical guideline development committees',
+    'Medical Reversals Clearinghouse (eLife / BMJ)': 'systematic RCT audits of NEJM, JAMA, Lancet & COVID-19 guidance',
+    'National Sleep Foundation Panel': 'sleep physiology & clinical medicine panelists (N = 18)',
+    'Biomarkers of Aging Delphi': 'geroscience & aging biomarker researchers (N = 116 R1 / 60 R3)',
+    'Vaping & Tobacco Cessation Delphi': 'tobacco-control, public health & clinical experts (N = 40)',
+    'Clinical Psychiatry Delphis': 'APAC & international clinical psychiatry Delphi panelists',
+    'Childhood Fluoride Consensus Panel': 'international dental public health experts (n = 21)',
+    'Worlds of Journalism Study (WJS3)': 'working journalists across 75 countries (N = 32,354)',
+    'Pew Research Journalists Survey': 'U.S. journalists (N = 11,889) paired with U.S. adults (N = 9,388 / 10,441)',
+    'The American Journalist Study': 'full-time U.S. journalists (N = 1,600, Newhouse / Indiana)',
+    'World Federation of Science Journalists (WFSJ)': 'science journalists across 82 countries (n = 505)',
+    'CNTI Global Journalists AI Survey': 'journalists across 63 countries (N = 433)',
+    'Media Insight Project (API / AP-NORC)': 'newsroom journalists (N = 1,127) paired with U.S. adults (N = 2,019)',
+    'IFCN / Poynter Fact-Checkers': 'IFCN Code of Principles signatory fact-checkers across 71 countries (n = 141)',
 }
 
 PANEL_SOURCE_TYPES = {
@@ -172,6 +216,46 @@ PANEL_SOURCE_TYPES = {
     'Agronomy & Soil Science Experts': 'practitioner',
     'Elite S&C Coaches (Luders Delphi)': 'practitioner',
     'Cardiologists (Singapore ACS Consensus)': 'practitioner',
+    'Corporate Directors (ECGI)': 'practitioner',
+    'USPSTF Clinical Evidence': 'clearinghouse',
+    'EEF Teaching & Learning Toolkit': 'clearinghouse',
+    'Social Programs That Work': 'clearinghouse',
+    'NIJ CrimeSolutions': 'clearinghouse',
+    'CDC Community Guide (CPSTF)': 'clearinghouse',
+    'Growth vs. Environment Scientists': 'academic',
+    'Economics Observatory (Clark vs. Public)': 'academic',
+    'CSIS ChinaPower Expert Survey': 'academic',
+    'NYU Policy Integrity Climate Economists': 'academic',
+    'Uruguay Economists Survey (UdelaR)': 'academic',
+    'NABE Economic Policy Survey': 'practitioner',
+    'GovAI Safety & Governance Survey': 'academic',
+    'HKS Misinformation Experts': 'academic',
+    'Chatham House / UNEP Plastics Delphi': 'academic',
+    'AI Reliability & Security Research Delphi': 'academic',
+    'RAND Back Pain Appropriateness Panel': 'academic',
+    'NBER SNAP Nutrition Experts': 'academic',
+    'Drug Harms MCDA Panels': 'academic',
+    'Food Science & Nutrition Delphis': 'academic',
+    'Society of Toxicology (GMU CMPA)': 'academic',
+    'Defense Priorities Taiwan Survey': 'academic',
+    'Sports Science Position Stands (ISSN / IUSCA)': 'academic',
+    'Strength & Hypertrophy Expert Panels': 'practitioner',
+    'Sports Medicine & Concussion Panels': 'academic',
+    'Choosing Wisely Canada': 'clearinghouse',
+    'NICE Do Not Do Recommendations': 'clearinghouse',
+    'Medical Reversals Clearinghouse (eLife / BMJ)': 'clearinghouse',
+    'National Sleep Foundation Panel': 'academic',
+    'Biomarkers of Aging Delphi': 'academic',
+    'Vaping & Tobacco Cessation Delphi': 'academic',
+    'Clinical Psychiatry Delphis': 'academic',
+    'Childhood Fluoride Consensus Panel': 'academic',
+    'Worlds of Journalism Study (WJS3)': 'academic',
+    'Pew Research Journalists Survey': 'academic',
+    'The American Journalist Study': 'academic',
+    'World Federation of Science Journalists (WFSJ)': 'academic',
+    'CNTI Global Journalists AI Survey': 'academic',
+    'Media Insight Project (API / AP-NORC)': 'academic',
+    'IFCN / Poynter Fact-Checkers': 'practitioner',
 }
 
 
@@ -1193,6 +1277,47 @@ a:hover {
   font-weight: 600;
 }
 
+.rating-group-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  margin: 0.35rem 0 0.25rem;
+}
+
+.rating-group-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.rating-group-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem;
+  font-size: var(--text-sm);
+}
+
+.rating-group-name {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.rating-group-val {
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+}
+
+.rating-group-row .rating-dot-stage {
+  padding-top: 6px;
+  padding-bottom: 6px;
+}
+
+.rating-group-row .rating-bar-track {
+  height: 20px;
+}
+
 /* Expert quotes disclosure */
 .quotes-details {
   margin-top: 0.75rem;
@@ -1672,6 +1797,50 @@ const PANEL_LABELS = {
   'Netherlands (Me Judice)': 'Netherlands (Me Judice Economenpanel)',
   'France (TSE / Wasmer-Mayer)': 'France (TSE / AFSE Academic Economists)',
   'Sweden (IFN Social Scientists)': 'Sweden (IFN Social Scientists Across 7 Disciplines)',
+  'Consciousness Scientists (ASSC)': 'Consciousness Scientists (ASSC Francken et al.)',
+  'Gun Policy Experts (RAND)': 'Gun Policy Experts (RAND Restrictive vs. Permissive)',
+  'Corporate Directors (ECGI)': 'Global Corporate Directors (Licht & Adams ECGI)',
+  'AI Researchers (AI Impacts ESPAI)': 'AI Researchers (AI Impacts ESPAI 2023–2026)',
+  'IPCC Climate Scientists (Guardian)': 'IPCC Climate Scientists (2024 Global Survey)',
+  'USPSTF Clinical Evidence': 'USPSTF Clinical Preventive Services Evidence',
+  'EEF Teaching & Learning Toolkit': 'EEF Teaching & Learning Toolkit (K–12 Meta-Analyses)',
+  'Social Programs That Work': 'Social Programs That Work (RCT Clearinghouse)',
+  'NIJ CrimeSolutions': 'NIJ CrimeSolutions (Justice Evidence Clearinghouse)',
+  'CDC Community Guide (CPSTF)': 'CDC The Community Guide (CPSTF Systematic Reviews)',
+  'Growth vs. Environment Scientists': 'Growth vs. Environment Scientists (Drews & van den Bergh 2017)',
+  'Economics Observatory (Clark vs. Public)': 'Economics Observatory (Clark Center vs. Public)',
+  'CSIS ChinaPower Expert Survey': 'CSIS ChinaPower (China, Taiwan & US Policy Experts)',
+  'NYU Policy Integrity Climate Economists': 'NYU Policy Integrity (PhD Climate Economists)',
+  'Uruguay Economists Survey (UdelaR)': 'Uruguay Economists Survey (Amarante et al. 2023)',
+  'NABE Economic Policy Survey': 'NABE Economic Policy Survey (2026)',
+  'GovAI Safety & Governance Survey': 'Centre for the Governance of AI (GovAI Best Practices)',
+  'HKS Misinformation Experts': 'Harvard Kennedy School Misinformation Review',
+  'Chatham House / UNEP Plastics Delphi': 'Chatham House / UNEP INC-3 Chemicals & Plastics Delphi',
+  'AI Reliability & Security Research Delphi': 'AI Reliability & Security Research Priorities Delphi',
+  'RAND Back Pain Appropriateness Panel': 'RAND/UCLA Spinal Manipulation Appropriateness Panel',
+  'NBER SNAP Nutrition Experts': 'NBER SNAP Nutrition & Behavioral Economics Survey',
+  'Drug Harms MCDA Panels': 'Drug Harms MCDA Panels (Canada 2026)',
+  'Food Science & Nutrition Delphis': 'Food Science, UPF & Scientific Integrity Delphis',
+  'Society of Toxicology (GMU CMPA)': 'Society of Toxicology Survey (GMU CMPA)',
+  'Defense Priorities Taiwan Survey': 'Defense Priorities Taiwan Security Expert Survey',
+  'Sports Science Position Stands (ISSN / IUSCA)': 'Sports Science Position Stands (ISSN & IUSCA)',
+  'Strength & Hypertrophy Expert Panels': 'Strength, Conditioning & Warm-Up Expert Panels',
+  'Sports Medicine & Concussion Panels': 'Sports Medicine & Concussion Consensus Panels (IOC & Amsterdam)',
+  'Choosing Wisely Canada': 'Choosing Wisely Canada (Specialty Recommendations)',
+  'NICE Do Not Do Recommendations': 'NICE (UK) Clinical "Do Not Do" Recommendations',
+  'Medical Reversals Clearinghouse (eLife / BMJ)': 'Medical Reversals Clearinghouse (eLife & BMJ Open)',
+  'National Sleep Foundation Panel': 'National Sleep Foundation Sleep Duration Consensus',
+  'Biomarkers of Aging Delphi': 'Biomarkers of Aging Consensus Delphi',
+  'Vaping & Tobacco Cessation Delphi': 'Swiss E-Cigarette Regulation & Cessation Delphi',
+  'Clinical Psychiatry Delphis': 'Clinical Psychiatry Delphis (APAC Anhedonia & DMDD)',
+  'Childhood Fluoride Consensus Panel': 'Childhood Fluoride Programs Consensus Panel',
+  'Worlds of Journalism Study (WJS3)': 'Worlds of Journalism Study (Wave 3: 75 Countries)',
+  'Pew Research Journalists Survey': 'Pew Research Center U.S. Journalists vs. Public Survey',
+  'The American Journalist Study': 'The American Journalist Study (2022)',
+  'World Federation of Science Journalists (WFSJ)': 'WFSJ Global Science Journalism Ethics Survey',
+  'CNTI Global Journalists AI Survey': 'CNTI Global Journalists, Technology & AI Survey',
+  'Media Insight Project (API / AP-NORC)': 'Media Insight Project (API / AP-NORC) Journalists vs. Public',
+  'IFCN / Poynter Fact-Checkers': 'IFCN / Poynter State of the Fact-Checkers (2025/2026)',
 };
 
 const PANEL_COHORTS = __PANEL_COHORTS_JSON__;
@@ -1892,7 +2061,7 @@ function renderProviso(q, cohort) {
   }
 
   return `<div class="bar-track">${bar}</div>
-    <div class="bar-footer"><div class="bar-legend">${legend}</div><span>${(q.total || 0).toLocaleString()} ${escapeHtml(cohort || 'experts')}</span></div>
+    <div class="bar-footer"><div class="bar-legend">${legend}</div><span>${(q.total || p.total || 0).toLocaleString()} ${escapeHtml(cohort || 'experts')}</span></div>
     ${histHtml}`;
 }
 
@@ -1916,8 +2085,10 @@ function renderRating(q, cohort) {
   const meanStr = meta.isPct ? `${fmtScore(r.mean, max)}%` : `${fmtScore(r.mean, max)} / ${fmtScore(max, max)}`;
   const bLabel = r.breakdownLabel || '';
   const parts = (r.breakdown || []).map(b => {
-    if (b.text) return `${escapeHtml(b.group)}: ${escapeHtml(b.text)}`;
-    return `${escapeHtml(b.group)} ${fmtScore(b.mean, max)}${unit}`;
+    const lbl = b.group || b.label || '';
+    if (b.text) return `${escapeHtml(lbl)}: ${escapeHtml(b.text)}`;
+    const val = b.mean != null ? b.mean : b.pct;
+    return `${escapeHtml(lbl)} ${fmtScore(val, max)}${unit}`;
   }).join(' · ');
   const extraStr = [bLabel ? escapeHtml(bLabel) : '', parts ? (bLabel && !/^SD/i.test(bLabel) ? parts : parts) : ''].filter(Boolean).join(' · ');
 
@@ -1926,6 +2097,58 @@ function renderRating(q, cohort) {
     : (min === 0 && max === 10) ? [0, 2.5, 5, 7.5, 10]
     : [min, min + (max - min) * 0.25, mid, min + (max - min) * 0.75, max];
   const ticksHtml = `<div class="rating-ticks">${tickCount.map(t => `<span>${t}${unit}</span>`).join('')}</div>`;
+
+  if (Array.isArray(r.groups) && r.groups.length >= 2) {
+    const groupRows = r.groups.map(g => {
+      const gLbl = escapeHtml(g.label || g.group || '');
+      const gMean = Number(g.mean);
+      const gNorm = Math.max(0, Math.min(1, (gMean - min) / (max - min)));
+      const gPos = gNorm * 100;
+      const gValStr = meta.isPct ? `${fmtScore(gMean, max)}%` : `${fmtScore(gMean, max)} / ${fmtScore(max, max)}`;
+      let trackHtml = '';
+      if (meta.kind === 'unipolar') {
+        const gTone = gNorm >= 0.6 ? 'ev-strong-agree' : (gNorm <= 0.35 ? 'ev-disagree' : '');
+        trackHtml = `<div class="rating-bar-track" title="${gLbl}: ${escapeHtml(gValStr)}">
+          <div class="rating-bar-fill ${gTone}" style="width:${gPos.toFixed(1)}%"></div>
+        </div>`;
+      } else {
+        const gLeft = Math.min(gPos, midPct);
+        const gWidth = Math.max(0.8, Math.abs(gPos - midPct));
+        const gTone = meta.kind === 'bipolar-spectrum'
+          ? 'is-neutral'
+          : meta.kind === 'bipolar-falseness'
+          ? (gNorm >= 0.57 ? 'is-disagree' : (gNorm <= 0.43 ? 'is-agree' : 'is-mixed'))
+          : (gNorm >= 0.57 ? 'is-agree' : (gNorm <= 0.43 ? 'is-disagree' : 'is-mixed'));
+        trackHtml = `<div class="rating-dot-stage" title="${gLbl}: ${escapeHtml(gValStr)}">
+          <div class="rating-rail">
+            <div class="rating-mid-tick" style="left:${midPct.toFixed(1)}%"></div>
+            <div class="rating-span ${gTone}" style="left:${gLeft.toFixed(1)}%;width:${gWidth.toFixed(1)}%"></div>
+            <div class="rating-dot ${gTone}" style="left:${gPos.toFixed(1)}%"></div>
+          </div>
+        </div>`;
+      }
+      return `<div class="rating-group-row">
+        <div class="rating-group-head">
+          <span class="rating-group-name">${gLbl}</span>
+          <span class="rating-group-val">${escapeHtml(gValStr)}</span>
+        </div>
+        ${trackHtml}
+      </div>`;
+    }).join('');
+    return `<div class="rating-wrap">
+      <div class="rating-scale-labels">
+        <span>${escapeHtml(minLbl)}</span>
+        ${meta.kind === 'unipolar' ? '' : `<span>${escapeHtml(midLbl)}</span>`}
+        <span>${escapeHtml(maxLbl)}</span>
+      </div>
+      <div class="rating-group-list">${groupRows}</div>
+      ${ticksHtml}
+      <div class="rating-breakdown">
+        <span>${extraStr ? extraStr : `<strong>Group comparison</strong> (${r.groups.length} cohorts)`}</span>
+        <span>${(q.total || 0).toLocaleString()} ${who}</span>
+      </div>
+    </div>`;
+  }
 
   if (meta.kind === 'unipolar') {
     const insideLabel = posPct >= 18;
