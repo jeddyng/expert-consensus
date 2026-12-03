@@ -14,7 +14,7 @@ A lot of the best expert consensus surveys and empirical policy clearinghouses a
 
 ## Archive Coverage
 
-Currently consolidates **1,126 surveys**, **3,664 propositions & causal policy evaluations**, and **3,751 expert quotes** across **14 disciplines** and **198 unique panels** (experts, practitioners, elected officials, and empirical audits only; short-term calendar forecasts and standalone lay/public samples excluded—general public data appears only when contrasted directly with experts or elected officials):
+Currently consolidates **1,126 surveys**, **3,677 propositions & causal policy evaluations**, and **3,751 expert quotes** across **14 disciplines** and **198 unique panels** (experts, practitioners, elected officials, and empirical audits only; short-term calendar forecasts and standalone lay/public samples excluded—general public data appears only when contrasted directly with experts or elected officials):
 
 ### 1. Economics (36 Panels)
 - **US, Europe, and Finance** — [Kent A. Clark Center Forum (IGM)](https://kentclarkcenter.org/) *(timeless policy & causal claims; short-term calendar forecasts excluded)*

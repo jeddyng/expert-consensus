@@ -93642,8 +93642,8 @@
     ],
     "questions": [
       {
-        "label": "Table 1 · Directors’ Six-Point Shareholderism Index Across Litigated Legal Vignettes",
-        "text": "1,109 directors (55 origin nationalities, 23 firm jurisdictions) responded to 5 real corporate-law conflict vignettes (two 6-point Likert items each, 1 = pro-stakeholder / disagree with shareholder primacy to 6 = pro-shareholder). Contrary to comparative law theory, directors’ personal values (Universalism −0.26***, Power +0.21***) and national cultural heritage drove shareholderism more strongly than common-law vs. civil-law legal origin, and expatriate directors (18%) were systematically more stakeholder-oriented.",
+        "label": "Overall Score · Six-Point Shareholderism Index Across All 5 Litigated Vignettes (N = 1,010)",
+        "text": "1,109 directors (1,010 complete index scores across 23 firm jurisdictions and 55 nationalities) answered 10 six-point Likert items spanning 5 real corporate-law conflict vignettes (1.0 = pure stakeholder primacy to 6.0 = pure shareholder primacy; 4-vignette index omitting the creditor case correlates r = 0.94). Mean = 3.40 (slightly stakeholder-balanced, SD 0.79). Personal values drove choices far more than common-law vs. civil-law legal origin, and expatriate directors (18%) scored systematically more stakeholder-oriented (-0.14*** to -0.17**).",
         "type": "rating",
         "total": 1010,
         "rating": {
@@ -93651,21 +93651,185 @@
           "max": 6,
           "mid": 3.5,
           "mean": 3.4,
-          "minLabel": "1.0 Stakeholder-oriented (Disagree w/ shareholder primacy)",
+          "minLabel": "1.0 Pro-Stakeholder",
           "midLabel": "3.5 Balanced",
-          "maxLabel": "6.0 Pure Shareholderism (Agree)",
+          "maxLabel": "6.0 Pure Shareholderism",
           "breakdownLabel": "SD 0.79 · Min 1.0 · Max 5.9",
           "breakdown": [
             {
-              "group": "Expatriate share",
-              "text": "18% (n = 1,109)"
+              "group": "Expatriate directors",
+              "text": "18% (n = 1,109); more stakeholder-oriented (-0.14***)"
             },
             {
-              "group": "Top firm jurisdictions",
-              "text": "US 41.7% · CA 12.8% · AU 11.5% · IL 7.0% · UK 6.9%"
+              "group": "4-vignette correlation",
+              "text": "r = 0.94 with Sweden ALS instrument (omitting creditor vignette)"
             }
           ]
-        }
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 4 · What Drives Directors’ Stances? Shapley Variance Decomposition (R² = 0.147)",
+        "text": "In Table 4 full regression specifications across 888 directors, individual personal values (Schwartz Universalism vs. Power/Achievement & Self-Direction) explain 55.1% of all explained variance in shareholderism (up to 75.1% in parsimonious models)—more than firm-country corporate law (21.0%: 7.9% legal origin + 13.1% statutory rules), director demographics/firm GNP (17.2%), or national cultural heritage (6.7%).",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 888,
+        "cohort": "Regression Shapley decomposition (% of R² = 0.147)",
+        "options": [
+          {
+            "label": "Director Personal Values (Universalism, Power, Achievement, Self-Direction)",
+            "pct": 55.1
+          },
+          {
+            "label": "Firm-Country Law (Common/Mixed Origin 7.9% + Statutory Rules 13.1%)",
+            "pct": 21
+          },
+          {
+            "label": "Director Demographics & Firm-Country GNP (Insider, Age, Gender, Expat)",
+            "pct": 17.2
+          },
+          {
+            "label": "Director-Country Cultural Heritage (Egalitarianism, Harmony, Embeddedness)",
+            "pct": 6.7
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Vignette 1 · Dodge v. Ford Motor Co. (1919): Shareholders vs. Consumers & General Public",
+        "text": "Conflict: Cut product prices and reinvest profits to expand factory output and public access vs. distribute larger special cash dividends directly to shareholders.",
+        "type": "evidence",
+        "total": 1010,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Case Vignette 1 · Consumers & Public",
+          "scoreText": "Cut Prices / Expand Output vs. Special Shareholder Dividends",
+          "verdict": "Included in 6-Point Shareholderism Index (Mean 3.40)",
+          "tone": "mixed",
+          "summary": "Tests whether boards prioritize consumer affordability and broader public industrial expansion or returning surplus capital via special dividends.",
+          "metaRight": "Dodge v. Ford (1919)"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Vignette 2 · Parke v. Daily News Ltd. (1962): Shareholders vs. Laid-Off Employees",
+        "text": "Conflict: Use proceeds from selling a major business unit to compensate displaced employees above statutory severance minimums vs. pay the proceeds strictly to shareholders.",
+        "type": "evidence",
+        "total": 1010,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Case Vignette 2 · Displaced Workers",
+          "scoreText": "Extra Worker Severance vs. Full Asset-Sale Payout to Owners",
+          "verdict": "Included in 6-Point Shareholderism Index (Mean 3.40)",
+          "tone": "mixed",
+          "summary": "Tests whether boards allocate windfall asset-sale proceeds to shield terminated workers beyond legal obligations or distribute all funds to owners.",
+          "metaRight": "Parke v. Daily News (1962)"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Vignette 3 · Shlensky v. Wrigley (1968): Shareholders vs. Surrounding Community",
+        "text": "Conflict: Refuse to install stadium floodlights for night games—sacrificing ticket/broadcast profits—to preserve neighborhood quality of life vs. maximize short-run earnings.",
+        "type": "evidence",
+        "total": 1010,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Case Vignette 3 · Local Community",
+          "scoreText": "Protect Neighborhood Calm vs. Night Games for Higher Profit",
+          "verdict": "Included in 6-Point Shareholderism Index (Mean 3.40)",
+          "tone": "mixed",
+          "summary": "Tests whether boards will forego profitable revenue expansion (night stadium lighting) to protect residents from noise and neighborhood disruption.",
+          "metaRight": "Shlensky v. Wrigley (1968)"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Vignette 4 · BCE Inc. v. 1976 Debentureholders (2008): Shareholders vs. Bondholders",
+        "text": "Conflict: Approve a leveraged buyout backed by 99% of shareholders even though the added debt downgrades corporate bondholders below investment grade.",
+        "type": "evidence",
+        "total": 1010,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Case Vignette 4 · Creditors & Bondholders",
+          "scoreText": "99% Shareholder-Backed LBO vs. Protecting Bondholder Grade",
+          "verdict": "Canadian Supreme Court Sided w/ Directors’ Discretion",
+          "tone": "mixed",
+          "summary": "Replaces ALS creditor item; asks whether boards must execute a 99%-approved LBO despite wiping out bondholders’ investment-grade rating.",
+          "metaRight": "BCE v. Debentureholders (2008)"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Vignette 5 · Tetlock (2000): Corporate Website Purpose Statement Dilemma",
+        "text": "Conflict: Choose the company’s official public website corporate-purpose statement: explicit shareholder-value maximization vs. balancing competing stakeholder interests.",
+        "type": "evidence",
+        "total": 1010,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Case Vignette 5 · Public Corporate Mission",
+          "scoreText": "Explicit Shareholder Value vs. Multi-Stakeholder Balancing",
+          "verdict": "Included in 6-Point Shareholderism Index (Mean 3.40)",
+          "tone": "mixed",
+          "summary": "Forces directors to endorse either an unambiguous shareholder-wealth mandate or a formal multi-stakeholder balancing statement.",
+          "metaRight": "Tetlock (2000) Item"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 2 Panel A · Sampled Board Jurisdictions & Legal Doctrine Classification (N = 1,109 Across 23 Countries)",
+        "text": "Respondents served on corporate boards across 23 firm jurisdictions led by the US (462), Canada (142), Australia (127), Israel (78), UK (76), India (59), Germany (32), Switzerland (29), and South Africa (28).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 1109,
+        "cohort": "Corporate directors across 23 jurisdictions (N = 1,109)",
+        "options": [
+          {
+            "label": "United States (Common Law, Pro-Shareholder — n = 462)",
+            "pct": 41.7
+          },
+          {
+            "label": "Canada (Common Law, Stakeholder via BCE — n = 142)",
+            "pct": 12.8
+          },
+          {
+            "label": "Australia (Common Law, Pro-Shareholder — n = 127)",
+            "pct": 11.5
+          },
+          {
+            "label": "Israel (Common Law, Pro-Shareholder — n = 78)",
+            "pct": 7
+          },
+          {
+            "label": "United Kingdom (Common Law, Pro-Shareholder — n = 76)",
+            "pct": 6.9
+          },
+          {
+            "label": "India (Common Law, Pro-Shareholder — n = 59)",
+            "pct": 5.3
+          },
+          {
+            "label": "Germany (Civil Law, Stakeholder — n = 32)",
+            "pct": 2.9
+          },
+          {
+            "label": "Switzerland (Civil Law, Pro-Shareholder — n = 29)",
+            "pct": 2.6
+          },
+          {
+            "label": "South Africa (Common Law, Pro-Shareholder — n = 28)",
+            "pct": 2.5
+          },
+          {
+            "label": "Italy (Civil Law, Stakeholder — n = 13)",
+            "pct": 1.2
+          }
+        ],
+        "quotes": []
       }
     ]
   },
@@ -97206,30 +97370,29 @@
     "discipline": "Mathematics & Computer Science",
     "questions": [
       {
-        "label": "Overall Support Across 50 AGI Lab Safety Practices by Sector (-2 to +2)",
-        "text": "Across 50 normative governance practices (overall mean +1.39, average 85.2% agree vs. 4.6% disagree), AGI lab respondents agreed more strongly than academic and civil society experts (Mann-Whitney p < 0.001).",
+        "label": "Sector Breakdown · Mean Support Across All 50 AGI Lab Safety Practices (-2 to +2)",
+        "text": "Across 50 concrete governance practices (overall mean +1.39; 98% of items received majority support and 85.2% average agreement), respondents working at AGI labs (N = 25) rated practices significantly higher overall than civil society (N = 13) and academic experts (N = 13).",
         "type": "rating",
         "total": 51,
         "rating": {
-          "scale": "-2 Strongly Disagree to +2 Strongly Agree",
           "min": -2,
           "max": 2,
-          "minLabel": "-2 Strongly Disagree",
-          "maxLabel": "+2 Strongly Agree",
-          "midLabel": "0 Neutral",
+          "mid": 0,
           "mean": 1.39,
-          "metricLabel": "Pooled Mean +1.39 (AGI Labs +1.54 vs. Academia +1.16)",
+          "minLabel": "-2 Strongly Disagree",
+          "midLabel": "0 Neutral",
+          "maxLabel": "+2 Strongly Agree",
           "groups": [
             {
-              "label": "AGI Labs Cohort Mean",
+              "label": "AGI Labs Cohort (OpenAI, DeepMind, Anthropic, etc., n = 25)",
               "mean": 1.54
             },
             {
-              "label": "Civil Society Cohort Mean",
+              "label": "Civil Society Cohort (Think Tanks & Nonprofits, n = 13)",
               "mean": 1.36
             },
             {
-              "label": "Academia Cohort Mean",
+              "label": "Academia Cohort (n = 13)",
               "mean": 1.16
             }
           ]
@@ -97237,77 +97400,281 @@
         "quotes": []
       },
       {
-        "label": "Highest-Consensus Best Practices (98% Agree, Mean 1.8–1.9)",
-        "text": "Practices receiving 98% somewhat/strongly agree ratings on the -2 to +2 scale (N = 51; seven items had 0% disagreement).",
+        "label": "Development Practices · 8 Pre-Training & Training Safety Policies (-2 to +2, N = 51)",
+        "text": "Mean expert agreement on 8 AGI lab development policies: dangerous capability evaluations (+1.9) and SOTA alignment (+1.7) top the list, while state registration of large training runs (+1.1) shows more caution.",
         "type": "rating",
         "total": 51,
         "rating": {
-          "scale": "-2 Strongly Disagree to +2 Strongly Agree",
           "min": -2,
           "max": 2,
-          "minLabel": "-2 Disagree",
-          "maxLabel": "+2 Strongly Agree",
+          "mid": 0,
+          "mean": 1.48,
+          "minLabel": "-2 Strongly Disagree",
           "midLabel": "0 Neutral",
-          "mean": 1.84,
-          "metricLabel": "Top 5 Mean Agreement (All 98% Total Agree)",
+          "maxLabel": "+2 Strongly Agree",
           "groups": [
             {
-              "label": "Pre-deployment risk assessment (0% disagree)",
+              "label": "Evaluate models for dangerous capabilities",
               "mean": 1.9
             },
             {
-              "label": "Dangerous capabilities evaluations (0% disagree)",
-              "mean": 1.9
+              "label": "Implement state-of-the-art safety & alignment techniques",
+              "mean": 1.7
             },
             {
-              "label": "Third-party model audits",
-              "mean": 1.8
+              "label": "Dedicate significant staff share to safety vs. capabilities",
+              "mean": 1.7
             },
             {
-              "label": "Safety restrictions on model usage (0% disagree)",
-              "mean": 1.8
+              "label": "Pause development if dangerous capabilities detected",
+              "mean": 1.6
             },
             {
-              "label": "Red teaming before deployment",
-              "mean": 1.8
+              "label": "Track weights of frontier models",
+              "mean": 1.3
+            },
+            {
+              "label": "Enforce strict model containment safeguards",
+              "mean": 1.3
+            },
+            {
+              "label": "Scale training runs gradually rather than abruptly",
+              "mean": 1.2
+            },
+            {
+              "label": "Pre-register large training runs with an appropriate state actor",
+              "mean": 1.1
             }
           ]
         },
         "quotes": []
       },
       {
-        "label": "Lowest-Agreement Practices & Dissenting Items (-2 to +2)",
-        "text": "Practices with the lowest mean agreement and highest disagreement (avoid capabilities jumps 16.2% disagree, inter-lab scrutiny 15.4% disagree, no unsafe open-sourcing 13.7% disagree, treat updates like new models 13.7% disagree).",
+        "label": "Deployment Practices · 8 Release, Access & Capability-Jump Policies (-2 to +2, N = 51)",
+        "text": "Experts strongly back mandatory pre-release safety restrictions (+1.8) and KYC screening (+1.4), modestly favor staged release and API gating (+1.2–1.3), and are weakest on avoiding large capability jumps (+0.6).",
         "type": "rating",
         "total": 51,
         "rating": {
-          "scale": "-2 Strongly Disagree to +2 Strongly Agree",
           "min": -2,
           "max": 2,
-          "minLabel": "-2 Disagree",
-          "maxLabel": "+2 Strongly Agree",
+          "mid": 0,
+          "mean": 1.2,
+          "minLabel": "-2 Strongly Disagree",
           "midLabel": "0 Neutral",
-          "mean": 0.7,
-          "metricLabel": "Bottom 5 Mean Agreement (Still Net Positive)",
+          "maxLabel": "+2 Strongly Agree",
           "groups": [
             {
-              "label": "Notify affected parties",
-              "mean": 0.9
+              "label": "Put in place concrete safety restrictions before deployment",
+              "mean": 1.8
             },
             {
-              "label": "Notify state actor before deployment",
-              "mean": 0.9
+              "label": "Conduct know-your-customer (KYC) screening of users",
+              "mean": 1.4
             },
             {
-              "label": "Inter-lab scrutiny (15.4% disagree)",
-              "mean": 0.7
+              "label": "Use staged / phased deployment",
+              "mean": 1.3
             },
             {
-              "label": "Avoid capabilities jumps (16.2% disagree)",
+              "label": "Avoid unsafe open-sourcing of frontier weights",
+              "mean": 1.3
+            },
+            {
+              "label": "Consider API-only gated deployment rather than weight release",
+              "mean": 1.2
+            },
+            {
+              "label": "Treat major model updates similarly to brand-new models",
+              "mean": 1.1
+            },
+            {
+              "label": "Treat internal deployments similarly to external releases",
+              "mean": 1
+            },
+            {
+              "label": "Avoid deploying sudden large capability jumps (+0.9 labs vs. +0.4)",
               "mean": 0.6
+            }
+          ]
+        },
+        "quotes": []
+      },
+      {
+        "label": "Post-Deployment & Risk Governance · 10 Monitoring & Oversight Policies (-2 to +2, N = 51)",
+        "text": "Near-unanimous agreement on pre-deployment risk assessments (+1.9), post-deployment monitoring (+1.7), continual dangerous-capability testing (+1.7), and safety incident reporting (+1.7); institutional risk structures score +1.0 to +1.4.",
+        "type": "rating",
+        "total": 51,
+        "rating": {
+          "min": -2,
+          "max": 2,
+          "mid": 0,
+          "mean": 1.53,
+          "minLabel": "-2 Strongly Disagree",
+          "midLabel": "0 Neutral",
+          "maxLabel": "+2 Strongly Agree",
+          "groups": [
+            {
+              "label": "Pre-deployment risk assessments (0% disagreement)",
+              "mean": 1.9
             },
             {
-              "label": "Notify other labs before deployment (13.2% disagree)",
+              "label": "Close monitoring of deployed systems & real-world uses",
+              "mean": 1.7
+            },
+            {
+              "label": "Continual post-deployment evaluations for dangerous capabilities",
+              "mean": 1.7
+            },
+            {
+              "label": "Report safety incidents (e.g., AI Incident Database)",
+              "mean": 1.7
+            },
+            {
+              "label": "Pre-training risk assessments before large runs",
+              "mean": 1.6
+            },
+            {
+              "label": "Maintain emergency response / access-cutoff shutdown plan",
+              "mean": 1.6
+            },
+            {
+              "label": "Establish an independent board risk committee",
+              "mean": 1.4
+            },
+            {
+              "label": "Appoint a dedicated Chief Risk Officer (CRO)",
+              "mean": 1.4
+            },
+            {
+              "label": "Maintain an internal safety & risk audit team",
+              "mean": 1.3
+            },
+            {
+              "label": "Adopt enterprise risk management framework (NIST/ISO; 25.5% DK)",
+              "mean": 1
+            }
+          ]
+        },
+        "quotes": []
+      },
+      {
+        "label": "External Scrutiny & Auditing · 7 Third-Party Verification Policies (-2 to +2, N = 51)",
+        "text": "Third-party model audits (+1.8) and independent red teaming (+1.8) draw near-unanimous consensus, whereas granting external researcher access (+1.2) and inter-lab mutual scrutiny (+0.7) draw much lower support.",
+        "type": "rating",
+        "total": 51,
+        "rating": {
+          "min": -2,
+          "max": 2,
+          "mid": 0,
+          "mean": 1.41,
+          "minLabel": "-2 Strongly Disagree",
+          "midLabel": "0 Neutral",
+          "maxLabel": "+2 Strongly Agree",
+          "groups": [
+            {
+              "label": "Commission independent third-party model audits",
+              "mean": 1.8
+            },
+            {
+              "label": "Conduct independent external red teaming",
+              "mean": 1.8
+            },
+            {
+              "label": "Scale external scrutiny proportionally with model capabilities",
+              "mean": 1.6
+            },
+            {
+              "label": "Run public security & safety bug bounty programs",
+              "mean": 1.5
+            },
+            {
+              "label": "Commission third-party corporate governance audits",
+              "mean": 1.3
+            },
+            {
+              "label": "Grant independent researchers access to deployed models",
+              "mean": 1.2
+            },
+            {
+              "label": "Subject models to inter-lab mutual scrutiny (15.4% disagree)",
+              "mean": 0.7
+            }
+          ]
+        },
+        "quotes": []
+      },
+      {
+        "label": "Security, Disclosure & Pre-Release Notifications · 15 Remaining Policies (-2 to +2, N = 51)",
+        "text": "High consensus backs internal publication harm reviews (+1.7), security incident plans (+1.7), and anti-espionage infosec (+1.4–1.6), while notifying affected parties (+0.9), state actors (+0.9), and rival AGI labs (+0.4) before launch are the lowest-rated policies overall.",
+        "type": "rating",
+        "total": 51,
+        "rating": {
+          "min": -2,
+          "max": 2,
+          "mid": 0,
+          "mean": 1.32,
+          "minLabel": "-2 Strongly Disagree",
+          "midLabel": "0 Neutral",
+          "maxLabel": "+2 Strongly Agree",
+          "groups": [
+            {
+              "label": "Internal harm review before publishing safety/model research",
+              "mean": 1.7
+            },
+            {
+              "label": "Security incident response plan",
+              "mean": 1.7
+            },
+            {
+              "label": "Protection against state & corporate espionage",
+              "mean": 1.6
+            },
+            {
+              "label": "Implement formal information security standards",
+              "mean": 1.5
+            },
+            {
+              "label": "Industry sharing of security threat intelligence",
+              "mean": 1.5
+            },
+            {
+              "label": "Publish statement on alignment strategy",
+              "mean": 1.5
+            },
+            {
+              "label": "Dual-control (two-person) access for sensitive model assets",
+              "mean": 1.4
+            },
+            {
+              "label": "Military-grade infosec matching or exceeding intel agencies",
+              "mean": 1.4
+            },
+            {
+              "label": "Publish organizational views on AGI catastrophic risk",
+              "mean": 1.4
+            },
+            {
+              "label": "Publish internal corporate governance structure",
+              "mean": 1.4
+            },
+            {
+              "label": "Rigorous background checks for board, execs & key staff",
+              "mean": 1.3
+            },
+            {
+              "label": "Avoid hype in public model release announcements",
+              "mean": 1.2
+            },
+            {
+              "label": "Notify affected parties before deploying powerful models",
+              "mean": 0.9
+            },
+            {
+              "label": "Notify state actors before deploying powerful models",
+              "mean": 0.9
+            },
+            {
+              "label": "Notify rival AGI labs before deploying powerful models",
               "mean": 0.4
             }
           ]
@@ -103429,70 +103796,90 @@
     "cohort": "systematic audit of 332 NIH/FDA COVID-19 recommendations (224 for, 85 against, 23 continue standard care)",
     "questions": [
       {
-        "label": "Overview · 34.7% Reversal Rate Across RCT-Tested NIH/FDA Pandemic Recommendations",
-        "text": "Only 72 of 224 recommendations favoring a COVID-19 intervention (32.1%) underwent RCT testing, and 25 of those 72 (34.7%) proved to be medical reversals across 50 trials.",
-        "type": "evidence",
-        "total": 72,
-        "evidence": {
-          "metric": "COVID-19 Reversal Rate",
-          "scoreText": "34.7% (25 / 72 Tested)",
-          "barPct": 35,
-          "scaleLeft": "0%",
-          "scaleMid": "50%",
-          "scaleRight": "100%",
-          "verdict": "34.7% Reversed",
-          "tone": "disagree",
-          "summary": "84% of the 25 reversals were medications (68% repurposed), alongside procedures (8%), convalescent plasma (4%), and devices (4%).",
-          "metaRight": "BMJ Open e085210 · PMC11667299"
-        }
+        "label": "Table 1 · Composition of All 25 Reversed NIH/FDA COVID-19 Recommendations (34.7% of 72 RCT-Tested)",
+        "text": "Among 72 non-surgical pandemic recommendations tested by RCTs through March 2024, 25 (34.7%) were medical reversals—84% prescription drugs (21/25), 68% repurposed drugs (17/25), and 64% hospital therapies (16/25).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 25,
+        "cohort": "25 COVID-19 medical reversals (PMC11667299)",
+        "options": [
+          {
+            "label": "Prescription medications (21/25 reversed therapies)",
+            "pct": 84
+          },
+          {
+            "label": "Repurposed off-label medications (17/25)",
+            "pct": 68
+          },
+          {
+            "label": "Hospital-setting recommendations (16/25)",
+            "pct": 64
+          },
+          {
+            "label": "Procedures or mechanical interventions (2/25)",
+            "pct": 8
+          },
+          {
+            "label": "Convalescent plasma (1/25)",
+            "pct": 4
+          },
+          {
+            "label": "Devices (1/25)",
+            "pct": 4
+          }
+        ],
+        "quotes": []
       },
       {
-        "label": "Repurposed Oral Drugs · Hydroxychloroquine, Ivermectin & Azithromycin",
-        "text": "Early pandemic approvals or widespread guideline endorsements of hydroxychloroquine, ivermectin, azithromycin, lopinavir/ritonavir, and colchicine failed randomized trials.",
+        "label": "Reversed Oral & Repurposed Drugs · Landmark Null RCTs",
+        "text": "Which widely promoted repurposed oral medications were contradicted by large randomized trials?",
         "type": "evidence",
-        "total": 1,
+        "total": 25,
         "evidence": {
           "display": "verdict",
-          "metric": "COVID-19 Drug Reversals",
-          "scoreText": "Reversed by RCTs",
           "barPct": null,
-          "verdict": "Practice Overturned",
+          "metric": "6 Repurposed Drug Reversals",
+          "scoreText": "HCQ · Chloroquine · Ivermectin · Azithromycin · Colchicine · Lopinavir",
+          "verdict": "Zero Mortality or Clinical Benefit Across Major RCTs",
           "tone": "disagree",
-          "summary": "Large RCTs showed no mortality or clinical recovery benefit and risked drug shortages or harm.",
-          "metaRight": "PMC11667299 · Medications (84%)"
-        }
+          "summary": "Reversed: Hydroxychloroquine (WHO Solidarity N=1,863), Chloroquine, Ivermectin (TOGETHER N=1,358), Azithromycin (N=7,763), Colchicine (11,340), Lopinavir.",
+          "metaRight": "RECOVERY & WHO Solidarity"
+        },
+        "quotes": []
       },
       {
-        "label": "Convalescent Plasma · High-Volume Antibody Transfusion (n = 11,558)",
-        "text": "FDA Emergency Use Authorization and inpatient use of COVID-19 convalescent plasma were contradicted by definitive trials including RECOVERY (n=11,558).",
+        "label": "Reversed Antivirals, Biologics, Anticoagulation & Plasma Therapies",
+        "text": "Which antiviral, immunomodulatory, plasma, and anticoagulation recommendations were later reversed?",
         "type": "evidence",
-        "total": 1,
+        "total": 25,
         "evidence": {
           "display": "verdict",
-          "metric": "COVID-19 Plasma Reversal",
-          "scoreText": "Reversed by RCTs",
           "barPct": null,
-          "verdict": "Practice Overturned",
+          "metric": "8 Systemic / Infusion Reversals",
+          "scoreText": "Anticoagulation · Remdesivir · Molnupiravir · Interferons · Plasma · Anakinra · IVIG",
+          "verdict": "Targeted Indications Failed Mortality or Progression Endpoints",
           "tone": "disagree",
-          "summary": "No survival benefit observed across hospitalized COVID-19 patients in large randomized trials.",
-          "metaRight": "PMC11667299 · Convalescent Plasma"
-        }
+          "summary": "Reversed: Anticoagulation (N=14,892), Remdesivir (ventilated/non-intubated), Molnupiravir (26,411), Interferons, Plasma (11,558), Anakinra, IVIG, steroids.",
+          "metaRight": "Table 1 RCT Audit"
+        },
+        "quotes": []
       },
       {
-        "label": "Hospital Protocols · Awake Prone Positioning (n = 2,324) & Remdesivir Subgroups",
-        "text": "Expanded guideline recommendations for routine awake prone positioning and remdesivir in non-intubated or ventilated patients were contradicted in subsequent RCTs.",
+        "label": "Reversed Respiratory Procedures, Oxygen Delivery & PPE Guidance",
+        "text": "Which non-pharmacological respiratory, oxygen, and healthcare PPE recommendations were contradicted by RCTs?",
         "type": "evidence",
-        "total": 1,
+        "total": 25,
         "evidence": {
           "display": "verdict",
-          "metric": "COVID-19 Protocol Reversals",
-          "scoreText": "Reversed by RCTs",
           "barPct": null,
-          "verdict": "Practice Overturned",
+          "metric": "4 Procedural / Oxygen / PPE Reversals",
+          "scoreText": "Awake Prone · High-Flow Nasal O2 · Inhaled Vasodilators · Routine N95s",
+          "verdict": "No Mortality Edge Over Standard Care or Medical Masks",
           "tone": "disagree",
-          "summary": "Illustrates the hazard of adopting broad supportive/antiviral mandates before definitive RCT data.",
-          "metaRight": "PMC11667299 · Procedures & Antivirals"
-        }
+          "summary": "Reversed: Awake Prone Positioning (N=2,324), High-Flow Nasal O2 (SOHO-COVID & RECOVERY-RS N=1,273), Inhaled Vasodilators, Routine N95s (Loeb N=1,009).",
+          "metaRight": "Table 1 RCT Audit"
+        },
+        "quotes": []
       }
     ],
     "consensusShift": true
@@ -103574,86 +103961,78 @@
     "cohort": "international aging researchers across 3 Delphi rounds (N = 116 R1 / 60 R3)",
     "questions": [
       {
-        "label": "Overall Biomarker Validation · 14 of 19 Candidate Biomarkers Reached ≥70% Consensus",
-        "text": "Across 3 Delphi rounds (N = 116 R1 -> 60 R3), aging researchers reached ≥70% consensus on 363 of 475 finalized statements, validating 14 candidate biomarkers after merging DNAm/clocks.",
+        "label": "3-Round Delphi Outcomes · All 19 Final Candidate Biomarkers (14 Passed >=70% vs. 5 Failed)",
+        "text": "Across Rounds 2 and 3 (N = 116 R1 / 87 R2 / 60 R3; >=70% agreement threshold), 14 of 19 candidate biomarkers reached consensus, 3 stalled at 51–69% in Round 3 (TNF-α, HbA1c, telomere length), and 2 were eliminated in Round 2 at <=50% (cholesterol, glucose).",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 19,
+        "cohort": "19 candidate biomarkers appraised in Rounds 2–3 (N = 60–87)",
+        "options": [
+          {
+            "label": "Validated >=70% (14/19: IGF-1, GDF-15, BP, hsCRP, IL-6, Muscle Mass/Strength, HGS, TUG, Gait, Balance, Frailty, Cognition, DNAm/Clocks)",
+            "pct": 73.7
+          },
+          {
+            "label": "Failed Round 3 at 51–69% (3/19: TNF-α, HbA1c, Telomere Length)",
+            "pct": 15.8
+          },
+          {
+            "label": "Eliminated Round 2 at <=50% (2/19: Cholesterol, Fasting Glucose)",
+            "pct": 10.5
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Validated Molecular, Physiological & Inflammatory Biomarkers (6/14 Passed)",
+        "text": "Which physiological, inflammatory, and epigenetic biomarkers achieved >=70% consensus as aging intervention outcomes?",
         "type": "evidence",
         "total": 60,
         "evidence": {
-          "metric": "Biomarkers Validated",
-          "scoreText": "14 / 19 Passed (≥70%)",
-          "barPct": 74,
-          "scaleLeft": "0%",
-          "scaleMid": "50%",
-          "scaleRight": "100%",
-          "verdict": "14 Validated · 5 Rejected",
+          "display": "verdict",
+          "barPct": null,
+          "metric": "6 Non-Functional Consensus Biomarkers",
+          "scoreText": "IGF-1 · GDF-15 · hsCRP · IL-6 · Blood Pressure (R3) · DNAm/Clocks",
+          "verdict": "Passed >=70%; IL-6 Unfit for Field & Clocks Complex",
           "tone": "agree",
-          "summary": "Validates 14 biomarkers spanning molecular, inflammatory, physiological, and functional aging domains.",
-          "metaRight": "PMC11979094 · N = 60 R3"
-        }
+          "summary": "Passed: IGF-1, GDF-15, hsCRP, IL-6, DNA methylation/epigenetic clocks (merged in R3), and Blood Pressure (R3). IL-6 failed field testing.",
+          "metaRight": "PMC11979094 · >=70% threshold"
+        },
+        "quotes": []
       },
       {
-        "label": "Molecular & Endocrine Biomarkers Validated · DNA Methylation, IGF-1 & GDF-15",
-        "text": "DNA methylation / epigenetic clocks, insulin-like growth factor 1 (IGF-1), and growth differentiation factor 15 (GDF-15) passed the ≥70% consensus threshold.",
+        "label": "Validated Functional & Clinical Aging Biomarkers (8/14 Passed)",
+        "text": "Which physical-function and clinical aging measures achieved >=70% Delphi consensus for intervention trials?",
         "type": "evidence",
-        "total": 1,
+        "total": 60,
         "evidence": {
           "display": "verdict",
-          "metric": "Molecular Domain (3/14)",
-          "scoreText": "Passed (≥70% Consensus)",
           "barPct": null,
-          "verdict": "Validated",
-          "tone": "strong-agree",
-          "summary": "Recommended for inclusion as outcome biomarkers in human geroscience intervention trials.",
-          "metaRight": "PMC11979094 · Molecular"
-        }
+          "metric": "8 Functional & Clinical Biomarkers",
+          "scoreText": "Muscle Mass · Strength · HGS · TUG · Gait · Balance · Frailty · Cognition",
+          "verdict": "Unanimous Suitability for Frail & Cognitively Impaired",
+          "tone": "agree",
+          "summary": "Passed: Muscle Mass, Muscle Strength, Hand Grip Strength (HGS), Timed-Up-and-Go (TUG), Gait Speed, Standing Balance (SBT), Frailty Index, Cognition.",
+          "metaRight": "No complex software required"
+        },
+        "quotes": []
       },
       {
-        "label": "Inflammatory & Clinical Cardiometabolic · hsCRP, IL-6 & Blood Pressure",
-        "text": "High-sensitivity C-reactive protein (hsCRP), interleukin-6 (IL-6), and blood pressure achieved ≥70% consensus as valid aging intervention biomarkers.",
+        "label": "Rejected & Stalled Biomarkers (5/19 Did Not Reach >=70% Consensus)",
+        "text": "Which widely cited aging candidate biomarkers failed to achieve Delphi expert consensus?",
         "type": "evidence",
-        "total": 1,
+        "total": 60,
         "evidence": {
           "display": "verdict",
-          "metric": "Inflammatory & Vascular",
-          "scoreText": "Passed (≥70% Consensus)",
           "barPct": null,
-          "verdict": "Validated",
-          "tone": "strong-agree",
-          "summary": "Captures chronic low-grade inflammation (\"inflammaging\") and vascular aging trajectories.",
-          "metaRight": "PMC11979094 · Inflammatory"
-        }
-      },
-      {
-        "label": "Functional, Muscle & Cognitive Biomarkers · 8 Validated Measures",
-        "text": "Muscle mass, muscle strength, hand grip strength, gait speed, Timed Up and Go (TUG), standing balance, frailty index, and cognitive health all cleared ≥70%.",
-        "type": "evidence",
-        "total": 1,
-        "evidence": {
-          "display": "verdict",
-          "metric": "Functional Domain (8/14)",
-          "scoreText": "Passed (≥70% Consensus)",
-          "barPct": null,
-          "verdict": "Validated",
-          "tone": "strong-agree",
-          "summary": "Physical and cognitive function tests saw the broadest expert consensus for trial deployment.",
-          "metaRight": "PMC11979094 · Functional"
-        }
-      },
-      {
-        "label": "Explicitly Excluded (<70%) · Glucose, Cholesterol, TNF-α, HbA1c & Telomere Length",
-        "text": "Fasting glucose and cholesterol were eliminated in Round 2 (≤50% consensus), while TNF-α, HbA1c, and leukocyte telomere length failed in Round 3 (51%–69%).",
-        "type": "evidence",
-        "total": 1,
-        "evidence": {
-          "display": "verdict",
-          "metric": "Excluded Biomarkers (5/19)",
-          "scoreText": "Failed (<70% Cutoff)",
-          "barPct": null,
-          "verdict": "Rejected by Panel",
+          "metric": "5 Excluded Biomarkers",
+          "scoreText": "Rejected <=50%: Cholesterol, Glucose · Stalled 51–69%: TNF-α, HbA1c, Telomeres",
+          "verdict": "Classic Metabolic Markers & Telomeres Rejected/Unresolved",
           "tone": "disagree",
-          "summary": "Researchers judged traditional metabolic labs and telomere length too non-specific for trials.",
-          "metaRight": "PMC11979094 · 5 Excluded"
-        }
+          "summary": "Round 2 dropped Cholesterol and Glucose (<=50% agreement); Round 3 left TNF-α, HbA1c, and Telomere Length short of 70% consensus.",
+          "metaRight": "60 Round 3 panelists"
+        },
+        "quotes": []
       }
     ]
   },
@@ -107012,54 +107391,221 @@
     ],
     "questions": [
       {
-        "label": "Partisan Animosity · Share of Expert-Selected Interventions Reducing Hostility",
-        "text": "Out of 25 crowdsourced interventions selected by an expert panel from 252 academic/practitioner submissions, how many significantly reduced partisan animosity (up to -10.5 pp)?",
-        "type": "categorical",
-        "total": 25,
-        "options": [
-          {
-            "label": "Significant reduction (23/25; up to -10.5 pp)",
-            "pct": 92
-          },
-          {
-            "label": "Null / non-significant effect (2/25)",
-            "pct": 8
-          }
-        ],
+        "label": "Table S10.1 · All 25 Tested Interventions Ranked by Partisan Animosity Reduction (100-pt Scale, N = 32,059)",
+        "text": "23 of 25 interventions significantly reduced partisan animosity vs. null control (intercept 52.73/100): led by Contact Project (-10.47 pts, d = -0.53) and Media Trust (-10.22 pts, d = -0.51), while Violence Efficacy (-0.87, p=0.112) and Partisan Threat (+0.61 worse, p=0.827) failed.",
+        "type": "rating",
+        "total": 32059,
+        "rating": {
+          "min": -1,
+          "max": 11,
+          "mid": 5,
+          "minLabel": "-1 pt (Higher Animosity)",
+          "midLabel": "+5 pts Reduction",
+          "maxLabel": "+11 pts Reduction",
+          "mean": 4.35,
+          "groups": [
+            {
+              "label": "#1 Contact Project (d = -0.53***)",
+              "mean": 10.47
+            },
+            {
+              "label": "#2 Media Trust (d = -0.51***)",
+              "mean": 10.22
+            },
+            {
+              "label": "#3 Common Identity (d = -0.46***)",
+              "mean": 9.2
+            },
+            {
+              "label": "#4 Civity Storytelling (d = -0.45***)",
+              "mean": 9.03
+            },
+            {
+              "label": "#5 Misperception Film (d = -0.41***)",
+              "mean": 8.16
+            },
+            {
+              "label": "#6 Empathy Beliefs (d = -0.35***)",
+              "mean": 7.03
+            },
+            {
+              "label": "#7 Misperception Democratic (d = -0.30***)",
+              "mean": 6.08
+            },
+            {
+              "label": "#8 Misperception Suffering (d = -0.30***)",
+              "mean": 6
+            },
+            {
+              "label": "#9 Learning Goals (d = -0.27***)",
+              "mean": 5.37
+            },
+            {
+              "label": "#10 Befriending Meditation (d = -0.26***)",
+              "mean": 5.23
+            },
+            {
+              "label": "#11 Outparty Friendship (d = -0.26***)",
+              "mean": 5.21
+            },
+            {
+              "label": "#12 Moral Differences (d = -0.26***)",
+              "mean": 5.14
+            },
+            {
+              "label": "#13 Democratic Fear (d = -0.24***)",
+              "mean": 4.76
+            },
+            {
+              "label": "#14 Epistemic Rescue (d = -0.20***)",
+              "mean": 4.05
+            },
+            {
+              "label": "#15 Party Overlap (d = -0.17***)",
+              "mean": 3.43
+            },
+            {
+              "label": "#16 Chatbot Quiz (d = -0.16***)",
+              "mean": 3.26
+            },
+            {
+              "label": "#17 Misperception Competition (d = -0.15***)",
+              "mean": 2.97
+            },
+            {
+              "label": "#18 System Justification (d = -0.11***)",
+              "mean": 2.29
+            },
+            {
+              "label": "#19 Inparty Elites (d = -0.11***)",
+              "mean": 2.15
+            },
+            {
+              "label": "#20 Harmful Experiences (d = -0.10**)",
+              "mean": 2.06
+            },
+            {
+              "label": "#21 Utah Cues (d = -0.10**)",
+              "mean": 2
+            },
+            {
+              "label": "#22 Counterfactual Selves (d = -0.09**)",
+              "mean": 1.76
+            },
+            {
+              "label": "#23 Economic Interest (d = -0.06*)",
+              "mean": 1.19
+            },
+            {
+              "label": "#24 Violence Efficacy (null, p = 0.112)",
+              "mean": 0.87
+            },
+            {
+              "label": "#25 Partisan Threat (null, +0.61 animosity)",
+              "mean": -0.61
+            }
+          ]
+        },
         "quotes": []
       },
       {
-        "label": "Support for Undemocratic Practices · Interventions Achieving Significance",
-        "text": "How many of the 25 tested treatments significantly reduced support for undemocratic practices (e.g., correcting democracy misperceptions, democratic collapse threat; up to -5.8 pp)?",
-        "type": "categorical",
-        "total": 25,
-        "options": [
-          {
-            "label": "Significant reduction (6/25; up to -5.8 pp)",
-            "pct": 24
-          },
-          {
-            "label": "No significant effect on undemocratic practices (19/25)",
-            "pct": 76
-          }
-        ],
+        "label": "Table S10.2 · Effects on Support for Undemocratic Practices: Only 6 Effective Interventions (100-pt Scale)",
+        "text": "Crucially, cutting partisan animosity rarely curbed anti-democratic attitudes: only 6 of 25 interventions significantly lowered support for undemocratic practices (led by Misperception Democratic -5.76 pts and Democratic Fear -4.74 pts), while Contact Project was null and Media Trust (+1.52), Misperception Suffering (+1.62), and Outparty Friendship (+1.85) backfired slightly.",
+        "type": "rating",
+        "total": 32059,
+        "rating": {
+          "min": -2,
+          "max": 6,
+          "mid": 2,
+          "minLabel": "-2 pts (More Undemocratic)",
+          "midLabel": "+2 pts Reduction",
+          "maxLabel": "+6 pts Less Undemocratic",
+          "mean": 0.72,
+          "groups": [
+            {
+              "label": "Misperception Democratic (d = -0.25***)",
+              "mean": 5.76
+            },
+            {
+              "label": "Democratic Fear (d = -0.21***)",
+              "mean": 4.74
+            },
+            {
+              "label": "Misperception Film (d = -0.10**)",
+              "mean": 2.24
+            },
+            {
+              "label": "Utah Cues (d = -0.09**)",
+              "mean": 2.17
+            },
+            {
+              "label": "Common Identity (d = -0.07*)",
+              "mean": 1.63
+            },
+            {
+              "label": "Civity Storytelling (d = -0.06*)",
+              "mean": 1.27
+            },
+            {
+              "label": "Contact Project (null, d = -0.04)",
+              "mean": 0.99
+            },
+            {
+              "label": "Inparty Elites (null, d = -0.04)",
+              "mean": 0.89
+            },
+            {
+              "label": "Media Trust (backfire p = 0.978)",
+              "mean": -1.52
+            },
+            {
+              "label": "Misperception Suffering (backfire p = 0.984)",
+              "mean": -1.62
+            },
+            {
+              "label": "Partisan Threat (backfire p = 0.989)",
+              "mean": -1.69
+            },
+            {
+              "label": "Outparty Friendship (backfire p = 0.992)",
+              "mean": -1.85
+            }
+          ]
+        },
         "quotes": []
       },
       {
-        "label": "Support for Partisan Violence · Interventions Achieving Significance",
-        "text": "How many of the 25 treatments significantly reduced support for political violence (up to -2.8 pp), confirming animosity and anti-democratic norms are distinct?",
-        "type": "categorical",
-        "total": 25,
-        "options": [
-          {
-            "label": "Significant reduction (5/25; up to -2.8 pp)",
-            "pct": 20
-          },
-          {
-            "label": "No significant effect on violence (20/25)",
-            "pct": 80
-          }
-        ],
+        "label": "Incentivized Forecasting Tournament · Academics & Practitioners vs. Actual RCT Hit Rate (%)",
+        "text": "Before results were unblinded, 106 depolarization academics, 85 practitioners, and 1,024 public forecasters predicted roughly half of interventions would cut partisan animosity—greatly underestimating the 92% (23/25) success rate.",
+        "type": "rating",
+        "total": 1215,
+        "rating": {
+          "min": 0,
+          "max": 100,
+          "mid": 50,
+          "minLabel": "0%",
+          "midLabel": "50%",
+          "maxLabel": "100% Effective",
+          "mean": 61.8,
+          "groups": [
+            {
+              "label": "Observed RCT Success Rate (23 / 25 interventions)",
+              "mean": 92
+            },
+            {
+              "label": "Practitioners Pre-Unblinding Forecast (n = 85)",
+              "mean": 56
+            },
+            {
+              "label": "General Public Pre-Unblinding Forecast (n = 1,024)",
+              "mean": 52
+            },
+            {
+              "label": "Depolarization Academics Forecast (n = 106)",
+              "mean": 47
+            }
+          ]
+        },
         "quotes": []
       }
     ]
@@ -118449,58 +118995,66 @@
     ],
     "questions": [
       {
-        "label": "Consensus Framework Structure · 4 Principles, 11 Criteria & 24 Indicators (>=80% Threshold)",
-        "text": "What framework did urban planning experts converge upon for a socially just 15-minute city?",
-        "type": "evidence",
-        "total": 11,
-        "evidence": {
-          "display": "verdict",
-          "barPct": null,
-          "metric": "4 Principles · 11 Criteria · 24 Indicators",
-          "scoreText": "From 109 Papers & 98 Policies Across 5 Cities",
-          "verdict": "Proximity Alone Fails Without Justice Metrics",
-          "tone": "agree",
-          "summary": "Experts agreed (>=80%) on 4 principles, 11 criteria, and 24 indicators integrating land-use mix and social/distributional equity alongside physical proximity.",
-          "metaRight": "2-Round Delphi (2025–2026)"
-        },
-        "quotes": []
-      },
-      {
-        "label": "Round 1–2 Criterion Retention vs. Elimination (>=80% Consensus Threshold)",
-        "text": "In Round 1 (N = 11), Criterion 1.3 (91%) and Criterion 2.1 (91%) achieved strong consensus while Criterion 1.2 scored 64% and was eliminated; in Round 2 (N = 8), re-grouped equity criteria reached 86% and 96% importance.",
+        "label": "Delphi Consensus vs. Eliminated Criteria (Rounds 1–2, >=80% Threshold)",
+        "text": "Urban planning and social-justice experts (N = 11 Round 1 / N = 8 Round 2) validated inclusive accessibility & decent housing (91%) and socially diverse culturally neutral public space (91%), while rejecting the Round 1 \"high-quality service\" criterion (64%) and dropping \"balanced mix of affordable housing\" as unmeasurable.",
         "type": "categorical",
         "multiSelect": true,
         "total": 11,
-        "cohort": "urban planning Delphi panel (N = 8–11)",
+        "cohort": "Urban planning & social-justice Delphi experts (N = 11 R1 / 8 R2)",
         "options": [
           {
-            "label": "Moved Equity Criteria Rated Essential in Round 2 (96% & 86% Importance)",
+            "label": "Core Principle 1 elevation of justice criterion #1 (Round 2)",
             "pct": 96
           },
           {
-            "label": "Criterion 1.3 & Criterion 2.1 Cleared Round 1 (91% Consensus Each)",
+            "label": "Inclusive accessibility of services, decent housing as a right & public/active mobility (R1)",
             "pct": 91
           },
           {
-            "label": "Criterion 1.2 Eliminated Below 80% Cutoff (64% in Round 1)",
+            "label": "Socially diverse community & culturally neutral public spaces (R1)",
+            "pct": 91
+          },
+          {
+            "label": "Core Principle 1 elevation of justice criterion #2 (Round 2)",
+            "pct": 86
+          },
+          {
+            "label": "Comprehensive \"high-quality\" service standard (REJECTED R1 <80%)",
             "pct": 64
           }
         ],
         "quotes": []
       },
       {
-        "label": "Panel Re-Prioritization · 7/11 Experts Elevated Equity Criteria into Core Principle 1",
-        "text": "Did panellists treat social equity as secondary or foundational to 15-minute city design?",
+        "label": "Adopted Policies · Housing, Mixed-Use Density & Inclusive Active Mobility",
+        "text": "Which concrete spatial, housing, and mobility policies did the panel endorse in the final framework?",
         "type": "evidence",
         "total": 11,
         "evidence": {
           "display": "verdict",
           "barPct": null,
-          "metric": "7/11 (64%) Moved Justice Into Principle 1",
-          "scoreText": "86% & 96% Importance in Round 2",
-          "verdict": "Equity Elevated Into Primary Design Rule",
+          "metric": "Validated Urban Policy Levers",
+          "scoreText": "Decent Housing Right · Mixed-Use Density · Transit Equity · Co-Design",
+          "verdict": "Affordability Must Be Paired With Quality & Transit",
           "tone": "agree",
-          "summary": "64% (7/11) recommended moving two justice criteria from Principle 3 into core Principle 1, where they reached 86% and 96% Round 2 consensus.",
+          "summary": "Adopted: decent housing right, affordable public transit, mixed-use density & diverse tenure, plus user co-design; dropped vague \"balanced mix\" metric.",
+          "metaRight": "Tables 3–4 (24 Indicators)"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Literature Audit · 5 Core Equity Risks of 15-Minute City Policies (109 Papers)",
+        "text": "What specific harms did 109 peer-reviewed studies and 5 city reviews identify in naive 15-minute city plans?",
+        "type": "evidence",
+        "total": 11,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "109 Papers & 5 City Plans Audited",
+          "scoreText": "Gentrification · Segregation · Exclusion · Unsafe Mobility · Top-Down Rule",
+          "verdict": "Density Without Equity Safeguards Worsens Displacement",
+          "tone": "disagree",
+          "summary": "Risks: (1) gentrification & displacement, (2) spatial segregation, (3) social exclusion, (4) unsafe mobility (24% of London cycle lanes), (5) top-down governance.",
           "metaRight": "Mahmoudpour et al. (2026)"
         },
         "quotes": []
@@ -119422,36 +119976,70 @@
     ],
     "questions": [
       {
-        "label": "Matched Policy Congruence · Swedish MPs vs. Public (91 Propositions)",
-        "text": "How closely do sitting Swedish MPs’ policy positions match Swedish voters across 91 matched proposals?",
-        "type": "evidence",
+        "label": "Matched Policy Congruence · Swedish MPs vs. Voters Across 91 Specific Proposals (By Party)",
+        "text": "Matching 1985–2010 Riksdag MP surveys against SOM/SNES public polls across 91 specific bills (e.g., six-hour workday, phasing out nuclear power, joining NATO, prohibiting pornography), within-party MP–voter correlations span r = 0.43 (Moderates) to r = 0.80 (Center Party).",
+        "type": "rating",
         "total": 91,
-        "evidence": {
-          "display": "verdict",
-          "barPct": null,
-          "metric": "MP–Voter Policy Correlation (8 Parties)",
-          "scoreText": "r = 0.43 (Moderates) to 0.80 (Center Party)",
-          "verdict": "Moderately Strong Elite–Public Alignment",
-          "tone": "agree",
-          "summary": "Across 91 matched proposals, elite-voter correlations span r = 0.43 (Moderates) to 0.80 (Center), with Social Democrats at 0.75.",
-          "metaRight": "91 proposals · 8 Swedish parties"
+        "cohort": "91 matched policy proposals across 8 Swedish parties (1985–2010)",
+        "rating": {
+          "min": 0,
+          "max": 1,
+          "mid": 0.5,
+          "mean": 0.63,
+          "minLabel": "r = 0.00 No Alignment",
+          "midLabel": "r = 0.50 Moderate",
+          "maxLabel": "r = 1.00 Perfect",
+          "groups": [
+            {
+              "label": "Center Party (Centern)",
+              "mean": 0.8
+            },
+            {
+              "label": "Social Democrats (Socialdemokraterna)",
+              "mean": 0.75
+            },
+            {
+              "label": "Left Party (Vänsterpartiet)",
+              "mean": 0.69
+            },
+            {
+              "label": "Green Party (Miljöpartiet)",
+              "mean": 0.61
+            },
+            {
+              "label": "Liberal Party (Liberalerna)",
+              "mean": 0.61
+            },
+            {
+              "label": "Sweden Democrats (Sverigedemokraterna)",
+              "mean": 0.61
+            },
+            {
+              "label": "Christian Democrats (Kristdemokraterna)",
+              "mean": 0.53
+            },
+            {
+              "label": "Moderate Party (Moderaterna)",
+              "mean": 0.43
+            }
+          ]
         },
         "quotes": []
       },
       {
-        "label": "Policy Implementation · When MPs Independently Drive Outcomes",
-        "text": "When do MPs’ opinions independently predict policy implementation beyond public preferences?",
+        "label": "Policy Implementation · When MPs Independently Shape Laws (8 Riksdag Waves, 89–97% Response)",
+        "text": "When do elected MPs’ own preferences drive real policy implementation on proposals like the 6-hour workday, nuclear phase-out, NATO entry, and pornography bans?",
         "type": "evidence",
         "total": 91,
         "evidence": {
           "display": "verdict",
           "barPct": null,
-          "metric": "Riksdag Implementation Audit",
-          "scoreText": "Governing MPs > All MPs; Weakened When Voters Know",
-          "verdict": "MP Views Drive Policy Most Under Public Uncertainty",
+          "metric": "Actual Enactment vs. MP & Public Views",
+          "scoreText": "Governing MPs Drive Outcomes When Public \"Don’t Know\" Is High",
+          "verdict": "Public Certainty Constrains Independent Elite Rule",
           "tone": "mixed",
-          "summary": "Governing-party MP views predict implementation best; lower public \"don't know\" rates sharply shrink MPs' independent policy effect.",
-          "metaRight": "Riksdag vs. SOM/SNES"
+          "summary": "Governing-party MP preferences strongly predict enactment, but higher public opinion salience (fewer \"don't know\" answers) shrinks MPs' independent policy effect.",
+          "metaRight": "Branham & Persson · 91 proposals"
         },
         "quotes": []
       }
@@ -119474,36 +120062,54 @@
     ],
     "questions": [
       {
-        "label": "Study 1 · Expertise & Discounting Opposing Constituent Appeals",
-        "text": "Do politicians dismiss opposing constituent appeals more in their own areas of policy expertise?",
-        "type": "evidence",
+        "label": "Study 1 · How Policy Expertise Alters Politicians’ Dismissal of Opposing Voter Appeals (7-pt Scale)",
+        "text": "Randomized to an opposing constituent appeal across 5 salient domains (Healthcare [banning private companies from running hospitals], Education [30.5% modal expertise], Immigration, Social Welfare, and Housing), politicians evaluating their high-expertise area discounted voters’ factual basis by -0.35 (-12.6% relative to mean 2.78), issue understanding by -0.28 (-10.0% relative to 2.80), and majority legitimacy by -0.17 (only 19.1% accepted opposing appeals as majority opinion).",
+        "type": "rating",
         "total": 1143,
-        "evidence": {
-          "display": "verdict",
-          "barPct": null,
-          "metric": "Survey Experiment on Swedish Officials",
-          "scoreText": "Voters Less Informed (−0.28) & Fact-Based (−0.35)",
-          "verdict": "Expertise Causes Politicians to Discount Opposing Voters",
-          "tone": "disagree",
-          "summary": "High-expertise assignment cut beliefs that opposing voters understand complexity (-10%) or rely on facts (-12.6%) and cut majority acceptance (-0.17).",
-          "metaRight": "19.1% accepted opposing majority"
+        "rating": {
+          "min": 1,
+          "max": 7,
+          "mid": 4,
+          "mean": 2.79,
+          "minLabel": "1 Completely Disagree",
+          "midLabel": "4 Neutral",
+          "maxLabel": "7 Completely Agree",
+          "breakdownLabel": "Mean dismissal across 5 issue domains",
+          "groups": [
+            {
+              "label": "Control baseline: Opposing voters understand complexity (mean 2.80)",
+              "mean": 2.8
+            },
+            {
+              "label": "High-expertise penalty (-0.28): Opposing voters understand complexity",
+              "mean": 2.52
+            },
+            {
+              "label": "Control baseline: Opposing voters base view on facts (mean 2.78)",
+              "mean": 2.78
+            },
+            {
+              "label": "High-expertise penalty (-0.35): Opposing voters base view on facts",
+              "mean": 2.43
+            }
+          ]
         },
         "quotes": []
       },
       {
-        "label": "Study 2 · Mechanism Test: Expertise Prime, Self-Confidence & Dogmatism (N = 1,143)",
-        "text": "Does priming policy expertise increase politicians’ self-confidence or overt dogmatism?",
+        "label": "Study 2 · Mechanism Test Across 5 Policy Domains (N = 1,143 Swedish Officials)",
+        "text": "Tested in Wave 14 (N = 1,143) after expertise recollection across Healthcare, Education, Immigration, Social Welfare & Housing: does priming policy expertise reduce self-doubt or raise dogmatism?",
         "type": "evidence",
         "total": 1143,
         "evidence": {
           "display": "verdict",
           "barPct": null,
-          "metric": "Wave 14 Priming Experiment (N = 1,143)",
-          "scoreText": "Less Self-Doubt (−0.13, p = 0.08) · Null Dogmatism (+0.05)",
-          "verdict": "Boosts Self-Confidence Without Measurable Overt Dogmatism",
+          "metric": "Expertise Prime vs. Placebo (7-pt Scale)",
+          "scoreText": "Decision Self-Doubt -0.13 (p = 0.08) · Dogmatism +0.05 (ns)",
+          "verdict": "Raises Self-Confidence in Office; Explicit Dogmatism Null",
           "tone": "mixed",
-          "summary": "Priming policy expertise trimmed officials' doubts about decisions in office (-0.13, p=0.08) while explicit dogmatism moved negligibly (+0.05, SE=0.11).",
-          "metaRight": "N = 1,143 Swedish officials"
+          "summary": "Primed officials doubted their decisions less (-0.13, p=0.08) on 7-pt scale with no significant change in overt dogmatism (+0.05).",
+          "metaRight": "Pereira & Öhberg (2024 BJPS)"
         },
         "quotes": []
       }
@@ -119583,19 +120189,59 @@
     ],
     "questions": [
       {
-        "label": "Single-Seat Issue · Holding All EP Plenary Sessions in Brussels (2000–2015)",
-        "text": "What drives MEPs’ support for holding all European Parliament plenary sessions in Brussels rather than commuting to Strasbourg?",
-        "type": "evidence",
-        "total": 227,
-        "evidence": {
-          "display": "verdict",
-          "barPct": null,
-          "metric": "4-Wave EPRG Panel (2000–2015; N = 227 in 2015)",
-          "scoreText": "Driven Strongly by Strasbourg / Brussels Flight-Time Ratio",
-          "verdict": "Time-Cost Drives Support; French & German MEPs Dissent",
-          "tone": "agree",
-          "summary": "Support for a Brussels single seat climbs steeply with Strasbourg travel-time ratios, while French (strongly) and German (moderately) MEPs oppose moving.",
-          "metaRight": "Response rate 37% (2010), 30% (2015)"
+        "label": "Table 5 · Single-Seat Issue: “Hold All European Parliament Plenaries in Brussels” (1–5 Scale, N = 719)",
+        "text": "Pooled across 4 EPRG waves (2000, 2006, 2010, 2015; N = 719 responses), MEPs clearly favor abolishing the costly Strasbourg split: mean 4.00 / 5.00 (SD 1.3). OLS regressions show French MEPs (-2.21***) and German MEPs (-0.77***) strongly oppose leaving Strasbourg, while longer Strasbourg-to-Brussels flight-time ratios (+0.32***) strongly boost pro-Brussels support.",
+        "type": "rating",
+        "total": 719,
+        "rating": {
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "mean": 4,
+          "minLabel": "1 Strongly Disagree (Keep Strasbourg)",
+          "midLabel": "3 Neutral",
+          "maxLabel": "5 Strongly Agree (Brussels Only)",
+          "breakdownLabel": "SD 1.3 · Adjusted R² = 0.22 (Model 1)",
+          "breakdown": [
+            {
+              "group": "France MEP penalty",
+              "text": "-2.21 pts*** (vs. all other states)"
+            },
+            {
+              "group": "Germany MEP penalty",
+              "text": "-0.77 pts***"
+            },
+            {
+              "group": "Flight-time ratio (Strasbourg/Brussels)",
+              "text": "+0.32*** per unit increase (mean ratio 1.9)"
+            }
+          ]
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 5 · MEP Ideological & EU Integration Self-Placement Across 4 Waves (1–11 Scale, N = 709)",
+        "text": "Across the 2000–2015 waves, MEPs leaned modestly pro-integration (mean 6.80 / 11, SD 2.6) and centrist on the left-right spectrum (mean 5.30 / 11, SD 2.3).",
+        "type": "rating",
+        "total": 709,
+        "rating": {
+          "min": 1,
+          "max": 11,
+          "mid": 6,
+          "mean": 6.05,
+          "minLabel": "1 Far Left / Anti-EU Integration",
+          "midLabel": "6 Center",
+          "maxLabel": "11 Far Right / Pro-EU Integration",
+          "groups": [
+            {
+              "label": "European Integration Self-Placement (N = 709, SD 2.6)",
+              "mean": 6.8
+            },
+            {
+              "label": "Left–Right Ideological Self-Placement (N = 703, SD 2.3)",
+              "mean": 5.3
+            }
+          ]
         },
         "quotes": []
       }
@@ -119801,19 +120447,54 @@
     ],
     "questions": [
       {
-        "label": "District Perception Accuracy · Health Care & Same-Sex Marriage (N = 1,907)",
-        "text": "How accurately do U.S. state legislative candidates estimate constituent support for universal health care and same-sex marriage?",
-        "type": "evidence",
+        "label": "Asymmetric Misperception · Share Overestimating Conservative District Opinion on 2 Policies (N = 1,907)",
+        "text": "Asked to estimate what % of district constituents agree with (1) \"Implement a universal healthcare program to guarantee coverage to all Americans, regardless of income\" and (2) \"Same-sex couples should be allowed to marry\", >90% of conservative state legislative candidates overestimated constituent conservatism (by >20 percentage points on average, with nearly half thinking their district is more conservative than the single most conservative district in the US), and ~70% of liberal candidates also underestimated liberal support.",
+        "type": "rating",
         "total": 1907,
-        "evidence": {
-          "display": "verdict",
-          "barPct": null,
-          "metric": "Candidate Estimates vs. MRP District Opinion",
-          "scoreText": "r = 0.43–0.51 · >90% Conservatives Overestimate Right by >20pp",
-          "verdict": "Systematic Conservative Misperception Bias",
-          "tone": "disagree",
-          "summary": "Conservative candidates overestimate district conservatism by >20 percentage points (>90% of conservatives); ~70% of liberal officials also lean right of reality.",
-          "metaRight": "N = 1,907 state leg. candidates"
+        "rating": {
+          "min": 0,
+          "max": 100,
+          "mid": 50,
+          "mean": 80,
+          "minLabel": "0% Overestimate Conservative Views",
+          "midLabel": "50%",
+          "maxLabel": "100% Overestimate Conservative Views",
+          "groups": [
+            {
+              "label": "Conservative State Candidates Overestimating Right (>20pp avg bias)",
+              "mean": 90
+            },
+            {
+              "label": "Liberal Officeholders Underestimating Left District Support",
+              "mean": 70
+            }
+          ]
+        },
+        "quotes": []
+      },
+      {
+        "label": "District Alignment · Correlation Between Candidate Perception & Actual MRP Public Opinion (N = 1,907)",
+        "text": "Comparing candidate perceptions against MRP district estimates from ~100,000 CCES respondents yields only modest accuracy correlations across both policies—and a November post-election wave (N = 514) showed democratic campaigns failed to correct these biases.",
+        "type": "rating",
+        "total": 1907,
+        "rating": {
+          "min": 0,
+          "max": 1,
+          "mid": 0.5,
+          "mean": 0.47,
+          "minLabel": "r = 0.00 No Signal",
+          "midLabel": "r = 0.50 Moderate",
+          "maxLabel": "r = 1.00 Exact District Match",
+          "groups": [
+            {
+              "label": "Same-Sex Marriage (“Same-sex couples should be allowed to marry”)",
+              "mean": 0.51
+            },
+            {
+              "label": "Universal Health Care (“Guarantee coverage to all Americans”)",
+              "mean": 0.43
+            }
+          ]
         },
         "quotes": []
       }
@@ -119835,19 +120516,36 @@
     ],
     "questions": [
       {
-        "label": "Vignette Experiment · Donors, Think Tanks & Legislative Action (N = 436)",
-        "text": "How do campaign donors, corporate/consumer lobbyists, and partisan think tanks affect DC Congressional staffers’ policy recommendations?",
+        "label": "4 × 2 × 4 Vignette Design · Petitioner Identity, Requested Action & Supporting Evidence (N = 436)",
+        "text": "Staffers evaluated 32 randomized meeting vignettes crossing Petitioner (Constituent vs. Campaign Donor vs. Business Lobbyist vs. Consumer Group), Action (Sponsor/Propose a Bill vs. Stop Action on a Bill), and Evidence (District Polling vs. Own Analysis vs. Center-Left Think Tank vs. Center-Right Think Tank).",
         "type": "evidence",
         "total": 436,
         "evidence": {
           "display": "verdict",
           "barPct": null,
           "metric": "DC Congressional Staff Experiment (N = 436)",
-          "scoreText": "Strong Status-Quo Bias · Non-Aligned Penalty 2x Aligned Gain",
-          "verdict": "Staffers Stop Bills Easily & Heavily Filter Out-Party Info",
+          "scoreText": "Strong Status-Quo Bias (Both Parties) · Donor Info Discounted",
+          "verdict": "Staffers Recommend Stopping Bills Far More Than Sponsoring",
           "tone": "mixed",
-          "summary": "Staffers far more readily recommend stopping bills than introducing them, discount donor-supplied info, and penalize non-aligned think tanks ~2x aligned gains.",
-          "metaRight": "PRQ 76(1):348–364 · 2017 experiment"
+          "summary": "Across 436 weighted DC staffers, offices far more readily recommend stopping a bill than proposing one; donor-supplied evidence is discounted, esp. by Democrats.",
+          "metaRight": "Furnas et al. (2023, PRQ)"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Partisan Filtering · Center-Left vs. Center-Right Think Tank Penalty (~1.0 pt Gap on 5-pt Scale)",
+        "text": "When petitioners offered center-left (e.g. Brookings/CBPP) vs. center-right (e.g. AEI/Manhattan Inst.) think-tank evidence on jobs & unemployment, how did Democratic and Republican staffers respond?",
+        "type": "evidence",
+        "total": 436,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Out-Party Think Tank Penalty vs. In-Party Bonus",
+          "scoreText": "Penalty ~2x In-Party Gain (~1.0 Likert Pt Dem–Rep Split)",
+          "verdict": "Staffers Heavily Penalize Out-Party Think Tank Evidence",
+          "tone": "disagree",
+          "summary": "Democratic vs. Republican staffers diverge by ~1 full point (5-pt scale) on center-right think tanks; out-party think tank penalty is ~2x in-party bonus.",
+          "metaRight": "Rescaled 0–1 Likert outcome"
         },
         "quotes": []
       }
@@ -120465,18 +121163,53 @@
     ],
     "questions": [
       {
-        "label": "Transnational Judicial Survey · Foreign Law & Human Rights Esteem (10 Courts)",
-        "text": "How often and why do common-law Supreme Court judges rely on foreign precedents and international human rights law?",
+        "label": "Full NZ Supreme Court (6/6 Justices) · Item-by-Item Attitudes on Foreign & International Human Rights Law",
+        "text": "All six sitting members of the 2005 New Zealand Supreme Court (Elias CJ, Tipping, McGrath, Blanchard, Gault, Keith JJ) answered the transnational-law survey: 6/6 express high esteem for foreign supreme court peers and regularly refer to foreign law in rights cases, 5/6 esteem foreign supreme court judges above domestic lower-court judges, and 4/6 rank international human rights law ahead of the domestic constitution.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 6,
+        "cohort": "Full New Zealand Supreme Court (6/6 Justices)",
+        "options": [
+          {
+            "label": "High professional esteem for foreign Supreme Court peers (Q3 — 6/6)",
+            "pct": 100
+          },
+          {
+            "label": "Regularly refer to foreign national law in rights judgments (6/6)",
+            "pct": 100
+          },
+          {
+            "label": "Hold foreign Supreme Court peers above domestic subordinate judges (Q3B — 5/6)",
+            "pct": 83.3
+          },
+          {
+            "label": "Regularly cite comparative law in justifying legal conclusions on rights (5/6)",
+            "pct": 83.3
+          },
+          {
+            "label": "Make indirect use of foreign legal knowledge in rights cases (Q8 — 5/6)",
+            "pct": 83.3
+          },
+          {
+            "label": "Rank international human rights law ahead of domestic constitution (Q4 — 4/6)",
+            "pct": 66.7
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Larger 10-Court Survey · 43 of 103 Apex Common-Law Judges (Why Cite Foreign Law?)",
+        "text": "Surveyed across the UK House of Lords, Caribbean Court of Justice, High Court of Australia, South African Constitutional Court, and Supreme Courts of Ireland, India, Israel, Canada, NZ & US.",
         "type": "evidence",
         "total": 43,
         "evidence": {
           "display": "verdict",
           "barPct": null,
-          "metric": "10 Common-Law Supreme Courts + Full NZ Court (6/6)",
-          "scoreText": "5/6 NZ Cite Regularly · 4/6 Rank Intl HR Law Above Constitution",
-          "verdict": "Widespread Rights Citations Driven by Peer Esteem & Utility",
+          "metric": "43 Apex Judges Across 10 Common-Law Courts",
+          "scoreText": "Correlates Foreign Peer Esteem w/ Human Rights & Speech Choice (Qs 3B/4/6/16)",
+          "verdict": "Persuasive Authority, Judicial \"Guild\" Reward & Opportunism",
           "tone": "agree",
-          "summary": "5 of 6 NZ Supreme Court judges regularly cite foreign rights law and 4/6 rank international human rights law ahead of the domestic constitution.",
+          "summary": "Significant links between prioritizing a foreign judge's rights speech, peer esteem, and international/foreign rights citations support guild-reward motives.",
           "metaRight": "Flanagan & Ahern (2011/2012)"
         },
         "quotes": []
