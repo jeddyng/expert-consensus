@@ -28,12 +28,12 @@ jobs:
       - name: Run monthly polite sequential scrapers
         env:
           USE_PROXY: auto
-          MIN_DELAY_SECONDS: '4.0'
-          CLARK_DELAY_SECONDS: '4.0'
-          PROXY_DELAY_SECONDS: '4.8'
+          MIN_DELAY_SECONDS: '4.5'
+          CLARK_DELAY_SECONDS: '4.5'
+          PROXY_DELAY_SECONDS: '5.0'
           MAX_NEW_PER_RUN: '12'
           ENRICH_LIMIT: '8'
-        run: python run_scrapers.py --sources clark,fa,blw,trip,mesb,kof
+        run: python run_scrapers.py --sources clark,fa,blw,trip,mesb,kof,esa,kefim,cornell,cfm,ftbooth,eko,mejudice
 
       - name: Build static site and external polls.json
         run: python build_site.py
@@ -42,6 +42,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add polls_data.json docs/index.html docs/polls.json
+          git add polls_data.json docs/index.html docs/polls.json docs/quotes.json
           git diff --cached --quiet || git commit -m "Update expert consensus polls $(date -u +%Y-%m-%d)"
           git push

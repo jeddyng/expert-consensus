@@ -14,9 +14,9 @@ A lot of the best expert consensus surveys and empirical policy clearinghouses a
 
 ## Archive Coverage
 
-Currently consolidates **1,108 surveys**, **3,611 propositions & causal policy evaluations**, and **3,748 expert quotes** across **14 disciplines** and **189 unique panels** (strictly experts-only; short-term calendar forecasts and lay/public/patient samples excluded):
+Currently consolidates **1,123 surveys**, **3,642 propositions & causal policy evaluations**, and **3,751 expert quotes** across **14 disciplines** and **197 unique panels** (experts, practitioners, elected officials, and empirical audits only; short-term calendar forecasts and standalone lay/public samples excluded—general public data appears only when contrasted directly with experts or elected officials):
 
-### 1. Economics (34 Panels)
+### 1. Economics (36 Panels)
 - **US, Europe, and Finance** — [Kent A. Clark Center Forum (IGM)](https://kentclarkcenter.org/) *(timeless policy & causal claims; short-term calendar forecasts excluded)*
 - **FT–Booth Macro** — [FT–Booth US Macroeconomists Survey](https://kentclarkcenter.org/ft-booth-us-macroeconomists-survey/) *(substantive monetary, fiscal & regulatory waves across 2021–2026; pure GDP/inflation/rate forecasts excluded)*
 - **AEA Policy Surveys (1990–2021)** — [Geide-Stevenson & La Parra-Pérez (2021)](https://www.aeaweb.org/conference/2022/preliminary/paper/HBhGyFD7), [Whaples (2009)](https://econjwatch.org/articles/the-policy-views-of-american-economic-association-members-the-results-of-a-new-survey), and [Davis & Figgins (2009)](https://econjwatch.org/articles/do-economists-believe-american-democracy-is-working)
@@ -45,6 +45,8 @@ Currently consolidates **1,108 surveys**, **3,611 propositions & causal policy e
 - **European Economic Panel (PEI & IfW Kiel)** — [Polish Economic Institute & Kiel Institute](https://pie.net.pl/en/european-economist-new-fiscal-rules-will-boost-investments-but-debt-will-be-challenge/)
 - **Uruguay Economists Survey (UdelaR)** — Amarante et al. (2023, 39 propositions across methodology, markets, labor, trade & inequality)
 - **Czech Economists** — [Šťastný (2011, *Prague Economic Papers*)](https://doi.org/10.18267/j.pep.405) *(N=182 Czech economists)*
+- **Greece (KEFiM)** — [KEFiM Greek Economists Panel](https://kefim.org/elliniko-panel-oikonomologon/) *(monthly 1–5 agreement & certainty-weighted propositions on fiscal policy, data centers & post-Recovery Fund growth)*
+- **Global Economists (Andre & Falk)** — [Andre & Falk (July 2025, Bonn WP, N>10,000 Global Academic Economists)](https://www.wiwi.uni-bonn.de/falk/wps/2025-07-17_whats_worth_knowing.pdf) *(10 foundational research trade-offs: multidisciplinarity, policy relevance, risk-taking & quality vs. quantity)*
 - **NABE Economic Policy Survey** — Feb & Sep 2026 US business & policy economists (fiscal stance, Fed independence, tariffs, USMCA, AI productivity)
 - **US Immigration Experts (Hoover)** — [Tim Kane (Hoover Institution, 2014, N=35 US immigration scholars)](https://www.hoover.org/research/survey-immigration-experts-designing-better-work-visa)
 - **Antitrust Economists (ABA Task Force)** — [ABA Economic Evidence Task Force / FTC (N=42 antitrust economists on generalist judges)](https://www.ftc.gov/sites/default/files/documents/public_statements/antitrust-courts-specialists-versus-generalists/130722ginsburg_wright.pdf)
@@ -66,7 +68,7 @@ Currently consolidates **1,108 surveys**, **3,611 propositions & causal policy e
 - **SMU Fair Value Survey** — [SMU / ISCA / IVAS *In Fair Value We Trust, or Not?* (2016, N>700)](https://news.smu.edu.sg/news/2016/11/09/fair-value-we-trust-or-not)
 - **Accounting Faculty (KPMG–AAA)** — [US Accounting Faculty on IFRS vs. US GAAP (N=232)](https://www.cpajournal.com/2010/06/01/why-are-accounting-professors-hesitant-to-implement-ifrs/)
 
-### 3. Political Science & International Relations (10 Panels)
+### 3. Political Science & International Relations (14 Panels)
 - **Foreign Affairs** — [Foreign Affairs *Ask the Experts*](https://www.foreignaffairs.com/browse/ask-the-experts) *(with named scholar quotes)*
 - **Bright Line Watch** — [Bright Line Watch US Political Scientist Surveys](https://brightlinewatch.org/survey-data-and-replication-material/)
 - **TRIP IR Panel** — [William & Mary TRIP Snap Polls & 2006–2017 U.S. Faculty Surveys](https://trip.wm.edu/research/snap-polls) *(IR paradigm shifts across Realism, Constructivism & Liberalism plus Snap Poll XXIV foreign-policy crises)*
@@ -75,9 +77,14 @@ Currently consolidates **1,108 surveys**, **3,611 propositions & causal policy e
 - **Middle East Scholar Barometer** — [UMD Critical Issues Poll & GWU POMEPS](https://criticalissues.umd.edu/middle-east-scholar-barometer)
 - **CSIS ChinaPower Expert Survey** — 2022, 2024 & 2026 Taiwan/China expert panels (incl. dual U.S. vs. Taiwan expert tracks)
 - **Defense Priorities Taiwan Survey** — [Kavanagh (Sep 2025, N=51 US security & defense experts on Taiwan intervention trade-offs, nuclear risk & strategic stakes)](https://www.defensepriorities.org/explainers/will-the-us-go-to-war-over-taiwan-interpreting-the-results-of-an-expert-survey/)
-- **Cross-National Fiscal Opinion Experiments** — [Bremer & Bürgisser (2023, *EJPR*, 4-country debt vs. tax/spending trade-offs)](https://doi.org/10.1111/1475-6765.12505)
+- **Swedish Riksdag & Panel of Politicians** — [Branham & Persson (91 matched proposals vs. public)](https://unequaldemocracies.unige.ch/download_file/view/41/276) & [Pereira & Öhberg (2024, *BJPS*, N=1,143 Swedish officials on the expertise paradox)](https://www.cambridge.org/core/journals/british-journal-of-political-science/article/expertise-paradox-how-policy-expertise-can-hinder-responsiveness/E16CF2B66E2C0EDD616038F6BF5678C4)
+- **PARTIREP Comparative MP Survey** — [Sieberer & Müller (2017, *EPSR*, N=2,045 MPs across 15 democracies / 68 parliaments)](https://www.cambridge.org/core/journals/european-political-science-review/article/aiming-higher-the-consequences-of-progressive-ambition-among-mps-in-european-parliaments/7E783EB7EDB73D8D0C39CF71874CAB5D)
+- **EPRG European Parliament (MEP) Survey** — [Whitaker, Hix & Zapryanova (4 Waves 2000–2015, N=227 MEPs in 2015)](https://mepsurvey.eu/wp-content/uploads/2016/12/Whitaker-et-al-EUP-for-LRA.pdf)
+- **UK Members of Parliament (Ipsos)** — [UK MPs vs. British Public on Housing Crisis (2025, N>100 MPs vs. 1,070 public)](https://www.ipsos.com/en-uk/britains-housing-crisis-where-mps-and-public-agreeand-disagree) & [US–UK Special Relationship (Sep 2025, N=138 MPs vs. 1,096 public)](https://www.ipsos.com/en-uk/mps-have-more-confidence-us-uk-special-relationship-british-public-according-ipsos-poll)
+- **U.S. State Legislators & Congressional Staff** — [Broockman & Skovron (N=1,907 state legislative candidates vs. MRP district estimates)](https://www.legbranch.org/wp-content/uploads/2015/11/08_MillerStokes_BroockmanSkovron.pdf) & [Furnas et al. (2023, *PRQ*, N=436 DC Congressional staffers)](https://columbia.edu/~ah3467/files/more-than-mere-access.pdf)
 
-### 4. Public Policy & Governance (7 Panels)
+### 4. Public Policy & Governance (8 Panels)
+- **Human Rights Measurement Initiative (HRMI)** — [Clay et al. (2022, *J. Human Rights*, HRMI 2021 Practitioner Survey across 39 countries)](https://www.meridithlavelle.com/uploads/1/3/1/9/131995626/the_effect_of_the_covid_19_pandemic_on_human_rights_practices_findings_from_the_human_rights_measurement_initiative_s_2021_practitioner_survey.pdf)
 - **Policy Impacts Library (Empirical Clearinghouse)** — [Hendren & Sprung-Keyser MVPF Library](https://policyimpacts.org/policy-impacts-library/)
 - **WSIPP Benefit-Cost Clearinghouse (Empirical Clearinghouse)** — [Washington State Institute for Public Policy](https://www.wsipp.wa.gov/BenefitCost)
 - **EEF Teaching & Learning Toolkit (Empirical Clearinghouse)** — Education Endowment Foundation meta-analytic K–12 effect sizes & costs
@@ -86,7 +93,9 @@ Currently consolidates **1,108 surveys**, **3,611 propositions & causal policy e
 - **NBER SNAP Nutrition Experts** — Economics & public health researchers on excluding sugar-sweetened beverages from SNAP
 - **Urban Planning & Walkability Expert Delphis** — [15-Minute City Framework (Mahmoudpour et al., 2026)](https://doi.org/10.1080/17535069.2026.2714273) & [Neighborhood Walkability (`PMC11652456`)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11652456/)
 
-### 5. Law & Legal Theory (8 Panels)
+### 5. Law & Legal Theory (10 Panels)
+- **Supreme Court Judges (Transnational & Bioethics)** — [Selita et al. (2023, N=73 Romanian Supreme Court judges vs. 94 lawyers & 116 non-lawyers)](https://www.tandfonline.com/doi/full/10.1080/14636778.2023.2197583) & [Flanagan & Ahern (2012, 10 Common-Law Supreme Courts incl. NZ Supreme Court)](https://mural.maynoothuniversity.ie/id/eprint/8914/1/BF-Judicial-2012.pdf)
+- **Arab Center for Rule of Law & Integrity (ACRLI)** — [Egypt Judiciary Survey (N=80 judges vs. N=120 lawyers across 65 items)](https://www.arabruleoflaw.org/Files/PDF/Judiciary/English/P2/Egypt_ExpertsSurveyReport_P2_En.pdf)
 - **US Law Professors** — [Martinez & Tobia (2023, *Georgetown Law Journal*, N=512)](https://www.law.georgetown.edu/georgetown-law-journal/in-print/volume-112/volume-112-issue-1-october-2023/what-do-law-professors-believe-about-the-law/)
 - **BLW Legal Panel** — [Bright Line Watch Law Professors & Judges (N=292)](https://brightlinewatch.org/survey-data-and-replication-material/)
 - **Global Law Professors** — [Martínez & Winter (2021, *SSRN* 3931304, N=516)](https://doi.org/10.2139/ssrn.3931304)
@@ -99,13 +108,12 @@ Currently consolidates **1,108 surveys**, **3,611 propositions & causal policy e
 ### 6. Philosophy (1 Panel)
 - **PhilPapers 2020 Survey** — [Bourget & Chalmers (2020/2023, N=1,785 philosophers)](https://survey2020.philpeople.org/survey/results/all) *(all **100/100** questions: 40 core + 60 additional questions across Parts I–XI)*
 
-### 7. Physics, Natural Sciences & Metascience (10 Panels)
+### 7. Physics, Natural Sciences & Metascience (9 Panels)
 - **APS / Physics Magazine ("Big Mysteries Survey")** — [Afshordi, Halper, Rini & Schirber (May 2026, arXiv:2605.11058, N=1,675 physicists)](https://arxiv.org/abs/2605.11058)
 - **Nature Quantum Survey** — [Elizabeth Gibney (*Nature*, July 2025, N=1,101 quantum researchers)](https://www.nature.com/articles/d41586-025-02342-y)
 - **Astrobiology Consensus Panel** — [Vickers et al. (2025, *Nature Astronomy* / arXiv, N=521 astrobiologists)](https://arxiv.org/abs/2501.05965) *(extraterrestrial basic, complex & intelligent life probabilities)*
 - **Cosmology & Astrophysics Evidence Audits** — [Hubble Tension Statistical Audit of 216 Measurements (Wang et al., 2023)](https://arxiv.org/pdf/2311.18443)
 - **IAU General Assembly Astronomers** — [IAU 2006 Planet-Definition Formal Vote (N=424, Prague Resolutions 5A–6B)](https://en.wikipedia.org/wiki/IAU_definition_of_planet)
-- **SETI / METI Governance Survey** — [UK Public First-Contact Referendum & Governance Survey (`arXiv:2007.13515v2`, N=2,000)](https://arxiv.org/html/2007.13515v2)
 - **ICS Stratigraphy & Anthropocene Formal Votes** — [AWG (29–4 Yes, 88%) vs. ICS SQS (12–4–2 Rejection) Split](https://quaternary.stratigraphy.org/working-groups/anthropocene)
 - **Elite Scientists Religion Survey (NAS)** — [Larson & Witham (1998, *Nature*, 1914–1998 National Academy of Sciences members)](https://www.nature.com/articles/28478) *(1914 -> 1933 -> 1998 consensus shift on personal God & immortality)*
 - **Metascience & Reproducibility Surveys** — [Baker (*Nature*, 2016, N=1,576) & BMC Reproducibility Survey (`PMC11537370`)](https://www.nature.com/articles/533452a) *(reproducibility crisis verdicts & replication failure rates)*
@@ -222,3 +230,4 @@ Currently consolidates **1,108 surveys**, **3,611 propositions & causal policy e
 - **Heterogeneous Format & Cohort Support**: supports 5-point Likert consensus bars, 3-point proviso bars, categorical multi-choice charts, bipolar/unipolar rating dot-plots, multi-cohort split bars (`rating.groups`), empirical clearinghouse benchmark bars (`MVPF` and `Benefit-Cost`), and explicit per-cohort counts
 - **Consensus Shifts & Reversals Filter**: dedicated `#consensus-select` (`Consensus shifts & reversals`) option and purple `Consensus shift` pill highlighting historical reversals and multi-wave longitudinal shifts (`consensusShift: true`)
 - **Exact statement-only word-boundary search** (`AI`, `US`, `EU`, `UK`, `P!=NP`, phrases, and author sources)
+- **Monthly Polite Automated Scrapers**: `.github/workflows/updatepolls.yml` runs monthly (`0 8 1 * *`) sequentially across 13 open sources (`clark, fa, blw, trip, mesb, kof, esa, kefim, cornell, cfm, ftbooth, eko, mejudice`) with `4.5s–5.0s` rate limiting and immediate abort on `403`/`429`

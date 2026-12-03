@@ -8,18 +8,34 @@ so a layout change or block on one site never affects updates from the others.
 import argparse
 import os
 
-from scrapers import brightlinewatch, clark_center, esa_au, foreign_affairs, kof_swiss, mesb_umd, trip_ir
+from scrapers import (
+    brightlinewatch,
+    cfm_uk,
+    clark_center,
+    cornell_health,
+    ekonomistikone_fi,
+    esa_au,
+    foreign_affairs,
+    ft_booth,
+    greece_kefim,
+    kof_swiss,
+    mejudice_nl,
+    mesb_umd,
+    trip_ir,
+)
 from scrapers.common import load_polls_data, save_polls_data
 
 DATA_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'polls_data.json')
+
+ALL_SOURCES = 'clark,fa,blw,trip,mesb,kof,esa,kefim,cornell,cfm,ftbooth,eko,mejudice'
 
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description='Run polite incremental expert consensus scrapers.')
     parser.add_argument(
         '--sources',
-        default='clark,fa,blw,trip,mesb,kof',
-        help='Comma-separated list of scrapers (clark,fa,blw,trip,mesb,kof,esa). Default: clark,fa,blw,trip,mesb,kof',
+        default=ALL_SOURCES,
+        help=f'Comma-separated list of scrapers ({ALL_SOURCES}). Default: {ALL_SOURCES}',
     )
     parser.add_argument(
         '--max-new',
@@ -50,6 +66,12 @@ def main(argv=None):
         ('mesb', 'Middle East Scholar Barometer', lambda: mesb_umd.run(data, max_new=args.max_new)),
         ('kof', 'KOF Switzerland', lambda: kof_swiss.run(data, max_new=args.max_new)),
         ('esa', 'ESA Australia', lambda: esa_au.run(data, max_new=args.max_new)),
+        ('kefim', 'Greece KEFiM', lambda: greece_kefim.run(data, max_new=args.max_new)),
+        ('cornell', 'Cornell Health Policy', lambda: cornell_health.run(data, max_new=args.max_new)),
+        ('cfm', 'UK CFM', lambda: cfm_uk.run(data, max_new=args.max_new)),
+        ('ftbooth', 'FT-Booth Macro', lambda: ft_booth.run(data, max_new=args.max_new)),
+        ('eko', 'Finland Ekonomistikone', lambda: ekonomistikone_fi.run(data, max_new=args.max_new)),
+        ('mejudice', 'NL Me Judice', lambda: mejudice_nl.run(data, max_new=args.max_new)),
     ]
 
     for key, label, fn in runners:

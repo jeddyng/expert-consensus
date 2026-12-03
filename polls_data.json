@@ -118671,76 +118671,6 @@
     ]
   },
   {
-    "title": "First Contact & Active SETI (METI) Governance: Who Should Decide Earth's Reply? (N = 2,000)",
-    "url": "https://arxiv.org/html/2007.13515v2",
-    "date": "September 5, 2019",
-    "panel": "SETI / METI Governance Survey",
-    "discipline": "Physics & Natural Sciences",
-    "cohort": "Representative UK adults (N = 2,000, weighted via Survation, Sept 2019)",
-    "source": "Gertz / arXiv:2007.13515v2 & Survation Poll (2020, N = 2,000 UK Adults)",
-    "sourceType": "clearinghouse",
-    "topics": [
-      "SETI",
-      "METI",
-      "First Contact",
-      "Science Governance"
-    ],
-    "questions": [
-      {
-        "label": "Question 2 · Referendum Vote: Initiate Contact After an Unambiguous Extraterrestrial Signal?",
-        "text": "Asked how they would vote in a planet-wide referendum upon detecting an unambiguous alien signal, 56% say vote to initiate contact vs. 13% vote against (10% would not vote, 21% don't know) — a 4.3:1 pro-contact margin.",
-        "consensus": {
-          "sa": 1120,
-          "a": 0,
-          "u": 620,
-          "d": 0,
-          "sd": 260,
-          "no": 0,
-          "p_sa": 56,
-          "p_a": 0,
-          "p_u": 31,
-          "p_d": 0,
-          "p_sd": 13,
-          "p_no": 0,
-          "total": 2000,
-          "maj": "Agree"
-        },
-        "quotes": []
-      },
-      {
-        "label": "Question 1 · Preferred Decision-Maker for Humanity's First-Contact Response (N = 2,000)",
-        "text": "Asked who should decide humanity's reply, the largest share trust a team of scientists (39%) ahead of elected representatives (15%), a planet-wide referendum (11%), citizens' assembly (11%), and don't know (23%).",
-        "type": "categorical",
-        "multiSelect": false,
-        "total": 2000,
-        "cohort": "representative UK adults (N = 2,000, Survation)",
-        "options": [
-          {
-            "label": "Team of Scientists (39%)",
-            "pct": 39
-          },
-          {
-            "label": "Don't Know (23%)",
-            "pct": 23
-          },
-          {
-            "label": "Elected Representatives (15%)",
-            "pct": 15
-          },
-          {
-            "label": "Planet-Wide Referendum (11%)",
-            "pct": 11
-          },
-          {
-            "label": "Citizens' Assembly of Randomly Selected Adults (11%)",
-            "pct": 11
-          }
-        ],
-        "quotes": []
-      }
-    ]
-  },
-  {
     "title": "The Hubble Tension Statistical Audit: Error-Bar Underestimation Across 216 Measurements",
     "url": "https://arxiv.org/pdf/2311.18443",
     "date": "December 1, 2023",
@@ -118873,81 +118803,6 @@
           "tone": "strong-disagree",
           "summary": "Meta-regression of endogenously estimated thresholds refutes any universal 90% or 100% debt/GDP tipping point: past 90% findings hinge on flawed choices.",
           "metaRight": "Threshold Meta-Regression · wiiw WP 211"
-        },
-        "quotes": []
-      }
-    ]
-  },
-  {
-    "title": "Do Citizens Care About Government Debt? Survey Experiments on Budget Trade-Offs (4 Countries)",
-    "url": "https://doi.org/10.1111/1475-6765.12505",
-    "date": "February 1, 2023",
-    "panel": "Fiscal Opinion & Political Experiments",
-    "discipline": "Political Science & IR",
-    "cohort": "Split-sample & conjoint survey experiments in Germany, Italy, Spain & UK",
-    "source": "Bremer & Bürgisser (2023, European Journal of Political Research, 4-Country Experiments)",
-    "sourceType": "clearinghouse",
-    "topics": [
-      "Government Debt",
-      "Fiscal Consolidation",
-      "Austerity",
-      "Public Opinion"
-    ],
-    "questions": [
-      {
-        "label": "Support Debt Reduction (Unconstrained)",
-        "text": "73% support fiscal consolidation when trade-offs are omitted (68% left vs. 78% right)",
-        "type": "categorical",
-        "total": 4800,
-        "options": [
-          {
-            "label": "Support Debt Reduction",
-            "pct": 73
-          },
-          {
-            "label": "Neutral or Oppose",
-            "pct": 27
-          }
-        ],
-        "quotes": []
-      },
-      {
-        "label": "Trade-Off Collapse · Support Drops Under Spending Cuts (50%) & Plummets Under Tax Hikes (33%)",
-        "text": "Making fiscal trade-offs explicit collapses consolidation majorities: support drops 23pp to 50% when paired with spending cuts, and plunges 40pp to just 33% when funded by tax increases.",
-        "type": "categorical",
-        "multiSelect": true,
-        "total": 4800,
-        "cohort": "4-country split-sample experiment",
-        "options": [
-          {
-            "label": "Control Group (No Trade-Off Specified): 73% Support Debt Reduction",
-            "pct": 73
-          },
-          {
-            "label": "Expenditure-Based Consolidation (Spending Cuts): Drops to 50%",
-            "pct": 50
-          },
-          {
-            "label": "Revenue-Based Consolidation (Tax Increases): Plummets to 33%",
-            "pct": 33
-          }
-        ],
-        "quotes": []
-      },
-      {
-        "label": "Conjoint Budget Experiment · Government Debt Virtually Irrelevant Next to Pensions & Taxes",
-        "text": "When citizens trade off full government budgets simultaneously, does reducing public debt stay a priority?",
-        "type": "evidence",
-        "total": 4800,
-        "evidence": {
-          "display": "verdict",
-          "barPct": null,
-          "metric": "Debt Minor vs. Pensions & Progressive Tax Priorities",
-          "scoreText": "Public Favors Progressive Taxes to Fund Spending",
-          "verdict": "Debt Low Priority Under Real Trade-Offs",
-          "tone": "disagree",
-          "summary": "In conjoint budget trade-offs across 4 nations, debt levels carry tiny weight vs pensions & taxes: voters back progressive taxes for spending over cuts.",
-          "metaRight": "Bremer & Bürgisser (2023, EJPR)"
         },
         "quotes": []
       }
@@ -119546,6 +119401,1200 @@
           "summary": "Habit-generated impulses compete with deliberation: as habit strength increases, explicit intentions become weaker predictors of actual behavior.",
           "metaRight": "Dual-Process Moderation Consensus"
         },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "From Opinions to Policies: Swedish MPs vs. Public Opinion Across 91 Policy Propositions",
+    "url": "https://unequaldemocracies.unige.ch/download_file/view/41/276",
+    "date": "2017-01-01",
+    "panel": "Swedish Riksdag & Panel of Politicians",
+    "discipline": "Political Science & IR",
+    "cohort": "Swedish MPs & elected officials (Riksdag & Panel of Politicians)",
+    "source": "Branham & Persson (Riksdag Surveys vs. SOM/SNES Public, 91 Matched Proposals)",
+    "sourceType": "practitioner",
+    "topics": [
+      "Political Representation",
+      "Elected Officials",
+      "Sweden",
+      "Policy Responsiveness"
+    ],
+    "questions": [
+      {
+        "label": "Matched Policy Congruence · Swedish MPs vs. Public (91 Propositions)",
+        "text": "How closely do sitting Swedish MPs’ policy positions match Swedish voters across 91 matched proposals?",
+        "type": "evidence",
+        "total": 91,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "MP–Voter Policy Correlation (8 Parties)",
+          "scoreText": "r = 0.43 (Moderates) to 0.80 (Center Party)",
+          "verdict": "Moderately Strong Elite–Public Alignment",
+          "tone": "agree",
+          "summary": "Across 91 matched proposals, elite-voter correlations span r = 0.43 (Moderates) to 0.80 (Center), with Social Democrats at 0.75.",
+          "metaRight": "91 proposals · 8 Swedish parties"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Policy Implementation · When MPs Independently Drive Outcomes",
+        "text": "When do MPs’ opinions independently predict policy implementation beyond public preferences?",
+        "type": "evidence",
+        "total": 91,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Riksdag Implementation Audit",
+          "scoreText": "Governing MPs > All MPs; Weakened When Voters Know",
+          "verdict": "MP Views Drive Policy Most Under Public Uncertainty",
+          "tone": "mixed",
+          "summary": "Governing-party MP views predict implementation best; lower public \"don't know\" rates sharply shrink MPs' independent policy effect.",
+          "metaRight": "Riksdag vs. SOM/SNES"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "The Expertise Paradox: How Policy Expertise Leads Swedish Politicians to Discount Voter Appeals",
+    "url": "https://www.cambridge.org/core/journals/british-journal-of-political-science/article/expertise-paradox-how-policy-expertise-can-hinder-responsiveness/E16CF2B66E2C0EDD616038F6BF5678C4",
+    "date": "2024-04-01",
+    "panel": "Swedish Riksdag & Panel of Politicians",
+    "discipline": "Political Science & IR",
+    "cohort": "Swedish MPs & elected officials (Riksdag & Panel of Politicians)",
+    "source": "Pereira & Öhberg (2024, BJPS 54(2), Panel of Politicians, N = 1,143 in Study 2)",
+    "sourceType": "practitioner",
+    "topics": [
+      "Political Representation",
+      "Policy Expertise",
+      "Elected Officials",
+      "Sweden"
+    ],
+    "questions": [
+      {
+        "label": "Study 1 · Expertise & Discounting Opposing Constituent Appeals",
+        "text": "Do politicians dismiss opposing constituent appeals more in their own areas of policy expertise?",
+        "type": "evidence",
+        "total": 1143,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Survey Experiment on Swedish Officials",
+          "scoreText": "Voters Less Informed (−0.28) & Fact-Based (−0.35)",
+          "verdict": "Expertise Causes Politicians to Discount Opposing Voters",
+          "tone": "disagree",
+          "summary": "High-expertise assignment cut beliefs that opposing voters understand complexity (-10%) or rely on facts (-12.6%) and cut majority acceptance (-0.17).",
+          "metaRight": "19.1% accepted opposing majority"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Study 2 · Mechanism Test: Expertise Prime, Self-Confidence & Dogmatism (N = 1,143)",
+        "text": "Does priming policy expertise increase politicians’ self-confidence or overt dogmatism?",
+        "type": "evidence",
+        "total": 1143,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Wave 14 Priming Experiment (N = 1,143)",
+          "scoreText": "Less Self-Doubt (−0.13, p = 0.08) · Null Dogmatism (+0.05)",
+          "verdict": "Boosts Self-Confidence Without Measurable Overt Dogmatism",
+          "tone": "mixed",
+          "summary": "Priming policy expertise trimmed officials' doubts about decisions in office (-0.13, p=0.08) while explicit dogmatism moved negligibly (+0.05, SE=0.11).",
+          "metaRight": "N = 1,143 Swedish officials"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Progressive Career Ambition & Personal Campaigning Among MPs in 15 Democracies (N = 2,045)",
+    "url": "https://www.cambridge.org/core/journals/european-political-science-review/article/aiming-higher-the-consequences-of-progressive-ambition-among-mps-in-european-parliaments/7E783EB7EDB73D8D0C39CF71874CAB5D",
+    "date": "2017-02-01",
+    "panel": "PARTIREP Comparative MP Survey",
+    "discipline": "Political Science & IR",
+    "cohort": "national & regional MPs across 15 democracies (N = 2,045)",
+    "source": "Sieberer & Müller (2017, EPSR) & Chan (2018, Regional & Federal Studies), 68 Parliaments",
+    "sourceType": "practitioner",
+    "topics": [
+      "Parliaments",
+      "Elected Officials",
+      "Campaigning",
+      "Comparative Politics"
+    ],
+    "questions": [
+      {
+        "label": "Descriptive Pattern · Career Ambition Among National & Regional MPs (N = 2,045)",
+        "text": "Across 15 democracies (68 national and regional parliaments), just over half of MPs (53.8%) express static ambition to remain in their seat, 27.6% hold progressive ambition for higher office (~60% in Ireland vs. <10% in Hungary), and 18.6% plan to leave public office.",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 2045,
+        "cohort": "National & regional MPs across 15 democracies (N = 2,045)",
+        "options": [
+          {
+            "label": "Static Ambition: Remain in Current Seat (53.8%)",
+            "pct": 53.8
+          },
+          {
+            "label": "Progressive Ambition: Seek Higher Office (27.6%)",
+            "pct": 27.6
+          },
+          {
+            "label": "Discrete Ambition: Leave Public Office (18.6%)",
+            "pct": 18.6
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Multilevel Models · Progressive Ambition & Regional Personalization",
+        "text": "Does progressive ambition or parliamentary tier alter how MPs personalize their campaigns?",
+        "type": "evidence",
+        "total": 1823,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "68 Parliaments (N = 1,726) & 9-Country ANOVA (N = 1,823)",
+          "scoreText": "ANOVA Across Territorial Tiers: F(2, 1820) = 13.42, p < 0.001",
+          "verdict": "Ambition & Sub-National Tier Reshape Campaign Focus",
+          "tone": "agree",
+          "summary": "Progressively ambitious MPs favor personal campaigns over party branding and target national party leaders; regional tier alters personalization (p < 0.001).",
+          "metaRight": "Sieberer & Müller; Chan (2018)"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Four Waves of the EPRG MEP Survey (2000–2015): Single-Seat Brussels Plenaries & Representation",
+    "url": "https://mepsurvey.eu/wp-content/uploads/2016/12/Whitaker-et-al-EUP-for-LRA.pdf",
+    "date": "2017-01-01",
+    "panel": "EPRG European Parliament (MEP) Survey",
+    "discipline": "Political Science & IR",
+    "cohort": "Members of the European Parliament (4 Waves, 2000–2015)",
+    "source": "Whitaker, Hix & Zapryanova (European Union Politics, 4 Waves; N = 227 / 30% in 2015)",
+    "sourceType": "practitioner",
+    "topics": [
+      "European Parliament",
+      "EU Institutions",
+      "Elected Officials"
+    ],
+    "questions": [
+      {
+        "label": "Single-Seat Issue · Holding All EP Plenary Sessions in Brussels (2000–2015)",
+        "text": "What drives MEPs’ support for holding all European Parliament plenary sessions in Brussels rather than commuting to Strasbourg?",
+        "type": "evidence",
+        "total": 227,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "4-Wave EPRG Panel (2000–2015; N = 227 in 2015)",
+          "scoreText": "Driven Strongly by Strasbourg / Brussels Flight-Time Ratio",
+          "verdict": "Time-Cost Drives Support; French & German MEPs Dissent",
+          "tone": "agree",
+          "summary": "Support for a Brussels single seat climbs steeply with Strasbourg travel-time ratios, while French (strongly) and German (moderately) MEPs oppose moving.",
+          "metaRight": "Response rate 37% (2010), 30% (2015)"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Britain’s Housing Crisis: Where UK MPs (>100) and the British Public (1,070) Agree & Disagree",
+    "url": "https://www.ipsos.com/en-uk/britains-housing-crisis-where-mps-and-public-agreeand-disagree",
+    "date": "2025-01-27",
+    "panel": "UK Members of Parliament (Ipsos)",
+    "discipline": "Political Science & IR",
+    "cohort": "UK Members of Parliament contrasted with British public (Ipsos)",
+    "source": "Ipsos UK MPs Survey (Jul–Sep 2024, N = 110–120 MPs) vs. GB Public (Nov 2024, N = 1,070)",
+    "sourceType": "practitioner",
+    "topics": [
+      "Housing Policy",
+      "UK Politics",
+      "Elected Officials",
+      "Public vs. Experts"
+    ],
+    "questions": [
+      {
+        "label": "Proposition Battery · UK MPs vs. British Public on Housing Crisis & Supply",
+        "text": "UK MPs overwhelmingly view housing as a solvable crisis requiring more construction (97% national crisis vs. 72% public; 91% building more homes for affordability vs. 48% public; 77% social housing priority vs. 41% public).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 115,
+        "cohort": "UK MPs (N ~ 110–120) contrasted with GB public (N = 1,070)",
+        "options": [
+          {
+            "label": "Agree there is a national housing crisis (vs. 72% public)",
+            "pct": 97
+          },
+          {
+            "label": "Government can act to solve housing problems (vs. 68% public)",
+            "pct": 97
+          },
+          {
+            "label": "Must build more homes to improve affordability (vs. 48% public)",
+            "pct": 91
+          },
+          {
+            "label": "Housing crisis extends to my local area (vs. 45% public)",
+            "pct": 81
+          },
+          {
+            "label": "Support building more homes locally (vs. 52% public)",
+            "pct": 81
+          },
+          {
+            "label": "Social housing is most needed housing type (vs. 41% public)",
+            "pct": 77
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Design Trade-Off · Quality/Design vs. Number of New Homes (MPs vs. 48%/20% Public)",
+        "text": "Whereas 48% of the British public prioritize quality and design over building numbers (20%), 47% of UK MPs rate quality/design and home numbers as equally important (29% quality, 24% numbers).",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 115,
+        "cohort": "UK MPs (vs. Public: 48% quality / 20% numbers)",
+        "options": [
+          {
+            "label": "Both Quality & Numbers Equally Important (47%)",
+            "pct": 47
+          },
+          {
+            "label": "Prioritize Quality and Design (29%)",
+            "pct": 29
+          },
+          {
+            "label": "Prioritize Number of New Homes Built (24%)",
+            "pct": 24
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Planning Trade-Off · Local Views vs. Building More Homes (MPs vs. 55%/21% Public)",
+        "text": "While 55% of the British public prioritize local council and resident views even if fewer homes are built (vs. 21% build as many as possible), UK MPs split narrowly: 42% prioritize local views vs. 39% prioritize maximum homebuilding.",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 115,
+        "cohort": "UK MPs (vs. Public: 55% local views / 21% max build)",
+        "options": [
+          {
+            "label": "Prioritize Local Councils & Residents (42%)",
+            "pct": 42
+          },
+          {
+            "label": "Build as Many New Homes as Possible (39%)",
+            "pct": 39
+          },
+          {
+            "label": "Neither / Both / Don’t Know (19%)",
+            "pct": 19
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "US–UK “Special Relationship” & World Leaders: UK MPs (N = 138) vs. British Public (N = 1,096)",
+    "url": "https://www.ipsos.com/en-uk/mps-have-more-confidence-us-uk-special-relationship-british-public-according-ipsos-poll",
+    "date": "2025-09-16",
+    "panel": "UK Members of Parliament (Ipsos)",
+    "discipline": "Political Science & IR",
+    "cohort": "UK Members of Parliament contrasted with British public (Ipsos)",
+    "source": "Ipsos UK MPs Survey (May–Jul 2025, N = 138 MPs; base 104–111) vs. GB Public (Sep 2025, N = 1,096)",
+    "sourceType": "practitioner",
+    "topics": [
+      "UK Politics",
+      "Foreign Policy",
+      "US-UK Relations",
+      "Public vs. Experts"
+    ],
+    "questions": [
+      {
+        "label": "Cohort Comparison · Believe There Is Currently a US–UK “Special Relationship” (% Yes)",
+        "text": "73% of UK MPs say a \"special relationship\" currently exists between the US and UK (84% of Labour MPs and 73% of Conservative MPs) — more than double the 36% of the British public who agree.",
+        "type": "rating",
+        "total": 104,
+        "cohort": "UK MPs (N = 104) contrasted with GB public (N = 1,096)",
+        "rating": {
+          "mean": 73,
+          "min": 0,
+          "max": 100,
+          "mid": 50,
+          "minLabel": "0% No",
+          "midLabel": "50%",
+          "maxLabel": "100% Yes",
+          "maj": "Agree",
+          "groups": [
+            {
+              "label": "Labour MPs",
+              "mean": 84
+            },
+            {
+              "label": "All UK MPs (N = 104)",
+              "mean": 73
+            },
+            {
+              "label": "Conservative MPs",
+              "mean": 73
+            },
+            {
+              "label": "British Public (N = 1,096)",
+              "mean": 36
+            }
+          ]
+        },
+        "quotes": []
+      },
+      {
+        "label": "World Leaders · Which Current Leader Do UK MPs Find Most Impressive? (N = 111)",
+        "text": "Asked which world leader they find most impressive, UK MPs named Keir Starmer (23%; 35% of Labour MPs), Mark Carney (19%), Volodymyr Zelenskyy (12%), and Emmanuel Macron (11%).",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 111,
+        "cohort": "UK MPs (N = 111)",
+        "options": [
+          {
+            "label": "Keir Starmer (23%)",
+            "pct": 23
+          },
+          {
+            "label": "Mark Carney (19%)",
+            "pct": 19
+          },
+          {
+            "label": "Volodymyr Zelenskyy (12%)",
+            "pct": 12
+          },
+          {
+            "label": "Emmanuel Macron (11%)",
+            "pct": 11
+          },
+          {
+            "label": "Other / None / Don’t Know (35%)",
+            "pct": 35
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "What Politicians Believe About Their Constituents: Asymmetric Misperceptions (N = 1,907 State Legislative Candidates)",
+    "url": "https://www.legbranch.org/wp-content/uploads/2015/11/08_MillerStokes_BroockmanSkovron.pdf",
+    "date": "2013-02-14",
+    "panel": "U.S. State Legislators & Congressional Staff",
+    "discipline": "Political Science & IR",
+    "cohort": "U.S. state legislative candidates (N = 1,907) & DC Congressional staff (N = 436)",
+    "source": "Broockman & Skovron (National Candidate Study, N = 1,907 vs. MRP District Estimates)",
+    "sourceType": "practitioner",
+    "topics": [
+      "U.S. State Legislatures",
+      "Political Representation",
+      "Misperceptions"
+    ],
+    "questions": [
+      {
+        "label": "District Perception Accuracy · Health Care & Same-Sex Marriage (N = 1,907)",
+        "text": "How accurately do U.S. state legislative candidates estimate constituent support for universal health care and same-sex marriage?",
+        "type": "evidence",
+        "total": 1907,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Candidate Estimates vs. MRP District Opinion",
+          "scoreText": "r = 0.43–0.51 · >90% Conservatives Overestimate Right by >20pp",
+          "verdict": "Systematic Conservative Misperception Bias",
+          "tone": "disagree",
+          "summary": "Conservative candidates overestimate district conservatism by >20 percentage points (>90% of conservatives); ~70% of liberal officials also lean right of reality.",
+          "metaRight": "N = 1,907 state leg. candidates"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "More Than Mere Access: Lobbyists, Donors & Legislative Action Among DC Congressional Staffers (N = 436)",
+    "url": "https://columbia.edu/~ah3467/files/more-than-mere-access.pdf",
+    "date": "2023-01-01",
+    "panel": "U.S. State Legislators & Congressional Staff",
+    "discipline": "Political Science & IR",
+    "cohort": "U.S. state legislative candidates (N = 1,907) & DC Congressional staff (N = 436)",
+    "source": "Furnas, LaPira, Hertel-Fernandez, Drutman & Kosar (2023, Political Research Quarterly 76(1))",
+    "sourceType": "practitioner",
+    "topics": [
+      "U.S. Congress",
+      "Lobbying",
+      "Legislative Staff"
+    ],
+    "questions": [
+      {
+        "label": "Vignette Experiment · Donors, Think Tanks & Legislative Action (N = 436)",
+        "text": "How do campaign donors, corporate/consumer lobbyists, and partisan think tanks affect DC Congressional staffers’ policy recommendations?",
+        "type": "evidence",
+        "total": 436,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "DC Congressional Staff Experiment (N = 436)",
+          "scoreText": "Strong Status-Quo Bias · Non-Aligned Penalty 2x Aligned Gain",
+          "verdict": "Staffers Stop Bills Easily & Heavily Filter Out-Party Info",
+          "tone": "mixed",
+          "summary": "Staffers far more readily recommend stopping bills than introducing them, discount donor-supplied info, and penalize non-aligned think tanks ~2x aligned gains.",
+          "metaRight": "PRQ 76(1):348–364 · 2017 experiment"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "KEFiM #77: Annual €500 Civil Servant Bonus vs. Targeted Performance Wage Increases",
+    "url": "https://kefim.org/elliniko-panel-oikonomologon-erotisi-77-noemvrios-2026/",
+    "date": "2026-11-30",
+    "panel": "Greece (KEFiM)",
+    "discipline": "Economics",
+    "cohort": "Greek academic & policy economists (KEFiM Panel)",
+    "source": "KEFiM Greek Economists Panel (Question #77, Nov 2026, N = 17)",
+    "sourceType": "academic",
+    "topics": [
+      "Fiscal Policy",
+      "Public Sector Wages",
+      "Greece"
+    ],
+    "questions": [
+      {
+        "label": "Proposition · Flat Bonus vs. Targeted / Performance Pay (Unweighted & Certainty-Weighted)",
+        "text": "Granting an annual €500 Christmas bonus to all civil servants (as budgeted from Dec 2027) is preferable to allocating equal fiscal resources to targeted wage increases in understaffed specialties or tied to performance criteria.",
+        "consensus": {
+          "sa": 2,
+          "a": 1,
+          "u": 3,
+          "d": 5,
+          "sd": 6,
+          "no": 0,
+          "p_sa": 11.8,
+          "p_a": 5.9,
+          "p_u": 17.6,
+          "p_d": 29.4,
+          "p_sd": 35.3,
+          "p_no": 0,
+          "total": 17,
+          "maj": "Disagree"
+        },
+        "weighted": {
+          "p_sa": 13.5,
+          "p_a": 5.4,
+          "p_u": 12.2,
+          "p_d": 28.4,
+          "p_sd": 40.5,
+          "p_no": 0
+        },
+        "quotes": [
+          {
+            "author": "Eleni Louri",
+            "vote": "Agree",
+            "affil": "Athens University of Economics and Business (Certainty 4/5)",
+            "text": "Civil servants have suffered large income losses after the crisis, especially compared with private-sector employees; strengthening them is a matter of income fairness if fiscal space permits."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "KEFiM #76: Net Economic & Social Impact of Data Centers in Greece",
+    "url": "https://kefim.org/elliniko-panel-oikonomologon-erotisi-76-oktovrios-2026/",
+    "date": "2026-10-31",
+    "panel": "Greece (KEFiM)",
+    "discipline": "Economics",
+    "cohort": "Greek academic & policy economists (KEFiM Panel)",
+    "source": "KEFiM Greek Economists Panel (Question #76, Oct 2026, N = 18)",
+    "sourceType": "academic",
+    "topics": [
+      "Digital Infrastructure",
+      "Data Centers",
+      "Energy",
+      "Greece"
+    ],
+    "questions": [
+      {
+        "label": "Proposition · Net Footprint of Data Centers in Greece (Unweighted & Certainty-Weighted)",
+        "text": "The development and operation of data centers in Greece has an overall positive net footprint for the Greek economy and society, weighing investment, jobs, and digital transformation against energy, environmental, and infrastructure costs.",
+        "consensus": {
+          "sa": 3,
+          "a": 8,
+          "u": 6,
+          "d": 1,
+          "sd": 0,
+          "no": 0,
+          "p_sa": 16.7,
+          "p_a": 44.4,
+          "p_u": 33.3,
+          "p_d": 5.6,
+          "p_sd": 0,
+          "p_no": 0,
+          "total": 18,
+          "maj": "Agree"
+        },
+        "weighted": {
+          "p_sa": 20.3,
+          "p_a": 43.5,
+          "p_u": 29,
+          "p_d": 7.2,
+          "p_sd": 0,
+          "p_no": 0
+        },
+        "quotes": [
+          {
+            "author": "Ioannis Venetis",
+            "vote": "Agree",
+            "affil": "University of Patras (Certainty 3/5)",
+            "text": "My assessment is positive with reservations, given limited empirical evidence on domestic value added, long-run productivity, and social/energy costs."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "KEFiM #75: State-Matched Savings Accounts for Children (€1,200/yr)",
+    "url": "https://kefim.org/elliniko-panel-oikonomologon-erotisi-75-septemvrios-2026/",
+    "date": "2026-10-01",
+    "panel": "Greece (KEFiM)",
+    "discipline": "Economics",
+    "cohort": "Greek academic & policy economists (KEFiM Panel)",
+    "source": "KEFiM Greek Economists Panel (Question #75, Sep 2026, N = 20)",
+    "sourceType": "academic",
+    "topics": [
+      "Household Savings",
+      "Fiscal Policy",
+      "Greece"
+    ],
+    "questions": [
+      {
+        "label": "Proposition · Child Savings Match Scheme (Unweighted & Certainty-Weighted)",
+        "text": "Creating savings accounts for children during their first two years—with the state matching parental deposits up to €1,200/year locked until adulthood—moves in the right direction.",
+        "consensus": {
+          "sa": 9,
+          "a": 6,
+          "u": 0,
+          "d": 4,
+          "sd": 1,
+          "no": 0,
+          "p_sa": 45,
+          "p_a": 30,
+          "p_u": 0,
+          "p_d": 20,
+          "p_sd": 5,
+          "p_no": 0,
+          "total": 20,
+          "maj": "Agree"
+        },
+        "weighted": {
+          "p_sa": 48.3,
+          "p_a": 28.1,
+          "p_u": 0,
+          "p_d": 18,
+          "p_sd": 5.6,
+          "p_no": 0
+        },
+        "quotes": [
+          {
+            "author": "Sotiris Georganas",
+            "vote": "Strongly Agree",
+            "affil": "City, University of London (Certainty 4/5)",
+            "text": "Savings and especially investment culture in Greece are weak; investing these funds helps strengthen it while helping children fund studies or start a career."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "KEFiM (Oct 2025): Can Greece Sustain Growth After EU Recovery Fund Financing Ends?",
+    "url": "https://tornosnews.gr/en/greek-news/economy/54513-is-there-growth-after-the-recovery-fund-greek-economists-say-probably-not.html",
+    "date": "2025-11-26",
+    "panel": "Greece (KEFiM)",
+    "discipline": "Economics",
+    "cohort": "Greek academic & policy economists (KEFiM Panel)",
+    "source": "KEFiM Greek Economists Panel (Oct 2025 Wave, N = 18 via TornosNews)",
+    "sourceType": "academic",
+    "topics": [
+      "Macroeconomics",
+      "Growth",
+      "EU Recovery Fund",
+      "Greece"
+    ],
+    "questions": [
+      {
+        "label": "Proposition · Post-Recovery Fund Growth Sustainability (N = 18)",
+        "text": "Conditions exist for Greece to maintain satisfactory growth rates after the gradual cessation of EU Recovery and Resilience Fund financing.",
+        "consensus": {
+          "sa": 0,
+          "a": 4,
+          "u": 6,
+          "d": 8,
+          "sd": 0,
+          "no": 0,
+          "p_sa": 0,
+          "p_a": 23,
+          "p_u": 33,
+          "p_d": 44,
+          "p_sd": 0,
+          "p_no": 0,
+          "total": 18,
+          "maj": "Lean Disagree"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "What’s Worth Knowing? >10,000 Global Economists on 10 Foundational Research Trade-Offs (July 2025)",
+    "url": "https://www.wiwi.uni-bonn.de/falk/wps/2025-07-17_whats_worth_knowing.pdf",
+    "date": "2025-07-17",
+    "panel": "Global Economists (Andre & Falk)",
+    "discipline": "Economics",
+    "cohort": "global academic economists (N > 10,000)",
+    "source": "Andre & Falk (July 2025, Bonn WP, N > 10,000 Global Academic Economists, Figure 2)",
+    "sourceType": "academic",
+    "topics": [
+      "Economic Methodology",
+      "Research Priorities",
+      "Metascience"
+    ],
+    "questions": [
+      {
+        "label": "Trade-Off 1 · Economics Should Become More Multidisciplinary (vs. Less)",
+        "text": "79% say economics should shift toward more multidisciplinarity (28% much more, 28% moderately, 23% slightly), 13% say status quo is about right, and 9% prefer less multidisciplinarity.",
+        "consensus": {
+          "sa": 5500,
+          "a": 2300,
+          "u": 1300,
+          "d": 400,
+          "sd": 500,
+          "no": 0,
+          "p_sa": 55,
+          "p_a": 23,
+          "p_u": 13,
+          "p_d": 4,
+          "p_sd": 5,
+          "p_no": 0,
+          "total": 10000,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Trade-Off 2 · Economics Should Pursue More Risky Research (vs. Less Risky)",
+        "text": "74% favor shifting economics toward more risky research (16% much more, 31% moderately, 27% slightly), 16% favor status quo, and 10% favor less risky research.",
+        "consensus": {
+          "sa": 4700,
+          "a": 2700,
+          "u": 1600,
+          "d": 400,
+          "sd": 600,
+          "no": 0,
+          "p_sa": 47,
+          "p_a": 27,
+          "p_u": 16,
+          "p_d": 4,
+          "p_sd": 6,
+          "p_no": 0,
+          "total": 10000,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Trade-Off 3 · Economics Should Prioritize Disruptive Research (vs. Incremental)",
+        "text": "67% want economics to become more disruptive (15% much more, 25% moderately, 27% slightly), 15% say about right, and 18% favor incremental research.",
+        "consensus": {
+          "sa": 4000,
+          "a": 2700,
+          "u": 1500,
+          "d": 800,
+          "sd": 1000,
+          "no": 0,
+          "p_sa": 40,
+          "p_a": 27,
+          "p_u": 15,
+          "p_d": 8,
+          "p_sd": 10,
+          "p_no": 0,
+          "total": 10000,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Trade-Off 4 · Economics Should Prioritize Research Quality (vs. Quantity)",
+        "text": "66% say economics should emphasize quality over quantity (25% much more, 25% moderately, 16% slightly), 19% say about right, and 15% favor quantity.",
+        "consensus": {
+          "sa": 5000,
+          "a": 1600,
+          "u": 1900,
+          "d": 700,
+          "sd": 800,
+          "no": 0,
+          "p_sa": 50,
+          "p_a": 16,
+          "p_u": 19,
+          "p_d": 7,
+          "p_sd": 8,
+          "p_no": 0,
+          "total": 10000,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Trade-Off 5 · Economics Should Prioritize Applied Theory (vs. Pure Theory)",
+        "text": "61% want a shift toward applied theory (17% much more, 23% moderately, 21% slightly), 23% say status quo is about right, and 16% favor pure theory.",
+        "consensus": {
+          "sa": 4000,
+          "a": 2100,
+          "u": 2300,
+          "d": 800,
+          "sd": 800,
+          "no": 0,
+          "p_sa": 40,
+          "p_a": 21,
+          "p_u": 23,
+          "p_d": 8,
+          "p_sd": 8,
+          "p_no": 0,
+          "total": 10000,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Trade-Off 6 · Economics Should Become Less Specialized (vs. More Specialized)",
+        "text": "60% favor less specialization (14% much less, 24% moderately, 22% slightly), 24% say about right, and 15% prefer even greater specialization.",
+        "consensus": {
+          "sa": 3800,
+          "a": 2200,
+          "u": 2400,
+          "d": 600,
+          "sd": 1000,
+          "no": 0,
+          "p_sa": 38,
+          "p_a": 22,
+          "p_u": 24,
+          "p_d": 6,
+          "p_sd": 10,
+          "p_no": 0,
+          "total": 10000,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Trade-Off 7 · Prioritize Importance of Question (vs. Clean Causal Identification)",
+        "text": "56% say economics should shift toward the importance of the research question even at the expense of causal identification, 18% say about right, and 26% prefer causal identification.",
+        "consensus": {
+          "sa": 3600,
+          "a": 2000,
+          "u": 1800,
+          "d": 1000,
+          "sd": 1600,
+          "no": 0,
+          "p_sa": 36,
+          "p_a": 20,
+          "p_u": 18,
+          "p_d": 10,
+          "p_sd": 16,
+          "p_no": 0,
+          "total": 10000,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Trade-Off 8 · Prioritize Policy Relevance (vs. Intrinsic Scientific Interest)",
+        "text": "54% believe economics should become more policy-relevant vs. intrinsic interest (16% much more, 20% moderately, 18% slightly), 22% say about right, and 24% favor intrinsic interest.",
+        "consensus": {
+          "sa": 3600,
+          "a": 1800,
+          "u": 2200,
+          "d": 1000,
+          "sd": 1400,
+          "no": 0,
+          "p_sa": 36,
+          "p_a": 18,
+          "p_u": 22,
+          "p_d": 10,
+          "p_sd": 14,
+          "p_no": 0,
+          "total": 10000,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Trade-Off 9 · Prioritize Policy Relevance (vs. Basic Research)",
+        "text": "52% favor shifting toward policy relevance over basic research (13% much more, 18% moderately, 21% slightly), 24% say about right, and 25% favor basic research.",
+        "consensus": {
+          "sa": 3100,
+          "a": 2100,
+          "u": 2400,
+          "d": 1200,
+          "sd": 1200,
+          "no": 0,
+          "p_sa": 31,
+          "p_a": 21,
+          "p_u": 24,
+          "p_d": 12,
+          "p_sd": 12,
+          "p_no": 0,
+          "total": 10000,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Trade-Off 10 · Prioritize Explanatory Theory (vs. Predictive Models)",
+        "text": "47% want more emphasis on explanatory theory (12% much more, 16% moderately, 19% slightly), 31% say status quo is about right (highest status-quo satisfaction), and 23% favor predictive focus.",
+        "consensus": {
+          "sa": 2800,
+          "a": 1900,
+          "u": 3100,
+          "d": 1300,
+          "sd": 900,
+          "no": 0,
+          "p_sa": 28,
+          "p_a": 19,
+          "p_u": 31,
+          "p_d": 13,
+          "p_sd": 9,
+          "p_no": 0,
+          "total": 10000,
+          "maj": "Lean Agree"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "COVID-19 Impact on Civil, Political, Economic & Social Rights Across 39 Countries (2021 Practitioner Survey)",
+    "url": "https://www.meridithlavelle.com/uploads/1/3/1/9/131995626/the_effect_of_the_covid_19_pandemic_on_human_rights_practices_findings_from_the_human_rights_measurement_initiative_s_2021_practitioner_survey.pdf",
+    "date": "2022-01-01",
+    "panel": "Human Rights Measurement Initiative (HRMI)",
+    "discipline": "Public Policy & Governance",
+    "cohort": "in-country human rights lawyers & monitors across 39 countries",
+    "source": "Clay et al. (2022, Journal of Human Rights, HRMI 2021 Practitioner Survey, 39 Countries)",
+    "sourceType": "practitioner",
+    "topics": [
+      "Human Rights",
+      "Civil Liberties",
+      "COVID-19",
+      "Rule of Law"
+    ],
+    "questions": [
+      {
+        "label": "Practitioner Assessment · Share Reporting Rights Worsened in 2020 (39 Countries)",
+        "text": "In-country human rights lawyers and monitors in 39 countries reported widespread 2020 deterioration (<2% reported improvement): 89% cited worse economic and social rights, 82% worse empowerment/civil-political rights, and 63% worse physical integrity rights.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 39,
+        "cohort": "HRMI in-country human rights practitioners (39 countries)",
+        "options": [
+          {
+            "label": "Economic & Social Rights Worsened (89%)",
+            "pct": 89
+          },
+          {
+            "label": "Empowerment / Civil & Political Rights Worsened (82%)",
+            "pct": 82
+          },
+          {
+            "label": "Physical Integrity Rights Worsened (63%)",
+            "pct": 63
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Country & Specific Rights Audits · Largest 2020 Deteriorations",
+        "text": "Which specific human rights and countries showed credible 2020 pandemic-year deterioration?",
+        "type": "evidence",
+        "total": 39,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "HRMI Expert Monitoring Across 39 Countries",
+          "scoreText": "Top Drops: Assembly, Expression, Food, Health, Education, Work",
+          "verdict": "Broad Worsening; 8 Democracies & Autocracies Lost Assembly",
+          "tone": "disagree",
+          "summary": "Hardest-hit rights were expression, assembly, food, education, health, and work; 8 nations saw credible 2020 assembly drops incl. UK, US, NZ & HK.",
+          "metaRight": "Clay et al. (2022) · <2% improved"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Romanian Supreme Court Judges (N = 73) vs. Lawyers (N = 94) & Non-Lawyers (N = 116) on Genetic Data & Law",
+    "url": "https://www.tandfonline.com/doi/full/10.1080/14636778.2023.2197583",
+    "date": "2023-05-01",
+    "panel": "Supreme Court Judges (Transnational & Bioethics)",
+    "discipline": "Law & Legal Theory",
+    "cohort": "Supreme Court judges & legal practitioners (Romania & 10 common-law courts)",
+    "source": "Selita et al. (2023, New Genetics & Society, ~70% of Romanian Supreme Court, N = 283)",
+    "sourceType": "practitioner",
+    "topics": [
+      "Judicial Attitudes",
+      "Genetic Privacy",
+      "Bioethics",
+      "Supreme Court"
+    ],
+    "questions": [
+      {
+        "label": "Cohort Comparison · State Use of Genetic Propensity-for-Violence Data for Crime Prevention",
+        "text": "98.6% of Romanian Supreme Court judges (N = 73) and 84.1% of lawyers (N = 94) agreed the State should use genetic propensity-for-violence data for crime prevention (statistically significant judge–lawyer gap; post-hoc N = 10 showed 6/10 favored early educational intervention).",
+        "type": "rating",
+        "total": 167,
+        "cohort": "Romanian Supreme Court Judges (N = 73) vs. Lawyers (N = 94)",
+        "rating": {
+          "mean": 90.4,
+          "min": 0,
+          "max": 100,
+          "mid": 50,
+          "minLabel": "0% Disagree",
+          "midLabel": "50%",
+          "maxLabel": "100% Agree",
+          "maj": "Strong Agree",
+          "groups": [
+            {
+              "label": "Supreme Court Judges (N = 73)",
+              "mean": 98.6
+            },
+            {
+              "label": "Lawyers (N = 94)",
+              "mean": 84.1
+            }
+          ]
+        },
+        "quotes": []
+      },
+      {
+        "label": "Privacy & Legal Reform · Judges’ Opposition to Third-Party Genetic Data Access (N = 73)",
+        "text": "Supermajorities of Romanian Supreme Court judges (>80%) and lawyers (>70%) judged existing genetic privacy laws insufficient and urged immediate reform, while opposing employer, insurer, and selective-school access.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 73,
+        "cohort": "Romanian Supreme Court Judges (N = 73) vs. Lawyers (N = 94)",
+        "options": [
+          {
+            "label": "Urgent need to update data protection laws (vs. 81.4% lawyers)",
+            "pct": 89
+          },
+          {
+            "label": "Prohibit employers using genetic data in hiring (vs. 73.4% lawyers)",
+            "pct": 84.7
+          },
+          {
+            "label": "Prohibit insurers accessing genetic data (vs. 73.4% lawyers)",
+            "pct": 83.3
+          },
+          {
+            "label": "Prohibit selective schools using genetic data (vs. 73.1% lawyers)",
+            "pct": 80.6
+          },
+          {
+            "label": "Existing laws insufficient to protect genetic privacy (vs. >70% lawyers)",
+            "pct": 80
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Biotech & Research · Supreme Court Judges vs. Lawyers & Non-Lawyers (N = 283)",
+        "text": "Judges overwhelmingly embraced medical genetics (100% DNA donation and diagnostic testing; 98.6% disease gene editing; 100% biotech patenting) despite 93.2% distrusting research institutions over data misuse and 0% calling GMO food perfectly safe.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 73,
+        "cohort": "Supreme Court Judges (N = 73) vs. Lawyers (94) & Non-Lawyers (116)",
+        "options": [
+          {
+            "label": "Support genetic testing for improved treatment (vs. 90.5% / 68.4%)",
+            "pct": 100
+          },
+          {
+            "label": "Willing to donate DNA for research (vs. 83.0% / 63.1%)",
+            "pct": 100
+          },
+          {
+            "label": "Endorse company patenting of genetic findings (vs. 95.0% lawyers)",
+            "pct": 100
+          },
+          {
+            "label": "Support gene editing for disease prevention (vs. 89.4% / 72.1%)",
+            "pct": 98.6
+          },
+          {
+            "label": "Distrust research institutions over data misuse (vs. 70.3% / 47.8%)",
+            "pct": 93.2
+          },
+          {
+            "label": "Agree GMO food is perfectly safe (0% of judges)",
+            "pct": 0
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Judicial Globalization: Common-Law Supreme Court Judges on Foreign & International Human Rights Law (10 Courts)",
+    "url": "https://mural.maynoothuniversity.ie/id/eprint/8914/1/BF-Judicial-2012.pdf",
+    "date": "2012-01-01",
+    "panel": "Supreme Court Judges (Transnational & Bioethics)",
+    "discipline": "Law & Legal Theory",
+    "cohort": "Supreme Court judges & legal practitioners (Romania & 10 common-law courts)",
+    "source": "Flanagan & Ahern (2012, NZ Law Review, 10 Common-Law Supreme Courts incl. Full NZ Supreme Court)",
+    "sourceType": "practitioner",
+    "topics": [
+      "Supreme Court",
+      "International Human Rights Law",
+      "Judicial Reasoning"
+    ],
+    "questions": [
+      {
+        "label": "Transnational Judicial Survey · Foreign Law & Human Rights Esteem (10 Courts)",
+        "text": "How often and why do common-law Supreme Court judges rely on foreign precedents and international human rights law?",
+        "type": "evidence",
+        "total": 43,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "10 Common-Law Supreme Courts + Full NZ Court (6/6)",
+          "scoreText": "5/6 NZ Cite Regularly · 4/6 Rank Intl HR Law Above Constitution",
+          "verdict": "Widespread Rights Citations Driven by Peer Esteem & Utility",
+          "tone": "agree",
+          "summary": "5 of 6 NZ Supreme Court judges regularly cite foreign rights law and 4/6 rank international human rights law ahead of the domestic constitution.",
+          "metaRight": "Flanagan & Ahern (2011/2012)"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Egypt Judiciary Expert Survey: Judges (N = 80) vs. Lawyers (N = 120) Across 65 Rule-of-Law Propositions",
+    "url": "https://www.arabruleoflaw.org/Files/PDF/Judiciary/English/P2/Egypt_ExpertsSurveyReport_P2_En.pdf",
+    "date": "2007-01-01",
+    "panel": "Arab Center for Rule of Law & Integrity (ACRLI)",
+    "discipline": "Law & Legal Theory",
+    "cohort": "Egyptian judges (N = 80) & lawyers (N = 120) in Cairo & Alexandria",
+    "source": "ACRLI / Information International (80 Judges vs. 120 Lawyers Across 65 Items)",
+    "sourceType": "practitioner",
+    "topics": [
+      "Judicial Independence",
+      "Rule of Law",
+      "Judges vs. Lawyers",
+      "Egypt"
+    ],
+    "questions": [
+      {
+        "label": "Judicial Independence & Fair Trial · Pooled Agreement (80 Judges + 120 Lawyers)",
+        "text": "Across 80 judges and 120 lawyers in Cairo and Alexandria, strong majorities affirm appeal rights (88%), physical security (77%), conflict recusal (72%), and personal integrity (71%), while only 51–58% see impartial trials/decisions or freedom from external pressure.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 200,
+        "cohort": "Egyptian judges (N = 80) & lawyers (N = 120)",
+        "options": [
+          {
+            "label": "Right of appeal is upheld in practice (88%)",
+            "pct": 88
+          },
+          {
+            "label": "Judges free from threats of physical harm (77%)",
+            "pct": 77
+          },
+          {
+            "label": "Judges recuse when conflicts of interest arise (72%)",
+            "pct": 72
+          },
+          {
+            "label": "High personal judicial integrity (71%)",
+            "pct": 71
+          },
+          {
+            "label": "Judges free from economic sanctions (68%)",
+            "pct": 68
+          },
+          {
+            "label": "Court administration controlled by judges (66%)",
+            "pct": 66
+          },
+          {
+            "label": "Court decisions are impartial (58%)",
+            "pct": 58
+          },
+          {
+            "label": "Right to legal defense is upheld (56%)",
+            "pct": 56
+          },
+          {
+            "label": "Impartial trial is guaranteed (53%)",
+            "pct": 53
+          },
+          {
+            "label": "Judges free from external pressure (51%)",
+            "pct": 51
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Systemic Deficits, Gender Bias & Reform Priorities (Judges Flagged 2 Dimensions vs. Lawyers 7)",
+        "text": "While judges flagged only 2 problematic dimensions (expression/association and judgment enforcement) vs. 7 flagged by lawyers, pooled respondents cited gender selection gaps (82%), external budget influence (60%), and urgent reforms to job security and independence (83%).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 200,
+        "cohort": "Egyptian judges (N = 80) & lawyers (N = 120)",
+        "options": [
+          {
+            "label": "Reform priority: judicial job security (83%)",
+            "pct": 83
+          },
+          {
+            "label": "Reform priority: personal judicial independence (83%)",
+            "pct": 83
+          },
+          {
+            "label": "Men have greater judicial selection chance than women (82%)",
+            "pct": 82
+          },
+          {
+            "label": "Reform priority: constitutional independence guarantees (79%)",
+            "pct": 79
+          },
+          {
+            "label": "Unequal gender opportunity in judicial selection (77%)",
+            "pct": 77
+          },
+          {
+            "label": "Citizens lack easy access to legal info (69% judges; 61% pooled)",
+            "pct": 61
+          },
+          {
+            "label": "Judicial budget is externally influenced (60%)",
+            "pct": 60
+          },
+          {
+            "label": "Disagree judicial selection relies on competitive exams (53%)",
+            "pct": 53
+          },
+          {
+            "label": "Unequal gender promotion opportunity (51%)",
+            "pct": 51
+          }
+        ],
         "quotes": []
       }
     ]
