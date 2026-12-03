@@ -14,7 +14,7 @@ A lot of the best expert consensus surveys and empirical policy clearinghouses a
 
 ## Archive Coverage
 
-Currently consolidates **1,123 surveys**, **3,642 propositions & causal policy evaluations**, and **3,751 expert quotes** across **14 disciplines** and **197 unique panels** (experts, practitioners, elected officials, and empirical audits only; short-term calendar forecasts and standalone lay/public samples excluded—general public data appears only when contrasted directly with experts or elected officials):
+Currently consolidates **1,126 surveys**, **3,664 propositions & causal policy evaluations**, and **3,751 expert quotes** across **14 disciplines** and **198 unique panels** (experts, practitioners, elected officials, and empirical audits only; short-term calendar forecasts and standalone lay/public samples excluded—general public data appears only when contrasted directly with experts or elected officials):
 
 ### 1. Economics (36 Panels)
 - **US, Europe, and Finance** — [Kent A. Clark Center Forum (IGM)](https://kentclarkcenter.org/) *(timeless policy & causal claims; short-term calendar forecasts excluded)*
@@ -83,7 +83,8 @@ Currently consolidates **1,123 surveys**, **3,642 propositions & causal policy e
 - **UK Members of Parliament (Ipsos)** — [UK MPs vs. British Public on Housing Crisis (2025, N>100 MPs vs. 1,070 public)](https://www.ipsos.com/en-uk/britains-housing-crisis-where-mps-and-public-agreeand-disagree) & [US–UK Special Relationship (Sep 2025, N=138 MPs vs. 1,096 public)](https://www.ipsos.com/en-uk/mps-have-more-confidence-us-uk-special-relationship-british-public-according-ipsos-poll)
 - **U.S. State Legislators & Congressional Staff** — [Broockman & Skovron (N=1,907 state legislative candidates vs. MRP district estimates)](https://www.legbranch.org/wp-content/uploads/2015/11/08_MillerStokes_BroockmanSkovron.pdf) & [Furnas et al. (2023, *PRQ*, N=436 DC Congressional staffers)](https://columbia.edu/~ah3467/files/more-than-mere-access.pdf)
 
-### 4. Public Policy & Governance (8 Panels)
+### 4. Public Policy & Governance (9 Panels)
+- **CivicPulse Local Policymakers** — [U.S. Local Policymakers on AI Governance (`PMC12500108`, N=1,028), Scientific Evidence & Cost-Effectiveness (`PMC10957535`, N=316), and Refugee Resettlement & Public Health Counsel (`PMC7749355`, N=534)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12500108/)
 - **Human Rights Measurement Initiative (HRMI)** — [Clay et al. (2022, *J. Human Rights*, HRMI 2021 Practitioner Survey across 39 countries)](https://www.meridithlavelle.com/uploads/1/3/1/9/131995626/the_effect_of_the_covid_19_pandemic_on_human_rights_practices_findings_from_the_human_rights_measurement_initiative_s_2021_practitioner_survey.pdf)
 - **Policy Impacts Library (Empirical Clearinghouse)** — [Hendren & Sprung-Keyser MVPF Library](https://policyimpacts.org/policy-impacts-library/)
 - **WSIPP Benefit-Cost Clearinghouse (Empirical Clearinghouse)** — [Washington State Institute for Public Policy](https://www.wsipp.wa.gov/BenefitCost)

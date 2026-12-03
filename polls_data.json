@@ -120598,5 +120598,512 @@
         "quotes": []
       }
     ]
+  },
+  {
+    "title": "US Local Policymakers on AI Societal Risks, Jobs & Regulation",
+    "date": "October 8, 2025",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12500108/",
+    "panel": "CivicPulse Local Policymakers",
+    "discipline": "Public Policy & Governance",
+    "source": "Hatz, Dreksler, Wei & Zhang (2025, PLOS ONE / CivicPulse, N = 1,028)",
+    "topics": [
+      "AI Governance",
+      "Local Government",
+      "Automation & Privacy"
+    ],
+    "questions": [
+      {
+        "label": "General Government Regulation of AI",
+        "text": "Artificial intelligence should be regulated by the government.",
+        "consensus": {
+          "sa": 0,
+          "a": 658,
+          "u": 10,
+          "d": 164,
+          "sd": 0,
+          "no": 196,
+          "dna": 0,
+          "total": 1028,
+          "p_sa": 0,
+          "p_a": 64,
+          "p_u": 1,
+          "p_d": 16,
+          "p_sd": 0,
+          "p_no": 19,
+          "maj": "Strong Agree"
+        }
+      },
+      {
+        "label": "Policy Support · Stricter Data Privacy",
+        "text": "Support stricter data privacy regulations in response to advances in AI.",
+        "type": "categorical",
+        "total": 1028,
+        "options": [
+          {
+            "label": "Support",
+            "pct": 80,
+            "count": 822
+          },
+          {
+            "label": "Neutral or oppose",
+            "pct": 20,
+            "count": 206
+          }
+        ]
+      },
+      {
+        "label": "Policy Support · Worker Retraining",
+        "text": "Support retraining programs for workers at risk of automation-driven unemployment.",
+        "type": "categorical",
+        "total": 1028,
+        "options": [
+          {
+            "label": "Support",
+            "pct": 76,
+            "count": 781
+          },
+          {
+            "label": "Neutral or oppose",
+            "pct": 24,
+            "count": 247
+          }
+        ]
+      },
+      {
+        "label": "Policy Support · Safe & Fair AI Deployment Rules",
+        "text": "Support regulation ensuring that deployed AI systems are safe, robust, and fair.",
+        "type": "categorical",
+        "total": 1028,
+        "options": [
+          {
+            "label": "Support",
+            "pct": 72,
+            "count": 740
+          },
+          {
+            "label": "Neutral or oppose",
+            "pct": 28,
+            "count": 288
+          }
+        ]
+      },
+      {
+        "label": "Policy Support · Stronger Antitrust",
+        "text": "Support stronger antitrust policies toward major AI firms.",
+        "type": "categorical",
+        "total": 1028,
+        "options": [
+          {
+            "label": "Support",
+            "pct": 58,
+            "count": 596
+          },
+          {
+            "label": "Neutral or oppose",
+            "pct": 42,
+            "count": 432
+          }
+        ]
+      },
+      {
+        "label": "Policy Support · Judicial & Sentencing AI Limits",
+        "text": "Support stricter requirements on the use of AI in judicial, parole, and sentencing decisions.",
+        "type": "categorical",
+        "total": 1028,
+        "options": [
+          {
+            "label": "Support",
+            "pct": 55,
+            "count": 565
+          },
+          {
+            "label": "Neutral or oppose",
+            "pct": 45,
+            "count": 463
+          }
+        ]
+      },
+      {
+        "label": "2025–2050 Risk · Surveillance Levels",
+        "text": "Over 2025–2050, AI will increase surveillance levels.",
+        "type": "categorical",
+        "total": 1028,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 83,
+            "count": 853
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 17,
+            "count": 175
+          }
+        ]
+      },
+      {
+        "label": "2025–2050 Risk · Misinformation",
+        "text": "Over 2025–2050, AI will increase misinformation.",
+        "type": "categorical",
+        "total": 1028,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 69,
+            "count": 709
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 31,
+            "count": 319
+          }
+        ]
+      },
+      {
+        "label": "2025–2050 Risk · Data Security Decline",
+        "text": "Over 2025–2050, AI will decrease data security.",
+        "type": "categorical",
+        "total": 1028,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 64,
+            "count": 658
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 36,
+            "count": 370
+          }
+        ]
+      },
+      {
+        "label": "2025–2050 Impact · US Innovation",
+        "text": "Over 2025–2050, AI will positively affect rates of innovation in the United States.",
+        "type": "categorical",
+        "total": 1028,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 62,
+            "count": 637
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 38,
+            "count": 391
+          }
+        ]
+      },
+      {
+        "label": "2025–2050 Risk · Political Polarization",
+        "text": "Over 2025–2050, AI will increase political polarization.",
+        "type": "categorical",
+        "total": 1028,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 59,
+            "count": 607
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 41,
+            "count": 421
+          }
+        ]
+      },
+      {
+        "label": "2025–2050 Risk · Great Power War",
+        "text": "Over 2025–2050, AI will increase the probability of great power war.",
+        "type": "categorical",
+        "total": 1028,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 56,
+            "count": 576
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 44,
+            "count": 452
+          }
+        ]
+      },
+      {
+        "label": "2025–2050 Impact · Local Transportation & Infrastructure",
+        "text": "Over 2025–2050, AI will positively affect local transportation and infrastructure.",
+        "type": "categorical",
+        "total": 1028,
+        "options": [
+          {
+            "label": "Agree",
+            "pct": 51,
+            "count": 524
+          },
+          {
+            "label": "Neutral or disagree",
+            "pct": 49,
+            "count": 504
+          }
+        ]
+      },
+      {
+        "label": "Expected Net Effect of AI on the US Economy",
+        "text": "Expected overall impact of artificial intelligence on the broader US economy.",
+        "type": "categorical",
+        "total": 1028,
+        "options": [
+          {
+            "label": "US economy will grow thanks to AI",
+            "pct": 38
+          },
+          {
+            "label": "US economy will decline due to AI",
+            "pct": 24
+          },
+          {
+            "label": "Neutral / Don't know",
+            "pct": 22
+          },
+          {
+            "label": "No net effect on the US economy",
+            "pct": 16
+          }
+        ]
+      }
+    ],
+    "cohort": "US local policymakers",
+    "sourceType": "practitioner"
+  },
+  {
+    "title": "US Local Policymakers on Scientific Evidence, Cost-Effectiveness & Policy Briefs",
+    "date": "March 20, 2024",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10957535/",
+    "panel": "CivicPulse Local Policymakers",
+    "discipline": "Public Policy & Governance",
+    "source": "Moreland-Russell, Brownson et al. (2024, Front. Public Health / CivicPulse, N = 331)",
+    "topics": [
+      "Evidence-Based Policy",
+      "Cost-Effectiveness",
+      "Local Governance"
+    ],
+    "questions": [
+      {
+        "label": "Table 2 · Local Community Impact Data",
+        "text": "Importance of data on impact in the local area or community in determining what issues local policymakers work on.",
+        "type": "categorical",
+        "total": 315,
+        "options": [
+          {
+            "label": "Important or very important",
+            "pct": 92.1,
+            "count": 290
+          },
+          {
+            "label": "Moderately important",
+            "pct": 7,
+            "count": 22
+          },
+          {
+            "label": "Not or slightly important",
+            "pct": 1,
+            "count": 3
+          }
+        ]
+      },
+      {
+        "label": "Table 2 · Constituent Needs or Opinions",
+        "text": "Importance of constituent needs or opinions in determining what issues local policymakers work on.",
+        "type": "categorical",
+        "total": 316,
+        "options": [
+          {
+            "label": "Important or very important",
+            "pct": 92.1,
+            "count": 291
+          },
+          {
+            "label": "Moderately important",
+            "pct": 7.3,
+            "count": 23
+          },
+          {
+            "label": "Not or slightly important",
+            "pct": 0.6,
+            "count": 2
+          }
+        ]
+      },
+      {
+        "label": "Table 2 · Cost-Effectiveness or Economic Analysis",
+        "text": "Importance of cost-effectiveness or economic analysis in determining what issues local policymakers work on.",
+        "type": "categorical",
+        "total": 316,
+        "options": [
+          {
+            "label": "Important or very important",
+            "pct": 88.9,
+            "count": 281
+          },
+          {
+            "label": "Moderately important",
+            "pct": 9.8,
+            "count": 31
+          },
+          {
+            "label": "Not or slightly important",
+            "pct": 1.3,
+            "count": 4
+          }
+        ]
+      },
+      {
+        "label": "Table 2 · Evidence of Scientific Effectiveness",
+        "text": "Importance of evidence of scientific effectiveness in determining what issues local policymakers work on.",
+        "type": "categorical",
+        "total": 316,
+        "options": [
+          {
+            "label": "Important or very important",
+            "pct": 81.3,
+            "count": 257
+          },
+          {
+            "label": "Moderately important",
+            "pct": 15.2,
+            "count": 48
+          },
+          {
+            "label": "Not or slightly important",
+            "pct": 3.5,
+            "count": 11
+          }
+        ]
+      },
+      {
+        "label": "Table 2 · Recommendations of Local Organizations",
+        "text": "Importance of recommendations of local organizations in determining what issues local policymakers work on.",
+        "type": "categorical",
+        "total": 316,
+        "options": [
+          {
+            "label": "Important or very important",
+            "pct": 66.5,
+            "count": 210
+          },
+          {
+            "label": "Moderately important",
+            "pct": 27.8,
+            "count": 88
+          },
+          {
+            "label": "Not or slightly important",
+            "pct": 5.7,
+            "count": 18
+          }
+        ]
+      },
+      {
+        "label": "Table 2 · Policymaker Personal Interest",
+        "text": "Importance of the policymaker's personal interest in determining what issues they work on.",
+        "type": "categorical",
+        "total": 314,
+        "options": [
+          {
+            "label": "Important or very important",
+            "pct": 43.6,
+            "count": 137
+          },
+          {
+            "label": "Moderately important",
+            "pct": 28.7,
+            "count": 90
+          },
+          {
+            "label": "Not or slightly important",
+            "pct": 27.7,
+            "count": 87
+          }
+        ]
+      }
+    ],
+    "cohort": "US local policymakers",
+    "sourceType": "practitioner"
+  },
+  {
+    "title": "US Local Elected Officials on Refugee Resettlement & Scientific Counsel",
+    "date": "December 15, 2020",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7749355/",
+    "panel": "CivicPulse Local Policymakers",
+    "discipline": "Public Policy & Governance",
+    "source": "Shaffer, Pinson, Chu & Simmons (2020, PNAS / CivicPulse, N = 534; & CivicPulse Counsel Survey)",
+    "topics": [
+      "Refugee Resettlement",
+      "Municipal Governance",
+      "Policy Advice"
+    ],
+    "questions": [
+      {
+        "label": "Receptivity to Local Refugee Resettlement Profiles",
+        "text": "Local municipal, township, and county elected officials' receptivity across six paired refugee-group settlement profiles.",
+        "type": "categorical",
+        "total": 534,
+        "options": [
+          {
+            "label": "Receptive to accepting all six refugee profiles presented",
+            "pct": 51
+          },
+          {
+            "label": "Conditionally receptive depending on group attributes",
+            "pct": 36
+          },
+          {
+            "label": "Unwilling to accept any of the six refugee profiles",
+            "pct": 13
+          }
+        ]
+      },
+      {
+        "label": "Sources of Public Health Counsel Consulted by Local Elected Officials",
+        "text": "Share of US local elected policymakers who sought counsel on public health issues from each source at least once over the past year (CivicPulse / PMC12418881).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 366,
+        "options": [
+          {
+            "label": "Other officials in their own government",
+            "pct": 81.7
+          },
+          {
+            "label": "Grassroots or community leaders",
+            "pct": 69.8
+          },
+          {
+            "label": "Government officials outside their own government",
+            "pct": 66
+          },
+          {
+            "label": "Business leaders",
+            "pct": 60.9
+          },
+          {
+            "label": "Professional association staff",
+            "pct": 53
+          },
+          {
+            "label": "Lobbyists or interest-group leaders",
+            "pct": 26.7
+          },
+          {
+            "label": "Bioethicists",
+            "pct": 14.5
+          }
+        ]
+      }
+    ],
+    "cohort": "US local policymakers",
+    "sourceType": "practitioner"
   }
 ]
