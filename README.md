@@ -14,9 +14,9 @@ A lot of the best expert consensus surveys and empirical policy clearinghouses a
 
 ## Archive Coverage
 
-Currently consolidates **1,075 surveys**, **3,478 propositions & causal policy evaluations**, and **3,748 expert quotes** across **14 disciplines** and **173 unique panels** (strictly experts-only; short-term calendar forecasts and lay/public/patient samples excluded):
+Currently consolidates **1,108 surveys**, **3,611 propositions & causal policy evaluations**, and **3,748 expert quotes** across **14 disciplines** and **189 unique panels** (strictly experts-only; short-term calendar forecasts and lay/public/patient samples excluded):
 
-### 1. Economics (33 Panels)
+### 1. Economics (34 Panels)
 - **US, Europe, and Finance** — [Kent A. Clark Center Forum (IGM)](https://kentclarkcenter.org/) *(timeless policy & causal claims; short-term calendar forecasts excluded)*
 - **FT–Booth Macro** — [FT–Booth US Macroeconomists Survey](https://kentclarkcenter.org/ft-booth-us-macroeconomists-survey/) *(substantive monetary, fiscal & regulatory waves across 2021–2026; pure GDP/inflation/rate forecasts excluded)*
 - **AEA Policy Surveys (1990–2021)** — [Geide-Stevenson & La Parra-Pérez (2021)](https://www.aeaweb.org/conference/2022/preliminary/paper/HBhGyFD7), [Whaples (2009)](https://econjwatch.org/articles/the-policy-views-of-american-economic-association-members-the-results-of-a-new-survey), and [Davis & Figgins (2009)](https://econjwatch.org/articles/do-economists-believe-american-democracy-is-working)
@@ -48,22 +48,25 @@ Currently consolidates **1,075 surveys**, **3,478 propositions & causal policy e
 - **NABE Economic Policy Survey** — Feb & Sep 2026 US business & policy economists (fiscal stance, Fed independence, tariffs, USMCA, AI productivity)
 - **US Immigration Experts (Hoover)** — [Tim Kane (Hoover Institution, 2014, N=35 US immigration scholars)](https://www.hoover.org/research/survey-immigration-experts-designing-better-work-visa)
 - **Antitrust Economists (ABA Task Force)** — [ABA Economic Evidence Task Force / FTC (N=42 antitrust economists on generalist judges)](https://www.ftc.gov/sites/default/files/documents/public_statements/antitrust-courts-specialists-versus-generalists/130722ginsburg_wright.pdf)
+- **Macroeconomic Meta-Analyses (Debt & Growth)** — [Heimberger (2021/2023, *wiiw* WP 211 / *J. Econ. Surveys*, 48 studies / 826 estimates)](https://wiiw.ac.at/do-higher-public-debt-levels-reduce-economic-growth-dlp-5976.pdf) *(publication bias, endogeneity & Reinhart–Rogoff 90% threshold test)*
 
-### 2. Business, Finance & Accounting (12 Panels)
+### 2. Business, Finance & Accounting (14 Panels)
 - **CEO Pay Survey (Edmans, Gosling & Jenter)** — [Edmans, Gosling & Jenter (2023, *JFE*)](https://doi.org/10.1016/j.jfineco.2023.103718) *(split cohort across 9 tables: 203 FTSE corporate directors vs. 159 institutional investors on pay goals, controversy, 1/3 pay cuts, CEO motivation, long-termism & relative performance)*
 - **Corporate Directors (ECGI)** — Corporate governance & stakeholder capitalism board surveys
-- **Corporate Financial Executives (Graham et al.)** — [Graham & Harvey (2001, *JFE*, N=392)](https://doi.org/10.1016/S0304-405X(01)00044-7), [Graham (2022, *JF* Presidential Address, N=461)](https://malcolmwardlaw.com/static/pdf/afa/2022-graham.pdf), [Graham, Harvey & Puri (2015, *JFE*, N>1,000)](https://people.duke.edu/~charvey/Research/Published_Papers/P117_Capital_allocation_and.pdf), [Brav, Graham, Harvey & Michaely (2005, *JFE*, N=384)](https://doi.org/10.1016/j.jfineco.2004.07.004), [Graham, Harvey & Rajgopal (2005, *JAE*, N=401)](https://doi.org/10.1016/j.jacceco.2005.01.002), [Dichev, Graham, Harvey & Rajgopal (2013, *JAE*, N=375)](https://people.duke.edu/~charvey/Research/Published_Papers/P114_Earnings_quality_evidence.pdf), [Graham, Harvey, Grennan & Rajgopal (2022, *JFE*, N=1,348)](https://people.duke.edu/~charvey/Research/Published_Papers/P159_Corporate_culture_evidence.pdf), and [Brounen, de Jong & Koedijk (2004, *FM*, N=313 European vs. 392 U.S. CFOs)](https://repub.eur.nl/pub/1111/ERS%202004%20002%20F&A.pdf)
+- **Corporate Financial Executives (Graham et al.)** — [Graham & Harvey (2001, *JFE*, N=392)](https://doi.org/10.1016/S0304-405X(01)00044-7), [Graham (2022, *JF*, N=461)](https://malcolmwardlaw.com/static/pdf/afa/2022-graham.pdf), [Graham, Harvey & Puri (2015, *JFE*, N>1,000)](https://people.duke.edu/~charvey/Research/Published_Papers/P117_Capital_allocation_and.pdf), [Brav et al. (2005, *JFE*, N=384)](https://doi.org/10.1016/j.jfineco.2004.07.004), [Graham, Harvey & Rajgopal (2005, *JAE*, N=401)](https://doi.org/10.1016/j.jacceco.2005.01.002), [Dichev et al. (2013, *JAE*, N=375)](https://people.duke.edu/~charvey/Research/Published_Papers/P114_Earnings_quality_evidence.pdf), [Graham, Harvey, Grennan & Rajgopal (2022, *JFE*, N=1,348)](https://people.duke.edu/~charvey/Research/Published_Papers/P159_Corporate_culture_evidence.pdf), [Brounen, de Jong & Koedijk (2004, *FM*, N=313 EU)](https://repub.eur.nl/pub/1111/ERS%202004%20002%20F&A.pdf), [Lins, Servaes & Tufano (2010, *JFE*, N=204–215)](https://doi.org/10.1016/j.jfineco.2010.04.006), [Jagannathan et al. (2016, *JFE*, N=127)](https://doi.org/10.1016/j.jfineco.2016.01.012), & [Graham, Hanlon, Shevlin & Shroff (2014, *TAR*, N=595)](https://doi.org/10.2308/accr-50678)
+- **Buy-Side & Sell-Side Equity Analysts (Brown et al.)** — [Brown, Call, Clement & Sharp (2015, *JAR*, N=365 sell-side)](https://doi.org/10.1111/1475-679X.12067) & [Brown, Call, Clement & Sharp (2016, *JAE*, N=344 buy-side)](https://doi.org/10.1016/j.jacceco.2016.06.002)
+- **European & Global Corporate Valuation Practitioners** — [Bancel & Mittoo (2014, *JACF*, N=356 European experts)](https://doi.org/10.1111/jacf.12095) & [Fernandez, Habibian & Acin (2026, IESE, 3,637 MRP answers across 97 countries)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6570342)
 - **Private Equity & Venture Capital Investors (Gompers et al.)** — [Gompers, Kaplan & Mukharlyamov (2016, *JFE*, N=79 PE firms)](https://www.hbs.edu/ris/Publication%20Files/15-081_9baffe73-8ec2-404f-9d62-ee0d825ca5b5.pdf) and [Gompers, Gornall, Kaplan & Strebulaev (2020, *JFE*, N=885 VCs)](https://www.nber.org/system/files/working_papers/w22587/w22587.pdf)
 - **Institutional Investors (Governance & Climate)** — [McCahery, Sautner & Starks (2016, *JF*, N=143)](http://abfer.org/media/abfer-events-2015/annual-conference/corporate-finance/behind-the-scenes-the-corporate-governance-preferences-of-institutional-investors.pdf), [Krueger, Sautner & Starks (2020, *RFS*, N=439)](https://doi.org/10.1093/rfs/hhz137), and [Stroebel & Wurgler (2021, *JFE*, N=861)](https://doi.org/10.1016/j.jfineco.2021.08.004)
-- **Asset Pricing Investor Field Tests (Choi et al.)** — [Bender, Choi, Dyson & Robertson (2022, *JFE* / NBER w27969, N=2,484 U.S. millionaires)](https://www.nber.org/papers/w27969) and [Choi & Robertson (2020, *JF* / NBER w25019, N=1,013 U.S. decision-makers)](https://www.nber.org/papers/w25019)
-- **Investment Banking Fairness & M&A Audits** — [Eaton, Guo, Liu & Tu (2025, *JFQA*, N=899 SEC M&A fairness opinions)](https://doi.org/10.1017/S0022109024000851) and [Bao & Edmans (2011, *RFS*, 15,344 M&A deals / 143 banks)](https://doi.org/10.1093/rfs/hhr014)
-- **Investment Bankers & IPO Practitioners** — [van den Assem, van der Sar & Versijp (2017, *De Economist*, N=46 IPO CEOs/CFOs)](https://repub.eur.nl/pub/100993/s10645-017-9302-y.pdf), [Woo & Kang (*APJFS*, N=140 investment bankers vs. 212 controls)](https://www.e-apjfs.org/journal/view.php?number=302), and [Bruner et al. (1998, N=10) / Miliani (2022 LUISS, N=20 advisors)](https://tesi.luiss.it/34816/1/239981_MILIANI_FRANCESCO%20SAVER.pdf)
+- **Asset Pricing Investor Field Tests (Choi et al.)** — [Bender, Choi, Dyson & Robertson (2022, *JFE*, N=2,484)](https://www.nber.org/papers/w27969) and [Choi & Robertson (2020, *JF*, N=1,013)](https://www.nber.org/papers/w25019)
+- **Investment Banking Fairness & M&A Audits** — [Eaton et al. (2025, *JFQA*, N=899)](https://doi.org/10.1017/S0022109024000851), [Bao & Edmans (2011, *RFS*, 15,344 deals)](https://doi.org/10.1093/rfs/hhr014), [Cain & Denis (2013, *JLE*, 582 deals)](https://doi.org/10.1086/666877), [Shaffer (2024, *RAST*, 13,019 multiples / 2,300 deals)](https://doi.org/10.1007/s11142-023-09768-7), & [Eaton et al. (2022, *JFE*, 3,907 deals / 35,147 peers)](https://doi.org/10.1016/j.jfineco.2021.09.006)
+- **Investment Bankers & IPO Practitioners** — [Brau & Fawcett (2006, *JF*, N=336)](https://scholarsarchive.byu.edu/facpub/9169/), [Bancel & Mittoo (2009, *EFM*, N=78 EU)](https://doi.org/10.1111/j.1468-036X.2009.00501.x), [van den Assem et al. (2017, N=46)](https://repub.eur.nl/pub/100993/s10645-017-9302-y.pdf), [Woo & Kang (*APJFS*, N=140)](https://www.e-apjfs.org/journal/view.php?number=302), & [Bruner et al. (1998) / Miliani (2022)](https://tesi.luiss.it/34816/1/239981_MILIANI_FRANCESCO%20SAVER.pdf)
 - **Valuation Specialists (Mukhlynina & Nyborg)** — [Mukhlynina & Nyborg (2020, *Critical Finance Review*, N=276)](https://doi.org/10.1561/104.00000083)
-- **CFA Institute** — [Dual-Class Shares APAC Survey (2018, N=454)](https://rpc.cfainstitute.org/research/surveys/dual-class-shares-survey-2018) & [Investor Perspectives: Quarterly Reporting (2026, N>2,500)](https://rpc.cfainstitute.org/research/surveys/investor-perspectives-quarterly-reporting)
+- **CFA Institute** — [Pinto, Robinson & Stowe (2019, *RFE*, N=1,980)](https://doi.org/10.1002/rfe.1040), [Dual-Class Shares APAC Survey (2018, N=454)](https://rpc.cfainstitute.org/research/surveys/dual-class-shares-survey-2018) & [Investor Perspectives: Quarterly Reporting (2026, N>2,500)](https://rpc.cfainstitute.org/research/surveys/investor-perspectives-quarterly-reporting)
 - **SMU Fair Value Survey** — [SMU / ISCA / IVAS *In Fair Value We Trust, or Not?* (2016, N>700)](https://news.smu.edu.sg/news/2016/11/09/fair-value-we-trust-or-not)
 - **Accounting Faculty (KPMG–AAA)** — [US Accounting Faculty on IFRS vs. US GAAP (N=232)](https://www.cpajournal.com/2010/06/01/why-are-accounting-professors-hesitant-to-implement-ifrs/)
 
-### 3. Political Science & International Relations (9 Panels)
+### 3. Political Science & International Relations (10 Panels)
 - **Foreign Affairs** — [Foreign Affairs *Ask the Experts*](https://www.foreignaffairs.com/browse/ask-the-experts) *(with named scholar quotes)*
 - **Bright Line Watch** — [Bright Line Watch US Political Scientist Surveys](https://brightlinewatch.org/survey-data-and-replication-material/)
 - **TRIP IR Panel** — [William & Mary TRIP Snap Polls & 2006–2017 U.S. Faculty Surveys](https://trip.wm.edu/research/snap-polls) *(IR paradigm shifts across Realism, Constructivism & Liberalism plus Snap Poll XXIV foreign-policy crises)*
@@ -72,14 +75,16 @@ Currently consolidates **1,075 surveys**, **3,478 propositions & causal policy e
 - **Middle East Scholar Barometer** — [UMD Critical Issues Poll & GWU POMEPS](https://criticalissues.umd.edu/middle-east-scholar-barometer)
 - **CSIS ChinaPower Expert Survey** — 2022, 2024 & 2026 Taiwan/China expert panels (incl. dual U.S. vs. Taiwan expert tracks)
 - **Defense Priorities Taiwan Survey** — [Kavanagh (Sep 2025, N=51 US security & defense experts on Taiwan intervention trade-offs, nuclear risk & strategic stakes)](https://www.defensepriorities.org/explainers/will-the-us-go-to-war-over-taiwan-interpreting-the-results-of-an-expert-survey/)
+- **Cross-National Fiscal Opinion Experiments** — [Bremer & Bürgisser (2023, *EJPR*, 4-country debt vs. tax/spending trade-offs)](https://doi.org/10.1111/1475-6765.12505)
 
-### 4. Public Policy & Governance (6 Panels)
+### 4. Public Policy & Governance (7 Panels)
 - **Policy Impacts Library (Empirical Clearinghouse)** — [Hendren & Sprung-Keyser MVPF Library](https://policyimpacts.org/policy-impacts-library/)
 - **WSIPP Benefit-Cost Clearinghouse (Empirical Clearinghouse)** — [Washington State Institute for Public Policy](https://www.wsipp.wa.gov/BenefitCost)
 - **EEF Teaching & Learning Toolkit (Empirical Clearinghouse)** — Education Endowment Foundation meta-analytic K–12 effect sizes & costs
 - **Social Programs That Work (Empirical Clearinghouse)** — Arnold Ventures / Coalition for Evidence-Based Policy RCT-backed program evaluations
 - **Gun Policy Experts (RAND)** — RAND Gun Policy in America researcher & policy-effect panels
 - **NBER SNAP Nutrition Experts** — Economics & public health researchers on excluding sugar-sweetened beverages from SNAP
+- **Urban Planning & Walkability Expert Delphis** — [15-Minute City Framework (Mahmoudpour et al., 2026)](https://doi.org/10.1080/17535069.2026.2714273) & [Neighborhood Walkability (`PMC11652456`)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11652456/)
 
 ### 5. Law & Legal Theory (8 Panels)
 - **US Law Professors** — [Martinez & Tobia (2023, *Georgetown Law Journal*, N=512)](https://www.law.georgetown.edu/georgetown-law-journal/in-print/volume-112/volume-112-issue-1-october-2023/what-do-law-professors-believe-about-the-law/)
@@ -94,15 +99,21 @@ Currently consolidates **1,075 surveys**, **3,478 propositions & causal policy e
 ### 6. Philosophy (1 Panel)
 - **PhilPapers 2020 Survey** — [Bourget & Chalmers (2020/2023, N=1,785 philosophers)](https://survey2020.philpeople.org/survey/results/all) *(all **100/100** questions: 40 core + 60 additional questions across Parts I–XI)*
 
-### 7. Physics, Natural Sciences & Metascience (6 Panels)
+### 7. Physics, Natural Sciences & Metascience (10 Panels)
 - **APS / Physics Magazine ("Big Mysteries Survey")** — [Afshordi, Halper, Rini & Schirber (May 2026, arXiv:2605.11058, N=1,675 physicists)](https://arxiv.org/abs/2605.11058)
 - **Nature Quantum Survey** — [Elizabeth Gibney (*Nature*, July 2025, N=1,101 quantum researchers)](https://www.nature.com/articles/d41586-025-02342-y)
 - **Astrobiology Consensus Panel** — [Vickers et al. (2025, *Nature Astronomy* / arXiv, N=521 astrobiologists)](https://arxiv.org/abs/2501.05965) *(extraterrestrial basic, complex & intelligent life probabilities)*
+- **Cosmology & Astrophysics Evidence Audits** — [Hubble Tension Statistical Audit of 216 Measurements (Wang et al., 2023)](https://arxiv.org/pdf/2311.18443)
+- **IAU General Assembly Astronomers** — [IAU 2006 Planet-Definition Formal Vote (N=424, Prague Resolutions 5A–6B)](https://en.wikipedia.org/wiki/IAU_definition_of_planet)
+- **SETI / METI Governance Survey** — [UK Public First-Contact Referendum & Governance Survey (`arXiv:2007.13515v2`, N=2,000)](https://arxiv.org/html/2007.13515v2)
+- **ICS Stratigraphy & Anthropocene Formal Votes** — [AWG (29–4 Yes, 88%) vs. ICS SQS (12–4–2 Rejection) Split](https://quaternary.stratigraphy.org/working-groups/anthropocene)
 - **Elite Scientists Religion Survey (NAS)** — [Larson & Witham (1998, *Nature*, 1914–1998 National Academy of Sciences members)](https://www.nature.com/articles/28478) *(1914 -> 1933 -> 1998 consensus shift on personal God & immortality)*
 - **Metascience & Reproducibility Surveys** — [Baker (*Nature*, 2016, N=1,576) & BMC Reproducibility Survey (`PMC11537370`)](https://www.nature.com/articles/533452a) *(reproducibility crisis verdicts & replication failure rates)*
 - **AAAS Scientists** — [Pew Research Center & AAAS Scientist Surveys (2009 -> 2015 shifts, N=2,533 vs. U.S. public)](https://www.pewresearch.org/science/2015/01/29/public-and-scientists-views-on-science-and-society/) *(GMOs, vaccines, evolution, climate & animal research)*
 
-### 8. Sociology, Criminology & Anthropology (7 Panels)
+### 8. Sociology, Criminology & Anthropology (9 Panels)
+- **Leading Criminologists** — [Radelet & Lacock (2009, *JCLC*, N=79 ASC Fellows vs. 1996 N=67)](https://scholarlycommons.law.northwestern.edu/jclc/vol99/iss2/4/)
+- **Cross-Cultural Values & Morality Audits (60-Society eHRAF)** — [Curry, Mullins & Whitehouse (2019, *Current Anthropology*, 961/962 positive)](https://ora.ox.ac.uk/objects/uuid:8dd8d82d-3829-4857-bcf4-eebf196d11be/files/r3r074t925)
 - **U.S. Sworn Police Officers (Pew Research)** — [Behind the Badge (2017, N=7,917 sworn police officers vs. U.S. public)](https://www.pewresearch.org/social-trends/2017/01/11/police-views-public-views/) *(encounters, body cameras, race, assault-weapon bans & force)*
 - **ASA Sociologists** — [Horowitz, Yaworsky & Kickham (2014)](https://doi.org/10.1080/02732173.2014.947451)
 - **US Anthropologists** — [Horowitz, Yaworsky & Kickham (2019, *Current Anthropology*)](https://doi.org/10.1086/705409)
@@ -111,7 +122,11 @@ Currently consolidates **1,075 surveys**, **3,478 propositions & causal policy e
 - **IUSSP Global Demographers** — [Van Dalen & Henkens (2012, N=950)](https://www.demographic-research.org/volumes/vol26/16/)
 - **NIJ CrimeSolutions (Empirical Clearinghouse)** — National Institute of Justice evidence evaluations across criminal justice & deterrence programs
 
-### 9. Psychology & Behavioral Science (13 Panels)
+### 9. Psychology & Behavioral Science (17 Panels)
+- **SESP Social Psychologists (Evolutionary Barriers)** — [Buss & von Hippel (2018, *Archives of Scientific Psychology*, N=335)](https://doi.org/10.1037/arc0000049)
+- **Political Psychology Meta-Analyses (Symmetry vs. Asymmetry Split)** — [Ditto et al. (2019, `k=51`, N>18,000)](https://pubmed.ncbi.nlm.nih.gov/29851554/) vs. [Jost et al. (2018, *Curr. Opin. Psych.*)](https://as.nyu.edu/content/dam/nyu-as/psychology/documents/facultypublications/johnjost/Ideological%20asymmetries%20in%20conformity,%20desire%20for%20shared%20reality,%20and%20the%20spread%20of%20misinformation.pdf)
+- **Cross-Cultural Values & Morality Audits** — [Schwartz & Bardi (2001, 63 nations) & Schwartz (2012, 82 nations)](https://doi.org/10.9707/2307-0919.1116) & [MFQ 7-Factor Replication Audit (`PMC8535174`, N=11,496)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8535174/)
+- **Habit Formation Behavioral Science Audits** — [Singh et al. (2024, `PMC11641623`, N=2,601)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11641623/), [Lally et al. (2010, N=96)](https://emotionalfirstaidacademy.com/wp-content/uploads/2023/10/How-habits-are-formed.pdf), [Buyalskaya et al. (2023, *PNAS*, N=33,234)](https://knowledge.uchicago.edu/record/5774), & [Gardner (2015, `PMC4566897`)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4566897/)
 - **Happiness Research (Delphi)** — [Veenhoven *Ways to Greater Happiness* (3-round Delphi, n=14)](https://www.eur.nl/sites/corporate/files/2019-07/DelphiStudyGreaterHappiness_EHERO-WorkingPaper2017-1_.DelphiStudy-GreaterHappiness.pdf) *(policy & individual happiness effectiveness)*
 - **Well-Being & Income Research** — [Folk & Dunn (2023) preregistered experiments & Killingsworth/Kahneman/Mellers (2023, *PNAS*) income–happiness adversarial collaboration](https://www.pnas.org/doi/10.1073/pnas.2208661120)
 - **Political Polarization Intervention Mega-Study** — [Voelkel et al. (2024, *Science*, N=32,059 across 25 interventions) & partisan animosity Delphi (`PMC8549827`)](https://www.science.org/doi/10.1126/science.adh4764)
@@ -188,7 +203,9 @@ Currently consolidates **1,075 surveys**, **3,478 propositions & causal policy e
 - **Stack Overflow Developer Survey** — [Stack Overflow 2025 AI Output Reliability & Debugging Friction (N~49,000)](https://survey.stackoverflow.co/2025/ai)
 - **Cybersecurity Experts (Google/SOUPS)** — [Ion et al. (2015, N=231)](https://www.usenix.org/conference/soups2015/proceedings/presentation/ion), [Busse et al. (2019, N=75)](https://files.usenix.org/s3fs-public/cdn/soups2019-busse.pdf), and [Ortloff et al. (2025, N=75)](https://www.usenix.org/system/files/soups2025-ortloff.pdf)
 
-### 14. Engineering, Energy & Climate Policy (8 Panels)
+### 14. Engineering, Energy & Climate Policy (10 Panels)
+- **American Meteorological Society (AMS) Members** — [Maibach et al. (2016, N=4,092 AMS members)](https://www.climateadvocacylab.org/wp-content/uploads/2026/06/AMS_Member_Survey_Report_2016.pdf)
+- **WMO Tropical Cyclone Specialists** — [Knutson et al. (2020, *BAMS* Part II Assessment, N=11 Author Votes)](https://repository.library.noaa.gov/view/noaa/29916/noaa_29916_DS1.pdf)
 - **IEEE Power & Energy Society** — [IEEE PES Global Member Surveys (2025 & 2026)](https://ieee-pes.org/climate-change/2025-ieee-pes-global-survey-insights/)
 - **IPCC Climate Scientists (Guardian), Climate Policy Researchers (Drews, Savin & van den Bergh 2024, N=789) & Growth vs. Environment Scientists (Drews & van den Bergh 2017)**
 - **OECD Paris Agreement Experts** — [OECD *The Paris Agreement at Ten Years* (Nov 2025)](https://doi.org/10.1787/c5f214dc-en)

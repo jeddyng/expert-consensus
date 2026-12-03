@@ -114746,28 +114746,84 @@
     ],
     "questions": [
       {
-        "label": "Table 2 · Horizon Flip: 5-Year Regulatory Risk (#1) vs. 30-Year Physical Climate Risk (#1)",
-        "text": "Mean importance rank across 5 climate risk categories (1 = Most Important to 5 = Least Important; N = 861). Regulatory/transition risk dominates the 5-year horizon (1.9), whereas physical climate risk takes #1 over 30 years (2.2).",
+        "label": "Table 2A · Most Important Climate Risks Over the Next 5 Years (Rank 1–5)",
+        "text": "Finance experts ranked 5 climate risk categories for businesses and investors over the next 5 years (1 = Most Important, 5 = Least Important; longer bar = higher priority). Regulatory/transition risk ranks #1 by a full point (1.9) across academia (1.7), public sector (2.1), and private sector (2.1).",
         "type": "rating",
         "total": 861,
-        "cohort": "finance faculty, practitioners & central bank economists (lower rank = more important)",
+        "cohort": "finance faculty, practitioners & central bank economists",
         "rating": {
-          "mean": 2.05,
+          "mean": 1.9,
           "min": 1,
           "max": 5,
           "mid": 3,
-          "minLabel": "1 = Most important",
-          "midLabel": "3 = Middle rank",
-          "maxLabel": "5 = Least important",
-          "maj": "Strong Agree",
+          "rankScale": true,
+          "badgeLabel": "#1 Next 5 Yrs: Regulatory (Rank 1.9)",
+          "footerLabel": "Priority ranking (5 risks · lower rank = more important)",
+          "minLabel": "Longer bar = higher priority (1 = #1 Most Important)",
+          "maxLabel": "5 = Least Important",
+          "maj": "Ranked",
           "groups": [
             {
-              "label": "Next 5 Yrs: Regulatory Risk (#1, rank 1.9; Stakeholder 2.9, Physical 3.1)",
+              "label": "#1 Regulatory / Transition Risk (Faculty 1.7 · Public 2.1 · Private 2.1)",
               "mean": 1.9
             },
             {
-              "label": "Next 30 Yrs: Physical Risk (#1, rank 2.2; Regulatory 2.6, Tech 3.0)",
+              "label": "#2 Stakeholder Risk — Customers & Employees (Private 2.7 · Faculty 3.0)",
+              "mean": 2.9
+            },
+            {
+              "label": "#3 Physical Climate Risk (Public 2.8 · Private 2.9 · Faculty 3.3)",
+              "mean": 3.1
+            },
+            {
+              "label": "#4 Technological Risk (Europe 3.1 · Public 3.1 · Private 3.6)",
+              "mean": 3.4
+            },
+            {
+              "label": "#5 Legal / Litigation Risk (Low-concern 3.3 · High-concern 3.8)",
+              "mean": 3.6
+            }
+          ]
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 2B · Most Important Climate Risks Over the Next 30 Years — The Horizon Flip (Rank 1–5)",
+        "text": "Over a 30-year horizon, expert rankings flip: physical climate risk overtakes regulatory risk as #1 overall (2.2; 1.9 among public sector & high-concern respondents), while regulatory risk moves to #2 (2.6) and technological risk rises to #3 (3.0).",
+        "type": "rating",
+        "total": 861,
+        "cohort": "finance faculty, practitioners & central bank economists",
+        "rating": {
+          "mean": 2.2,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "rankScale": true,
+          "badgeLabel": "#1 Next 30 Yrs: Physical (Rank 2.2)",
+          "footerLabel": "Priority ranking (5 risks · lower rank = more important)",
+          "minLabel": "Longer bar = higher priority (1 = #1 Most Important)",
+          "maxLabel": "5 = Least Important",
+          "maj": "Ranked",
+          "groups": [
+            {
+              "label": "#1 Physical Climate Risk (Public 1.9 · Private 2.2 · Faculty 2.3)",
               "mean": 2.2
+            },
+            {
+              "label": "#2 Regulatory / Transition Risk (Low-concern 2.2 · Faculty 2.5 · Private 2.7)",
+              "mean": 2.6
+            },
+            {
+              "label": "#3 Technological Risk (Europe 2.6 · Faculty 2.8 · Private 3.3)",
+              "mean": 3
+            },
+            {
+              "label": "#4 Stakeholder Risk (Private 3.2 · Faculty 3.7 · Public 3.8)",
+              "mean": 3.5
+            },
+            {
+              "label": "#5 Legal / Litigation Risk (Private 3.6 · Faculty 3.7 · Public 3.7)",
+              "mean": 3.7
             }
           ]
         },
@@ -114859,20 +114915,66 @@
         "quotes": []
       },
       {
-        "label": "Table 6 & Section 3.5 · Climate Research Priorities vs. Actual SSRN Finance Output (r = 0.85)",
-        "text": "Does academic SSRN finance research match what climate-finance experts consider the highest-priority topics?",
-        "type": "evidence",
+        "label": "Table 6 · Most Important Climate-Finance Research Topics vs. Actual SSRN Output (r = 0.85)",
+        "text": "Experts chose up to 3 highest-priority research areas (N = 861), benchmarked against 420 climate-finance SSRN papers (Spearman r = 0.85, Pearson r = 0.86; insiders r = 0.91 vs. public sector r = 0.52). Overall alignment is strong, though systemic risk (28% vs. 15% SSRN), real effects of SRI (23% vs. 8%), and insurance (13% vs. 3%) are under-researched relative to expert demand.",
+        "type": "categorical",
+        "multiSelect": true,
         "total": 861,
-        "evidence": {
-          "display": "verdict",
-          "barPct": null,
-          "metric": "Spearman r = 0.85 (Insiders 0.91 · Public 0.52)",
-          "scoreText": "420 SSRN Papers vs. 861 Survey Votes",
-          "verdict": "Strong Overall Alignment, Systemic Risk & Insurance Lag",
-          "tone": "agree",
-          "summary": "Top survey topics match SSRN papers (r=0.85): Gov Incentives (35% vs 22% SSRN) & Asset Pricing (34% vs 36%), though Systemic Risk (28% vs 15%) lags.",
-          "metaRight": "Table 6 · Pearson r = 0.86"
-        },
+        "cohort": "finance experts (N = 861) vs. 420 SSRN climate-finance papers",
+        "options": [
+          {
+            "label": "Effects of Government Incentives for Mitigation & Adaptation — 35% Experts (vs. 22% SSRN)",
+            "pct": 35
+          },
+          {
+            "label": "Pricing Climate Risk in Financial Markets — 34% Experts (vs. 36% SSRN)",
+            "pct": 34
+          },
+          {
+            "label": "Systemic Risk to the Financial System — 28% Experts; 47% Public Sector (vs. 15% SSRN)",
+            "pct": 28
+          },
+          {
+            "label": "Real Effects of Socially Responsible Investment (SRI) — 23% Experts (vs. 8% SSRN)",
+            "pct": 23
+          },
+          {
+            "label": "Design of New Financial Instruments to Manage Climate Risk — 21% Experts (vs. 7% SSRN)",
+            "pct": 21
+          },
+          {
+            "label": "General Equilibrium Modeling of Climate & Economy — 19% Experts (vs. 6% SSRN)",
+            "pct": 19
+          },
+          {
+            "label": "Effects of Green Finance (e.g., Green Bonds) on Transition — 19% Experts (vs. 9% SSRN)",
+            "pct": 19
+          },
+          {
+            "label": "Pricing Climate Risk in Housing & Real Estate — 17% Experts; 29% Public Sector (vs. 6% SSRN)",
+            "pct": 17
+          },
+          {
+            "label": "Measuring Asset-Level Climate Risk Exposure — 15% Experts (vs. 11% SSRN)",
+            "pct": 15
+          },
+          {
+            "label": "Climate Risk for the Insurance Sector — 13% Experts; 21% Public Sector (vs. 3% SSRN)",
+            "pct": 13
+          },
+          {
+            "label": "Developing Climate Stress Test Scenarios — 13% Experts; 19% Public Sector (vs. 4% SSRN)",
+            "pct": 13
+          },
+          {
+            "label": "Refinement of ESG-Type Ratings — 12% Experts (vs. 5% SSRN)",
+            "pct": 12
+          },
+          {
+            "label": "Access to Finance for Climate Social Disparities — 10% Experts (vs. 4% SSRN)",
+            "pct": 10
+          }
+        ],
         "quotes": []
       }
     ]
@@ -115023,31 +115125,101 @@
         "quotes": []
       },
       {
-        "label": "Table 6 & Figure 8A · Perceived Equity Overvaluation (Underpricing of Climate Risk) & Stranded Assets",
-        "text": "Across all industry sectors, mean equity mispricing exceeds 0 (+0.38 pooled on -2 too low to +2 too high scale), peaking around ~0.5 in Oil, Traditional Autos & Electric Utilities — yet only 25.1% rate Coal stranded-asset risk \"very high\".",
+        "label": "Table 6 · Do Stock Valuations Underprice Climate Risk Across 23 Industries?",
+        "text": "Institutional investors rated whether equity valuations in 23 industries reflect climate risks & opportunities from -2 (\"much too low\", i.e. climate risk overpriced) to +2 (\"much too high\", i.e. climate risk underpriced; 0 = fair). Every single one of the 23 industries scored above 0 (pooled mean +0.38; confident respondents +0.41; 12% say \"much too high\" vs. 3% \"much too low\"), indicating modest but pervasive underpricing of climate risk — highest in Oil (+0.52), Traditional Autos (+0.48), and Electric Utilities (+0.47).",
+        "type": "rating",
+        "total": 439,
+        "cohort": "institutional investors (N = 439)",
+        "rating": {
+          "mean": 0.38,
+          "min": -2,
+          "mid": 0,
+          "max": 2,
+          "minLabel": "-2 Valuations much too low",
+          "midLabel": "0 Fair valuation",
+          "maxLabel": "+2 Valuations much too high (underpriced climate risk)",
+          "maj": "Lean Overvalued",
+          "badgeLabel": "All 23 Sectors > 0 (Mean +0.38)",
+          "footerLabel": "Industry comparison (11 of 23 sectors · all 23 > 0)",
+          "groups": [
+            {
+              "label": "Oil (+0.52 · 17% much too high vs. 3% much too low; Confident +0.59)",
+              "mean": 0.52
+            },
+            {
+              "label": "Automotive — Traditional (+0.48 · 14% vs. 2%; Confident +0.53)",
+              "mean": 0.48
+            },
+            {
+              "label": "Electric Utilities (+0.47 · 13% vs. 3%; Confident +0.48)",
+              "mean": 0.47
+            },
+            {
+              "label": "Information Technology (+0.47 · 16% vs. 3%; Confident +0.50)",
+              "mean": 0.47
+            },
+            {
+              "label": "Insurance (+0.46 · 14% vs. 1%)",
+              "mean": 0.46
+            },
+            {
+              "label": "Natural Gas (+0.44 · 11% vs. 2%; Confident +0.51)",
+              "mean": 0.44
+            },
+            {
+              "label": "Coastal Real Estate (+0.43 · 14% vs. 3%)",
+              "mean": 0.43
+            },
+            {
+              "label": "Banking (+0.38 · 13% vs. 4%)",
+              "mean": 0.38
+            },
+            {
+              "label": "Coal Mining (+0.35 · 16% vs. 5%)",
+              "mean": 0.35
+            },
+            {
+              "label": "Renewable Energy (+0.31 · 11% vs. 3%)",
+              "mean": 0.31
+            },
+            {
+              "label": "Battery Producers & Agriculture (+0.27 · lowest overvaluation)",
+              "mean": 0.27
+            }
+          ]
+        },
+        "quotes": []
+      },
+      {
+        "label": "Figure 8A · Stranded-Asset Risk Across Carbon-Intensive Industries (% Rating \"Very High\")",
+        "text": "Assets become \"stranded\" when climate policy or clean-tech shifts prevent fossil-fuel or industrial facilities from recovering their investment cost (Paris targets imply >80% of coal and ~1/3 of oil reserves remain unburned). Investors rated stranded-asset risk across 6 industries on a 5-point scale (Very High to Low); Figure 8A reports only the strictest top tier (\"Very High\"). Even for Coal, only 25.1% rate stranded-asset risk \"Very High\" (others rate it High, Moderate, or Low).",
         "type": "categorical",
         "multiSelect": true,
         "total": 439,
         "cohort": "institutional investors (N = 439)",
         "options": [
           {
-            "label": "Stranded Asset Risk \"Very High\" — Coal Producers (25.1%)",
+            "label": "Coal Producers — 25.1% rate stranded-asset risk \"Very High\"",
             "pct": 25.1
           },
           {
-            "label": "Stranded Asset Risk \"Very High\" — Unconventional Oil / Tar Sands / Fracking (21.3%)",
+            "label": "Unconventional Oil Producers (Tar Sands / Fracking) — 21.3% \"Very High\"",
             "pct": 21.3
           },
           {
-            "label": "Stranded Asset Risk \"Very High\" — Conventional Oil Producers (16.7%)",
+            "label": "Conventional Oil Producers — 16.7% \"Very High\"",
             "pct": 16.7
           },
           {
-            "label": "Stranded Asset Risk \"Very High\" — Natural Gas (11.9%) & Iron/Steel (11.7%)",
+            "label": "Natural Gas Producers — 11.9% \"Very High\"",
             "pct": 11.9
           },
           {
-            "label": "Stranded Asset Risk \"Very High\" — Conventional Electricity Producers (10.5%)",
+            "label": "Iron & Steel Producers — 11.7% \"Very High\"",
+            "pct": 11.7
+          },
+          {
+            "label": "Conventional Electricity Producers — 10.5% \"Very High\"",
             "pct": 10.5
           }
         ],
@@ -115972,6 +116144,3408 @@
             "pct": 90
           }
         ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Equity Valuation Practice: Global CFA Survey of Multiples, DCF & Cost of Equity",
+    "url": "https://doi.org/10.1002/rfe.1040",
+    "date": "June 1, 2019",
+    "panel": "CFA Institute",
+    "discipline": "Business, Finance & Accounting",
+    "cohort": "CFA Institute global equity analysts & portfolio managers (N = 1,980, ~80% charterholders)",
+    "source": "Pinto, Robinson & Stowe (2019, Review of Financial Economics, N = 1,980 CFA Analysts)",
+    "sourceType": "practitioner",
+    "topics": [
+      "Equity Valuation",
+      "DCF",
+      "Market Multiples",
+      "CAPM",
+      "Equity Risk Premium"
+    ],
+    "questions": [
+      {
+        "label": "Table 1 · Primary Equity Valuation Approaches Used When Applicable (N = 1,980)",
+        "text": "Market multiples dominate global equity practice (92.8% use them; used in 68.6% of cases), followed by present discounted value (78.8%; 59.5% of cases) and asset-based valuation (61.4%; 36.8% of cases); real options lag at 5.0%.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 1980,
+        "cohort": "CFA equity analysts (N = 1,980)",
+        "options": [
+          {
+            "label": "Market Multiples Approach (92.8% use; 68.6% mean case share)",
+            "pct": 92.8
+          },
+          {
+            "label": "Present Discounted Value / DCF Approach (78.8% use; 59.5% mean case share)",
+            "pct": 78.8
+          },
+          {
+            "label": "Asset-Based Valuation (61.4% use; 36.8% mean case share)",
+            "pct": 61.4
+          },
+          {
+            "label": "Other Approaches (12.7%) & Real Options Valuation (5.0%)",
+            "pct": 12.7
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table 2 · Most Used Market Multiples (N = 1,765)",
+        "text": "Among multiples users, P/E leads at 88.1% (67.2% of cases) ahead of Enterprise Value multiples (76.7%; 61.1% of cases), P/B (59.0%), and P/CF (57.2%).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 1765,
+        "cohort": "multiples users (N = 1,765)",
+        "options": [
+          {
+            "label": "Price-to-Earnings / P/E (88.1% use; 67.2% of cases)",
+            "pct": 88.1
+          },
+          {
+            "label": "Enterprise Value Multiples (76.7% use; 61.1% of cases)",
+            "pct": 76.7
+          },
+          {
+            "label": "Price-to-Book / P/B (59.0% use; 44.8% of cases)",
+            "pct": 59
+          },
+          {
+            "label": "Price-to-Cash Flow / P/CF (57.2% use; 54.6% of cases)",
+            "pct": 57.2
+          },
+          {
+            "label": "Price-to-Sales / P/S (40.3%) & Dividend Yield / D/P (35.5%)",
+            "pct": 40.3
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Tables 3–5 · Preferred P/E, EV & Cash-Flow Denominators (N = 967–1,505)",
+        "text": "81.2% rely on forward earnings for P/E (61.1% forecasted NI + 20.1% forecasted operating income vs. 13.3% trailing), 88.3% use EBITDA for EV multiples (N = 1,308), and P/CF splits across FCFE (32.2%), FCFF (28.9%), and OCF (22.3%).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 1505,
+        "cohort": "CFA valuation analysts (N = 967–1,505)",
+        "options": [
+          {
+            "label": "EV Denominator: EBITDA (88.3%, N = 1,308 vs. FCFF 21.2%, EBIT 19.3%, Revenue 16.6%)",
+            "pct": 88.3
+          },
+          {
+            "label": "P/E Denominator: Forecasted Earnings (81.2%: 61.1% NI + 20.1% op. inc vs. 13.3% trailing)",
+            "pct": 81.2
+          },
+          {
+            "label": "P/CF Denominator: Free Cash Flow to Equity / FCFE (32.2%, N = 967)",
+            "pct": 32.2
+          },
+          {
+            "label": "P/CF Denominator: FCFF (28.9%) & Operating Cash Flow / OCF (22.3%)",
+            "pct": 28.9
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Tables 6 & 8–9 · Present Discounted Value Models & Forecast Horizons (N = 1,457)",
+        "text": "Free cash flow models (86.8%; 80.1% of cases; 7.77-yr mean / 5-yr median horizon) far outpace Dividend Discount (35.1%, though 74.4% incorporate share buybacks), Residual Income (20.5%), and CFROI (19.7%).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 1457,
+        "cohort": "PDV users (N = 1,457)",
+        "options": [
+          {
+            "label": "Free Cash Flow / DCF (86.8%; 2-stage FCFF 43.8%, >2-stage FCFF 40.5%)",
+            "pct": 86.8
+          },
+          {
+            "label": "Share Buybacks Added When Using DDM (74.4% of DDM users)",
+            "pct": 74.4
+          },
+          {
+            "label": "Dividend Discount Model (35.1% overall; 2-stage 55.2%, N = 500)",
+            "pct": 35.1
+          },
+          {
+            "label": "Residual Income (20.5%) & CFROI (19.7%)",
+            "pct": 20.5
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table 7A · Cost of Equity Estimation Methods (N = 1,436)",
+        "text": "CAPM remains the clear practitioner standard (68.2%; used in 77.5% of cases), yet 47.5% use judgmental hurdle rates and 42.7% use bond-yield-plus-risk-premium, while APT (4.8%) and Fama-French (4.0%) are rarely used.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 1436,
+        "cohort": "CFA analysts estimating cost of equity (N = 1,436)",
+        "options": [
+          {
+            "label": "CAPM (68.2% use; 77.5% mean case share)",
+            "pct": 68.2
+          },
+          {
+            "label": "Judgmental Hurdle Rate / Subjective Premium (47.5% use; 64.3% cases)",
+            "pct": 47.5
+          },
+          {
+            "label": "Bond Yield + Risk Premium (42.7% use; 61.4% cases)",
+            "pct": 42.7
+          },
+          {
+            "label": "Multifactor APT (4.8%) & Fama-French (4.0%)",
+            "pct": 4.8
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table 7B · Equity Risk Premium (ERP) Benchmarks Used (N = 1,794)",
+        "text": "Practitioners split almost evenly between unadjusted historical ERP (36.2%; 77.7% of cases) and forward-looking estimates (34.7%; 75.3% of cases), alongside adjusted historical (26.9%) or no explicit ERP (24.5%).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 1794,
+        "cohort": "CFA ERP respondents (N = 1,794)",
+        "options": [
+          {
+            "label": "Historical Equity Risk Premium (36.2%; 77.7% of cases)",
+            "pct": 36.2
+          },
+          {
+            "label": "Forward-Looking / Implied ERP (34.7%; 75.3% of cases)",
+            "pct": 34.7
+          },
+          {
+            "label": "Adjusted Historical ERP (26.9%; 72.6% of cases)",
+            "pct": 26.9
+          },
+          {
+            "label": "Do Not Use Explicit ERP (24.5%)",
+            "pct": 24.5
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table 10 · Regional & Institutional Valuation Splits (Americas vs. EMEA/APAC & Hedge Funds)",
+        "text": "Do valuation methods vary sharply across regions and buy-side vs. sell-side roles?",
+        "type": "evidence",
+        "total": 1980,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "HF 64.3% EV vs. IB 65.6% · Sell-Side Vendors 0.4x",
+          "scoreText": "Significant Regional & Role Divergence",
+          "verdict": "Role & Region Shape Method Mix",
+          "tone": "agree",
+          "summary": "Americas rely less on PDV/DDM/P/B and more on P/S & P/CF than EMEA/APAC. Hedge funds use >20% asset/real options while sell-side rely 60% less on vendors.",
+          "metaRight": "Table 10 · Subsample Splits"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Why Do European Firms Go Public? CFO Survey Across 12 Countries & Legal Systems",
+    "url": "https://doi.org/10.1111/j.1468-036X.2009.00501.x",
+    "date": "September 1, 2009",
+    "panel": "Investment Bankers & IPO Practitioners",
+    "discipline": "Business, Finance & Accounting",
+    "cohort": "European IPO CFOs across 12 countries & English/Civil law systems (N = 78)",
+    "source": "Bancel & Mittoo (2009, European Financial Management, N = 78 European IPO CFOs)",
+    "sourceType": "practitioner",
+    "topics": [
+      "IPO",
+      "Corporate Governance",
+      "Investment Banking",
+      "Law & Finance"
+    ],
+    "questions": [
+      {
+        "label": "Table 2 · Going-Public Motivations (% Important / Very Important)",
+        "text": "European CFOs cite enhancing prestige & visibility (77.8%, mean +1.00) and raising capital for growth (76.4%, mean +1.11) alongside broadening ownership (69.9%) and share liquidity (62.5%) — rarely just following peers (20.8%).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 78,
+        "cohort": "European IPO CFOs (N = 78)",
+        "options": [
+          {
+            "label": "Enhance Prestige, Image & Visibility (77.8%, mean +1.00)",
+            "pct": 77.8
+          },
+          {
+            "label": "Raise Capital for Firm Growth (76.4%, mean +1.11)",
+            "pct": 76.4
+          },
+          {
+            "label": "Natural Step in Company Growth (70.8%, mean +0.86)",
+            "pct": 70.8
+          },
+          {
+            "label": "Broaden Shareholder Base (69.9%, mean +0.75)",
+            "pct": 69.9
+          },
+          {
+            "label": "Provide Share Liquidity (62.5%) & Appeal to Institutional Investors (60.6%)",
+            "pct": 62.5
+          },
+          {
+            "label": "Facilitate M&A (55.6%) & Reduce Cost of Capital (45.1%)",
+            "pct": 55.6
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Tables 3–4 · IPO Benefits & Perceived Costs (Advertising, Monitoring & Timing)",
+        "text": "83.1% say an IPO acts as valuable advertising, 75.3% cite share liquidity & financial flexibility, and 69.7% value external monitoring by analysts/investors, while only 14.1% rate direct listing costs a major problem.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 78,
+        "cohort": "European IPO CFOs (N = 78)",
+        "options": [
+          {
+            "label": "IPO Acts as Corporate Advertising (83.1%, mean +0.90)",
+            "pct": 83.1
+          },
+          {
+            "label": "Creates Liquid Shares (75.3%) & Financial Flexibility (75.3%)",
+            "pct": 75.3
+          },
+          {
+            "label": "Value Being Monitored by Outsiders (69.7%, mean +0.79 vs. 29.8% US)",
+            "pct": 69.7
+          },
+          {
+            "label": "Best Time to Go Public (72.7%) & Improves Bank Bargaining Power (56.0%)",
+            "pct": 72.7
+          },
+          {
+            "label": "Disclosing Crucial Competitive Info (22.4%) & High Listing Cost (14.1% Problem)",
+            "pct": 22.4
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table 6 · Overall Net Balance of Going-Public Benefits vs. Costs",
+        "text": "Despite underwriting fees (62%), PR expenses (38%), and accounting/audit burdens (34%), 98% of European CFOs judge their IPO delivered net positive value (77% significantly positive, 21% marginally positive, 1% equal, 1% negative).",
+        "consensus": {
+          "sa": 60,
+          "a": 16,
+          "u": 1,
+          "d": 1,
+          "sd": 0,
+          "no": 0,
+          "p_sa": 77,
+          "p_a": 21,
+          "p_u": 1,
+          "p_d": 1,
+          "p_sd": 0,
+          "p_no": 0,
+          "total": 78,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 7 · English Common-Law (N = 20) vs. Civil-Law (N = 57) European IPOs",
+        "text": "Do legal systems shape who goes public and how much control founders retain in Europe?",
+        "type": "evidence",
+        "total": 78,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Mkt Cap €178M (English) vs. €3,223M (Civil)",
+          "scoreText": "Family Firms: 5% English vs. 42% Civil",
+          "verdict": "Strong Legal-Origin Split",
+          "tone": "agree",
+          "summary": "English-law IPOs are younger (8 vs 31 yrs), smaller (€178M vs €3.2B), rarely family-run (5% vs 42%), and cut top holder stakes from 50% to 27% (vs 80% to 53%).",
+          "metaRight": "Table 7 · Legal Origin Contrast"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 8 · Europe (Bancel & Mittoo) vs. U.S. (Brau-Fawcett) IPO Divide",
+        "text": "Why do European CFOs and U.S. CFOs differ on IPO timing, monitoring, and disclosure costs?",
+        "type": "evidence",
+        "total": 78,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Monitoring: 69.7% EU vs. 29.8% US",
+          "scoreText": "Bullish Timing: 39.5% EU vs. 82.9% US",
+          "verdict": "Sharply Divergent Regional Norms",
+          "tone": "mixed",
+          "summary": "EU CFOs embrace outsider monitoring (70% vs 30% US), while US CFOs cite bullish market timing (83% vs 39%), high costs (60% vs 14%), and disclosure (64% vs 22%).",
+          "metaRight": "Table 8 · Transatlantic Comparison"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "The Gap Between Theory and Practice of Corporate Valuation: 356 European Experts",
+    "url": "https://doi.org/10.1111/jacf.12095",
+    "date": "November 1, 2014",
+    "panel": "European & Global Valuation Practitioners",
+    "discipline": "Business, Finance & Accounting",
+    "cohort": "European CFA/CIIA/valuation specialists across 8 countries (N = 356)",
+    "source": "Bancel & Mittoo (2014, Journal of Applied Corporate Finance, N = 356 Experts)",
+    "sourceType": "practitioner",
+    "topics": [
+      "Corporate Valuation",
+      "WACC",
+      "CAPM",
+      "DCF",
+      "Terminal Value"
+    ],
+    "questions": [
+      {
+        "label": "Figures 1–2 · Multi-Model Valuation Practice vs. Textbook Efficiency",
+        "text": "~80% use both DCF (FCFF) and relative valuation (~60% combine 2–3 methods, ~20% use a single method; <40% FCFE, <22% DDM/Net Worth). EV/EBITDA (83%) and P/E (68%) dominate multiples, yet ~1/3 disagree markets are efficient.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 356,
+        "cohort": "European valuation experts (N = 356)",
+        "options": [
+          {
+            "label": "Trading Comps (86%) & Transaction Comps (73%) Used",
+            "pct": 86
+          },
+          {
+            "label": "EV/EBITDA Multiple (83% across multi-ratio users; 70% single)",
+            "pct": 83
+          },
+          {
+            "label": "Both DCF (FCFF) & Relative Valuation (~80% combined; >67% pair both)",
+            "pct": 80
+          },
+          {
+            "label": "Price-to-Earnings / P/E Multiple (68%; P/B, EV/EBIT & EV/Sales ~45%)",
+            "pct": 68
+          },
+          {
+            "label": "Combine 2–3 Valuation Models (~60%) vs. Single Model (~20%)",
+            "pct": 60
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Figures 3–4 · WACC, Target Gearing & Risk-Free Rate Conventions",
+        "text": "87% rely on WACC (61% apply one constant discount rate across all cash flows) and 91% anchor risk-free rates on sovereign bonds (78% use 10-year maturity; ~2/3 domestic vs. ~1/3 AAA), using target market leverage (46%) more than book (34%).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 356,
+        "cohort": "European valuation experts (N = 356)",
+        "options": [
+          {
+            "label": "Use Sovereign Bond as Risk-Free Rate (91%: 78% use 10-yr maturity)",
+            "pct": 91
+          },
+          {
+            "label": "Discount Cash Flows Using WACC (87%)",
+            "pct": 87
+          },
+          {
+            "label": "Base Cost of Debt on Actual Credit Rating (67% vs. 27% normative)",
+            "pct": 67
+          },
+          {
+            "label": "Apply Single Constant Discount Rate to All Cash Flows (61%)",
+            "pct": 61
+          },
+          {
+            "label": "Target Market Gearing (46%) vs. Book Gearing (34%) vs. Sector Median (31%)",
+            "pct": 46
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Figure 5 · The CAPM & Beta Paradox: Near-Universal Use Despite Low Faith",
+        "text": "~80% use CAPM (81% use historical betas, 86% unlever peer betas, 34% incorporate debt beta) and only 46% adjust beta forward — even though fewer than 45% of experts agree beta is a good measure of risk.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 356,
+        "cohort": "European valuation experts (N = 356)",
+        "options": [
+          {
+            "label": "Unlever Comparable Peer Betas (86%)",
+            "pct": 86
+          },
+          {
+            "label": "Estimate Historical Beta (81%: 48% monthly, 20% daily; 53% 1–3 yrs)",
+            "pct": 81
+          },
+          {
+            "label": "Use CAPM for Cost of Equity (~80%)",
+            "pct": 80
+          },
+          {
+            "label": "Adjust Beta Forward (46%) & Incorporate Debt Beta (34%)",
+            "pct": 46
+          },
+          {
+            "label": "Agree Beta Is a Good Measure of Risk (<45%)",
+            "pct": 44
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Figure 6 · Market Risk Premium & Subjective Adjustments (Size, Liquidity, Country)",
+        "text": "57% use historical MRP vs. 43% expected MRP; conservative <=5% MRPs plunged from 85% (2006) to 47% (2012) while >7% rose to 13%. Moreover, 66% add subjective size/liquidity premia and 57% add country-risk premia.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 356,
+        "cohort": "European valuation experts (N = 356)",
+        "options": [
+          {
+            "label": "Add Subjective Size / Illiquidity Premia (66%)",
+            "pct": 66
+          },
+          {
+            "label": "Add Country Risk Premium (57%)",
+            "pct": 57
+          },
+          {
+            "label": "Use Historical MRP (57% vs. 43% Expected/Implied MRP)",
+            "pct": 57
+          },
+          {
+            "label": "Use Lower Cost of Equity for Multinationals vs. Same Rate (56% vs. 37%)",
+            "pct": 56
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Figures 7–8 · Terminal Value Methods, Sensitivity Analysis & Post-2008 Changes",
+        "text": ">80% run sensitivity analyses and 51% compute Terminal Value via perpetuity growth (27% exit multiple; 63% oppose capping TV share). 45% changed practice post-2008; top cited model limits are discount rate (41%) and TV assumptions (39%).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 356,
+        "cohort": "European valuation experts (N = 356)",
+        "options": [
+          {
+            "label": "Conduct Sensitivity Analysis on Assumptions (>80%)",
+            "pct": 82
+          },
+          {
+            "label": "Oppose Imposing a Maximum Cap on Terminal Value Share (63%)",
+            "pct": 63
+          },
+          {
+            "label": "Rate Current Valuation Models Useful (58% agree, 30% neutral)",
+            "pct": 58
+          },
+          {
+            "label": "Estimate Terminal Value via Perpetuity Growth (51% vs. 27% Exit Multiple)",
+            "pct": 51
+          },
+          {
+            "label": "Changed Valuation Practices After 2008 Crisis (45%)",
+            "pct": 45
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Model Limitations · Biggest Weaknesses Identified by Valuation Experts",
+        "text": "While experts value peer comparability (44%), standardization (43%), and ease of implementation (36%), they cite discount-rate subjectivity (41%), terminal-value sensitivity (39%), business-plan quality (29%), and peer selection (27%) as core flaws.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 356,
+        "cohort": "European valuation experts (N = 356)",
+        "options": [
+          {
+            "label": "Discount Rate Estimation & Subjectivity (41% top limitation)",
+            "pct": 41
+          },
+          {
+            "label": "Terminal Value Assumptions & Sensitivity (39%)",
+            "pct": 39
+          },
+          {
+            "label": "Quality of Management Business Plan Projections (29%)",
+            "pct": 29
+          },
+          {
+            "label": "Peer Group Selection in Multiples (27%)",
+            "pct": 27
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Inside the \"Black Box\" of Sell-Side Financial Analysts (N = 365)",
+    "url": "https://doi.org/10.1111/1475-679X.12067",
+    "date": "March 1, 2015",
+    "panel": "Buy-Side & Sell-Side Equity Analysts",
+    "discipline": "Business, Finance & Accounting",
+    "cohort": "Sell-side equity analysts across North America (N = 365; EF N = 184, SR N = 181)",
+    "source": "Brown, Call, Clement & Sharp (2015, Journal of Accounting Research, N = 365)",
+    "sourceType": "practitioner",
+    "topics": [
+      "Sell-Side Analysts",
+      "Earnings Forecasts",
+      "Corporate Access",
+      "Non-GAAP Earnings"
+    ],
+    "questions": [
+      {
+        "label": "Table 5 · What Drives Sell-Side Analyst Compensation? (N = 363)",
+        "text": "Industry knowledge (72.2%), client broker votes/rankings (66.9%), integrity (64.0%), and client accessibility (63.5%) dominate analyst pay — far outweighing profitable stock picks (35.1%) or accurate earnings forecasts (24.1%).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 363,
+        "cohort": "sell-side analysts (N = 363)",
+        "options": [
+          {
+            "label": "Industry Knowledge (72.2% very important; mean 4.95/6)",
+            "pct": 72.2
+          },
+          {
+            "label": "Client Broker Votes & Rankings (66.9%; mean 4.73)",
+            "pct": 66.9
+          },
+          {
+            "label": "Professional Integrity (64.0%) & Client Accessibility (63.5%)",
+            "pct": 64
+          },
+          {
+            "label": "Management Relationships (44.6%) & Underwriting / Commissions (44.2%)",
+            "pct": 44.6
+          },
+          {
+            "label": "Profitability of Stock Recommendations (35.1%) & Written Reports (39.0%)",
+            "pct": 35.1
+          },
+          {
+            "label": "Accuracy of Earnings Forecasts (24.1%)",
+            "pct": 24.1
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Tables 3–4 & 6–7 · Client Base, Coverage Choice & Career Rankings (N = 362)",
+        "text": "82.7% rate institutional client broker votes the #1 career metric (vs. 37.3% II All-American, 15.2% WSJ, 10.7% StarMine). Top clients are hedge funds (81.5%) and mutual funds (80.1%); 98.4% have >=1x/yr CEO/CFO contact (53.2% >=5x/yr).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 362,
+        "cohort": "sell-side analysts (N = 362)",
+        "options": [
+          {
+            "label": "Have Direct CEO/CFO Contact At Least Once a Year (98.4%; 53.2% >=5x/yr)",
+            "pct": 98.4
+          },
+          {
+            "label": "Client Broker Votes Determine Standing (82.7%; II All-American 37.3%)",
+            "pct": 82.7
+          },
+          {
+            "label": "Top Institutional Clients: Hedge Funds (81.5%) & Mutual Funds (80.1% vs. 13.3% Retail)",
+            "pct": 81.5
+          },
+          {
+            "label": "Cover Companies Based on Institutional Client Demand (72.3% vs. 21.2% IB Ties)",
+            "pct": 72.3
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Tables 10–12 · Primary Inputs to Earnings Forecasts vs. Stock Recommendations",
+        "text": "Industry knowledge (79.4% EF / 83.4% SR) and private management phone calls/access (65.8% EF / 72.2% SR) beat public 10-K/Q filings (42.4% / 38.7%) and sell-side peer recs (2.2%); guidance shapes forecasts (61.4%) far more than recs (33.7%).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 184,
+        "cohort": "sell-side EF (N = 184) & SR (N = 180) panels",
+        "options": [
+          {
+            "label": "Industry Knowledge (79.4% Earnings Forecasts / 83.4% Stock Recs)",
+            "pct": 83.4
+          },
+          {
+            "label": "Private Phone Calls & Direct Management Contact (65.8% EF / 72.2% SR)",
+            "pct": 72.2
+          },
+          {
+            "label": "Own Earnings Forecasts as Input to Stock Recommendations (73.3%)",
+            "pct": 73.3
+          },
+          {
+            "label": "Management Earnings Guidance (61.4% EF / 33.7% SR) & Conf Calls (62.0% EF)",
+            "pct": 62
+          },
+          {
+            "label": "Recent 10-K / 10-Q Filings (42.4% EF / 38.7% SR)",
+            "pct": 42.4
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Tables 9 & 13–14 · Below-Consensus Fear & Management Pressure",
+        "text": "Analysts face asymmetric management pressure: downward pressure on forecasts (23.9% vs. 17.4% upward) to create beatable benchmarks, vs. upward pressure on stock recommendations (23.9% vs. 15.0%; t = 2.16**); falling below consensus risks client credibility (21–27%) and mgmt access (17–24%).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 184,
+        "cohort": "sell-side analysts (N = 180–184)",
+        "options": [
+          {
+            "label": "Pressured by Mgmt to Issue Lower Forecasts (23.9%) vs. Higher Stock Recs (23.9%)",
+            "pct": 23.9
+          },
+          {
+            "label": "Below-Consensus Risk: Loss of Institutional Client Credibility (21.4% EF / 26.6% SR)",
+            "pct": 26.6
+          },
+          {
+            "label": "Below-Consensus Risk: Loss of Private Management Access (16.5% EF / 24.4% SR)",
+            "pct": 24.4
+          },
+          {
+            "label": "Below-Consensus Risk: Frozen Out of Earnings Call Q&A (13.6% EF / 15.0% SR)",
+            "pct": 15
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Tables 15–17 · Non-GAAP Street Exclusions & High-Quality Earnings",
+        "text": "Analysts routinely exclude extraordinary items (71.0%), discontinued ops (63.7%), restructuring (57.7%), and impairments (55.7%) from Street forecasts (stock options 25.4%); OCF backing (64.3%) and economic reality (57.7%) define quality.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 183,
+        "cohort": "sell-side analysts (N = 180–183)",
+        "options": [
+          {
+            "label": "Exclude Extraordinary Items (71.0%) & Discontinued Ops (63.7%)",
+            "pct": 71
+          },
+          {
+            "label": "Exclude Restructuring Charges (57.7%) & Goodwill Impairments (55.7%)",
+            "pct": 57.7
+          },
+          {
+            "label": "Quality Indicator: Backed by Operating Cash Flows (64.3%)",
+            "pct": 64.3
+          },
+          {
+            "label": "Quality Indicator: Reflects Economic Reality (57.7%) & Sustainable (56.0%)",
+            "pct": 57.7
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Tables 18–20 · Fraud Red Flags, Analyst Responses & Valuation Models",
+        "text": "When flagging misrepresentation (weak governance 31.8%, special items 29.1%, control weakness 29.1%), analysts confront management (80.6%), seek non-mgmt sources (76.1%), and cut recs (53.3%); P/E-PEG (61.3%) and Cash Flow (60.2%) dominate models.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 180,
+        "cohort": "sell-side analysts (N = 180)",
+        "options": [
+          {
+            "label": "Suspected Fraud Action: Ask Management (80.6%) & Non-Mgmt Sources (76.1%)",
+            "pct": 80.6
+          },
+          {
+            "label": "Valuation Models: P/E or PEG (61.3%) & Cash Flow (60.2% vs. 12.2% DDM, 7.7% EVA)",
+            "pct": 61.3
+          },
+          {
+            "label": "Cut Recommendation (53.3%) & Cut Earnings Forecast (51.1% vs. 13.4% Drop)",
+            "pct": 53.3
+          },
+          {
+            "label": "Top Red Flags: Weak Governance (31.8%), Special Items (29.1%), Control Weakness (29.1%)",
+            "pct": 31.8
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Inside the \"Black Box\" of Buy-Side Financial Analysts (N = 344 across 181 Firms)",
+    "url": "https://doi.org/10.1016/j.jacceco.2016.06.002",
+    "date": "August 1, 2016",
+    "panel": "Buy-Side & Sell-Side Equity Analysts",
+    "discipline": "Business, Finance & Accounting",
+    "cohort": "Buy-side analysts across 181 institutional investment firms (N = 344)",
+    "source": "Brown, Call, Clement & Sharp (2016, Journal of Accounting and Economics, N = 344)",
+    "sourceType": "practitioner",
+    "topics": [
+      "Buy-Side Analysts",
+      "Equity Research",
+      "Corporate Access",
+      "Earnings Quality"
+    ],
+    "questions": [
+      {
+        "label": "Tables 2–3 · What Drives Buy-Side Compensation & Career Incentives? (N = 344)",
+        "text": "Unlike sell-side analysts, buy-side compensation hinges squarely on stock-recommendation profitability (82.8%, mean 5.24/6), integrity (67.4%), and portfolio-manager responsiveness (61.9%) — not earnings forecast accuracy (15.8%) or mgmt ties (10.2%).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 344,
+        "cohort": "buy-side analysts (N = 344)",
+        "options": [
+          {
+            "label": "Profitable Stock Recommendations (82.8%, mean 5.24/6)",
+            "pct": 82.8
+          },
+          {
+            "label": "Professional Integrity (67.4%) & Overall Financial Comp Motivator (68.7%)",
+            "pct": 67.4
+          },
+          {
+            "label": "Responsiveness to Portfolio Managers (61.9%) & Industry Knowledge (58.3%)",
+            "pct": 61.9
+          },
+          {
+            "label": "Earnings Forecast Accuracy (15.8%) & Management Relationships (10.2%)",
+            "pct": 15.8
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Tables 4 & 9–10 · Inputs to Buy-Side Calls & Direct Management Contact",
+        "text": "Buy-side analysts rely most on industry knowledge (72.1%), independent primary research (63.7%), own earnings forecasts (54.8%), 10-K/Q filings (48.0%), and private mgmt calls (47.9%; 36.8% >=24x/yr; plant visits 63.3%) — barely sell-side inputs (8.8%).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 342,
+        "cohort": "buy-side analysts (N = 342)",
+        "options": [
+          {
+            "label": "Industry Knowledge (72.1%, mean 5.04/6)",
+            "pct": 72.1
+          },
+          {
+            "label": "Primary Research & Site/Plant Visits (63.7%; 63.3% plant visits)",
+            "pct": 63.7
+          },
+          {
+            "label": "Own Earnings Forecasts (54.8%) & Recent 10-K/10-Q Reports (48.0%)",
+            "pct": 54.8
+          },
+          {
+            "label": "Private Management Access (47.9%; 36.8% >=24x/yr contact)",
+            "pct": 47.9
+          },
+          {
+            "label": "Sell-Side Analysts as Direct Call Input (8.8%) & Stock Price/Vol (10.3%)",
+            "pct": 8.8
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Tables 6–8 · Why the Buy-Side Still Calls the Sell-Side (Industry & Access Only)",
+        "text": "55.1% talk to sell-side analysts 24+ times/yr solely for industry knowledge (72.5%) and corporate management access (66.7%) — rating sell-side written reports (26.8%), earnings forecasts (11.4%), stock recs (2.4%), and II All-Star rank (2.6%) largely irrelevant.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 343,
+        "cohort": "buy-side analysts (N = 343)",
+        "options": [
+          {
+            "label": "Valuable Sell-Side Output: Industry Knowledge (72.5%) & Experience (74.9%)",
+            "pct": 72.5
+          },
+          {
+            "label": "Valuable Sell-Side Output: Direct Access to Management (66.7%)",
+            "pct": 66.7
+          },
+          {
+            "label": "Written Research Reports (26.8%) & Earnings Forecasts (11.4%)",
+            "pct": 26.8
+          },
+          {
+            "label": "Sell-Side Stock Recs (2.4%; 46.6% not useful) & II All-Star Rank (2.6%; 68.2% not imp)",
+            "pct": 2.4
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table 5 · Valuation Models Used by Buy-Side Analysts (N = 343)",
+        "text": "Intrinsic value / DCF models (58.6%) and proprietary internal models (55.7%) lead buy-side valuation, ahead of P/E or PEG multiples (37.4%); technical price/volume (3.8%), EVA (7.9%), and momentum (9.4%) see minimal adoption.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 343,
+        "cohort": "buy-side analysts (N = 343)",
+        "options": [
+          {
+            "label": "Intrinsic Value / DCF Models (58.6%, mean 4.34/6)",
+            "pct": 58.6
+          },
+          {
+            "label": "Proprietary Fundamental Models (55.7%, mean 3.97/6)",
+            "pct": 55.7
+          },
+          {
+            "label": "P/E or PEG Valuation Multiples (37.4%, mean 3.43/6)",
+            "pct": 37.4
+          },
+          {
+            "label": "Momentum (9.4%), EVA (7.9%) & Price/Volume (3.8%)",
+            "pct": 9.4
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Tables 11–13 · Earnings Quality, Fraud Red Flags & Whistleblowing Absence",
+        "text": "78.2% define high-quality earnings as OCF-backed; internal control weakness (61.3%) and weak governance (52.0%) trigger primary investigation (73.0%) and advising PMs to sell (69.3%) — almost never alerting boards (6.0%), regulators (5.8%), or auditors (3.6%).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 339,
+        "cohort": "buy-side analysts (N = 333–339)",
+        "options": [
+          {
+            "label": "Quality = Backed by Operating Cash Flows (78.2%) & Economic Reality (65.6%)",
+            "pct": 78.2
+          },
+          {
+            "label": "Fraud Action: Primary Research (73.0%), Ask Mgmt (70.0%), Advise PM Sell (69.3%)",
+            "pct": 73
+          },
+          {
+            "label": "Top Red Flags: Control Weakness (61.3%), Weak Governance (52.0%), OCF Gap (43.5%)",
+            "pct": 61.3
+          },
+          {
+            "label": "Inform Board (6.0%), Securities Regulator (5.8%), or External Auditor (3.6%)",
+            "pct": 6
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Corporate Liquidity Worldwide: Credit Lines vs. Cash Holdings Across 29 Countries",
+    "url": "https://doi.org/10.1016/j.jfineco.2010.04.006",
+    "date": "October 1, 2010",
+    "panel": "Corporate Financial Executives (Graham et al.)",
+    "discipline": "Business, Finance & Accounting",
+    "cohort": "Global CFOs across 29 countries (N = 204–215)",
+    "source": "Lins, Servaes & Tufano (2010, Journal of Financial Economics, N = 204–215 CFOs)",
+    "sourceType": "practitioner",
+    "topics": [
+      "Corporate Liquidity",
+      "Credit Lines",
+      "Cash Holdings",
+      "Corporate Finance"
+    ],
+    "questions": [
+      {
+        "label": "Tables 3 & 5.1 · Credit Lines (15% of Assets) vs. Cash Holdings (9% Total / 2% Excess)",
+        "text": "Do global corporations rely more on bank credit lines or non-operational excess cash for liquidity?",
+        "type": "evidence",
+        "total": 204,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Lines 14–16% vs. Excess Cash 2% of Assets",
+          "scoreText": "41% View as Substitutes (r = -0.35)",
+          "verdict": "Credit Lines Primary, Cash Operational",
+          "tone": "agree",
+          "summary": "Median credit lines equal 14–16% of assets (39% hold >20%, only 6% none) vs 8–10% total cash and 2% excess cash. 41% treat lines and cash as substitutes.",
+          "metaRight": "Tables 3 & 5 · N = 204"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 4A · Why Firms Hold Non-Operational (Excess) Cash (N = 174–188)",
+        "text": "Excess cash primarily serves as general insurance to buffer future cash-flow shortfalls in bad times (47% rate 4–5/5, mean 3.04), followed by cash-debt spread (35%), time needed to raise funds (31%), and investment uncertainty (31%).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 188,
+        "cohort": "global CFOs (N = 174–188)",
+        "options": [
+          {
+            "label": "Buffer Against Future Cash-Flow Shortfalls in Bad Times (47%, mean 3.04/5)",
+            "pct": 47
+          },
+          {
+            "label": "Earn Return vs. Cost of Debt (35%) & Operational Need Margin (35%)",
+            "pct": 35
+          },
+          {
+            "label": "Time Required to Raise External Funds (31%) & Investment Uncertainty (31%)",
+            "pct": 31
+          },
+          {
+            "label": "Fair Debt Access (30%) vs. Competitors Hold Cash (4%)",
+            "pct": 30
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table 4B · Why Firms Hold Bank Credit Lines Instead (N = 203–215)",
+        "text": "Credit lines are overwhelmingly chosen for the flexibility to draw and repay funds on demand (69%, mean 3.70/5) and certainty of funding for future M&A and event risks (60%, mean 3.48/5) in good times.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 215,
+        "cohort": "global CFOs (N = 203–215)",
+        "options": [
+          {
+            "label": "Flexibility to Draw & Repay as Needed (69%, mean 3.70/5)",
+            "pct": 69
+          },
+          {
+            "label": "Certainty of Funds for Future Opportunities / M&A / Event Risk (60%, mean 3.48)",
+            "pct": 60
+          },
+          {
+            "label": "Commitment Fee Economics (39%) & Time to Raise Other Funds (34%)",
+            "pct": 39
+          },
+          {
+            "label": "Certain Borrowing Cost (32%), Transaction Costs (30%) & CP Backstop (26%)",
+            "pct": 32
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Tables 5–7 · Financial Development, Future Capital Needs & Credit Line Expansion",
+        "text": "How do shallow external credit markets and undervalued equity shift liquidity policy?",
+        "type": "evidence",
+        "total": 204,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Undervalued Equity +3.84pp · Future Needs +2.70pp",
+          "scoreText": "Low Private Credit/GDP -> +3–5pp Larger Lines",
+          "verdict": "Frictions Expand Credit Lines, Not Cash",
+          "tone": "agree",
+          "summary": "Firms in shallow credit markets (+3–5pp), facing future financing needs (+2.70pp), or viewing equity as undervalued (+3.84pp) expand credit lines, not excess cash.",
+          "metaRight": "Tables 5–7 · Regressions"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Why Do Firms Use High Discount Rates? Operational Constraints & Real Options",
+    "url": "https://doi.org/10.1016/j.jfineco.2016.01.012",
+    "date": "June 1, 2016",
+    "panel": "Corporate Financial Executives (Graham et al.)",
+    "discipline": "Business, Finance & Accounting",
+    "cohort": "Corporate CFOs matched to financial accounts (N = 127 CFOs / 86 matched)",
+    "source": "Jagannathan, Matsa, Meier & Tarhan (2016, JFE, N = 127 CFOs / 86 Matched)",
+    "sourceType": "practitioner",
+    "topics": [
+      "Capital Budgeting",
+      "Hurdle Rates",
+      "WACC",
+      "Real Options"
+    ],
+    "questions": [
+      {
+        "label": "Hurdle Rate Gap · 15.08% Nominal Hurdle Rate vs. 7.05% Market WACC",
+        "text": "How far do corporate investment hurdle rates exceed firms' textbook WACC cost of capital?",
+        "type": "evidence",
+        "total": 127,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "15.08% Hurdle (Med 15%) vs. 7.05% WACC",
+          "scoreText": "97% Use DCF (2.37x WACC Ratio at 3.8% ERP)",
+          "verdict": "Hurdle Rates Double Textbook WACC",
+          "tone": "agree",
+          "summary": "97% rank DCF top-2 and 74.4% compute WACC, yet mean nominal hurdle rate is 15.08% (12.7% real) vs 7.05% WACC (2.37x at 3.83% ERP, 1.70x at 7.50% ERP).",
+          "metaRight": "N = 127 CFOs / 86 Matched"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Figure 2 & Table 4 · Drivers of High Hurdle Rates (% Rating Factor Important)",
+        "text": "CFOs weight idiosyncratic project risk (65.4%) slightly above systematic market risk (63.4%) and cite operational/managerial bandwidth constraints (55.3%: 40.0% high + 15.3% moderate) ahead of optimism adjustment (39.3%) or financial constraints (38.8%).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 127,
+        "cohort": "corporate CFOs (N = 127)",
+        "options": [
+          {
+            "label": "Idiosyncratic / Project-Specific Risk (65.4%; +1 SD -> +1.1pp*** hurdle)",
+            "pct": 65.4
+          },
+          {
+            "label": "Systematic Market / Undiversifiable Risk (63.4%)",
+            "pct": 63.4
+          },
+          {
+            "label": "Operational / Management Time Constraints (55.3%; 15.9% vs 13.3% hurdle, p=.021)",
+            "pct": 55.3
+          },
+          {
+            "label": "Adjusting for Over-Optimistic Forecasts (39.3%; p=.799 on hurdle)",
+            "pct": 39.3
+          },
+          {
+            "label": "Limited External Capital / Financial Constraints (38.8%; p=.612 on hurdle)",
+            "pct": 38.8
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Tables 4 & 8 · Operational Constraints vs. Cash-Flow Optimism in Setting Hurdles",
+        "text": "Do operationally constrained firms or over-optimistic cash-flow adjusters actually set higher hurdles?",
+        "type": "evidence",
+        "total": 86,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Op Constraints: 15.9% vs. 13.3% (p = 0.021)",
+          "scoreText": "Optimism p = 0.799 · Fin Constraints p = 0.612",
+          "verdict": "Operational Rationing Raises Hurdles",
+          "tone": "agree",
+          "summary": "Operationally constrained firms set hurdles +2.3pp*** higher (15.9% vs 13.3%, p=.021), while optimism adjustment (p=.799) and financial constraints (p=.612) do not.",
+          "metaRight": "Tables 4 & 8 · Cross-Sectional Tests"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Tables 5–9 · The Cash Paradox: Cash-Rich Firms Set HIGHER Hurdle Rates",
+        "text": "Do financially unconstrained, cash-rich firms use lower hurdle rates — or higher hurdles to preserve waiting options?",
+        "type": "evidence",
+        "total": 86,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "High-Cash: 16.6% vs. Low-Cash: 13.6% (p = 0.002)",
+          "scoreText": "Z-Score +0.028*** · Lev -0.076*** · Adj R² = 0.582",
+          "verdict": "Financially Strong Firms Wait Longer",
+          "tone": "agree",
+          "summary": "Above-median cash firms charge 16.6% vs 13.6% (p=.002; +1 SD cash -> +1.9pp***, Z-score +0.028***, Adj R2=0.582), consistent with real-options waiting value.",
+          "metaRight": "Tables 5–9 · N = 86 Matched"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Incentives for Tax Planning and Avoidance: Evidence from 595 Tax Executives",
+    "url": "https://doi.org/10.2308/accr-50678",
+    "date": "May 1, 2014",
+    "panel": "Corporate Financial Executives (Graham et al.)",
+    "discipline": "Business, Finance & Accounting",
+    "cohort": "Corporate tax executives (N = 595 public & private firms)",
+    "source": "Graham, Hanlon, Shevlin & Shroff (2014, The Accounting Review, N = 595)",
+    "sourceType": "practitioner",
+    "topics": [
+      "Corporate Tax",
+      "Tax Avoidance",
+      "GAAP Earnings",
+      "Corporate Reputation"
+    ],
+    "questions": [
+      {
+        "label": "Table 3A & E · The Under-Sheltering Puzzle: 77.6% Rejected a Tax Strategy",
+        "text": "Why do most corporations leave legal tax savings on the table rather than adopt aggressive shelters?",
+        "type": "evidence",
+        "total": 509,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "77.6% (395/509) Declined Strategy",
+          "scoreText": "No Business Purpose 86.0% · Reputation 69.5%",
+          "verdict": "Substance & Reputation Deter Sheltering",
+          "tone": "agree",
+          "summary": "77.6% declined a marketed tax plan: 86.0% cited lack of business purpose (88.2% public vs 76.7% private) and 69.5% reputational harm (-0.05*** tax shelter prob).",
+          "metaRight": "Tables 3A & 3E–F · N = 509"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 3A · Factors Rated Important in Declining a Marketed Tax Strategy (N = 395)",
+        "text": "Economic substance (86.0%), reputational concerns (69.5%), IRS challenge risk (62.1%), adverse media coverage (57.6%), and financial restatement risk (54.2%) outrank negative pre-tax income (43.8%) or lack of GAAP benefit (39.2%).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 395,
+        "cohort": "tax executives declining strategy (N = 395)",
+        "options": [
+          {
+            "label": "Lacked Business Purpose / Economic Substance (86.0%; 88.2% Public vs. 76.7% Priv)",
+            "pct": 86
+          },
+          {
+            "label": "Potential Harm to Firm Reputation (69.5%; 72.2% Public vs. 58.9% Private)",
+            "pct": 69.5
+          },
+          {
+            "label": "Risk of IRS Challenge / Audit Adjustment (62.1%)",
+            "pct": 62.1
+          },
+          {
+            "label": "Risk of Adverse Media Attention (57.6%) & Restatement Risk (54.2%)",
+            "pct": 57.6
+          },
+          {
+            "label": "Negative Pre-Tax Income (43.8%) & Benefit Not Recognized in GAAP (39.2%)",
+            "pct": 43.8
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table 4A · GAAP Effective Tax Rate (ETR) vs. Cash Taxes Saved (Public vs. Private, N = 503)",
+        "text": "Among public firms, 47.1% prioritize GAAP ETR and 37.4% rate both equal (84.5% ETR >= cash taxes!), with just 15.5% prioritizing cash taxes — completely flipped among private firms (52.3% cash taxes vs. 14.7% ETR).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 503,
+        "cohort": "public & private tax executives (N = 503)",
+        "options": [
+          {
+            "label": "Public Firms: Rate GAAP ETR >= Cash Taxes Saved (84.5%: 47.1% ETR + 37.4% Equal)",
+            "pct": 84.5
+          },
+          {
+            "label": "Private Firms: Prioritize Cash Taxes Over GAAP ETR (52.3% vs. 14.7% ETR)",
+            "pct": 52.3
+          },
+          {
+            "label": "Pooled Sample: GAAP ETR Top Goal (40.0%) vs. Cash Taxes Top Goal (23.7%)",
+            "pct": 40
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table 4B–C · Accounting Earnings (EPS) Constraints on Tax Planning (N = 501)",
+        "text": "Financial-reporting rules heavily constrain tax choices: 60.8% require a strategy NOT reduce EPS (71.2% public vs. 23.4% private), 49.5% require it to raise EPS (57.0% public), and 32.0% are frequently pitched earnings-boosting tax ideas.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 501,
+        "cohort": "tax executives (N = 501)",
+        "options": [
+          {
+            "label": "Require Tax Strategy NOT Reduce Accounting EPS (60.8%; 71.2% Public vs. 23.4% Priv)",
+            "pct": 60.8
+          },
+          {
+            "label": "Require Tax Strategy Actually Increase EPS (49.5%; 57.0% Public vs. 22.4% Priv)",
+            "pct": 49.5
+          },
+          {
+            "label": "Always/Often Pitched Strategies to Raise GAAP Earnings (32.0%; 34.6% Public)",
+            "pct": 32
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Initial Public Offerings: An Analysis of Theory and Practice (N = 336 CFOs)",
+    "url": "https://scholarsarchive.byu.edu/facpub/9169/",
+    "date": "February 1, 2006",
+    "panel": "Investment Bankers & IPO Practitioners",
+    "discipline": "Business, Finance & Accounting",
+    "cohort": "U.S. CFOs: 87 successful IPOs, 37 withdrawn IPOs & 212 non-IPO private firms (N = 336)",
+    "source": "Brau & Fawcett (2006, Journal of Finance, N = 336 CFOs)",
+    "sourceType": "practitioner",
+    "topics": [
+      "IPO",
+      "Investment Banking",
+      "Underpricing",
+      "Signaling",
+      "M&A Currency"
+    ],
+    "questions": [
+      {
+        "label": "Table II · Primary Motivations for Going Public (% Agree / Strongly Agree)",
+        "text": "Creating public shares as acquisition currency is #1 (59.4%, mean 3.56; subsequent acquisitions 141 vs. 96 expectations, p = 0.0035), beating market valuation (51.2%) and cost-of-capital minimization (42.5%); debt expense ranks last (14.3%).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 336,
+        "cohort": "U.S. CFOs (N = 336)",
+        "options": [
+          {
+            "label": "Create Public Shares for M&A Acquisitions (59.4%, mean 3.56/5)",
+            "pct": 59.4
+          },
+          {
+            "label": "Establish Market Value for Firm (51.2%) & Enhance Reputation (49.1%)",
+            "pct": 51.2
+          },
+          {
+            "label": "Broaden Ownership (45.9%), Owner Diversification (44.1%) & Cost of Capital (42.5%)",
+            "pct": 45.9
+          },
+          {
+            "label": "Allow VC Exit (32.2%), Attract Analysts (29.8%) & Debt Too Expensive (14.3%)",
+            "pct": 32.2
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table III · What Drives IPO Market Timing? (% Important)",
+        "text": "CFOs time IPOs chiefly around overall stock market conditions (82.9%, mean 4.21/5), industry conditions (69.8%), and internal capital need for growth (66.5%), not copying other issuers (24.3%) or chasing recent first-day pops (13.0%).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 336,
+        "cohort": "U.S. CFOs (N = 336)",
+        "options": [
+          {
+            "label": "Overall Stock Market Conditions (82.9%, mean 4.21/5)",
+            "pct": 82.9
+          },
+          {
+            "label": "Industry Market Conditions (69.8%, mean 3.87/5)",
+            "pct": 69.8
+          },
+          {
+            "label": "Need Capital to Fund Growth (66.5%, mean 3.82/5)",
+            "pct": 66.5
+          },
+          {
+            "label": "Other Good Firms Going Public (24.3%) & Recent 1st-Day Pops (13.0%)",
+            "pct": 24.3
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table IV · Criteria Used to Select Lead Investment Bank Underwriters (% Important)",
+        "text": "Overall investment-bank reputation (90.6%, 4.39/5), industry expertise (87.5%), and equity research coverage (82.5%) overwhelmingly beat institutional distribution (56.9%), market making (55.6%), and low fees (24.9%); spinning is disavowed (8.5%).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 336,
+        "cohort": "U.S. CFOs (N = 336)",
+        "options": [
+          {
+            "label": "Underwriter Reputation & Prestige (90.6%, mean 4.39/5)",
+            "pct": 90.6
+          },
+          {
+            "label": "Industry Expertise & Knowledge (87.5%, mean 4.24/5)",
+            "pct": 87.5
+          },
+          {
+            "label": "Quality & Reputation of Research Coverage (82.5%, mean 4.25/5)",
+            "pct": 82.5
+          },
+          {
+            "label": "Institutional Investor Base (56.9%) & Market Making / Liquidity (55.6%)",
+            "pct": 56.9
+          },
+          {
+            "label": "Valuation Promises (45.0%), Low Fee Structure (24.9%) & Spinning (8.5%)",
+            "pct": 45
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table V · Perceived Causes of IPO Underpricing (Expected 10% Med vs. 13.5% Actual)",
+        "text": "CFOs expected 10.0% median (14.9% mean) underpricing vs. 13.5% (27.8% mean) actual, attributing it to compensating investors for risk (59.5%), boosting volume (42.9%), and favoring institutions (42.2%) — NOT information revelation (10.3%).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 336,
+        "cohort": "U.S. CFOs (N = 336)",
+        "options": [
+          {
+            "label": "Compensate Investors for Taking IPO Risk (59.5%, mean 3.47/5)",
+            "pct": 59.5
+          },
+          {
+            "label": "Ensure High Post-IPO Trading Volume (42.9%)",
+            "pct": 42.9
+          },
+          {
+            "label": "Leave Good Taste / Favor Institutional Clients (42.2%) & Broaden Base (40.8%)",
+            "pct": 42.2
+          },
+          {
+            "label": "Publicity (22.9%), Cascades (18.1%), Litigation (13.6%) & Info Revelation (10.3%)",
+            "pct": 22.9
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table VI · Credible Quality Signals in the IPO Market (% Positive Signal)",
+        "text": "Strong historical earnings (91.1%, 4.51/5) slightly edge out top investment bankers (88.8%), long lockups (77.5%), Big 4 auditors (74.0%), and first-day pops (72.5%); selling large insider blocks sends a negative signal (3.6% positive).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 336,
+        "cohort": "U.S. CFOs (N = 336)",
+        "options": [
+          {
+            "label": "Strong Historical Earnings Record (91.1%, mean 4.51/5)",
+            "pct": 91.1
+          },
+          {
+            "label": "Hiring a Top Investment Bank Underwriter (88.8%, mean 4.21/5)",
+            "pct": 88.8
+          },
+          {
+            "label": "Longer Insider Lockup Period (77.5%) & Big 4 Auditor (74.0%)",
+            "pct": 77.5
+          },
+          {
+            "label": "Positive First-Day Stock Jump (72.5%) vs. VC Backing (39.8%) & Insider Selling (3.6%)",
+            "pct": 72.5
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table VIII · Primary Reasons Firms Choose to Stay Private (% Important)",
+        "text": "Preserving founder decision-making control and ownership is #1 (55.6%; 4.00/5 among not-tried), ahead of poor market conditions (48.2%; 4.76/5 among withdrawn IPOs), avoiding dilution (47.0%), competitor disclosure (32.8%), and SEC costs (31.6%).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 336,
+        "cohort": "U.S. CFOs (N = 336)",
+        "options": [
+          {
+            "label": "Maintain Decision-Making Control & Ownership (55.6%; 4.00 not-tried)",
+            "pct": 55.6
+          },
+          {
+            "label": "Bad Market / Industry Conditions (48.2%; 4.76/5 among withdrawn IPOs)",
+            "pct": 48.2
+          },
+          {
+            "label": "Avoid Ownership Dilution (47.0%) & Competitor Disclosure (32.8%)",
+            "pct": 47
+          },
+          {
+            "label": "SEC Reporting Burden (31.6%), Already Enough Capital (29.9%), Direct Fees (27.1%)",
+            "pct": 31.6
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Information Production by Investment Banks: Evidence from 582 M&A Fairness Opinions",
+    "url": "https://doi.org/10.1086/666877",
+    "date": "February 1, 2013",
+    "panel": "Investment Banking Fairness & M&A Audits",
+    "discipline": "Business, Finance & Accounting",
+    "cohort": "582 U.S. mergers: 607 target fairness opinions & 177 acquirer fairness opinions",
+    "source": "Cain & Denis (2013, Journal of Law & Economics, 582 M&A Deals)",
+    "sourceType": "clearinghouse",
+    "topics": [
+      "Fairness Opinions",
+      "Investment Banking",
+      "M&A Valuation",
+      "Contingent Fees"
+    ],
+    "questions": [
+      {
+        "label": "Prevalence & Rubber-Stamp Rate · 100% \"Fair\", 82% Contingent Fees",
+        "text": "How widespread are investment-bank fairness opinions and contingent M&A fees, and do opinions ever judge deals unfair?",
+        "type": "evidence",
+        "total": 582,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "96.4% Targets / 82.5% Acquirers · 100% \"Fair\"",
+          "scoreText": "82.2% Contingent Fees ($5.58M vs $0.79M FO)",
+          "verdict": "Universal \"Fair\" Conclusion Despite Incentives",
+          "tone": "agree",
+          "summary": "96.4% of targets (607 FOs) and 82.5% of joint-proxy acquirers (177 FOs) get fairness opinions; 100% conclude \"Fair\" despite 82% contingent fee structures.",
+          "metaRight": "582 Mergers · SEC Filings"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Matched Buyer vs. Seller Valuation Gap · +29.2% Mean (+13.4% Med) Higher on Buy-Side",
+        "text": "When buy-side and sell-side advisors value the exact same target, do their valuation ranges diverge systematically?",
+        "type": "evidence",
+        "total": 582,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "+29.19% Mean / +13.40% Med Higher (78.8% Pos)",
+          "scoreText": "Over Offer: +19.56% Acq vs. -1.60% Target",
+          "verdict": "Systematically Asymmetric Side Bias",
+          "tone": "agree",
+          "summary": "In matched deals, acquirer fairness opinions value the exact same target +29.2% mean (+13.4% median, 78.8% positive) above target opinions (+19.6% vs -1.6% offer).",
+          "metaRight": "Range Width: 48.3% Acq vs. 36.0% Tgt"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Valuation Error, Contingent Fees & Top-Tier Advisor Accuracy",
+        "text": "Do contingent fees worsen valuation bias, or do top-tier banks produce materially more accurate estimates?",
+        "type": "evidence",
+        "total": 582,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Error: +7.4% Acq vs. -14.9% Tgt (p = 0.000)",
+          "scoreText": "Top-Tier Abs Error: 17.0% vs 37.1% Acq",
+          "verdict": "Top-Tier Cuts Error; Contingent Fees Do Not",
+          "tone": "agree",
+          "summary": "Median scaled error is +7.4% acq vs -14.9% target. Contingent fees show lower abs error (91% vs 170%), and top-tier banks cut abs error in half (17% vs 37% acq).",
+          "metaRight": "Matched Error Gap 8.5% (p = 0.000)"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Market Informativeness · Do Fairness Opinions Predict Announcement & Proxy Returns?",
+        "text": "Does the quantitative valuation embedded in target fairness opinions carry real pricing information for investors?",
+        "type": "evidence",
+        "total": 582,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Announce 5d CAR: +0.023**–0.034***",
+          "scoreText": "Proxy Mailing CAR: +0.014*–0.025*** (+0.5%/IQR)",
+          "verdict": "Valuations Inform M&A Pricing",
+          "tone": "agree",
+          "summary": "Higher target fairness-opinion valuations significantly predict acquirer 5-day CARs at both merger announcement (0.023**–0.034***) and proxy mailing (+0.5% per IQR).",
+          "metaRight": "Event-Study Regressions"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Relative Valuation in M&A Fairness Opinions: 13,019 Multiples Across 2,300 Deals",
+    "url": "https://doi.org/10.1007/s11142-023-09768-7",
+    "date": "June 21, 2023",
+    "panel": "Investment Banking Fairness & M&A Audits",
+    "discipline": "Business, Finance & Accounting",
+    "cohort": "13,019 valuation multiples across 2,300 SEC M&A fairness opinions",
+    "source": "Shaffer (2024 [online 2023], Review of Accounting Studies, 13,019 Multiples / 2,300 Deals)",
+    "sourceType": "clearinghouse",
+    "topics": [
+      "Fairness Opinions",
+      "Valuation Multiples",
+      "M&A",
+      "DCF vs Comps"
+    ],
+    "questions": [
+      {
+        "label": "Table 1 · Extreme Fragmentation: Top Single Multiple Is Only 7.48% of Usage",
+        "text": "Do investment bankers converge on one standard valuation multiple in M&A fairness opinions?",
+        "type": "evidence",
+        "total": 2300,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Modal Multiple (EV/Cur EBITDA Trading) = 7.48%",
+          "scoreText": "25 Multiples >1% · 22 Needed for 80%",
+          "verdict": "No Single Dominant Specification",
+          "tone": "mixed",
+          "summary": "Even the #1 multiple (EV/Cur EBITDA Trading) is just 7.48% of 13,019 M&A multiples: 25 variants exceed 1% share and 22 are needed to reach 80%.",
+          "metaRight": "Table 1 · 13,019 Multiples"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Tables 2 & 8 · Enterprise vs. Equity & Trading vs. Transaction Comps (2,300 Deals)",
+        "text": "Enterprise-value multiples lead Equity multiples (59.5% vs. 40.5%, reversing to 84.2% Equity in FIRE financials), while public trading comps (65.8%) nearly double precedent transaction comps (34.2%) despite 30% median takeover premiums.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 2300,
+        "cohort": "13,019 fairness-opinion multiples (2,300 deals)",
+        "options": [
+          {
+            "label": "Public Trading Multiples (65.8% vs. 34.2% Precedent Transaction Comps)",
+            "pct": 65.8
+          },
+          {
+            "label": "Enterprise Value Denominator (59.5% overall vs. 40.5% Equity)",
+            "pct": 59.5
+          },
+          {
+            "label": "FIRE Financial Sector: Equity-Level Multiples Dominate (84.2%)",
+            "pct": 84.2
+          },
+          {
+            "label": "Accompanied by a DCF Valuation in Fairness Opinion (84.0% of deals)",
+            "pct": 84
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table 3 · Valuation Multiple Denominator Breakdown (13,019 Multiples)",
+        "text": "EBITDA (32.0%), Net Income (24.6%), and Revenue (22.4%) account for 79% of all M&A multiples; Book Equity is 9.2% overall (only 2.0% outside FIRE), followed by EBIT (6.4%), Assets (1.9%), Cash Flow (1.8%), and Gross Profit (0.2%).",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 2300,
+        "cohort": "13,019 fairness-opinion multiples (2,300 deals)",
+        "options": [
+          {
+            "label": "EBITDA (32.0% of all M&A multiples)",
+            "pct": 32
+          },
+          {
+            "label": "Net Income / EPS (24.6%)",
+            "pct": 24.6
+          },
+          {
+            "label": "Revenue / Sales (22.4%)",
+            "pct": 22.4
+          },
+          {
+            "label": "Book Value of Equity (9.2% overall; 2.0% outside FIRE)",
+            "pct": 9.2
+          },
+          {
+            "label": "EBIT (6.4%) & Assets (1.9%), Cash Flow (1.8%), Industry/GP (1.7%)",
+            "pct": 6.4
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Tables 4 & 6 · Time Horizon Split & How Omitting DCF Shifts Multiples",
+        "text": "Bankers rely most on Historical/LTM multiples (42.2%) over Current (32.6%) and Forward (25.2%). When no DCF is included (16% of deals), EBITDA drops (33.3% -> 25.9%) and Revenue rises (20.7% -> 30.4%), while forward multiples barely change (25.2% vs. 25.4%).",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 2300,
+        "cohort": "13,019 fairness-opinion multiples (2,300 deals)",
+        "options": [
+          {
+            "label": "Historical / LTM Multiples (42.2%)",
+            "pct": 42.2
+          },
+          {
+            "label": "Current Year Multiples (32.6%)",
+            "pct": 32.6
+          },
+          {
+            "label": "Future / Forward Multiples (25.2%; 25.4% when DCF omitted)",
+            "pct": 25.2
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Peer Selection & Valuation Bias in M&A Fairness Opinions (3,907 Deals / 35,147 Peers)",
+    "url": "https://doi.org/10.1016/j.jfineco.2021.09.006",
+    "date": "October 1, 2022",
+    "panel": "Investment Banking Fairness & M&A Audits",
+    "discipline": "Business, Finance & Accounting",
+    "cohort": "3,907 U.S. M&A deals & 35,147 investment-bank selected peer firms",
+    "source": "Eaton, Guo, Liu & Officer (2022, JFE, 3,907 Deals / 35,147 Peers)",
+    "sourceType": "clearinghouse",
+    "topics": [
+      "Peer Selection",
+      "Fairness Opinions",
+      "M&A Valuation",
+      "FINRA Rule 5150"
+    ],
+    "questions": [
+      {
+        "label": "Product Similarity vs. SIC Codes · 48.6% Outside 4-Digit SIC, Yet 0.158 Text Similarity",
+        "text": "Do M&A bankers select genuine product-market competitors or merely match legacy SIC industry codes?",
+        "type": "evidence",
+        "total": 3907,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "48.6% SIC Mismatch · 63.1% Dual-Bank Overlap",
+          "scoreText": "10-K Similarity: 0.158 vs. 0.038 Random",
+          "verdict": "Genuine Textual Peers Beat Rigid SIC",
+          "tone": "agree",
+          "summary": "Bankers pick ~9 peers/deal; 48.6% exit 4-digit SIC yet Hoberg-Phillips 10-K similarity hits 0.158 vs 0.038 random (R2=0.200 vs 0.113), with 63.1% dual-bank overlap.",
+          "metaRight": "398 Dual-Bank Deals (6.2/8 Overlap)"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Upward Peer-Selection Bias · Peers Are 2.9x Larger with Higher M/B & EV/EBITDA",
+        "text": "Do investment banks tilt M&A comparable peer groups toward larger firms and higher valuation multiples?",
+        "type": "evidence",
+        "total": 3907,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Mkt Cap: $869.3M Peers vs. $297.0M Target (2.9x)",
+          "scoreText": "M/B 2.054 vs 1.701 · EV/EBITDA 10.15 vs 9.31",
+          "verdict": "Systematic Upward Selection Bias",
+          "tone": "agree",
+          "summary": "Selected peers are 2.9x larger than targets ($869M vs $297M), with higher M/B (2.05 vs 1.70), EV/EBITDA (10.15 vs 9.31), and growth (10.3% vs 8.1%, LPM p<0.01).",
+          "metaRight": "35,147 Selected Peers"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Deal Incentives & FINRA Rule 5150 · Buyouts vs. Strategic & Post-2008 Disclosure",
+        "text": "Do deal buyer type (PE buyout vs. strategic) and FINRA Rule 5150 disclosure rules alter peer bias?",
+        "type": "evidence",
+        "total": 3907,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Buyouts Lower Peer M/B (p = 0.030)",
+          "scoreText": "Post-FINRA 5150 (2008+): Higher-Val Peers",
+          "verdict": "Advisor Incentives Shift Peer Quality",
+          "tone": "agree",
+          "summary": "Going-private buyouts select lower M/B peers (p=.030) justifying lower buyout prices, whereas post-FINRA Rule 5150 fairness opinions pick higher-multiple peers.",
+          "metaRight": "Incentive & Regulatory Split"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Real Deal-Pricing Effects · Higher-Multiple Peers Predict +2.4% to +3.8% Bid Premiums",
+        "text": "Does peer-group selection tilt actually move final M&A offer premiums and announcement CARs?",
+        "type": "evidence",
+        "total": 3907,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "+1 SD Peer Mkt Cap -> +3.1% Prem / +3.8% CAR",
+          "scoreText": "+1 SD Peer M/B -> +2.4% Prem / +2.1% CAR",
+          "verdict": "Peer Benchmarks Move Deal Prices",
+          "tone": "agree",
+          "summary": "+1 SD higher peer M/B lifts bid premium +2.4% (p<.05) and target CAR +2.1%. +1 SD peer size lifts premium +3.1% and target CAR +3.8% (p<.01).",
+          "metaRight": "Deal Premium & CAR Regressions"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Survey: Market Risk Premium and Risk-Free Rate Used for 97 Countries in 2026",
+    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6570342",
+    "date": "April 1, 2026",
+    "panel": "European & Global Valuation Practitioners",
+    "discipline": "Business, Finance & Accounting",
+    "cohort": "Finance professors, equity analysts & managers across 97 countries (1,593 emails / 3,637 MRP figures)",
+    "source": "Fernandez, Habibian & Acin (2026, IESE Business School, 3,637 Answers / 97 Countries)",
+    "sourceType": "practitioner",
+    "topics": [
+      "Market Risk Premium",
+      "Risk-Free Rate",
+      "Cost of Equity",
+      "International Valuation"
+    ],
+    "questions": [
+      {
+        "label": "Table 1 · Global 2026 Survey Scope & Practitioners Who Reject ERP (8.2%)",
+        "text": "How many usable Market Risk Premium responses were collected across 97 countries, and how many explicitly reject ERP?",
+        "type": "evidence",
+        "total": 1593,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "3,637 Usable MRP Figures (97 Countries)",
+          "scoreText": "131 (8.2%) Say \"Do Not Use MRP\"",
+          "verdict": "Near-Universal ERP Use (8.2% Reject)",
+          "tone": "agree",
+          "summary": "From 1,593 emails yielding 3,637 country MRP benchmarks, 91.8% actively plug an ERP into valuation, while 131 respondents (8.2%) refuse to use MRP altogether.",
+          "metaRight": "Table 1 · 97 Countries"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Tables 2–4 (Developed Markets) · 2026 MRP, Risk-Free & Required Equity Return (Km)",
+        "text": "What are average 2026 Market Risk Premia (MRP), Risk-Free Rates (Rf), and Total Cost of Equity (Km) in major developed markets?",
+        "type": "evidence",
+        "total": 1593,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "USA: MRP 5.3% / Rf 4.1% -> Km 9.4% (n=1,232)",
+          "scoreText": "UK 9.4% · DE 8.1% · FR 8.6% · JP 8.6% · CH 5.2% · SG 6.8%",
+          "verdict": "Tight ~5% Developed-Market ERP Band",
+          "tone": "agree",
+          "summary": "2026 MRP/Rf/Km: US 5.3/4.1/9.4%, UK 5.3/4.2/9.4%, DE 5.2/2.9/8.1%, FR 5.0/3.5/8.6%, JP 6.3/2.3/8.6%, CH 4.1/1.1/5.2%, SG 4.2/2.6/6.8%.",
+          "metaRight": "Tables 2–4 · Developed Markets"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Tables 2–4 (Emerging Markets) · China, India & Brazil 2026 Cost of Equity",
+        "text": "How do 2026 required equity returns and sovereign risk-free anchors diverge across major emerging markets?",
+        "type": "evidence",
+        "total": 1593,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "China Km 8.1% · India Km 13.3% · Brazil Km 19.8%",
+          "scoreText": "India MRP 6.9% / Rf 6.4% · Brazil Rf 12.9%",
+          "verdict": "Rf Gaps Drive Wide Km Divergence",
+          "tone": "agree",
+          "summary": "2026 MRP/Rf/Km: China (n=24) 5.5%/2.6%/8.1%, India (n=32) 6.9%/6.4%/13.3%, and Brazil (n=61) 6.9%/12.9%/19.8%, driven mainly by local sovereign yields.",
+          "metaRight": "Tables 2–4 · Emerging Markets"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Tables 5–6 · U.S. 11-Year Evolution (2015–2026): Flat ERP, Rising Rates",
+        "text": "Did higher post-2022 U.S. interest rates squeeze the Equity Risk Premium or push total required equity returns higher?",
+        "type": "evidence",
+        "total": 1232,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "USA Rf 2.4% (2015) / 1.8% (2021) -> 4.1% (2026)",
+          "scoreText": "MRP 5.5%->5.3% · Total Km 7.9%->7.3%->9.4%",
+          "verdict": "Total Required Return Rose +2.1pp Since 2021",
+          "tone": "agree",
+          "summary": "U.S. MRP stayed stable (5.5% in 2015/2021, 5.7% in 2023, 5.3% in 2026) while Rf jumped from 1.8% to 4.1%, lifting total U.S. cost of equity Km from 7.3% to 9.4%.",
+          "metaRight": "Tables 5–6 · 2015–2026 Panel"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Do Executions Lower Homicide Rates?: The Views of Leading Criminologists (2008 vs. 1996)",
+    "url": "https://scholarlycommons.law.northwestern.edu/jclc/vol99/iss2/4/",
+    "date": "January 1, 2009",
+    "panel": "Leading Criminologists",
+    "discipline": "Sociology, Criminology & Anthropology",
+    "cohort": "ASC Fellows, Sutherland Award winners & 1997+ ASC presidents (N = 79, 84% response; vs. 1996 N = 67)",
+    "source": "Radelet & Lacock (2009, Journal of Criminal Law & Criminology, N = 79 Experts)",
+    "sourceType": "academic",
+    "topics": [
+      "Capital Punishment",
+      "Deterrence",
+      "Criminology",
+      "Homicide"
+    ],
+    "questions": [
+      {
+        "label": "App. Q1 (Gallup Wording) · Does the Death Penalty Deter Murder & Lower Homicide Rates? (n = 76)",
+        "text": "88.2% of top criminologists answer No (4 Yes, 67 No, 5 No opinion; 94.3% No excluding no opinion) — consistent with 83.6% No in 1996 (vs. 64% No in Gallup 2006 public polling).",
+        "consensus": {
+          "sa": 0,
+          "a": 4,
+          "u": 5,
+          "d": 0,
+          "sd": 67,
+          "no": 0,
+          "p_sa": 0,
+          "p_a": 5.3,
+          "p_u": 6.6,
+          "p_d": 0,
+          "p_sd": 88.2,
+          "p_no": 0,
+          "total": 76,
+          "maj": "Strong Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "App. Q2 · Abolishing the Death Penalty Would NOT Significantly Affect State Murder Rates (n = 77)",
+        "text": "87.0% believe abolition would have no significant effect on state murder rates (26 sure true, 41 think true, 2 no idea, 4 think false, 4 sure false), virtually identical to 86.5% in 1996.",
+        "consensus": {
+          "sa": 26,
+          "a": 41,
+          "u": 2,
+          "d": 4,
+          "sd": 4,
+          "no": 0,
+          "p_sa": 33.8,
+          "p_a": 53.2,
+          "p_u": 2.6,
+          "p_d": 5.2,
+          "p_sd": 5.2,
+          "p_no": 0,
+          "total": 77,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "App. Q3 · States With Death Penalty Have Lower Murder Rates Than Neighboring Non-DP States (n = 75)",
+        "text": "74.7% reject this claim as false (2 sure true, 5 think true, 12 no idea, 30 think false, 26 sure false), vs. 79.1% false in 1996; actual 2007 homicide rate in DP states was 42% higher than non-DP states.",
+        "consensus": {
+          "sa": 2,
+          "a": 5,
+          "u": 12,
+          "d": 30,
+          "sd": 26,
+          "no": 0,
+          "p_sa": 2.7,
+          "p_a": 6.7,
+          "p_u": 16,
+          "p_d": 40,
+          "p_sd": 34.7,
+          "p_no": 0,
+          "total": 75,
+          "maj": "Strong Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "App. Q4–Q5 · Death Penalty Politics: Symbolic Toughness (90.9%) & Policy Distraction (75.4%)",
+        "text": "90.9% say politicians support capital punishment symbolically to appear tough on crime (18 totally + 52 largely accurate, 5 inaccurate, 2 not sure, n = 77), and 75.4% (86.6% ex-not-sure) say debates distract from real crime solutions.",
+        "consensus": {
+          "sa": 18,
+          "a": 52,
+          "u": 2,
+          "d": 4,
+          "sd": 1,
+          "no": 0,
+          "p_sa": 23.4,
+          "p_a": 67.5,
+          "p_u": 2.6,
+          "p_d": 5.2,
+          "p_sd": 1.3,
+          "p_no": 0,
+          "total": 77,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "App. Q7–Q8 · Stronger Deterrent Than Long Prison Sentences & Empirical Support Rating (n = 74–75)",
+        "text": "90.5% disagree the death penalty has been a stronger deterrent than life/long prison over 30 years (2 SA, 5 A, 34 D, 33 SD), and 94.7% rate empirical support as Weak (42) or No Support (29) vs. Strong (1) or Moderate (3).",
+        "consensus": {
+          "sa": 2,
+          "a": 5,
+          "u": 0,
+          "d": 34,
+          "sd": 33,
+          "no": 0,
+          "p_sa": 2.7,
+          "p_a": 6.8,
+          "p_u": 0,
+          "p_d": 45.9,
+          "p_sd": 44.6,
+          "p_no": 0,
+          "total": 74,
+          "maj": "Strong Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "App. Q9–Q12 · Summary Consensus + Execution Frequency, Celerity & Brutalization (n = 69–77)",
+        "text": "Summary Q12 (n=77): 89.6% (69) say executions have \"not much effect\" on others vs. 2.6% (2) deters others and 7.8% (6) not sure; experts also reject more frequent executions (91.7% D), faster execution celerity (87.6% D), and brutalization (81.2% D).",
+        "consensus": {
+          "sa": 0,
+          "a": 2,
+          "u": 6,
+          "d": 0,
+          "sd": 69,
+          "no": 0,
+          "p_sa": 0,
+          "p_a": 2.6,
+          "p_u": 7.8,
+          "p_d": 0,
+          "p_sd": 89.6,
+          "p_no": 0,
+          "total": 77,
+          "maj": "Strong Disagree"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Psychological Barriers to Evolutionary Psychology: Ideology & Human Nature (SESP Survey)",
+    "url": "https://doi.org/10.1037/arc0000049",
+    "date": "November 15, 2018",
+    "panel": "SESP Social Psychologists",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "Established non-evolutionary experimental social psychologists (SESP, N = 335, 37.2% response)",
+    "source": "Buss & von Hippel (2018, Archives of Scientific Psychology, N = 335 SESP Scholars)",
+    "sourceType": "academic",
+    "topics": [
+      "Evolutionary Psychology",
+      "Ideological Diversity",
+      "Social Psychology",
+      "Scientific Bias"
+    ],
+    "questions": [
+      {
+        "label": "Ideological Skew",
+        "text": "Voted Obama vs. Romney (98.7% of 309 two-party voters; >95% left of center)",
+        "type": "categorical",
+        "total": 309,
+        "options": [
+          {
+            "label": "Obama / Left-of-Center",
+            "pct": 98.7
+          },
+          {
+            "label": "Romney / Conservative",
+            "pct": 1.3
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Figure 2 & Table 1 (Model 1) · Acceptance of Biological Evolution vs. Evolved Social Mind",
+        "text": "Do social psychologists accept Darwinian evolution in biology equally as much as its application to the human mind?",
+        "type": "evidence",
+        "total": 335,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Biology -> Mind Slope B = 0.553 (Beta = 0.336, p < .001)",
+          "scoreText": "Near-Uniform Biology Acceptance, Split on Mind",
+          "verdict": "Uniform on Body, Divided on Mind",
+          "tone": "mixed",
+          "summary": "SESP scholars almost uniformly affirm Darwinian biology and deny humans are exempt, yet divide sharply on whether Darwinian selection shaped social attitudes.",
+          "metaRight": "Fig 2 & Table 1 Model 1 · N = 335"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 1 (Model 2) · Which \"Hot-Button\" Beliefs Predict Acceptance of Evolutionary Psychology?",
+        "text": "Controlling for acceptance of Darwinian biology, which human-nature discomforts predict skepticism toward evolutionary psychology?",
+        "type": "evidence",
+        "total": 335,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Hormones Beta=.22*** · Beauty .20** · Violence .14*",
+          "scoreText": "Genetic Sex Diff p=.14 · Faithfulness p=.48 (ns)",
+          "verdict": "Hormones, Beauty & Violence Drive Split",
+          "tone": "agree",
+          "summary": "Accepting hormone effects (Beta=.221***), universal beauty standards (.201**), and innate violence (.138*) uniquely predict EP endorsement beyond Darwinian biology.",
+          "metaRight": "Table 1 Model 2 · Hierarchical OLS"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Figures 5–6 · Ideology Correlation & Perceived Social Harm of Reporting Sex Differences",
+        "text": "Does left-leaning political ideology correlate with rejecting biological sex-difference hypotheses or fearing their publication?",
+        "type": "evidence",
+        "total": 335,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "3 Sex-Diff Items vs. Conservatism: r = .178–.240***",
+          "scoreText": "Overall EP vs. Ideology: ns (Heterogeneous Far-Left)",
+          "verdict": "Far-Left Zeroing & Reporting Caution",
+          "tone": "mixed",
+          "summary": "Overall EP belief is uncorrelated with ideology, yet far-left scholars rate sex-difference items impossible (r=.178–.240***) or harmful if reported.",
+          "metaRight": "Figs 5–6 · N = 335"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "AMS Meteorologists & Atmospheric Scientists on Climate Change (2016, N = 4,092)",
+    "url": "https://www.climateadvocacylab.org/wp-content/uploads/2026/06/AMS_Member_Survey_Report_2016.pdf",
+    "date": "March 1, 2016",
+    "panel": "American Meteorological Society (AMS)",
+    "discipline": "Engineering, Energy & Climate Policy",
+    "cohort": "American Meteorological Society professional members (N = 4,092, 53.3% participation)",
+    "source": "Maibach et al. (2016, George Mason / AMS Member Survey, N = 4,092)",
+    "sourceType": "academic",
+    "topics": [
+      "Climate Change",
+      "Meteorology",
+      "Attribution",
+      "Local Climate Impacts"
+    ],
+    "questions": [
+      {
+        "label": "Q1 · Is Climate Change Happening? (N = 4,092)",
+        "text": "96% of AMS members agree climate change (as defined by AMS) is happening, with 89% extremely or very sure; only 1% think it is not happening and 3% don't know.",
+        "consensus": {
+          "sa": 3642,
+          "a": 286,
+          "u": 123,
+          "d": 41,
+          "sd": 0,
+          "no": 0,
+          "p_sa": 89,
+          "p_a": 7,
+          "p_u": 3,
+          "p_d": 1,
+          "p_sd": 0,
+          "p_no": 0,
+          "total": 4092,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q2 · Anthropogenic Causation Over the Past 50 Years (N = 4,092)",
+        "text": "67% attribute climate change mostly/largely to human activity (29% 81–100% + 38% 61–80%), 14% say roughly equal human and natural, 12% say mostly/largely natural (7%+5%), and 7% don't know or say not happening.",
+        "consensus": {
+          "sa": 1187,
+          "a": 1555,
+          "u": 859,
+          "d": 286,
+          "sd": 205,
+          "no": 0,
+          "p_sa": 29,
+          "p_a": 38,
+          "p_u": 21,
+          "p_d": 7,
+          "p_sd": 5,
+          "p_no": 0,
+          "total": 4092,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Observed Local Climate Change",
+        "text": "74% report local climate changed over past 50 yrs vs. 11% No & 15% Don't Know",
+        "type": "categorical",
+        "total": 4092,
+        "options": [
+          {
+            "label": "Local Climate Changed",
+            "pct": 74
+          },
+          {
+            "label": "No / Don't Know",
+            "pct": 26
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Q4 · How Much Additional Climate Change Can Global Mitigation Avert (Next 50 Yrs)?",
+        "text": "AMS members split cautiously on mitigation ceiling: 18% say a large amount or almost all additional climate change can be averted, 42% moderate, 25% small, 9% almost none, and 6% don't know.",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 4092,
+        "cohort": "AMS members (N = 4,092)",
+        "options": [
+          {
+            "label": "Moderate Amount Can Be Averted (42%)",
+            "pct": 42
+          },
+          {
+            "label": "Small Amount Can Be Averted (25%)",
+            "pct": 25
+          },
+          {
+            "label": "Large Amount or Almost All Can Be Averted (18%)",
+            "pct": 18
+          },
+          {
+            "label": "Almost None Can Be Averted (9%) & Don't Know (6%)",
+            "pct": 9
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Q5 · Five-Year Opinion Shift & Drivers of Greater Certainty (17% Shifted)",
+        "text": "Among the 17% of AMS members whose view shifted over the prior five years, 87% grew more convinced climate change is happening — citing new peer-reviewed science (66%), scientific community certainty (48%), and personal evidence (46%).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 696,
+        "cohort": "AMS members whose views changed (17% of N = 4,092)",
+        "options": [
+          {
+            "label": "Became More Convinced Climate Change Is Happening (87% of shifters)",
+            "pct": 87
+          },
+          {
+            "label": "Key Driver: New Peer-Reviewed Climate Science (66%)",
+            "pct": 66
+          },
+          {
+            "label": "Key Driver: Scientific Community Certainty (48%) & Personal Evidence (46%)",
+            "pct": 48
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Tropical Cyclones & Climate Change Assessment: Author Votes on +2°C Projections",
+    "url": "https://repository.library.noaa.gov/view/noaa/29916/noaa_29916_DS1.pdf",
+    "date": "March 1, 2020",
+    "panel": "WMO Tropical Cyclone Specialists",
+    "discipline": "Engineering, Energy & Climate Policy",
+    "cohort": "WMO/WWRP Task Team of 11 international hurricane & typhoon scientists",
+    "source": "Knutson et al. (2020, BAMS Part II Assessment, N = 11 Author Votes)",
+    "sourceType": "academic",
+    "topics": [
+      "Tropical Cyclones",
+      "Hurricanes",
+      "Climate Projections",
+      "Atmospheric Science"
+    ],
+    "questions": [
+      {
+        "label": "Medium-to-High Author Confidence",
+        "text": "10/11 (90.9%) authors hold medium-to-high confidence in higher global TC intensity",
+        "type": "categorical",
+        "total": 11,
+        "options": [
+          {
+            "label": "Medium-to-High Confidence (10/11)",
+            "pct": 90.9
+          },
+          {
+            "label": "Lower / Mixed (1/11)",
+            "pct": 9.1
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Projection 2 · Near-Storm Tropical Cyclone Precipitation Rates (+14% Median at +2°C)",
+        "text": "Will global tropical cyclone rainfall rates rise substantially under +2°C anthropogenic warming?",
+        "type": "evidence",
+        "total": 11,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Median Projected Gain: +14% Rain Rate at +2°C",
+          "scoreText": "At Least Medium-to-High Author Confidence",
+          "verdict": "Medium-to-High Confidence in Increase",
+          "tone": "agree",
+          "summary": "Authors hold medium-to-high confidence global TC precipitation rates will rise (median +14% at +2°C), scaling closely with atmospheric water vapor.",
+          "metaRight": "Knutson et al. (2020) · N = 11 Authors"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Projection 4 · Share of Storms Reaching Category 4–5 Intensity (+13% Median Proportion)",
+        "text": "Will a higher fraction of global tropical cyclones reach major Category 4–5 intensity at +2°C?",
+        "type": "evidence",
+        "total": 11,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Median Category 4–5 Share Change: +13% at +2°C",
+          "scoreText": "Almost All Models Project Increase (Med-High Conf)",
+          "verdict": "Higher Cat 4–5 Share Likely (Freq Mixed)",
+          "tone": "agree",
+          "summary": "Almost all models project a higher Category 4–5 share (+13% median) with medium-to-high confidence, though absolute Cat 4–5 counts are lower confidence.",
+          "metaRight": "Proportion vs. Absolute Count"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Models vs. Author Confidence",
+        "text": "7/11 (63.6%) authors limit confidence to low-to-medium despite 22/27 models projecting fewer TCs",
+        "type": "categorical",
+        "total": 11,
+        "options": [
+          {
+            "label": "Low-to-Medium Author Confidence (7/11)",
+            "pct": 63.6
+          },
+          {
+            "label": "Higher Confidence (4/11)",
+            "pct": 36.4
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Did an Anthropocene Geological Epoch Begin Around 1950? (AWG vs. ICS SQS Split)",
+    "url": "https://quaternary.stratigraphy.org/working-groups/anthropocene",
+    "date": "March 5, 2024",
+    "panel": "ICS Stratigraphy & Anthropocene Panels",
+    "discipline": "Physics & Natural Sciences",
+    "cohort": "Anthropocene Working Group (N = 33, 2019) vs. ICS Subcommission on Quaternary Stratigraphy (N = 18, 2024)",
+    "source": "AWG Binding Vote (2019) & ICS SQS Formal Ballot via CBC/NYT (2024)",
+    "sourceType": "academic",
+    "topics": [
+      "Anthropocene",
+      "Stratigraphy",
+      "Geology",
+      "Active Scientific Split"
+    ],
+    "questions": [
+      {
+        "label": "AWG Binding Vote (2019, N = 33) · Treat Anthropocene as Formal Chronostratigraphic Epoch (1952 Base)",
+        "text": "With 97% turnout (33/34), the specialist Anthropocene Working Group voted 29 in favour (88%) to 4 against (12%, 0 abstentions) on both formalizing the Anthropocene and placing its GSSP base at mid-20th-century plutonium fallout (Crawford Lake, Canada).",
+        "consensus": {
+          "sa": 29,
+          "a": 0,
+          "u": 0,
+          "d": 0,
+          "sd": 4,
+          "no": 0,
+          "p_sa": 88,
+          "p_a": 0,
+          "p_u": 0,
+          "p_d": 0,
+          "p_sd": 12,
+          "p_no": 0,
+          "total": 33,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "ICS SQS Formal Rejection Vote (March 2024, N = 18) · Reject Proposed Anthropocene Epoch",
+        "text": "The governing Subcommission on Quaternary Stratigraphy formally rejected the AWG Crawfordian/Anthropocene Epoch proposal: 4 in favour (22.2%), 2 abstentions (11.1%), and 12 against (66.7%).",
+        "consensus": {
+          "sa": 4,
+          "a": 0,
+          "u": 2,
+          "d": 0,
+          "sd": 12,
+          "no": 0,
+          "p_sa": 22.2,
+          "p_a": 0,
+          "p_u": 11.1,
+          "p_d": 0,
+          "p_sd": 66.7,
+          "p_no": 0,
+          "total": 18,
+          "maj": "Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Active Institutional Split · Specialist Working Group (88% Yes) vs. Governing SQS (67% No)",
+        "text": "What is the official geological status after the 2024 Subcommission on Quaternary Stratigraphy vote?",
+        "type": "evidence",
+        "total": 51,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "AWG 29–4 Yes (88%) vs. SQS 12–4–2 No (67%)",
+          "scoreText": "Holocene Remains Official Geological Epoch",
+          "verdict": "Active Institutional Split (Proposal Rejected)",
+          "tone": "mixed",
+          "summary": "Specialist AWG stratigraphers backed a 1950s Anthropocene Epoch 29–4 (88%), but governing SQS rejected formal ratification 12–4–2, keeping the Holocene official.",
+          "metaRight": "Contested Scientific Split · proposition_id: anthropocene_epoch"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Developing a Just 15-Minute City Framework: Delphi Panel of Urban Experts (2026)",
+    "url": "https://doi.org/10.1080/17535069.2026.2714273",
+    "date": "August 17, 2026",
+    "panel": "Urban Planning & Walkability Delphis",
+    "discipline": "Public Policy & Governance",
+    "cohort": "Urban research academics & practitioners (N = 11 Round 1 / N = 8 Round 2; 109 papers & 98 city docs)",
+    "source": "Mahmoudpour, Shirazi & Keivani (2026, Urban Research & Practice, N = 11 Delphi Experts)",
+    "sourceType": "academic",
+    "topics": [
+      "15-Minute City",
+      "Urban Planning",
+      "Spatial Justice",
+      "Delphi Consensus"
+    ],
+    "questions": [
+      {
+        "label": "Consensus Framework Structure · 4 Principles, 11 Criteria & 24 Indicators (>=80% Threshold)",
+        "text": "What framework did urban planning experts converge upon for a socially just 15-minute city?",
+        "type": "evidence",
+        "total": 11,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "4 Principles · 11 Criteria · 24 Indicators",
+          "scoreText": "From 109 Papers & 98 Policies Across 5 Cities",
+          "verdict": "Proximity Alone Fails Without Justice Metrics",
+          "tone": "agree",
+          "summary": "Experts agreed (>=80%) on 4 principles, 11 criteria, and 24 indicators integrating land-use mix and social/distributional equity alongside physical proximity.",
+          "metaRight": "2-Round Delphi (2025–2026)"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Round 1–2 Criterion Retention vs. Elimination (>=80% Consensus Threshold)",
+        "text": "In Round 1 (N = 11), Criterion 1.3 (91%) and Criterion 2.1 (91%) achieved strong consensus while Criterion 1.2 scored 64% and was eliminated; in Round 2 (N = 8), re-grouped equity criteria reached 86% and 96% importance.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 11,
+        "cohort": "urban planning Delphi panel (N = 8–11)",
+        "options": [
+          {
+            "label": "Moved Equity Criteria Rated Essential in Round 2 (96% & 86% Importance)",
+            "pct": 96
+          },
+          {
+            "label": "Criterion 1.3 & Criterion 2.1 Cleared Round 1 (91% Consensus Each)",
+            "pct": 91
+          },
+          {
+            "label": "Criterion 1.2 Eliminated Below 80% Cutoff (64% in Round 1)",
+            "pct": 64
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Panel Re-Prioritization · 7/11 Experts Elevated Equity Criteria into Core Principle 1",
+        "text": "Did panellists treat social equity as secondary or foundational to 15-minute city design?",
+        "type": "evidence",
+        "total": 11,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "7/11 (64%) Moved Justice Into Principle 1",
+          "scoreText": "86% & 96% Importance in Round 2",
+          "verdict": "Equity Elevated Into Primary Design Rule",
+          "tone": "agree",
+          "summary": "64% (7/11) recommended moving two justice criteria from Principle 3 into core Principle 1, where they reached 86% and 96% Round 2 consensus.",
+          "metaRight": "Mahmoudpour et al. (2026)"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Neighborhood Walkability Indicators for Older Adults: 4-Round Expert Delphi",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11652456/",
+    "date": "September 3, 2024",
+    "panel": "Urban Planning & Walkability Delphis",
+    "discipline": "Public Policy & Governance",
+    "cohort": "Aging epidemiology & health geography Delphi experts (N = 20–28 per round across 4 rounds)",
+    "source": "DGEpi Aging & Health Geography Delphi (2024, Journal of Urban Health, PMC11652456)",
+    "sourceType": "academic",
+    "topics": [
+      "Walkability",
+      "Urban Design",
+      "Healthy Aging",
+      "Delphi Consensus"
+    ],
+    "questions": [
+      {
+        "label": "Delphi Consensus Output · 72 Validated Neighborhood Walkability Indicators Across 3 Domains",
+        "text": "Which spatial domains define neighborhood walkability for older adults across expert consensus?",
+        "type": "evidence",
+        "total": 28,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "72 Consensus Indicators Across 3 Categories",
+          "scoreText": "3 Main Rounds + Round 4 Frailty Stratification",
+          "verdict": "Multidimensional Accessibility Consensus",
+          "tone": "agree",
+          "summary": "20–28 experts agreed on 72 indicators spanning Built Environment & Transport, Accessibility & Meeting Places, and Attractiveness & Sense of Security.",
+          "metaRight": "PMC11652456 · N = 20–28/Round"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Frailty-Sensitive Indicators",
+        "text": "35 of 72 consensus walkability indicators (48.6%) require adjustment by functional frailty status",
+        "type": "categorical",
+        "total": 72,
+        "options": [
+          {
+            "label": "Requires Frailty Adjustment (35/72)",
+            "pct": 48.6
+          },
+          {
+            "label": "Universal Across Frailty Levels (37/72)",
+            "pct": 51.4
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Beyond Sheer Density · Micro-Infrastructure, Service Mix & Slower Signal Timings",
+        "text": "Is high residential density alone enough to make neighborhoods walkable for older populations?",
+        "type": "evidence",
+        "total": 28,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Service Mix + Crossings + Benches Required",
+          "scoreText": "Ramps, Footpaths & Security Co-Essential",
+          "verdict": "Micro-Design & Mix Essential Beyond Density",
+          "tone": "agree",
+          "summary": "Experts highlight diverse local services, dense footpaths, low-gradient ramps, slower-walking traffic signals, benches, and perceived safety beyond raw density.",
+          "metaRight": "J. Urban Health (2024)"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "IAU 2006 General Assembly Formal Vote on Defining \"Planet\" & Reclassifying Pluto",
+    "url": "https://en.wikipedia.org/wiki/IAU_definition_of_planet",
+    "date": "August 24, 2006",
+    "panel": "IAU General Assembly Astronomers",
+    "discipline": "Physics & Natural Sciences",
+    "cohort": "International Astronomical Union 26th General Assembly voters in Prague (N = 424 of ~9,000 members)",
+    "source": "IAU 26th General Assembly Official Ballots (2006, Prague, N = 424)",
+    "sourceType": "academic",
+    "topics": [
+      "Planetary Science",
+      "Astronomy",
+      "Pluto",
+      "Scientific Taxonomy"
+    ],
+    "questions": [
+      {
+        "label": "Resolution 5A & Attendance · 3-Category Dynamical \"Orbital Clearing\" Planet Definition",
+        "text": "How did the IAU formalize the dynamical definition of a planet, and what fraction of members voted?",
+        "type": "evidence",
+        "total": 424,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Res. 5A Near-Unanimous (424 Voters / ~9,000 IAU)",
+          "scoreText": "<5% Member Turnout at Closing Plenary",
+          "verdict": "Adopted Dynamically, Contested Over Turnout",
+          "tone": "agree",
+          "summary": "424 astronomers (<5% of ~9,000 IAU members) passed Resolution 5A near-unanimously, requiring a body to orbit the Sun, be round, and clear its orbital neighborhood.",
+          "metaRight": "Prague · Aug 24, 2006"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Keep Dwarf Planets Inside \"Planet\"",
+        "text": "91 votes (~21.5%) backed amendment keeping Pluto/dwarf planets inside a broader \"planet\" class",
+        "type": "categorical",
+        "total": 424,
+        "options": [
+          {
+            "label": "In Favour of Umbrella Amendment (91)",
+            "pct": 21.5
+          },
+          {
+            "label": "Opposed / Separated Categories (~333)",
+            "pct": 78.5
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Resolution 6A · Reclassify Pluto as a Dwarf Planet & Trans-Neptunian Prototype (237–157–30)",
+        "text": "IAU members approved Resolution 6A stripping Pluto of major-planet status by 237 in favour (55.9%), 157 against (37.0%), and 30 abstentions (7.1%) — a 60.2% share among non-abstainers.",
+        "consensus": {
+          "sa": 237,
+          "a": 0,
+          "u": 30,
+          "d": 0,
+          "sd": 157,
+          "no": 0,
+          "p_sa": 55.9,
+          "p_a": 0,
+          "p_u": 7.1,
+          "p_d": 0,
+          "p_sd": 37,
+          "p_no": 0,
+          "total": 424,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Resolution 6B · Name the New Trans-Neptunian Class \"Plutonian Objects\" (Defeated 186–183)",
+        "text": "Resolution 6B proposing the name \"plutonian objects\" was narrowly defeated 186 against (50.4%) to 183 in favour (49.6%), and a request for a re-vote was rejected.",
+        "consensus": {
+          "sa": 183,
+          "a": 0,
+          "u": 0,
+          "d": 0,
+          "sd": 186,
+          "no": 0,
+          "p_sa": 49.6,
+          "p_a": 0,
+          "p_u": 0,
+          "p_d": 0,
+          "p_sd": 50.4,
+          "p_no": 0,
+          "total": 369,
+          "maj": "Disagree"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "First Contact & Active SETI (METI) Governance: Who Should Decide Earth's Reply? (N = 2,000)",
+    "url": "https://arxiv.org/html/2007.13515v2",
+    "date": "September 5, 2019",
+    "panel": "SETI / METI Governance Survey",
+    "discipline": "Physics & Natural Sciences",
+    "cohort": "Representative UK adults (N = 2,000, weighted via Survation, Sept 2019)",
+    "source": "Gertz / arXiv:2007.13515v2 & Survation Poll (2020, N = 2,000 UK Adults)",
+    "sourceType": "clearinghouse",
+    "topics": [
+      "SETI",
+      "METI",
+      "First Contact",
+      "Science Governance"
+    ],
+    "questions": [
+      {
+        "label": "Question 2 · Referendum Vote: Initiate Contact After an Unambiguous Extraterrestrial Signal?",
+        "text": "Asked how they would vote in a planet-wide referendum upon detecting an unambiguous alien signal, 56% say vote to initiate contact vs. 13% vote against (10% would not vote, 21% don't know) — a 4.3:1 pro-contact margin.",
+        "consensus": {
+          "sa": 1120,
+          "a": 0,
+          "u": 620,
+          "d": 0,
+          "sd": 260,
+          "no": 0,
+          "p_sa": 56,
+          "p_a": 0,
+          "p_u": 31,
+          "p_d": 0,
+          "p_sd": 13,
+          "p_no": 0,
+          "total": 2000,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Question 1 · Preferred Decision-Maker for Humanity's First-Contact Response (N = 2,000)",
+        "text": "Asked who should decide humanity's reply, the largest share trust a team of scientists (39%) ahead of elected representatives (15%), a planet-wide referendum (11%), citizens' assembly (11%), and don't know (23%).",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 2000,
+        "cohort": "representative UK adults (N = 2,000, Survation)",
+        "options": [
+          {
+            "label": "Team of Scientists (39%)",
+            "pct": 39
+          },
+          {
+            "label": "Don't Know (23%)",
+            "pct": 23
+          },
+          {
+            "label": "Elected Representatives (15%)",
+            "pct": 15
+          },
+          {
+            "label": "Planet-Wide Referendum (11%)",
+            "pct": 11
+          },
+          {
+            "label": "Citizens' Assembly of Randomly Selected Adults (11%)",
+            "pct": 11
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "The Hubble Tension Statistical Audit: Error-Bar Underestimation Across 216 Measurements",
+    "url": "https://arxiv.org/pdf/2311.18443",
+    "date": "December 1, 2023",
+    "panel": "Cosmology & Astrophysics Evidence Audits",
+    "discipline": "Physics & Natural Sciences",
+    "cohort": "Statistical audit of 216 published Hubble constant (H0) measurements (2012–2022)",
+    "source": "Wang, López-Corredoira & Wei (2023, MNRAS Preprint / arXiv:2311.18443, 216 Measurements)",
+    "sourceType": "clearinghouse",
+    "topics": [
+      "Hubble Tension",
+      "Cosmology",
+      "Meta-Analysis",
+      "Systematic Error"
+    ],
+    "questions": [
+      {
+        "label": "Error-Bar Recalibration (2012–2022) · Nominal 5σ Tension Shrinks to 3.0σ Gaussian Equivalent",
+        "text": "Do quoted uncertainties across 2012–2022 H0 measurements follow true Gaussian statistics?",
+        "type": "evidence",
+        "total": 216,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "5σ Nominal -> 3.0σ Equivalent (x_eq = 0.72 x^0.88)",
+          "scoreText": "CMB 67.4±0.5 vs. Cepheid–SN Ia 73.04±1.04",
+          "verdict": "Prevalent Error-Bar Underestimation",
+          "tone": "mixed",
+          "summary": "Deviations across 216 H0 measurements exceed quoted errors (x_eq = 0.72 x^0.88), shrinking the headline 5σ CMB vs distance-ladder gap to ~3.0σ Gaussian equivalent.",
+          "metaRight": "arXiv:2311.18443 · 216 Measurements"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Independent Historical Calibration (1976–2019) · Effective Tension Drops to 2.25σ",
+        "text": "What is the equivalent significance when calibrating error-bar underestimation on independent 1976–2019 data?",
+        "type": "evidence",
+        "total": 216,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "5σ -> 2.25σ (4.4σ -> 2.1σ · 6.0σ -> 2.5σ)",
+          "scoreText": "Calibrated on Independent 1976–2019 H0 Sample",
+          "verdict": "Insufficient for 5σ New-Physics Claim Alone",
+          "tone": "mixed",
+          "summary": "Applying the independent 1976–2019 error-bar recalibration reduces nominal 5σ tension to 2.25σ (and 6.0σ to 2.5σ), pointing to unmodeled systematic errors.",
+          "metaRight": "Independent Baseline Calibration"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Bimodal Partition Test · Splitting at H0 = 71 Restores Gaussianity Within Both Blocks",
+        "text": "Are post-2012 H0 results noisy scatter around one value or two distinct methodological clusters?",
+        "type": "evidence",
+        "total": 216,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "H0 < 71 vs. H0 >= 71 km/s/Mpc: Both Gaussian",
+          "scoreText": "No Outliers Removed Within Either Subsample",
+          "verdict": "Two-Cluster Systematic Split Confirmed",
+          "tone": "agree",
+          "summary": "Partitioning at H0 = 71 yields Gaussian-compatible errors inside both early-CMB and local-ladder blocks without outlier pruning, evidencing systematic divergence.",
+          "metaRight": "Bimodality & Systematics Audit"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Do Higher Public Debt Levels Reduce Economic Growth? Meta-Analysis of 48 Studies",
+    "url": "https://wiiw.ac.at/do-higher-public-debt-levels-reduce-economic-growth-dlp-5976.pdf",
+    "date": "November 1, 2021",
+    "panel": "Macroeconomic Meta-Analyses",
+    "discipline": "Economics",
+    "cohort": "Meta-analysis of 48 primary empirical studies (826 debt-growth estimates)",
+    "source": "Heimberger (2021/2023, wiiw WP 211 / J. Econ. Surveys, 48 Studies / 826 Estimates)",
+    "sourceType": "clearinghouse",
+    "topics": [
+      "Public Debt",
+      "Economic Growth",
+      "Reinhart-Rogoff",
+      "Publication Bias"
+    ],
+    "questions": [
+      {
+        "label": "Unweighted Raw Average · +10pp Public Debt/GDP Maps to -0.15pp Annual Growth Before Bias Controls",
+        "text": "What does the raw, unadjusted empirical literature report for the correlation between public debt and growth?",
+        "type": "evidence",
+        "total": 48,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Raw Mean: -0.15pp Growth per +10pp Debt/GDP",
+          "scoreText": "826 Estimates Across 48 Primary Studies",
+          "verdict": "Modest Negative Correlation in Raw Data",
+          "tone": "agree",
+          "summary": "Across 826 reported estimates in 48 studies, a naive unweighted average shows +10pp public debt/GDP associated with -0.15pp annual GDP growth.",
+          "metaRight": "Unadjusted Meta-Sample · N = 48 Studies"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Publication Bias & Endogeneity Correction · Average Zero Effect Cannot Be Ruled Out",
+        "text": "Does a negative causal debt-on-growth effect survive publication bias and reverse-causality corrections?",
+        "type": "evidence",
+        "total": 48,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Bias + Endogeneity Adjusted -> Consistent With Zero",
+          "scoreText": "Null/Positive Results Under-Reported in Journals",
+          "verdict": "No Robust Average Causal Drag After Bias Controls",
+          "tone": "disagree",
+          "summary": "Studies under-report null/positive results, and adjusting for publication bias plus endogeneity (crises cutting growth & raising debt) leaves zero effect.",
+          "metaRight": "Funnel Asymmetry & IV/Endogeneity Audit"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Reinhart–Rogoff 90% Debt Threshold Test · Meta-Regression Refutes Uniform Magic Cutoff",
+        "text": "Does empirical evidence confirm a universal 90% (or 100%) public-debt-to-GDP growth cliff?",
+        "type": "evidence",
+        "total": 48,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "90% \"Magic Threshold\" Empirical Support: Refuted",
+          "scoreText": "Endogenous Threshold Estimates Show No Uniform Cliff",
+          "verdict": "90% Threshold Claim Refuted",
+          "tone": "strong-disagree",
+          "summary": "Meta-regression of endogenously estimated thresholds refutes any universal 90% or 100% debt/GDP tipping point: past 90% findings hinge on flawed choices.",
+          "metaRight": "Threshold Meta-Regression · wiiw WP 211"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Do Citizens Care About Government Debt? Survey Experiments on Budget Trade-Offs (4 Countries)",
+    "url": "https://doi.org/10.1111/1475-6765.12505",
+    "date": "February 1, 2023",
+    "panel": "Fiscal Opinion & Political Experiments",
+    "discipline": "Political Science & IR",
+    "cohort": "Split-sample & conjoint survey experiments in Germany, Italy, Spain & UK",
+    "source": "Bremer & Bürgisser (2023, European Journal of Political Research, 4-Country Experiments)",
+    "sourceType": "clearinghouse",
+    "topics": [
+      "Government Debt",
+      "Fiscal Consolidation",
+      "Austerity",
+      "Public Opinion"
+    ],
+    "questions": [
+      {
+        "label": "Support Debt Reduction (Unconstrained)",
+        "text": "73% support fiscal consolidation when trade-offs are omitted (68% left vs. 78% right)",
+        "type": "categorical",
+        "total": 4800,
+        "options": [
+          {
+            "label": "Support Debt Reduction",
+            "pct": 73
+          },
+          {
+            "label": "Neutral or Oppose",
+            "pct": 27
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Trade-Off Collapse · Support Drops Under Spending Cuts (50%) & Plummets Under Tax Hikes (33%)",
+        "text": "Making fiscal trade-offs explicit collapses consolidation majorities: support drops 23pp to 50% when paired with spending cuts, and plunges 40pp to just 33% when funded by tax increases.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 4800,
+        "cohort": "4-country split-sample experiment",
+        "options": [
+          {
+            "label": "Control Group (No Trade-Off Specified): 73% Support Debt Reduction",
+            "pct": 73
+          },
+          {
+            "label": "Expenditure-Based Consolidation (Spending Cuts): Drops to 50%",
+            "pct": 50
+          },
+          {
+            "label": "Revenue-Based Consolidation (Tax Increases): Plummets to 33%",
+            "pct": 33
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Conjoint Budget Experiment · Government Debt Virtually Irrelevant Next to Pensions & Taxes",
+        "text": "When citizens trade off full government budgets simultaneously, does reducing public debt stay a priority?",
+        "type": "evidence",
+        "total": 4800,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Debt Minor vs. Pensions & Progressive Tax Priorities",
+          "scoreText": "Public Favors Progressive Taxes to Fund Spending",
+          "verdict": "Debt Low Priority Under Real Trade-Offs",
+          "tone": "disagree",
+          "summary": "In conjoint budget trade-offs across 4 nations, debt levels carry tiny weight vs pensions & taxes: voters back progressive taxes for spending over cuts.",
+          "metaRight": "Bremer & Bürgisser (2023, EJPR)"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Are Liberals or Conservatives More Biased? Partisan Symmetry vs. Ideological Asymmetry",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29851554/",
+    "date": "March 1, 2019",
+    "panel": "Political Psychology Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "Ditto et al. meta-analysis (k = 51 studies, N > 18,000) vs. Jost et al. cross-national reviews",
+    "source": "Ditto et al. (2019, Persp. Psychol. Sci., N > 18,000) vs. Jost et al. (2018, Curr. Opin. Psych.)",
+    "sourceType": "clearinghouse",
+    "topics": [
+      "Political Psychology",
+      "Partisan Bias",
+      "Ideological Asymmetry",
+      "Active Scientific Split"
+    ],
+    "questions": [
+      {
+        "label": "Ditto et al. (2019) Meta-Analysis · Bipartisan Symmetry in Experimental Partisan Bias (k = 51)",
+        "text": "Do liberals or conservatives evaluate identical political evidence with stronger partisan bias?",
+        "type": "evidence",
+        "total": 18000,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Liberals r = .235 vs. Conservatives r = .255 (ns)",
+          "scoreText": "Overall Bias r = .245 (k = 51, N > 18,000)",
+          "verdict": "Symmetric Bias Across Left & Right",
+          "tone": "agree",
+          "summary": "Across 51 experiments (N > 18,000), both sides distort identical information nearly equally (liberals r=.235 vs conservatives r=.255; difference not significant).",
+          "metaRight": "Ditto et al. (2019) · PPS Meta-Analysis"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Jost et al. (2018, Table 1) · Conservatism Links to Conformity & Tradition Values",
+        "text": "Counter-evidence: does political conservatism correlate asymmetrically with valuing conformity and tradition?",
+        "type": "evidence",
+        "total": 5027,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Conformity r = .10***–.31*** · Tradition r = .07***–.40***",
+          "scoreText": "4 Adult & Student Samples (Italy N=4,768; US N=259)",
+          "verdict": "Asymmetric Motivation on Conformity/Tradition",
+          "tone": "agree",
+          "summary": "Jost et al. show conservatism correlates with Conformity (.10***–.31***) and Tradition (.07***–.40***) in Italian (N=2,849/1,030/889) & US (N=259) data.",
+          "metaRight": "Jost et al. (2018) · Table 1"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Jost et al. (2018, Table 2) · Cross-National Replication Across 16 Western Countries",
+        "text": "Does the conservatism–conformity/tradition asymmetry replicate across Western democracies?",
+        "type": "evidence",
+        "total": 16,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Significant Positive in 15/16 Nations (p < .05)",
+          "scoreText": "Conformity .17–.59 · Tradition .05–.56",
+          "verdict": "Consistent Across 15 of 16 Nations",
+          "tone": "agree",
+          "summary": "Across 16 Western nations (Piurko et al.), right-wing orientation covaries with Conformity in 15/16 (.17 DE–.59 IL) & Tradition in 15/16 (.05 NO–.56 IL).",
+          "metaRight": "Jost et al. (2018) · 16 Countries"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Jost et al. (2018, Table 3) & Scientific Split Verdict · Shared Reality vs. Symmetric Evaluation",
+        "text": "How do political psychologists reconcile Ditto et al. symmetry with Jost et al. epistemic asymmetry?",
+        "type": "evidence",
+        "total": 18812,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Shared Reality r = .19***–.27** (US & Argentina)",
+          "scoreText": "Partisan Bias Symmetric · Epistemic Motives Asymmetric",
+          "verdict": "Active Scientific Split (Scope-Dependent)",
+          "tone": "mixed",
+          "summary": "Active debate: Ditto finds equal partisan bias on identical stimuli (r~.24), while Jost finds stronger conformity & shared-reality needs on the right.",
+          "metaRight": "proposition_id: ideological_bias_symmetry"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Value Hierarchies Across Cultures: Pan-Cultural Consensus Across 63–82 Nations",
+    "url": "https://doi.org/10.9707/2307-0919.1116",
+    "date": "December 1, 2012",
+    "panel": "Cross-Cultural Values & Morality Audits",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "Representative national (13), teacher (77, N~14,000) & student (81, N~19,000) samples across 63–82 nations",
+    "source": "Schwartz & Bardi (2001, JCCP, 63 Nations) & Schwartz (2012, ORPC, 82 Nations)",
+    "sourceType": "clearinghouse",
+    "topics": [
+      "Human Values",
+      "Cross-Cultural Psychology",
+      "Universalism",
+      "Moral Relativism"
+    ],
+    "questions": [
+      {
+        "label": "Samples Matching Pan-Cultural Hierarchy",
+        "text": "83% correlate >= .80 with universal value hierarchy across 63 nations (teacher mean r=.90, student r=.91)",
+        "type": "categorical",
+        "total": 171,
+        "options": [
+          {
+            "label": "Strong Match (r >= .80)",
+            "pct": 83
+          },
+          {
+            "label": "Weaker / Divergent Culture (< .80)",
+            "pct": 17
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Top Pan-Cultural Values (13 Representative National Samples) · #1 Benevolence, #2–3 Self-Direction & Universalism",
+        "text": "Which human values sit consistently at the top of priority rankings across diverse societies?",
+        "type": "evidence",
+        "total": 63,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "#1 Benevolence 4.72 · #2.5 Self-Dir & Univ 4.42",
+          "scoreText": "#4 Security 4.38 · #5 Conformity 4.19",
+          "verdict": "Benevolence #1 Across Nearly All Nations",
+          "tone": "agree",
+          "summary": "In representative national samples, Benevolence ranks #1 (4.72), ahead of Self-Direction (4.42) & Universalism (4.42), Security (4.38) & Conformity (4.19).",
+          "metaRight": "Schwartz & Bardi (2001) · Table 3"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Bottom Pan-Cultural Values Worldwide · Power Ranks Dead Last (#10)",
+        "text": "Which personal values rank lowest across representative, teacher, and university student populations globally?",
+        "type": "evidence",
+        "total": 63,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "#10 Power: 2.35 Nat / 2.38 Teacher / 2.39 Student",
+          "scoreText": "#8 Stimulation 3.08 · #9 Tradition 2.85",
+          "verdict": "Power Consistently Ranks Lowest Worldwide",
+          "tone": "agree",
+          "summary": "Achievement (3.85), Hedonism (3.73), Stimulation (3.08), Tradition (2.85), and especially Power (2.35 national, 2.38 teacher, 2.39 student) rank lowest worldwide.",
+          "metaRight": "63 Nations · Uniform Bottom Tier"
+        },
+        "quotes": []
+      },
+      {
+        "label": "10-Value Circular Structure Distinguished",
+        "text": "All 10 motivational values emerge distinctly in >=90% of samples across 82 countries",
+        "type": "categorical",
+        "total": 82,
+        "options": [
+          {
+            "label": "Distinct 10-Value Structure (>=90%)",
+            "pct": 90
+          },
+          {
+            "label": "Merged / Undifferentiated (<10%)",
+            "pct": 10
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Is It Good to Cooperate? Morality-as-Cooperation Tested Across 60 Societies",
+    "url": "https://ora.ox.ac.uk/objects/uuid:8dd8d82d-3829-4857-bcf4-eebf196d11be/files/r3r074t925",
+    "date": "February 1, 2019",
+    "panel": "Cross-Cultural Values & Morality Audits",
+    "discipline": "Sociology, Criminology & Anthropology",
+    "cohort": "Holocultural audit of 60 diverse societies in the eHRAF ethnographic archive (962 observations)",
+    "source": "Curry, Mullins & Whitehouse (2019, Current Anthropology, 60 Societies / 962 Obs.)",
+    "sourceType": "clearinghouse",
+    "topics": [
+      "Cross-Cultural Morality",
+      "Moral Universals",
+      "Cooperation",
+      "Anthropology"
+    ],
+    "questions": [
+      {
+        "label": "Positive Moral Valence",
+        "text": "961 of 962 ethnographic observations (99.9%) coded cooperative behavior as morally good",
+        "type": "categorical",
+        "total": 962,
+        "options": [
+          {
+            "label": "Positive Moral Valence (961/962)",
+            "pct": 99.9
+          },
+          {
+            "label": "Negative Exception (1/962)",
+            "pct": 0.1
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table 3 · Cross-Societal Prevalence of Cooperative Morals Across 60 Societies",
+        "text": "Respecting prior possession/property (54/60 = 90%), helping family/kin (47/60 = 78%), group loyalty (44/60 = 73%), and reciprocity (43/60 = 72%) are observed across the vast majority of ethnographies, followed by deference (58%), bravery (53%), and fairness/division (15%).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 60,
+        "cohort": "60 eHRAF societies",
+        "options": [
+          {
+            "label": "Respecting Prior Possession / Property Rights (54/60 societies = 90%)",
+            "pct": 90
+          },
+          {
+            "label": "Helping Kin / Family Values (47/60 = 78%)",
+            "pct": 78
+          },
+          {
+            "label": "Helping Your Group / Group Loyalty (44/60 = 73%)",
+            "pct": 73
+          },
+          {
+            "label": "Reciprocity / Returning Favors (43/60 = 72%)",
+            "pct": 72
+          },
+          {
+            "label": "Deference / Respect to Superiors (35/60 = 58%)",
+            "pct": 58
+          },
+          {
+            "label": "Bravery / Heroic Display (32/60 = 53%)",
+            "pct": 53
+          },
+          {
+            "label": "Dividing Disputed Resources / Fairness (9/60 = 15%, rarest in record p<=.001)",
+            "pct": 15
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Regional Uniformity Test · Zero Significant Variation Across 6 Global Cultural Regions",
+        "text": "Are cooperative moral norms concentrated in Western or specific regions rather than distributed globally?",
+        "type": "evidence",
+        "total": 60,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Mean 4.4 / Med 5 Morals per Society (p = .29–.78)",
+          "scoreText": "All 6 Regions Observed · ANOVAs F = 0.50–1.28 (ns)",
+          "verdict": "Observed Equally Across All World Regions",
+          "tone": "agree",
+          "summary": "Mean 4.4 cooperative morals appear per society (med 5). One-way ANOVAs find zero significant frequency difference across 6 global regions (F<=1.28, p>=.29).",
+          "metaRight": "6 Cultural Regions · eHRAF Archive"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Remapping Moral Foundations: Structural Replication Audit of MFQ Across 11,496 Respondents",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8535174/",
+    "date": "October 21, 2021",
+    "panel": "Cross-Cultural Values & Morality Audits",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "5-study psychometric audit across US, Australia & China (N = 11,496: Study 1 N = 2,271; Validation N = 9,225)",
+    "source": "Zakharin & Bates (2021, PLOS ONE, 5 Studies / N = 11,496)",
+    "sourceType": "clearinghouse",
+    "topics": [
+      "Moral Foundations Theory",
+      "Psychometrics",
+      "Replication",
+      "Political Attitudes"
+    ],
+    "questions": [
+      {
+        "label": "Table 1 & Table 5 · Standard 5-Factor Moral Foundations Model Fails Psychometric Fit",
+        "text": "Does Haidt's canonical 5-factor Moral Foundations Questionnaire structure fit large replication datasets?",
+        "type": "evidence",
+        "total": 11496,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "5-Factor Fit: CFI = .813 · TLI = .794 · RMSEA = .069",
+          "scoreText": "Poor Fit Across Prior Global Studies (CFI .66–.88)",
+          "verdict": "5-Factor Model Rejected by Fit Criteria",
+          "tone": "strong-disagree",
+          "summary": "Across Table 1 international samples and Study 2 validation (N=9,225), Haidt's 5-factor MFQ model fails standard fit thresholds (CFI=.813, TLI=.794, RMSEA=.069).",
+          "metaRight": "Study 2 Model M3 · N = 11,496"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Model 8 Replication · 7-Foundation Structure Achieves Good Fit Across US, Australia & China",
+        "text": "What factor structure cleanly resolves the Moral Foundations Questionnaire replication failure?",
+        "type": "evidence",
+        "total": 9225,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "7-Factor + General Fit: CFI = .971 · TLI = .951 · RMSEA = .033",
+          "scoreText": "Purity != Sanctity · Loyalty = Clan vs. Country",
+          "verdict": "7-Factor Model Replicates Across 4 Samples",
+          "tone": "agree",
+          "summary": "Splitting Purity vs Sanctity and Clan vs Country loyalty (refocusing Authority on Hierarchy) yields strong fit across US, Australia & China (CFI=.971, RMSEA=.033).",
+          "metaRight": "Models M6–M8 · N = 9,225 Replication"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Causal Direction Audit · MFQ Scores Reflect Rather Than Cause Political Attitudes",
+        "text": "Do longitudinal panel tests support moral foundations causing political ideology or vice versa?",
+        "type": "evidence",
+        "total": 11496,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Unstable Over Time (Smith et al.; Hatemi et al.)",
+          "scoreText": "MFQ Reflects Rather Than Causes Ideology",
+          "verdict": "Moral Scores Track Political Attitudes",
+          "tone": "disagree",
+          "summary": "Reviewing longitudinal panel evidence (Smith et al., Hatemi et al.), MFQ scores lack temporal stability and appear to reflect rather than cause political attitudes.",
+          "metaRight": "Longitudinal Evidence Synthesis"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Time to Form a Habit: Systematic Review & Meta-Analysis (20 Studies, N = 2,601)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11641623/",
+    "date": "December 9, 2024",
+    "panel": "Habit Formation Behavioral Science",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "20 health-behavior habit intervention studies (N = 2,601, mean age 21.5–73.5 yrs)",
+    "source": "Singh, Murphy, Maher & Smith (2024, Healthcare, 20 Studies / N = 2,601)",
+    "sourceType": "clearinghouse",
+    "topics": [
+      "Habit Formation",
+      "Automaticity",
+      "Behavioral Science",
+      "Meta-Analysis"
+    ],
+    "questions": [
+      {
+        "label": "The \"21-Day Habit\" Claim · Real Median Automaticity Takes 59–66 Days (Mean 106–154 Days)",
+        "text": "Does empirical intervention evidence support the popular claim that forming a new habit takes 21 days?",
+        "type": "evidence",
+        "total": 2601,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Median: 59–66 Days · Mean: 106–154 Days",
+          "scoreText": "Individual Range: 4 to 335 Days Across Studies",
+          "verdict": "21-Day Myth Refuted (~2–5 Months Typical)",
+          "tone": "strong-disagree",
+          "summary": "Across 4 duration studies within 20 interventions (N=2,601), median habit formation takes 59–66 days (means 106–154 days, range 4–335), refuting the 21-day myth.",
+          "metaRight": "Singh et al. (2024) · PMC11641623"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Intervention Meta-Analysis · Targeted Habit Programs Reliably Increase Habit Strength (SMD = 0.69)",
+        "text": "Do structured habit-formation interventions measurably raise SRHI/SRBAI automaticity scores?",
+        "type": "evidence",
+        "total": 2601,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Standardized Mean Difference SMD = 0.69",
+          "scoreText": "95% CI: 0.49 to 0.88 Pre-to-Post Improvement",
+          "verdict": "Moderate-to-Large Positive Effect",
+          "tone": "agree",
+          "summary": "Random-effects meta-analysis across intervention trials shows a robust pre-to-post gain in SRHI/SRBAI habit automaticity (SMD = 0.69, 95% CI: 0.49–0.88).",
+          "metaRight": "SRHI / SRBAI Meta-Analysis"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Determinants of Habit Strength · Morning Practice, Self-Selection & Simpler Behaviors Win",
+        "text": "Which contextual and behavioral factors accelerate real-world habit formation?",
+        "type": "evidence",
+        "total": 2601,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Morning Timing + Self-Selected > Generic Goals",
+          "scoreText": "Frequency, Prep Habits & Affect Also Boost Score",
+          "verdict": "Context, Choice & Timing Shape Speed",
+          "tone": "agree",
+          "summary": "Morning routines, self-selected habits, higher repetition frequency, simpler tasks, and preparatory cue routines produce stronger automaticity gains.",
+          "metaRight": "Moderator Synthesis · 20 Studies"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "How Are Habits Formed: Modelling Real-World Habit Curves & Missed Days (N = 96)",
+    "url": "https://emotionalfirstaidacademy.com/wp-content/uploads/2023/10/How-habits-are-formed.pdf",
+    "date": "October 1, 2010",
+    "panel": "Habit Formation Behavioral Science",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "UCL daily 12-week habit tracking cohort (N = 96 enrolled, 82 analyzed, 39 good-fit curves)",
+    "source": "Lally, van Jaarsveld, Potts & Wardle (2010, Eur. J. Soc. Psychol., N = 96)",
+    "sourceType": "clearinghouse",
+    "topics": [
+      "Habit Formation",
+      "Automaticity Curve",
+      "Behavioral Consistency",
+      "Psychology"
+    ],
+    "questions": [
+      {
+        "label": "Asymptotic Learning Curve · Median 66 Days to 95% Automaticity Plateau (Range 18–254)",
+        "text": "How does daily repetition build automaticity over 84 days, and how long does reaching plateau take?",
+        "type": "evidence",
+        "total": 82,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Median: 66 Days (Range 18–254 Days)",
+          "scoreText": "Asymptotic Curve Median R² = 0.88 (Q1–Q3: .84–.94)",
+          "verdict": "Asymptotic Gains, High Individual Variance",
+          "tone": "agree",
+          "summary": "Automaticity rises steepest early and plateaus asymptotically (median R2=.88; consistency r=.34, p=.035). Reaching 95% plateau takes median 66 days (range 18–254).",
+          "metaRight": "Table 2 · N = 39 Good-Fit Curves"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Subgroup Complexity · Median Days to 95% Plateau: Drinking (59d) vs. Eating (65d) vs. Exercise (91d)",
+        "text": "Water drinking achieved higher compliance (93%, p=.046) and plateaued in a median 59 days (N=15), followed by eating habits at 65 days (N=10, 80% compliance) and exercise at 91 days (N=13, 86% compliance; time difference p=.328).",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 38,
+        "cohort": "good-fit behavior subgroups (N = 38)",
+        "options": [
+          {
+            "label": "Exercise Habits — 91 Days Median (N = 13, 86% compliance)",
+            "pct": 91
+          },
+          {
+            "label": "Eating Habits — 65 Days Median (N = 10, 80% compliance)",
+            "pct": 65
+          },
+          {
+            "label": "Drinking Water Habits — 59 Days Median (N = 15, 93% compliance, p=.046)",
+            "pct": 59
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Missed Opportunity Test · Does Missing a Single Day Ruin Habit Formation? (140 Omissions)",
+        "text": "Does skipping one daily repetition set habit automaticity back to zero or derail formation?",
+        "type": "evidence",
+        "total": 55,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Day-After Dip: -0.29 / 42 pts · Next-Day: +0.55 (ns)",
+          "scoreText": "Tested Across 140 Omissions in 55 Participants",
+          "verdict": "Rejected: Missing One Day Does Not Harm Habit",
+          "tone": "strong-disagree",
+          "summary": "Across 140 missed opportunities (N=55), automaticity dipped a trivial -0.29 pts on the 0–42 SRHI scale, with no significant loss (+0.55 ns, N=67) once resumed.",
+          "metaRight": "UCL 12-Week Omission Test"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Machine Learning Audit of Real-World Habits: Gym Visits & Hospital Handwashing",
+    "url": "https://knowledge.uchicago.edu/record/5774",
+    "date": "August 17, 2023",
+    "panel": "Habit Formation Behavioral Science",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "24 Hour Fitness gym members (N = 30,110, >12M check-ins) & Proventix hospital staff (N = 3,124, >40M episodes)",
+    "source": "Buyalskaya, Ho, Milkman, Li, Duckworth & Camerer (2023, PNAS + e2312763120 Correction)",
+    "sourceType": "clearinghouse",
+    "topics": [
+      "Habit Formation",
+      "Machine Learning",
+      "Behavioral Economics",
+      "Nudges"
+    ],
+    "questions": [
+      {
+        "label": "Study 1 (Corrected Aug 2023 Erratum) · Gym Attendance Habits Form in ~68–78 Days",
+        "text": "How long does it take objective gym-goers to reach 95% behavioral predictability asymptote?",
+        "type": "evidence",
+        "total": 30110,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Corrected Asymptote: 68–78 Days (~2–3 Months)",
+          "scoreText": "LASSO Test AUC = 0.768 (2nd vs. 9th Decile: 68 vs. 77d)",
+          "verdict": "Exercise Takes ~2–3 Months, Not 21 Days",
+          "tone": "agree",
+          "summary": "Across 30,110 gym members (>12M swipes), PNAS Aug 2023 correction updates 95% asymptote habit formation from 122–226d to 68–78 days (2nd vs 9th decile 68 vs 77d).",
+          "metaRight": "PNAS Correction e2312763120 · N = 30,110"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Study 2 · Hospital Handwashing Habits Form Much Faster (~9–10 Shifts / 220–250 Cues)",
+        "text": "Do simpler, high-repetition workplace hygiene habits stabilize faster than complex exercise routines?",
+        "type": "evidence",
+        "total": 3124,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Handwashing Stabilizes in 9–10 Shifts (~220–250 Ops)",
+          "scoreText": "LASSO Test AUC = 0.781 (N = 3,124 · 45% Compliance)",
+          "verdict": "Simple High-Cue Habits Form in Weeks",
+          "tone": "agree",
+          "summary": "Across 3,124 hospital workers (>40M episodes, 45% mean compliance), handwashing predictability stabilizes within 9–10 shifts (2nd decile 10 shifts, 9th decile 9).",
+          "metaRight": "Study 2 · 30 Hospitals (N = 3,124)"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Predictability vs. Incentives · More Habitual People Become Less Responsive to External Nudges",
+        "text": "Do people with highly predictable routines respond more or less to financial nudges?",
+        "type": "evidence",
+        "total": 27663,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "StepUp Intervention vs. Habit Strength: r = -0.48***",
+          "scoreText": "SES-Controlled Sample N = 27,663 (p < .001)",
+          "verdict": "Strong Habits Dampen Incentive Elasticity",
+          "tone": "agree",
+          "summary": "More predictable/habitual gym-goers respond less to StepUp financial incentives (r = -0.48, p < .001), as automated behavior overrides external rewards.",
+          "metaRight": "N = 27,663 Incentive Audit"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "A Review & Analysis of the Use of \"Habit\" in Understanding Behaviour (136 Studies)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4566897/",
+    "date": "September 1, 2015",
+    "panel": "Habit Formation Behavioral Science",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "Scoping & conceptual synthesis of 136 empirical studies & 8 literature reviews",
+    "source": "Gardner (2015, Health Psychology Review, 136 Empirical Studies / PMC4566897)",
+    "sourceType": "clearinghouse",
+    "topics": [
+      "Habit Theory",
+      "Automaticity",
+      "Intention-Behavior Gap",
+      "Dual-Process"
+    ],
+    "questions": [
+      {
+        "label": "Conceptual Consensus · Habit Is Context-Cued Automatic Impulse, Not Mere Frequency",
+        "text": "Is \"habit\" in behavioral science synonymous with frequent repetition of a behavior?",
+        "type": "evidence",
+        "total": 136,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Cue -> Automatic Impulse (136 Studies / 8 Reviews)",
+          "scoreText": "Frequency Alone Misclassifies Deliberate Action",
+          "verdict": "Frequency Is Not Habit Without Cue Automaticity",
+          "tone": "disagree",
+          "summary": "Health psychology defines habit as a learned stimulus-response impulse triggered automatically by context cues without awareness, NOT mere behavioral frequency.",
+          "metaRight": "Gardner (2015) · PMC4566897"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Intention–Behavior Moderation · Stronger Habits Weaken Conscious Intention Prediction",
+        "text": "How does growing habit strength alter the link between conscious intentions and real-world behavior?",
+        "type": "evidence",
+        "total": 136,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "High Habit -> Lower Intention-Behavior Weight",
+          "scoreText": "Automatic Impulses Outcompete Deliberate Choice",
+          "verdict": "Conscious Intentions Fade as Habits Solidify",
+          "tone": "agree",
+          "summary": "Habit-generated impulses compete with deliberation: as habit strength increases, explicit intentions become weaker predictors of actual behavior.",
+          "metaRight": "Dual-Process Moderation Consensus"
+        },
         "quotes": []
       }
     ]

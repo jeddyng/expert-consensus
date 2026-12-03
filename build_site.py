@@ -197,6 +197,21 @@ PANEL_COHORTS = {
     'Asset Pricing Investor Field Tests (Choi et al.)': 'U.S. millionaire (N = 2,484) and representative retail equity investors (N = 1,013) testing asset pricing',
     'Investment Banking Fairness & M&A Audits': 'SEC fairness opinions (N = 899 targets) and M&A advisory track records (15,344 deals / 143 banks)',
     'Investment Bankers & IPO Practitioners': 'IPO CEOs/CFOs (N = 46), M&A financial advisors (N = 10–20) & investment bankers (N = 140)',
+    'European & Global Valuation Practitioners': 'European valuation experts (N = 356) & global ERP survey respondents (1,593 emails / 97 countries)',
+    'Buy-Side & Sell-Side Equity Analysts': 'Sell-side (N = 365) & buy-side (N = 344) equity analysts',
+    'SESP Social Psychologists': 'Experimental social psychologists (SESP, N = 335)',
+    'American Meteorological Society (AMS)': 'AMS meteorologists & atmospheric scientists (N = 4,092)',
+    'WMO Tropical Cyclone Specialists': 'WMO/WWRP hurricane & typhoon specialists (N = 11)',
+    'ICS Stratigraphy & Anthropocene Panels': 'Anthropocene Working Group (N = 33) vs. ICS SQS stratigraphers (N = 18)',
+    'Urban Planning & Walkability Delphis': 'Urban planning (N = 11) & aging walkability (N = 20–28) Delphi experts',
+    'IAU General Assembly Astronomers': 'IAU 26th General Assembly voting astronomers (N = 424)',
+    'SETI / METI Governance Survey': 'Representative UK public sample (N = 2,000, Survation)',
+    'Cosmology & Astrophysics Evidence Audits': 'Statistical audit of 216 published H0 measurements (2012–2022)',
+    'Macroeconomic Meta-Analyses': 'Meta-analysis of 48 primary debt-growth studies (826 estimates)',
+    'Fiscal Opinion & Political Experiments': '4-country European fiscal survey experiments (Germany, Italy, Spain, UK)',
+    'Political Psychology Meta-Analyses': 'Partisan bias meta-analysis (k = 51, N > 18,000) vs. ideological asymmetry reviews',
+    'Cross-Cultural Values & Morality Audits': 'Cross-cultural surveys (63–82 nations), 60-society eHRAF & MFQ replication (N = 11,496)',
+    'Habit Formation Behavioral Science': 'Habit meta-analysis (N = 2,601), UCL real-world study & PNAS ML audit (N = 33,234)',
 }
 
 PANEL_SOURCE_TYPES = {
@@ -308,6 +323,21 @@ PANEL_SOURCE_TYPES = {
     'Asset Pricing Investor Field Tests (Choi et al.)': 'practitioner',
     'Investment Banking Fairness & M&A Audits': 'clearinghouse',
     'Investment Bankers & IPO Practitioners': 'practitioner',
+    'European & Global Valuation Practitioners': 'practitioner',
+    'Buy-Side & Sell-Side Equity Analysts': 'practitioner',
+    'SESP Social Psychologists': 'academic',
+    'American Meteorological Society (AMS)': 'academic',
+    'WMO Tropical Cyclone Specialists': 'academic',
+    'ICS Stratigraphy & Anthropocene Panels': 'academic',
+    'Urban Planning & Walkability Delphis': 'academic',
+    'IAU General Assembly Astronomers': 'academic',
+    'SETI / METI Governance Survey': 'clearinghouse',
+    'Cosmology & Astrophysics Evidence Audits': 'clearinghouse',
+    'Macroeconomic Meta-Analyses': 'clearinghouse',
+    'Fiscal Opinion & Political Experiments': 'clearinghouse',
+    'Political Psychology Meta-Analyses': 'clearinghouse',
+    'Cross-Cultural Values & Morality Audits': 'clearinghouse',
+    'Habit Formation Behavioral Science': 'clearinghouse',
 }
 
 
@@ -1999,6 +2029,21 @@ const PANEL_LABELS = {
   'Asset Pricing Investor Field Tests (Choi et al.)': 'Asset Pricing Field Tests (Millionaires & Retail Investors)',
   'Investment Banking Fairness & M&A Audits': 'SEC Fairness Opinions & M&A Advisory Empirical Audits',
   'Investment Bankers & IPO Practitioners': 'Investment Bankers, Financial Advisors & IPO Executives',
+  'European & Global Valuation Practitioners': 'European & Global Corporate Valuation Practitioners',
+  'Buy-Side & Sell-Side Equity Analysts': 'Buy-Side & Sell-Side Equity Analysts (Brown et al.)',
+  'SESP Social Psychologists': 'SESP Social Psychologists (Buss & von Hippel)',
+  'American Meteorological Society (AMS)': 'American Meteorological Society (AMS) Members',
+  'WMO Tropical Cyclone Specialists': 'WMO Tropical Cyclone Specialists (Knutson et al.)',
+  'ICS Stratigraphy & Anthropocene Panels': 'ICS Stratigraphy & Anthropocene Formal Votes',
+  'Urban Planning & Walkability Delphis': 'Urban Planning & Walkability Expert Delphis',
+  'IAU General Assembly Astronomers': 'IAU 2006 General Assembly Astronomers',
+  'SETI / METI Governance Survey': 'SETI & Active Messaging (METI) Governance Survey',
+  'Cosmology & Astrophysics Evidence Audits': 'Cosmology & Astrophysics Statistical Audits',
+  'Macroeconomic Meta-Analyses': 'Macroeconomic Meta-Analyses (Debt & Growth)',
+  'Fiscal Opinion & Political Experiments': 'Cross-National Fiscal Opinion Experiments',
+  'Political Psychology Meta-Analyses': 'Political Psychology Ideological Bias Meta-Analyses',
+  'Cross-Cultural Values & Morality Audits': 'Cross-Cultural Values & Universal Morality Audits',
+  'Habit Formation Behavioral Science': 'Habit Formation Behavioral Science Audits',
 };
 
 const PANEL_COHORTS = __PANEL_COHORTS_JSON__;
@@ -2141,6 +2186,12 @@ function classifyRating(r) {
   const minLbl = (r.minLabel || '').toLowerCase();
   const maxLbl = (r.maxLabel || '').toLowerCase();
   const isPct = minLbl.includes('%') || maxLbl.includes('%');
+  if (r.rankScale) {
+    return { kind: 'rank', isPct: false };
+  }
+  if (min === -2 && max === 2) {
+    return { kind: 'bipolar-spectrum', isPct };
+  }
   if (r.polarity === 'falseness' || /extremely false/i.test(maxLbl)) {
     return { kind: 'bipolar-falseness', isPct };
   }
@@ -2177,7 +2228,7 @@ function renderCategorical(q, cohort) {
       <div class="bar-footer"><div class="bar-legend">${legend}</div><span>${formatCohortFooter(q.total, cohort)}</span></div>`;
   }
 
-  const opts = (q.options || []).slice(0, 10);
+  const opts = (q.options || []).slice(0, 15);
   if (!opts.length) return '';
   const maxPct = Math.max(...opts.map(o => Number(o.pct) || 0));
   const rows = opts.map(o => {
@@ -2268,14 +2319,23 @@ function renderRating(q, cohort) {
   const ticksHtml = `<div class="rating-ticks">${tickCount.map(t => `<span>${t}${unit}</span>`).join('')}</div>`;
 
   if (Array.isArray(r.groups) && r.groups.length >= 2) {
-    const groupRows = r.groups.map(g => {
+    const isRank = !!r.rankScale || meta.kind === 'rank';
+    const groupRows = r.groups.map((g, gIdx) => {
       const gLbl = escapeHtml(g.label || g.group || '');
       const gMean = Number(g.mean);
       const gNorm = Math.max(0, Math.min(1, (gMean - min) / (max - min)));
       const gPos = gNorm * 100;
-      const gValStr = meta.isPct ? `${fmtScore(gMean, max)}%` : `${fmtScore(gMean, max)} / ${fmtScore(max, max)}`;
+      const gValStr = isRank
+        ? `Rank ${fmtScore(gMean, max)} / ${fmtScore(max, max)}`
+        : (meta.isPct ? `${fmtScore(gMean, max)}%` : `${fmtScore(gMean, max)} / ${fmtScore(max, max)}`);
       let trackHtml = '';
-      if (meta.kind === 'unipolar') {
+      if (isRank) {
+        const gPromPct = Math.max(12, Math.min(100, ((max + 0.5 - gMean) / (max - min + 0.5)) * 100));
+        const gTone = (gIdx === 0 || gMean <= (min + 1.3)) ? 'ev-strong-agree' : '';
+        trackHtml = `<div class="rating-bar-track" title="${gLbl}: ${escapeHtml(gValStr)}">
+          <div class="rating-bar-fill ${gTone}" style="width:${gPromPct.toFixed(1)}%"></div>
+        </div>`;
+      } else if (meta.kind === 'unipolar') {
         const gTone = gNorm >= 0.6 ? 'ev-strong-agree' : (gNorm <= 0.35 ? 'ev-disagree' : '');
         trackHtml = `<div class="rating-bar-track" title="${gLbl}: ${escapeHtml(gValStr)}">
           <div class="rating-bar-fill ${gTone}" style="width:${gPos.toFixed(1)}%"></div>
@@ -2304,16 +2364,19 @@ function renderRating(q, cohort) {
         ${trackHtml}
       </div>`;
     }).join('');
+    const footerLeft = extraStr
+      ? extraStr
+      : (r.footerLabel ? escapeHtml(r.footerLabel) : `<strong>Group comparison</strong> (${r.groups.length} cohorts)`);
     return `<div class="rating-wrap">
       <div class="rating-scale-labels">
         <span>${escapeHtml(minLbl)}</span>
-        ${meta.kind === 'unipolar' ? '' : `<span>${escapeHtml(midLbl)}</span>`}
+        ${(meta.kind === 'unipolar' || isRank) ? '' : `<span>${escapeHtml(midLbl)}</span>`}
         <span>${escapeHtml(maxLbl)}</span>
       </div>
       <div class="rating-group-list">${groupRows}</div>
-      ${ticksHtml}
+      ${isRank ? '' : ticksHtml}
       <div class="rating-breakdown">
-        <span>${extraStr ? extraStr : `<strong>Group comparison</strong> (${r.groups.length} cohorts)`}</span>
+        <span>${footerLeft}</span>
         <span>${formatCohortFooter(q.total, cohort)}</span>
       </div>
     </div>`;
@@ -2719,12 +2782,16 @@ function renderPolls(highlightSlug = '') {
         const scoreDisp = rMeta.isPct
           ? `${fmtScore(q.rating.mean, rMax)}%`
           : `${fmtScore(q.rating.mean, rMax)}/${fmtScore(rMax, rMax)}`;
-        const verdict = rMeta.kind === 'bipolar-agree'
+        const verdict = (q.rating.badgeLabel || q.rating.rankScale)
+          ? (q.rating.badgeLabel || `Mean ${scoreDisp}`)
+          : rMeta.kind === 'bipolar-agree'
           ? `${q.rating.maj || 'Mixed'} (${scoreDisp})`
           : rMeta.kind === 'bipolar-falseness'
           ? `${q.rating.maj || 'Disagree'} (${scoreDisp} false)`
           : `Mean ${scoreDisp}`;
-        const vCls = (rMeta.kind === 'bipolar-agree' || rMeta.kind === 'bipolar-falseness')
+        const vCls = (q.rating.badgeLabel || q.rating.rankScale)
+          ? 'verdict-categorical'
+          : (rMeta.kind === 'bipolar-agree' || rMeta.kind === 'bipolar-falseness')
           ? (VERDICT_CLASS[q.rating.maj] || 'verdict-mixed')
           : 'verdict-categorical';
         return `<div class="question-item">
