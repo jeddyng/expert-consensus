@@ -121838,5 +121838,980 @@
     ],
     "cohort": "US local policymakers",
     "sourceType": "practitioner"
+  },
+  {
+    "url": "https://doi.org/10.11647/OBP.0267#beneficial",
+    "title": "What Works in Conservation: 6-Tier Verdict Distribution (1,420 Actions) & Proven \"Beneficial\" Interventions",
+    "panel": "Conservation Evidence (University of Cambridge)",
+    "source": "Sutherland et al. (2021, Cambridge / Open Book Publishers, CC-BY 4.0, 15 Synopses)",
+    "discipline": "Biology, Neuroscience & Bioethics",
+    "topic": "Conservation Biology, Biodiversity Policy & Evidence Synthesis",
+    "topics": [
+      "Conservation Biology",
+      "Biodiversity Policy",
+      "Evidence Synthesis"
+    ],
+    "date": "2021-07-01",
+    "cohort": "conservation evidence Delphi panels (University of Cambridge)",
+    "questions": [
+      {
+        "label": "Full-Book Evidence Distribution · All 1,420 Delphi-Scored Conservation Actions (15 Synopses)",
+        "text": "Across all 15 synopses in What Works in Conservation (2021), modified-Delphi panels scored 1,420 conservation actions with empirical studies (plus 938 additional actions with no published studies found — a 71.4% overall evidence gap across 2,358 catalogued interventions).",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 1420,
+        "options": [
+          {
+            "label": "Unknown effectiveness — limited evidence (certainty <40%)",
+            "pct": 52.5,
+            "count": 745
+          },
+          {
+            "label": "Likely to be beneficial (eff >60% & cert 40–60%, or 40–60% eff & ≥40% cert; harm <20%)",
+            "pct": 28.5,
+            "count": 404
+          },
+          {
+            "label": "Beneficial — proven effective & low harm (eff >60%, cert >60%, harm <20%)",
+            "pct": 7,
+            "count": 99
+          },
+          {
+            "label": "Trade-off between benefit and harms (eff ≥40%, cert ≥40%, harm ≥20%)",
+            "pct": 6.7,
+            "count": 95
+          },
+          {
+            "label": "Unlikely to be beneficial (eff <40%, cert 40–60%, harm <20%)",
+            "pct": 3.2,
+            "count": 45
+          },
+          {
+            "label": "Likely to be ineffective or harmful (eff <40% & cert >60%, or eff <40% & harm ≥20%)",
+            "pct": 2.3,
+            "count": 32
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Beneficial #1 · Install Wildlife Overpasses Over Roads & Railways (Mammals)",
+        "text": "Constructing vegetated wildlife overpasses across highways and rail corridors to maintain habitat connectivity and reduce vehicle collisions.",
+        "type": "evidence",
+        "total": 21,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Terrestrial Mammals · Eff 90%",
+          "scoreText": "Eff 90% · Cert 80% · Harm 0%",
+          "verdict": "Beneficial",
+          "tone": "strong-agree",
+          "summary": "19 studies & 2 reviews in N. America, Europe & Australia confirm broad mammal use (ungulates, carnivores, bears, small mammals).",
+          "metaRight": "actions/2526 · Terrestrial Mammals"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Beneficial #2 · Rewet Drained Peatlands by Raising the Water Table (Peatlands)",
+        "text": "Blocking drainage ditches and raising water tables on degraded bogs and fens to restore bog-forming flora and hydrology.",
+        "type": "evidence",
+        "total": 36,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Peatlands · Eff 80%",
+          "scoreText": "Eff 80% · Cert 80% · Harm 10%",
+          "verdict": "Beneficial",
+          "tone": "strong-agree",
+          "summary": "36 studies (15 bogs, 14 fens, 7 others) show rewetting restores Sphagnum moss growth and typical peatland vegetation.",
+          "metaRight": "actions/1756 · Peatland Conservation"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Beneficial #3 · Prohibit or Restrict Commercial Hunting (Marine Mammals)",
+        "text": "Enacting legal bans or strict quotas prohibiting commercial whaling and sealing to allow marine mammal population recovery.",
+        "type": "evidence",
+        "total": 12,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Marine Mammals · Eff 84%",
+          "scoreText": "Eff 84% · Cert 70% · Harm 0%",
+          "verdict": "Beneficial",
+          "tone": "strong-agree",
+          "summary": "Global review shows significant recovery in 10 of 12 baleen whale populations over 7–21 yrs, plus harbor seal & humpback gains.",
+          "metaRight": "actions/2780 · Marine Mammals"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Beneficial #4 · Control Invasive Mammalian Predators on Islands (Birds)",
+        "text": "Eradicating or controlling introduced rodents, feral cats, pigs, and foxes on islands to protect ground-nesting and endemic birds.",
+        "type": "evidence",
+        "total": 33,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Birds · Eff 81%",
+          "scoreText": "Eff 81% · Cert 78%",
+          "verdict": "Beneficial",
+          "tone": "strong-agree",
+          "summary": "33 global studies (18 rodent, 12 cat, 6 pig/fox): 16 found population increases or recolonizations and 18 higher breeding success.",
+          "metaRight": "actions/373 · Bird Conservation"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Beneficial #5 · Restore Degraded Wetlands for Amphibians (Amphibians)",
+        "text": "Hydrological restoration and re-creation of seasonal and permanent wetlands to support breeding amphibian populations.",
+        "type": "evidence",
+        "total": 12,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Amphibians · Eff 80%",
+          "scoreText": "Eff 80% · Cert 73% · Harm 0%",
+          "verdict": "Beneficial",
+          "tone": "strong-agree",
+          "summary": "Global review found 89% of restored/created wetlands matched or exceeded natural wetlands in amphibian abundance or species richness.",
+          "metaRight": "actions/879 · Amphibian Conservation"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Beneficial #6 · Mechanical Suction Dredging for Invasive Asian Clams (Freshwater)",
+        "text": "Removing invasive Corbicula fluminea bivalve beds via suction dredging and physical benthic dredges in freshwater rivers and lakes.",
+        "type": "evidence",
+        "total": 2,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Freshwater Invasives · Eff 80%",
+          "scoreText": "Eff 80% · Cert 78%",
+          "verdict": "Beneficial",
+          "tone": "strong-agree",
+          "summary": "Controlled before-and-after trials in N. America & Ireland cut Asian clam biomass by 74% to 96%, with effects lasting at least 1 yr.",
+          "metaRight": "actions/1120 · Freshwater Invasives"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Beneficial #7 · Prepare Ground Mechanically Before Tree Planting (Forests)",
+        "text": "Mounding, scarifying, or cultivating soil prior to planting forest seedlings to reduce competition and boost establishment.",
+        "type": "evidence",
+        "total": 7,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Forests · Eff 78%",
+          "scoreText": "Eff 78% · Cert 73% · Harm 0%",
+          "verdict": "Beneficial",
+          "tone": "strong-agree",
+          "summary": "6 of 7 studies (5 replicated RCTs) in Canada & Sweden found ground preparation boosted planted tree seedling survival or growth.",
+          "metaRight": "actions/1263 · Forest Conservation"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Beneficial #8 · Add Mixed Peatland Vegetation Fragments to Bare Peat (Peatlands)",
+        "text": "Spreading harvested Sphagnum and mixed vascular-plant fragments onto degraded bare peat surfaces to accelerate bog revegetation.",
+        "type": "evidence",
+        "total": 18,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Peatlands · Eff 78%",
+          "scoreText": "Eff 78% · Cert 68% · Harm 1%",
+          "verdict": "Beneficial",
+          "tone": "strong-agree",
+          "summary": "18 bog studies in Canada, USA & Estonia confirm Sphagnum and vascular plants establish within 1–6 growing seasons after sowing.",
+          "metaRight": "actions/1822 · Peatland Conservation"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Beneficial #9 · Install Roadside Barrier Fencing Paired With Underpasses (Mammals)",
+        "text": "Combining roadside wildlife exclusion fencing with culverts or tunnels to channel mammals safely underneath roadways.",
+        "type": "evidence",
+        "total": 20,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Terrestrial Mammals · Eff 72%",
+          "scoreText": "Eff 72% · Cert 70% · Harm 0%",
+          "verdict": "Beneficial",
+          "tone": "strong-agree",
+          "summary": "Multi-continent studies confirm broad mammal crossing use when fencing guides animals to properly sized tunnels or underpasses.",
+          "metaRight": "actions/2571 · Terrestrial Mammals"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Beneficial #10 · Use Wildlife-Friendly Mowing From Field Centre Outwards (Farmland)",
+        "text": "Mowing hay and silage meadows from the centre outwards rather than outside-in so ground-nesting birds and mammals can escape.",
+        "type": "evidence",
+        "total": 7,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Farmland · Eff 100%",
+          "scoreText": "Eff 100% · Cert 78%",
+          "verdict": "Beneficial",
+          "tone": "strong-agree",
+          "summary": "7 European studies confirm outward mowing cuts chick & wildlife mortality and coincided with UK corncrake population recovery.",
+          "metaRight": "actions/698 · Farmland Conservation"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Beneficial #11 · Plant Nectar Wildflower Strips & Unsprayed Headlands (Farmland)",
+        "text": "Establishing pollinator wildflower margins and leaving cereal crop headlands unsprayed to support insects, plants, and birds.",
+        "type": "evidence",
+        "total": 41,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Farmland · Eff 90–100%",
+          "scoreText": "Eff 90–100% · Cert 75%",
+          "verdict": "Beneficial",
+          "tone": "strong-agree",
+          "summary": "41+ studies across Europe & N. America show strong gains for pollinators, farmland birds, small mammals & arable plant diversity.",
+          "metaRight": "actions/442 & 652 · Farmland"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Beneficial #12 · Provide Artificial Nest Boxes for Songbirds & Wildfowl (Birds)",
+        "text": "Installing artificial nest boxes and platforms in habitats lacking natural tree cavities (e.g. for songbirds, owls, and wildfowl).",
+        "type": "evidence",
+        "total": 66,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Birds · Eff 67%",
+          "scoreText": "Eff 67% · Cert 85% · Harm 0%",
+          "verdict": "Beneficial",
+          "tone": "strong-agree",
+          "summary": "63 of 66 global songbird studies report solid nest box uptake, though productivity varies with box design and placement.",
+          "metaRight": "actions/498 · Bird Conservation"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Beneficial #13 · Use Livestock Guardian Animals: Dogs, Llamas & Alpacas (Mammals)",
+        "text": "Deploying bonded livestock guardian dogs, llamas, or alpacas with herds to deter predator attacks without lethal predator control.",
+        "type": "evidence",
+        "total": 6,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Terrestrial Mammals · Eff 70%",
+          "scoreText": "Eff 70% · Cert 67% · Harm 10%",
+          "verdict": "Beneficial",
+          "tone": "strong-agree",
+          "summary": "Controlled trials in USA & South Africa found guardian dogs, llamas & alpacas cut carnivore attacks and wildlife-cattle contact.",
+          "metaRight": "actions/2433 · Terrestrial Mammals"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Beneficial #14 · Use Legume Crop Rotations & Winter Cover Crops (Soil Fertility)",
+        "text": "Rotating arable crops with nitrogen-fixing legumes and sowing cover crops during fallow periods to rebuild soil organic matter.",
+        "type": "evidence",
+        "total": 10,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Soil Fertility · Eff 66–75%",
+          "scoreText": "Eff 66–75% · Cert 67–75% · Harm 8–16%",
+          "verdict": "Beneficial",
+          "tone": "strong-agree",
+          "summary": "Replicated RCTs across N. America, Europe & Australia confirm higher soil organic carbon, organic matter & nitrogen retention.",
+          "metaRight": "actions/857 & 898 · Soil Fertility"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Delphi Rubric Tier 1 · Beneficial (7.0% of Scored Actions)",
+        "text": "Highest evidence tier requiring large positive effects, strong empirical certainty across studies, and minimal target-species harm.",
+        "type": "evidence",
+        "total": 99,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Modified-Delphi Rubric",
+          "scoreText": ">60% Eff · >60% Cert · <20% Harm",
+          "verdict": "Beneficial",
+          "tone": "strong-agree",
+          "summary": "Large, consistent positive effects across well-designed studies with minimal negative side-effects on the target taxon or habitat.",
+          "metaRight": "99 of 1,420 scored actions"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Delphi Rubric Tier 2 · Likely to Be Beneficial (28.5% of Scored Actions)",
+        "text": "Positive empirical evidence supported by either moderate certainty (40–60%) or moderate effectiveness (40–60%) with low harm (<20%).",
+        "type": "evidence",
+        "total": 404,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Modified-Delphi Rubric",
+          "scoreText": "(>60% E, 40–60% C) or (40–60% E, ≥40% C), <20% H",
+          "verdict": "Likely Beneficial",
+          "tone": "agree",
+          "summary": "Positive empirical evidence with moderate certainty or moderate effect size and low documented harm (<20%).",
+          "metaRight": "404 of 1,420 scored actions"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Delphi Rubric Tier 3 · Trade-Off Between Benefit and Harms (6.7% of Scored Actions)",
+        "text": "Interventions producing real conservation benefits (≥40%) backed by adequate certainty (≥40%) yet causing notable harms (≥20%).",
+        "type": "evidence",
+        "total": 95,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Modified-Delphi Rubric",
+          "scoreText": "≥40% Eff · ≥40% Cert · ≥20% Harm",
+          "verdict": "Trade-Off",
+          "tone": "mixed",
+          "summary": "Meaningful documented benefits alongside substantial negative side-effects (≥20% harms) requiring careful context design.",
+          "metaRight": "95 of 1,420 scored actions"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Delphi Rubric Tier 4 · Unknown Effectiveness (52.5% of Scored + 938 Unstudied)",
+        "text": "Either published field studies yield <40% panel certainty (745 actions), or literature searches found zero quantitative studies (938 actions).",
+        "type": "evidence",
+        "total": 745,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Modified-Delphi Rubric",
+          "scoreText": "Any Eff · <40% Cert · Any Harm",
+          "verdict": "Unknown",
+          "tone": "mixed",
+          "summary": "Insufficient, small-scale, or conflicting studies (or zero published field tests) to judge effectiveness with ≥40% certainty.",
+          "metaRight": "745 limited + 938 no-evidence"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Delphi Rubric Tier 5 · Unlikely to Be Beneficial (3.2% of Scored Actions)",
+        "text": "Moderate-certainty field trials showing low effectiveness (<40%) on target species or habitats, without major documented harms (<20%).",
+        "type": "evidence",
+        "total": 45,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Modified-Delphi Rubric",
+          "scoreText": "<40% Eff · 40–60% Cert · <20% Harm",
+          "verdict": "Unlikely Beneficial",
+          "tone": "mixed",
+          "summary": "Moderate-certainty field trials showing little or no desirable effect on target species or habitats, without major documented harms.",
+          "metaRight": "45 of 1,420 scored actions"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Delphi Rubric Tier 6 · Likely to Be Ineffective or Harmful (2.3% of Scored Actions)",
+        "text": "High-certainty evidence of failure (<40% effectiveness, >60% certainty), or moderate-to-high certainty of both low effectiveness and ≥20% harms.",
+        "type": "evidence",
+        "total": 32,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Modified-Delphi Rubric",
+          "scoreText": "(<40% E, >60% C) or (<40% E, ≥40% C, ≥20% H)",
+          "verdict": "Ineffective / Harmful",
+          "tone": "disagree",
+          "summary": "High-certainty evidence of failure (<40% effectiveness) or moderate-to-high certainty of both low effectiveness and ≥20% harms.",
+          "metaRight": "32 of 1,420 scored actions"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://doi.org/10.11647/OBP.0267#ineffective-harmful",
+    "title": "Conservation \"Do Not Do\": Actions Judged Ineffective, Harmful, or Unlikely to Be Beneficial",
+    "panel": "Conservation Evidence (University of Cambridge)",
+    "source": "Sutherland et al. (2021, Cambridge / Open Book Publishers, CC-BY 4.0, 15 Synopses)",
+    "discipline": "Biology, Neuroscience & Bioethics",
+    "topic": "Conservation Biology, Wildlife Management & Evidence-Based Policy",
+    "topics": [
+      "Conservation Biology",
+      "Wildlife Management",
+      "Evidence-Based Policy"
+    ],
+    "date": "2021-07-01",
+    "cohort": "conservation evidence Delphi panels (University of Cambridge)",
+    "questions": [
+      {
+        "label": "Ineffective/Harmful #1 · Translocate Bats to New Roost Sites (Bats)",
+        "text": "Capturing bats from threatened roosts and releasing them at distant mitigation roosts or artificial bat boxes.",
+        "type": "evidence",
+        "total": 2,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Bats · Harm 80%",
+          "scoreText": "Eff 5% · Cert 40% · Harm 80%",
+          "verdict": "Likely Ineffective / Harmful",
+          "tone": "disagree",
+          "summary": "NZ & Swiss studies found high post-release mortality (4/18 died), balding/ear infections, low retention & homing from <20 km.",
+          "metaRight": "actions/1009 · Bat Conservation"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Ineffective/Harmful #2 · Translocate Problem Mammals From Towns (Mammals)",
+        "text": "Live-trapping and relocating bears, leopards, and other conflict carnivores away from residential or livestock areas.",
+        "type": "evidence",
+        "total": 11,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Terrestrial Mammals · Harm 50%",
+          "scoreText": "Eff 31% · Cert 60% · Harm 50%",
+          "verdict": "Likely Ineffective / Harmful",
+          "tone": "disagree",
+          "summary": "11 studies: most translocated bears returned (one 6 times) and translocated Indian leopards attacked more livestock & people.",
+          "metaRight": "actions/2336 · Terrestrial Mammals"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Ineffective/Harmful #3 · Translocate Fur Seals Away From Salmon Farms (Marine Mammals)",
+        "text": "Capturing Australian and New Zealand fur seals at coastal aquaculture cages and releasing them offshore.",
+        "type": "evidence",
+        "total": 2,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Marine Mammals · Harm 40%",
+          "scoreText": "Eff 10% · Cert 40% · Harm 40%",
+          "verdict": "Likely Ineffective / Harmful",
+          "tone": "disagree",
+          "summary": "2 Tasman Sea/Southern Ocean studies found more than half to nearly all translocated Australian & NZ fur seals swam back.",
+          "metaRight": "actions/2776 · Marine Mammals"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Ineffective/Harmful #4 · Use a Line Shooter to Cut Seabird Longline Bycatch (Birds)",
+        "text": "Deploying mechanical line shooters on commercial pelagic longliners intended to sink baited hooks faster below diving seabirds.",
+        "type": "evidence",
+        "total": 2,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Birds · Eff 0% · Harm 40%",
+          "scoreText": "Eff 0% · Cert 50% · Harm 40%",
+          "verdict": "Likely Ineffective / Harmful",
+          "tone": "disagree",
+          "summary": "2 randomized controlled trials (North Pacific & Norway) found seabird bycatch rates were higher or unchanged with line shooters.",
+          "metaRight": "actions/290 · Bird Conservation"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Ineffective/Harmful #5 · Sow Herbaceous or Tree Seeds After Wildfire (Forests)",
+        "text": "Aerially or manually seeding burnt forest landscapes with fast-growing ground cover or tree seeds immediately post-wildfire.",
+        "type": "evidence",
+        "total": 3,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Forests · Eff 0% · Harm 40%",
+          "scoreText": "Eff 0% · Cert 43% · Harm 40%",
+          "verdict": "Likely Ineffective / Harmful",
+          "tone": "disagree",
+          "summary": "3 US studies (1 RCT) found post-fire seeding reduced native tree seedling density without increasing total plant cover or richness.",
+          "metaRight": "actions/1236 · Forest Conservation"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Ineffective/Harmful #6 · Prescribed Fire in Grasslands (Amphibians) & Mature Trees (Forests)",
+        "text": "Applying prescribed burns to grasslands for amphibian management or beneath mature forest stands.",
+        "type": "evidence",
+        "total": 12,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Amphibians & Forests · Harm 50–70%",
+          "scoreText": "Eff 10–25% · Cert 40–50% · Harm 50–70%",
+          "verdict": "Likely Ineffective / Harmful",
+          "tone": "disagree",
+          "summary": "Spring grassland burns cut amphibian abundance (2/3 studies) and 7 US forest studies found prescribed fire raised mature tree mortality.",
+          "metaRight": "actions/862 & 1217 · Amphibians/Forests"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Ineffective/Harmful #7 · Apply Herbicides to Forest Mid-/Understorey (Birds & Amphibians)",
+        "text": "Spraying herbicides to suppress mid-storey or ground vegetation during forest habitat management.",
+        "type": "evidence",
+        "total": 10,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Birds & Amphibians · Harm 50–60%",
+          "scoreText": "Eff 10–20% · Cert 50% · Harm 50–60%",
+          "verdict": "Likely Ineffective / Harmful",
+          "tone": "disagree",
+          "summary": "North American studies found lower bird nest survival & nesting densities (3 studies) and no amphibian benefit across 3 US trials.",
+          "metaRight": "actions/346 & 778 · Birds/Amphibians"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Ineffective/Harmful #8 · Use Prescribed Burning in Deciduous Forests (Birds)",
+        "text": "Conducting prescribed understory or fuel-reduction burns in temperate deciduous oak, hickory, and aspen woodlands for bird conservation.",
+        "type": "evidence",
+        "total": 4,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Birds · Eff 32% · Harm 30%",
+          "scoreText": "Eff 32% · Cert 60% · Harm 30%",
+          "verdict": "Likely Ineffective / Harmful",
+          "tone": "disagree",
+          "summary": "US deciduous-forest studies found no bird richness or wood thrush survival gains and lower hummingbird nesting after fuel burns.",
+          "metaRight": "actions/317 · Bird Conservation"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Ineffective/Harmful #9 · Revert Arable Land to Permanent Grassland for Birds (Birds)",
+        "text": "Converting tilled farmland back into permanent grassland without targeted wetland, seed-mix, or sward structure management.",
+        "type": "evidence",
+        "total": 5,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Birds · Eff 0% · Cert 64%",
+          "scoreText": "Eff 0% · Cert 64% · Harm 10%",
+          "verdict": "Likely Ineffective / Harmful",
+          "tone": "disagree",
+          "summary": "All 5 UK & Denmark studies (3 replicated controlled trials) found no clear benefit to wintering birds, grey partridges, or waders.",
+          "metaRight": "actions/210 · Bird Conservation"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Ineffective/Harmful #10 · Scare Birds From Fish Farms Using Foot Patrols & Deterrents (Birds)",
+        "text": "Deploying foot patrols, acoustic scarers, or visual bird-scaring devices to keep fish-eating birds off aquaculture ponds.",
+        "type": "evidence",
+        "total": 11,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Birds · Eff 36% · Cert 64%",
+          "scoreText": "Eff 36% · Cert 64% · Harm 0%",
+          "verdict": "Likely Ineffective / Harmful",
+          "tone": "disagree",
+          "summary": "Foot patrols failed in Belgium & Australia, and birds rapidly habituated to most acoustic or visual scaring devices.",
+          "metaRight": "actions/244 · Bird Conservation"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Ineffective/Harmful #11 · Blanket Grazing Intensity Reduction on Farmland Grassland (Farmland)",
+        "text": "Uniformly reducing or seasonally removing livestock grazing across pastures regardless of local sward structure or target taxa.",
+        "type": "evidence",
+        "total": 12,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Farmland · Eff 30% · Cert 70%",
+          "scoreText": "Eff 30% · Cert 70%",
+          "verdict": "Likely Ineffective / Harmful",
+          "tone": "disagree",
+          "summary": "9 European studies + systematic review conclude intermediate grazing is usually optimal — uniform cuts gave mixed or null wildlife effects.",
+          "metaRight": "actions/704 · Farmland Conservation"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Ineffective/Harmful #12 · Thin or Log Forest Stands (Impact on Non-Vascular Plants)",
+        "text": "Selective thinning or logging of forest canopy stands assessed for bryophyte (moss) and lichen conservation.",
+        "type": "evidence",
+        "total": 7,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Forests · Harm 50%",
+          "scoreText": "Eff 18–20% · Cert 40–48% · Harm 50%",
+          "verdict": "Likely Ineffective / Harmful",
+          "tone": "disagree",
+          "summary": "Controlled trials in Canada, Finland & Sweden found tree thinning and logging consistently reduced moss and lichen diversity.",
+          "metaRight": "actions/1212 & 1270 · Forests"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Unlikely #13 · Fit Vehicles With Ultrasonic Warning Devices (\"Deer Whistles\") (Mammals)",
+        "text": "Mounting airflow-driven or electronic ultrasonic whistles onto road vehicles to warn deer and kangaroos away from highways.",
+        "type": "evidence",
+        "total": 3,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Terrestrial Mammals · Eff 0%",
+          "scoreText": "Eff 0% · Cert 55% · Harm 0%",
+          "verdict": "Unlikely to Be Beneficial",
+          "tone": "mixed",
+          "summary": "3 controlled US & Australia studies found ultrasonic whistles failed to deter deer or cut kangaroo-vehicle collisions.",
+          "metaRight": "actions/2606 · Terrestrial Mammals"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Unlikely #14 · Apply Chemical Repellents Along Roads or Railways (Mammals)",
+        "text": "Spraying olfactory scent-fence foams or predator-urine chemical repellents along road and rail verges to deter ungulates.",
+        "type": "evidence",
+        "total": 5,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Terrestrial Mammals · Eff 20%",
+          "scoreText": "Eff 20% · Cert 50% · Harm 0%",
+          "verdict": "Unlikely to Be Beneficial",
+          "tone": "mixed",
+          "summary": "5 studies in Germany, Norway, Canada & Denmark found roadside chemical repellents did not reduce ungulate vehicle or train collisions.",
+          "metaRight": "actions/2615 · Terrestrial Mammals"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Unlikely #15 · Install Raptor Silhouettes or Models Near Power Lines (Birds)",
+        "text": "Attaching hawk or eagle predator models to utility poles and transmission towers to prevent bird collisions.",
+        "type": "evidence",
+        "total": 1,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Birds · Eff 0%",
+          "scoreText": "Eff 0% · Cert 43% · Harm 0%",
+          "verdict": "Unlikely to Be Beneficial",
+          "tone": "mixed",
+          "summary": "Paired-site field trial in Spain found installing raptor models near power lines had zero effect on bird collision mortality.",
+          "metaRight": "actions/266 · Bird Conservation"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Unlikely #16 · Clean Oiled Seabirds After Marine Oil Spills (Birds)",
+        "text": "Capturing, washing, and rehabilitating petroleum-oiled seabirds following coastal oil spills.",
+        "type": "evidence",
+        "total": 8,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Birds · Eff 30%",
+          "scoreText": "Eff 30% · Cert 45% · Harm 5%",
+          "verdict": "Unlikely to Be Beneficial",
+          "tone": "mixed",
+          "summary": "While penguins/plovers survived in small trials, a large US study found low guillemot survival and lower post-spill breeding success.",
+          "metaRight": "actions/448 · Bird Conservation"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Unlikely #17 · Remove or Treat Ectoparasites in Bird Nests (Birds)",
+        "text": "Applying insecticides, heat, or microwave treatments to active bird nests to reduce mites, fleas, and blowfly larvae.",
+        "type": "evidence",
+        "total": 9,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Birds · Eff 25%",
+          "scoreText": "Eff 25% · Cert 58% · Harm 0%",
+          "verdict": "Unlikely to Be Beneficial",
+          "tone": "mixed",
+          "summary": "Despite lower parasite loads in 6/7 studies, 7 global trials found no overall gain in chick survival, fledging, or productivity.",
+          "metaRight": "actions/438 · Bird Conservation"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Unlikely #18 · Mechanically Clear Understory Vegetation After Tree Planting (Forests)",
+        "text": "Cutting or clearing competing herbs and shrubs mechanically around newly planted forest tree seedlings.",
+        "type": "evidence",
+        "total": 5,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Forests · Eff 20%",
+          "scoreText": "Eff 20% · Cert 50% · Harm 0%",
+          "verdict": "Unlikely to Be Beneficial",
+          "tone": "mixed",
+          "summary": "4 of 5 studies (3 replicated RCTs) across Europe & the Americas found no effect on planted tree seedling survival or growth.",
+          "metaRight": "actions/1256 · Forest Conservation"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Unlikely #19 · Remove Woody Debris After Timber Harvest (Forests)",
+        "text": "Clearing slash and coarse woody debris from logged stands to encourage tree regeneration and understory diversity.",
+        "type": "evidence",
+        "total": 6,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Forests · Eff 23%",
+          "scoreText": "Eff 23% · Cert 50% · Harm 10%",
+          "verdict": "Unlikely to Be Beneficial",
+          "tone": "mixed",
+          "summary": "5 of 6 studies (2 RCTs) in Europe, Africa & N. America found mixed or no gain for young tree regeneration or understory diversity.",
+          "metaRight": "actions/1213 · Forest Conservation"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Unlikely #20 · Apply Antifungal Skin Bacteria or Peptides to Chytrid Frogs (Amphibians)",
+        "text": "Probiotic bioaugmentation applying beneficial skin bacteria or antimicrobial peptides directly onto amphibian skin against chytridiomycosis.",
+        "type": "evidence",
+        "total": 6,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Amphibians · Eff 29%",
+          "scoreText": "Eff 29% · Cert 50% · Harm 10%",
+          "verdict": "Unlikely to Be Beneficial",
+          "tone": "mixed",
+          "summary": "3 of 4 US RCTs found skin probiotics failed to cut chytrid deaths, and a Swiss RCT found skin peptides did not lift toad survival.",
+          "metaRight": "actions/764 · Amphibian Conservation"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://doi.org/10.11647/OBP.0267#trade-offs",
+    "title": "Conservation Trade-Offs: 12 Interventions With Both Proven Benefits (≥40%) and Real Harms (≥20%)",
+    "panel": "Conservation Evidence (University of Cambridge)",
+    "source": "Sutherland et al. (2021, Cambridge / Open Book Publishers, CC-BY 4.0, 15 Synopses)",
+    "discipline": "Biology, Neuroscience & Bioethics",
+    "topic": "Conservation Biology, Ecological Trade-Offs & Natural Resource Management",
+    "topics": [
+      "Conservation Biology",
+      "Ecological Trade-Offs",
+      "Natural Resource Management"
+    ],
+    "date": "2021-07-01",
+    "cohort": "conservation evidence Delphi panels (University of Cambridge)",
+    "questions": [
+      {
+        "label": "Trade-Off #1 · Set Commercial Longlines at Night to Cut Seabird Bycatch (Birds)",
+        "text": "Requiring pelagic longline fleets to deploy baited hooks after dusk rather than during daylight hours.",
+        "type": "evidence",
+        "total": 8,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Birds · Eff 60% vs Harm 48%",
+          "scoreText": "Eff 60% · Cert 70% · Harm 48%",
+          "verdict": "Trade-Off",
+          "tone": "mixed",
+          "summary": "Cut daytime seabird bycatch in 6/8 global studies, but raised deaths of night-feeding northern fulmars & white-chinned petrels in 2.",
+          "metaRight": "actions/283 · Bird Conservation"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Trade-Off #2 · Treat Chytrid-Infected Amphibians With Antifungal Drugs (Amphibians)",
+        "text": "Treating wild or captive amphibians infected by chytrid fungus with chemical antifungals such as itraconazole baths.",
+        "type": "evidence",
+        "total": 14,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Amphibians · Eff 71% vs Harm 50%",
+          "scoreText": "Eff 71% · Cert 70% · Harm 50%",
+          "verdict": "Trade-Off",
+          "tone": "mixed",
+          "summary": "Itraconazole cured chytridiomycosis in 6/8 trials, yet 6 studies reported direct fungicide toxicity, deaths, or adverse side-effects.",
+          "metaRight": "actions/882 · Amphibian Conservation"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Trade-Off #3 · Remove Invasive Fish From Ponds Using Rotenone (Amphibians)",
+        "text": "Applying the piscicide rotenone to eradicate predatory introduced fish from amphibian breeding wetlands.",
+        "type": "evidence",
+        "total": 6,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Amphibians · Eff 65% vs Harm 52%",
+          "scoreText": "Eff 65% · Cert 60% · Harm 52%",
+          "verdict": "Trade-Off",
+          "tone": "mixed",
+          "summary": "Boosted amphibian breeding & recruitment in Sweden, UK, USA & Australia, yet 2 replicated studies documented frog deaths & newt harm.",
+          "metaRight": "actions/828 · Amphibian Conservation"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Trade-Off #4 · Switch to Reduced-Till or No-Till Farming (Soil Fertility)",
+        "text": "Replacing conventional inversion ploughing with reduced tillage or direct-drilled no-till agriculture to conserve soil nutrients.",
+        "type": "evidence",
+        "total": 10,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Soil Fertility · Eff 61% vs Harm 46%",
+          "scoreText": "Eff 61% · Cert 72% · Harm 46%",
+          "verdict": "Trade-Off",
+          "tone": "mixed",
+          "summary": "Improves nutrient retention & cuts runoff loss, while showing mixed subsoil carbon/nitrate shifts and context-dependent yield trade-offs.",
+          "metaRight": "actions/906 · Enhancing Soil Fertility"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Trade-Off #5 · Use Acoustic Pingers & Deterrents on Nets and Fish Farms (Marine Mammals)",
+        "text": "Deploying acoustic deterrent devices on gillnets and salmon aquaculture cages to keep harbor porpoises, dolphins, and seals away.",
+        "type": "evidence",
+        "total": 11,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Marine Mammals · Eff 45–70% vs Harm 20–45%",
+          "scoreText": "Eff 45–70% · Cert 45–65% · Harm 20–45%",
+          "verdict": "Trade-Off",
+          "tone": "mixed",
+          "summary": "Cut porpoise entanglement & seal net damage in 5/6 fishery trials, yet risks acoustic disturbance and habitat exclusion near farms.",
+          "metaRight": "actions/2808 & 2775 · Marine Mammals"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Trade-Off #6 · Install Amphibian Road Culverts/Tunnels & Barrier Fences (Amphibians)",
+        "text": "Installing roadside drift-fence barriers paired with underground culverts or drainage tunnels at seasonal migration bottlenecks.",
+        "type": "evidence",
+        "total": 40,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Amphibians · Eff 60–65% vs Harm 23–25%",
+          "scoreText": "Eff 60–65% · Cert 68–75% · Harm 23–25%",
+          "verdict": "Trade-Off",
+          "tone": "mixed",
+          "summary": "Barrier fencing cut roadkill in 7/8 trials, yet 5 culvert studies found <10% uptake where tunnel design or flowing water blocked passage.",
+          "metaRight": "actions/884 & 756 · Amphibians"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Trade-Off #7 · Use Prescribed Burning in Pine Forests (Birds)",
+        "text": "Using controlled prescribed burns (with or without thinning) in conifer pine forests to maintain open savanna-like understories.",
+        "type": "evidence",
+        "total": 20,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Birds · Eff 50% vs Harm 35%",
+          "scoreText": "Eff 50% · Cert 77% · Harm 35%",
+          "verdict": "Trade-Off",
+          "tone": "mixed",
+          "summary": "Benefited open-pine birds in some sites, yet 15 studies found neutral community effects and 1 found reduced chick foraging success.",
+          "metaRight": "actions/318 · Bird Conservation"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Trade-Off #8 · Use Shelterwood or Selective Logging Instead of Clearcutting (Forests & Birds)",
+        "text": "Retaining partial canopy cover via shelterwood or selective timber harvesting rather than clearcutting full stands.",
+        "type": "evidence",
+        "total": 16,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Forests & Birds · Eff 65–78% vs Harm 28–30%",
+          "scoreText": "Eff 65–78% · Cert 60–70% · Harm 28–30%",
+          "verdict": "Trade-Off",
+          "tone": "mixed",
+          "summary": "6/7 trials show stronger tree regeneration & understory richness, yet cavity-nester richness fell and brood parasitism rose for some birds.",
+          "metaRight": "actions/1223 & 331 · Forests/Birds"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Trade-Off #9 · Provide Supplementary Food to Wild Mammals (Mammals)",
+        "text": "Placing artificial feeding stations for depleted or wintering wild mammal populations such as deer, elk, foxes, and rabbits.",
+        "type": "evidence",
+        "total": 10,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Terrestrial Mammals · Eff 70% vs Harm 20%",
+          "scoreText": "Eff 70% · Cert 70% · Harm 20%",
+          "verdict": "Trade-Off",
+          "tone": "mixed",
+          "summary": "Boosts survival/reproduction, yet controlled trials show reduced deer/elk home ranges and altered brown bear foraging behavior.",
+          "metaRight": "actions/2367 · Terrestrial Mammals"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Trade-Off #10 · Graze Natural Grasslands vs. Exclude Livestock (Birds)",
+        "text": "Introducing managed livestock grazing or fencing out grazers in prairie and semi-natural grassland bird habitats.",
+        "type": "evidence",
+        "total": 27,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Birds · Eff 40–50% vs Harm 30–50%",
+          "scoreText": "Eff 40–50% · Cert 57–60% · Harm 30–50%",
+          "verdict": "Trade-Off",
+          "tone": "mixed",
+          "summary": "Both grazing (5/12 positive, 8 neutral/negative) and exclusion (7 up, 7 down) create guild-level winners and losers across bird species.",
+          "metaRight": "actions/348 & 236 · Bird Conservation"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Trade-Off #11 · Translocate Predators Away From Livestock (Mammals)",
+        "text": "Non-lethal capture and relocation of mammalian carnivores away from rangelands as an alternative to lethal predator control.",
+        "type": "evidence",
+        "total": 6,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Terrestrial Mammals · Eff 40% vs Harm 30%",
+          "scoreText": "Eff 40% · Cert 56% · Harm 30%",
+          "verdict": "Trade-Off",
+          "tone": "mixed",
+          "summary": "4 of 6 studies (including 2 reviews across Americas & Africa) found translocated predators returned or resumed livestock predation.",
+          "metaRight": "actions/2436 · Terrestrial Mammals"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Trade-Off #12 · Present Food in Puzzle Feeders for Captive Primates (Captive Animals)",
+        "text": "Using mechanical puzzle feeders and foraging enrichment devices in zoos and sanctuaries to stimulate naturalistic primate behavior.",
+        "type": "evidence",
+        "total": 3,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Captive Animals · Eff 55% vs Harm 60%",
+          "scoreText": "Eff 55% · Cert 80% · Harm 60%",
+          "verdict": "Trade-Off",
+          "tone": "mixed",
+          "summary": "3 US & UK studies found puzzle feeders increased foraging, feeding time & tool use, but simultaneously increased primate aggression.",
+          "metaRight": "actions/1318 · Management of Captive Animals"
+        },
+        "quotes": []
+      }
+    ]
   }
 ]

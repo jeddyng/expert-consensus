@@ -14,7 +14,7 @@ A lot of the best expert consensus surveys and empirical policy clearinghouses a
 
 ## Archive Coverage
 
-Currently consolidates **1,126 surveys**, **3,677 propositions & causal policy evaluations**, and **3,751 expert quotes** across **14 disciplines** and **198 unique panels** (experts, practitioners, elected officials, and empirical audits only; short-term calendar forecasts and standalone lay/public samples excluded—general public data appears only when contrasted directly with experts or elected officials):
+Currently consolidates **1,129 surveys**, **3,730 propositions & causal policy evaluations**, and **3,751 expert quotes** across **14 disciplines** and **199 unique panels** (experts, practitioners, elected officials, and empirical audits only; short-term calendar forecasts and standalone lay/public samples excluded—general public data appears only when contrasted directly with experts or elected officials):
 
 ### 1. Economics (36 Panels)
 - **US, Europe, and Finance** — [Kent A. Clark Center Forum (IGM)](https://kentclarkcenter.org/) *(timeless policy & causal claims; short-term calendar forecasts excluded)*
@@ -164,7 +164,7 @@ Currently consolidates **1,126 surveys**, **3,677 propositions & causal policy e
 - **US Faculty on AI (AAC&U / Elon)** — [The AI Challenge (Jan 2026, N=1,057)](https://imaginingthedigitalfuture.org/collaborations/the-ai-challenge-how-college-faculty-assess-the-present-and-future-of-higher-education-in-the-age-of-ai/)
 - **HKS Misinformation Experts** — *Harvard Kennedy School Misinformation Review* (2023, Mar 2026 N=92 & Jul 2026 N=54 multi-cohort academics, fact-checkers & journalists)
 
-### 11. Biology, Neuroscience & Bioethics (12 Panels)
+### 11. Biology, Neuroscience & Bioethics (13 Panels)
 - **Academic Biologists (Life Beginning Survey)** — [Jacobs (2021, *Issues in Law & Medicine*, PMID 36629778, N=5,577 biologists)](https://pubmed.ncbi.nlm.nih.gov/36629778/)
 - **Biomarkers of Aging Delphi** — [Geroscience Biomarkers of Aging Consensus (`PMC11979094`, 116 R1 / 60 R3 — 14/19 biomarkers passed ≥70% vs. 5 failed incl. HbA1c & telomere length)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11979094/)
 - **Global Neuroscientists** — [Navarro-Peña et al. (2026, *PNAS*, N=2,657)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13389498/) & [Zeleznikow-Johnston et al. (2025, *PLOS ONE*, N=312)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12186944/)
@@ -177,6 +177,7 @@ Currently consolidates **1,126 surveys**, **3,677 propositions & causal policy e
 - **US Bioethicists (VIBeS)** — [Pierson et al. (2024, N=515)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12064880/)
 - **Human Genetics & Gene Editing** — [Armsby et al. (2019, N=500)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6791481/) & [Howard & Borry (2013, N=124)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3706958/)
 - **Invasion & Conservation Biology** — [Shackleton et al. (2022, N=439)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9805150/)
+- **Conservation Evidence (University of Cambridge)** — [*What Works in Conservation* (Sutherland et al., 2021, Open Book Publishers, CC-BY 4.0, 1,420 Delphi-scored actions across 15 synopses + 938 no-evidence actions)](https://doi.org/10.11647/OBP.0267) & [Modified-Delphi Rubric](https://conservationevidencejournal.com/content/page/79)
 
 ### 12. Medicine, Health & Nutrition (38 Panels)
 - **Cornell Health Policy Insight Panel** — [Cornell Health Policy Center Panels (2026, n=63 US health-policy scholars)](https://healthpolicycenter.cornell.edu/chpc/insight-panel/) *(6 surveys covering Medicaid H.R. 1, hospital pricing, clinical AI / H.R. 238 prescribing, ACA subsidies & VICP vaccines)*
