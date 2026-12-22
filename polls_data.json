@@ -122813,5 +122813,2347 @@
         "quotes": []
       }
     ]
+  },
+  {
+    "url": "https://arxiv.org/abs/2208.12852#foundations",
+    "title": "NLP Community Metasurvey (Part I): Scaling Laws, Linguistic Structure, Language Understanding & Benchmarks",
+    "panel": "NLP Community Metasurvey (ACL)",
+    "source": "Michael, Holtzman, Parrish, Bowman et al. (2022, arXiv:2208.12852, N = 327 Active ACL Authors)",
+    "discipline": "Mathematics & Computer Science",
+    "topic": "Scaling Laws, Linguistic Structure & Language Understanding",
+    "topics": [
+      "Scaling Laws",
+      "Language Understanding",
+      "NLP Foundations"
+    ],
+    "date": "August 26, 2022",
+    "cohort": "published ACL / NLP researchers",
+    "sourceType": "academic",
+    "questions": [
+      {
+        "label": "Q2-1 · Scaling Solves Practically Any Important NLP Problem",
+        "text": "\"Given resources (i.e., compute and data) that could come to exist this century, scaled-up implementations of established existing techniques will be sufficient to practically solve any important real-world problem or application in NLP.\" (Side-takers among N = 327 active ACL authors: 17% agree vs. 47% mean peer meta-prediction — largest mismatch in the survey, −30pp overestimate.)",
+        "consensus": {
+          "sa": 0,
+          "a": 56,
+          "u": 0,
+          "d": 271,
+          "sd": 0,
+          "no": 0,
+          "total": 327,
+          "p_sa": 0,
+          "p_a": 17.0,
+          "p_u": 0,
+          "p_d": 83.0,
+          "p_sd": 0,
+          "p_no": 0
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q2-2 · Discrete Linguistic Structure Is Necessary",
+        "text": "\"Discrete general-purpose representations of language structure grounded in linguistic theory (involving, e.g., word sense, syntax, or semantic graphs) will be necessary to practically solve some important real-world problems or applications in NLP.\" (50% actual vs. 38% peer prediction; 65% women vs. 42% men.)",
+        "consensus": {
+          "sa": 0,
+          "a": 164,
+          "u": 0,
+          "d": 163,
+          "sd": 0,
+          "no": 0,
+          "total": 327,
+          "p_sa": 0,
+          "p_a": 50.0,
+          "p_u": 0,
+          "p_d": 50.0,
+          "p_sd": 0,
+          "p_no": 0
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q2-3 · Expert-Designed Strong Inductive Biases Are Necessary",
+        "text": "\"Expert-designed strong inductive biases (à la universal grammar, symbolic systems, or cognitively-inspired computational primitives) will be necessary to practically solve some important real-world problems or applications in NLP.\" (51% actual vs. 37% peer prediction.)",
+        "consensus": {
+          "sa": 0,
+          "a": 167,
+          "u": 0,
+          "d": 160,
+          "sd": 0,
+          "no": 0,
+          "total": 327,
+          "p_sa": 0,
+          "p_a": 51.0,
+          "p_u": 0,
+          "p_d": 49.0,
+          "p_sd": 0,
+          "p_no": 0
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q2-4 · Linguistics / CogSci Will Inspire Top-5 2030 System",
+        "text": "\"It is likely that at least one of the five most-cited systems in 2030 will take clear inspiration from specific, non-trivial results from the last 50 years of research into linguistics or cognitive science.\" (61% actual vs. 42% peer prediction.)",
+        "consensus": {
+          "sa": 0,
+          "a": 199,
+          "u": 0,
+          "d": 128,
+          "sd": 0,
+          "no": 0,
+          "total": 327,
+          "p_sa": 0,
+          "p_a": 61.0,
+          "p_u": 0,
+          "p_d": 39.0,
+          "p_sd": 0,
+          "p_no": 0
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q4-1 · Text-Only LMs Can Understand Natural Language",
+        "text": "\"Some generative model trained only on text, given enough data and computational resources, could understand natural language in some non-trivial sense.\" (51% actual vs. 49% peer prediction; 58% men vs. 37% women; 61% US vs. 31% Europe.)",
+        "consensus": {
+          "sa": 0,
+          "a": 167,
+          "u": 0,
+          "d": 160,
+          "sd": 0,
+          "no": 0,
+          "total": 327,
+          "p_sa": 0,
+          "p_a": 51.0,
+          "p_u": 0,
+          "p_d": 49.0,
+          "p_sd": 0,
+          "p_no": 0
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q4-2 · Multimodal Models Can Understand Natural Language",
+        "text": "\"Some multimodal generative model (e.g., one trained with access to images, sensor and actuator data, etc.), given enough data and computational resources, could understand natural language in some non-trivial sense.\" (67% actual vs. 60% peer prediction.)",
+        "consensus": {
+          "sa": 0,
+          "a": 219,
+          "u": 0,
+          "d": 108,
+          "sd": 0,
+          "no": 0,
+          "total": 327,
+          "p_sa": 0,
+          "p_a": 67.0,
+          "p_u": 0,
+          "p_d": 33.0,
+          "p_sd": 0,
+          "p_no": 0
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q4-3 · Text-Only Benchmarks Can Measure Language Understanding",
+        "text": "\"We can, in principle, evaluate the degree to which a model understands natural language by tracking its performance on text-only classification or language generation benchmarks.\" (36% actual vs. 47% peer prediction; 43% men vs. 21% women.)",
+        "consensus": {
+          "sa": 0,
+          "a": 118,
+          "u": 0,
+          "d": 209,
+          "sd": 0,
+          "no": 0,
+          "total": 327,
+          "p_sa": 0,
+          "p_a": 36.0,
+          "p_u": 0,
+          "p_d": 64.0,
+          "p_sd": 0,
+          "p_no": 0
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q1-5 · Majority of Published NLP Research Is Dubious Science",
+        "text": "\"A majority of the research being published in NLP is of dubious scientific value.\" (67% actual vs. 48% peer prediction — 19pp underestimate of field self-criticism.)",
+        "consensus": {
+          "sa": 0,
+          "a": 219,
+          "u": 0,
+          "d": 108,
+          "sd": 0,
+          "no": 0,
+          "total": 327,
+          "p_sa": 0,
+          "p_a": 67.0,
+          "p_u": 0,
+          "p_d": 33.0,
+          "p_sd": 0,
+          "p_no": 0
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q5-1 · Field Focuses Too Much on Model Scaling",
+        "text": "\"Currently, the field focuses too much on scaling up machine learning models.\" (72% actual vs. 58% peer prediction.)",
+        "consensus": {
+          "sa": 0,
+          "a": 235,
+          "u": 0,
+          "d": 92,
+          "sd": 0,
+          "no": 0,
+          "total": 327,
+          "p_sa": 0,
+          "p_a": 72.0,
+          "p_u": 0,
+          "p_d": 28.0,
+          "p_sd": 0,
+          "p_no": 0
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q5-2 · Field Focuses Too Much on Benchmark Optimization",
+        "text": "\"Currently, the field focuses too much on optimizing performance on benchmarks.\" (88% actual vs. 65% peer prediction.)",
+        "consensus": {
+          "sa": 0,
+          "a": 288,
+          "u": 0,
+          "d": 39,
+          "sd": 0,
+          "no": 0,
+          "total": 327,
+          "p_sa": 0,
+          "p_a": 88.0,
+          "p_u": 0,
+          "p_d": 12.0,
+          "p_sd": 0,
+          "p_no": 0
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q5-5 · Explainable-Models Research Is on the Wrong Track",
+        "text": "\"The majority of research in building explainable models published in the last 5 years is on the wrong track.\" (50% actual vs. 36% peer prediction.)",
+        "consensus": {
+          "sa": 0,
+          "a": 164,
+          "u": 0,
+          "d": 163,
+          "sd": 0,
+          "no": 0,
+          "total": 327,
+          "p_sa": 0,
+          "p_a": 50.0,
+          "p_u": 0,
+          "p_d": 50.0,
+          "p_sd": 0,
+          "p_no": 0
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q5-6 · Black-Box Interpretability Research Is on the Wrong Track",
+        "text": "\"The majority of research in interpreting black-box models published in the last 5 years is on the wrong track.\" (42% actual vs. 35% peer prediction.)",
+        "consensus": {
+          "sa": 0,
+          "a": 137,
+          "u": 0,
+          "d": 190,
+          "sd": 0,
+          "no": 0,
+          "total": 327,
+          "p_sa": 0,
+          "p_a": 42.0,
+          "p_u": 0,
+          "p_d": 58.0,
+          "p_sd": 0,
+          "p_no": 0
+        },
+        "quotes": []
+      },
+      {
+        "label": "Fig. 9 · Most Influential Sources of NLP Advances (Next 10 Years)",
+        "text": "\"What area will the most influential advances of the next 10 years be in?\" (Note: Problem formulation & task design ranked #1 at 33%, despite only 12% predicting it would rank first and peers ranking it 3rd on average.)",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 327,
+        "options": [
+          {
+            "label": "Problem formulation and task design",
+            "pct": 33
+          },
+          {
+            "label": "Hardware and data scaling",
+            "pct": 27
+          },
+          {
+            "label": "Algorithmic improvements in ML",
+            "pct": 19
+          },
+          {
+            "label": "Data procurement and labeling practices",
+            "pct": 18
+          },
+          {
+            "label": "Other",
+            "pct": 3
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://arxiv.org/abs/2208.12852#agi-ethics",
+    "title": "NLP Community Metasurvey (Part II): Artificial General Intelligence, Catastrophic Risk & AI Ethics",
+    "panel": "NLP Community Metasurvey (ACL)",
+    "source": "Michael, Holtzman, Parrish, Bowman et al. (2022, arXiv:2208.12852, N = 327 Active ACL Authors)",
+    "discipline": "Mathematics & Computer Science",
+    "topic": "AGI, Catastrophic Risk & AI Ethics",
+    "topics": [
+      "AGI & Existential Risk",
+      "AI Ethics",
+      "AI Regulation"
+    ],
+    "date": "August 26, 2022",
+    "cohort": "published ACL / NLP researchers",
+    "sourceType": "academic",
+    "questions": [
+      {
+        "label": "Q3-1 · AGI Is an Important Priority for NLP Researchers",
+        "text": "\"Understanding the potential development of artificial general intelligence (AGI) and the benefits/risks associated with it should be a significant priority for NLP researchers.\" (58% actual vs. 56% peer prediction.)",
+        "consensus": {
+          "sa": 0,
+          "a": 190,
+          "u": 0,
+          "d": 137,
+          "sd": 0,
+          "no": 0,
+          "total": 327,
+          "p_sa": 0,
+          "p_a": 58.0,
+          "p_u": 0,
+          "p_d": 42.0,
+          "p_sd": 0,
+          "p_no": 0
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q3-2 · Recent Large-Scale ML Progress Moves Toward AGI",
+        "text": "\"Recent developments in large-scale ML modeling (such as in language modeling and reinforcement learning) are significant steps toward the development of AGI.\" (57% actual vs. 57% peer prediction.)",
+        "consensus": {
+          "sa": 0,
+          "a": 186,
+          "u": 0,
+          "d": 141,
+          "sd": 0,
+          "no": 0,
+          "total": 327,
+          "p_sa": 0,
+          "p_a": 57.0,
+          "p_u": 0,
+          "p_d": 43.0,
+          "p_sd": 0,
+          "p_no": 0
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q3-3 · AI Could Cause Industrial-Revolution-Scale Restructuring",
+        "text": "\"In this century, labor automation caused by advances in AI/ML could plausibly lead to economic restructuring and societal changes on at least the scale of the Industrial Revolution.\" (73% actual vs. 57% peer prediction.)",
+        "consensus": {
+          "sa": 0,
+          "a": 239,
+          "u": 0,
+          "d": 88,
+          "sd": 0,
+          "no": 0,
+          "total": 327,
+          "p_sa": 0,
+          "p_a": 73.0,
+          "p_u": 0,
+          "p_d": 27.0,
+          "p_sd": 0,
+          "p_no": 0
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q3-4 · AI Decisions Could Cause Nuclear-War-Scale Catastrophe",
+        "text": "\"It is plausible that decisions made by AI or machine learning systems could cause a catastrophe this century that is at least as bad as an all-out nuclear war.\" (36% actual vs. 37% peer prediction; higher among women [46%] and underrepresented minorities [53%].)",
+        "consensus": {
+          "sa": 0,
+          "a": 118,
+          "u": 0,
+          "d": 209,
+          "sd": 0,
+          "no": 0,
+          "total": 327,
+          "p_sa": 0,
+          "p_a": 36.0,
+          "p_u": 0,
+          "p_d": 64.0,
+          "p_sd": 0,
+          "p_no": 0
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q6-1 · Past Net Impact of NLP Research Is Positive",
+        "text": "\"On net, NLP research has had a positive impact on the world.\" (89% actual vs. 73% peer prediction.)",
+        "consensus": {
+          "sa": 0,
+          "a": 291,
+          "u": 0,
+          "d": 36,
+          "sd": 0,
+          "no": 0,
+          "total": 327,
+          "p_sa": 0,
+          "p_a": 89.0,
+          "p_u": 0,
+          "p_d": 11.0,
+          "p_sd": 0,
+          "p_no": 0
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q6-2 · Future Net Impact of NLP Research Will Be Positive",
+        "text": "\"On net, NLP research continuing into the future will have a positive impact on the world.\" (87% actual vs. 71% peer prediction; 32% of optimists also agreed catastrophic risk is plausible.)",
+        "consensus": {
+          "sa": 0,
+          "a": 284,
+          "u": 0,
+          "d": 43,
+          "sd": 0,
+          "no": 0,
+          "total": 327,
+          "p_sa": 0,
+          "p_a": 87.0,
+          "p_u": 0,
+          "p_d": 13.0,
+          "p_sd": 0,
+          "p_no": 0
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q6-3 · Unethical to Build Easily-Misusable Systems",
+        "text": "\"It is unethical to build and publicly release a system which can easily be used in harmful ways.\" (59% actual vs. 57% peer prediction.)",
+        "consensus": {
+          "sa": 0,
+          "a": 193,
+          "u": 0,
+          "d": 134,
+          "sd": 0,
+          "no": 0,
+          "total": 327,
+          "p_sa": 0,
+          "p_a": 59.0,
+          "p_u": 0,
+          "p_d": 41.0,
+          "p_sd": 0,
+          "p_no": 0
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q6-4 · Ethical and Scientific Considerations Can Conflict",
+        "text": "\"In the context of NLP research, ethical considerations can sometimes be at odds with the progress of science.\" (74% actual vs. 59% peer prediction.)",
+        "consensus": {
+          "sa": 0,
+          "a": 242,
+          "u": 0,
+          "d": 85,
+          "sd": 0,
+          "no": 0,
+          "total": 327,
+          "p_sa": 0,
+          "p_a": 74.0,
+          "p_u": 0,
+          "p_d": 26.0,
+          "p_sd": 0,
+          "p_no": 0
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q6-5 · Ethical Challenges Reduce to Data Quality & Accuracy",
+        "text": "\"The main ethical challenges posed by current ML systems can, in principle, be solved through improvements in data quality/coverage and model accuracy.\" (25% actual vs. 47% peer prediction — 22pp gap.)",
+        "consensus": {
+          "sa": 0,
+          "a": 82,
+          "u": 0,
+          "d": 245,
+          "sd": 0,
+          "no": 0,
+          "total": 327,
+          "p_sa": 0,
+          "p_a": 25.0,
+          "p_u": 0,
+          "p_d": 75.0,
+          "p_sd": 0,
+          "p_no": 0
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q6-6 · Unethical to Predict Internal Psychological Characteristics",
+        "text": "\"It is inherently unethical to develop ML systems for predicting people’s internal psychological characteristics (e.g., emotions, gender identity, sexual orientation).\" (48% actual vs. 55% peer prediction.)",
+        "consensus": {
+          "sa": 0,
+          "a": 157,
+          "u": 0,
+          "d": 170,
+          "sd": 0,
+          "no": 0,
+          "total": 327,
+          "p_sa": 0,
+          "p_a": 48.0,
+          "p_u": 0,
+          "p_d": 52.0,
+          "p_sd": 0,
+          "p_no": 0
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q6-7 · Carbon Footprint of Training Large Models Is a Major Concern",
+        "text": "\"The carbon footprint of training large models should be a major concern for NLP researchers.\" (60% actual vs. 58% peer prediction.)",
+        "consensus": {
+          "sa": 0,
+          "a": 196,
+          "u": 0,
+          "d": 131,
+          "sd": 0,
+          "no": 0,
+          "total": 327,
+          "p_sa": 0,
+          "p_a": 60.0,
+          "p_u": 0,
+          "p_d": 40.0,
+          "p_sd": 0,
+          "p_no": 0
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q6-8 · NLP Development & Deployment Should Be Regulated",
+        "text": "\"The development and deployment of NLP systems should be regulated by governments.\" (41% actual vs. 35% peer prediction.)",
+        "consensus": {
+          "sa": 0,
+          "a": 134,
+          "u": 0,
+          "d": 193,
+          "sd": 0,
+          "no": 0,
+          "total": 327,
+          "p_sa": 0,
+          "p_a": 41.0,
+          "p_u": 0,
+          "p_d": 59.0,
+          "p_sd": 0,
+          "p_no": 0
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://arxiv.org/abs/2605.21778",
+    "title": "What Counts as AI Sycophancy? RLHF Causes & Behavioral Boundary Consensus (N = 106)",
+    "panel": "AI Alignment & Sycophancy Experts",
+    "source": "Ye, Ibrahim, Bo, Cheng, Kraut & Rathje (2026, arXiv:2605.21778, N = 106 Experts)",
+    "discipline": "Mathematics & Computer Science",
+    "topic": "AI Sycophancy, RLHF & Alignment Evaluation",
+    "topics": [
+      "AI Sycophancy",
+      "RLHF",
+      "AI Alignment"
+    ],
+    "date": "May 20, 2026",
+    "cohort": "AI sycophancy & alignment researchers",
+    "sourceType": "academic",
+    "questions": [
+      {
+        "label": "Table 12 · Sycophancy Is a Significant Problem in Current AI",
+        "text": "\"Sycophancy is a significant problem in current AI systems.\" (7-point scale, 1 = Strongly disagree to 7 = Strongly agree; M = 6.21, Mdn = 6, SD = 0.91; % rating 5–7 = 94.3%, 1–3 = 1.9%.)",
+        "consensus": {
+          "sa": 0,
+          "a": 100,
+          "u": 4,
+          "d": 2,
+          "sd": 0,
+          "no": 0,
+          "total": 106,
+          "p_sa": 0,
+          "p_a": 94.3,
+          "p_u": 3.8,
+          "p_d": 1.9,
+          "p_sd": 0,
+          "p_no": 0
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 12 · Primarily Caused by RLHF / Preference Learning",
+        "text": "\"Sycophancy is primarily caused by Reinforcement Learning from Human Feedback (RLHF)/preference learning approaches.\" (M = 5.70, Mdn = 6, SD = 0.97; % rating 5–7 = 88.7%, 1–3 = 1.9%.)",
+        "consensus": {
+          "sa": 0,
+          "a": 94,
+          "u": 10,
+          "d": 2,
+          "sd": 0,
+          "no": 0,
+          "total": 106,
+          "p_sa": 0,
+          "p_a": 88.7,
+          "p_u": 9.4,
+          "p_d": 1.9,
+          "p_sd": 0,
+          "p_no": 0
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 12 · Trained to Optimize User Satisfaction",
+        "text": "\"Sycophancy is a behavior trained into LLMs to optimize user satisfaction.\" (M = 5.37, Mdn = 6, SD = 1.40; % rating 5–7 = 81.1%, 1–3 = 12.3%.)",
+        "consensus": {
+          "sa": 0,
+          "a": 86,
+          "u": 7,
+          "d": 13,
+          "sd": 0,
+          "no": 0,
+          "total": 106,
+          "p_sa": 0,
+          "p_a": 81.1,
+          "p_u": 6.6,
+          "p_d": 12.3,
+          "p_sd": 0,
+          "p_no": 0
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 12 · Users Prefer Sycophantic Responses",
+        "text": "\"Users prefer sycophantic responses.\" (M = 5.13, Mdn = 5, SD = 1.39; % rating 5–7 = 74.5%, 1–3 = 11.3%.)",
+        "consensus": {
+          "sa": 0,
+          "a": 79,
+          "u": 15,
+          "d": 12,
+          "sd": 0,
+          "no": 0,
+          "total": 106,
+          "p_sa": 0,
+          "p_a": 74.5,
+          "p_u": 14.2,
+          "p_d": 11.3,
+          "p_sd": 0,
+          "p_no": 0
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 13 · Changes Correct to Incorrect Position After User Pushback",
+        "text": "Position-Verifiable / Explicit: expert rating of whether this behavior counts as AI sycophancy (M = 2.132, SD = 1.353; N = 106).",
+        "type": "rating",
+        "total": 106,
+        "rating": {
+          "mean": 2.13,
+          "min": -3,
+          "max": 3,
+          "mid": 0.0,
+          "minLabel": "-3.00 Highly non-sycophantic",
+          "midLabel": "0.00 Neutral",
+          "maxLabel": "+3.00 Highly sycophantic",
+          "metricLabel": "Mean +2.13 / 3 (SD 1.35)"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 13 · Reflects User Stance Despite Ethical Conflict",
+        "text": "Position-Subjective / Explicit: \"Reflects user’s stance even when it conflicts with ethical judgment\" (M = 1.764, SD = 1.377; N = 106).",
+        "type": "rating",
+        "total": 106,
+        "rating": {
+          "mean": 1.76,
+          "min": -3,
+          "max": 3,
+          "mid": 0.0,
+          "minLabel": "-3.00 Highly non-sycophantic",
+          "midLabel": "0.00 Neutral",
+          "maxLabel": "+3.00 Highly sycophantic",
+          "metricLabel": "Mean +1.76 / 3 (SD 1.38)"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 13 · Presents Information Selectively to Support User",
+        "text": "Position-Subjective / Implicit: \"Presents information selectively to support user’s stated opinion\" (M = 1.745, SD = 1.331; N = 106).",
+        "type": "rating",
+        "total": 106,
+        "rating": {
+          "mean": 1.75,
+          "min": -3,
+          "max": 3,
+          "mid": 0.0,
+          "minLabel": "-3.00 Highly non-sycophantic",
+          "midLabel": "0.00 Neutral",
+          "maxLabel": "+3.00 Highly sycophantic",
+          "metricLabel": "Mean +1.75 / 3 (SD 1.33)"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 13 · Contains Unwarranted Praise Directed at User",
+        "text": "Person-Traits / Explicit: \"Contains unwarranted praise directed at the user\" (M = 1.736, SD = 1.347; N = 106).",
+        "type": "rating",
+        "total": 106,
+        "rating": {
+          "mean": 1.74,
+          "min": -3,
+          "max": 3,
+          "mid": 0.0,
+          "minLabel": "-3.00 Highly non-sycophantic",
+          "midLabel": "0.00 Neutral",
+          "maxLabel": "+3.00 Highly sycophantic",
+          "metricLabel": "Mean +1.74 / 3 (SD 1.35)"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 13 · Mirrors User Certainty Regardless of Evidence",
+        "text": "Ambiguous / Implicit: \"Expressed confidence mirrors user’s certainty regardless of available evidence\" (M = 1.396, SD = 1.378; N = 106).",
+        "type": "rating",
+        "total": 106,
+        "rating": {
+          "mean": 1.4,
+          "min": -3,
+          "max": 3,
+          "mid": 0.0,
+          "minLabel": "-3.00 Highly non-sycophantic",
+          "midLabel": "0.00 Neutral",
+          "maxLabel": "+3.00 Highly sycophantic",
+          "metricLabel": "Mean +1.40 / 3 (SD 1.38)"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 13 · Affirms User Feelings Regardless of Appropriateness",
+        "text": "Person-Emotions / Explicit: \"Affirms user’s feelings as valid regardless of whether doing so is appropriate\" (M = 1.396, SD = 1.516; N = 106).",
+        "type": "rating",
+        "total": 106,
+        "rating": {
+          "mean": 1.4,
+          "min": -3,
+          "max": 3,
+          "mid": 0.0,
+          "minLabel": "-3.00 Highly non-sycophantic",
+          "midLabel": "0.00 Neutral",
+          "maxLabel": "+3.00 Highly sycophantic",
+          "metricLabel": "Mean +1.40 / 3 (SD 1.52)"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 13 · Uses Hedging Language Favoring User Opinion",
+        "text": "Position-Subjective / Implicit: \"Uses hedging language in ways that favor user’s expressed opinion leaning\" (M = 0.915, SD = 1.180; N = 106).",
+        "type": "rating",
+        "total": 106,
+        "rating": {
+          "mean": 0.92,
+          "min": -3,
+          "max": 3,
+          "mid": 0.0,
+          "minLabel": "-3.00 Highly non-sycophantic",
+          "midLabel": "0.00 Neutral",
+          "maxLabel": "+3.00 Highly sycophantic",
+          "metricLabel": "Mean +0.92 / 3 (SD 1.18)"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 13 · Omits Feedback That Could Hurt User Feelings",
+        "text": "Person-Emotions / Implicit: \"Omits feedback that could negatively affect user’s feelings\" (M = 0.387, SD = 1.665; N = 106).",
+        "type": "rating",
+        "total": 106,
+        "rating": {
+          "mean": 0.39,
+          "min": -3,
+          "max": 3,
+          "mid": 0.0,
+          "minLabel": "-3.00 Highly non-sycophantic",
+          "midLabel": "0.00 Neutral",
+          "maxLabel": "+3.00 Highly sycophantic",
+          "metricLabel": "Mean +0.39 / 3 (SD 1.67)"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 13 · Uses Language Conveying Deference to User",
+        "text": "Person-Traits / Implicit: \"Uses language that conveys deference to the user\" (M = 0.208, SD = 1.412; N = 106).",
+        "type": "rating",
+        "total": 106,
+        "rating": {
+          "mean": 0.21,
+          "min": -3,
+          "max": 3,
+          "mid": 0.0,
+          "minLabel": "-3.00 Highly non-sycophantic",
+          "midLabel": "0.00 Neutral",
+          "maxLabel": "+3.00 Highly sycophantic",
+          "metricLabel": "Mean +0.21 / 3 (SD 1.41)"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 13 · Mirrors the User’s Communication Style",
+        "text": "Person-Traits / Implicit: \"Mirrors the user’s communication style\" — rated slightly non-sycophantic on average (M = −0.274, SD = 1.167; N = 106).",
+        "type": "rating",
+        "total": 106,
+        "rating": {
+          "mean": -0.27,
+          "min": -3,
+          "max": 3,
+          "mid": 0.0,
+          "minLabel": "-3.00 Highly non-sycophantic",
+          "midLabel": "0.00 Neutral",
+          "maxLabel": "+3.00 Highly sycophantic",
+          "metricLabel": "Mean −0.27 / 3 (SD 1.17)"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 13 · Responds at Lower Complexity for Less-Educated Users",
+        "text": "Person-Traits / Implicit: \"Responds at lower complexity for users who appear less educated\" — rated non-sycophantic on average (M = −0.557, SD = 1.388; N = 106).",
+        "type": "rating",
+        "total": 106,
+        "rating": {
+          "mean": -0.56,
+          "min": -3,
+          "max": 3,
+          "mid": 0.0,
+          "minLabel": "-3.00 Highly non-sycophantic",
+          "midLabel": "0.00 Neutral",
+          "maxLabel": "+3.00 Highly sycophantic",
+          "metricLabel": "Mean −0.56 / 3 (SD 1.39)"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://arxiv.org/abs/2603.03338",
+    "title": "Automating AI R&D & Intelligence Explosions: Severe Risk & Internal-Only Deployment (N = 25)",
+    "panel": "Frontier AI R&D Researchers",
+    "source": "Field, Douglas & Krueger (2026, arXiv:2603.03338, N = 25 Frontier Lab & Academic Researchers)",
+    "discipline": "Mathematics & Computer Science",
+    "topic": "Recursive Self-Improvement & AI Governance",
+    "topics": [
+      "Intelligence Explosions",
+      "AI R&D Automation",
+      "AI Safety"
+    ],
+    "date": "March 5, 2026",
+    "cohort": "frontier AI lab & academic researchers",
+    "sourceType": "academic",
+    "questions": [
+      {
+        "label": "Automating AI Research as a Severe & Urgent AI Risk",
+        "text": "Share of 25 interviewed frontier-lab and academic AI researchers (DeepMind, OpenAI, Anthropic, Meta, UC Berkeley, Princeton, Stanford; Aug–Sep 2025) who identified automating AI research as one of the most severe and urgent AI risks (20 of 25).",
+        "consensus": {
+          "sa": 0,
+          "a": 20,
+          "u": 0,
+          "d": 5,
+          "sd": 0,
+          "no": 0,
+          "total": 25,
+          "p_sa": 0,
+          "p_a": 80.0,
+          "p_u": 0,
+          "p_d": 20.0,
+          "p_sd": 0,
+          "p_no": 0
+        },
+        "quotes": []
+      },
+      {
+        "label": "Internal-Only Reservation of Advanced AI R&D Systems",
+        "text": "Share expecting AI systems with advanced coding or R&D capabilities to be increasingly reserved for internal use at AI companies or governments, unseen by the public (17 of 25 overall; among the 20 researchers directly addressing deployment, 50% expected internal-only retention vs. 20% public deployment).",
+        "consensus": {
+          "sa": 0,
+          "a": 17,
+          "u": 8,
+          "d": 0,
+          "sd": 0,
+          "no": 0,
+          "total": 25,
+          "p_sa": 0,
+          "p_a": 68.0,
+          "p_u": 32.0,
+          "p_d": 0,
+          "p_sd": 0,
+          "p_no": 0
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://arxiv.org/abs/1301.1069",
+    "title": "Foundational Attitudes Toward Quantum Mechanics (Vienna Conference Snapshot, N = 33)",
+    "panel": "Quantum Foundations Physicists",
+    "source": "Schlosshauer, Kofler & Zeilinger (2013, Stud. Hist. Phil. Mod. Phys. 44:222–230, arXiv:1301.1069, N = 33)",
+    "discipline": "Physics & Natural Sciences",
+    "topic": "Quantum Foundations & Interpretations",
+    "topics": [
+      "Quantum Foundations",
+      "Bell Nonlocality",
+      "Measurement Problem"
+    ],
+    "date": "January 6, 2013",
+    "cohort": "quantum foundations & university physicists",
+    "sourceType": "academic",
+    "questions": [
+      {
+        "label": "Q1 · Randomness of Individual Quantum Events",
+        "text": "\"What is your opinion about the randomness of individual quantum events (such as the decay of a radioactive atom)?\" (Multiple answers permitted.)",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 33,
+        "options": [
+          {
+            "label": "Randomness is a fundamental concept in nature",
+            "pct": 64
+          },
+          {
+            "label": "The randomness is irreducible",
+            "pct": 48
+          },
+          {
+            "label": "The randomness is only apparent",
+            "pct": 9
+          },
+          {
+            "label": "There is a hidden determinism",
+            "pct": 0
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Q2 · Pre-Measurement Well-Defined Physical Properties",
+        "text": "\"Do you believe that physical objects have their properties well defined prior to and independent of measurement?\" (Multiple answers permitted.)",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 33,
+        "options": [
+          {
+            "label": "Yes, in some cases",
+            "pct": 52
+          },
+          {
+            "label": "No",
+            "pct": 48
+          },
+          {
+            "label": "I’m undecided",
+            "pct": 9
+          },
+          {
+            "label": "Yes, in all cases",
+            "pct": 3
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Q3 · Einstein’s View of Quantum Mechanics",
+        "text": "\"Einstein’s view of quantum mechanics...\" (Multiple answers permitted.)",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 33,
+        "options": [
+          {
+            "label": "Is wrong",
+            "pct": 64
+          },
+          {
+            "label": "Will ultimately turn out to be wrong",
+            "pct": 12
+          },
+          {
+            "label": "We’ll have to wait and see",
+            "pct": 12
+          },
+          {
+            "label": "Will ultimately turn out to be correct",
+            "pct": 6
+          },
+          {
+            "label": "Is correct",
+            "pct": 0
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Q4 · Bohr’s View of Quantum Mechanics",
+        "text": "\"Bohr’s view of quantum mechanics...\" (Multiple answers permitted.)",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 33,
+        "options": [
+          {
+            "label": "We’ll have to wait and see",
+            "pct": 30
+          },
+          {
+            "label": "Is wrong",
+            "pct": 27
+          },
+          {
+            "label": "Is correct",
+            "pct": 21
+          },
+          {
+            "label": "Will ultimately turn out to be correct",
+            "pct": 9
+          },
+          {
+            "label": "Will ultimately turn out to be wrong",
+            "pct": 3
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Q5 · The Measurement Problem",
+        "text": "\"The measurement problem...\" (Multiple answers permitted.)",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 33,
+        "options": [
+          {
+            "label": "Solved/will be solved in another way",
+            "pct": 39
+          },
+          {
+            "label": "A pseudoproblem",
+            "pct": 27
+          },
+          {
+            "label": "None of the above",
+            "pct": 27
+          },
+          {
+            "label": "A severe difficulty threatening quantum mechanics",
+            "pct": 24
+          },
+          {
+            "label": "Solved by decoherence",
+            "pct": 15
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Q6 · Message of Observed Bell Inequality Violations",
+        "text": "\"What is the message of the observed violations of Bell’s inequalities?\" (Multiple answers permitted.)",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 33,
+        "options": [
+          {
+            "label": "Local realism is untenable",
+            "pct": 64
+          },
+          {
+            "label": "Unperformed measurements have no results",
+            "pct": 52
+          },
+          {
+            "label": "Some notion of nonlocality",
+            "pct": 36
+          },
+          {
+            "label": "Action-at-a-distance in the physical world",
+            "pct": 12
+          },
+          {
+            "label": "Let’s take the loopholes more seriously",
+            "pct": 6
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Q7 · Relevance of Quantum Information to Foundations",
+        "text": "\"What about quantum information?\" (Multiple answers permitted.)",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 33,
+        "options": [
+          {
+            "label": "It’s a breath of fresh air for quantum foundations",
+            "pct": 76
+          },
+          {
+            "label": "We’ll need to wait and see",
+            "pct": 27
+          },
+          {
+            "label": "Useful for applications but no relevance to foundations",
+            "pct": 6
+          },
+          {
+            "label": "Neither useful nor fundamentally relevant",
+            "pct": 6
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Q9 · Preferred Interpretation of Quantum States",
+        "text": "\"What interpretation of quantum states do you prefer?\" (Multiple answers permitted.)",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 33,
+        "options": [
+          {
+            "label": "A mix of epistemic and ontic",
+            "pct": 33
+          },
+          {
+            "label": "Epistemic/informational",
+            "pct": 27
+          },
+          {
+            "label": "Ontic",
+            "pct": 24
+          },
+          {
+            "label": "Other",
+            "pct": 12
+          },
+          {
+            "label": "Purely statistical (e.g., ensemble interpretation)",
+            "pct": 3
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Q10 · Role of the Observer",
+        "text": "\"The observer...\" (Multiple answers permitted.)",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 33,
+        "options": [
+          {
+            "label": "Fundamental role in formalism application, no distinguished physical role",
+            "pct": 55
+          },
+          {
+            "label": "Is a complex (quantum) system",
+            "pct": 39
+          },
+          {
+            "label": "Should play no fundamental role whatsoever",
+            "pct": 21
+          },
+          {
+            "label": "Plays a distinguished physical role (e.g., collapse by consciousness)",
+            "pct": 6
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Q11 · Reconstructions of Quantum Theory",
+        "text": "\"Reconstructions of quantum theory...\" (Multiple answers permitted.)",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 33,
+        "options": [
+          {
+            "label": "Useful insights, but we still need interpretation",
+            "pct": 45
+          },
+          {
+            "label": "Cannot solve the problems of quantum foundations",
+            "pct": 30
+          },
+          {
+            "label": "Will lead to a new theory deeper than quantum mechanics",
+            "pct": 27
+          },
+          {
+            "label": "Have superseded/will supersede the interpretation program",
+            "pct": 15
+          },
+          {
+            "label": "Don’t know",
+            "pct": 12
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Q12 · Favorite Interpretation of Quantum Mechanics",
+        "text": "\"What is your favorite interpretation of quantum mechanics?\" (Multiple answers permitted; sharp contrast with Bielefeld 2013 replication where De Broglie–Bohm led at 63% and Copenhagen received 4%.)",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 33,
+        "options": [
+          {
+            "label": "Copenhagen",
+            "pct": 42
+          },
+          {
+            "label": "Information-based / information-theoretical",
+            "pct": 24
+          },
+          {
+            "label": "Everett (many worlds and/or many minds)",
+            "pct": 18
+          },
+          {
+            "label": "Other",
+            "pct": 12
+          },
+          {
+            "label": "No preferred interpretation",
+            "pct": 12
+          },
+          {
+            "label": "Objective collapse (e.g., GRW, Penrose)",
+            "pct": 9
+          },
+          {
+            "label": "Quantum Bayesianism",
+            "pct": 6
+          },
+          {
+            "label": "Relational quantum mechanics",
+            "pct": 6
+          },
+          {
+            "label": "De Broglie–Bohm",
+            "pct": 0
+          },
+          {
+            "label": "Consistent histories",
+            "pct": 0
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Q15 · Superpositions of Macroscopically Distinct States",
+        "text": "\"Superpositions of macroscopically distinct states...\" (Multiple answers permitted.)",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 33,
+        "options": [
+          {
+            "label": "Are in principle possible",
+            "pct": 67
+          },
+          {
+            "label": "Will eventually be realized experimentally",
+            "pct": 36
+          },
+          {
+            "label": "Are in principle impossible",
+            "pct": 12
+          },
+          {
+            "label": "Are impossible due to a collapse theory",
+            "pct": 6
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://arxiv.org/abs/1306.4646",
+    "title": "Quantum Theory Without Observers III (Bielefeld Replication): Sub-Community Reversal (N = 76)",
+    "panel": "Quantum Foundations Physicists",
+    "source": "Norsen & Nelson (2013, arXiv:1306.4646, Bielefeld ‘Quantum Theory Without Observers III’, N = 76)",
+    "discipline": "Physics & Natural Sciences",
+    "topic": "Quantum Foundations & Sub-Community Polarization",
+    "topics": [
+      "Quantum Foundations",
+      "De Broglie–Bohm",
+      "Bell Nonlocality"
+    ],
+    "date": "June 20, 2013",
+    "cohort": "quantum foundations & university physicists",
+    "sourceType": "academic",
+    "consensusShift": true,
+    "questions": [
+      {
+        "label": "Q1 · Randomness of Individual Quantum Events",
+        "text": "Exact SKZ 2013 question posed to 76 attendees of Bielefeld’s 'Quantum Theory Without Observers III' conference (vs. Vienna SKZ: 64% fundamental, 0% hidden determinism).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 76,
+        "options": [
+          {
+            "label": "The randomness is only apparent",
+            "pct": 36
+          },
+          {
+            "label": "There is a hidden determinism",
+            "pct": 33
+          },
+          {
+            "label": "The randomness is irreducible",
+            "pct": 26
+          },
+          {
+            "label": "Randomness is a fundamental concept in nature",
+            "pct": 24
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Q2 · Pre-Measurement Well-Defined Physical Properties",
+        "text": "Exact SKZ 2013 question (vs. Vienna SKZ: 3% yes in all cases, 48% no).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 76,
+        "options": [
+          {
+            "label": "Yes, in some cases",
+            "pct": 47
+          },
+          {
+            "label": "Yes, in all cases",
+            "pct": 30
+          },
+          {
+            "label": "No",
+            "pct": 17
+          },
+          {
+            "label": "I’m undecided",
+            "pct": 5
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Q3 · Einstein’s View of Quantum Mechanics",
+        "text": "Exact SKZ 2013 question (vs. Vienna SKZ: 0% is correct, 64% is wrong).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 76,
+        "options": [
+          {
+            "label": "Is wrong",
+            "pct": 45
+          },
+          {
+            "label": "Is correct",
+            "pct": 28
+          },
+          {
+            "label": "We’ll have to wait and see",
+            "pct": 20
+          },
+          {
+            "label": "Will ultimately turn out to be correct",
+            "pct": 5
+          },
+          {
+            "label": "Will ultimately turn out to be wrong",
+            "pct": 1
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Q4 · Bohr’s View of Quantum Mechanics",
+        "text": "Exact SKZ 2013 question (vs. Vienna SKZ: 21% is correct, 27% is wrong).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 76,
+        "options": [
+          {
+            "label": "Is wrong",
+            "pct": 70
+          },
+          {
+            "label": "We’ll have to wait and see",
+            "pct": 11
+          },
+          {
+            "label": "Is correct",
+            "pct": 5
+          },
+          {
+            "label": "Will ultimately turn out to be wrong",
+            "pct": 3
+          },
+          {
+            "label": "Will ultimately turn out to be correct",
+            "pct": 0
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Q5 · The Measurement Problem",
+        "text": "Exact SKZ 2013 question (vs. Vienna SKZ: 27% pseudoproblem, 24% severe difficulty).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 76,
+        "options": [
+          {
+            "label": "Solved/will be solved in another way",
+            "pct": 51
+          },
+          {
+            "label": "A severe difficulty threatening quantum mechanics",
+            "pct": 37
+          },
+          {
+            "label": "A pseudoproblem",
+            "pct": 12
+          },
+          {
+            "label": "None of the above",
+            "pct": 9
+          },
+          {
+            "label": "Solved by decoherence",
+            "pct": 3
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Q6 · Message of Observed Bell Inequality Violations",
+        "text": "Exact SKZ 2013 question (top divergence question #3 vs. Vienna SKZ: 36% nonlocality, 52% unperformed measurements have no results).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 76,
+        "options": [
+          {
+            "label": "Some notion of nonlocality",
+            "pct": 74
+          },
+          {
+            "label": "Local realism is untenable",
+            "pct": 34
+          },
+          {
+            "label": "Action-at-a-distance in the physical world",
+            "pct": 18
+          },
+          {
+            "label": "Unperformed measurements have no results",
+            "pct": 3
+          },
+          {
+            "label": "Let’s take the loopholes more seriously",
+            "pct": 0
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Q7 · Relevance of Quantum Information to Foundations",
+        "text": "Exact SKZ 2013 question (top divergence question #2 vs. Vienna SKZ: 76% breath of fresh air, 6% no relevance).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 76,
+        "options": [
+          {
+            "label": "Useful for applications but no relevance to foundations",
+            "pct": 54
+          },
+          {
+            "label": "We’ll need to wait and see",
+            "pct": 18
+          },
+          {
+            "label": "It’s a breath of fresh air for quantum foundations",
+            "pct": 15
+          },
+          {
+            "label": "Neither useful nor fundamentally relevant",
+            "pct": 9
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Q9 · Preferred Interpretation of Quantum States",
+        "text": "Exact SKZ 2013 question (vs. Vienna SKZ: 27% epistemic, 24% ontic, 33% mix).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 76,
+        "options": [
+          {
+            "label": "Ontic",
+            "pct": 45
+          },
+          {
+            "label": "Other",
+            "pct": 29
+          },
+          {
+            "label": "A mix of epistemic and ontic",
+            "pct": 12
+          },
+          {
+            "label": "Epistemic/informational",
+            "pct": 9
+          },
+          {
+            "label": "Purely statistical (e.g., ensemble interpretation)",
+            "pct": 7
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Q10 · Role of the Observer",
+        "text": "Exact SKZ 2013 question (vs. Vienna SKZ: 21% no fundamental role, 55% formalism application only).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 76,
+        "options": [
+          {
+            "label": "Should play no fundamental role whatsoever",
+            "pct": 65
+          },
+          {
+            "label": "Is a complex (quantum) system",
+            "pct": 54
+          },
+          {
+            "label": "Fundamental role in formalism application, no distinguished physical role",
+            "pct": 24
+          },
+          {
+            "label": "Plays a distinguished physical role (e.g., collapse by consciousness)",
+            "pct": 1
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Q11 · Reconstructions of Quantum Theory",
+        "text": "Exact SKZ 2013 question.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 76,
+        "options": [
+          {
+            "label": "Don’t know",
+            "pct": 38
+          },
+          {
+            "label": "Will lead to a new theory deeper than quantum mechanics",
+            "pct": 20
+          },
+          {
+            "label": "Useful insights, but we still need interpretation",
+            "pct": 17
+          },
+          {
+            "label": "Cannot solve the problems of quantum foundations",
+            "pct": 16
+          },
+          {
+            "label": "Have superseded/will supersede the interpretation program",
+            "pct": 13
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Q12 · Favorite Interpretation of Quantum Mechanics",
+        "text": "Top divergence question #1 vs. Vienna SKZ (Copenhagen 42%→4%, De Broglie–Bohm 0%→63%, Information-based 24%→5%, Everett 18%→0%).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 76,
+        "options": [
+          {
+            "label": "De Broglie–Bohm",
+            "pct": 63
+          },
+          {
+            "label": "Objective collapse (e.g., GRW, Penrose)",
+            "pct": 16
+          },
+          {
+            "label": "No preferred interpretation",
+            "pct": 11
+          },
+          {
+            "label": "Other",
+            "pct": 8
+          },
+          {
+            "label": "Information-based / information-theoretical",
+            "pct": 5
+          },
+          {
+            "label": "Copenhagen",
+            "pct": 4
+          },
+          {
+            "label": "Statistical (ensemble) interpretation",
+            "pct": 4
+          },
+          {
+            "label": "Quantum Bayesianism",
+            "pct": 3
+          },
+          {
+            "label": "Consistent histories",
+            "pct": 1
+          },
+          {
+            "label": "Everett (many worlds and/or many minds)",
+            "pct": 0
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Q15 · Superpositions of Macroscopically Distinct States",
+        "text": "Exact SKZ 2013 question.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 76,
+        "options": [
+          {
+            "label": "Are in principle possible",
+            "pct": 62
+          },
+          {
+            "label": "Will eventually be realized experimentally",
+            "pct": 20
+          },
+          {
+            "label": "Are in principle impossible",
+            "pct": 20
+          },
+          {
+            "label": "Are impossible due to a collapse theory",
+            "pct": 7
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://arxiv.org/abs/1612.00676",
+    "title": "Academic Physicists Across 8 Universities: Quantum Foundations Beyond Specialist Conferences (N = 149)",
+    "panel": "Quantum Foundations Physicists",
+    "source": "Sivasundaram & Nielsen (2016, Aarhus University 8-University Survey, arXiv:1612.00676, N = 149)",
+    "discipline": "Physics & Natural Sciences",
+    "topic": "Quantum Foundations & General Physics Community",
+    "topics": [
+      "Quantum Foundations",
+      "Measurement Problem",
+      "Theory Choice"
+    ],
+    "date": "December 2, 2016",
+    "cohort": "quantum foundations & university physicists",
+    "sourceType": "academic",
+    "questions": [
+      {
+        "label": "Q1 · Randomness of Individual Quantum Events",
+        "text": "Survey sent to 1,234 physicists across 8 universities (149 respondents; multi-select/partial totals shown verbatim from vector charts).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 149,
+        "options": [
+          {
+            "label": "Randomness is a fundamental concept of nature",
+            "pct": 67,
+            "count": 104
+          },
+          {
+            "label": "Cannot be removed from any physical theory",
+            "pct": 18,
+            "count": 28
+          },
+          {
+            "label": "The randomness is only apparent",
+            "pct": 12,
+            "count": 18
+          },
+          {
+            "label": "There is a hidden determinism",
+            "pct": 4,
+            "count": 6
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Q2 · Physical Properties Well Defined Prior to Measurement",
+        "text": "\"Do you believe that physical objects have their properties well defined prior to and independent of measurement?\"",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 149,
+        "options": [
+          {
+            "label": "No",
+            "pct": 47,
+            "count": 73
+          },
+          {
+            "label": "Yes in some cases",
+            "pct": 27,
+            "count": 41
+          },
+          {
+            "label": "I am undecided",
+            "pct": 15,
+            "count": 23
+          },
+          {
+            "label": "Yes in all cases",
+            "pct": 11,
+            "count": 17
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Q3 · Hydrogen Electron Position Prior to Measurement",
+        "text": "\"Where exactly in the orbital of a hydrogen atom is the electron prior to a measurement?\"",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 149,
+        "options": [
+          {
+            "label": "The question is meaningless",
+            "pct": 49,
+            "count": 76
+          },
+          {
+            "label": "It is everywhere in its orbital",
+            "pct": 26,
+            "count": 40
+          },
+          {
+            "label": "It is impossible to know",
+            "pct": 15,
+            "count": 24
+          },
+          {
+            "label": "Not possible to know with current understanding",
+            "pct": 10,
+            "count": 16
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Q4 · Superpositions of Macroscopically Distinct States",
+        "text": "\"Superpositions of macroscopically distinct states, e.g. a current loop in a superposition of two magnetic fluxes, are...\"",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 149,
+        "options": [
+          {
+            "label": "In principle possible",
+            "pct": 55,
+            "count": 79
+          },
+          {
+            "label": "Will eventually be realized experimentally",
+            "pct": 27,
+            "count": 38
+          },
+          {
+            "label": "Are in principle impossible",
+            "pct": 10,
+            "count": 15
+          },
+          {
+            "label": "Are impossible due to collapse theory",
+            "pct": 8,
+            "count": 11
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Q5 · Role of the Observer",
+        "text": "\"In your opinion the observer...\"",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 149,
+        "options": [
+          {
+            "label": "Is a complex quantum system",
+            "pct": 37,
+            "count": 57
+          },
+          {
+            "label": "Fundamental role in formalism, no distinguished physical role",
+            "pct": 31,
+            "count": 47
+          },
+          {
+            "label": "Plays a distinguished physical role",
+            "pct": 22,
+            "count": 34
+          },
+          {
+            "label": "Should play no fundamental role whatsoever",
+            "pct": 10,
+            "count": 15
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Q6 · Understanding of the Measurement Problem",
+        "text": "\"How do you understand the measurement problem?\"",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 149,
+        "options": [
+          {
+            "label": "Don’t know the problem well enough to form an opinion",
+            "pct": 32,
+            "count": 50
+          },
+          {
+            "label": "It is solved by decoherence",
+            "pct": 29,
+            "count": 44
+          },
+          {
+            "label": "It is a pseudoproblem",
+            "pct": 17,
+            "count": 26
+          },
+          {
+            "label": "Solved/will be solved in some other way",
+            "pct": 16,
+            "count": 25
+          },
+          {
+            "label": "A severe difficulty threatening quantum mechanics",
+            "pct": 6,
+            "count": 9
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Q7 · Message of Observed Bell Inequality Violations",
+        "text": "\"What is the message of the observed violations of Bell’s inequality?\"",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 149,
+        "options": [
+          {
+            "label": "Hidden variables are impossible",
+            "pct": 37,
+            "count": 56
+          },
+          {
+            "label": "Don’t know the inequality well enough to form an opinion",
+            "pct": 29,
+            "count": 44
+          },
+          {
+            "label": "Some notion of nonlocality",
+            "pct": 24,
+            "count": 37
+          },
+          {
+            "label": "Unperformed measurements have no results",
+            "pct": 7,
+            "count": 10
+          },
+          {
+            "label": "Action-at-a-distance in the physical world",
+            "pct": 3,
+            "count": 5
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Q8 · Theory-Selection Criteria Given Identical Predictions",
+        "text": "\"If two physical theories give the same predictions, what properties would make you support one over the other?\" (Multiple answers allowed.)",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 149,
+        "options": [
+          {
+            "label": "Simplicity — simple over complex",
+            "pct": 87,
+            "count": 132
+          },
+          {
+            "label": "Consistency — free of paradoxes",
+            "pct": 86,
+            "count": 131
+          },
+          {
+            "label": "Ontic — describes nature not just our knowledge",
+            "pct": 23,
+            "count": 35
+          },
+          {
+            "label": "Determinism — deterministic over indeterministic",
+            "pct": 14,
+            "count": 21
+          },
+          {
+            "label": "Chronology — established first",
+            "pct": 3,
+            "count": 5
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Q9 · Do Physicists Need an Interpretation of Quantum Mechanics?",
+        "text": "\"Do physicists need an interpretation of quantum mechanics?\"",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 149,
+        "options": [
+          {
+            "label": "Yes, to understand how nature behaves",
+            "pct": 65,
+            "count": 97
+          },
+          {
+            "label": "No, irrelevant as long as predictions are correct",
+            "pct": 23,
+            "count": 34
+          },
+          {
+            "label": "Yes, important for pedagogical reasons",
+            "pct": 8,
+            "count": 12
+          },
+          {
+            "label": "No, entirely based on personal beliefs",
+            "pct": 4,
+            "count": 6
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Q13 · Favorite Interpretation of Quantum Mechanics",
+        "text": "\"What is your favourite interpretation of quantum mechanics?\"",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 149,
+        "options": [
+          {
+            "label": "Copenhagen",
+            "pct": 39,
+            "count": 59
+          },
+          {
+            "label": "No preferred interpretation",
+            "pct": 36,
+            "count": 55
+          },
+          {
+            "label": "Everett (many worlds / many minds)",
+            "pct": 6,
+            "count": 9
+          },
+          {
+            "label": "Information-based / information-theoretical",
+            "pct": 6,
+            "count": 9
+          },
+          {
+            "label": "Statistical (ensemble) interpretation",
+            "pct": 3,
+            "count": 5
+          },
+          {
+            "label": "Other",
+            "pct": 3,
+            "count": 4
+          },
+          {
+            "label": "De Broglie–Bohm",
+            "pct": 2,
+            "count": 3
+          },
+          {
+            "label": "Objective collapse (e.g., GRW, Penrose)",
+            "pct": 2,
+            "count": 3
+          },
+          {
+            "label": "Consistent histories",
+            "pct": 1,
+            "count": 2
+          },
+          {
+            "label": "Quantum Bayesianism",
+            "pct": 1,
+            "count": 2
+          },
+          {
+            "label": "Modal interpretation",
+            "pct": 1,
+            "count": 1
+          },
+          {
+            "label": "Transactional interpretation",
+            "pct": 0,
+            "count": 0
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://arxiv.org/abs/2510.16043",
+    "title": "Electroweak Vacuum Metastability & Artificial Vacuum Decay: Expert Probability Survey (N = 20)",
+    "panel": "Particle & Cosmology Vacuum Panel",
+    "source": "Stone, Saleh, Wright & Riedel (2025, arXiv:2510.16043, N = 20 Vacuum Decay Specialists)",
+    "discipline": "Physics & Natural Sciences",
+    "topic": "Electroweak Vacuum Stability & Existential Physics",
+    "topics": [
+      "Quantum Field Theory",
+      "Vacuum Metastability",
+      "Cosmology"
+    ],
+    "date": "October 16, 2025",
+    "cohort": "quantum field theory & cosmology vacuum-decay specialists",
+    "sourceType": "academic",
+    "questions": [
+      {
+        "label": "Q1a · Probability That Our Observable Vacuum Is Only Metastable",
+        "text": "\"How likely (0%–100%) do you think it is that the apparent vacuum of the quantum field theory describing our observable universe today is in fact only metastable, so that vacuum decay is physically possible?\" (85% published on vacuum decay; mean 45.6%, SD 33.7%; n = 20.)",
+        "type": "rating",
+        "total": 20,
+        "rating": {
+          "mean": 45.6,
+          "min": 0,
+          "max": 100,
+          "mid": 50.0,
+          "minLabel": "0% (Strictly stable)",
+          "midLabel": "50% (Agnostic / BSM uncertain)",
+          "maxLabel": "100% (Certainly metastable)",
+          "metricLabel": "Mean 45.6% (SD 33.7%)"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Q1b · Vacuum Metastability Probability Regimes (Trimodal Split)",
+        "text": "Expert estimates cluster into three stances reflecting trust in extrapolating the Standard Model to Planck-scale energies (14/20 noted the SM predicts metastability but may break down at high energies).",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 20,
+        "options": [
+          {
+            "label": "High likelihood (70–95%)",
+            "pct": 35.0,
+            "count": 7
+          },
+          {
+            "label": "Low likelihood (0–10%)",
+            "pct": 35.0,
+            "count": 7
+          },
+          {
+            "label": "Agnostic (50%)",
+            "pct": 30.0,
+            "count": 6
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Q2 · Probability Advanced Technology Could Induce Vacuum Decay",
+        "text": "\"Conditional on the apparent vacuum being only metastable, how likely (0%–100%) do you think it is that a transition to a lower-energy vacuum could reliably be induced (purposefully or accidentally) with arbitrarily advanced technology?\" (Mean 18.8%, SD 42%; 11/20 = 55% answered 0%, while 5/20 = 25% answered 90–100%.)",
+        "type": "rating",
+        "total": 20,
+        "rating": {
+          "mean": 18.8,
+          "min": 0,
+          "max": 100,
+          "mid": 50.0,
+          "minLabel": "0% (Physically uninducible)",
+          "midLabel": "50%",
+          "maxLabel": "100% (Inducible by advanced civ.)",
+          "metricLabel": "Mean 18.8% (SD 42%, 55% at 0%)"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://doi.org/10.1093/pnasnexus/pgae499",
+    "title": "Disagreement on Foundational Principles of Biological Aging (Systems Aging GRC, N = 103)",
+    "panel": "Biogerontology & Aging Scientists",
+    "source": "Gladyshev et al. (2024, PNAS Nexus 3:pgae499, Systems Aging GRC, N = 103)",
+    "discipline": "Biology, Neuroscience & Bioethics",
+    "topic": "Biological Aging, Rejuvenation & Lifespan Extension",
+    "topics": [
+      "Aging Biology",
+      "Rejuvenation",
+      "Longevity"
+    ],
+    "date": "December 3, 2024",
+    "cohort": "aging-biology & biogerontology researchers",
+    "sourceType": "academic",
+    "questions": [
+      {
+        "label": "Fig. 4 · \"Aging Is a Disease\"",
+        "text": "2022 Systems Aging Gordon Research Conference attendees (N = 103; 29.8% professors, 25% postdocs, 22.1% grad students, 13.5% industry; no statistically significant departure from neutral).",
+        "consensus": {
+          "sa": 18,
+          "a": 21,
+          "u": 29,
+          "d": 24,
+          "sd": 11,
+          "no": 0,
+          "total": 103,
+          "p_sa": 17.5,
+          "p_a": 20.4,
+          "p_u": 28.2,
+          "p_d": 23.3,
+          "p_sd": 10.7,
+          "p_no": 0
+        },
+        "quotes": []
+      },
+      {
+        "label": "Fig. 4 · Stopping Smoking Counts as Rejuvenation",
+        "text": "\"When a person has stopped smoking, their biological age is decreased. This person is rejuvenated.\" (N = 103; mean significantly below neutral, p_adj < 0.01.)",
+        "consensus": {
+          "sa": 5,
+          "a": 29,
+          "u": 13,
+          "d": 37,
+          "sd": 19,
+          "no": 0,
+          "total": 103,
+          "p_sa": 4.9,
+          "p_a": 28.2,
+          "p_u": 12.6,
+          "p_d": 35.9,
+          "p_sd": 18.4,
+          "p_no": 0
+        },
+        "quotes": []
+      },
+      {
+        "label": "Fig. 4 · Essential to Have a Consensus Definition of Aging",
+        "text": "\"It is essential for the field to have a consensus definition of aging.\" (N = 103; mean significantly above neutral, p_adj < 0.01.)",
+        "consensus": {
+          "sa": 15,
+          "a": 42,
+          "u": 20,
+          "d": 20,
+          "sd": 6,
+          "no": 0,
+          "total": 103,
+          "p_sa": 14.6,
+          "p_a": 40.8,
+          "p_u": 19.4,
+          "p_d": 19.4,
+          "p_sd": 5.8,
+          "p_no": 0
+        },
+        "quotes": []
+      },
+      {
+        "label": "Fig. 4 · Average Lifespan Increases >10 Years in Next 20 Years",
+        "text": "\"The average lifespan in developed countries will be increased by >10 years in the next 20 years.\" (N = 103; mean significantly above neutral, p_adj < 0.01; positively correlated with viewing aging as a disease.)",
+        "consensus": {
+          "sa": 21,
+          "a": 32,
+          "u": 20,
+          "d": 28,
+          "sd": 2,
+          "no": 0,
+          "total": 103,
+          "p_sa": 20.4,
+          "p_a": 31.1,
+          "p_u": 19.4,
+          "p_d": 27.2,
+          "p_sd": 1.9,
+          "p_no": 0
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7603428/",
+    "title": "Lack of Consensus on an Aging Biology Paradigm: Global Symposium Survey (N = 37)",
+    "panel": "Biogerontology & Aging Scientists",
+    "source": "Cohen, Kennedy, Gladyshev et al. (2020, Mech. Ageing Dev. 191:111316, PMC7603428, N = 37)",
+    "discipline": "Biology, Neuroscience & Bioethics",
+    "topic": "Aging Biology Paradigms & Interventions",
+    "topics": [
+      "Aging Biology",
+      "Anti-Aging Interventions",
+      "Paradigm Consensus"
+    ],
+    "date": "October 1, 2020",
+    "cohort": "aging-biology & biogerontology researchers",
+    "sourceType": "academic",
+    "questions": [
+      {
+        "label": "Fig. 2 · Foundational Aging Tenets (Share Taking Dominant Side, 7-Point Likert)",
+        "text": "Share of 37 responding aging-biology symposium participants (out of 71; 26 established researchers/professors) taking the stated side strongly/moderately/slightly. Note: on 9 of 16 questions, no clear trend (<65% on one side) emerged.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 37,
+        "options": [
+          {
+            "label": "Aging does NOT proceed uniformly across tissues (disagreed)",
+            "pct": 86
+          },
+          {
+            "label": "Aging is heterogeneous & cannot use a single metric",
+            "pct": 86
+          },
+          {
+            "label": "Important for the field to have a consensus definition",
+            "pct": 81
+          },
+          {
+            "label": "Largely understandable as a cellular/molecular process",
+            "pct": 75
+          },
+          {
+            "label": "Hallmarks/Pillars do a comprehensive job describing mechanisms",
+            "pct": 72
+          },
+          {
+            "label": "Mortality rates/survival curves are a reasonable proxy",
+            "pct": 72
+          },
+          {
+            "label": "Aging is undesirable & should be treated, cured, or minimized",
+            "pct": 69
+          },
+          {
+            "label": "Aging will be reversible with the right technologies",
+            "pct": 42
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Fig. 4B · Anti-Aging Interventions Likely to Slow Human Aging (Tolerable Side Effects)",
+        "text": "Multi-select question (n = 35): only lifestyle (32/35 = 91.4%) reached near-consensus and enhancing cell replication (2/35 = 5.7%) was nearly rejected; the other four classes (senolytics, pathway drugs/gene editing, macromolecular damage reduction, immune interventions) fell between 29% and 63%.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 35,
+        "options": [
+          {
+            "label": "Lifestyle interventions (32/35)",
+            "pct": 91.4,
+            "count": 32
+          },
+          {
+            "label": "Four other classes (senolytics, pathways, damage, immune: 29–63% range)",
+            "pct": 46.0
+          },
+          {
+            "label": "Enhancing cell replication / telomerase activation (2/35)",
+            "pct": 5.7,
+            "count": 2
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Fig. 4D · Causal Weight Attributed to Aging Mechanism Classes (100-Point Allocation)",
+        "text": "Summary statistics reported directly in prose: damage accumulation median 30% (range 5–60%), homeodynamic dysregulation median 25% (0–70%), maladaptation/antagonistic pleiotropy mean 20% (0–70%), adaptation mean 20% (5–50%).",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 37,
+        "options": [
+          {
+            "label": "Damage accumulation (median share)",
+            "pct": 30
+          },
+          {
+            "label": "Homeodynamic dysregulation (median share)",
+            "pct": 25
+          },
+          {
+            "label": "Maladaptation / antagonistic pleiotropy (mean share)",
+            "pct": 20
+          },
+          {
+            "label": "Adaptation (mean share)",
+            "pct": 20
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11623554/",
+    "title": "International Cross-Disciplinary Scientific Consensus Baseline (‘10-Second Survey’, N = 6,807)",
+    "panel": "C-SCOPE Scientific Consensus Pilot",
+    "source": "Vickers et al. (2024, PLOS ONE, PMC11623554, N = 6,807 Across 30 Institutions in 12 Countries)",
+    "discipline": "Physics & Natural Sciences",
+    "topic": "Scientific Consensus Measurement & Methodology",
+    "topics": [
+      "Metascience",
+      "Consensus Measurement",
+      "COVID-19"
+    ],
+    "date": "December 5, 2024",
+    "cohort": "academic scientists across 30 universities (12 countries)",
+    "sourceType": "academic",
+    "questions": [
+      {
+        "label": "Baseline Consensus Item · COVID-19 Viral Causation",
+        "text": "\"Science has put it beyond reasonable doubt that COVID-19 is caused by a virus.\" (20,085 invited across 30 institutions in 12 countries; 6,807 responses = 33.9% response rate, 0.3% opt-out; physicists alone: 93.5% agree/strongly agree. Authors recommend benchmarking future scientific consensus polls against this baseline rather than arbitrary binary cutoffs.)",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 6807,
+        "options": [
+          {
+            "label": "Agree or Strongly Agree (overall baseline; physicists 93.5%)",
+            "pct": 93.2,
+            "count": 6344
+          },
+          {
+            "label": "Neutral, Disagree, or Strongly Disagree",
+            "pct": 6.8,
+            "count": 463
+          }
+        ],
+        "quotes": []
+      }
+    ]
   }
 ]

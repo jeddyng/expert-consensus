@@ -14,7 +14,7 @@ A lot of the best expert consensus surveys and empirical policy clearinghouses a
 
 ## Archive Coverage
 
-Currently consolidates **1,129 surveys**, **3,730 propositions & causal policy evaluations**, and **3,751 expert quotes** across **14 disciplines** and **199 unique panels** (experts, practitioners, elected officials, and empirical audits only; short-term calendar forecasts and standalone lay/public samples excluded—general public data appears only when contrasted directly with experts or elected officials):
+Currently consolidates **1,140 surveys**, **3,817 propositions & causal policy evaluations**, and **3,751 expert quotes** across **14 disciplines** and **206 unique panels** (experts, practitioners, elected officials, and empirical audits only; short-term calendar forecasts and standalone lay/public samples excluded—general public data appears only when contrasted directly with experts or elected officials):
 
 ### 1. Economics (36 Panels)
 - **US, Europe, and Finance** — [Kent A. Clark Center Forum (IGM)](https://kentclarkcenter.org/) *(timeless policy & causal claims; short-term calendar forecasts excluded)*
@@ -109,7 +109,7 @@ Currently consolidates **1,129 surveys**, **3,730 propositions & causal policy e
 ### 6. Philosophy (1 Panel)
 - **PhilPapers 2020 Survey** — [Bourget & Chalmers (2020/2023, N=1,785 philosophers)](https://survey2020.philpeople.org/survey/results/all) *(all **100/100** questions: 40 core + 60 additional questions across Parts I–XI)*
 
-### 7. Physics, Natural Sciences & Metascience (9 Panels)
+### 7. Physics, Natural Sciences & Metascience (12 Panels)
 - **APS / Physics Magazine ("Big Mysteries Survey")** — [Afshordi, Halper, Rini & Schirber (May 2026, arXiv:2605.11058, N=1,675 physicists)](https://arxiv.org/abs/2605.11058)
 - **Nature Quantum Survey** — [Elizabeth Gibney (*Nature*, July 2025, N=1,101 quantum researchers)](https://www.nature.com/articles/d41586-025-02342-y)
 - **Astrobiology Consensus Panel** — [Vickers et al. (2025, *Nature Astronomy* / arXiv, N=521 astrobiologists)](https://arxiv.org/abs/2501.05965) *(extraterrestrial basic, complex & intelligent life probabilities)*
@@ -119,6 +119,9 @@ Currently consolidates **1,129 surveys**, **3,730 propositions & causal policy e
 - **Elite Scientists Religion Survey (NAS)** — [Larson & Witham (1998, *Nature*, 1914–1998 National Academy of Sciences members)](https://www.nature.com/articles/28478) *(1914 -> 1933 -> 1998 consensus shift on personal God & immortality)*
 - **Metascience & Reproducibility Surveys** — [Baker (*Nature*, 2016, N=1,576) & BMC Reproducibility Survey (`PMC11537370`)](https://www.nature.com/articles/533452a) *(reproducibility crisis verdicts & replication failure rates)*
 - **AAAS Scientists** — [Pew Research Center & AAAS Scientist Surveys (2009 -> 2015 shifts, N=2,533 vs. U.S. public)](https://www.pewresearch.org/science/2015/01/29/public-and-scientists-views-on-science-and-society/) *(GMOs, vaccines, evolution, climate & animal research)*
+- **Quantum Foundations Physicists** — [Schlosshauer, Kofler & Zeilinger (2013 Vienna, N=33)](https://arxiv.org/abs/1301.1069), [Norsen & Nelson (2013 Bielefeld Replication, N=76)](https://arxiv.org/abs/1306.4646), and [Sivasundaram & Nielsen (2016 8-University Survey, N=149)](https://arxiv.org/abs/1612.00676) *(quantum randomness, Bell nonlocality, measurement problem & Bohm vs. Copenhagen reversal)*
+- **Particle & Cosmology Vacuum Panel** — [Stone, Saleh, Wright & Riedel (Oct 2025, arXiv:2510.16043, N=20 vacuum-decay specialists)](https://arxiv.org/abs/2510.16043) *(electroweak vacuum metastability & artificial vacuum decay probability estimates)*
+- **C-SCOPE Scientific Consensus Pilot** — [Vickers et al. (Dec 2024, *PLOS ONE*, `PMC11623554`, N=6,807 across 30 institutions / 12 countries)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11623554/) *(baseline cross-disciplinary calibration item, 33.9% response rate)*
 
 ### 8. Sociology, Criminology & Anthropology (9 Panels)
 - **Leading Criminologists** — [Radelet & Lacock (2009, *JCLC*, N=79 ASC Fellows vs. 1996 N=67)](https://scholarlycommons.law.northwestern.edu/jclc/vol99/iss2/4/)
@@ -164,7 +167,7 @@ Currently consolidates **1,129 surveys**, **3,730 propositions & causal policy e
 - **US Faculty on AI (AAC&U / Elon)** — [The AI Challenge (Jan 2026, N=1,057)](https://imaginingthedigitalfuture.org/collaborations/the-ai-challenge-how-college-faculty-assess-the-present-and-future-of-higher-education-in-the-age-of-ai/)
 - **HKS Misinformation Experts** — *Harvard Kennedy School Misinformation Review* (2023, Mar 2026 N=92 & Jul 2026 N=54 multi-cohort academics, fact-checkers & journalists)
 
-### 11. Biology, Neuroscience & Bioethics (13 Panels)
+### 11. Biology, Neuroscience & Bioethics (14 Panels)
 - **Academic Biologists (Life Beginning Survey)** — [Jacobs (2021, *Issues in Law & Medicine*, PMID 36629778, N=5,577 biologists)](https://pubmed.ncbi.nlm.nih.gov/36629778/)
 - **Biomarkers of Aging Delphi** — [Geroscience Biomarkers of Aging Consensus (`PMC11979094`, 116 R1 / 60 R3 — 14/19 biomarkers passed ≥70% vs. 5 failed incl. HbA1c & telomere length)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11979094/)
 - **Global Neuroscientists** — [Navarro-Peña et al. (2026, *PNAS*, N=2,657)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13389498/) & [Zeleznikow-Johnston et al. (2025, *PLOS ONE*, N=312)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12186944/)
@@ -178,6 +181,7 @@ Currently consolidates **1,129 surveys**, **3,730 propositions & causal policy e
 - **Human Genetics & Gene Editing** — [Armsby et al. (2019, N=500)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6791481/) & [Howard & Borry (2013, N=124)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3706958/)
 - **Invasion & Conservation Biology** — [Shackleton et al. (2022, N=439)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9805150/)
 - **Conservation Evidence (University of Cambridge)** — [*What Works in Conservation* (Sutherland et al., 2021, Open Book Publishers, CC-BY 4.0, 1,420 Delphi-scored actions across 15 synopses + 938 no-evidence actions)](https://doi.org/10.11647/OBP.0267) & [Modified-Delphi Rubric](https://conservationevidencejournal.com/content/page/79)
+- **Biogerontology & Aging Scientists** — [Gladyshev et al. (Dec 2024, *PNAS Nexus* 3:pgae499, N=103)](https://doi.org/10.1093/pnasnexus/pgae499) & [Cohen, Kennedy, Gladyshev et al. (2020, *Mech. Ageing Dev.*, `PMC7603428`, N=37)](https://pmc.ncbi.nlm.nih.gov/articles/PMC7603428/) *(aging as disease, rejuvenation definitions, hallmarks, reversibility & anti-aging interventions)*
 
 ### 12. Medicine, Health & Nutrition (38 Panels)
 - **Cornell Health Policy Insight Panel** — [Cornell Health Policy Center Panels (2026, n=63 US health-policy scholars)](https://healthpolicycenter.cornell.edu/chpc/insight-panel/) *(6 surveys covering Medicaid H.R. 1, hospital pricing, clinical AI / H.R. 238 prescribing, ACA subsidies & VICP vaccines)*
@@ -203,7 +207,7 @@ Currently consolidates **1,129 surveys**, **3,730 propositions & causal policy e
 - **Elite S&C Coaches, Stretching & Sleep Panels** — [Luders et al. (2024, N=38)](https://research-repository.griffith.edu.au/server/api/core/bitstreams/f41213d5-53e7-4d03-8d59-8a8a65bf578f/content), [Warneke, Wilke et al. (2025, `PMC12305623`, N=20)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12305623/), & [Robbins et al. (2019, *Sleep Health*, `PMC6689426`)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6689426/)
 - **Italian Public Health Professionals, California Dentists, ADA ACE, Dental Practitioners (SDF/Amalgam), Dietary Protein Workshop, NEJM Catalyst, AAAS Scientists & Harvard HICRC Firearms**
 
-### 13. Mathematics & Computer Science (11 Panels)
+### 13. Mathematics & Computer Science (14 Panels)
 - **Theoretical CS & Math (SIGACT)** — [William Gasarch (2019 `P=?NP` Poll, N=124)](https://www.cs.umd.edu/users/gasarch/papers/poll2019.pdf)
 - **Research Mathematicians (EMS)** — [Neylon, Roberts & Wilson (2017, N=1,000)](https://doi.org/10.4171/news/103/9)
 - **Clinical Trial Statisticians (Hemming et al.)** — [Hemming et al. (2024, *BMC Med Res Methodol*, `PMC11520448`, N=101)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11520448/)
@@ -212,6 +216,9 @@ Currently consolidates **1,129 surveys**, **3,730 propositions & causal policy e
 - **Software Engineering Research** — [Devanbu, Zimmermann & Bird (2016, *ICSE*, N=564)](https://doi.org/10.1145/2884781.2884812)
 - **Stack Overflow Developer Survey** — [Stack Overflow 2025 AI Output Reliability & Debugging Friction (N~49,000)](https://survey.stackoverflow.co/2025/ai)
 - **Cybersecurity Experts (Google/SOUPS)** — [Ion et al. (2015, N=231)](https://www.usenix.org/conference/soups2015/proceedings/presentation/ion), [Busse et al. (2019, N=75)](https://files.usenix.org/s3fs-public/cdn/soups2019-busse.pdf), and [Ortloff et al. (2025, N=75)](https://www.usenix.org/system/files/soups2025-ortloff.pdf)
+- **NLP Community Metasurvey (ACL)** — [Michael, Holtzman, Parrish, Bowman et al. (2022, arXiv:2208.12852, N=327 active ACL authors)](https://arxiv.org/abs/2208.12852) *(scaling laws vs. linguistic structure, LM understanding, benchmark critique, AGI, catastrophic risk & ethics + peer meta-prediction gaps)*
+- **AI Alignment & Sycophancy Experts** — [Ye, Ibrahim, Bo, Cheng, Kraut & Rathje (May 2026, arXiv:2605.21778, N=106 experts)](https://arxiv.org/abs/2605.21778) *(RLHF causes & −3 to +3 behavioral boundary ratings across 24 behaviors)*
+- **Frontier AI R&D Researchers** — [Field, Douglas & Krueger (Mar 2026, arXiv:2603.03338, N=25 frontier-lab & academic researchers)](https://arxiv.org/abs/2603.03338) *(automating AI R&D, recursive self-improvement risks & internal-only deployment)*
 
 ### 14. Engineering, Energy & Climate Policy (10 Panels)
 - **American Meteorological Society (AMS) Members** — [Maibach et al. (2016, N=4,092 AMS members)](https://www.climateadvocacylab.org/wp-content/uploads/2026/06/AMS_Member_Survey_Report_2016.pdf)

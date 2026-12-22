@@ -221,6 +221,13 @@ PANEL_COHORTS = {
     'Human Rights Measurement Initiative (HRMI)': 'in-country human rights lawyers & monitors across 39 countries',
     'Supreme Court Judges (Transnational & Bioethics)': 'Supreme Court judges & legal practitioners (Romania & 10 common-law courts)',
     'Arab Center for Rule of Law & Integrity (ACRLI)': 'Egyptian judges (N = 80) & lawyers (N = 120) in Cairo & Alexandria',
+    'NLP Community Metasurvey (ACL)': 'published ACL / NLP researchers',
+    'AI Alignment & Sycophancy Experts': 'AI sycophancy & alignment researchers',
+    'Frontier AI R&D Researchers': 'frontier AI lab & academic researchers',
+    'Quantum Foundations Physicists': 'quantum foundations & university physicists',
+    'Particle & Cosmology Vacuum Panel': 'quantum field theory & cosmology vacuum-decay specialists',
+    'Biogerontology & Aging Scientists': 'aging-biology & biogerontology researchers',
+    'C-SCOPE Scientific Consensus Pilot': 'academic scientists across 30 universities (12 countries)',
 }
 
 PANEL_SOURCE_TYPES = {
@@ -356,6 +363,13 @@ PANEL_SOURCE_TYPES = {
     'Human Rights Measurement Initiative (HRMI)': 'practitioner',
     'Supreme Court Judges (Transnational & Bioethics)': 'practitioner',
     'Arab Center for Rule of Law & Integrity (ACRLI)': 'practitioner',
+    'NLP Community Metasurvey (ACL)': 'academic',
+    'AI Alignment & Sycophancy Experts': 'academic',
+    'Frontier AI R&D Researchers': 'academic',
+    'Quantum Foundations Physicists': 'academic',
+    'Particle & Cosmology Vacuum Panel': 'academic',
+    'Biogerontology & Aging Scientists': 'academic',
+    'C-SCOPE Scientific Consensus Pilot': 'academic',
 }
 
 
@@ -2063,6 +2077,13 @@ const PANEL_LABELS = {
   'Political Psychology Meta-Analyses': 'Political Psychology Ideological Bias Meta-Analyses',
   'Cross-Cultural Values & Morality Audits': 'Cross-Cultural Values & Universal Morality Audits',
   'Habit Formation Behavioral Science': 'Habit Formation Behavioral Science Audits',
+  'NLP Community Metasurvey (ACL)': 'NLP Community Metasurvey (Michael et al. 2022)',
+  'AI Alignment & Sycophancy Experts': 'AI Sycophancy & Alignment Experts (Ye et al. 2026)',
+  'Frontier AI R&D Researchers': 'Frontier AI R&D Researchers (Field et al. 2026)',
+  'Quantum Foundations Physicists': 'Quantum Foundations Physicists (SKZ / Bielefeld / Aarhus)',
+  'Particle & Cosmology Vacuum Panel': 'Vacuum Metastability Panel (Stone et al. 2025)',
+  'Biogerontology & Aging Scientists': 'Biogerontology & Aging Scientists (Gladyshev / Cohen)',
+  'C-SCOPE Scientific Consensus Pilot': 'C-SCOPE Scientific Consensus Pilot (Vickers et al. 2024)',
 };
 
 const PANEL_COHORTS = __PANEL_COHORTS_JSON__;
