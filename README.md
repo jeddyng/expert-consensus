@@ -14,7 +14,7 @@ A lot of the best expert consensus surveys and empirical policy clearinghouses a
 
 ## Archive Coverage
 
-Currently consolidates **1,189 surveys**, **4,110 propositions & causal policy evaluations**, and **3,754 expert quotes** across **14 disciplines** and **225 unique panels** (experts, practitioners, elected officials, and empirical audits only; short-term calendar forecasts and standalone lay/public samples excluded—general public data appears only when contrasted directly with experts or elected officials):
+Currently consolidates **1,197 surveys**, **4,146 propositions & causal policy evaluations**, and **3,754 expert quotes** across **14 disciplines** and **231 unique panels** (experts, practitioners, elected officials, and empirical audits only; short-term calendar forecasts and standalone lay/public samples excluded—general public data appears only when contrasted directly with experts or elected officials):
 
 ### 1. Economics (41 Panels)
 - **US, Europe, and Finance** — [Kent A. Clark Center Forum (IGM)](https://kentclarkcenter.org/) *(timeless policy & causal claims; short-term calendar forecasts excluded)*
@@ -113,8 +113,10 @@ Currently consolidates **1,189 surveys**, **4,110 propositions & causal policy e
 - **Software IP Attorneys vs. Developers** — [Oz (1998, *Information & Management*, N=240)](https://d1wqtxts1xzle7.cloudfront.net/53223438/1-s2.0-S0378720698000512-main.pdf)
 - **Forensic Science Validity (PCAST & Jurors)** — [PCAST Forensic Science Report (2016) & Juror Reliability Study (2022)](https://obamawhitehouse.archives.gov/sites/default/files/microsites/ostp/PCAST/pcast_forensic_science_report_final.pdf) *(bite-mark, hair, footwear, latent fingerprints & DNA validity vs. juror beliefs)*
 
-### 6. Philosophy (1 Panel)
+### 6. Philosophy (3 Panels)
 - **PhilPapers 2020 Survey** — [Bourget & Chalmers (2020/2023, N=1,785 philosophers)](https://survey2020.philpeople.org/survey/results/all) *(all **100/100** questions: 40 core + 60 additional questions across Parts I–XI)*
+- **Global Philosophers on Moral Expertise** — [Niv & Sulitzeanu-Kenan (2022, *Bioethics*, `PMC9804195`, N=4,087 across 96 countries)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9804195/) *(broad vs. narrow vs. no moral expertise, moral analysis vs. judgment 1–7 ratings & analytic-tradition skepticism)*
+- **Ethics Professors vs. Non-Ethicist Academics (Schwitzgebel & Rust)** — [Schwitzgebel & Rust (2014, *Philosophical Psychology*, N=573 US professors)](https://faculty.ucr.edu/~eschwitz/SchwitzPapers/EthSelfRep-110316.pdf) *(ethicists vs. non-ethicist philosophers vs. non-philosophers on vegetarianism, charity, blood/organ donation, voting & 7-behavior composite)*
 
 ### 7. Physics, Natural Sciences & Metascience (13 Panels)
 - **Earth Scientists & Geologists** — [Cook et al. (2016, *ERL*, Synthesis of Doran 2009 / Verheggen 2014 / Pew 2015 / Carlton 2015 / Stenhouse 2014)](https://iopscience.iop.org/article/10.1088/1748-9326/11/4/048002/pdf)
@@ -226,7 +228,9 @@ Currently consolidates **1,189 surveys**, **4,110 propositions & causal policy e
 - **Elite S&C Coaches, Stretching & Sleep Panels** — [Luders et al. (2024, N=38)](https://research-repository.griffith.edu.au/server/api/core/bitstreams/f41213d5-53e7-4d03-8d59-8a8a65bf578f/content), [Warneke, Wilke et al. (2025, `PMC12305623`, N=20)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12305623/), & [Robbins et al. (2019, *Sleep Health*, `PMC6689426`)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6689426/)
 - **Italian Public Health Professionals, California Dentists, ADA ACE, Dental Practitioners (SDF/Amalgam), Dietary Protein Workshop, NEJM Catalyst, AAAS Scientists & Harvard HICRC Firearms**
 
-### 13. Mathematics & Computer Science (14 Panels)
+### 13. Mathematics & Computer Science (16 Panels)
+- **AAAI AI Researchers (2025 Presidential Panel)** — [AAAI 2025 Presidential Panel Community Survey (Rossi et al., Mar 2025, N=475)](https://aaai.org/wp-content/uploads/2025/03/AAAI-2025-PresPanel-Report-Digital-3.7.25.pdf) *(Parts I & II: 76% scaling limits to AGI, 84% neural-only insufficiency, neuro-symbolic reasoning, evaluation rigor, sustainability, hardware abstractions & military AI ethics)*
+- **AI Existential Risk Survey (Field 2025)** — [Severin Field (Jan 2025, arXiv:2502.14870, N=111 AI experts)](https://arxiv.org/abs/2502.14870) *(tool-AI vs. agent-AI worldview divide, AI safety vs. academic/industry splits, AGI timelines & alignment concept literacy gap)*
 - **Theoretical CS & Math (SIGACT)** — [William Gasarch (2019 `P=?NP` Poll, N=124)](https://www.cs.umd.edu/users/gasarch/papers/poll2019.pdf)
 - **Research Mathematicians (EMS)** — [Neylon, Roberts & Wilson (2017, N=1,000)](https://doi.org/10.4171/news/103/9)
 - **Clinical Trial Statisticians (Hemming et al.)** — [Hemming et al. (2024, *BMC Med Res Methodol*, `PMC11520448`, N=101)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11520448/)
@@ -239,7 +243,9 @@ Currently consolidates **1,189 surveys**, **4,110 propositions & causal policy e
 - **AI Alignment & Sycophancy Experts** — [Ye, Ibrahim, Bo, Cheng, Kraut & Rathje (May 2026, arXiv:2605.21778, N=106 experts)](https://arxiv.org/abs/2605.21778) *(RLHF causes & −3 to +3 behavioral boundary ratings across 24 behaviors)*
 - **Frontier AI R&D Researchers** — [Field, Douglas & Krueger (Mar 2026, arXiv:2603.03338, N=25 frontier-lab & academic researchers)](https://arxiv.org/abs/2603.03338) *(automating AI R&D, recursive self-improvement risks & internal-only deployment)*
 
-### 14. Engineering, Energy & Climate Policy (10 Panels)
+### 14. Engineering, Energy & Climate Policy (12 Panels)
+- **Global Wind Energy Experts (LBNL / IEA Wind)** — [Wiser et al. (2021, *Nature Energy* / LBNL, N=140 global wind experts)](https://eta-publications.lbl.gov/sites/default/files/wind_lcoe_elicitation_ne_pre-print_april2021.pdf) *(2015→2020 consensus shift cutting 2050 LCOE forecasts 43%–54%, 17 MW offshore turbine scale-up & 2015 forecast calibration audit)*
+- **Carbon Dioxide Removal & Weathering Experts** — [Buma et al. (2026, *Commun. Earth Environ.*, N=20 non-conflicted ERW scientists)](https://nora.nerc.ac.uk/id/eprint/541721/1/s43247-026-03375-5.pdf) *(27%–39% field-to-ocean CDR transfer efficiency, stage losses & ~100% MRV error)* & [Mertens et al. (2024, *iScience*, `PMC11664158`, N=15 ENGIE Scientific Council Delphi)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11664158/) *(ESG & permanence quality ranking across 16 CDR technologies)*
 - **American Meteorological Society (AMS) Members** — [Maibach et al. (2016, N=4,092 AMS members)](https://www.climateadvocacylab.org/wp-content/uploads/2026/06/AMS_Member_Survey_Report_2016.pdf)
 - **WMO Tropical Cyclone Specialists** — [Knutson et al. (2020, *BAMS* Part II Assessment, N=11 Author Votes)](https://repository.library.noaa.gov/view/noaa/29916/noaa_29916_DS1.pdf)
 - **IEEE Power & Energy Society** — [IEEE PES Global Member Surveys (2025 & 2026)](https://ieee-pes.org/climate-change/2025-ieee-pes-global-survey-insights/)

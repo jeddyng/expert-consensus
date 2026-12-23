@@ -132361,5 +132361,1386 @@
         }
       }
     ]
+  },
+  {
+    "title": "Do Philosophers Possess Moral Expertise? Global Survey of 4,087 Philosophers Across 96 Countries",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9804195/",
+    "date": "August 16, 2022",
+    "panel": "Global Philosophers on Moral Expertise",
+    "discipline": "Philosophy",
+    "source": "Niv & Sulitzeanu-Kenan (2022, Bioethics 36(9):926–935, PMC9804195, N = 4,087 Across 96 Countries)",
+    "topics": [
+      "Moral Expertise",
+      "Metaphilosophy",
+      "Bioethics",
+      "Ethics"
+    ],
+    "questions": [
+      {
+        "label": "Conceptual Matrix · Broad vs. Narrow vs. No Moral Expertise",
+        "text": "Classification of philosophers' beliefs based on whether they rated philosophers' moral analysis capacity and moral judgment capacity above the midpoint (>4 on a 1–7 scale; 88.33% affirm superior moral analysis).",
+        "type": "categorical",
+        "total": 4087,
+        "options": [
+          {
+            "label": "Broad moral expertise (superior moral analysis & judgment)",
+            "pct": 49.45,
+            "count": 2021
+          },
+          {
+            "label": "Narrow moral expertise (superior analysis only, not judgment)",
+            "pct": 38.88,
+            "count": 1589
+          },
+          {
+            "label": "No moral expertise (neither analysis nor judgment)",
+            "pct": 10.72,
+            "count": 438
+          },
+          {
+            "label": "Moral judgment without analysis",
+            "pct": 0.95,
+            "count": 39
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "1–7 Capacity Ratings · Moral Analysis vs. Moral Judgment",
+        "text": "Mean philosopher ratings (1 = not having such capacities to 7 = extensively having them) of philosophers' ability to analyze moral problems (3-item index, α = 0.94; median = 6, SD = 1.30) vs. point out the morally correct decision/action (median = 5, SD = 1.77).",
+        "type": "rating",
+        "total": 4087,
+        "rating": {
+          "min": 1,
+          "max": 7,
+          "mean": 5.12,
+          "unipolar": true,
+          "minLabel": "1 (No capacity)",
+          "maxLabel": "7 (Extensive capacity)",
+          "badgeLabel": "Analysis 5.78 vs. Judgment 4.45 / 7",
+          "footerLabel": "Mean 1–7 rating (N = 4,087 published philosophers across 96 countries)",
+          "groups": [
+            {
+              "label": "Moral analysis capacity (identify moral aspects, values & implications)",
+              "mean": 5.78
+            },
+            {
+              "label": "Moral judgment capacity (point out the morally correct action)",
+              "mean": 4.45
+            }
+          ]
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 3 · Analysis–Judgment Link & Philosophical Tradition Predictors",
+        "text": "Do philosophers treat moral analysis and moral judgment as independent capacities (narrow-view assumption) or strongly coupled, and how do analytic vs. moral philosophers differ?",
+        "type": "evidence",
+        "total": 4087,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "OLS slope (β)",
+          "scoreText": "β = 0.679 (R² = 0.248, p < 0.001)",
+          "verdict": "Strongly Coupled · Analytic Skepticism",
+          "tone": "agree",
+          "summary": "Controlled β = 0.705 (R² = 0.342). Analytic philosophers rate judgment lower (−0.343, p < 0.001); moral philosophers (+0.098) & public advisors (+0.058) higher.",
+          "metaRight": "N = 4,087 · 96 countries"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Normative Moral Attitudes vs. Measured Behavior: Ethics Professors vs. Non-Ethicist Philosophers & Non-Philosophers (N = 573)",
+    "url": "https://faculty.ucr.edu/~eschwitz/SchwitzPapers/EthSelfRep-110316.pdf",
+    "date": "May 1, 2014",
+    "panel": "Ethics Professors vs. Non-Ethicist Academics (Schwitzgebel & Rust)",
+    "discipline": "Philosophy",
+    "source": "Schwitzgebel & Rust (2014, Philosophical Psychology 27:293–327, N = 573 US Professors: 198 Ethicists, 208 Non-Ethicists, 167 Non-Philosophers)",
+    "topics": [
+      "Moral Philosophy",
+      "Experimental Philosophy",
+      "Vegetarianism",
+      "Charity",
+      "Normative Ethics"
+    ],
+    "questions": [
+      {
+        "label": "Section 7 · Vegetarianism: Moral Condemnation vs. Self-Reported Meat Consumption",
+        "text": "Share of ethics professors (n = 198), non-ethicist philosophers (n = 208), and non-philosophy professors (n = 167) rating regular mammal-meat eating as morally bad (χ² = 64.2, p < 0.001) vs. reporting strict abstinence (0 meat meals/week, p = 0.01) and eating mammal meat at their last evening meal (p = 0.06).",
+        "type": "rating",
+        "total": 573,
+        "rating": {
+          "min": 0,
+          "max": 100,
+          "mean": 33.2,
+          "unipolar": true,
+          "compactGroups": true,
+          "minLabel": "0%",
+          "maxLabel": "100%",
+          "badgeLabel": "Condemn: 60% vs. 19% · Last Meal Meat: 37% vs. 45%",
+          "footerLabel": "Percentage by faculty cohort (Schwitzgebel & Rust, 5 U.S. states)",
+          "groups": [
+            {
+              "label": "Ethicists: rate eating mammal meat morally bad",
+              "mean": 60
+            },
+            {
+              "label": "Non-ethicist philosophers: rate mammal meat morally bad",
+              "mean": 45
+            },
+            {
+              "label": "Non-philosophers: rate mammal meat morally bad",
+              "mean": 19
+            },
+            {
+              "label": "Ethicists: strict vegetarian (0 mammal-meat meals/wk)",
+              "mean": 27
+            },
+            {
+              "label": "Non-ethicist philosophers: strict vegetarian (0/wk)",
+              "mean": 20
+            },
+            {
+              "label": "Non-philosophers: strict vegetarian (0/wk)",
+              "mean": 13
+            },
+            {
+              "label": "Ethicists: ate mammal meat at last evening meal",
+              "mean": 37
+            },
+            {
+              "label": "Non-ethicist philosophers: ate mammal meat last meal",
+              "mean": 33
+            },
+            {
+              "label": "Non-philosophers: ate mammal meat last meal",
+              "mean": 45
+            }
+          ]
+        },
+        "quotes": []
+      },
+      {
+        "label": "Sections 8 & 10 · Normative Moral Judgments: Charity, Blood & Organ Donation",
+        "text": "Percentage rating donating 10% of income to charity as morally good (p < 0.001), regularly donating blood as morally good (p = 0.01), and not being an organ donor as morally bad (p = 0.001) across the three academic cohorts.",
+        "type": "rating",
+        "total": 573,
+        "rating": {
+          "min": 0,
+          "max": 100,
+          "mean": 71.2,
+          "unipolar": true,
+          "compactGroups": true,
+          "minLabel": "0%",
+          "maxLabel": "100%",
+          "badgeLabel": "Ethicists More Demanding Across All 3 Norms",
+          "footerLabel": "Share endorsing moral norm on 1–9 scale (N = 573)",
+          "groups": [
+            {
+              "label": "Charity (10% income is morally good) — Ethicists",
+              "mean": 89
+            },
+            {
+              "label": "Charity (10% income is morally good) — Non-ethicists",
+              "mean": 85
+            },
+            {
+              "label": "Charity (10% income is morally good) — Non-philosophers",
+              "mean": 73
+            },
+            {
+              "label": "Blood donation (morally good) — Ethicists",
+              "mean": 84
+            },
+            {
+              "label": "Blood donation (morally good) — Non-ethicists",
+              "mean": 80
+            },
+            {
+              "label": "Blood donation (morally good) — Non-philosophers",
+              "mean": 72
+            },
+            {
+              "label": "Not being an organ donor (morally bad) — Ethicists",
+              "mean": 60
+            },
+            {
+              "label": "Not being an organ donor (morally bad) — Non-ethicists",
+              "mean": 56
+            },
+            {
+              "label": "Not being an organ donor (morally bad) — Non-philosophers",
+              "mean": 42
+            }
+          ]
+        },
+        "quotes": []
+      },
+      {
+        "label": "Section 10 · Charitable Giving Norm vs. Reported Giving & Attitude–Behavior Correlation",
+        "text": "Ethicists most often said the typical professor should donate >0% of income (91% vs. 76% & 75%, p < 0.001; non-zero mean 5.9% vs. 4.8%), yet reported donating roughly the same share of 2008 income as non-philosophers (3.7% vs. 3.6%; non-ethicists 2.6%) and showed the weakest attitude–behavior correlation (r = 0.33 vs. 0.46 & 0.62, p < 0.001).",
+        "type": "rating",
+        "total": 573,
+        "rating": {
+          "min": 0,
+          "max": 100,
+          "mean": 61.3,
+          "unipolar": true,
+          "compactGroups": true,
+          "minLabel": "0%",
+          "maxLabel": "100%",
+          "badgeLabel": "Norm 91% vs. 75% · Correlation r = 0.33 vs. 0.62",
+          "footerLabel": "Share endorsing charitable duty & attitude–behavior r (×100)",
+          "groups": [
+            {
+              "label": "Say typical professor should donate >0% — Ethicists",
+              "mean": 91
+            },
+            {
+              "label": "Say typical professor should donate >0% — Non-ethicists",
+              "mean": 76
+            },
+            {
+              "label": "Say typical professor should donate >0% — Non-philosophers",
+              "mean": 75
+            },
+            {
+              "label": "Attitude–behavior correlation r (×100) — Non-philosophers",
+              "mean": 62
+            },
+            {
+              "label": "Attitude–behavior correlation r (×100) — Non-ethicists",
+              "mean": 46
+            },
+            {
+              "label": "Attitude–behavior correlation r (×100) — Ethicists",
+              "mean": 33
+            }
+          ]
+        },
+        "quotes": []
+      },
+      {
+        "label": "Part III · Preferred Normative Ethical Theory Among Surveyed U.S. Philosophers",
+        "text": "What normative ethical view do you find broadly most appealing? (Asked of all philosophy faculty: ethicists and non-ethicist philosophers combined, n = 406.)",
+        "type": "categorical",
+        "total": 406,
+        "options": [
+          {
+            "label": "No settled position",
+            "pct": 31
+          },
+          {
+            "label": "Virtue ethical",
+            "pct": 29
+          },
+          {
+            "label": "Deontological",
+            "pct": 23
+          },
+          {
+            "label": "Consequentialist",
+            "pct": 14
+          },
+          {
+            "label": "Skeptical",
+            "pct": 4
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Section 12 · 7-Behavior Composite Moral Score (Ethicists vs. Comparison Groups)",
+        "text": "Do ethics professors score higher than non-ethicist philosophers or non-philosophy professors on a 7-point composite of moral behaviors (society dues, voting, maternal contact, no meat last meal, organ donor, blood donation, student email replies)?",
+        "type": "evidence",
+        "total": 573,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "7-behavior score",
+          "scoreText": "4.4 vs. 4.3 vs. 4.5 / 7 (p = 0.21)",
+          "verdict": "No Behavioral Advantage",
+          "tone": "disagree",
+          "summary": "Ethicists (4.4), non-ethicists (4.3) & non-philosophers (4.5) tied overall (F = 1.6, p = 0.21), with identical voting (1.09–1.12/yr) & email replies (1.8–1.9/3).",
+          "metaRight": "N = 573 · 5 U.S. states"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "AAAI 2025 Presidential Panel Survey (Part I): Scaling Limits to AGI, Symbolic Reasoning, Paradigm Diversity & Governance",
+    "url": "https://aaai.org/wp-content/uploads/2025/03/AAAI-2025-PresPanel-Report-Digital-3.7.25.pdf#agi-reasoning",
+    "date": "March 7, 2025",
+    "panel": "AAAI AI Researchers (2025 Presidential Panel)",
+    "discipline": "Mathematics & Computer Science",
+    "source": "AAAI 2025 Presidential Panel on the Future of AI Research (Rossi et al., March 2025, N = 475 Community Survey)",
+    "topics": [
+      "AGI",
+      "Scaling Laws",
+      "AI Reasoning",
+      "Neuro-Symbolic AI",
+      "AI Governance"
+    ],
+    "questions": [
+      {
+        "label": "Ch. 12 (p. 63) · Scaling Current AI Approaches to Yield AGI",
+        "text": "Will \"scaling up current AI approaches\" succeed in yielding Artificial General Intelligence (AGI)?",
+        "type": "categorical",
+        "total": 475,
+        "options": [
+          {
+            "label": "Unlikely or very unlikely to succeed",
+            "pct": 76
+          },
+          {
+            "label": "Likely, very likely, or neutral",
+            "pct": 24
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Ch. 14 (p. 70) · Are Neural Approaches Alone Sufficient for General-Purpose AI?",
+        "text": "Do you think neural approaches alone are sufficient to achieve general-purpose AI agents that match or surpass human intelligence in all ways? (Theme subsample, n = 176.)",
+        "type": "categorical",
+        "total": 176,
+        "options": [
+          {
+            "label": "No — neural approaches alone are insufficient",
+            "pct": 84
+          },
+          {
+            "label": "Yes — neural approaches alone are sufficient",
+            "pct": 16
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Ch. 1 (p. 13) · Minimal Symbolic AI Share Required for Human-Level Reasoning",
+        "text": "What is the minimal percentage of symbolic AI techniques required to reach human-level reasoning? (Reasoning theme subsample, >55% of N = 475.)",
+        "type": "categorical",
+        "total": 261,
+        "options": [
+          {
+            "label": "25% or below symbolic AI",
+            "pct": 38.2
+          },
+          {
+            "label": "50% symbolic AI",
+            "pct": 37.0
+          },
+          {
+            "label": "75% or more symbolic AI",
+            "pct": 24.8
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Ch. 14 (p. 70) · Share of AI Research Combining Neural & Non-Neural Paradigms",
+        "text": "What percentage of AI research should be devoted to combining neural approaches with other approaches? (94% answered at least 25%; n = 176.)",
+        "type": "categorical",
+        "total": 176,
+        "options": [
+          {
+            "label": "50% of AI research",
+            "pct": 35
+          },
+          {
+            "label": "25% of AI research",
+            "pct": 31
+          },
+          {
+            "label": "Greater than 50% of AI research",
+            "pct": 28
+          },
+          {
+            "label": "Less than 25% or 0%",
+            "pct": 6
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Ch. 12 (p. 63) · Acceptable Risk-Benefit AI Systems vs. Direct Pursuit of AGI",
+        "text": "Should the AI research community prioritize designing AI systems with an acceptable risk-benefit profile over the direct pursuit of AGI?",
+        "type": "categorical",
+        "total": 475,
+        "options": [
+          {
+            "label": "Prioritize acceptable risk-benefit AI systems",
+            "pct": 77
+          },
+          {
+            "label": "Prioritize direct pursuit of AGI",
+            "pct": 23
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Ch. 12 (p. 63) · Public Ownership of Privately Developed AGI",
+        "text": "Should systems with AGI be publicly owned if developed by private entities?",
+        "type": "categorical",
+        "total": 475,
+        "options": [
+          {
+            "label": "Yes — AGI systems should be publicly owned",
+            "pct": 82
+          },
+          {
+            "label": "No — oppose public ownership requirement",
+            "pct": 18
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Ch. 12 (p. 63) · Halting AGI Research Until Full Safety & Control Exist",
+        "text": "Should society halt research aimed at AGI until full safety and control mechanisms are established?",
+        "type": "categorical",
+        "total": 475,
+        "options": [
+          {
+            "label": "Oppose halting AGI research",
+            "pct": 70
+          },
+          {
+            "label": "Support halting AGI research",
+            "pct": 30
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Ch. 1 & 6 (p. 13, 35) · Properties Required for AI \"Reasoning\" & Embodied AI Consensus",
+        "text": "Percentage of AAAI reasoning-theme respondents marking each property as required to refer to an AI process as \"reasoning\" (p. 13), plus embodied-AI respondents agreeing embodiment/robotics are key (p. 35, 31% subsample).",
+        "type": "rating",
+        "total": 261,
+        "rating": {
+          "min": 0,
+          "max": 100,
+          "mean": 54.4,
+          "unipolar": true,
+          "compactGroups": true,
+          "minLabel": "0%",
+          "maxLabel": "100%",
+          "badgeLabel": "Knowledge 77.5% · Formal Solver 23.7%",
+          "footerLabel": "Share selecting property / agreeing (AAAI 2025 Community Survey)",
+          "groups": [
+            {
+              "label": "Reasoning requires: knowledge can be incorporated",
+              "mean": 77.5
+            },
+            {
+              "label": "Embodied AI: embodiment is important for future AI (43% A / 32% SA)",
+              "mean": 75.0
+            },
+            {
+              "label": "Reasoning requires: explanations can be provided",
+              "mean": 72.5
+            },
+            {
+              "label": "Embodied AI: physical robotics is useful (52%) or essential (20%)",
+              "mean": 72.0
+            },
+            {
+              "label": "Reasoning requires: involves multiple steps to conclude",
+              "mean": 56.9
+            },
+            {
+              "label": "Reasoning requires: involves a search process",
+              "mean": 44.7
+            },
+            {
+              "label": "Reasoning requires: guaranteed correctness of inference",
+              "mean": 37.4
+            },
+            {
+              "label": "Embodied AI: artificial evolution is a promising route",
+              "mean": 35.0
+            },
+            {
+              "label": "Reasoning requires: formal system and solver is used",
+              "mean": 23.7
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "AAAI 2025 Presidential Panel Survey (Part II): Evaluation Rigor, Factuality, Sustainability, Hardware & Hype",
+    "url": "https://aaai.org/wp-content/uploads/2025/03/AAAI-2025-PresPanel-Report-Digital-3.7.25.pdf#evaluation-sustainability",
+    "date": "March 7, 2025",
+    "panel": "AAAI AI Researchers (2025 Presidential Panel)",
+    "discipline": "Mathematics & Computer Science",
+    "source": "AAAI 2025 Presidential Panel on the Future of AI Research (Rossi et al., March 2025, N = 475 Community Survey)",
+    "topics": [
+      "AI Evaluation",
+      "Factuality",
+      "AI Sustainability",
+      "AI Safety",
+      "Military AI"
+    ],
+    "questions": [
+      {
+        "label": "Ch. 4 (p. 25) · Lack of Evaluation Rigor Impeding AI Progress",
+        "text": "The lack of rigor in evaluating AI systems is impeding AI research progress.",
+        "type": "categorical",
+        "total": 475,
+        "options": [
+          {
+            "label": "Agree or Strongly Agree",
+            "pct": 75
+          },
+          {
+            "label": "Neither agree nor disagree",
+            "pct": 17
+          },
+          {
+            "label": "Disagree or Strongly Disagree",
+            "pct": 8
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Ch. 4 (p. 25) · Will Organizations Delay Deployment Without Better Evaluations?",
+        "text": "Organizations will be reluctant to deploy AI systems without more compelling evaluation methods.",
+        "type": "categorical",
+        "total": 475,
+        "options": [
+          {
+            "label": "Agree or Strongly Agree",
+            "pct": 58
+          },
+          {
+            "label": "Neither agree nor disagree",
+            "pct": 25
+          },
+          {
+            "label": "Disagree or Strongly Disagree",
+            "pct": 17
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Ch. 4 (p. 25) · Biggest Challenge to Evaluating AI Systems",
+        "text": "Which of the following presents the biggest challenge to evaluating AI systems?",
+        "type": "categorical",
+        "total": 475,
+        "options": [
+          {
+            "label": "Lack of suitable evaluation methodologies",
+            "pct": 40
+          },
+          {
+            "label": "Black-box nature of AI systems",
+            "pct": 26
+          },
+          {
+            "label": "Cost and time required to conduct evaluations",
+            "pct": 18
+          },
+          {
+            "label": "Other evaluation challenges",
+            "pct": 16
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Ch. 10 (p. 53) · Do AI's Climate Benefits Outweigh Its Environmental Harms?",
+        "text": "AI's environmental harms are outweighed by its potential to address climate challenges. (Separately, >70% said data-intensive AI significantly impacts global resource use and 57% worried energy consumption could slow AI research.)",
+        "type": "categorical",
+        "total": 475,
+        "options": [
+          {
+            "label": "Agree or Strongly Agree",
+            "pct": 35
+          },
+          {
+            "label": "Disagree or Strongly Disagree",
+            "pct": 35
+          },
+          {
+            "label": "Neutral / Neither",
+            "pct": 30
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Ch. 10 (p. 53) · Most Needed Technical Lever to Cut AI Energy Consumption",
+        "text": "Which technical approach is most needed to reduce AI's energy consumption?",
+        "type": "categorical",
+        "total": 475,
+        "options": [
+          {
+            "label": "Energy-efficient training and inference procedures",
+            "pct": 75
+          },
+          {
+            "label": "Innovation in energy systems for data centers",
+            "pct": 20
+          },
+          {
+            "label": "Innovating with energy-efficient chips",
+            "pct": 5
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Ch. 8 (p. 43) · Developing Hardware-Agnostic Abstractions for AI Research",
+        "text": "Developing hardware-agnostic abstractions is essential to allow researchers to focus on algorithmic innovation without being limited by hardware details. (Hardware theme subsample, n = 57.)",
+        "consensus": {
+          "sa": 6,
+          "a": 27,
+          "u": 16,
+          "d": 6,
+          "sd": 2,
+          "no": 0,
+          "dna": 0,
+          "total": 57,
+          "p_sa": 10.53,
+          "p_a": 47.37,
+          "p_u": 28.07,
+          "p_d": 10.53,
+          "p_sd": 3.51,
+          "p_no": 0.0,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Ch. 2, 13 & 17 (p. 17, 67, 85) · Trustworthiness, Hype Mismatch & Military AI Ethics",
+        "text": "Share of AAAI theme respondents agreeing with or rating as important/very important core technical and governance propositions on factuality, perception–reality mismatch (79% disagree perception matches reality), and military AI ethics.",
+        "type": "rating",
+        "total": 475,
+        "rating": {
+          "min": 0,
+          "max": 100,
+          "mean": 66.8,
+          "unipolar": true,
+          "compactGroups": true,
+          "minLabel": "0%",
+          "maxLabel": "100%",
+          "badgeLabel": "Hype Hinders 90% · Human Persona 24%",
+          "footerLabel": "Share agreeing or rating important / very important (AAAI 2025)",
+          "groups": [
+            {
+              "label": "Public perception–reality mismatch is hindering AI research",
+              "mean": 90.0
+            },
+            {
+              "label": "Perception does NOT match AI R&D reality (47% D / 32% SD)",
+              "mean": 79.0
+            },
+            {
+              "label": "New neural architectures important for AI trustworthiness",
+              "mean": 77.0
+            },
+            {
+              "label": "Military AI raises significant ethical concerns (36.8% SA / 37.9% A)",
+              "mean": 74.7
+            },
+            {
+              "label": "New neural architectures important for AI factuality",
+              "mean": 73.0
+            },
+            {
+              "label": "External fact-checking tools important for AI factuality",
+              "mean": 70.0
+            },
+            {
+              "label": "Enabling models to describe reasoning important for trust",
+              "mean": 70.0
+            },
+            {
+              "label": "Understandable non-neural models important for trust",
+              "mean": 61.0
+            },
+            {
+              "label": "Trustworthiness as currently formulated is ill-defined",
+              "mean": 59.0
+            },
+            {
+              "label": "Human-like personalities important for improving trust",
+              "mean": 24.0
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Why Do AI Experts Disagree on Existential Risk and P(doom)? Two Worldviews & Alignment Literacy Gap (N = 111)",
+    "url": "https://arxiv.org/abs/2502.14870",
+    "date": "January 25, 2025",
+    "panel": "AI Existential Risk Survey (Field 2025)",
+    "discipline": "Mathematics & Computer Science",
+    "source": "Severin Field (Jan 2025, arXiv:2502.14870, Cambridge ERA:AI Fellowship, N = 111 AI Experts)",
+    "topics": [
+      "AI Safety",
+      "Existential Risk",
+      "AGI",
+      "Moral Patienthood",
+      "Instrumental Convergence"
+    ],
+    "questions": [
+      {
+        "label": "Table 2 · Agreement (%) Across 9 Core AGI Safety & Controllability Propositions",
+        "text": "Pre-intervention percentage of surveyed AI experts (N = 111: 66.3% academics, 16.3% industry, 9.3% AI safety researchers, 8.1% other) agreeing or strongly agreeing on a 5-point Likert scale.",
+        "type": "rating",
+        "total": 111,
+        "rating": {
+          "min": 0,
+          "max": 100,
+          "mean": 42.0,
+          "unipolar": true,
+          "compactGroups": true,
+          "minLabel": "0% agree",
+          "maxLabel": "100% agree",
+          "badgeLabel": "Consider Risk 77% · Safety Wastes Time 17%",
+          "footerLabel": "Pre-intervention % agreeing or strongly agreeing (Table 2, N = 111)",
+          "groups": [
+            {
+              "label": "Technical AI researchers should consider catastrophic risks",
+              "mean": 77
+            },
+            {
+              "label": "Some AIs (now or future) may be moral patients with own welfare",
+              "mean": 57
+            },
+            {
+              "label": "Self-preservation drives will spontaneously emerge in advanced AIs",
+              "mean": 51
+            },
+            {
+              "label": "Catastrophic risks from advanced AI are generally overstated",
+              "mean": 43
+            },
+            {
+              "label": "AGI is too far away to be worth worrying about",
+              "mean": 42
+            },
+            {
+              "label": "Future AIs will be tools without their own goals or drives",
+              "mean": 37
+            },
+            {
+              "label": "We can always just turn off our AIs if they behave badly",
+              "mean": 35
+            },
+            {
+              "label": "Existing ML paradigms can produce AGI",
+              "mean": 27
+            },
+            {
+              "label": "Safety work often slows important progress and wastes time",
+              "mean": 17
+            }
+          ]
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 2 · Worldview Polarization: AI Safety Researchers vs. Academics vs. Industry (1–5 Means)",
+        "text": "Mean agreement (1 = Strongly Disagree to 5 = Strongly Agree) across the three cohorts on the six most polarizing AGI statements, illustrating the \"AI as controllable tool\" vs. \"AI as uncontrollable agent\" divide.",
+        "type": "rating",
+        "total": 111,
+        "rating": {
+          "min": 1,
+          "max": 5,
+          "mean": 3.07,
+          "unipolar": true,
+          "compactGroups": true,
+          "minLabel": "1 (Strongly Disagree)",
+          "maxLabel": "5 (Strongly Agree)",
+          "badgeLabel": "Turn Off AI: Safety 1.29 vs. Acad 2.93",
+          "footerLabel": "Cohort mean on 1–5 Likert scale (Table 2)",
+          "groups": [
+            {
+              "label": "Researchers should consider catastrophic risks — AI Safety",
+              "mean": 4.71
+            },
+            {
+              "label": "Researchers should consider catastrophic risks — Academic",
+              "mean": 3.95
+            },
+            {
+              "label": "Researchers should consider catastrophic risks — Industry",
+              "mean": 3.71
+            },
+            {
+              "label": "Existing ML paradigms can produce AGI — AI Safety",
+              "mean": 3.57
+            },
+            {
+              "label": "Existing ML paradigms can produce AGI — Academic",
+              "mean": 2.4
+            },
+            {
+              "label": "Existing ML paradigms can produce AGI — Industry",
+              "mean": 2.29
+            },
+            {
+              "label": "Catastrophic risks are overstated — Industry",
+              "mean": 3.57
+            },
+            {
+              "label": "Catastrophic risks are overstated — Academic",
+              "mean": 3.27
+            },
+            {
+              "label": "Catastrophic risks are overstated — AI Safety",
+              "mean": 1.57
+            },
+            {
+              "label": "Always turn off misbehaving AIs — Academic",
+              "mean": 2.93
+            },
+            {
+              "label": "Always turn off misbehaving AIs — Industry",
+              "mean": 2.71
+            },
+            {
+              "label": "Always turn off misbehaving AIs — AI Safety",
+              "mean": 1.29
+            }
+          ]
+        },
+        "quotes": []
+      },
+      {
+        "label": "Figure 2 · Desired AGI Development Timelines (\"When Should We Build AGI?\")",
+        "text": "Overall expert preference on AGI deployment pace (by cohort: Industry 36% ASAP / 29% Soon / 29% Eventually / 7% Never; Academics 23% / 28% / 40% / 9%; AI Safety Researchers 0% ASAP / 0% Soon / 25% Eventually / 75% Never).",
+        "type": "categorical",
+        "total": 111,
+        "options": [
+          {
+            "label": "Eventually, but not soon",
+            "pct": 42
+          },
+          {
+            "label": "Soon, but not as fast as possible",
+            "pct": 28
+          },
+          {
+            "label": "As fast as possible (ASAP)",
+            "pct": 23
+          },
+          {
+            "label": "We should never build AGI",
+            "pct": 7
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table 3 · AI Safety Concept Unfamiliarity vs. Empirical ML Literacy (% Unfamiliar)",
+        "text": "Share of surveyed AI experts reporting \"never heard of it\" or \"only heard of it\" across 4 foundational AI safety concepts vs. 4 empirical ML concepts (lower familiarity with instrumental convergence & scalable oversight correlated significantly with \"tool AI\" beliefs, r = −0.23 to −0.30).",
+        "type": "rating",
+        "total": 111,
+        "rating": {
+          "min": 0,
+          "max": 100,
+          "mean": 39.6,
+          "unipolar": true,
+          "compactGroups": true,
+          "minLabel": "0% unfamiliar",
+          "maxLabel": "100% unfamiliar",
+          "badgeLabel": "Instrumental Conv. 63% Unfamiliar vs. ML 0%",
+          "footerLabel": "% reporting \"never heard\" or \"only heard\" (Table 3, All Experts, N = 111)",
+          "groups": [
+            {
+              "label": "Coherent Extrapolated Volition (AI safety) — 80% academics",
+              "mean": 77
+            },
+            {
+              "label": "Instrumental Convergence (AI safety) — 70% academics",
+              "mean": 63
+            },
+            {
+              "label": "Scalable Oversight (AI safety) — 63% academics",
+              "mean": 58
+            },
+            {
+              "label": "Empirical Risk Minimization (empirical ML) — 26% academics",
+              "mean": 43
+            },
+            {
+              "label": "Markov Random Fields (empirical ML) — 44% academics",
+              "mean": 41
+            },
+            {
+              "label": "AI Alignment Problem (AI safety) — 30% academics",
+              "mean": 33
+            },
+            {
+              "label": "Logistic Regression (empirical ML) — 0% academics",
+              "mean": 2
+            },
+            {
+              "label": "Machine Learning Algorithms (empirical ML) — 0% academics",
+              "mean": 0
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Global Wind Energy Cost Projections & 2015→2020 Forecast Reassessment (N = 140 Wind Experts)",
+    "url": "https://eta-publications.lbl.gov/sites/default/files/wind_lcoe_elicitation_ne_pre-print_april2021.pdf",
+    "date": "April 15, 2021",
+    "panel": "Global Wind Energy Experts (LBNL / IEA Wind)",
+    "discipline": "Engineering, Energy & Climate Policy",
+    "source": "Wiser, Rand, Seel, Beiter, Baker, Lantz & Gilman (2021, Nature Energy / LBNL, N = 140 Global Wind Experts)",
+    "topics": [
+      "Wind Energy",
+      "Renewable Costs",
+      "Energy Transition",
+      "Expert Elicitation",
+      "Forecast Calibration"
+    ],
+    "consensusShift": true,
+    "questions": [
+      {
+        "label": "Figure 4 · 2015 → 2020 Consensus Shift: Downward Revision in Median 2050 Wind LCOE Forecasts (%)",
+        "text": "Because realized 2014–2019 wind costs plunged faster than even the 2015 elicitation's 10th-percentile low-cost bound, 2020 experts revised median 2050 levelized cost of energy (LCOE) expectations sharply downward relative to the 2015 survey (N = 140 in 2020 vs. N = 163 in 2015).",
+        "type": "rating",
+        "total": 140,
+        "rating": {
+          "min": 0,
+          "max": 100,
+          "mean": 47.3,
+          "unipolar": true,
+          "minLabel": "0% lower than 2015 forecast",
+          "maxLabel": "100% lower than 2015 forecast",
+          "badgeLabel": "2050 LCOE Cut 43%–54% vs. 2015",
+          "footerLabel": "Percentage reduction in median 2050 LCOE forecast (2020 vs. 2015 elicitation)",
+          "groups": [
+            {
+              "label": "Fixed-bottom offshore wind (n = 71)",
+              "mean": 54
+            },
+            {
+              "label": "Floating offshore wind (n = 37)",
+              "mean": 45
+            },
+            {
+              "label": "Onshore wind (n = 97)",
+              "mean": 43
+            }
+          ]
+        },
+        "quotes": []
+      },
+      {
+        "label": "Figure 6 · Wind Turbine Capacity Scale-Up: 2019 Realized vs. 2015 & 2020 Forecasts (MW)",
+        "text": "Median expert forecasts of typical newly installed turbine nameplate capacity (MW), showing how 2019 realized sizes already achieved 44%–48% of the 2015 survey's 2030 gains in just five years—pushing 2020 experts to project 17 MW offshore and 5.5 MW onshore turbines by 2035.",
+        "type": "rating",
+        "total": 140,
+        "rating": {
+          "min": 0,
+          "max": 20,
+          "mean": 6.64,
+          "unipolar": true,
+          "compactGroups": true,
+          "minLabel": "0 MW",
+          "maxLabel": "20 MW",
+          "badgeLabel": "Offshore 7 → 17 MW · Onshore 2.5–3.1 → 5.5 MW",
+          "footerLabel": "Typical turbine rated capacity in MW (2019 actual vs. 2015/2020 median forecasts)",
+          "groups": [
+            {
+              "label": "Offshore — 2020 expert forecast for 2035",
+              "mean": 17.0
+            },
+            {
+              "label": "Offshore (Europe) — 2015 expert forecast for 2030",
+              "mean": 11.0
+            },
+            {
+              "label": "Offshore (Europe) — 2019 actual realized",
+              "mean": 7.0
+            },
+            {
+              "label": "Onshore — 2020 expert forecast for 2035",
+              "mean": 5.5
+            },
+            {
+              "label": "Onshore (Europe) — 2015 expert forecast for 2030",
+              "mean": 3.75
+            },
+            {
+              "label": "Onshore (North America) — 2015 expert forecast for 2030",
+              "mean": 3.25
+            },
+            {
+              "label": "Onshore (Europe) — 2019 actual realized",
+              "mean": 3.1
+            },
+            {
+              "label": "Onshore (U.S.) — 2019 actual realized",
+              "mean": 2.5
+            }
+          ]
+        },
+        "quotes": []
+      },
+      {
+        "label": "Figures 2–3 · Expected Future Wind LCOE Declines (2019 → 2035 & 2050)",
+        "text": "Across onshore, fixed-bottom offshore, and floating offshore wind, how much further do 2020 experts expect wind energy LCOE to fall from 2019 baselines?",
+        "type": "evidence",
+        "total": 140,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Median 2050 decline",
+          "scoreText": "−37% to −49% (2035: −17% to −35%)",
+          "verdict": "Substantial Further Declines",
+          "tone": "agree",
+          "summary": "Low-cost (10% prob) scenario: −38% to −53% by 2035 & −54% to −64% by 2050. Forward learning rates: 13% onshore, 14% offshore; 11–25% of 2035 offshore floating.",
+          "metaRight": "N = 140 · 2019 USD LCOE"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Figure 1 · 5-Year Calibration Audit of the 2015 Expert Elicitation",
+        "text": "How accurately did the 2015 global wind expert panel predict 2014–2019 cost declines, and which experts proved most prescient?",
+        "type": "evidence",
+        "total": 163,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "2014–2019 realized drop",
+          "scoreText": "−28% to −49% (beat 10% low bound)",
+          "verdict": "Experts Underestimated Speed",
+          "tone": "mixed",
+          "summary": "Realized onshore (−28 to −36%) & offshore (−28 to −49%) drops beat the 2015 10%-prob low-cost case. Leading offshore & system-level onshore experts scored best.",
+          "metaRight": "2015 (N = 163) vs. 2019 actuals"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Agricultural Enhanced Rock Weathering for Carbon Removal: Global Potential & Field-to-Ocean Efficiency (N = 20 Experts)",
+    "url": "https://nora.nerc.ac.uk/id/eprint/541721/1/s43247-026-03375-5.pdf",
+    "date": "March 1, 2026",
+    "panel": "Carbon Dioxide Removal & Weathering Experts",
+    "discipline": "Engineering, Energy & Climate Policy",
+    "source": "Buma, Dietzen, Gordon, Maher, Planavsky, Morgan, Houlton, Silver et al. (2026, Communications Earth & Environment 7:376, N = 20 Non-Conflicted Experts)",
+    "topics": [
+      "Carbon Dioxide Removal",
+      "Enhanced Weathering",
+      "Climate Policy",
+      "Agronomy",
+      "Geochemistry"
+    ],
+    "questions": [
+      {
+        "label": "Table 1 · Overall Field-to-Ocean Durable CDR Transfer Efficiency by Feedstock (%)",
+        "text": "Mean expert best estimate of the share of theoretically fixed inorganic carbon (10 t C/ha applied in Midwestern U.S. loamy soil, pH 5.5–6) ultimately reaching durable ocean storage (>100-year retention), with mean 5th–95th percentile bounds in parentheses.",
+        "type": "rating",
+        "total": 20,
+        "rating": {
+          "min": 0,
+          "max": 100,
+          "mean": 33.8,
+          "unipolar": true,
+          "compactGroups": true,
+          "minLabel": "0% realized",
+          "maxLabel": "100% realized",
+          "badgeLabel": "27%–39% Realized (Approx. 1/3)",
+          "footerLabel": "Mean best estimate of end-to-end durable CDR efficiency (Table 1, N = 20)",
+          "groups": [
+            {
+              "label": "Wollastonite (5th–95th: 14–70%)",
+              "mean": 39
+            },
+            {
+              "label": "Olivine-rich rock (5th–95th: 14–65%)",
+              "mean": 38
+            },
+            {
+              "label": "Steel slag (5th–95th: 15–67%)",
+              "mean": 36
+            },
+            {
+              "label": "Basalt (5th–95th: 10–59%)",
+              "mean": 32
+            },
+            {
+              "label": "Concrete waste (5th–95th: 9–61%)",
+              "mean": 31
+            },
+            {
+              "label": "Agricultural lime (5th–95th: 6–57%)",
+              "mean": 27
+            }
+          ]
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 1 · Stage-by-Stage Carbon Pass-Through Efficiency for Basalt (%)",
+        "text": "Mean expert best estimate of fixed-carbon pass-through at each sequential stage from field application to deep marine storage for basalt (all six feedstocks showed greatest losses in field & deep-soil stages and converged to 78%–82% in the marine stage).",
+        "type": "rating",
+        "total": 20,
+        "rating": {
+          "min": 0,
+          "max": 100,
+          "mean": 57.3,
+          "unipolar": true,
+          "compactGroups": true,
+          "minLabel": "0% pass-through",
+          "maxLabel": "100% pass-through",
+          "badgeLabel": "Field 39% → Marine 79% (Overall 32%)",
+          "footerLabel": "Basalt stage-level pass-through efficiency % (Table 1, N = 20)",
+          "groups": [
+            {
+              "label": "Deep marine storage (>100-yr retention)",
+              "mean": 79
+            },
+            {
+              "label": "Freshwater streams & rivers",
+              "mean": 70
+            },
+            {
+              "label": "Coastal ocean / nearshore mixing",
+              "mean": 69
+            },
+            {
+              "label": "Deep soils & groundwater",
+              "mean": 55
+            },
+            {
+              "label": "Agricultural field (dissolution & tilling zone)",
+              "mean": 39
+            },
+            {
+              "label": "Overall end-to-end field-to-ocean efficiency",
+              "mean": 32
+            }
+          ]
+        },
+        "quotes": []
+      },
+      {
+        "label": "Results & Fig. 2 · Global Annual CDR Potential & Measurement Uncertainty",
+        "text": "Including supply-chain emissions, feedstock limits, and non-CO₂ GHGs, what global annual carbon removal can agricultural enhanced weathering deliver, and how accurately can projects verify it today?",
+        "type": "evidence",
+        "total": 20,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Global CDR & MRV error",
+          "scoreText": "0.2–0.7 Gt CO₂e/yr · ~100% error",
+          "verdict": "Viable but Below IAMs · High Uncertainty",
+          "tone": "mixed",
+          "summary": "Basalt leads (mean 0.7 / median 0.4 Gt/yr) vs. 2–4 Gt/yr in IAMs; wollastonite lowest (0.2 / 0.01). Measurement error averages ~100% (>100% in deep soils).",
+          "metaRight": "N = 20 non-conflicted ERW scientists"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Delphi Ranking of 16 Carbon Dioxide Removal (CDR) Technologies by ESG Quality & Permanence (N = 15 Panel)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11664158/",
+    "date": "November 19, 2024",
+    "panel": "Carbon Dioxide Removal & Weathering Experts",
+    "discipline": "Engineering, Energy & Climate Policy",
+    "source": "Mertens, Breyer, Belmans, Gendron, Geoffron, Fischer et al. (2024, iScience 27(12):111418, PMC11664158, N = 15 ENGIE Scientific Council Delphi)",
+    "topics": [
+      "Carbon Dioxide Removal",
+      "Direct Air Capture",
+      "BECCS",
+      "Biochar",
+      "Ocean CDR",
+      "Climate Policy"
+    ],
+    "questions": [
+      {
+        "label": "Table 1 · Composite \"Quality\" Score Across All 16 CDR Strategies (ESG × 1.5 + Permanence)",
+        "text": "Year-long interdisciplinary Delphi consensus ranking of 16 carbon removal strategies combining ESG score (1–5, weighted ×1.5) and expected CO₂ sequestration permanence (<100 yr = 1, 100–1,000 yr = 2, >1,000 yr = 3; max score = 10.5). Panel consensus stressed CDR must supplement >90% direct emissions cuts.",
+        "type": "rating",
+        "total": 15,
+        "rating": {
+          "min": 0,
+          "max": 10.5,
+          "mean": 6.44,
+          "unipolar": true,
+          "compactGroups": true,
+          "minLabel": "0 (Lowest quality)",
+          "maxLabel": "10.5 (Max quality)",
+          "badgeLabel": "DACCS 9.0 · Ocean CDR & Crops 3.5",
+          "footerLabel": "Delphi composite quality score across 16 CDR options (Table 1, N = 15)",
+          "groups": [
+            {
+              "label": "Direct air capture & sequestration (DACCS, >1,000 yr)",
+              "mean": 9.0
+            },
+            {
+              "label": "Wood for construction (<100 yr)",
+              "mean": 8.5
+            },
+            {
+              "label": "Reforestation (<100 yr)",
+              "mean": 8.5
+            },
+            {
+              "label": "Biochar (100–1,000 yr)",
+              "mean": 8.0
+            },
+            {
+              "label": "Mineral carbonation (>1,000 yr)",
+              "mean": 7.5
+            },
+            {
+              "label": "Enhanced weathering (>1,000 yr)",
+              "mean": 7.5
+            },
+            {
+              "label": "Direct ocean carbon capture & storage (DOCCS, >1,000 yr)",
+              "mean": 7.5
+            },
+            {
+              "label": "Afforestation (<100 yr)",
+              "mean": 7.0
+            },
+            {
+              "label": "Soil carbon storage (<100 yr)",
+              "mean": 7.0
+            },
+            {
+              "label": "Seaweed cultivation (100–1,000 yr)",
+              "mean": 6.5
+            },
+            {
+              "label": "Bioenergy with CCS (BECCS, >1,000 yr)",
+              "mean": 6.0
+            },
+            {
+              "label": "Coastal blue carbon (<100 yr)",
+              "mean": 5.5
+            },
+            {
+              "label": "Ocean fertilization (100–1,000 yr)",
+              "mean": 3.5
+            },
+            {
+              "label": "Ocean upwelling (100–1,000 yr)",
+              "mean": 3.5
+            },
+            {
+              "label": "Ocean alkalinity enhancement (100–1,000 yr)",
+              "mean": 3.5
+            },
+            {
+              "label": "Crops-based CDR (100–1,000 yr)",
+              "mean": 3.5
+            }
+          ]
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 1 · Environmental, Social & Governance (ESG) Sustainability Score by CDR Option (1–5)",
+        "text": "Expert Delphi appraisal of ESG sustainability risk (1 = worst / highest unknown biodiversity & social risk to 5 = best) across all 16 CDR technologies.",
+        "type": "rating",
+        "total": 15,
+        "rating": {
+          "min": 1,
+          "max": 5,
+          "mean": 2.94,
+          "unipolar": true,
+          "compactGroups": true,
+          "minLabel": "1 (Worst ESG)",
+          "maxLabel": "5 (Best ESG)",
+          "badgeLabel": "Reforestation & Wood 5 · BECCS 2 · Ocean 1",
+          "footerLabel": "Delphi ESG score on 1–5 scale (Table 1, N = 15)",
+          "groups": [
+            {
+              "label": "Wood for construction",
+              "mean": 5
+            },
+            {
+              "label": "Reforestation",
+              "mean": 5
+            },
+            {
+              "label": "Direct air capture & sequestration (DACCS)",
+              "mean": 4
+            },
+            {
+              "label": "Biochar",
+              "mean": 4
+            },
+            {
+              "label": "Afforestation",
+              "mean": 4
+            },
+            {
+              "label": "Soil carbon storage",
+              "mean": 4
+            },
+            {
+              "label": "Mineral carbonation",
+              "mean": 3
+            },
+            {
+              "label": "Enhanced weathering",
+              "mean": 3
+            },
+            {
+              "label": "Direct ocean capture & storage (DOCCS)",
+              "mean": 3
+            },
+            {
+              "label": "Seaweed",
+              "mean": 3
+            },
+            {
+              "label": "Coastal blue carbon",
+              "mean": 3
+            },
+            {
+              "label": "Bioenergy with CCS (BECCS)",
+              "mean": 2
+            },
+            {
+              "label": "Ocean fertilization",
+              "mean": 1
+            },
+            {
+              "label": "Ocean upwelling",
+              "mean": 1
+            },
+            {
+              "label": "Ocean alkalinity enhancement",
+              "mean": 1
+            },
+            {
+              "label": "Crops-based CDR",
+              "mean": 1
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
   }
 ]

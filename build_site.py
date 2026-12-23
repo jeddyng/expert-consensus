@@ -247,6 +247,12 @@ PANEL_COHORTS = {
     'Animal Welfare & Veterinary Ethics Panels': 'animal welfare scientists & veterinary ethics Delphi panels',
     'American Economic Historians (Whaples 1995)': 'economic historians (EHA PhDs: economists vs. historians, N = 85)',
     'IGM Consensus & Polarization Audit (Gordon & Dahl)': 'IGM Economic Experts Panel audit (N = 41 economists, 80 polls)',
+    'Global Philosophers on Moral Expertise': 'published philosophers across 96 countries (N = 4,087)',
+    'Ethics Professors vs. Non-Ethicist Academics (Schwitzgebel & Rust)': 'US ethics professors (N = 198), non-ethicist philosophers (N = 208) & non-philosophy professors (N = 167)',
+    'AAAI AI Researchers (2025 Presidential Panel)': 'AAAI AI researchers (N = 475: 67% academia, 19% corporate research)',
+    'AI Existential Risk Survey (Field 2025)': 'AI/ML academics, industry ML engineers & AI safety researchers (N = 111)',
+    'Global Wind Energy Experts (LBNL / IEA Wind)': 'global wind energy experts across industry, academia & government (N = 140)',
+    'Carbon Dioxide Removal & Weathering Experts': 'geochemistry, climate & energy carbon-removal specialists (ERW N = 20; ENGIE Delphi N = 15)',
 }
 
 PANEL_SOURCE_TYPES = {
@@ -408,6 +414,12 @@ PANEL_SOURCE_TYPES = {
     'Animal Welfare & Veterinary Ethics Panels': 'academic',
     'American Economic Historians (Whaples 1995)': 'academic',
     'IGM Consensus & Polarization Audit (Gordon & Dahl)': 'academic',
+    'Global Philosophers on Moral Expertise': 'academic',
+    'Ethics Professors vs. Non-Ethicist Academics (Schwitzgebel & Rust)': 'academic',
+    'AAAI AI Researchers (2025 Presidential Panel)': 'academic',
+    'AI Existential Risk Survey (Field 2025)': 'academic',
+    'Global Wind Energy Experts (LBNL / IEA Wind)': 'academic',
+    'Carbon Dioxide Removal & Weathering Experts': 'academic',
 }
 
 
@@ -2277,6 +2289,12 @@ const PANEL_LABELS = {
   'Animal Welfare & Veterinary Ethics Panels': 'Animal Welfare & Veterinary Ethics Panels',
   'American Economic Historians (Whaples 1995)': 'American Economic Historians (Whaples 1995 JEH)',
   'IGM Consensus & Polarization Audit (Gordon & Dahl)': 'IGM Consensus Audit (Gordon & Dahl 2013 NBER)',
+  'Global Philosophers on Moral Expertise': 'Global Philosophers on Moral Expertise (Niv & Sulitzeanu-Kenan 2022)',
+  'Ethics Professors vs. Non-Ethicist Academics (Schwitzgebel & Rust)': 'Ethics Professors vs. Other Academics (Schwitzgebel & Rust 2014)',
+  'AAAI AI Researchers (2025 Presidential Panel)': 'AAAI 2025 Presidential Panel Community Survey (N = 475)',
+  'AI Existential Risk Survey (Field 2025)': 'AI Existential Risk & P(doom) Survey (Field 2025, N = 111)',
+  'Global Wind Energy Experts (LBNL / IEA Wind)': 'Global Wind Energy Experts (Wiser et al. Nature Energy 2021)',
+  'Carbon Dioxide Removal & Weathering Experts': 'Carbon Dioxide Removal & Enhanced Weathering Panels',
 };
 
 const PANEL_COHORTS = __PANEL_COHORTS_JSON__;
