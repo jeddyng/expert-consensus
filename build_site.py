@@ -228,6 +228,9 @@ PANEL_COHORTS = {
     'Particle & Cosmology Vacuum Panel': 'quantum field theory & cosmology vacuum-decay specialists',
     'Biogerontology & Aging Scientists': 'aging-biology & biogerontology researchers',
     'C-SCOPE Scientific Consensus Pilot': 'academic scientists across 30 universities (12 countries)',
+    'US Economics Professors (Klein et al.)': 'US economics professors (Klein, Davis & Hedengren)',
+    'SAEE Economists vs. Public (Kaiser / Caplan)': 'PhD economists (N = 250) vs. US public (N = 1,510)',
+    'Sapienza & Zingales (IGM vs. Public)': 'IGM economic experts vs. US Financial Trust Index public',
 }
 
 PANEL_SOURCE_TYPES = {
@@ -370,6 +373,9 @@ PANEL_SOURCE_TYPES = {
     'Particle & Cosmology Vacuum Panel': 'academic',
     'Biogerontology & Aging Scientists': 'academic',
     'C-SCOPE Scientific Consensus Pilot': 'academic',
+    'US Economics Professors (Klein et al.)': 'academic',
+    'SAEE Economists vs. Public (Kaiser / Caplan)': 'academic',
+    'Sapienza & Zingales (IGM vs. Public)': 'academic',
 }
 
 
@@ -2084,6 +2090,9 @@ const PANEL_LABELS = {
   'Particle & Cosmology Vacuum Panel': 'Vacuum Metastability Panel (Stone et al. 2025)',
   'Biogerontology & Aging Scientists': 'Biogerontology & Aging Scientists (Gladyshev / Cohen)',
   'C-SCOPE Scientific Consensus Pilot': 'C-SCOPE Scientific Consensus Pilot (Vickers et al. 2024)',
+  'US Economics Professors (Klein et al.)': 'US Economics Professors (Klein, Davis & Hedengren 2013)',
+  'SAEE Economists vs. Public (Kaiser / Caplan)': 'SAEE Economists vs. Public (Caplan 2002)',
+  'Sapienza & Zingales (IGM vs. Public)': 'Sapienza & Zingales (IGM Experts vs. US Public 2013)',
 };
 
 const PANEL_COHORTS = __PANEL_COHORTS_JSON__;

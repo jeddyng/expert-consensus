@@ -14,12 +14,15 @@ A lot of the best expert consensus surveys and empirical policy clearinghouses a
 
 ## Archive Coverage
 
-Currently consolidates **1,140 surveys**, **3,817 propositions & causal policy evaluations**, and **3,751 expert quotes** across **14 disciplines** and **206 unique panels** (experts, practitioners, elected officials, and empirical audits only; short-term calendar forecasts and standalone lay/public samples excluded—general public data appears only when contrasted directly with experts or elected officials):
+Currently consolidates **1,147 surveys**, **3,885 propositions & causal policy evaluations**, and **3,751 expert quotes** across **14 disciplines** and **209 unique panels** (experts, practitioners, elected officials, and empirical audits only; short-term calendar forecasts and standalone lay/public samples excluded—general public data appears only when contrasted directly with experts or elected officials):
 
-### 1. Economics (36 Panels)
+### 1. Economics (39 Panels)
 - **US, Europe, and Finance** — [Kent A. Clark Center Forum (IGM)](https://kentclarkcenter.org/) *(timeless policy & causal claims; short-term calendar forecasts excluded)*
 - **FT–Booth Macro** — [FT–Booth US Macroeconomists Survey](https://kentclarkcenter.org/ft-booth-us-macroeconomists-survey/) *(substantive monetary, fiscal & regulatory waves across 2021–2026; pure GDP/inflation/rate forecasts excluded)*
-- **AEA Policy Surveys (1990–2021)** — [Geide-Stevenson & La Parra-Pérez (2021)](https://www.aeaweb.org/conference/2022/preliminary/paper/HBhGyFD7), [Whaples (2009)](https://econjwatch.org/articles/the-policy-views-of-american-economic-association-members-the-results-of-a-new-survey), and [Davis & Figgins (2009)](https://econjwatch.org/articles/do-economists-believe-american-democracy-is-working)
+- **AEA Policy Surveys (1990–2021)** — [Alston, Kearl & Vaughan (1992, *AER*, N=464 — Negative Income Tax 78.5%, Rent Control 93.5%, Cash vs. In-Kind 84%)](https://doi.org/10.2307/2117401), [Whaples (2006, *Economists' Voice* — Outsourcing 90%, Farm & Sports Subsidies 85%)](https://doi.org/10.2202/1553-3832.1156), [Geide-Stevenson & La Parra-Pérez (2021)](https://www.aeaweb.org/conference/2022/preliminary/paper/HBhGyFD7), [Whaples (2009)](https://econjwatch.org/articles/the-policy-views-of-american-economic-association-members-the-results-of-a-new-survey), and [Davis & Figgins (2009)](https://econjwatch.org/articles/do-economists-believe-american-democracy-is-working)
+- **US Economics Professors (Klein et al.)** — [Klein, Davis & Hedengren (2013, *Econ Journal Watch*, N=299)](https://econjwatch.org/File+download/625/KleinDavisHedengrenJan2013.pdf) *(17 one-sided policy reforms, party voting D:R 2.71:1 & classical-liberalism index)*
+- **SAEE Economists vs. Public (Kaiser / Caplan)** — [Caplan (2002, *Economic Journal*, 1996 SAEE, N=250 PhD economists vs. 1,510 US adults)](https://econfaculty.gmu.edu/bcaplan/pdfs/systematicallybiased.pdf) *(30 comparative items on foreign aid, outsourcing, trade, gas prices & living standards)*
+- **Sapienza & Zingales (IGM vs. Public)** — [Sapienza & Zingales (2013, *AER* & Online Appendix)](https://www.aeaweb.org/aer/data/may2013/P2013_4396_app.pdf) *(institutional trust, high-trust Democrat gaps & expert-consensus priming experiment)*
 - **US Labor & Public Econ** — [Fuchs, Krueger & Poterba (1998, *JEL* / NBER w6151)](https://www.nber.org/papers/w6151)
 - **Social Discounting Survey** — [Drupp, Freeman, Groom & Nesje (2018, *AEJ: Economic Policy*)](https://www.aeaweb.org/articles?id=10.1257/pol.20150294) *(N=185 intergenerational discounting specialists)*
 - **NYU Policy Integrity Climate Economists** — Howard & Sylvan (*Ecological Economics*, PhD climate economists on carbon pricing & growth drag)
