@@ -149510,5 +149510,1173 @@
         "plainSummary": "47% agreed—making it the most divisive item in the survey. Health economists agreed on many facts, but split sharply on questions driven by values."
       }
     ]
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41187244/",
+    "title": "US Dermatologists & Dermatology HCPs on Sunscreen Efficacy, Safety & Recommendation Criteria (2016–2025)",
+    "panel": "Practicing Dermatologists (US & EU)",
+    "source": "Burshtein, Rigel et al. (Nov 2025, JDD, N = 723 HCPs, PMID 41187244) & Farberg, Rigel & Rigel (2016, JDD, N = 540 Dermatologists, PMID 27602976)",
+    "discipline": "Medicine, Health & Nutrition",
+    "topic": "Sunscreen Efficacy, Safety & Prescribing Criteria",
+    "topics": [
+      "Dermatology",
+      "Sunscreen",
+      "Skin Cancer Prevention"
+    ],
+    "date": "November 1, 2025",
+    "cohort": "US dermatologists & dermatology healthcare providers",
+    "sourceType": "practitioner",
+    "questions": [
+      {
+        "label": "Burshtein et al. (2025 JDD) · Sunscreen Efficacy, Adherence & Aesthetics (N = 723 HCPs)",
+        "text": "Cross-sectional survey of 723 US dermatology healthcare providers via Dermsquared. Most HCPs agreed both chemical/organic and physical/inorganic FDA-approved sunscreens are safe and effective, while viewing social media influencers as the top source of patient misinformation. Clinical reviews (Salih et al., 2024, PMID 39624735) note lab SPF uses 2 mg/cm² whereas real-world users typically under-apply.",
+        "type": "categorical",
+        "multiSelect": true,
+        "batteryLabel": "% Agree",
+        "total": 723,
+        "options": [
+          {
+            "label": "Sunscreen helps lower skin cancer risk",
+            "pct": 99
+          },
+          {
+            "label": "Sunscreens with better application & feel are used more often",
+            "pct": 99
+          },
+          {
+            "label": "\"The best sunscreen is the one patients will consistently use\"",
+            "pct": 98
+          }
+        ],
+        "plainQ": "Do US dermatology clinicians agree that daily sunscreen lowers skin cancer risk and that comfortable formulas improve consistent use?",
+        "plainSummary": "99% of US dermatology providers agree sunscreen lowers skin cancer risk, 99% say better-feeling formulas raise regular use, and 98% agree the best sunscreen is the one patients will actually use every day.",
+        "quotes": []
+      },
+      {
+        "label": "Farberg et al. (2016 JDD) · Safety Beliefs & Recommendation Criteria (N = 540 US Dermatologists)",
+        "text": "Online survey of 540 practicing US dermatologists measuring perceptions of sunscreen safety, efficacy, and prescribing criteria (SPF, broad-spectrum coverage, cosmetic elegance, and photostability).",
+        "type": "categorical",
+        "multiSelect": true,
+        "batteryLabel": "% Agree / Recommend",
+        "total": 540,
+        "options": [
+          {
+            "label": "Regular sunscreen lowers skin cancer risk & photoaging (recommend to family)",
+            "pct": 99
+          },
+          {
+            "label": "Recommendation criterion: broad-spectrum UV protection",
+            "pct": 98
+          },
+          {
+            "label": "Recommendation criterion: SPF level",
+            "pct": 96
+          },
+          {
+            "label": "Believe oxybenzone is safe in sunscreen",
+            "pct": 86
+          },
+          {
+            "label": "Believe retinyl palmitate is safe in sunscreen",
+            "pct": 85
+          },
+          {
+            "label": "Recommendation criterion: cosmetic elegance / feel",
+            "pct": 85
+          },
+          {
+            "label": "Recommendation criterion: photostability",
+            "pct": 68
+          }
+        ],
+        "plainQ": "What criteria do US dermatologists rely on when recommending sunscreen, and do they view common UV filters as safe?",
+        "plainSummary": "99% of US dermatologists agree regular sunscreen lowers skin cancer risk and slows photoaging. Most prioritize broad-spectrum protection (98%), SPF (96%), and cosmetic feel (85%), and judge oxybenzone (86%) and retinyl palmitate (85%) safe.",
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42116932/",
+    "title": "Dermatologists on Multi-Step Skincare Routine Trends & Social Media Harms (N = 168)",
+    "panel": "Practicing Dermatologists (US & EU)",
+    "source": "Poelhekken & van der Bent (2026, Clinical, Cosmetic and Investigational Dermatology, doi:10.2147/CCID.S603986, PMID 42116932, N = 168)",
+    "discipline": "Medicine, Health & Nutrition",
+    "topic": "Multi-Step Skincare Routines & Social Media Harm",
+    "topics": [
+      "Dermatology",
+      "Skincare",
+      "Social Media Health"
+    ],
+    "date": "March 1, 2026",
+    "cohort": "dermatologists & dermatology residents",
+    "sourceType": "practitioner",
+    "questions": [
+      {
+        "label": "Attitudes, Observed Skin Complications & Recommendations on Multi-Step Routines (N = 168)",
+        "text": "Digital survey via the Dutch Society for Dermatology and Venereology (146 board-certified dermatologists, 22 residents). Commonly observed complications included irritant eczema, perioral dermatitis, allergic contact dermatitis, and acne exogenica—frequently linked to retinoids, exfoliating acids, fragrances, and 'natural' products, plus social-media misinformation and delayed clinical care.",
+        "type": "categorical",
+        "multiSelect": true,
+        "batteryLabel": "% Reporting / Agree",
+        "total": 168,
+        "options": [
+          {
+            "label": "Concerned about popularity of multi-step skincare routines",
+            "pct": 91.6
+          },
+          {
+            "label": "Regularly encounter skincare-related skin problems in clinic",
+            "pct": 88.1
+          },
+          {
+            "label": "Acknowledge potential benefits (e.g., skin-health & sun-protection awareness)",
+            "pct": 79.8
+          },
+          {
+            "label": "Actively recommend multi-step skincare routines (vs. nearly all calling daily sunscreen essential)",
+            "pct": 12.5
+          }
+        ],
+        "plainQ": "Do practicing dermatologists support complex multi-step skincare routines promoted on social media, or do they see skin harm in clinic?",
+        "plainSummary": "91.6% of dermatologists worry about multi-step skincare trends and 88.1% regularly treat related skin reactions (such as irritant eczema and perioral dermatitis). Only 12.5% actively recommend multi-step routines, favoring simple care and daily sunscreen.",
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40707570/",
+    "title": "Topical Monotherapies for Facial Photoaging: Network Meta-Analysis of 23 RCTs (N = 3,905)",
+    "panel": "Clinical & Medical Meta-Analyses",
+    "source": "Lin et al. (July 2025, Scientific Reports, doi:10.1038/s41598-025-12597-0, PMID 40707570, 23 RCTs / N = 3,905)",
+    "discipline": "Medicine, Health & Nutrition",
+    "topic": "Facial Photoaging & Retinoids",
+    "topics": [
+      "Dermatology",
+      "Photoaging",
+      "Retinoids"
+    ],
+    "date": "July 24, 2025",
+    "cohort": "23 randomized trials of topical photoaging monotherapies (N = 3,905)",
+    "sourceType": "meta",
+    "questions": [
+      {
+        "label": "Fine Wrinkles vs. Placebo · Random-Effects NMA Odds Ratios (22 RCTs)",
+        "text": "Across 22 RCTs of topical facial photoaging monotherapies, which active ingredients significantly improve fine wrinkles compared with placebo in random-effects network meta-analysis?",
+        "plainQ": "Which topical anti-aging creams clearly reduce fine wrinkles better than placebo across randomized trials?",
+        "type": "meta",
+        "total": 3905,
+        "quotes": [],
+        "meta": {
+          "verdict": "Retinoids Beat Placebo; Glycolic & Bakuchiol NS",
+          "tone": "agree",
+          "metric": "Odds Ratio vs. Placebo (95% CI)",
+          "logScale": true,
+          "min": 0.4,
+          "max": 800,
+          "nullVal": 1,
+          "leftLabel": "← Worse / no gain",
+          "rightLabel": "Greater fine-wrinkle gain →",
+          "studies": "22 RCTs (23 total; N = 3,905)",
+          "design": "Bayesian & random-effects network meta-analysis",
+          "pubBias": "93% female; mostly Caucasian cohorts; short avg 8 wk",
+          "plainSummary": "Retinoids—isotretinoin (OR 116.2), retinol (14.1), tretinoin (6.87), and tazarotene (3.95)—significantly reduced fine wrinkles versus placebo. Adapalene (9.29), topical bakuchiol (9.40), and glycolic acid (2.36) had wide confidence intervals crossing 1.0 and did not reach statistical significance.",
+          "rows": [
+            {
+              "label": "Isotretinoin (topical)",
+              "est": 116.23,
+              "lo": 19.08,
+              "hi": 708.19,
+              "dir": "good"
+            },
+            {
+              "label": "Retinol",
+              "est": 14.1,
+              "lo": 4.8,
+              "hi": 41.38,
+              "dir": "good"
+            },
+            {
+              "label": "Tretinoin",
+              "est": 6.87,
+              "lo": 2.88,
+              "hi": 15.37,
+              "dir": "good"
+            },
+            {
+              "label": "Tazarotene",
+              "est": 3.95,
+              "lo": 1.41,
+              "hi": 11.1,
+              "dir": "good"
+            },
+            {
+              "label": "Topical bakuchiol (not significant)",
+              "est": 9.4,
+              "lo": 0.66,
+              "hi": 134.36,
+              "dir": "neutral"
+            },
+            {
+              "label": "Adapalene (NS in random-effects)",
+              "est": 9.29,
+              "lo": 0.95,
+              "hi": 90.92,
+              "dir": "neutral"
+            },
+            {
+              "label": "Glycolic acid (not significant)",
+              "est": 2.36,
+              "lo": 0.56,
+              "hi": 10.06,
+              "dir": "neutral"
+            }
+          ]
+        }
+      },
+      {
+        "label": "Coarse Wrinkles, Hyperpigmentation, Roughness & Tolerability vs. Placebo (OR, 95% CI)",
+        "text": "Random-effects NMA odds ratios across secondary photoaging outcomes (10 RCTs coarse wrinkles, 16 RCTs hyperpigmentation, 11 RCTs roughness) and overall safety/tolerability (23 RCTs; OR < 1 indicates more adverse events).",
+        "plainQ": "How do retinoids and glycolic acid compare on deep wrinkles, dark spots, rough texture, and skin irritation?",
+        "type": "meta",
+        "total": 3905,
+        "quotes": [],
+        "meta": {
+          "verdict": "Tretinoin & Retinol Lead; Tazarotene Most Irritating",
+          "tone": "agree",
+          "metric": "Odds Ratio vs. Placebo (95% CI)",
+          "logScale": true,
+          "min": 0.1,
+          "max": 30,
+          "nullVal": 1,
+          "leftLabel": "← Worse / more irritation",
+          "rightLabel": "Greater improvement →",
+          "studies": "10–23 RCTs per outcome",
+          "design": "Random-effects NMA",
+          "pubBias": "Glycolic acid NS on wrinkles & pigment; tazarotene higher AE",
+          "plainSummary": "For coarse wrinkles, retinol (OR 2.73), tretinoin (1.94), and tazarotene (1.84) beat placebo while glycolic acid (1.29) did not. Only tretinoin stayed significant for hyperpigmentation in random-effects models (4.78), and tretinoin had the best tolerability (0.77) while tazarotene caused significantly more irritation (0.26).",
+          "rows": [
+            {
+              "label": "Coarse wrinkles · Retinol",
+              "est": 2.73,
+              "lo": 1.12,
+              "hi": 6.68,
+              "dir": "good"
+            },
+            {
+              "label": "Coarse wrinkles · Tretinoin",
+              "est": 1.94,
+              "lo": 1.25,
+              "hi": 3.01,
+              "dir": "good"
+            },
+            {
+              "label": "Coarse wrinkles · Tazarotene",
+              "est": 1.84,
+              "lo": 1.22,
+              "hi": 2.76,
+              "dir": "good"
+            },
+            {
+              "label": "Coarse wrinkles · Glycolic acid (NS)",
+              "est": 1.29,
+              "lo": 0.43,
+              "hi": 3.85,
+              "dir": "neutral"
+            },
+            {
+              "label": "Hyperpigmentation · Tretinoin",
+              "est": 4.78,
+              "lo": 1.85,
+              "hi": 12.33,
+              "dir": "good"
+            },
+            {
+              "label": "Hyperpigmentation · Retinol (NS in RE)",
+              "est": 2.6,
+              "lo": 0.55,
+              "hi": 12.29,
+              "dir": "neutral"
+            },
+            {
+              "label": "Hyperpigmentation · Glycolic acid (NS)",
+              "est": 1.55,
+              "lo": 0.11,
+              "hi": 22.24,
+              "dir": "neutral"
+            },
+            {
+              "label": "Roughness · Retinol",
+              "est": 5.49,
+              "lo": 1.46,
+              "hi": 20.66,
+              "dir": "good"
+            },
+            {
+              "label": "Roughness · Tretinoin",
+              "est": 2.59,
+              "lo": 1.35,
+              "hi": 4.99,
+              "dir": "good"
+            },
+            {
+              "label": "Safety/Tolerability · Tretinoin (balanced)",
+              "est": 0.77,
+              "lo": 0.42,
+              "hi": 1.41,
+              "dir": "neutral"
+            },
+            {
+              "label": "Safety/Tolerability · Tazarotene (more AEs)",
+              "est": 0.26,
+              "lo": 0.11,
+              "hi": 0.61,
+              "dir": "bad"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35789996/",
+    "title": "Acne Vulgaris Treatments: UK NICE Network Meta-Analysis (179 RCTs, ~35,000 Observations)",
+    "panel": "Clinical & Medical Meta-Analyses",
+    "source": "Mavranezouli et al. (July 2022, British Journal of Dermatology, doi:10.1111/bjd.21739, PMID 35789996, 179 RCTs / 49 Classes)",
+    "discipline": "Medicine, Health & Nutrition",
+    "topic": "Acne Vulgaris Treatment Guidelines",
+    "topics": [
+      "Dermatology",
+      "Acne",
+      "Clinical Guidelines"
+    ],
+    "date": "July 1, 2022",
+    "cohort": "179 randomized acne trials (~35,000 observations, UK NICE NMA)",
+    "sourceType": "meta",
+    "questions": [
+      {
+        "label": "Table 1 · Mild-to-Moderate Acne: % Lesion Reduction vs. Placebo (90 RCTs, 17,260 Obs)",
+        "text": "Bias-adjusted Bayesian network meta-analysis informing UK NICE clinical guidance for mild-to-moderate acne (treatment classes with N ≥ 50 observations; mean difference in % change in total lesion count from baseline vs. placebo).",
+        "plainQ": "Which topical, oral, or light treatments clear mild-to-moderate acne best compared with placebo?",
+        "type": "meta",
+        "total": 90,
+        "quotes": [],
+        "meta": {
+          "verdict": "Fixed Topical Combos Beat Single Agents",
+          "tone": "strong-agree",
+          "metric": "% Lesion Reduction vs. Placebo (95% CrI)",
+          "min": -15,
+          "max": 70,
+          "nullVal": 0,
+          "leftLabel": "← Worse than placebo",
+          "rightLabel": "Greater acne clearing (%) →",
+          "studies": "90 efficacy RCTs (17,260 observations; 41 classes)",
+          "design": "Bias-adjusted Bayesian NMA (UK NICE)",
+          "pubBias": "Bias-adjusted for small-study effects; moderate-to-very-low RCT quality",
+          "plainSummary": "Fixed topical combinations—benzoyl peroxide plus a retinoid (+26.2%) and clindamycin plus a retinoid (+24.2%)—beat single-agent topicals such as retinoid alone (+18.3%) or BPO alone (+15.6%). After bias adjustment, oral tetracyclines (+9.4%) and topical clindamycin alone (+6.3%) were not clearly better than placebo; chemical peels (+39.7%) and blue/red light (+35.4%) ranked high but had small, uncertain trial pools.",
+          "rows": [
+            {
+              "label": "Chemical peels (physical; N=101)",
+              "est": 39.7,
+              "lo": 12.54,
+              "hi": 66.78,
+              "dir": "good"
+            },
+            {
+              "label": "Combined blue/red light (N=69)",
+              "est": 35.36,
+              "lo": 17.75,
+              "hi": 53.08,
+              "dir": "good"
+            },
+            {
+              "label": "Benzoyl peroxide + topical retinoid (N=1,057)",
+              "est": 26.16,
+              "lo": 16.75,
+              "hi": 35.36,
+              "dir": "good"
+            },
+            {
+              "label": "Clindamycin + topical retinoid (N=276)",
+              "est": 24.23,
+              "lo": 10.84,
+              "hi": 37.51,
+              "dir": "good"
+            },
+            {
+              "label": "Topical retinoid alone (N=1,623)",
+              "est": 18.27,
+              "lo": 10.28,
+              "hi": 26.14,
+              "dir": "good"
+            },
+            {
+              "label": "Benzoyl peroxide + clindamycin (N=992)",
+              "est": 17.91,
+              "lo": 8.01,
+              "hi": 27.73,
+              "dir": "good"
+            },
+            {
+              "label": "Benzoyl peroxide alone (N=1,109)",
+              "est": 15.6,
+              "lo": 6.02,
+              "hi": 25.11,
+              "dir": "good"
+            },
+            {
+              "label": "Azelaic acid alone (N=301; NS)",
+              "est": 9.54,
+              "lo": -1.83,
+              "hi": 20.59,
+              "dir": "neutral"
+            },
+            {
+              "label": "Oral tetracycline alone (N=388; NS)",
+              "est": 9.41,
+              "lo": -10.54,
+              "hi": 29.32,
+              "dir": "neutral"
+            },
+            {
+              "label": "Topical clindamycin alone (N=3,073; NS)",
+              "est": 6.28,
+              "lo": -1.67,
+              "hi": 14.18,
+              "dir": "neutral"
+            }
+          ]
+        }
+      },
+      {
+        "label": "Table 2 · Moderate-to-Severe Acne: % Lesion Reduction vs. Placebo (56 RCTs, 16,493 Obs)",
+        "text": "Bayesian network meta-analysis of treatments for moderate-to-severe acne (N ≥ 50 observations; mean difference in % lesion reduction vs. placebo).",
+        "plainQ": "Which treatments work best for moderate-to-severe acne across randomized clinical trials?",
+        "type": "meta",
+        "total": 56,
+        "quotes": [],
+        "meta": {
+          "verdict": "Oral Isotretinoin #1 (+58%); Combos Next (+44%)",
+          "tone": "strong-agree",
+          "metric": "% Lesion Reduction vs. Placebo (95% CrI)",
+          "min": 0,
+          "max": 85,
+          "nullVal": 0,
+          "leftLabel": "0% (No extra clearing)",
+          "rightLabel": "Greater acne clearing (%) →",
+          "studies": "56 efficacy RCTs (16,493 observations; 27 classes)",
+          "design": "Bayesian NMA (UK NICE)",
+          "pubBias": "Conclusions robust in threshold bias analysis",
+          "plainSummary": "Full-course oral isotretinoin (≥120 mg/kg) produced the largest clearing (+58.1% over placebo), followed by topical clindamycin plus a retinoid (+44.4%), triple therapy with BPO + topical retinoid + oral tetracycline (+43.5%), and photodynamic therapy (+40.5%). Single-agent oral tetracycline (+24.2%) and topical retinoid alone (+13.2%) trailed combination regimens.",
+          "rows": [
+            {
+              "label": "Oral isotretinoin ≥120 mg/kg (N=182)",
+              "est": 58.09,
+              "lo": 36.99,
+              "hi": 79.29,
+              "dir": "good"
+            },
+            {
+              "label": "Clindamycin + topical retinoid (N=1,548)",
+              "est": 44.43,
+              "lo": 29.2,
+              "hi": 60.02,
+              "dir": "good"
+            },
+            {
+              "label": "BPO + topical retinoid + oral tetracycline (N=556)",
+              "est": 43.53,
+              "lo": 29.49,
+              "hi": 57.7,
+              "dir": "good"
+            },
+            {
+              "label": "Photodynamic therapy (N=298)",
+              "est": 40.45,
+              "lo": 26.17,
+              "hi": 54.11,
+              "dir": "good"
+            },
+            {
+              "label": "Topical retinoid + oral tetracycline (N=379)",
+              "est": 35.22,
+              "lo": 23.55,
+              "hi": 46.75,
+              "dir": "good"
+            },
+            {
+              "label": "BPO + topical retinoid (N=217)",
+              "est": 33.97,
+              "lo": 12.04,
+              "hi": 55.53,
+              "dir": "good"
+            },
+            {
+              "label": "Oral tetracycline alone (N=1,386)",
+              "est": 24.23,
+              "lo": 16.24,
+              "hi": 32.28,
+              "dir": "good"
+            },
+            {
+              "label": "Topical retinoid alone (N=3,570)",
+              "est": 13.15,
+              "lo": 8.3,
+              "hi": 18.05,
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24646178/",
+    "title": "Plain White Petrolatum (Vaseline) vs. Topical Antibiotics & Aquaphor for Wound Care and Barrier Repair",
+    "panel": "Clinical & Medical Meta-Analyses",
+    "source": "Saco et al. (2015, J. Dermatol. Treat., PMID 24646178, 4-RCT Meta-Analysis), Smack et al. (1996, JAMA, PMID 8805732), Morales-Burgos et al. (2013, JDD, PMID 23377388) & Czarnowicki et al. (2016, JACI, PMID 26431582)",
+    "discipline": "Medicine, Health & Nutrition",
+    "topic": "Wound Care, Barrier Repair & Petrolatum",
+    "topics": [
+      "Dermatology",
+      "Wound Care",
+      "Petrolatum"
+    ],
+    "date": "April 1, 2015",
+    "cohort": "4 pooled dermatologic surgery trials + 922-patient JAMA RCT & clinical biopsy studies",
+    "sourceType": "meta",
+    "consensusShift": true,
+    "questions": [
+      {
+        "label": "Saco et al. (2015 Meta-Analysis) · Postsurgical Wound Infection: Topical Antibiotics vs. Plain Petrolatum (OR)",
+        "text": "Random-effects meta-analysis of 4 outpatient dermatologic surgery trials comparing prophylactic topical antibiotic ointments against plain petrolatum/paraffin. Authors conclude plain petrolatum should replace topical antibiotics for clean dermatologic wounds.",
+        "plainQ": "Do antibiotic ointments prevent more surgical wound infections than plain white petrolatum (Vaseline)?",
+        "type": "meta",
+        "total": 4,
+        "quotes": [],
+        "meta": {
+          "verdict": "No Infection Benefit Over Plain Petrolatum",
+          "tone": "disagree",
+          "metric": "Infection Odds Ratio (95% CI)",
+          "logScale": true,
+          "min": 0.25,
+          "max": 2,
+          "nullVal": 1,
+          "leftLabel": "← Fewer infections w/ antibiotic",
+          "rightLabel": "More infections w/ antibiotic →",
+          "studies": "4 dermatologic surgery RCTs",
+          "design": "Random-effects meta-analysis",
+          "pubBias": "No significant difference; avoids antibiotic resistance & contact allergy",
+          "plainSummary": "Pooling 4 dermatologic surgery trials showed no statistically significant difference in postsurgical wound infection between topical antibiotics and plain petrolatum (OR 0.71, 95% CI 0.42–1.19). In the 922-patient JAMA RCT (Smack 1996, PMID 8805732), white petrolatum matched bacitracin in healing and low infection (2.0% vs. 0.9%, P = 0.37) with zero allergic contact dermatitis cases versus four (0.9%) on bacitracin.",
+          "rows": [
+            {
+              "label": "Topical antibiotics vs. plain petrolatum (4 RCTs)",
+              "est": 0.71,
+              "lo": 0.42,
+              "hi": 1.19,
+              "dir": "neutral"
+            }
+          ]
+        }
+      },
+      {
+        "label": "Clinical Trials & Biopsy Evidence · Postoperative Redness (Aquaphor), Antimicrobial Peptides & Clinic Handouts",
+        "text": "How does plain white petrolatum perform against multi-ingredient ointments like Aquaphor, and how does it affect skin barrier biology in human biopsy trials?",
+        "plainQ": "Does plain Vaseline cause less wound redness than Aquaphor and actively trigger skin barrier repair?",
+        "type": "evidence",
+        "total": 169,
+        "quotes": [],
+        "evidence": {
+          "display": "verdict",
+          "metric": "Wound Redness, Allergy & Barrier Peptides",
+          "scoreText": "12% vs 52% Redness · 0% Allergy · 5–15× AMPs",
+          "verdict": "Plain Petrolatum Beats Aquaphor on Redness & Boosts Barrier Repair",
+          "tone": "strong-agree",
+          "metaRight": "Smack 1996 · Morales-Burgos 2013 · Czarnowicki 2016 · Nguyen 2020",
+          "summary": "Plain petrolatum caused less wound redness than Aquaphor (12% vs 52%), matched bacitracin with 0% allergy, upregulated skin antimicrobial peptides 5–15x, and appeared on 84% of clinic handouts."
+        }
+      }
+    ]
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28166390/",
+    "title": "Emollients & Moisturizers for Eczema: Cochrane Review (77 RCTs) & UK BEE 4-Arm Head-to-Head Trial (N = 550)",
+    "panel": "Clinical & Medical Meta-Analyses",
+    "source": "van Zuuren et al. (2017, Cochrane Database Syst. Rev., CD012119, PMID 28166390, 77 RCTs / N = 6,603) & Ridd et al. (2022, Lancet Child Adolesc. Health, BEE Trial, PMID 35617974, N = 550)",
+    "discipline": "Medicine, Health & Nutrition",
+    "topic": "Eczema Moisturizers & Emollient Comparison",
+    "topics": [
+      "Dermatology",
+      "Eczema",
+      "Moisturizers"
+    ],
+    "date": "August 1, 2022",
+    "cohort": "77 eczema moisturizer RCTs (N = 6,603) & 4-arm UK BEE trial (N = 550)",
+    "sourceType": "meta",
+    "questions": [
+      {
+        "label": "Cochrane Review (2017) · Moisturizers vs. No Moisturizer / Control: Flare Reduction & Safety (RR, 95% CI)",
+        "text": "Cochrane systematic review of 77 RCTs (6,603 participants) evaluating leave-on moisturizers for eczema. Moisturizers significantly reduced eczema severity (SMD −1.04, 95% CI −1.57 to −0.51), prolonged median time to flare from 30 to 180 days, and lowered topical corticosteroid use by 9.30 g—but found no reliable evidence that any single moisturizer outperforms others.",
+        "plainQ": "Do daily moisturizers prevent eczema flares better than no moisturizer—and does Cochrane find one type clearly superior?",
+        "type": "meta",
+        "total": 6603,
+        "quotes": [],
+        "meta": {
+          "verdict": "Moisturizers Cut Flares ~60–67%; No Single Class Wins",
+          "tone": "strong-agree",
+          "metric": "Risk Ratio vs. Control (95% CI)",
+          "logScale": true,
+          "min": 0.1,
+          "max": 1.6,
+          "nullVal": 1,
+          "leftLabel": "← Fewer eczema flares",
+          "rightLabel": "More flares / events →",
+          "studies": "77 RCTs (N = 6,603; 6–12 RCTs per pooled outcome)",
+          "design": "Cochrane systematic review & meta-analysis (GRADE)",
+          "pubBias": "36 high risk, 34 unclear, 7 low risk of bias",
+          "plainSummary": "Across 77 Cochrane trials, moisturizers cut eczema flares by 60% to 67% (RR 0.33 pooled; RR 0.40 vs. no moisturizer), stretched median flare-free time from 30 to 180 days, lowered steroid use by 9.3 g, and cut severity (SMD −1.04) with no added adverse events (RR 1.03). Crucially, Cochrane found no reliable proof that one moisturizer beats another.",
+          "rows": [
+            {
+              "label": "All moisturizers vs. vehicle/control: flares (6 RCTs, N=607)",
+              "est": 0.33,
+              "lo": 0.17,
+              "hi": 0.62,
+              "dir": "good"
+            },
+            {
+              "label": "Moisturizer vs. no moisturizer: flares (2 RCTs, N=87)",
+              "est": 0.4,
+              "lo": 0.23,
+              "hi": 0.7,
+              "dir": "good"
+            },
+            {
+              "label": "Active topical + moisturizer vs. active alone: flares (N=105)",
+              "est": 0.43,
+              "lo": 0.2,
+              "hi": 0.93,
+              "dir": "good"
+            },
+            {
+              "label": "All moisturizers vs. control: adverse events (10 RCTs, N=1,275)",
+              "est": 1.03,
+              "lo": 0.82,
+              "hi": 1.3,
+              "dir": "neutral"
+            }
+          ]
+        }
+      },
+      {
+        "label": "UK BEE Phase-4 RCT (2022, N = 550) · Lotion vs. Cream vs. Gel vs. Ointment (16-Week POEM Difference)",
+        "text": "Pragmatic 4-arm head-to-head superiority trial across 77 English GP practices (137 lotion, 140 cream, 135 gel, 138 ointment; global P = 0.77). All six pairwise differences on weekly parent-reported eczema severity (POEM) crossed zero. Overall adverse events were equal (35%–40%, P = 0.79), though stinging was lowest with ointments (9%) vs. lotions (20%), gels (19%), and creams (17%).",
+        "plainQ": "In a direct head-to-head trial of eczema lotions, creams, gels, and plain ointments, did any one formula heal skin better?",
+        "type": "meta",
+        "total": 550,
+        "quotes": [],
+        "meta": {
+          "verdict": "No Class Superiority (Global P = 0.77); Consistency Wins",
+          "tone": "mixed",
+          "metric": "Adjusted POEM Difference (95% CI; Lower = Better)",
+          "min": -2,
+          "max": 2,
+          "nullVal": 0,
+          "leftLabel": "← Favors first emollient",
+          "rightLabel": "Favors second emollient →",
+          "studies": "UK BEE Phase-4 RCT (77 clinics; N = 550)",
+          "design": "4-arm head-to-head superiority RCT (Lancet Child Adolesc. Health)",
+          "pubBias": "All 6 pairwise 95% CIs cross 0; ointment caused less stinging (9% vs 17–20%)",
+          "plainSummary": "Over 16 weeks across 550 children, lotions, creams, gels, and paraffin ointments worked equally well (global P = 0.77; all six pairwise differences crossed zero). Overall side effects were similar (35%–40%), though ointments stung less (9% vs. 17%–20%). The best moisturizer is the fragrance-free one applied consistently.",
+          "rows": [
+            {
+              "label": "Ointment vs. Cream (126 vs. 137)",
+              "est": -0.43,
+              "lo": -1.34,
+              "hi": 0.48,
+              "dir": "neutral"
+            },
+            {
+              "label": "Gel vs. Cream (130 vs. 137)",
+              "est": -0.25,
+              "lo": -1.15,
+              "hi": 0.65,
+              "dir": "neutral"
+            },
+            {
+              "label": "Ointment vs. Gel (126 vs. 130)",
+              "est": -0.18,
+              "lo": -1.11,
+              "hi": 0.75,
+              "dir": "neutral"
+            },
+            {
+              "label": "Ointment vs. Lotion (126 vs. 131)",
+              "est": -0.01,
+              "lo": -0.93,
+              "hi": 0.91,
+              "dir": "neutral"
+            },
+            {
+              "label": "Gel vs. Lotion (130 vs. 131)",
+              "est": 0.17,
+              "lo": -0.75,
+              "hi": 1.09,
+              "dir": "neutral"
+            },
+            {
+              "label": "Cream vs. Lotion (137 vs. 131)",
+              "est": 0.42,
+              "lo": -0.48,
+              "hi": 1.32,
+              "dir": "neutral"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26858038/",
+    "title": "Cooking Methods, Vegetable Antioxidants & Polyphenol Retention: Random-Effects Meta-Analysis",
+    "panel": "Nutrition & Lifestyle Meta-Analyses",
+    "source": "Murador, Braga, Da Cunha & De Rosso (2018, Critical Reviews in Food Science and Nutrition, doi:10.1080/10408398.2016.1140121, PMID 26858038)",
+    "discipline": "Medicine, Health & Nutrition",
+    "topic": "Cooking Methods & Vegetable Nutrient Retention",
+    "topics": [
+      "Food Science",
+      "Cooking Methods",
+      "Nutrition"
+    ],
+    "date": "January 22, 2018",
+    "cohort": "pooled vegetable-cooking experimental studies (Murador et al. meta-analysis)",
+    "sourceType": "meta",
+    "questions": [
+      {
+        "label": "Antioxidant Activity by Cooking Method · Weighted Response Ratio (R* vs. Raw)",
+        "text": "Random-effects meta-analysis of vegetable-cooking experiments reporting weighted response ratios (R*) for overall antioxidant activity relative to raw vegetables (R* > 1 indicates increased measurable activity; R* < 1 indicates decrease).",
+        "plainQ": "Which home cooking methods raise or lower measurable antioxidant activity in vegetables compared with eating them raw?",
+        "type": "meta",
+        "total": 1,
+        "quotes": [],
+        "meta": {
+          "verdict": "Steaming (+52%) & Frying (+126%) Boost Activity; Boiling & Baking Cut It",
+          "tone": "mixed",
+          "metric": "Weighted Response Ratio R* (vs. Raw = 1.0)",
+          "logScale": true,
+          "min": 0.3,
+          "max": 3,
+          "nullVal": 1,
+          "leftLabel": "← Lower than raw",
+          "rightLabel": "Higher than raw →",
+          "studies": "Pooled vegetable-cooking lab studies",
+          "design": "Random-effects meta-analysis (response ratios)",
+          "pubBias": "Reflects measurable extractable activity, not single vitamin levels",
+          "plainSummary": "Cooking does not uniformly destroy vegetable antioxidants. Pooling lab experiments showed measurable antioxidant activity rose significantly after frying (R* = 2.26) and steaming (1.52), as heat softens plant cell walls, but dropped significantly after boiling (0.76) and baking (0.45).",
+          "rows": [
+            {
+              "label": "Frying",
+              "est": 2.26,
+              "dir": "good",
+              "valText": "R* = 2.26 (+126%, sig.)"
+            },
+            {
+              "label": "Steaming",
+              "est": 1.52,
+              "dir": "good",
+              "valText": "R* = 1.52 (+52%, sig.)"
+            },
+            {
+              "label": "Boiling",
+              "est": 0.76,
+              "dir": "bad",
+              "valText": "R* = 0.76 (−24%, sig.)"
+            },
+            {
+              "label": "Baking",
+              "est": 0.45,
+              "dir": "bad",
+              "valText": "R* = 0.45 (−55%, sig.)"
+            }
+          ]
+        }
+      },
+      {
+        "label": "Polyphenol Retention by Cooking Method · Weighted Response Ratio (R* vs. Raw)",
+        "text": "Weighted response ratios (R*) for total polyphenol levels across five cooking techniques relative to raw vegetables (R* < 1 indicates statistically significant reduction).",
+        "plainQ": "How much polyphenol content remains in vegetables after blanching, boiling, microwaving, baking, or pressure cooking?",
+        "type": "meta",
+        "total": 1,
+        "quotes": [],
+        "meta": {
+          "verdict": "Blanching Retains 94%; Boiling, Microwaving, Baking & Pressure Cut 38–53%",
+          "tone": "disagree",
+          "metric": "Weighted Response Ratio R* (vs. Raw = 1.0)",
+          "logScale": true,
+          "min": 0.3,
+          "max": 1.3,
+          "nullVal": 1,
+          "leftLabel": "← Lower polyphenol retention",
+          "rightLabel": "Higher retention →",
+          "studies": "Pooled vegetable-cooking lab studies",
+          "design": "Random-effects meta-analysis (response ratios)",
+          "pubBias": "Water-soluble losses recover if cooking broth is consumed",
+          "plainSummary": "Measured vegetable polyphenol levels dropped across five common cooking methods—mildly with brief blanching (R* = 0.94), and by 38% to 53% with boiling (0.62), microwaving (0.54), baking (0.51), and pressure cooking (0.47)—largely from thermal breakdown and leaching into discarded cooking water.",
+          "rows": [
+            {
+              "label": "Blanching",
+              "est": 0.94,
+              "dir": "neutral",
+              "valText": "R* = 0.94 (−6%)"
+            },
+            {
+              "label": "Boiling",
+              "est": 0.62,
+              "dir": "bad",
+              "valText": "R* = 0.62 (−38%)"
+            },
+            {
+              "label": "Microwaving",
+              "est": 0.54,
+              "dir": "bad",
+              "valText": "R* = 0.54 (−46%)"
+            },
+            {
+              "label": "Baking",
+              "est": 0.51,
+              "dir": "bad",
+              "valText": "R* = 0.51 (−49%)"
+            },
+            {
+              "label": "Pressure cooking",
+              "est": 0.47,
+              "dir": "bad",
+              "valText": "R* = 0.47 (−53%)"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28524104/",
+    "title": "High-Heat Meat Cooking Mutagens (HCAs & PAHs) and Colorectal Adenoma & Cancer Risk (39 Studies)",
+    "panel": "Nutrition & Lifestyle Meta-Analyses",
+    "source": "Chiavarini, Bertarelli, Minelli & Fabiani (May 2017, Nutrients, doi:10.3390/nu9050514, PMID 28524104, 39 Studies)",
+    "discipline": "Medicine, Health & Nutrition",
+    "topic": "High-Heat Meat Mutagens & Colorectal Cancer",
+    "topics": [
+      "Food Science",
+      "Cancer Epidemiology",
+      "Cooking Methods"
+    ],
+    "date": "May 18, 2017",
+    "cohort": "39 observational studies (15,229 adenoma & 21,344 colorectal cancer cases)",
+    "sourceType": "meta",
+    "questions": [
+      {
+        "label": "Colorectal Adenoma Risk (15,229 Cases) · Highest vs. Lowest Mutagen Intake (OR, 95% CI)",
+        "text": "Random-effects meta-analysis of 39 observational studies comparing highest versus lowest intake of meat-cooking mutagens (PhIP, MeIQx, DiMeIQx, benzo[a]pyrene, and meat-derived mutagenic activity) on colorectal adenoma risk.",
+        "plainQ": "Do people who eat more high-heat charred or pan-fried meat compounds have higher odds of precancerous colon polyps?",
+        "type": "meta",
+        "total": 15229,
+        "quotes": [],
+        "meta": {
+          "verdict": "Modest Significant Increase (+10% to +20% OR)",
+          "tone": "agree",
+          "metric": "Odds Ratio (95% CI)",
+          "logScale": true,
+          "min": 0.95,
+          "max": 1.45,
+          "nullVal": 1,
+          "leftLabel": "← Lower adenoma odds",
+          "rightLabel": "Higher adenoma odds →",
+          "studies": "39 studies (15,229 CRA cases)",
+          "design": "Random-effects meta-analysis & dose-response",
+          "pubBias": "No publication bias detected; high heterogeneity in some models",
+          "plainSummary": "Across 39 studies (15,229 adenoma cases), higher intake of high-heat meat mutagens was linked to 10% to 20% higher odds of colorectal adenomas (PhIP OR 1.20, MDM 1.17, MeIQx 1.14, DiMeIQx 1.13, BaP 1.10), with dose-response trends for PhIP, MDM, and MeIQx, though study heterogeneity was high.",
+          "rows": [
+            {
+              "label": "PhIP",
+              "est": 1.2,
+              "lo": 1.13,
+              "hi": 1.28,
+              "dir": "bad"
+            },
+            {
+              "label": "Meat-derived mutagenic activity (MDM)",
+              "est": 1.17,
+              "lo": 1.07,
+              "hi": 1.28,
+              "dir": "bad"
+            },
+            {
+              "label": "MeIQx",
+              "est": 1.14,
+              "lo": 1.05,
+              "hi": 1.23,
+              "dir": "bad"
+            },
+            {
+              "label": "DiMeIQx",
+              "est": 1.13,
+              "lo": 1.05,
+              "hi": 1.21,
+              "dir": "bad"
+            },
+            {
+              "label": "Benzo[a]pyrene (BaP)",
+              "est": 1.1,
+              "lo": 1.02,
+              "hi": 1.19,
+              "dir": "bad"
+            }
+          ]
+        }
+      },
+      {
+        "label": "Colorectal Cancer Risk (21,344 Cases) · Highest vs. Lowest Mutagen Intake (OR, 95% CI)",
+        "text": "Pooled colorectal cancer odds ratios comparing highest versus lowest dietary intake of meat-cooking mutagens across included observational studies.",
+        "plainQ": "Are high-heat meat cooking byproducts linked to higher odds of colorectal cancer?",
+        "type": "meta",
+        "total": 21344,
+        "quotes": [],
+        "meta": {
+          "verdict": "Modest Significant Increase (+12% to +14% OR)",
+          "tone": "agree",
+          "metric": "Odds Ratio (95% CI)",
+          "logScale": true,
+          "min": 0.95,
+          "max": 1.4,
+          "nullVal": 1,
+          "leftLabel": "← Lower cancer odds",
+          "rightLabel": "Higher cancer odds →",
+          "studies": "39 studies (21,344 CRC cases)",
+          "design": "Random-effects meta-analysis",
+          "pubBias": "No publication bias detected; notable heterogeneity",
+          "plainSummary": "Across 21,344 colorectal cancer cases, higher dietary intake of MeIQx (OR 1.14), DiMeIQx (1.12), and meat-derived mutagenic activity (1.12) linked to modest, statistically significant increases in colorectal cancer odds, with no detected publication bias but notable heterogeneity.",
+          "rows": [
+            {
+              "label": "MeIQx",
+              "est": 1.14,
+              "lo": 1.04,
+              "hi": 1.25,
+              "dir": "bad"
+            },
+            {
+              "label": "DiMeIQx",
+              "est": 1.12,
+              "lo": 1.02,
+              "hi": 1.22,
+              "dir": "bad"
+            },
+            {
+              "label": "Meat-derived mutagenic activity (MDM)",
+              "est": 1.12,
+              "lo": 1.06,
+              "hi": 1.19,
+              "dir": "bad"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33443787/",
+    "title": "Spices & Marinades Reducing Carcinogen Formation (HCAs & PAHs) in Cooked Meat: Meta-Analysis",
+    "panel": "Nutrition & Lifestyle Meta-Analyses",
+    "source": "Neves, da Cunha, de Rosso & Domene (Jan 2021, Compr. Rev. Food Sci. Food Saf., doi:10.1111/1541-4337.12650, PMID 33443787)",
+    "discipline": "Medicine, Health & Nutrition",
+    "topic": "Marinades & Carcinogen Mitigation",
+    "topics": [
+      "Food Science",
+      "Cooking Methods",
+      "Carcinogen Mitigation"
+    ],
+    "date": "January 1, 2021",
+    "cohort": "pooled experimental meat-cooking studies (Neves et al. meta-analysis)",
+    "sourceType": "meta",
+    "questions": [
+      {
+        "label": "HCA & PAH Carcinogen Formation · Seasoned vs. Unseasoned Meat (Response Ratio R*)",
+        "text": "First systematic review and random-effects meta-analysis measuring whether applying spices and phenolic-rich seasonings before cooking inhibits heterocyclic amines (HAs) and polycyclic aromatic hydrocarbons (PAHs) in meat (R* < 1 indicates reduction).",
+        "plainQ": "Does seasoning or marinating meat with garlic, onion, pepper, or herbs before high-heat cooking cut carcinogen formation?",
+        "type": "meta",
+        "total": 1,
+        "quotes": [],
+        "meta": {
+          "verdict": "Antioxidant Spices & Marinades Cut Carcinogens 26%–48%",
+          "tone": "strong-agree",
+          "metric": "Weighted Response Ratio R* (vs. Unseasoned = 1.0)",
+          "logScale": true,
+          "min": 0.35,
+          "max": 1.2,
+          "nullVal": 1,
+          "leftLabel": "← Fewer carcinogens formed",
+          "rightLabel": "More carcinogens →",
+          "studies": "Pooled meat-seasoning lab experiments",
+          "design": "Random-effects meta-analysis (response ratios)",
+          "pubBias": "Inhibition driven by antioxidant & electron-transfer capacity",
+          "plainSummary": "Adding antioxidant-rich seasonings before high-heat cooking substantially blocks carcinogen formation in meat: spices cut HCA and PAH levels by 48% in frying (R* = 0.52), 37% in grilling (0.63), and 26% in roasting (0.74), led by garlic and onion (0.57), pepper (0.63), and phenolic herbs (0.63).",
+          "rows": [
+            {
+              "label": "Seasoned before frying",
+              "est": 0.52,
+              "dir": "good",
+              "valText": "R* = 0.52 (−48%)"
+            },
+            {
+              "label": "Garlic & onion seasoning",
+              "est": 0.57,
+              "dir": "good",
+              "valText": "R* = 0.57 (−43%)"
+            },
+            {
+              "label": "Seasoned before grilling",
+              "est": 0.63,
+              "dir": "good",
+              "valText": "R* = 0.63 (−37%)"
+            },
+            {
+              "label": "Pepper seasoning",
+              "est": 0.63,
+              "dir": "good",
+              "valText": "R* = 0.63 (−37%)"
+            },
+            {
+              "label": "Other phenolic herbs & spices",
+              "est": 0.63,
+              "dir": "good",
+              "valText": "R* = 0.63 (−37%)"
+            },
+            {
+              "label": "Seasoned before roasting",
+              "est": 0.74,
+              "dir": "good",
+              "valText": "R* = 0.74 (−26%)"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33468573/",
+    "title": "Fried-Food Consumption, Cardiovascular Disease & Mortality: Meta-Analysis of Observational Studies",
+    "panel": "Nutrition & Lifestyle Meta-Analyses",
+    "source": "Qin et al. (Oct 2021, Heart, doi:10.1136/heartjnl-2020-317883, PMID 33468573, 17–19 Observational Studies)",
+    "discipline": "Medicine, Health & Nutrition",
+    "topic": "Fried Food & Cardiovascular Risk",
+    "topics": [
+      "Nutrition",
+      "Cardiovascular Health",
+      "Cooking Methods"
+    ],
+    "date": "October 1, 2021",
+    "cohort": "17+ observational studies of fried-food intake and cardiovascular outcomes",
+    "sourceType": "meta",
+    "questions": [
+      {
+        "label": "Highest vs. Lowest Fried-Food Intake · Cardiovascular Events & Mortality (RR, 95% CI)",
+        "text": "Random-effects dose-response meta-analysis comparing highest versus lowest fried-food consumption in general adult populations. Linear dose-response relationships held for major CVD events, coronary heart disease, and heart failure, though observational heterogeneity was high.",
+        "plainQ": "Is eating more fried food linked to higher risk of heart disease, stroke, heart failure, or early death?",
+        "type": "meta",
+        "total": 17,
+        "quotes": [],
+        "meta": {
+          "verdict": "Higher CVD Events (+22%–37%); Mortality Not Significant",
+          "tone": "mixed",
+          "metric": "Summary Relative Risk (95% CI)",
+          "logScale": true,
+          "min": 0.8,
+          "max": 2.2,
+          "nullVal": 1,
+          "leftLabel": "← Lower risk",
+          "rightLabel": "Higher risk →",
+          "studies": "17 major-CVD studies (3–17 per outcome)",
+          "design": "Random-effects dose-response meta-analysis",
+          "pubBias": "High heterogeneity (I²=78–82%) & observational recall limits",
+          "plainSummary": "Comparing highest versus lowest fried-food intake showed linear increases in major cardiovascular events (RR 1.28; 1.24 in prospective cohorts), coronary heart disease (1.22), and heart failure (1.37), while stroke (1.37), cardiovascular mortality (1.02), and all-cause mortality (1.03) did not reach statistical significance. Heterogeneity was high (78%–82%).",
+          "rows": [
+            {
+              "label": "Heart failure (4 studies, I²=80%)",
+              "est": 1.37,
+              "lo": 1.07,
+              "hi": 1.75,
+              "dir": "bad"
+            },
+            {
+              "label": "Major cardiovascular events (17 studies, I²=82%)",
+              "est": 1.28,
+              "lo": 1.15,
+              "hi": 1.43,
+              "dir": "bad"
+            },
+            {
+              "label": "Coronary heart disease (11 studies, I²=78%)",
+              "est": 1.22,
+              "lo": 1.07,
+              "hi": 1.4,
+              "dir": "bad"
+            },
+            {
+              "label": "Stroke (4 studies, I²=81%; NS)",
+              "est": 1.37,
+              "lo": 0.97,
+              "hi": 1.94,
+              "dir": "neutral"
+            },
+            {
+              "label": "All-cause mortality (6 studies, I²=38%; NS)",
+              "est": 1.03,
+              "lo": 0.96,
+              "hi": 1.12,
+              "dir": "neutral"
+            },
+            {
+              "label": "Cardiovascular mortality (3 studies, I²=27%; NS)",
+              "est": 1.02,
+              "lo": 0.93,
+              "hi": 1.14,
+              "dir": "neutral"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27189588/",
+    "title": "Does Monosodium Glutamate (MSG) Really Cause Headaches? Systematic Review of Human Trials",
+    "panel": "Nutrition & Lifestyle Meta-Analyses",
+    "source": "Obayashi & Nagamura (2016, Journal of Headache and Pain, doi:10.1186/s10194-016-0639-4, PMID 27189588, 13 Human Studies)",
+    "discipline": "Medicine, Health & Nutrition",
+    "topic": "MSG & Headache Myths",
+    "topics": [
+      "Food Science",
+      "MSG",
+      "Headache"
+    ],
+    "date": "May 17, 2016",
+    "cohort": "13 human oral MSG challenge studies (6 with food vs. 7 without food)",
+    "sourceType": "meta",
+    "consensusShift": true,
+    "questions": [
+      {
+        "label": "Oral MSG With Food vs. Unblinded >2% Plain Water Solution (13 Human Studies)",
+        "text": "Systematic review stratifying human oral MSG challenge trials by whether MSG was eaten with food versus dissolved in plain water on an empty stomach, highlighting blinding failures from high (>2%) taste-identifiable solutions.",
+        "plainQ": "Do controlled human trials support the claim that eating MSG in food causes headaches?",
+        "type": "evidence",
+        "total": 13,
+        "quotes": [],
+        "evidence": {
+          "display": "verdict",
+          "metric": "Human Challenge Trials Showing Headache Increase",
+          "scoreText": "0/6 With Food (Except 1 Female Subgroup) · 4/7 Unblinded Water",
+          "verdict": "No Clear Causal Proof When Eaten With Food",
+          "tone": "disagree",
+          "metaRight": "Obayashi & Nagamura 2016 · J. Headache Pain",
+          "summary": "Across 6 human trials giving MSG with food, none found an overall headache rise (except one female subgroup). Positive trials mostly gave >2% MSG in plain water where taste broke blinding."
+        }
+      }
+    ]
   }
 ]
