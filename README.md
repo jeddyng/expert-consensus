@@ -14,7 +14,7 @@ A lot of the best expert consensus surveys and empirical policy clearinghouses a
 
 ## Archive Coverage
 
-Currently consolidates **1,287 entries** (**90 entries in the `Meta-analyses` filter**, incl. 88 dedicated `Meta-Analysis` studies & 2 cliometric forest-plot audits), **4,243 propositions, effect sizes & causal policy evaluations**, and **3,754 expert quotes** across **14 disciplines** and **249 unique panels** (experts, practitioners, elected officials, landmark meta-analyses, and empirical audits only; short-term calendar forecasts and standalone lay/public samples excluded—general public data appears only when contrasted directly with experts or elected officials):
+Currently consolidates **1,327 entries** (**130 entries in the `Meta-analyses` filter**, incl. 128 dedicated `Meta-Analysis` studies & 2 cliometric forest-plot audits), **4,275 propositions, effect sizes & causal policy evaluations**, and **3,754 expert quotes** across **14 disciplines** and **249 unique panels** (experts, practitioners, elected officials, landmark meta-analyses, and empirical audits only; short-term calendar forecasts and standalone lay/public samples excluded—general public data appears only when contrasted directly with experts or elected officials):
 
 ### 1. Economics (41 Panels)
 - **US, Europe, and Finance** — [Kent A. Clark Center Forum (IGM)](https://kentclarkcenter.org/) *(timeless policy & causal claims; short-term calendar forecasts excluded)*

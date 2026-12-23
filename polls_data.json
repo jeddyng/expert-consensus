@@ -110665,7 +110665,7 @@
           "studies": "Re-analysis of selection meta-analyses",
           "design": "Range-restriction audit",
           "pubBias": "Fixed artifact overcorrection",
-          "plainSummary": "Legacy hiring charts inflated test scores by 0.10 to 0.20 points because they over-corrected for range restriction. Once fixed, structured interviews rank #1 (r = 0.42), job knowledge tests rank #2 (r = 0.40), and empirically keyed biodata ranks #3 (r = 0.38). Work samples (0.33), integrity tests (0.31), and general cognitive ability tests (0.31) remain useful but are weaker than older textbooks claimed.",
+          "plainSummary": "Legacy hiring charts inflated test scores by 0.10 to 0.20 points because they over-corrected for range restriction. Once fixed, structured interviews rank #1 (r = 0.42), job knowledge tests rank #2 (r = 0.40), and empirically keyed biodata ranks #3 (r = 0.38). Work samples (0.33), integrity tests (0.31), and general cognitive ability (0.31) stay useful, while unstructured interviews (0.19) and raw years of job experience (0.07) predict job performance weakly.",
           "rows": [
             {
               "label": "Structured employment interviews",
@@ -110708,6 +110708,18 @@
               "est": 0.19,
               "dir": "neutral",
               "valText": "r = 0.19 (point)"
+            },
+            {
+              "label": "Unstructured employment interviews",
+              "est": 0.19,
+              "dir": "neutral",
+              "valText": "r = 0.19 (point)"
+            },
+            {
+              "label": "Job experience (years)",
+              "est": 0.07,
+              "dir": "neutral",
+              "valText": "r = 0.07 (point)"
             }
           ]
         },
@@ -110993,89 +111005,66 @@
     ],
     "questions": [
       {
-        "label": "Maladaptive Social Cognition / CBT (4 RCTs)",
-        "text": "Does cognitive-behavioral / social-cognition retraining reduce loneliness more strongly than other randomized interventions?",
-        "type": "evidence",
-        "total": 20,
-        "evidence": {
-          "display": "verdict",
-          "barPct": null,
-          "metric": "RCT Subgroup Effect Size",
-          "scoreText": "ES = -0.598 (p = 0.001 · 4 RCTs)",
-          "verdict": "Strongest Loneliness Reduction",
-          "tone": "strong-agree",
-          "summary": "Social cognitive training achieved the largest randomized loneliness reduction (-0.598, p = 0.001), outperforming support, skills, and social access.",
-          "metaRight": "4 RCTs · Q_b p = 0.05"
-        },
-        "quotes": []
-      },
-      {
-        "label": "Enhancing Social Support (12 RCTs)",
-        "text": "How effective are randomized interventions designed to enhance social support at reducing loneliness?",
-        "type": "evidence",
-        "total": 20,
-        "evidence": {
-          "display": "verdict",
-          "barPct": null,
-          "metric": "RCT Subgroup Effect Size",
-          "scoreText": "ES = -0.162 (p = 0.003 · 12 RCTs)",
-          "verdict": "Small Significant Reduction",
+        "label": "Table 4 & RCT Subgroups · Loneliness Reduction Effect Sizes",
+        "text": "Which loneliness interventions actually lower loneliness scores across randomized trials versus non-randomized studies?",
+        "type": "meta",
+        "total": 50,
+        "meta": {
+          "metric": "Effect size (95% CI where reported)",
+          "leftLabel": "← Less loneliness (better)",
+          "rightLabel": "More loneliness →",
+          "min": -0.8,
+          "max": 0.15,
+          "nullVal": 0,
+          "verdict": "CBT Best Among RCTs (−0.60)",
           "tone": "agree",
-          "summary": "Twelve randomized trials enhancing social support produced a statistically significant but small effect size (-0.162, p = 0.003).",
-          "metaRight": "12 RCTs · PMC3865701"
-        },
-        "quotes": []
-      },
-      {
-        "label": "Increasing Opportunities for Social Interaction (2 RCTs)",
-        "text": "Do randomized interventions that solely increase social access or interaction opportunities significantly reduce loneliness?",
-        "type": "evidence",
-        "total": 20,
-        "evidence": {
-          "display": "verdict",
-          "barPct": null,
-          "metric": "RCT Subgroup Effect Size",
-          "scoreText": "ES = -0.062 (p = 0.67 · 2 RCTs)",
-          "verdict": "Null / Non-Significant Effect",
-          "tone": "disagree",
-          "summary": "Randomized trials merely increasing opportunities for social contact showed no statistically significant reduction (-0.062, p = 0.67).",
-          "metaRight": "2 RCTs · PMC3865701"
-        },
-        "quotes": []
-      },
-      {
-        "label": "Improving Social Skills (2 RCTs)",
-        "text": "Do randomized social-skills training interventions reduce loneliness in controlled comparisons?",
-        "type": "evidence",
-        "total": 20,
-        "evidence": {
-          "display": "verdict",
-          "barPct": null,
-          "metric": "RCT Subgroup Effect Size",
-          "scoreText": "ES = +0.017 (p = 0.90 · 2 RCTs)",
-          "verdict": "Null / Non-Significant Effect",
-          "tone": "disagree",
-          "summary": "Social-skills training RCTs yielded near-zero effect (+0.017, p = 0.90) with no advantage over control groups.",
-          "metaRight": "2 RCTs · PMC3865701"
-        },
-        "quotes": []
-      },
-      {
-        "label": "Pooled 20 Randomized Trials vs. Non-Randomized Designs (Table 3)",
-        "text": "How large is the pooled loneliness intervention effect across all 20 randomized trials compared with non-randomized designs?",
-        "type": "evidence",
-        "total": 20,
-        "evidence": {
-          "display": "verdict",
-          "barPct": null,
-          "metric": "Table 3 Pooled RCT Effect",
-          "scoreText": "ES = -0.198 (95% CI -0.32 to -0.08)",
-          "verdict": "Small Pooled RCT Effect",
-          "tone": "agree",
-          "summary": "All 20 RCTs averaged ES = -0.198 (I2 = 12.25%), far smaller than non-randomized group (-0.459) and single-group pre-post (-0.367) studies.",
-          "metaRight": "N = 20 RCTs · Table 3"
-        },
-        "quotes": []
+          "studies": "50 studies (20 RCTs)",
+          "design": "Random-effects meta-analysis",
+          "pubBias": "Uncontrolled designs inflate effects",
+          "heterogeneity": "RCT I² = 12.25%",
+          "plainSummary": "Pre–post (−0.37) and non-randomized (−0.46) studies overstated benefits compared with randomized trials (−0.20 overall). Inside randomized trials, addressing unhelpful social thinking (CBT, ES = −0.598, p = 0.001) beat enhancing social support (−0.162) and social-skills training (+0.017, non-significant).",
+          "rows": [
+            {
+              "label": "RCT: Maladaptive social cognition (k=4)",
+              "est": -0.598,
+              "dir": "good",
+              "valText": "−0.60 (p = 0.001)"
+            },
+            {
+              "label": "Non-randomized comparisons (k=18)",
+              "est": -0.459,
+              "lo": -0.72,
+              "hi": -0.2,
+              "dir": "neutral"
+            },
+            {
+              "label": "Single-group pre–post (k=12)",
+              "est": -0.367,
+              "lo": -0.55,
+              "hi": -0.18,
+              "dir": "neutral"
+            },
+            {
+              "label": "All randomized trials (k=20)",
+              "est": -0.198,
+              "lo": -0.32,
+              "hi": -0.08,
+              "dir": "good"
+            },
+            {
+              "label": "RCT: Social support (k=12)",
+              "est": -0.162,
+              "dir": "good",
+              "valText": "−0.16 (p = 0.003)"
+            },
+            {
+              "label": "RCT: Social skills (k=2)",
+              "est": 0.017,
+              "dir": "null",
+              "valText": "+0.02 (p = 0.90)"
+            }
+          ]
+        }
       }
     ]
   },
@@ -122602,55 +122591,39 @@
     ],
     "questions": [
       {
-        "label": "Unweighted Raw Average · +10pp Public Debt/GDP Maps to -0.15pp Annual Growth Before Bias Controls",
-        "text": "What does the raw, unadjusted empirical literature report for the correlation between public debt and growth?",
-        "type": "evidence",
-        "total": 48,
-        "evidence": {
-          "display": "verdict",
-          "barPct": null,
-          "metric": "Raw Mean: -0.15pp Growth per +10pp Debt/GDP",
-          "scoreText": "826 Estimates Across 48 Primary Studies",
-          "verdict": "Modest Negative Correlation in Raw Data",
-          "tone": "agree",
-          "summary": "Across 826 reported estimates in 48 studies, a naive unweighted average shows +10pp public debt/GDP associated with -0.15pp annual GDP growth.",
-          "metaRight": "Unadjusted Meta-Sample · N = 48 Studies"
-        },
-        "quotes": []
-      },
-      {
-        "label": "Publication Bias & Endogeneity Correction · Average Zero Effect Cannot Be Ruled Out",
-        "text": "Does a negative causal debt-on-growth effect survive publication bias and reverse-causality corrections?",
-        "type": "evidence",
-        "total": 48,
-        "evidence": {
-          "display": "verdict",
-          "barPct": null,
-          "metric": "Bias + Endogeneity Adjusted -> Consistent With Zero",
-          "scoreText": "Null/Positive Results Under-Reported in Journals",
-          "verdict": "No Robust Average Causal Drag After Bias Controls",
-          "tone": "disagree",
-          "summary": "Studies under-report null/positive results, and adjusting for publication bias plus endogeneity (crises cutting growth & raising debt) leaves zero effect.",
-          "metaRight": "Funnel Asymmetry & IV/Endogeneity Audit"
-        },
-        "quotes": []
-      },
-      {
-        "label": "Reinhart–Rogoff 90% Debt Threshold Test · Meta-Regression Refutes Uniform Magic Cutoff",
-        "text": "Does empirical evidence confirm a universal 90% (or 100%) public-debt-to-GDP growth cliff?",
-        "type": "evidence",
-        "total": 48,
-        "evidence": {
-          "display": "verdict",
-          "barPct": null,
-          "metric": "90% \"Magic Threshold\" Empirical Support: Refuted",
-          "scoreText": "Endogenous Threshold Estimates Show No Uniform Cliff",
-          "verdict": "90% Threshold Claim Refuted",
-          "tone": "strong-disagree",
-          "summary": "Meta-regression of endogenously estimated thresholds refutes any universal 90% or 100% debt/GDP tipping point: past 90% findings hinge on flawed choices.",
-          "metaRight": "Threshold Meta-Regression · wiiw WP 211"
-        },
-        "quotes": []
+        "label": "Raw Unweighted Growth Effect per +10 pp Debt/GDP (Percentage Points / Year)",
+        "text": "Does higher public debt lower annual economic growth once publication bias is accounted for?",
+        "type": "meta",
+        "total": 826,
+        "meta": {
+          "metric": "GDP growth pp per +10 pp debt",
+          "leftLabel": "← Slower growth",
+          "rightLabel": "Faster growth →",
+          "min": -0.25,
+          "max": 0.1,
+          "nullVal": 0,
+          "verdict": "Bias-Adjusted: Zero Not Rejected",
+          "tone": "mixed",
+          "studies": "48 studies · 826 estimates",
+          "design": "FAT–PET / PEESE meta-regression",
+          "pubBias": "Selective reporting of negative links",
+          "heterogeneity": "No universal 90% threshold",
+          "plainSummary": "Averaged naively across 826 estimates, +10 percentage points of public debt/GDP goes with −0.14 percentage points of annual GDP growth. After correcting for publication bias (FAT–PET / PEESE), a true zero effect cannot be ruled out, and no universal 90% debt threshold holds across countries.",
+          "rows": [
+            {
+              "label": "Unweighted mean (before bias fix)",
+              "est": -0.14,
+              "dir": "neutral",
+              "valText": "−0.14 pp (raw avg)"
+            },
+            {
+              "label": "Bias-adjusted mean",
+              "est": 0,
+              "dir": "null",
+              "valText": "≈ 0 (null not rejected)"
+            }
+          ]
+        }
       }
     ]
   },
@@ -122671,72 +122644,46 @@
     ],
     "questions": [
       {
-        "label": "Ditto et al. (2019) Meta-Analysis · Bipartisan Symmetry in Experimental Partisan Bias (k = 51)",
-        "text": "Do liberals or conservatives evaluate identical political evidence with stronger partisan bias?",
-        "type": "evidence",
+        "label": "Meta-Analytic Partisan Bias Effect Sizes (Pearson r)",
+        "text": "Do liberals or conservatives show stronger partisan bias when judging identical information that supports or challenges their beliefs?",
+        "type": "meta",
         "total": 18000,
-        "evidence": {
-          "display": "verdict",
-          "barPct": null,
-          "metric": "Liberals r = .235 vs. Conservatives r = .255 (ns)",
-          "scoreText": "Overall Bias r = .245 (k = 51, N > 18,000)",
-          "verdict": "Symmetric Bias Across Left & Right",
-          "tone": "agree",
-          "summary": "Across 51 experiments (N > 18,000), both sides distort identical information nearly equally (liberals r=.235 vs conservatives r=.255; difference not significant).",
-          "metaRight": "Ditto et al. (2019) · PPS Meta-Analysis"
-        },
-        "quotes": []
-      },
-      {
-        "label": "Jost et al. (2018, Table 1) · Conservatism Links to Conformity & Tradition Values",
-        "text": "Counter-evidence: does political conservatism correlate asymmetrically with valuing conformity and tradition?",
-        "type": "evidence",
-        "total": 5027,
-        "evidence": {
-          "display": "verdict",
-          "barPct": null,
-          "metric": "Conformity r = .10***–.31*** · Tradition r = .07***–.40***",
-          "scoreText": "4 Adult & Student Samples (Italy N=4,768; US N=259)",
-          "verdict": "Asymmetric Motivation on Conformity/Tradition",
-          "tone": "agree",
-          "summary": "Jost et al. show conservatism correlates with Conformity (.10***–.31***) and Tradition (.07***–.40***) in Italian (N=2,849/1,030/889) & US (N=259) data.",
-          "metaRight": "Jost et al. (2018) · Table 1"
-        },
-        "quotes": []
-      },
-      {
-        "label": "Jost et al. (2018, Table 2) · Cross-National Replication Across 16 Western Countries",
-        "text": "Does the conservatism–conformity/tradition asymmetry replicate across Western democracies?",
-        "type": "evidence",
-        "total": 16,
-        "evidence": {
-          "display": "verdict",
-          "barPct": null,
-          "metric": "Significant Positive in 15/16 Nations (p < .05)",
-          "scoreText": "Conformity .17–.59 · Tradition .05–.56",
-          "verdict": "Consistent Across 15 of 16 Nations",
-          "tone": "agree",
-          "summary": "Across 16 Western nations (Piurko et al.), right-wing orientation covaries with Conformity in 15/16 (.17 DE–.59 IL) & Tradition in 15/16 (.05 NO–.56 IL).",
-          "metaRight": "Jost et al. (2018) · 16 Countries"
-        },
-        "quotes": []
-      },
-      {
-        "label": "Jost et al. (2018, Table 3) & Scientific Split Verdict · Shared Reality vs. Symmetric Evaluation",
-        "text": "How do political psychologists reconcile Ditto et al. symmetry with Jost et al. epistemic asymmetry?",
-        "type": "evidence",
-        "total": 18812,
-        "evidence": {
-          "display": "verdict",
-          "barPct": null,
-          "metric": "Shared Reality r = .19***–.27** (US & Argentina)",
-          "scoreText": "Partisan Bias Symmetric · Epistemic Motives Asymmetric",
-          "verdict": "Active Scientific Split (Scope-Dependent)",
+        "meta": {
+          "metric": "Correlation r (point)",
+          "leftLabel": "0.00 (No bias)",
+          "rightLabel": "Stronger partisan bias →",
+          "min": 0,
+          "max": 0.4,
+          "nullVal": 0,
+          "noPlus": true,
+          "verdict": "Symmetric Bias (r ≈ 0.24–0.26)",
           "tone": "mixed",
-          "summary": "Active debate: Ditto finds equal partisan bias on identical stimuli (r~.24), while Jost finds stronger conformity & shared-reality needs on the right.",
-          "metaRight": "proposition_id: ideological_bias_symmetry"
-        },
-        "quotes": []
+          "studies": "51 experiments · N > 18,000",
+          "design": "Random-effects meta-analysis",
+          "pubBias": "Consistent across topics & designs",
+          "heterogeneity": "No significant left-right gap",
+          "plainSummary": "Across 51 experiments and over 18,000 participants, overall partisan bias was robust (r = 0.245). Liberals (r = 0.235) and conservatives (r = 0.255) showed virtually equal bias—no significant difference between the two sides.",
+          "rows": [
+            {
+              "label": "Conservatives",
+              "est": 0.255,
+              "dir": "bad",
+              "valText": "r = 0.255 (point)"
+            },
+            {
+              "label": "Overall mean partisan bias",
+              "est": 0.245,
+              "dir": "bad",
+              "valText": "r = 0.245 (point)"
+            },
+            {
+              "label": "Liberals",
+              "est": 0.235,
+              "dir": "bad",
+              "valText": "r = 0.235 (point)"
+            }
+          ]
+        }
       }
     ]
   },
@@ -123007,55 +122954,83 @@
     ],
     "questions": [
       {
-        "label": "The \"21-Day Habit\" Claim · Real Median Automaticity Takes 59–66 Days (Mean 106–154 Days)",
-        "text": "Does empirical intervention evidence support the popular claim that forming a new habit takes 21 days?",
-        "type": "evidence",
+        "label": "Meta-Analysis · Habit-Score Gains by Behavior Type (SMD, 95% CI)",
+        "text": "How strongly do habit-formation interventions boost automaticity (SRHI/SRBAI) scores across everyday health behaviors?",
+        "type": "meta",
         "total": 2601,
-        "evidence": {
-          "display": "verdict",
-          "barPct": null,
-          "metric": "Median: 59–66 Days · Mean: 106–154 Days",
-          "scoreText": "Individual Range: 4 to 335 Days Across Studies",
-          "verdict": "21-Day Myth Refuted (~2–5 Months Typical)",
-          "tone": "strong-disagree",
-          "summary": "Across 4 duration studies within 20 interventions (N=2,601), median habit formation takes 59–66 days (means 106–154 days, range 4–335), refuting the 21-day myth.",
-          "metaRight": "Singh et al. (2024) · PMC11641623"
-        },
-        "quotes": []
-      },
-      {
-        "label": "Intervention Meta-Analysis · Targeted Habit Programs Reliably Increase Habit Strength (SMD = 0.69)",
-        "text": "Do structured habit-formation interventions measurably raise SRHI/SRBAI automaticity scores?",
-        "type": "evidence",
-        "total": 2601,
-        "evidence": {
-          "display": "verdict",
-          "barPct": null,
-          "metric": "Standardized Mean Difference SMD = 0.69",
-          "scoreText": "95% CI: 0.49 to 0.88 Pre-to-Post Improvement",
-          "verdict": "Moderate-to-Large Positive Effect",
-          "tone": "agree",
-          "summary": "Random-effects meta-analysis across intervention trials shows a robust pre-to-post gain in SRHI/SRBAI habit automaticity (SMD = 0.69, 95% CI: 0.49–0.88).",
-          "metaRight": "SRHI / SRBAI Meta-Analysis"
-        },
-        "quotes": []
-      },
-      {
-        "label": "Determinants of Habit Strength · Morning Practice, Self-Selection & Simpler Behaviors Win",
-        "text": "Which contextual and behavioral factors accelerate real-world habit formation?",
-        "type": "evidence",
-        "total": 2601,
-        "evidence": {
-          "display": "verdict",
-          "barPct": null,
-          "metric": "Morning Timing + Self-Selected > Generic Goals",
-          "scoreText": "Frequency, Prep Habits & Affect Also Boost Score",
-          "verdict": "Context, Choice & Timing Shape Speed",
-          "tone": "agree",
-          "summary": "Morning routines, self-selected habits, higher repetition frequency, simpler tasks, and preparatory cue routines produce stronger automaticity gains.",
-          "metaRight": "Moderator Synthesis · 20 Studies"
-        },
-        "quotes": []
+        "meta": {
+          "metric": "SMD (95% CI)",
+          "leftLabel": "← Weaker habit",
+          "rightLabel": "Stronger habit score →",
+          "min": -0.25,
+          "max": 1.7,
+          "nullVal": 0,
+          "verdict": "Median 59–66 Days · SMD 0.69",
+          "tone": "strong-agree",
+          "studies": "20 studies · N = 2,601",
+          "design": "Systematic review & meta-analysis",
+          "pubBias": "11 of 20 studies high risk of bias",
+          "heterogeneity": "I² = 87% (pre–post)",
+          "plainSummary": "The \"21 days to build a habit\" myth is false: median habit formation took 59–66 days (mean 106–154 days; range 4–335 days). Interventions raised habit scores overall (SMD = 0.69), with the largest gains for simple cues like flossing (SMD = 1.11); sedentary-behavior reduction crossed zero.",
+          "rows": [
+            {
+              "label": "Flossing (simple daily cue)",
+              "est": 1.11,
+              "lo": 0.86,
+              "hi": 1.36,
+              "dir": "good"
+            },
+            {
+              "label": "Frailty-reduction lifestyle",
+              "est": 0.97,
+              "lo": 0.31,
+              "hi": 1.62,
+              "dir": "good"
+            },
+            {
+              "label": "Overall pre–post (12 studies)",
+              "est": 0.69,
+              "lo": 0.49,
+              "hi": 0.88,
+              "dir": "good"
+            },
+            {
+              "label": "Physical activity (pre–post)",
+              "est": 0.69,
+              "lo": 0.48,
+              "hi": 0.9,
+              "dir": "good"
+            },
+            {
+              "label": "Diet + physical activity",
+              "est": 0.64,
+              "lo": 0.1,
+              "hi": 1.19,
+              "dir": "good"
+            },
+            {
+              "label": "Healthy diet",
+              "est": 0.57,
+              "lo": 0.27,
+              "hi": 0.87,
+              "dir": "good"
+            },
+            {
+              "label": "Physical activity vs. control",
+              "est": 0.31,
+              "lo": 0.14,
+              "hi": 0.48,
+              "dir": "good"
+            },
+            {
+              "label": "Sedentary behavior reduction",
+              "est": 0.24,
+              "lo": -0.18,
+              "hi": 0.66,
+              "dir": "null"
+            }
+          ]
+        }
       }
     ]
   },
@@ -138627,21 +138602,118 @@
     ],
     "questions": [
       {
-        "label": "Summary Across 17 Child Outcome Domains (111 Unique Effect Sizes)",
-        "text": "Does spanking improve child behavior or carry detrimental risks distinct from physical abuse?",
-        "type": "evidence",
+        "label": "Table 3 · Spanking Effect Sizes Across Child & Adult Outcomes (Cohen’s d, 95% CI)",
+        "text": "How strongly does parental spanking correlate with detrimental child and adult outcomes across 111 effect sizes (160,927 children)?",
+        "type": "meta",
         "total": 160927,
-        "evidence": {
-          "display": "verdict",
-          "barPct": null,
-          "metric": "Significant detrimental domains",
-          "scoreText": "13 of 17 harmful (0 beneficial)",
-          "verdict": "Consistent Harm Linked",
+        "meta": {
+          "metric": "Cohen's d (95% CI)",
+          "leftLabel": "← Beneficial",
+          "rightLabel": "More harmful outcome →",
+          "min": -0.25,
+          "max": 0.75,
+          "nullVal": 0,
+          "verdict": "13 of 17 Outcomes Harmful",
           "tone": "disagree",
-          "summary": "13 of 17 mean effect sizes significantly linked spanking to worse child outcomes. Effects did not substantially differ from physical abuse or by study design.",
-          "metaRight": "111 effects · N = 160,927"
-        },
-        "quotes": []
+          "studies": "75 studies · 111 ES · N = 160,927",
+          "design": "Random-effects meta-analysis",
+          "pubBias": "Consistent across study designs",
+          "heterogeneity": "I² = 0%–94% across outcomes",
+          "plainSummary": "Across 160,927 children, spanking showed zero beneficial outcomes and significant links to harm on 13 of 17 outcomes. Largest links were child mental health problems (d = 0.53), negative parent–child relationships (0.51), and externalizing behavior (0.41); physical abuse victimization (d = 0.64) is omitted from the plot because the paper prints an asymmetric upper CI typo.",
+          "rows": [
+            {
+              "label": "Child mental health problems (k=10)",
+              "est": 0.53,
+              "lo": 0.42,
+              "hi": 0.64,
+              "dir": "bad"
+            },
+            {
+              "label": "Negative parent–child relationship (k=5)",
+              "est": 0.51,
+              "lo": 0.36,
+              "hi": 0.66,
+              "dir": "bad"
+            },
+            {
+              "label": "Externalizing behavior (k=14)",
+              "est": 0.41,
+              "lo": 0.32,
+              "hi": 0.5,
+              "dir": "bad"
+            },
+            {
+              "label": "Child antisocial behavior (k=9)",
+              "est": 0.39,
+              "lo": 0.24,
+              "hi": 0.53,
+              "dir": "bad"
+            },
+            {
+              "label": "Low moral internalization (k=8)",
+              "est": 0.38,
+              "lo": 0.11,
+              "hi": 0.65,
+              "dir": "bad"
+            },
+            {
+              "label": "Child aggression (k=7)",
+              "est": 0.37,
+              "lo": 0.13,
+              "hi": 0.61,
+              "dir": "bad"
+            },
+            {
+              "label": "Adult antisocial behavior (k=3)",
+              "est": 0.36,
+              "lo": 0.06,
+              "hi": 0.65,
+              "dir": "bad"
+            },
+            {
+              "label": "Low self-regulation (k=3)",
+              "est": 0.3,
+              "lo": -0.07,
+              "hi": 0.67,
+              "dir": "null"
+            },
+            {
+              "label": "Internalizing problems (k=8)",
+              "est": 0.24,
+              "lo": 0.13,
+              "hi": 0.35,
+              "dir": "bad"
+            },
+            {
+              "label": "Adult mental health problems (k=8)",
+              "est": 0.24,
+              "lo": 0.09,
+              "hi": 0.4,
+              "dir": "bad"
+            },
+            {
+              "label": "Impaired cognitive ability (k=8)",
+              "est": 0.17,
+              "lo": 0.01,
+              "hi": 0.32,
+              "dir": "bad"
+            },
+            {
+              "label": "Immediate defiance (k=5)",
+              "est": 0.14,
+              "lo": -0.19,
+              "hi": 0.47,
+              "dir": "null"
+            },
+            {
+              "label": "Child substance abuse (k=3)",
+              "est": 0.09,
+              "lo": -0.11,
+              "hi": 0.29,
+              "dir": "null"
+            }
+          ]
+        }
       }
     ]
   },
@@ -138978,7 +139050,7 @@
           "display": "verdict",
           "barPct": null,
           "metric": "Bias-adjusted growth effect",
-          "scoreText": "Zero effect cannot be rejected",
+          "scoreText": "441 Estimates · Zero Not Rejected",
           "verdict": "Zero Effect After Fix",
           "tone": "mixed",
           "summary": "Strong publication bias favors growth-enhancing tax-cut results. After bias correction, the average effect on GDP growth cannot be distinguished from zero.",
@@ -140243,22 +140315,83 @@
     ],
     "questions": [
       {
-        "label": "Near Transfer vs. Far Transfer (IQ, Reading & Arithmetic)",
-        "text": "Do commercial \"brain-training\" working-memory games improve general intelligence, reading comprehension, or math skills?",
-        "type": "evidence",
-        "total": 145,
-        "evidence": {
-          "display": "verdict",
-          "barPct": null,
-          "metric": "87 Publications · 145 Comparisons",
-          "scoreText": "No Far Transfer vs. Active Controls",
-          "verdict": "Refutes General IQ / Real-World Transfer",
+        "label": "Table 1 · Working Memory Training vs. Treated Control Groups (Hedges’ g, 95% CI)",
+        "text": "Does computerized working memory training transfer to real-world IQ, reading, or math when compared against active treated controls?",
+        "type": "meta",
+        "total": 87,
+        "meta": {
+          "metric": "Hedges' g (95% CI)",
+          "leftLabel": "← Worse than control",
+          "rightLabel": "Better than control →",
+          "min": -0.15,
+          "max": 1.05,
+          "nullVal": 0,
+          "verdict": "Near Transfer Only; No IQ Gain",
           "tone": "disagree",
-          "summary": "Trainees get better at similar memory games, but no reliable gain appears on IQ, verbal ability, reading, or arithmetic versus active control groups.",
-          "metaRight": "Melby-Lervåg et al. 2016 · PMC4968033"
-        },
-        "plainSummary": "Practicing computerized memory games makes you better at closely matching memory tasks right afterward. However, across 145 experimental comparisons, gains do not carry over to IQ, reading comprehension, or math when compared against active control groups.",
-        "quotes": []
+          "studies": "87 studies · 145 comparisons",
+          "design": "Random-effects meta-analysis",
+          "pubBias": "No evidential value vs. active controls",
+          "heterogeneity": "I² = 0% on all far-transfer tasks",
+          "plainSummary": "People got much better at the exact game they practiced (g = 0.80) and modestly better on nearby working-memory tests (g = 0.28–0.31). Far transfer to nonverbal IQ (g = 0.05), verbal ability (0.05), arithmetic (0.06), and word decoding (0.08) all crossed zero against active control groups.",
+          "rows": [
+            {
+              "label": "Criterion task (practiced game, k=22)",
+              "est": 0.8,
+              "lo": 0.62,
+              "hi": 0.97,
+              "dir": "neutral"
+            },
+            {
+              "label": "Verbal working memory (near, k=60)",
+              "est": 0.31,
+              "lo": 0.19,
+              "hi": 0.42,
+              "dir": "good"
+            },
+            {
+              "label": "Visuospatial WM (near, k=40)",
+              "est": 0.28,
+              "lo": 0.16,
+              "hi": 0.4,
+              "dir": "good"
+            },
+            {
+              "label": "Reading comprehension (far, k=19)",
+              "est": 0.15,
+              "lo": 0.03,
+              "hi": 0.27,
+              "dir": "good"
+            },
+            {
+              "label": "Word decoding (far, k=10)",
+              "est": 0.08,
+              "lo": -0.09,
+              "hi": 0.24,
+              "dir": "null"
+            },
+            {
+              "label": "Arithmetic (far, k=15)",
+              "est": 0.06,
+              "lo": -0.08,
+              "hi": 0.19,
+              "dir": "null"
+            },
+            {
+              "label": "Nonverbal ability / IQ (far, k=67)",
+              "est": 0.05,
+              "lo": -0.02,
+              "hi": 0.13,
+              "dir": "null"
+            },
+            {
+              "label": "Verbal abilities (far, k=22)",
+              "est": 0.05,
+              "lo": -0.07,
+              "hi": 0.17,
+              "dir": "null"
+            }
+          ]
+        }
       }
     ]
   },
@@ -140279,22 +140412,39 @@
     ],
     "questions": [
       {
-        "label": "Bilingual Advantage After Publication-Bias Correction",
-        "text": "Do bilingual adults outperform monolinguals on general attention, task-switching, inhibition, or working-memory tests?",
-        "type": "evidence",
-        "total": 891,
-        "evidence": {
-          "display": "verdict",
-          "barPct": null,
-          "metric": "152 Studies · 891 Effect Sizes (6 Domains)",
-          "scoreText": "No Evidence Remains After Bias Fix",
-          "verdict": "Null After Bias Correction; Small Fluency Dip",
+        "label": "Raw vs. Publication-Bias-Corrected Executive Function Advantage (Hedges’ g)",
+        "text": "Do bilingual adults outperform monolinguals on executive-control tasks once publication bias is removed?",
+        "type": "meta",
+        "total": 152,
+        "meta": {
+          "metric": "Hedges' g (point)",
+          "leftLabel": "← Monolingual edge",
+          "rightLabel": "Bilingual edge →",
+          "min": -0.2,
+          "max": 0.2,
+          "nullVal": 0,
+          "verdict": "Vanishes After Bias Fix",
           "tone": "disagree",
-          "summary": "Tiny pre-correction edges in inhibition, shifting, and working memory vanish after adjusting for publication bias; verbal fluency shows a small deficit.",
-          "metaRight": "Lehtonen et al. 2018 · Psych. Bull."
-        },
-        "plainSummary": "Many headlines claim speaking two languages upgrades general brain control. After pooling 891 effect sizes from 152 studies and removing publication bias, no reliable advantage remained in attention, switching, inhibition, or working memory. Bilinguals showed a slight disadvantage on rapid verbal-fluency tests.",
-        "quotes": []
+          "studies": "152 studies · 891 effect sizes",
+          "design": "Multilevel meta-analysis",
+          "pubBias": "Strong bias drives raw edge",
+          "heterogeneity": "Small verbal-fluency penalty",
+          "plainSummary": "Before correcting for publication bias, bilingual adults showed a tiny overall advantage (g = +0.06). After adjusting for publication bias, the estimate flipped slightly negative (g = −0.08), leaving no systematic evidence of a bilingual cognitive-control advantage.",
+          "rows": [
+            {
+              "label": "Raw pooled estimate (uncorrected)",
+              "est": 0.06,
+              "dir": "neutral",
+              "valText": "g = +0.06 (point)"
+            },
+            {
+              "label": "Bias-corrected estimate",
+              "est": -0.08,
+              "dir": "bad",
+              "valText": "g = −0.08 (point)"
+            }
+          ]
+        }
       }
     ]
   },
@@ -140842,22 +140992,35 @@
     ],
     "questions": [
       {
-        "label": "Relationship Between Ethnic Diversity and Social Trust (Local vs. National)",
-        "text": "Across 87 studies, is higher ethnic diversity statistically associated with lower social trust—and does proximity matter?",
-        "type": "evidence",
-        "total": 1001,
-        "evidence": {
-          "display": "verdict",
-          "barPct": null,
-          "metric": "87 Studies · 1,001 Estimates",
-          "scoreText": "Statistically Significant Negative Link",
-          "verdict": "Negative Association, Strongest Locally",
+        "label": "Pooled Meta-Analytic Partial Correlation (87 Studies, 1,001 Estimates)",
+        "text": "Across 87 studies, how large is the statistical correlation between higher ethnic diversity and social trust?",
+        "type": "meta",
+        "total": 87,
+        "meta": {
+          "metric": "Partial correlation r (95% CI)",
+          "leftLabel": "← Lower trust",
+          "rightLabel": "Higher trust →",
+          "min": -0.06,
+          "max": 0.02,
+          "nullVal": 0,
+          "verdict": "Small Negative (r = −0.026)",
           "tone": "mixed",
-          "summary": "Meta-analysis finds a statistically significant negative link between ethnic diversity and social trust, stronger for trust in neighbors than national trust.",
-          "metaRight": "Dinesen et al. 2020 · ARPS"
-        },
-        "plainSummary": "Pooling 1,001 estimates finds a small but consistent negative link between ethnic diversity and social trust. The link is stronger inside immediate neighborhoods (trusting neighbors) than at the broader national level, and remains after standard controls.",
-        "quotes": []
+          "studies": "87 studies · 1,001 estimates",
+          "design": "Random-effects meta-analysis",
+          "pubBias": "SE = 0.0044 (approx. 95% CI shown)",
+          "heterogeneity": "Strongest locally vs. nationally",
+          "plainSummary": "Across 1,001 estimates from 87 studies, ethnic diversity shows a statistically significant but small negative link with social trust (overall partial r = −0.0256, SE = 0.0044, approx. 95% CI [−0.034, −0.017]). The authors report this negative link is nearly three times stronger in immediate neighborhoods (trust in neighbors) than at the broader national level, where it is much weaker.",
+          "rows": [
+            {
+              "label": "Overall partial correlation (all levels)",
+              "est": -0.0256,
+              "lo": -0.0342,
+              "hi": -0.017,
+              "dir": "bad",
+              "valText": "−0.026 [−0.034, −0.017]"
+            }
+          ]
+        }
       }
     ]
   },
@@ -141069,22 +141232,46 @@
     ],
     "questions": [
       {
-        "label": "Hybrid vs. High-Intensity Remote Work (>2.5 Days/Week)",
-        "text": "Does working from home harm workplace relationships, performance, and job satisfaction?",
-        "type": "evidence",
+        "label": "Corrected Meta-Analytic Correlations (ρ) With Remote Work",
+        "text": "How strongly does telecommuting correlate with job performance and job satisfaction in real workplace settings?",
+        "type": "meta",
         "total": 12883,
-        "evidence": {
-          "display": "verdict",
-          "barPct": null,
-          "metric": "46 Studies · N = 12,883 Employees",
-          "scoreText": "Small Net Benefits; >2.5d Hurts Coworker Ties",
-          "verdict": "Net Positive Overall; Nuance at High Intensity",
+        "meta": {
+          "metric": "Corrected r (ρ, point)",
+          "leftLabel": "0.00 (No link)",
+          "rightLabel": "Higher outcome →",
+          "min": -0.05,
+          "max": 0.3,
+          "nullVal": 0,
+          "noPlus": true,
+          "verdict": "Small Net Gains (ρ = 0.10–0.18)",
           "tone": "agree",
-          "summary": "Telecommuting shows small benefits for autonomy, satisfaction, performance, and turnover; above 2.5 days/week, it trims work-family conflict more but harms coworker ties.",
-          "metaRight": "Gajendran & Harrison 2007 · JAP"
-        },
-        "plainSummary": "Working remotely slightly improves autonomy, job satisfaction, performance, and retention without hurting team ties overall. However, high-intensity remote work (more than 2.5 days per week) brings a trade-off: less work-family conflict, but weaker coworker relationships.",
-        "quotes": []
+          "studies": "46 studies · N = 12,883",
+          "design": "Hunter–Schmidt meta-analysis",
+          "pubBias": "Natural-setting employees",
+          "heterogeneity": ">2.5 days/wk strains coworker ties",
+          "plainSummary": "Across 46 workplace studies, remote work linked to slightly higher supervisor-rated or objective performance (ρ = 0.18, k = 4, n = 484) and job satisfaction (ρ = 0.10, k = 28, n = 7,764), but virtually no difference in self-rated performance (ρ = 0.01). Working remotely over 2.5 days per week lowered work–family conflict further but harmed coworker relationships.",
+          "rows": [
+            {
+              "label": "Supervisor / objective performance (k=4)",
+              "est": 0.18,
+              "dir": "good",
+              "valText": "ρ = 0.18 (point)"
+            },
+            {
+              "label": "Job satisfaction (k=28, n=7,764)",
+              "est": 0.1,
+              "dir": "good",
+              "valText": "ρ = 0.10 (point)"
+            },
+            {
+              "label": "Self-rated performance",
+              "est": 0.01,
+              "dir": "null",
+              "valText": "ρ = 0.01 (point)"
+            }
+          ]
+        }
       }
     ]
   },
@@ -142330,22 +142517,162 @@
     ],
     "questions": [
       {
-        "label": "Implicit Score Shifts vs. Explicit Attitude & Real-World Behavior Changes",
-        "text": "Do short bias-training procedures reliably shift implicit association (IAT) scores—and do those shifts change real-world behavior?",
-        "type": "evidence",
-        "total": 87418,
-        "evidence": {
-          "display": "verdict",
-          "barPct": null,
-          "metric": "492 Studies · N = 87,418 Participants",
-          "scoreText": "|d| < 0.30 Implicit; Trivial Behavior Change",
-          "verdict": "Small IAT Shift; Did Not Change Behavior",
+        "label": "Figure 3 · Implicit Measure Shifts by Procedure Category (Hedges’ g, 95% CI)",
+        "text": "How strongly did each category of brief intervention change implicit bias scores (such as the IAT) compared with a neutral control?",
+        "type": "meta",
+        "total": 492,
+        "meta": {
+          "metric": "Hedges' g (95% CI)",
+          "leftLabel": "← Weakens measured bias",
+          "rightLabel": "Strengthens measured bias →",
+          "min": -0.45,
+          "max": 0.45,
+          "nullVal": 0,
+          "verdict": "Small Shifts (|g| ≤ 0.29)",
           "tone": "disagree",
-          "summary": "Brief single-session interventions shifted implicit scores slightly (|d| < .30), shifted explicit beliefs less, and produced trivial changes in behavior.",
-          "metaRight": "Forscher et al. 2019 · PMC6687518"
-        },
-        "plainSummary": "Across 492 studies and 87,418 people, short anti-bias exercises slightly moved implicit test scores (|d| under 0.30), but those changes did NOT translate into or mediate changes in real-world behavior. Bias tests also warned implicit effects may be inflated.",
-        "quotes": []
+          "studies": "492 studies · N = 87,418",
+          "design": "Multivariate network meta-analysis",
+          "pubBias": "Bias tests suggest inflation",
+          "heterogeneity": "I² ≈ 80% (high)",
+          "plainSummary": "Across 492 studies and 87,418 people, brief procedures shifted implicit test scores only modestly. Setting goals to weaken bias (g = −0.29) and weakening associations directly or indirectly (both g = −0.23) had the largest drops, while threat, affirmation, and mood inductions crossed zero.",
+          "rows": [
+            {
+              "label": "Goals to weaken bias",
+              "est": -0.29,
+              "lo": -0.37,
+              "hi": -0.21,
+              "dir": "good"
+            },
+            {
+              "label": "Weaken associations directly",
+              "est": -0.23,
+              "lo": -0.3,
+              "hi": -0.16,
+              "dir": "good"
+            },
+            {
+              "label": "Weaken associations indirectly",
+              "est": -0.23,
+              "lo": -0.3,
+              "hi": -0.16,
+              "dir": "good"
+            },
+            {
+              "label": "Negative affective state",
+              "est": -0.12,
+              "lo": -0.31,
+              "hi": 0.07,
+              "dir": "null"
+            },
+            {
+              "label": "Positive affective state",
+              "est": -0.06,
+              "lo": -0.24,
+              "hi": 0.11,
+              "dir": "null"
+            },
+            {
+              "label": "Affirmation",
+              "est": -0.02,
+              "lo": -0.2,
+              "hi": 0.17,
+              "dir": "null"
+            },
+            {
+              "label": "Threat",
+              "est": 0.08,
+              "lo": -0.02,
+              "hi": 0.18,
+              "dir": "null"
+            },
+            {
+              "label": "Strengthen associations indirectly",
+              "est": 0.14,
+              "lo": 0.04,
+              "hi": 0.24,
+              "dir": "bad"
+            },
+            {
+              "label": "Goals to strengthen bias",
+              "est": 0.14,
+              "lo": 0,
+              "hi": 0.28,
+              "dir": "null"
+            },
+            {
+              "label": "Strengthen associations directly",
+              "est": 0.21,
+              "lo": 0.13,
+              "hi": 0.28,
+              "dir": "bad"
+            },
+            {
+              "label": "Deplete mental resources",
+              "est": 0.24,
+              "lo": 0.07,
+              "hi": 0.4,
+              "dir": "bad"
+            }
+          ]
+        }
+      },
+      {
+        "label": "Figures 5 & 7 · Significant Explicit Attitude & Real-World Behavior Effects",
+        "text": "When brief bias interventions shifted explicit attitudes or observed behavior, how large were the significant effects?",
+        "type": "meta",
+        "total": 492,
+        "meta": {
+          "metric": "Hedges' g (95% CI)",
+          "leftLabel": "← Lower bias / attitude shift",
+          "rightLabel": "Higher biased behavior →",
+          "min": -0.3,
+          "max": 0.7,
+          "nullVal": 0,
+          "verdict": "Trivial Behavior Transfer",
+          "tone": "disagree",
+          "studies": "k = 570 explicit · k = 487 behavior",
+          "design": "Two-stage meta-analytic SEM",
+          "pubBias": "Explicit/behavior smaller than implicit",
+          "heterogeneity": "I² = 69%–77%",
+          "plainSummary": "Explicit attitude shifts were smaller than implicit shifts (g = −0.11 to −0.17). Only one procedure reduced behavior significantly (weakening associations directly, g = −0.10, trivial size), threat raised biased behavior across 6 studies (g = +0.39) without shifting implicit scores, and implicit change did not mediate explicit or behavioral change.",
+          "rows": [
+            {
+              "label": "Explicit: weaken associations directly",
+              "est": -0.17,
+              "lo": -0.23,
+              "hi": -0.1,
+              "dir": "good"
+            },
+            {
+              "label": "Explicit: weaken associations indirectly",
+              "est": -0.13,
+              "lo": -0.21,
+              "hi": -0.05,
+              "dir": "good"
+            },
+            {
+              "label": "Explicit: goals to weaken bias",
+              "est": -0.11,
+              "lo": -0.21,
+              "hi": -0.03,
+              "dir": "good"
+            },
+            {
+              "label": "Behavior: weaken associations directly",
+              "est": -0.1,
+              "lo": -0.2,
+              "hi": -0.01,
+              "dir": "good"
+            },
+            {
+              "label": "Behavior: threat (6 studies)",
+              "est": 0.39,
+              "lo": 0.14,
+              "hi": 0.64,
+              "dir": "bad"
+            }
+          ]
+        }
       }
     ]
   },
@@ -142920,22 +143247,40 @@
     ],
     "questions": [
       {
-        "label": "Out-Group Defendant Bias in Mock Juror Verdicts & Sentencing",
-        "text": "Across experimental mock-juror studies, do jurors treat racial out-group defendants more harshly than in-group defendants?",
-        "type": "evidence",
-        "total": 100,
-        "evidence": {
-          "display": "verdict",
-          "barPct": null,
-          "metric": "Out-Group vs. In-Group Treatment",
-          "scoreText": "Small Significant Bias Across Studies",
-          "verdict": "Small Statistically Significant Juror Bias",
-          "tone": "agree",
-          "summary": "Mock jurors show a small but statistically significant bias against racial out-group defendants; the gap widens under specific case moderators.",
-          "metaRight": "Mitchell et al. 2005 · Law Hum. Behav."
-        },
-        "plainSummary": "Earlier reviews disagreed on whether jury racial bias exists. Defining bias as harsher treatment of racial out-group defendants, this meta-analysis found a small but statistically significant bias overall, with larger gaps in specific trial contexts.",
-        "quotes": []
+        "label": "Out-Group Racial Bias Effect Sizes in Mock Jury Studies (Cohen’s d)",
+        "text": "How large is racial out-group bias in mock jurors’ guilty verdicts and sentencing recommendations?",
+        "type": "meta",
+        "total": 34,
+        "meta": {
+          "metric": "Cohen's d (point)",
+          "leftLabel": "0.00 (No bias)",
+          "rightLabel": "Harsher on out-group →",
+          "min": 0,
+          "max": 0.3,
+          "nullVal": 0,
+          "noPlus": true,
+          "verdict": "Small Bias (d = 0.09–0.18)",
+          "tone": "mixed",
+          "studies": "Meta-analysis of mock jury studies",
+          "design": "Fixed/random-effects synthesis",
+          "pubBias": "Out-group defendant framing",
+          "heterogeneity": "Stronger under key moderators",
+          "plainSummary": "Across mock-jury experiments, jurors treated racial out-group defendants slightly more harshly. Bias was smaller for guilty/not-guilty verdicts (d = 0.09) and roughly twice as large for sentencing decisions (d = 0.18).",
+          "rows": [
+            {
+              "label": "Sentencing decisions (harsher)",
+              "est": 0.18,
+              "dir": "bad",
+              "valText": "d = 0.18 (point)"
+            },
+            {
+              "label": "Verdict decisions (more convictions)",
+              "est": 0.09,
+              "dir": "bad",
+              "valText": "d = 0.09 (point)"
+            }
+          ]
+        }
       }
     ]
   },
@@ -143328,6 +143673,2580 @@
           ]
         },
         "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Effect of Caffeine on Subsequent Night-Time Sleep & Cutoff Timing (24 Studies)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36870101/",
+    "date": "2023-06-01",
+    "panel": "Nutrition & Lifestyle Meta-Analyses",
+    "source": "Gardiner et al. (2023, Sleep Medicine Reviews, PMID 36870101)",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "24 controlled caffeine–sleep studies (Gardiner et al. 2023)",
+    "sourceType": "meta",
+    "topics": [
+      "Caffeine",
+      "Sleep Architecture",
+      "Everyday Health"
+    ],
+    "questions": [
+      {
+        "label": "Pooled Changes in Night-Time Sleep Parameters (Minutes)",
+        "text": "How much does consuming caffeine disrupt total sleep time, sleep onset, waking, and sleep stages?",
+        "type": "meta",
+        "total": 24,
+        "meta": {
+          "metric": "Change vs. control (minutes)",
+          "leftLabel": "← Less sleep / shorter stage",
+          "rightLabel": "More time awake / light sleep →",
+          "min": -55,
+          "max": 20,
+          "nullVal": 0,
+          "unit": " min",
+          "verdict": "−45 min Sleep · 8.8h Coffee Cutoff",
+          "tone": "disagree",
+          "studies": "24 studies",
+          "design": "Systematic review & meta-analysis",
+          "pubBias": "107 mg coffee = 8.8h cutoff",
+          "heterogeneity": "217.5 mg pre-workout = 13.2h cutoff",
+          "plainSummary": "Caffeine cut total sleep by 45 minutes, lowered sleep efficiency by 7%, delayed falling asleep by 9 minutes, added 12 minutes awake during the night, increased light N1 sleep (+6.1 min, +1.7%), and cut deep sleep (−11.4 min, −1.4%). To avoid losing total sleep time, finish a standard coffee (107 mg) at least 8.8 hours before bed and pre-workout (217.5 mg) at least 13.2 hours before bed.",
+          "rows": [
+            {
+              "label": "Total sleep time",
+              "est": -45,
+              "dir": "bad",
+              "valText": "−45.0 min"
+            },
+            {
+              "label": "Deep sleep (N3/N4)",
+              "est": -11.4,
+              "dir": "bad",
+              "valText": "−11.4 min"
+            },
+            {
+              "label": "Light sleep (N1)",
+              "est": 6.1,
+              "dir": "bad",
+              "valText": "+6.1 min"
+            },
+            {
+              "label": "Sleep onset latency",
+              "est": 9,
+              "dir": "bad",
+              "valText": "+9.0 min"
+            },
+            {
+              "label": "Wake after sleep onset",
+              "est": 12,
+              "dir": "bad",
+              "valText": "+12.0 min"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Evening Exercise & Sleep Quality in Healthy Adults (23 Studies)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30374942/",
+    "date": "2019-02-01",
+    "panel": "Sports & Exercise Meta-Analyses",
+    "source": "Stutz, Eiholzer & Spengler (2019, Sports Medicine, PMID 30374942)",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "23 evening-exercise sleep studies (Stutz et al. 2019)",
+    "sourceType": "meta",
+    "topics": [
+      "Exercise",
+      "Sleep",
+      "Recovery"
+    ],
+    "questions": [
+      {
+        "label": "Pooled Shift in Sleep Stages & Moderator Effects (Minutes)",
+        "text": "Does a single evening workout harm sleep, and when can intense sessions disrupt falling or staying asleep?",
+        "type": "meta",
+        "total": 23,
+        "meta": {
+          "metric": "Change / moderator slope (min)",
+          "leftLabel": "← Less time / faster",
+          "rightLabel": "More time awake / delayed →",
+          "min": -20,
+          "max": 45,
+          "nullVal": 0,
+          "unit": " min",
+          "verdict": "Evening Workouts Safe (>1h Buffer)",
+          "tone": "agree",
+          "studies": "23 controlled studies",
+          "design": "Random-effects meta-analysis",
+          "pubBias": "Moderators sensitive to 1 outlier",
+          "heterogeneity": "Vigorous ≤1h pre-bed may impair sleep",
+          "plainSummary": "Evening exercise did not harm overall sleep: it slightly increased deep slow-wave sleep (+1.3 pp), reduced light Stage 1 sleep (−0.9 pp), and lengthened REM latency (+7.7 min). Higher bedtime temperature (+37.6 min WASO) and higher intensity (+21.9 min WASO) linked to more night waking, though each moderator vanished when removing one study; avoid vigorous workouts ending within 1 hour of bed.",
+          "rows": [
+            {
+              "label": "Running vs. cycling (WASO)",
+              "est": -12.7,
+              "dir": "good",
+              "valText": "−12.7 min (p=0.037)"
+            },
+            {
+              "label": "REM latency shift (overall)",
+              "est": 7.7,
+              "dir": "neutral",
+              "valText": "+7.7 min (p=0.032)"
+            },
+            {
+              "label": "Higher intensity moderator (WASO)",
+              "est": 21.9,
+              "dir": "bad",
+              "valText": "+21.9 min (1-study)"
+            },
+            {
+              "label": "Higher bedtime temp (WASO)",
+              "est": 37.6,
+              "dir": "bad",
+              "valText": "+37.6 min (1-study)"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Afternoon Napping & Cognitive Performance (54 Studies, 60 Samples)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36041284/",
+    "date": "2022-10-01",
+    "panel": "Psychiatry & Behavioral Meta-Analyses",
+    "source": "Leong, Lo & Chee (2022, Sleep Medicine Reviews, PMID 36041284)",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "54 studies / 60 samples (Leong et al. 2022)",
+    "sourceType": "meta",
+    "topics": [
+      "Sleep",
+      "Napping",
+      "Memory & Focus"
+    ],
+    "questions": [
+      {
+        "label": "Cognitive Domain Gains After Afternoon Naps (Cohen’s d, 95% CI)",
+        "text": "Do afternoon naps improve memory, alertness, and processing speed—even without prior sleep deprivation?",
+        "type": "meta",
+        "total": 54,
+        "meta": {
+          "metric": "Cohen's d (95% CI)",
+          "leftLabel": "0.00 (No gain)",
+          "rightLabel": "Better cognitive score →",
+          "min": 0,
+          "max": 1,
+          "nullVal": 0,
+          "noPlus": true,
+          "verdict": "Small-to-Medium Boost (d = 0.38)",
+          "tone": "strong-agree",
+          "studies": "54 studies · 60 samples",
+          "design": "Random-effects meta-analysis",
+          "pubBias": "No age/length/sleep-debt moderation",
+          "heterogeneity": "Q p > 0.116 across 5 moderators",
+          "plainSummary": "Afternoon naps delivered a reliable boost across all cognitive tests (d = 0.38), led by vigilance (0.61) and procedural memory (0.49), plus declarative memory (0.38) and processing speed (0.21). Benefits held across age, nap length, habituality, and whether participants slept normally the night before.",
+          "rows": [
+            {
+              "label": "Vigilance / sustained attention",
+              "est": 0.61,
+              "lo": 0.291,
+              "hi": 0.929,
+              "dir": "good"
+            },
+            {
+              "label": "Procedural memory",
+              "est": 0.494,
+              "lo": 0.301,
+              "hi": 0.686,
+              "dir": "good"
+            },
+            {
+              "label": "All cognitive tests combined",
+              "est": 0.379,
+              "lo": 0.296,
+              "hi": 0.462,
+              "dir": "good"
+            },
+            {
+              "label": "Declarative memory",
+              "est": 0.376,
+              "lo": 0.269,
+              "hi": 0.482,
+              "dir": "good"
+            },
+            {
+              "label": "Speed of processing",
+              "est": 0.211,
+              "lo": 0.052,
+              "hi": 0.369,
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Interleaved vs. Blocked Practice in Learning (59 Studies, 238 Effect Sizes)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31556629/",
+    "date": "2019-11-01",
+    "panel": "Education & Learning Meta-Analyses",
+    "source": "Brunmair & Richter (2019, Psychological Bulletin, PMID 31556629)",
+    "discipline": "Higher Education & Media",
+    "cohort": "59 studies / 238 effect sizes (Brunmair & Richter 2019)",
+    "sourceType": "meta",
+    "topics": [
+      "Learning",
+      "Study Methods",
+      "Interleaving"
+    ],
+    "questions": [
+      {
+        "label": "Interleaving vs. Blocking by Material Type (Hedges’ g)",
+        "text": "Does mixing different problem types during study beat studying one type at a time across every subject?",
+        "type": "meta",
+        "total": 59,
+        "meta": {
+          "metric": "Hedges' g (point)",
+          "leftLabel": "← Blocking wins",
+          "rightLabel": "Interleaving wins →",
+          "min": -0.55,
+          "max": 0.8,
+          "nullVal": 0,
+          "verdict": "Helps Visual/Math · Hurts Word Lists",
+          "tone": "agree",
+          "studies": "59 studies · 238 ES · 158 samples",
+          "design": "Multilevel meta-analysis",
+          "pubBias": "Material similarity drives effect",
+          "heterogeneity": "Mixed for texts & tastes",
+          "plainSummary": "Mixing related categories beat blocked study overall (g = 0.42), strongest for visual categories like paintings (g = 0.67) and math problem types (g = 0.34), especially when categories look alike. However, for learning words, blocking actually outperformed interleaving (g = −0.39), and expository texts stayed mixed.",
+          "rows": [
+            {
+              "label": "Paintings & visual categories",
+              "est": 0.67,
+              "dir": "good",
+              "valText": "g = +0.67 (point)"
+            },
+            {
+              "label": "Overall interleaving effect",
+              "est": 0.42,
+              "dir": "good",
+              "valText": "g = +0.42 (point)"
+            },
+            {
+              "label": "Mathematical tasks",
+              "est": 0.34,
+              "dir": "good",
+              "valText": "g = +0.34 (point)"
+            },
+            {
+              "label": "Word lists (blocking wins)",
+              "est": -0.39,
+              "dir": "bad",
+              "valText": "g = −0.39 (point)"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Prompting Self-Explanations During Learning (64 Reports, N = 5,917)",
+    "url": "https://doi.org/10.1007/s10648-018-9434-x",
+    "date": "2018-09-01",
+    "panel": "Education & Learning Meta-Analyses",
+    "source": "Bisra et al. (2018, Educational Psychology Review)",
+    "discipline": "Higher Education & Media",
+    "cohort": "64 reports / N = 5,917 learners (Bisra et al. 2018)",
+    "sourceType": "meta",
+    "topics": [
+      "Learning",
+      "Self-Explanation",
+      "Study Methods"
+    ],
+    "questions": [
+      {
+        "label": "Effect of Self-Explanation Prompts on Learning (Hedges’ g)",
+        "text": "How much do students learn when prompted to explain in their own words why each step or idea works?",
+        "type": "meta",
+        "total": 5917,
+        "meta": {
+          "metric": "Hedges' g (point)",
+          "leftLabel": "0.00 (No gain)",
+          "rightLabel": "Higher learning →",
+          "min": 0,
+          "max": 0.8,
+          "nullVal": 0,
+          "noPlus": true,
+          "verdict": "Medium-to-Large Gain (g = 0.55)",
+          "tone": "strong-agree",
+          "studies": "64 reports · 69 ES · N = 5,917",
+          "design": "Meta-analysis of learning interventions",
+          "pubBias": "Consistent across subjects",
+          "heterogeneity": "Works in math, science & prose",
+          "plainSummary": "Asking learners to explain causal links or why a worked step follows from the previous step produced a medium-to-large learning boost (g = 0.55) across 5,917 participants and diverse subjects.",
+          "rows": [
+            {
+              "label": "Overall learning gain (69 ES)",
+              "est": 0.55,
+              "dir": "good",
+              "valText": "g = +0.55 (point)"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Handwritten vs. Typed Lecture Notes on College Achievement (24 Studies, N = 3,005)",
+    "url": "https://doi.org/10.1007/s10648-024-09914-w",
+    "date": "2024-07-01",
+    "panel": "Education & Learning Meta-Analyses",
+    "source": "Flanigan et al. (2024, Educational Psychology Review, 36:78)",
+    "discipline": "Higher Education & Media",
+    "cohort": "24 studies / N = 3,005 students (Flanigan et al. 2024)",
+    "sourceType": "meta",
+    "topics": [
+      "Note-Taking",
+      "Handwriting",
+      "Learning"
+    ],
+    "questions": [
+      {
+        "label": "Typing Volume vs. Handwriting Achievement Advantage (Hedges’ g)",
+        "text": "Do students score better on exams when taking and reviewing handwritten notes instead of typed laptop notes?",
+        "type": "meta",
+        "total": 3005,
+        "meta": {
+          "metric": "Hedges' g (point)",
+          "leftLabel": "0.00 (No difference)",
+          "rightLabel": "Larger advantage →",
+          "min": 0,
+          "max": 1.15,
+          "nullVal": 0,
+          "noPlus": true,
+          "verdict": "Handwriting Wins Grades (g = 0.25)",
+          "tone": "agree",
+          "studies": "24 studies · N = 3,005",
+          "design": "Meta-analysis of lecture note-taking",
+          "pubBias": "Factual & conceptual tests",
+          "heterogeneity": "Typing records far more words",
+          "plainSummary": "Typing captured far more words than handwriting (g = 0.92), yet taking and reviewing handwritten notes led to higher exam achievement (g = 0.25). Slower writing nudges learners to paraphrase and sketch ideas instead of copying slides word for word.",
+          "rows": [
+            {
+              "label": "Note volume advantage (favors typing)",
+              "est": 0.92,
+              "dir": "neutral",
+              "valText": "g = 0.92 (typing)"
+            },
+            {
+              "label": "Exam achievement (favors handwriting)",
+              "est": 0.25,
+              "dir": "good",
+              "valText": "g = 0.25 (handwriting)"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Auditory Distraction During Reading: Speech, Music & Noise (65 Studies)",
+    "url": "https://doi.org/10.1177/1745691617747398",
+    "date": "2018-09-01",
+    "panel": "Education & Learning Meta-Analyses",
+    "source": "Vasilev, Kirkby & Angele (2018, Perspectives on Psychological Science)",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "65 reading distraction studies (Vasilev et al. 2018)",
+    "sourceType": "meta",
+    "topics": [
+      "Reading",
+      "Distraction",
+      "Music & Focus"
+    ],
+    "questions": [
+      {
+        "label": "Bayesian Synthesis of Background Speech, Music & Noise on Reading",
+        "text": "Do background speech, lyrical music, and ambient noise reduce reading comprehension for adults and children?",
+        "type": "evidence",
+        "total": 65,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Bayesian Meta-Analysis (65 Studies)",
+          "scoreText": "Speech & Lyrics Disrupt Reading Most",
+          "verdict": "Small Reliable Harm Across Sounds",
+          "tone": "disagree",
+          "summary": "Background noise, speech, and music all hurt reading performance similarly in adults and children. Intelligible speech and lyrical music caused the largest disruption.",
+          "metaRight": "Vasilev et al. 2018 · PPS"
+        },
+        "plainSummary": "Across 65 studies, background noise, speech, and music all caused a small, reliable drop in reading performance for both adults and children. Intelligible speech and music with lyrics disrupted comprehension most because the brain processes background words automatically; steady instrumental or ambient sound is less disruptive."
+      }
+    ]
+  },
+  {
+    "title": "Eating Rate, Calorie Intake & Subsequent Hunger (22 Experimental Studies)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24847856/",
+    "date": "2014-07-01",
+    "panel": "Nutrition & Lifestyle Meta-Analyses",
+    "source": "Robinson et al. (2014, American Journal of Clinical Nutrition, PMID 24847856)",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "22 experimental eating-rate studies (Robinson et al. 2014)",
+    "sourceType": "meta",
+    "topics": [
+      "Nutrition",
+      "Eating Behavior",
+      "Calories"
+    ],
+    "questions": [
+      {
+        "label": "Energy Intake Difference: Fast vs. Slow Eating (SMD, 95% CI)",
+        "text": "Does eating more slowly lower calorie intake during a meal without increasing hunger hours later?",
+        "type": "meta",
+        "total": 22,
+        "meta": {
+          "metric": "SMD (95% CI)",
+          "leftLabel": "0.00 (No difference)",
+          "rightLabel": "Lower intake eating slowly →",
+          "min": 0,
+          "max": 0.8,
+          "nullVal": 0,
+          "noPlus": true,
+          "verdict": "Lower Calories · Same Hunger",
+          "tone": "strong-agree",
+          "studies": "22 experimental studies",
+          "design": "Inverse-variance random-effects meta-analysis",
+          "pubBias": "Consistent across speed manipulations",
+          "heterogeneity": "No hunger rise up to 3.5 h later",
+          "plainSummary": "Across 22 controlled experiments, eating more slowly lowered calories consumed in the meal (SMD = 0.45, 95% CI [0.25, 0.65]). Participants did not report greater hunger at the end of the meal or up to 3.5 hours afterward.",
+          "rows": [
+            {
+              "label": "Calories saved: slow vs. fast eating",
+              "est": 0.45,
+              "lo": 0.25,
+              "hi": 0.65,
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Daily Steps and All-Cause Mortality: 15 International Cohorts (N = 47,471)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9289978/",
+    "date": "2022-03-01",
+    "panel": "Clinical & Medical Meta-Analyses",
+    "source": "Paluch et al. (2022, The Lancet Public Health, PMC9289978)",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "15 cohorts / N = 47,471 adults (Paluch et al. 2022)",
+    "sourceType": "meta",
+    "topics": [
+      "Daily Steps",
+      "Longevity",
+      "Physical Activity"
+    ],
+    "questions": [
+      {
+        "label": "Mortality Hazard Ratio vs. Lowest Step Quartile (3,553 steps/day)",
+        "text": "Do you need 10,000 steps per day to lower death risk, or do longevity benefits plateau earlier?",
+        "type": "meta",
+        "total": 47471,
+        "meta": {
+          "metric": "Hazard Ratio (95% CI, log)",
+          "leftLabel": "← Lower death risk",
+          "rightLabel": "Higher death risk →",
+          "min": 0.35,
+          "max": 1.15,
+          "nullVal": 1,
+          "logScale": true,
+          "verdict": "Plateaus at 6k–8k (60+) / 8k–10k (<60)",
+          "tone": "strong-agree",
+          "studies": "15 cohorts · N = 47,471 · 3,013 deaths",
+          "design": "Harmonized IPD Cox meta-analysis",
+          "pubBias": "7 published + 8 unpublished cohorts",
+          "heterogeneity": "Median 7.1-yr follow-up",
+          "plainSummary": "Compared with the least active quartile (~3,553 steps/day), taking 5,801 steps/day cut death risk by 40% (HR 0.60), 7,842 steps by 45% (HR 0.55), and 10,901 steps by 53% (HR 0.47). Benefits leveled off at 6,000–8,000 steps/day for adults 60+ and 8,000–10,000 steps/day under age 60.",
+          "rows": [
+            {
+              "label": "Q4 (~10,901 steps/day vs. Q1)",
+              "est": 0.47,
+              "lo": 0.39,
+              "hi": 0.57,
+              "dir": "good"
+            },
+            {
+              "label": "Q3 (~7,842 steps/day vs. Q1)",
+              "est": 0.55,
+              "lo": 0.49,
+              "hi": 0.62,
+              "dir": "good"
+            },
+            {
+              "label": "Q2 (~5,801 steps/day vs. Q1)",
+              "est": 0.6,
+              "lo": 0.51,
+              "hi": 0.71,
+              "dir": "good"
+            },
+            {
+              "label": "Peak 30-min cadence Q4 (step-adj.)",
+              "est": 0.67,
+              "lo": 0.56,
+              "hi": 0.83,
+              "dir": "good"
+            },
+            {
+              "label": "Peak 60-min cadence Q4 (step-adj.)",
+              "est": 0.67,
+              "lo": 0.5,
+              "hi": 0.9,
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Muscle-Strengthening Activities, Disease & Mortality (16 Cohort Studies)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9209691/",
+    "date": "2022-07-01",
+    "panel": "Sports & Exercise Meta-Analyses",
+    "source": "Momma et al. (2022, BJSM, PMC9209691)",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "16 prospective cohorts (Momma et al. 2022)",
+    "sourceType": "meta",
+    "topics": [
+      "Strength Training",
+      "Longevity",
+      "Cardiovascular Risk"
+    ],
+    "questions": [
+      {
+        "label": "Table 1 · Relative Risk of Disease & Death (Any vs. None / Combined vs. None)",
+        "text": "How much weekly strength training lowers death, heart disease, cancer, and diabetes risk—especially paired with cardio?",
+        "type": "meta",
+        "total": 585930,
+        "meta": {
+          "metric": "Relative Risk (95% CI, log)",
+          "leftLabel": "← Lower risk",
+          "rightLabel": "Higher risk →",
+          "min": 0.38,
+          "max": 1.38,
+          "nullVal": 1,
+          "logScale": true,
+          "verdict": "Peaks at ~30–60 min/wk (−10–20%)",
+          "tone": "strong-agree",
+          "studies": "16 cohort studies",
+          "design": "Random-effects dose–response meta-analysis",
+          "pubBias": "GRADE: very low to low (observational)",
+          "heterogeneity": "J-shaped curve for mortality/CVD",
+          "plainSummary": "Strength training alone lowered mortality, heart disease, diabetes, and total cancer risk by 10%–17%, peaking around 30–60 minutes per week. Combining strength training with aerobic exercise cut heart-disease risk by 46% (RR 0.54) and all-cause mortality by 40% (RR 0.60).",
+          "rows": [
+            {
+              "label": "Strength + Aerobic: CVD mortality",
+              "est": 0.54,
+              "lo": 0.41,
+              "hi": 0.7,
+              "dir": "good"
+            },
+            {
+              "label": "Strength + Aerobic: all-cause death",
+              "est": 0.6,
+              "lo": 0.54,
+              "hi": 0.67,
+              "dir": "good"
+            },
+            {
+              "label": "Strength + Aerobic: cancer mortality",
+              "est": 0.72,
+              "lo": 0.53,
+              "hi": 0.98,
+              "dir": "good"
+            },
+            {
+              "label": "Strength only: CVD",
+              "est": 0.83,
+              "lo": 0.73,
+              "hi": 0.93,
+              "dir": "good"
+            },
+            {
+              "label": "Strength only: Diabetes",
+              "est": 0.83,
+              "lo": 0.77,
+              "hi": 0.89,
+              "dir": "good"
+            },
+            {
+              "label": "Strength only: All-cause mortality",
+              "est": 0.85,
+              "lo": 0.79,
+              "hi": 0.93,
+              "dir": "good"
+            },
+            {
+              "label": "Strength only: Total cancer",
+              "est": 0.88,
+              "lo": 0.8,
+              "hi": 0.97,
+              "dir": "good"
+            },
+            {
+              "label": "Strength only: Lung cancer",
+              "est": 0.9,
+              "lo": 0.83,
+              "hi": 0.98,
+              "dir": "good"
+            },
+            {
+              "label": "Strength only: Pancreatic cancer",
+              "est": 1.12,
+              "lo": 0.98,
+              "hi": 1.28,
+              "dir": "null"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Post-Lift Cold-Water Immersion (Ice Baths) & Muscle Growth (8 Trials)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11235606/",
+    "date": "2024-07-01",
+    "panel": "Sports & Exercise Meta-Analyses",
+    "source": "Piñero et al. (2024, European Journal of Sport Science, PMC11235606)",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "8 resistance-training CWI studies (Piñero et al. 2024)",
+    "sourceType": "meta",
+    "topics": [
+      "Ice Baths",
+      "Muscle Growth",
+      "Recovery"
+    ],
+    "questions": [
+      {
+        "label": "Hypertrophy Effect Sizes: Lifting Alone vs. Lifting + Cold-Water Immersion",
+        "text": "Does plunging into cold water within 15 minutes after lifting weights reduce muscle growth over time?",
+        "type": "meta",
+        "total": 118,
+        "meta": {
+          "metric": "Bayesian SMD (95% CrI)",
+          "leftLabel": "← Blunted / less growth",
+          "rightLabel": "More muscle growth →",
+          "min": -0.55,
+          "max": 0.7,
+          "nullVal": 0,
+          "verdict": "CWI Modestly Blunts Hypertrophy",
+          "tone": "disagree",
+          "studies": "8 trials (within 15 min post-lift)",
+          "design": "Bayesian hierarchical meta-analysis",
+          "pubBias": "Fair-to-poor trial quality caution",
+          "heterogeneity": "No trained vs. untrained gap",
+          "plainSummary": "Resistance training alone produced clear muscle growth (SMD = 0.36), while adding cold-water immersion within 15 minutes cut gains to 0.14. The head-to-head difference favored lifting without ice baths (cSMD = −0.22, 95% probability of being below zero).",
+          "rows": [
+            {
+              "label": "Lifting alone (noncontrolled)",
+              "est": 0.36,
+              "lo": 0.1,
+              "hi": 0.61,
+              "dir": "good"
+            },
+            {
+              "label": "Lifting + ice bath (noncontrolled)",
+              "est": 0.14,
+              "lo": -0.08,
+              "hi": 0.36,
+              "dir": "null"
+            },
+            {
+              "label": "Head-to-head: CWI+RT vs. RT alone",
+              "est": -0.22,
+              "lo": -0.47,
+              "hi": 0.04,
+              "dir": "null"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Open-Label Placebos Without Deception in Clinical Trials (11 RCTs)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7887232/",
+    "date": "2021-02-01",
+    "panel": "Clinical & Medical Meta-Analyses",
+    "source": "von Wernsdorff et al. (2021, Scientific Reports, PMC7887232)",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "11 randomized OLP trials (von Wernsdorff et al. 2021)",
+    "sourceType": "meta",
+    "topics": [
+      "Placebo",
+      "Clinical Trials",
+      "Mind–Body"
+    ],
+    "questions": [
+      {
+        "label": "Open-Label Placebo vs. No Treatment Overall Effect (SMD, 95% CI)",
+        "text": "Do inert placebo pills still ease symptoms when patients are openly told they contain no active drug?",
+        "type": "meta",
+        "total": 11,
+        "meta": {
+          "metric": "SMD (95% CI)",
+          "leftLabel": "0.00 (No benefit)",
+          "rightLabel": "Symptom relief →",
+          "min": 0,
+          "max": 1.25,
+          "nullVal": 0,
+          "noPlus": true,
+          "verdict": "Significant Effect (SMD = 0.72)",
+          "tone": "agree",
+          "studies": "11 RCTs in meta-analysis (13 reviewed)",
+          "design": "Random-effects meta-analysis",
+          "pubBias": "Moderate risk of bias in all trials",
+          "heterogeneity": "I² = 76% (short-term trials)",
+          "plainSummary": "Across 11 trials covering back pain, IBS, cancer-related fatigue, rhinitis, depression, and hot flushes, honest \"open-label\" placebos outperformed no treatment (SMD = 0.72, 95% CI [0.39, 1.05]). All studies had moderate risk of bias and short follow-up, so treat this as promising early evidence rather than a substitute for proven medicine.",
+          "rows": [
+            {
+              "label": "Open-label placebo vs. no treatment",
+              "est": 0.72,
+              "lo": 0.39,
+              "hi": 1.05,
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Perfectionistic Strivings vs. Concerns & Procrastination (Meta-Analysis)",
+    "url": "https://doi.org/10.2224/sbp.6673",
+    "date": "2018-04-01",
+    "panel": "Psychiatry & Behavioral Meta-Analyses",
+    "source": "Xie, Yang & Chen (2018, Social Behavior and Personality, 46:4)",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "Multidimensional perfectionism meta-analysis (Xie et al. 2018)",
+    "sourceType": "meta",
+    "topics": [
+      "Procrastination",
+      "Perfectionism",
+      "Productivity"
+    ],
+    "questions": [
+      {
+        "label": "Two Faces of Perfectionism Linked to Procrastination (Pearson r)",
+        "text": "Do high personal standards cause procrastination, or does fear of mistakes and evaluation drive it?",
+        "type": "meta",
+        "total": 43,
+        "meta": {
+          "metric": "Correlation r (point)",
+          "leftLabel": "← Less procrastination",
+          "rightLabel": "More procrastination →",
+          "min": -0.3,
+          "max": 0.35,
+          "nullVal": 0,
+          "verdict": "Opposite Signs (−0.14 vs. +0.20)",
+          "tone": "mixed",
+          "studies": "Multidimensional meta-analysis",
+          "design": "Random-effects correlation synthesis",
+          "pubBias": "Resolves Steel (2007) null average",
+          "heterogeneity": "Evaluation anxiety drives delay",
+          "plainSummary": "Splitting perfectionism in two explains why older averages looked near zero: high personal standards (perfectionistic strivings) linked to LESS procrastination (r = −0.14), whereas fear of mistakes and judgment (perfectionistic concerns) linked to MORE procrastination (r = +0.20).",
+          "rows": [
+            {
+              "label": "Perfectionistic strivings (high standards)",
+              "est": -0.14,
+              "dir": "good",
+              "valText": "r = −0.14 (point)"
+            },
+            {
+              "label": "Perfectionistic concerns (fear of judgment)",
+              "est": 0.2,
+              "dir": "bad",
+              "valText": "r = +0.20 (point)"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Deliberate Breathwork for Stress, Anxiety & Depression (12 RCTs, N = 785)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9828383/",
+    "date": "2023-01-01",
+    "panel": "Psychiatry & Behavioral Meta-Analyses",
+    "source": "Fincham et al. (2023, Scientific Reports, PMC9828383)",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "12 RCTs / N = 785 adults (Fincham et al. 2023)",
+    "sourceType": "meta",
+    "topics": [
+      "Breathwork",
+      "Stress",
+      "Anxiety"
+    ],
+    "questions": [
+      {
+        "label": "Primary Stress Reduction & Subgroups (Hedges’ g, 95% CI)",
+        "text": "Does structured slow or fast breathwork reliably lower subjective stress, anxiety, and depressive symptoms?",
+        "type": "meta",
+        "total": 785,
+        "meta": {
+          "metric": "Hedges' g (95% CI)",
+          "leftLabel": "← Lower stress / symptoms",
+          "rightLabel": "Higher stress →",
+          "min": -1.15,
+          "max": 0.15,
+          "nullVal": 0,
+          "verdict": "Small-to-Medium Drop (g = −0.35)",
+          "tone": "agree",
+          "studies": "12 stress RCTs · N = 785",
+          "design": "Random-effects meta-analysis",
+          "pubBias": "Most studies moderate risk of bias",
+          "heterogeneity": "I² = 42% (stress primary)",
+          "plainSummary": "Structured breathwork lowered subjective stress (g = −0.35, 95% CI [−0.55, −0.14]), anxiety (k = 20, g = −0.32), and depressive symptoms (k = 18, g = −0.40). Slow-paced breathing drove the clearest reliable gain (−0.35), while fast breathwork crossed zero (−0.31 [−0.66, 0.04]).",
+          "rows": [
+            {
+              "label": "Group breathwork (k=4)",
+              "est": -0.59,
+              "lo": -1.1,
+              "hi": -0.09,
+              "dir": "good"
+            },
+            {
+              "label": "In-person breathwork (k=5)",
+              "est": -0.49,
+              "lo": -0.97,
+              "hi": -0.02,
+              "dir": "good"
+            },
+            {
+              "label": "Depression (secondary, k=18)",
+              "est": -0.4,
+              "dir": "good",
+              "valText": "g = −0.40 (p<0.0001)"
+            },
+            {
+              "label": "Overall stress (k=12, N=785)",
+              "est": -0.35,
+              "lo": -0.55,
+              "hi": -0.14,
+              "dir": "good"
+            },
+            {
+              "label": "Slow-paced breathwork (k=10)",
+              "est": -0.35,
+              "lo": -0.61,
+              "hi": -0.1,
+              "dir": "good"
+            },
+            {
+              "label": "Anxiety (secondary, k=20)",
+              "est": -0.32,
+              "dir": "good",
+              "valText": "g = −0.32 (p<0.0001)"
+            },
+            {
+              "label": "Fast breathwork (k=2)",
+              "est": -0.31,
+              "lo": -0.66,
+              "hi": 0.04,
+              "dir": "null"
+            },
+            {
+              "label": "Active-control trials (k=5)",
+              "est": -0.26,
+              "lo": -0.48,
+              "hi": -0.04,
+              "dir": "good"
+            },
+            {
+              "label": "Remote / self-guided (k=6)",
+              "est": -0.23,
+              "lo": -0.43,
+              "hi": -0.03,
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Acts of Kindness & the Giver’s Well-Being (27 Studies, N = 4,045)",
+    "url": "https://doi.org/10.1016/j.jesp.2018.02.014",
+    "date": "2018-05-01",
+    "panel": "Psychiatry & Behavioral Meta-Analyses",
+    "source": "Curry et al. (2018, J. Experimental Social Psychology)",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "27 experiments / N = 4,045 (Curry et al. 2018)",
+    "sourceType": "meta",
+    "topics": [
+      "Well-Being",
+      "Prosocial Behavior",
+      "Kindness"
+    ],
+    "questions": [
+      {
+        "label": "Well-Being Lift for the Actor (Cohen’s δ)",
+        "text": "Does doing small acts of kindness reliably improve the mood and well-being of the person doing them?",
+        "type": "meta",
+        "total": 4045,
+        "meta": {
+          "metric": "Standardized effect δ (point)",
+          "leftLabel": "0.00 (No lift)",
+          "rightLabel": "Higher well-being →",
+          "min": 0,
+          "max": 0.5,
+          "nullVal": 0,
+          "noPlus": true,
+          "verdict": "Modest Lift (δ = 0.28)",
+          "tone": "agree",
+          "studies": "27 studies · N = 4,045",
+          "design": "Random-effects meta-analysis",
+          "pubBias": "Short-term, gentle mood boost",
+          "heterogeneity": "Consistent across age and sex",
+          "plainSummary": "Across 27 experiments and 4,045 participants, performing acts of kindness raised the giver’s own well-being by a small-to-medium margin (δ = 0.28). It offers a modest everyday mood lift rather than a clinical depression treatment.",
+          "rows": [
+            {
+              "label": "Actor well-being vs. control",
+              "est": 0.28,
+              "dir": "good",
+              "valText": "δ = 0.28 (point)"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "“But You Are Free” Persuasion Technique (42 Studies, N > 22,000)",
+    "url": "https://doi.org/10.1080/10510974.2012.727941",
+    "date": "2013-01-01",
+    "panel": "Psychiatry & Behavioral Meta-Analyses",
+    "source": "Carpenter (2013, Communication Studies)",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "42 studies / N > 22,000 (Carpenter 2013)",
+    "sourceType": "meta",
+    "topics": [
+      "Persuasion",
+      "Compliance",
+      "Communication"
+    ],
+    "questions": [
+      {
+        "label": "Odds Ratio of Saying Yes When Reminded “You Are Free to Refuse”",
+        "text": "Does explicitly telling someone they are free to say no raise the odds they agree to a request?",
+        "type": "meta",
+        "total": 22000,
+        "meta": {
+          "metric": "Odds Ratio (log, point)",
+          "leftLabel": "← Fewer yeses",
+          "rightLabel": "More compliance →",
+          "min": 0.8,
+          "max": 2.8,
+          "nullVal": 1,
+          "logScale": true,
+          "verdict": "Doubles Odds (OR = 2.03)",
+          "tone": "strong-agree",
+          "studies": "42 studies · N > 22,000",
+          "design": "Random-effects meta-analysis",
+          "pubBias": "Works face-to-face and via email",
+          "heterogeneity": "Strongest in immediate asks",
+          "plainSummary": "Adding a brief exit line like \"but you are completely free to say no\" roughly doubled compliance odds overall (OR = 2.03, r = 0.13). It worked strongest in face-to-face requests (OR = 2.20) and remained meaningful in delayed or email asks (OR = 1.77).",
+          "rows": [
+            {
+              "label": "Immediate face-to-face asks",
+              "est": 2.2,
+              "dir": "good",
+              "valText": "OR = 2.20 (point)"
+            },
+            {
+              "label": "Overall across 42 studies (r = 0.13)",
+              "est": 2.03,
+              "dir": "good",
+              "valText": "OR = 2.03 (point)"
+            },
+            {
+              "label": "Delayed / email asks",
+              "est": 1.77,
+              "dir": "good",
+              "valText": "OR = 1.77 (point)"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "One-Sided vs. Two-Sided Persuasive Messages (Refutational Split)",
+    "url": "https://doi.org/10.1080/23808985.1999.11678963",
+    "date": "1999-01-01",
+    "panel": "Psychiatry & Behavioral Meta-Analyses",
+    "source": "O'Keefe (1999, Annals of the International Communication Association)",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "Persuasive-message meta-analysis (O’Keefe 1999)",
+    "sourceType": "meta",
+    "topics": [
+      "Persuasion",
+      "Debate",
+      "Communication"
+    ],
+    "questions": [
+      {
+        "label": "Two-Sided vs. One-Sided Persuasiveness (Non-Advertising Topics, r)",
+        "text": "Does mentioning an opposing argument make your pitch more persuasive if you do—or do not—refute it?",
+        "type": "meta",
+        "total": 107,
+        "meta": {
+          "metric": "Correlation r (point)",
+          "leftLabel": "← One-sided wins",
+          "rightLabel": "Two-sided wins →",
+          "min": -0.15,
+          "max": 0.18,
+          "nullVal": 0,
+          "verdict": "Refute (+0.08) vs. Ignore (−0.05)",
+          "tone": "mixed",
+          "studies": "Non-advertising persuasion synthesis",
+          "design": "Meta-analytic subgroup comparison",
+          "pubBias": "Sharply split by refutation",
+          "heterogeneity": "Credibility rises when refuting",
+          "plainSummary": "On non-advertising topics, two-sided arguments helped ONLY when the speaker actively refuted the opposing view (r = +0.08). Merely mentioning counterarguments without answering them backfired and performed worse than one-sided pitches (r = −0.05).",
+          "rows": [
+            {
+              "label": "Two-sided WITH refutation",
+              "est": 0.08,
+              "dir": "good",
+              "valText": "r = +0.08 (point)"
+            },
+            {
+              "label": "Two-sided WITHOUT refutation",
+              "est": -0.05,
+              "dir": "bad",
+              "valText": "r = −0.05 (point)"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Choice Overload: When Larger Option Sets Backfire (99 Observations, N = 7,202)",
+    "url": "https://doi.org/10.1016/j.jcps.2014.08.002",
+    "date": "2015-04-01",
+    "panel": "Management, Work & Finance Meta-Analyses",
+    "source": "Chernev, Böckenholt & Goodman (2015, Journal of Consumer Psychology)",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "99 observations / N = 7,202 (Chernev et al. 2015)",
+    "sourceType": "meta",
+    "topics": [
+      "Decision Making",
+      "Choice Overload",
+      "Consumer Psychology"
+    ],
+    "questions": [
+      {
+        "label": "Four Conditions That Trigger Choice Overload",
+        "text": "Do larger menus and option sets automatically cause decision paralysis, or only under specific conditions?",
+        "type": "evidence",
+        "total": 7202,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "99 Observations · N = 7,202",
+          "scoreText": "4 Moderators Drive Overload",
+          "verdict": "Conditional, Not Automatic",
+          "tone": "mixed",
+          "summary": "Large assortments do not always paralyze buyers. Overload strikes reliably when complexity, task difficulty, preference uncertainty, and desire to decide fast are high.",
+          "metaRight": "Chernev et al. 2015 · JCP"
+        },
+        "plainSummary": "Across 99 observations (7,202 participants), big assortments alone did not automatically cause choice paralysis. Overload struck reliably under four conditions: complex option sets (no clear winner), difficult tasks (too many attributes or time pressure), unclear personal preferences, and wanting a quick low-effort choice."
+      }
+    ]
+  },
+  {
+    "title": "Productivity Loss in Interactive Brainstorming Groups vs. Alone (Meta-Analysis)",
+    "url": "https://doi.org/10.1207/s15324834basp1201_1",
+    "date": "1991-03-01",
+    "panel": "Management, Work & Finance Meta-Analyses",
+    "source": "Mullen, Johnson & Salas (1991, Basic and Applied Social Psychology)",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "Brainstorming group meta-analysis (Mullen et al. 1991)",
+    "sourceType": "meta",
+    "topics": [
+      "Brainstorming",
+      "Team Productivity",
+      "Work"
+    ],
+    "questions": [
+      {
+        "label": "Interactive Groups vs. Nominal Groups (Individuals Pooling Lists)",
+        "text": "Do live group brainstorming meetings generate more or better ideas than the same people working alone first?",
+        "type": "evidence",
+        "total": 20,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Meta-Analytic Integration (1991)",
+          "scoreText": "Solo-First Beats Live Group Brainstorming",
+          "verdict": "Consistent Group Productivity Loss",
+          "tone": "disagree",
+          "summary": "Live groups produced fewer and lower-quality ideas than equal numbers of people brainstorming alone and pooling lists afterward. Larger groups lost even more output.",
+          "metaRight": "Mullen et al. 1991 · BASP"
+        },
+        "plainSummary": "Live brainstorming groups consistently generated fewer and lower-quality ideas than the same number of people working independently and combining their lists afterward. Productivity loss worsened as groups grew larger due to waiting to speak and fear of judgment; brainstorming alone first (\"brainwriting\") avoids both."
+      }
+    ]
+  },
+  {
+    "title": "Machine Learning vs. Logistic Regression in Clinical Prediction (71 Studies, 282 Comparisons)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30763612/",
+    "date": "2019-06-01",
+    "panel": "AI, Computing & HCI Meta-Analyses",
+    "source": "Christodoulou et al. (2019, J. Clinical Epidemiology, PMID 30763612)",
+    "discipline": "Mathematics & Computer Science",
+    "cohort": "71 clinical prediction studies / 282 comparisons (Christodoulou et al. 2019)",
+    "sourceType": "meta",
+    "topics": [
+      "Machine Learning",
+      "Logistic Regression",
+      "Clinical AI"
+    ],
+    "questions": [
+      {
+        "label": "AUC Difference: Machine Learning Minus Logistic Regression (Δ logit AUC, 95% CI)",
+        "text": "Do machine learning models outperform classic logistic regression for predicting binary clinical outcomes?",
+        "type": "meta",
+        "total": 282,
+        "meta": {
+          "metric": "Δ logit(AUC) (95% CI)",
+          "leftLabel": "← Regression better",
+          "rightLabel": "ML better →",
+          "min": -0.25,
+          "max": 0.55,
+          "nullVal": 0,
+          "verdict": "Zero Edge in Low-Bias Studies",
+          "tone": "disagree",
+          "studies": "71 studies · 282 comparisons",
+          "design": "Systematic review & meta-analysis",
+          "pubBias": "79% omitted calibration checks",
+          "heterogeneity": "68% had validation bias risk",
+          "plainSummary": "Across 145 low-risk-of-bias comparisons, machine learning showed zero accuracy edge over simple logistic regression (Δ logit AUC = 0.00, 95% CI [−0.18, +0.18]). Apparent ML wins (+0.34) appeared only in 137 high-risk-of-bias studies with flawed validation.",
+          "rows": [
+            {
+              "label": "Low risk of bias (145 comparisons)",
+              "est": 0,
+              "lo": -0.18,
+              "hi": 0.18,
+              "dir": "null"
+            },
+            {
+              "label": "High risk of bias (137 comparisons)",
+              "est": 0.34,
+              "lo": 0.2,
+              "hi": 0.47,
+              "dir": "bad"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Tree-Based Models vs. Deep Learning on Tabular Data (45 OpenML Datasets)",
+    "url": "https://arxiv.org/abs/2207.08815",
+    "date": "2022-07-01",
+    "panel": "AI, Computing & HCI Meta-Analyses",
+    "source": "Grinsztajn, Oyallon & Varoquaux (2022, NeurIPS, arXiv:2207.08815)",
+    "discipline": "Mathematics & Computer Science",
+    "cohort": "45 tabular datasets / 20,000 compute-hour benchmark (Grinsztajn et al. 2022)",
+    "sourceType": "meta",
+    "topics": [
+      "Machine Learning",
+      "Deep Learning",
+      "Tabular Data"
+    ],
+    "questions": [
+      {
+        "label": "XGBoost, GBDT & Random Forest vs. Neural Networks (~10K Samples)",
+        "text": "Even with massive hyperparameter tuning, do deep neural networks beat tree-based models on medium-sized spreadsheet data?",
+        "type": "evidence",
+        "total": 45,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "45 Datasets · 20,000 Compute Hours",
+          "scoreText": "Trees Beat Deep Learning on Tabular Data",
+          "verdict": "GBDT / XGBoost Remain SOTA (~10K)",
+          "tone": "agree",
+          "summary": "Across 45 datasets, XGBoost, GBDTs, and Random Forests beat tuned MLPs, ResNets, FT-Transformers, and SAINT on medium (~10k) tabular tasks while training far faster.",
+          "metaRight": "NeurIPS 2022 · OpenML"
+        },
+        "plainSummary": "Testing 45 tabular datasets with 20,000 compute hours of tuning, tree-based ensembles (XGBoost, GBDT, Random Forest) consistently beat deep learning models on medium-sized (~10,000-row) data and trained much faster. Neural nets struggled with noisy irrelevant features, sharp step-like boundaries, and feature orientation."
+      }
+    ]
+  },
+  {
+    "title": "Mechanical / Algorithmic vs. Clinical Human Prediction (Meta-Analysis)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10752360/",
+    "date": "2000-03-01",
+    "panel": "AI, Computing & HCI Meta-Analyses",
+    "source": "Grove et al. (2000, Psychological Assessment, PMID 10752360)",
+    "discipline": "Mathematics & Computer Science",
+    "cohort": "136 clinical vs. statistical prediction studies (Grove et al. 2000)",
+    "sourceType": "meta",
+    "topics": [
+      "Machine Learning",
+      "Human vs. Algorithm",
+      "Decision Making"
+    ],
+    "questions": [
+      {
+        "label": "Formal Statistical Formulas vs. Expert Clinical Judgment",
+        "text": "Are statistical rules or expert human judgment more accurate when predicting health and behavior outcomes?",
+        "type": "evidence",
+        "total": 136,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Win Share Across Studies",
+          "scoreText": "Statistical Wins 33%–47% vs. Clinical 6%–16%",
+          "verdict": "~10% More Accurate on Average",
+          "tone": "agree",
+          "summary": "Formal statistical prediction averaged ~10% higher accuracy than human clinical judgment across tasks, experience levels, and fields.",
+          "metaRight": "Grove et al. 2000 · Psychol. Assess."
+        },
+        "plainSummary": "Pooling human health and behavior prediction studies, formal statistical formulas averaged ~10% higher accuracy than human clinical judgment. Statistical models clearly beat humans in 33%–47% of studies, while humans clearly beat formulas in only 6%–16%—regardless of judge experience."
+      }
+    ]
+  },
+  {
+    "title": "Generative AI vs. Physicians in Diagnostic Tasks (83 Studies)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11929846/",
+    "date": "2025-03-01",
+    "panel": "AI, Computing & HCI Meta-Analyses",
+    "source": "Takita et al. (2025, npj Digital Medicine, PMC11929846)",
+    "discipline": "Mathematics & Computer Science",
+    "cohort": "83 diagnostic AI validation studies (Takita et al. 2025)",
+    "sourceType": "meta",
+    "topics": [
+      "Generative AI",
+      "Medical Diagnosis",
+      "LLMs"
+    ],
+    "questions": [
+      {
+        "label": "Pooled Diagnostic Accuracy & Physician Comparison (p-Values)",
+        "text": "How accurate are generative AI models at medical diagnosis compared with non-expert and expert physicians?",
+        "type": "evidence",
+        "total": 83,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Pooled Accuracy (83 Studies)",
+          "scoreText": "52.1% Overall · Trailed Experts (p = 0.007)",
+          "verdict": "Matches Non-Experts · Below Experts",
+          "tone": "mixed",
+          "summary": "GenAI averaged 52.1% accuracy: no significant gap vs. all physicians (p = 0.10) or non-experts (p = 0.93), but significantly worse than expert doctors (p = 0.007).",
+          "metaRight": "Takita et al. 2025 · npj Digital Med."
+        },
+        "plainSummary": "Across 83 diagnostic studies (2018–2024), generative AI averaged 52.1% diagnostic accuracy. It showed no significant gap versus non-expert physicians (p = 0.93) or all physicians pooled (p = 0.10), but performed significantly worse than expert specialist physicians (p = 0.007)."
+      }
+    ]
+  },
+  {
+    "title": "Generative AI vs. Physicians in Diagnostic Radiology (48 Studies)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42828690/",
+    "date": "2026-10-01",
+    "panel": "AI, Computing & HCI Meta-Analyses",
+    "source": "Takita et al. (2026, Japanese Journal of Radiology, PMID 42828690)",
+    "discipline": "Mathematics & Computer Science",
+    "cohort": "48 radiology GenAI studies (Takita et al. 2026)",
+    "sourceType": "meta",
+    "topics": [
+      "Generative AI",
+      "Radiology",
+      "Medical AI"
+    ],
+    "questions": [
+      {
+        "label": "Pooled Radiology Accuracy: Free-Text vs. Multiple-Choice Tasks (%)",
+        "text": "How accurately do generative AI models diagnose radiology cases on free-text versus multiple-choice questions?",
+        "type": "meta",
+        "total": 48,
+        "meta": {
+          "metric": "Accuracy % (95% CI)",
+          "leftLabel": "← Below 50%",
+          "rightLabel": "Higher accuracy →",
+          "min": 25,
+          "max": 75,
+          "nullVal": 50,
+          "nullLabel": "50% (Ref)",
+          "fmt": "pct",
+          "noPlus": true,
+          "verdict": "42.9% Free-Text · 58.1% Choice",
+          "tone": "mixed",
+          "studies": "48 studies (2018–Mar 2025)",
+          "design": "Multilevel meta-regression",
+          "pubBias": "PROBAST+AI risk-of-bias rated",
+          "heterogeneity": "Study-clustered robust CIs",
+          "plainSummary": "In 48 radiology studies, generative AI scored 42.9% accuracy on open-ended free-text diagnosis (95% CI [35.8%, 50.1%]) and 58.1% on multiple-choice questions ([50.0%, 66.2%]).",
+          "rows": [
+            {
+              "label": "Multiple-choice radiology tasks",
+              "est": 58.1,
+              "lo": 50,
+              "hi": 66.2,
+              "dir": "neutral"
+            },
+            {
+              "label": "Free-text diagnostic tasks",
+              "est": 42.9,
+              "lo": 35.8,
+              "hi": 50.1,
+              "dir": "bad"
+            }
+          ]
+        }
+      },
+      {
+        "label": "Accuracy Gaps: Experts vs. AI & Input Modality Contrasts (pp, 95% CI)",
+        "text": "How far behind expert radiologists is generative AI, and how much does image-only versus text-only input hurt accuracy?",
+        "type": "meta",
+        "total": 48,
+        "meta": {
+          "metric": "Difference (pp, 95% CI)",
+          "leftLabel": "← Worse than text-only",
+          "rightLabel": "Expert advantage →",
+          "min": -42,
+          "max": 28,
+          "nullVal": 0,
+          "fmt": "pct",
+          "verdict": "Experts +13.0 pp Ahead of AI",
+          "tone": "disagree",
+          "studies": "48 radiology studies",
+          "design": "Multilevel meta-regression",
+          "pubBias": "PROSPERO CRD420251040000",
+          "heterogeneity": "Modality confounded with task type",
+          "plainSummary": "Expert physicians beat generative AI by +13.0 percentage points (95% CI [0.9, 25.2], p = 0.038). Image-only prompts trailed text-only prompts by −25.9 pp, and combined text+image trailed text-only by −10.6 pp.",
+          "rows": [
+            {
+              "label": "Expert physicians minus GenAI",
+              "est": 13,
+              "lo": 0.9,
+              "hi": 25.2,
+              "dir": "bad"
+            },
+            {
+              "label": "Text+image minus text-only input",
+              "est": -10.6,
+              "lo": -20.8,
+              "hi": -0.3,
+              "dir": "bad"
+            },
+            {
+              "label": "Image-only minus text-only input",
+              "est": -25.9,
+              "lo": -39.1,
+              "hi": -12.8,
+              "dir": "bad"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Deep Learning Accuracy in Medical Imaging Across 3 Specialties (503 Studies)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8027892/",
+    "date": "2021-04-01",
+    "panel": "AI, Computing & HCI Meta-Analyses",
+    "source": "Aggarwal et al. (2021, npj Digital Medicine, PMC8027892)",
+    "discipline": "Mathematics & Computer Science",
+    "cohort": "503 medical-imaging DL studies (Aggarwal et al. 2021)",
+    "sourceType": "meta",
+    "topics": [
+      "Deep Learning",
+      "Medical Imaging",
+      "Computer Vision"
+    ],
+    "questions": [
+      {
+        "label": "Table 1 · Pooled Diagnostic AUC by Specialty & Modality (95% CI)",
+        "text": "How high is deep learning diagnostic accuracy (AUC) across eye scans, chest CT/X-rays, and breast imaging?",
+        "type": "meta",
+        "total": 503,
+        "meta": {
+          "metric": "AUC (95% CI)",
+          "leftLabel": "0.50 (Chance)",
+          "rightLabel": "1.00 (Perfect) →",
+          "min": 0.5,
+          "max": 1,
+          "nullVal": 0.5,
+          "nullLabel": "0.50 (Chance)",
+          "noPlus": true,
+          "verdict": "AUC 0.86–1.00 (High Heterogeneity)",
+          "tone": "strong-agree",
+          "studies": "503 reviewed (279 meta-analyzed)",
+          "design": "Random-effects diagnostic meta-analysis",
+          "pubBias": "Overestimation risk from weak methods",
+          "heterogeneity": "I² = 78%–99.9% (very high)",
+          "plainSummary": "Deep learning posted very high AUCs in eye scans (0.93–1.00), lung imaging (0.86–0.94), and breast scans (0.87–0.91). The authors warn that extreme study heterogeneity (I² up to 99.9%) and inconsistent reporting can overstate real-world accuracy.",
+          "rows": [
+            {
+              "label": "OCT: Diabetic retinopathy",
+              "est": 1,
+              "lo": 0.999,
+              "hi": 1,
+              "dir": "good"
+            },
+            {
+              "label": "OCT: Macular degeneration (AMD)",
+              "est": 0.969,
+              "lo": 0.955,
+              "hi": 0.983,
+              "dir": "good"
+            },
+            {
+              "label": "OCT: Glaucoma",
+              "est": 0.964,
+              "lo": 0.941,
+              "hi": 0.986,
+              "dir": "good"
+            },
+            {
+              "label": "Fundus photo: AMD",
+              "est": 0.963,
+              "lo": 0.948,
+              "hi": 0.979,
+              "dir": "good"
+            },
+            {
+              "label": "Fundus photo: Diabetic retinopathy",
+              "est": 0.939,
+              "lo": 0.92,
+              "hi": 0.958,
+              "dir": "good"
+            },
+            {
+              "label": "Chest CT: Lung nodules",
+              "est": 0.937,
+              "lo": 0.924,
+              "hi": 0.949,
+              "dir": "good"
+            },
+            {
+              "label": "Fundus photo: Glaucoma",
+              "est": 0.933,
+              "lo": 0.924,
+              "hi": 0.942,
+              "dir": "good"
+            },
+            {
+              "label": "Breast ultrasound: Cancer",
+              "est": 0.909,
+              "lo": 0.881,
+              "hi": 0.936,
+              "dir": "good"
+            },
+            {
+              "label": "Chest CT: Lung cancer",
+              "est": 0.887,
+              "lo": 0.847,
+              "hi": 0.928,
+              "dir": "good"
+            },
+            {
+              "label": "Chest X-ray: Lung nodules",
+              "est": 0.884,
+              "lo": 0.842,
+              "hi": 0.925,
+              "dir": "good"
+            },
+            {
+              "label": "Mammogram: Breast cancer",
+              "est": 0.873,
+              "lo": 0.853,
+              "hi": 0.894,
+              "dir": "good"
+            },
+            {
+              "label": "Chest X-ray: Lung mass",
+              "est": 0.864,
+              "lo": 0.827,
+              "hi": 0.901,
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "AI vs. Clinicians Deep Learning Audit: Study Quality & Bias (BMJ, 91 Studies)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7190037/",
+    "date": "2020-03-01",
+    "panel": "AI, Computing & HCI Meta-Analyses",
+    "source": "Nagendran et al. (2020, The BMJ, PMC7190037)",
+    "discipline": "Mathematics & Computer Science",
+    "cohort": "81 non-randomized + 10 RCT DL imaging studies (Nagendran et al. 2020)",
+    "sourceType": "meta",
+    "topics": [
+      "Deep Learning",
+      "Reproducibility",
+      "Medical AI"
+    ],
+    "questions": [
+      {
+        "label": "Design, Real-World Testing & Transparency of AI-vs-Doctor Claims",
+        "text": "How trustworthy are published claims that deep learning beats doctors at reading medical scans?",
+        "type": "evidence",
+        "total": 91,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "BMJ Risk-of-Bias Audit (81 Studies)",
+          "scoreText": "58/81 High Bias · 6 Real-World · 95% Closed Data",
+          "verdict": "Weak Real-World Evidence Base",
+          "tone": "disagree",
+          "summary": "Only 2 published RCTs and 9 prospective studies existed. 95% hid datasets, 93% hid code, and 58 of 81 non-randomized studies had high risk of bias.",
+          "metaRight": "Nagendran et al. 2020 · BMJ"
+        },
+        "plainSummary": "Out of 81 non-randomized deep-learning-versus-clinician studies, only 9 were prospective, just 6 tested AI in a real clinic, and 58 carried high risk of bias. Datasets were unavailable in 95% of studies and code in 93%, while only 2 randomized trials had been published."
+      }
+    ]
+  },
+  {
+    "title": "LLMs for Rare Disease Diagnosis: Standalone vs. Augmented Systems (N = 39,529)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13809209/",
+    "date": "2026-08-01",
+    "panel": "AI, Computing & HCI Meta-Analyses",
+    "source": "npj Digital Medicine (Aug 2026, PMC13809209)",
+    "discipline": "Mathematics & Computer Science",
+    "cohort": "15 studies / 19 evaluations / N = 39,529 cases (PMC13809209)",
+    "sourceType": "meta",
+    "topics": [
+      "LLMs",
+      "RAG & Agents",
+      "Rare Diseases"
+    ],
+    "questions": [
+      {
+        "label": "Top-1 Diagnostic Accuracy (Recall@1 %, 95% CI)",
+        "text": "Do retrieval-augmented, agent-based, or fine-tuned LLMs beat standalone LLMs at naming rare diseases on the first try?",
+        "type": "meta",
+        "total": 39529,
+        "meta": {
+          "metric": "Recall@1 % (95% CI)",
+          "leftLabel": "0% (Wrong top pick)",
+          "rightLabel": "100% (Correct #1) →",
+          "min": 20,
+          "max": 70,
+          "nullVal": 50,
+          "nullLabel": "50% (Ref)",
+          "fmt": "pct",
+          "noPlus": true,
+          "verdict": "Augmented 52.5% vs. Standalone 35.4%",
+          "tone": "agree",
+          "studies": "15 studies · 19 entries · N = 39,529",
+          "design": "Random-effects diagnostic meta-analysis",
+          "pubBias": "High retrospective data-leakage risk",
+          "heterogeneity": "I² = 99.6% (PI 11.6%–78.3%)",
+          "plainSummary": "Across 39,529 rare-disease cases, LLMs got the exact diagnosis #1 43.3% of the time overall. Adding retrieval, agent reasoning, or fine-tuning jumped Recall@1 to 52.5% vs. 35.4% for standalone LLMs (p = 0.004), though retrospective data leakage remains a major bias risk.",
+          "rows": [
+            {
+              "label": "Augmented LLMs (RAG/agent/fine-tuned, k=8)",
+              "est": 52.5,
+              "lo": 42,
+              "hi": 62.9,
+              "dir": "good"
+            },
+            {
+              "label": "All LLM systems pooled (k=19)",
+              "est": 43.3,
+              "lo": 35.1,
+              "hi": 51.6,
+              "dir": "neutral"
+            },
+            {
+              "label": "Standalone LLMs (k=11)",
+              "est": 35.4,
+              "lo": 30.6,
+              "hi": 40.4,
+              "dir": "bad"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Machine Learning Predicting Sepsis Mortality: Validation-Set AUCs (50 Studies)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13726949/",
+    "date": "2026-11-01",
+    "panel": "AI, Computing & HCI Meta-Analyses",
+    "source": "PLOS ONE (Nov 2026, PMC13726949)",
+    "discipline": "Mathematics & Computer Science",
+    "cohort": "50 validation / 46 training sepsis ML studies (PMC13726949)",
+    "sourceType": "meta",
+    "topics": [
+      "Machine Learning",
+      "XGBoost",
+      "Sepsis Prediction"
+    ],
+    "questions": [
+      {
+        "label": "Table 4 · Short-Term Mortality Validation AUC by Algorithm (95% CI)",
+        "text": "When tested on validation sets, do complex neural nets beat XGBoost, Random Forest, or logistic regression in sepsis?",
+        "type": "meta",
+        "total": 50,
+        "meta": {
+          "metric": "Validation AUC (95% CI)",
+          "leftLabel": "0.50 (Chance)",
+          "rightLabel": "1.00 (Perfect) →",
+          "min": 0.5,
+          "max": 1,
+          "nullVal": 0.5,
+          "nullLabel": "0.50 (Chance)",
+          "noPlus": true,
+          "verdict": "XGBoost 0.83 ≈ LR/RF/MLP 0.81",
+          "tone": "agree",
+          "studies": "50 validation studies · 25 models",
+          "design": "Random-effects diagnostic meta-analysis",
+          "pubBias": "Combined val AUC 0.79 vs. train 0.82",
+          "heterogeneity": "I² = 90%–99% for major models",
+          "plainSummary": "On external/validation cohorts, classic logistic regression (AUC = 0.81, k = 46), Random Forest (0.81, k = 15), and MLP neural nets (0.81, k = 4) performed almost identically to XGBoost (0.83, k = 13). Simpler decision trees (0.69) and Naive Bayes (0.72) trailed behind; single-study GBM (0.88) needs replication.",
+          "rows": [
+            {
+              "label": "GBM (1 study only)",
+              "est": 0.88,
+              "lo": 0.81,
+              "hi": 0.96,
+              "dir": "neutral"
+            },
+            {
+              "label": "XGBoost (k=13)",
+              "est": 0.83,
+              "lo": 0.79,
+              "hi": 0.86,
+              "dir": "good"
+            },
+            {
+              "label": "Logistic regression (k=46)",
+              "est": 0.81,
+              "lo": 0.79,
+              "hi": 0.83,
+              "dir": "good"
+            },
+            {
+              "label": "Random Forest (k=15)",
+              "est": 0.81,
+              "lo": 0.78,
+              "hi": 0.83,
+              "dir": "good"
+            },
+            {
+              "label": "MLP neural net (k=4)",
+              "est": 0.81,
+              "lo": 0.76,
+              "hi": 0.86,
+              "dir": "good"
+            },
+            {
+              "label": "LDA (k=2)",
+              "est": 0.78,
+              "lo": 0.76,
+              "hi": 0.81,
+              "dir": "good"
+            },
+            {
+              "label": "LightGBM (k=3)",
+              "est": 0.77,
+              "lo": 0.73,
+              "hi": 0.82,
+              "dir": "good"
+            },
+            {
+              "label": "SVM (k=11)",
+              "est": 0.77,
+              "lo": 0.73,
+              "hi": 0.81,
+              "dir": "good"
+            },
+            {
+              "label": "LSTM (k=2)",
+              "est": 0.74,
+              "lo": 0.74,
+              "hi": 0.74,
+              "dir": "neutral"
+            },
+            {
+              "label": "Naive Bayes (k=6)",
+              "est": 0.72,
+              "lo": 0.68,
+              "hi": 0.77,
+              "dir": "neutral"
+            },
+            {
+              "label": "Decision tree (k=8)",
+              "est": 0.69,
+              "lo": 0.66,
+              "hi": 0.72,
+              "dir": "bad"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Machine Learning Predicting Suicide-Related Outcomes (22 Studies)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13326310/",
+    "date": "2026-05-01",
+    "panel": "AI, Computing & HCI Meta-Analyses",
+    "source": "Annals of General Psychiatry (May 2026, PMC13326310)",
+    "discipline": "Mathematics & Computer Science",
+    "cohort": "22 diagnostic ML studies (PMC13326310)",
+    "sourceType": "meta",
+    "topics": [
+      "Machine Learning",
+      "Ensemble Models",
+      "Psychiatry"
+    ],
+    "questions": [
+      {
+        "label": "Pooled Ensemble Model Discrimination (AUC, Specificity & Sensitivity)",
+        "text": "How well do ensemble machine learning models detect suicide-related outcomes—and how many cases do they miss?",
+        "type": "meta",
+        "total": 22,
+        "meta": {
+          "metric": "Score 0–1 (95% CI)",
+          "leftLabel": "0.25 (Low)",
+          "rightLabel": "1.00 (Perfect) →",
+          "min": 0.25,
+          "max": 1,
+          "nullVal": 0.5,
+          "nullLabel": "0.50 (Chance)",
+          "noPlus": true,
+          "verdict": "AUC 0.95 · Sensitivity Only 0.50",
+          "tone": "mixed",
+          "studies": "22 studies (2010–2024)",
+          "design": "Bivariate random-effects meta-analysis",
+          "pubBias": "QUADAS-2 risk-of-bias rated",
+          "heterogeneity": "Limited diagnosis-specific data",
+          "plainSummary": "Ensemble ML models posted very high pooled AUC (0.95) and specificity (0.97), beating logistic regression on positive post-test probability (88% vs. 64% at 25% base rate). Yet pooled sensitivity was just 0.50 (95% CI [0.29, 0.71])—missing roughly half of true cases.",
+          "rows": [
+            {
+              "label": "Ensemble specificity",
+              "est": 0.97,
+              "lo": 0.95,
+              "hi": 0.98,
+              "dir": "good"
+            },
+            {
+              "label": "Ensemble pooled AUC",
+              "est": 0.95,
+              "lo": 0.92,
+              "hi": 0.96,
+              "dir": "good"
+            },
+            {
+              "label": "Ensemble sensitivity (misses ~half)",
+              "est": 0.5,
+              "lo": 0.29,
+              "hi": 0.71,
+              "dir": "null"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "LLMs on Biomedical Multiple-Choice Exams (41 Articles, 207 Proportions)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13545332/",
+    "date": "2026-05-01",
+    "panel": "AI, Computing & HCI Meta-Analyses",
+    "source": "Anatomical Sciences Education (May 2026, PMC13545332)",
+    "discipline": "Mathematics & Computer Science",
+    "cohort": "41 articles / 207 LLM benchmarks (PMC13545332)",
+    "sourceType": "meta",
+    "topics": [
+      "LLMs",
+      "Benchmarks",
+      "Medical Education"
+    ],
+    "questions": [
+      {
+        "label": "Pooled Zero-Shot Accuracy on Biomedical / Step 1 MCQs by Model (%)",
+        "text": "How accurately do commercial LLMs answer text-only biomedical multiple-choice exam questions without fine-tuning?",
+        "type": "meta",
+        "total": 41,
+        "meta": {
+          "metric": "Accuracy % (point)",
+          "leftLabel": "50% (Pass ref)",
+          "rightLabel": "100% (Perfect) →",
+          "min": 50,
+          "max": 100,
+          "nullVal": 50,
+          "nullLabel": "50% (Ref)",
+          "fmt": "pct",
+          "noPlus": true,
+          "verdict": "GPT-4o/o1 90% · Claude/R1 86%",
+          "tone": "strong-agree",
+          "studies": "41 articles · 207 proportions",
+          "design": "Random-effects proportional meta-analysis",
+          "pubBias": "Zero-shot commercial models only",
+          "heterogeneity": "Model version explains 56% variance",
+          "plainSummary": "Across 41 studies (2022–Aug 2025), model generation explained 56% of accuracy differences: GPT-4o/o1 hit 90%, Claude 3–3.7 and DeepSeek R1 hit 86%, GPT-4 hit 82%, Gemini averaged 76%, Copilot hit 69%, and early GPT-3/3.5 scored just 59%.",
+          "rows": [
+            {
+              "label": "OpenAI GPT-4o through o1",
+              "est": 90,
+              "dir": "good",
+              "valText": "90% (point)"
+            },
+            {
+              "label": "Anthropic Claude 3 to 3.7",
+              "est": 86,
+              "dir": "good",
+              "valText": "86% (point)"
+            },
+            {
+              "label": "DeepSeek R1",
+              "est": 86,
+              "dir": "good",
+              "valText": "86% (point)"
+            },
+            {
+              "label": "OpenAI GPT-4",
+              "est": 82,
+              "dir": "good",
+              "valText": "82% (point)"
+            },
+            {
+              "label": "Google Gemini series",
+              "est": 76,
+              "dir": "neutral",
+              "valText": "76% (point)"
+            },
+            {
+              "label": "Microsoft Copilot",
+              "est": 69,
+              "dir": "neutral",
+              "valText": "69% (point)"
+            },
+            {
+              "label": "OpenAI GPT-3 / 3.5",
+              "est": 59,
+              "dir": "bad",
+              "valText": "59% (point)"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Generative LLMs in Mental Health Screening & Diagnosis (66 Studies)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13528826/",
+    "date": "2026-08-01",
+    "panel": "AI, Computing & HCI Meta-Analyses",
+    "source": "JMIR AI (Aug 2026, PMC13528826)",
+    "discipline": "Mathematics & Computer Science",
+    "cohort": "66 mental-health LLM studies (PMC13528826)",
+    "sourceType": "meta",
+    "topics": [
+      "LLMs",
+      "Mental Health",
+      "Screening"
+    ],
+    "questions": [
+      {
+        "label": "Table 1 · Sensitivity vs. Specificity on Internalizing & Distress Conditions (95% CI)",
+        "text": "How well do GPT-4, GPT-3.5, and GPT-3 screen for mental health distress—and where does accuracy trade off?",
+        "type": "meta",
+        "total": 66,
+        "meta": {
+          "metric": "Rate 0–1 (95% CI)",
+          "leftLabel": "0.10 (Low)",
+          "rightLabel": "1.00 (Perfect) →",
+          "min": 0.1,
+          "max": 1,
+          "nullVal": 0.5,
+          "nullLabel": "0.50 (Chance)",
+          "noPlus": true,
+          "verdict": "Higher Detection, Lower Specificity",
+          "tone": "mixed",
+          "studies": "66 studies (8 meta-analyzed)",
+          "design": "Bivariate Hartung–Knapp meta-analysis",
+          "pubBias": "37/66 were vignettes/simulations",
+          "heterogeneity": "Very wide prediction intervals",
+          "plainSummary": "GPT-4 caught more distress cases (sensitivity 0.83 vs. 0.70 for GPT-3.5 and 0.61 for GPT-3) but gave far more false alarms (specificity dropped to 0.77 vs. 0.96 for GPT-3.5 and 0.94 for GPT-3). Wide confidence intervals show clinical readiness remains uncertain.",
+          "rows": [
+            {
+              "label": "GPT-3.5 specificity (k=4)",
+              "est": 0.96,
+              "lo": 0.95,
+              "hi": 0.96,
+              "dir": "good"
+            },
+            {
+              "label": "GPT-3 specificity (k=5)",
+              "est": 0.94,
+              "lo": 0.88,
+              "hi": 0.96,
+              "dir": "good"
+            },
+            {
+              "label": "GPT-4 sensitivity (k=4)",
+              "est": 0.83,
+              "lo": 0.38,
+              "hi": 0.97,
+              "dir": "null"
+            },
+            {
+              "label": "GPT-4 specificity (k=4)",
+              "est": 0.77,
+              "lo": 0.52,
+              "hi": 0.91,
+              "dir": "good"
+            },
+            {
+              "label": "GPT-3.5 sensitivity (k=4)",
+              "est": 0.7,
+              "lo": 0.13,
+              "hi": 0.97,
+              "dir": "null"
+            },
+            {
+              "label": "GPT-3 sensitivity (k=5)",
+              "est": 0.61,
+              "lo": 0.33,
+              "hi": 0.82,
+              "dir": "null"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Accelerometer-Measured Movement, Sedentary Time & Mortality (8 Cohorts, N = 36,383)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6699591/",
+    "date": "2019-08-01",
+    "panel": "Sports & Exercise Meta-Analyses",
+    "source": "Ekelund et al. (2019, The BMJ, PMC6699591)",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "8 cohorts / N = 36,383 adults (Ekelund et al. 2019)",
+    "sourceType": "meta",
+    "topics": [
+      "Physical Activity",
+      "Sedentary Time",
+      "Longevity"
+    ],
+    "questions": [
+      {
+        "label": "All-Cause Mortality Hazard Ratios vs. Least Active / Least Sedentary Quarter",
+        "text": "How steeply do objectively measured movement and sitting time relate to premature death risk?",
+        "type": "meta",
+        "total": 36383,
+        "meta": {
+          "metric": "Hazard Ratio (95% CI, log)",
+          "leftLabel": "← Lower death risk",
+          "rightLabel": "Higher death risk →",
+          "min": 0.2,
+          "max": 3.8,
+          "nullVal": 1,
+          "logScale": true,
+          "verdict": "Top Active 0.27 · Most Sitting 2.63",
+          "tone": "strong-agree",
+          "studies": "8 cohorts · N = 36,383 · 2,149 deaths",
+          "design": "Harmonized IPD meta-analysis",
+          "pubBias": "Hip-worn accelerometer data only",
+          "heterogeneity": "Median 5.8-yr follow-up",
+          "plainSummary": "Any intensity of daily movement—even light activity—strongly linked to lower premature death: the most active quarter had 73% lower risk than the least active (HR 0.27). Conversely, the most sedentary quarter had 2.63× the death risk of the least sedentary (95% CI [1.94, 3.56]).",
+          "rows": [
+            {
+              "label": "Total movement Q4 (most active)",
+              "est": 0.27,
+              "lo": 0.23,
+              "hi": 0.32,
+              "dir": "good"
+            },
+            {
+              "label": "Total movement Q3",
+              "est": 0.34,
+              "lo": 0.26,
+              "hi": 0.45,
+              "dir": "good"
+            },
+            {
+              "label": "Light activity Q4 (most)",
+              "est": 0.38,
+              "lo": 0.28,
+              "hi": 0.51,
+              "dir": "good"
+            },
+            {
+              "label": "Total movement Q2",
+              "est": 0.48,
+              "lo": 0.43,
+              "hi": 0.54,
+              "dir": "good"
+            },
+            {
+              "label": "Moderate–vigorous Q4 (most)",
+              "est": 0.52,
+              "lo": 0.43,
+              "hi": 0.61,
+              "dir": "good"
+            },
+            {
+              "label": "Sedentary time Q2",
+              "est": 1.28,
+              "lo": 1.09,
+              "hi": 1.51,
+              "dir": "bad"
+            },
+            {
+              "label": "Sedentary time Q3",
+              "est": 1.71,
+              "lo": 1.36,
+              "hi": 2.15,
+              "dir": "bad"
+            },
+            {
+              "label": "Sedentary time Q4 (most sitting)",
+              "est": 2.63,
+              "lo": 1.94,
+              "hi": 3.56,
+              "dir": "bad"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Psilocybin for Symptoms of Depression: Randomized Trials (BMJ, N = 436)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11062320/",
+    "date": "2024-05-01",
+    "panel": "Psychiatry & Behavioral Meta-Analyses",
+    "source": "Metaxa & Clarke (2024, The BMJ, PMC11062320)",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "7 randomized trials / N = 436 adults (Metaxa & Clarke 2024)",
+    "sourceType": "meta",
+    "topics": [
+      "Psilocybin",
+      "Depression",
+      "Psychiatry"
+    ],
+    "questions": [
+      {
+        "label": "Depression Symptom Improvement vs. Control (Hedges’ g, 95% CI)",
+        "text": "How much does psilocybin reduce depression symptoms compared with placebo or non-psychoactive controls in clinical trials?",
+        "type": "meta",
+        "total": 436,
+        "meta": {
+          "metric": "Hedges' g (95% CI)",
+          "leftLabel": "0.00 (No benefit)",
+          "rightLabel": "Lower depression →",
+          "min": 0,
+          "max": 1.45,
+          "nullVal": 0,
+          "noPlus": true,
+          "verdict": "Significant Drop (g = 0.66)",
+          "tone": "agree",
+          "studies": "7 pooled RCTs (9 reviewed) · N = 436",
+          "design": "Random-effects meta-analysis",
+          "pubBias": "Moderate risk of bias (blinding hard)",
+          "heterogeneity": "Larger in secondary depression/BDI",
+          "plainSummary": "Across 436 adults in 7 randomized trials, psilocybin beat comparator treatments for depression symptoms (g = 0.66, 95% CI [0.46, 0.86]). Gains were larger for secondary depression (e.g., cancer patients) and self-report scales like BDI (both g = 0.88), though blinding limits certainty.",
+          "rows": [
+            {
+              "label": "Secondary depression (subgroup)",
+              "est": 0.88,
+              "lo": 0.42,
+              "hi": 1.33,
+              "dir": "good"
+            },
+            {
+              "label": "Self-report scales / BDI",
+              "est": 0.88,
+              "lo": 0.42,
+              "hi": 1.33,
+              "dir": "good"
+            },
+            {
+              "label": "All pooled RCTs (N = 436)",
+              "est": 0.66,
+              "lo": 0.46,
+              "hi": 0.86,
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Melatonin for Primary Sleep Disorders (19 RCTs, N = 1,683)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3656905/",
+    "date": "2013-05-01",
+    "panel": "Clinical & Medical Meta-Analyses",
+    "source": "Ferracioli-Oda et al. (2013, PLOS ONE, PMC3656905)",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "19 placebo-controlled RCTs / N = 1,683 (Ferracioli-Oda et al. 2013)",
+    "sourceType": "meta",
+    "topics": [
+      "Melatonin",
+      "Sleep",
+      "Insomnia"
+    ],
+    "questions": [
+      {
+        "label": "Weighted Mean Change vs. Placebo (Minutes)",
+        "text": "By how many minutes does melatonin actually help people fall asleep faster and sleep longer?",
+        "type": "meta",
+        "total": 1683,
+        "meta": {
+          "metric": "Change vs. placebo (min, 95% CI)",
+          "leftLabel": "← Shorter latency (faster)",
+          "rightLabel": "More total sleep →",
+          "min": -12,
+          "max": 17,
+          "nullVal": 0,
+          "unit": " min",
+          "verdict": "Modest Gain: −7 min Onset, +8 min Sleep",
+          "tone": "agree",
+          "studies": "19 RCTs · N = 1,683",
+          "design": "Random-effects meta-analysis",
+          "pubBias": "Benefits persist with continued use",
+          "heterogeneity": "Higher dose/duration gave larger shift",
+          "plainSummary": "Melatonin helped people fall asleep 7.06 minutes faster (95% CI [−9.75, −4.37]) and sleep 8.25 minutes longer ([+1.74, +14.75]), with a small boost in sleep quality (SMD = 0.22 [0.12, 0.32]). Effects are modest compared with stronger drugs but side effects are minimal.",
+          "rows": [
+            {
+              "label": "Sleep onset latency (faster)",
+              "est": -7.06,
+              "lo": -9.75,
+              "hi": -4.37,
+              "dir": "good"
+            },
+            {
+              "label": "Total sleep time (longer)",
+              "est": 8.25,
+              "lo": 1.74,
+              "hi": 14.75,
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "CBT-I (Cognitive Behavioral Therapy) for Chronic Insomnia (20 RCTs, N = 1,162)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26054060/",
+    "date": "2015-08-01",
+    "panel": "Psychiatry & Behavioral Meta-Analyses",
+    "source": "Trauer et al. (2015, Annals of Internal Medicine, PMID 26054060)",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "20 face-to-face CBT-I RCTs / N = 1,162 (Trauer et al. 2015)",
+    "sourceType": "meta",
+    "topics": [
+      "Insomnia",
+      "CBT-I",
+      "Sleep"
+    ],
+    "questions": [
+      {
+        "label": "Overnight Sleep-Diary Changes vs. Inactive Control (Minutes, 95% CI)",
+        "text": "How much faster do adults with chronic insomnia fall asleep and stay asleep after CBT-I without pills?",
+        "type": "meta",
+        "total": 1162,
+        "meta": {
+          "metric": "Change (minutes, 95% CI)",
+          "leftLabel": "← Less time awake (better)",
+          "rightLabel": "More total sleep →",
+          "min": -40,
+          "max": 20,
+          "nullVal": 0,
+          "unit": " min",
+          "verdict": "−26 min Awake · −19 min Onset",
+          "tone": "strong-agree",
+          "studies": "20 RCTs · N = 1,162 adults",
+          "design": "Random-effects meta-analysis",
+          "pubBias": "No adverse events reported",
+          "heterogeneity": "Sleep efficiency +9.91% [8.09, 11.73]",
+          "plainSummary": "First-line CBT-I cut time awake during the night by 26 minutes and time to fall asleep by 19 minutes, while boosting sleep efficiency by +9.91 percentage points. Total sleep time barely changed at post-treatment (+7.61 min, crossing zero) because sleep-restriction therapy consolidates sleep first.",
+          "rows": [
+            {
+              "label": "Wake after sleep onset (less awake)",
+              "est": -26,
+              "lo": -36.52,
+              "hi": -15.48,
+              "dir": "good"
+            },
+            {
+              "label": "Sleep onset latency (faster sleep)",
+              "est": -19.03,
+              "lo": -23.93,
+              "hi": -14.12,
+              "dir": "good"
+            },
+            {
+              "label": "Total sleep time",
+              "est": 7.61,
+              "lo": -0.51,
+              "hi": 15.74,
+              "dir": "null"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Creatine Supplementation & Cognitive Function in Adults (16 RCTs, N = 492)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11275561/",
+    "date": "2024-07-01",
+    "panel": "Nutrition & Lifestyle Meta-Analyses",
+    "source": "Xu et al. (2024, Frontiers in Nutrition, PMC11275561)",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "16 RCTs / N = 492 adults (Xu et al. 2024)",
+    "sourceType": "meta",
+    "topics": [
+      "Creatine",
+      "Cognition",
+      "Memory"
+    ],
+    "questions": [
+      {
+        "label": "Memory Accuracy Gain (SMD, 95% CI; Positive = Better)",
+        "text": "Does creatine monohydrate improve adult memory performance?",
+        "type": "meta",
+        "total": 492,
+        "meta": {
+          "metric": "SMD (95% CI)",
+          "leftLabel": "0.00 (No gain)",
+          "rightLabel": "Better memory →",
+          "min": -0.1,
+          "max": 0.6,
+          "nullVal": 0,
+          "noPlus": true,
+          "verdict": "Memory Boost (SMD = 0.31)",
+          "tone": "agree",
+          "studies": "16 RCTs · N = 492",
+          "design": "PRISMA 2020 meta-analysis",
+          "pubBias": "No significant publication bias",
+          "heterogeneity": "GRADE: Moderate for memory",
+          "plainSummary": "Creatine improved memory moderately (SMD = 0.31, 95% CI [0.18, 0.44]; moderate certainty) while overall cognition and executive function showed no significant gain. Benefits skewed stronger in adults aged 18–60, females, and patients with health conditions.",
+          "rows": [
+            {
+              "label": "Memory performance (higher = better)",
+              "est": 0.31,
+              "lo": 0.18,
+              "hi": 0.44,
+              "dir": "good"
+            }
+          ]
+        }
+      },
+      {
+        "label": "Response-Time Tasks (SMD, 95% CI; Negative = Faster)",
+        "text": "Does creatine speed up attention and information-processing reaction times?",
+        "type": "meta",
+        "total": 492,
+        "meta": {
+          "metric": "SMD (95% CI)",
+          "leftLabel": "← Faster response time",
+          "rightLabel": "Slower →",
+          "min": -1.1,
+          "max": 0.15,
+          "nullVal": 0,
+          "verdict": "Faster Speed & Attention (Low Certainty)",
+          "tone": "agree",
+          "studies": "16 RCTs · N = 492",
+          "design": "Random-effects meta-analysis",
+          "pubBias": "Low certainty (GRADE)",
+          "heterogeneity": "Age 18–60 strongest",
+          "plainSummary": "Negative values mean faster reaction times: creatine shortened processing-speed time (SMD = −0.51) and attention time (SMD = −0.31), though GRADE rated both low certainty pending larger trials.",
+          "rows": [
+            {
+              "label": "Processing speed time (faster)",
+              "est": -0.51,
+              "lo": -1.01,
+              "hi": -0.01,
+              "dir": "good"
+            },
+            {
+              "label": "Attention response time (faster)",
+              "est": -0.31,
+              "lo": -0.58,
+              "hi": -0.03,
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Vitamin D to Prevent Acute Respiratory Infections (43 RCTs, N = 48,488)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33798465/",
+    "date": "2021-05-01",
+    "panel": "Clinical & Medical Meta-Analyses",
+    "source": "Jolliffe et al. (2021, Lancet Diabetes & Endocrinology, PMID 33798465)",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "43 double-blind RCTs / N = 48,488 (Jolliffe et al. 2021)",
+    "sourceType": "meta",
+    "topics": [
+      "Vitamin D",
+      "Respiratory Infection",
+      "Prevention"
+    ],
+    "questions": [
+      {
+        "label": "Odds Ratio of ≥1 Acute Respiratory Infection vs. Placebo (95% CI)",
+        "text": "Does vitamin D supplementation actually lower the odds of catching colds or respiratory infections?",
+        "type": "meta",
+        "total": 48488,
+        "meta": {
+          "metric": "Odds Ratio (95% CI, log)",
+          "leftLabel": "← Lower infection odds",
+          "rightLabel": "Higher odds →",
+          "min": 0.5,
+          "max": 1.15,
+          "nullVal": 1,
+          "logScale": true,
+          "verdict": "Small Drop Overall (OR = 0.92)",
+          "tone": "agree",
+          "studies": "46 eligible (37 pooled) · N = 48,488",
+          "design": "Random-effects RCT meta-analysis",
+          "pubBias": "Low risk of bias in 40/43 trials",
+          "heterogeneity": "Daily 400–1000 IU strongest",
+          "plainSummary": "Overall, vitamin D slightly lowered infection odds (61.3% vs. 62.3% placebo; OR = 0.92, 95% CI [0.86, 0.99]) with no rise in serious adverse events (OR 0.97). Protection looked strongest in daily dosing (OR 0.78), 400–1,000 IU/day (0.70), trials ≤12 months (0.82), and ages 1–16 (0.71).",
+          "rows": [
+            {
+              "label": "Daily 400–1,000 IU (10 trials)",
+              "est": 0.7,
+              "lo": 0.55,
+              "hi": 0.89,
+              "dir": "good"
+            },
+            {
+              "label": "Ages 1–16 years (15 trials)",
+              "est": 0.71,
+              "lo": 0.57,
+              "hi": 0.9,
+              "dir": "good"
+            },
+            {
+              "label": "Daily dosing regimen (19 trials)",
+              "est": 0.78,
+              "lo": 0.65,
+              "hi": 0.94,
+              "dir": "good"
+            },
+            {
+              "label": "Duration ≤12 months (29 trials)",
+              "est": 0.82,
+              "lo": 0.72,
+              "hi": 0.93,
+              "dir": "good"
+            },
+            {
+              "label": "Overall ARI risk (37 trials)",
+              "est": 0.92,
+              "lo": 0.86,
+              "hi": 0.99,
+              "dir": "good"
+            },
+            {
+              "label": "Serious adverse events (36 trials)",
+              "est": 0.97,
+              "lo": 0.86,
+              "hi": 1.07,
+              "dir": "null"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Proximity to Failure (RIR): Strength Gains vs. Muscle Growth (Meta-Regression)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38970765/",
+    "date": "2024-09-01",
+    "panel": "Sports & Exercise Meta-Analyses",
+    "source": "Robinson et al. (2024, Sports Medicine, PMID 38970765)",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "multilevel meta-regression studies on estimated RIR (Robinson et al. 2024)",
+    "sourceType": "meta",
+    "topics": [
+      "Strength Training",
+      "Hypertrophy",
+      "Failure Training"
+    ],
+    "questions": [
+      {
+        "label": "Continuous Repetitions-in-Reserve (RIR) Dose–Response",
+        "text": "Do you need to lift close to muscular failure to maximize strength versus muscle size?",
+        "type": "evidence",
+        "total": 40,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Multilevel Meta-Regression (RIR)",
+          "scoreText": "Hypertrophy Benefits · Strength Insensitive",
+          "verdict": "Train Closer for Size, Not Strength",
+          "tone": "agree",
+          "summary": "Strength gains stayed similar across a wide RIR range (null slope), while muscle growth increased steadily as sets stopped closer to failure.",
+          "metaRight": "Robinson et al. 2024 · Sports Med."
+        },
+        "plainSummary": "Across continuous multilevel meta-regressions adjusting for load and volume, strength gains were insensitive to how many reps you left in the tank (confidence intervals included zero). By contrast, muscle hypertrophy rose reliably as sets ended closer to failure—though the authors note RIR was estimated rather than directly measured."
+      }
+    ]
+  },
+  {
+    "title": "Oral GLP-1 Receptor Agonists for Weight Loss Without Diabetes (8 RCTs, N = 5,774)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13834406/",
+    "date": "2026-11-01",
+    "panel": "Clinical & Medical Meta-Analyses",
+    "source": "Clinical Medicine Insights: Endocrinology (Nov 2026, PMC13834406)",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "8 double-blind RCTs / N = 5,774 adults (PMC13834406)",
+    "sourceType": "meta",
+    "topics": [
+      "GLP-1",
+      "Weight Loss",
+      "Obesity"
+    ],
+    "questions": [
+      {
+        "label": "Weight-Loss Success vs. GI Side-Effect Risk Ratios (95% CI, log)",
+        "text": "How effective and tolerable are pill-form oral GLP-1 drugs for weight loss in adults without diabetes?",
+        "type": "meta",
+        "total": 5774,
+        "meta": {
+          "metric": "Relative Risk (95% CI, log)",
+          "leftLabel": "← Lower than placebo",
+          "rightLabel": "Higher than placebo →",
+          "min": 0.9,
+          "max": 13,
+          "nullVal": 1,
+          "logScale": true,
+          "verdict": "−11.1% Body Weight · Higher GI Dropouts",
+          "tone": "agree",
+          "studies": "8 double-blind RCTs · N = 5,774",
+          "design": "Random-effects pairwise meta-analysis",
+          "pubBias": "Short-to-medium trial durations",
+          "heterogeneity": "Long-term durability still pending",
+          "plainSummary": "Compared with placebo, oral GLP-1 pills reduced body weight by 11.06% (95% CI [−12.33%, −9.79%]) and tripled odds of losing ≥5% weight (RR 3.09). Gastrointestinal side effects (RR 1.72) and stopping treatment due to GI issues (RR 4.28) were notably higher.",
+          "rows": [
+            {
+              "label": "Achieving ≥5% weight loss",
+              "est": 3.09,
+              "lo": 2.31,
+              "hi": 4.13,
+              "dir": "good"
+            },
+            {
+              "label": "GI adverse events",
+              "est": 1.72,
+              "lo": 1.42,
+              "hi": 2.09,
+              "dir": "bad"
+            },
+            {
+              "label": "GI-related discontinuation",
+              "est": 4.28,
+              "lo": 1.57,
+              "hi": 11.69,
+              "dir": "bad"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Ashwagandha Supplements for Cortisol, Stress & Anxiety (15 RCTs, N = 873)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12242034/",
+    "date": "2025-06-01",
+    "panel": "Nutrition & Lifestyle Meta-Analyses",
+    "source": "BJPsych Open (Jun 2025, PMC12242034)",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "15 RCTs / N = 873 stressed adults (PMC12242034)",
+    "sourceType": "meta",
+    "topics": [
+      "Ashwagandha",
+      "Stress",
+      "Anxiety"
+    ],
+    "questions": [
+      {
+        "label": "Mean Scale Differences vs. Placebo (95% CI; Negative = Lower Stress/Anxiety)",
+        "text": "Do ashwagandha supplements reduce cortisol, anxiety, and perceived stress compared with placebo in adults?",
+        "type": "meta",
+        "total": 873,
+        "meta": {
+          "metric": "Scale mean diff μ (95% CI)",
+          "leftLabel": "← Lower score vs. placebo",
+          "rightLabel": "Higher score →",
+          "min": -8.5,
+          "max": 2.5,
+          "nullVal": 0,
+          "verdict": "Cuts Stress, Anxiety & Cortisol",
+          "tone": "agree",
+          "studies": "15 RCTs · N = 873 adults",
+          "design": "Random-effects meta-analysis (metafor)",
+          "pubBias": "Small trials; varied doses",
+          "heterogeneity": "Quality of life null (crosses 0)",
+          "plainSummary": "At 8 weeks, ashwagandha lowered Perceived Stress Scale scores (μ = −4.88), Hamilton Anxiety scores (−3.52), and cortisol levels (−2.36) versus placebo. Overall quality-of-life scores showed no significant improvement (μ = −1.76, crossing zero).",
+          "rows": [
+            {
+              "label": "Perceived Stress Scale (PSS, 8 wk)",
+              "est": -4.88,
+              "lo": -7.84,
+              "hi": -1.91,
+              "dir": "good"
+            },
+            {
+              "label": "Anxiety scale (HAM-A, 8 wk)",
+              "est": -3.52,
+              "lo": -6,
+              "hi": -1.04,
+              "dir": "good"
+            },
+            {
+              "label": "Cortisol levels (8 wk)",
+              "est": -2.36,
+              "lo": -3.26,
+              "hi": -1.46,
+              "dir": "good"
+            },
+            {
+              "label": "Quality of life (n.s.)",
+              "est": -1.76,
+              "lo": -5.61,
+              "hi": 2.09,
+              "dir": "null"
+            },
+            {
+              "label": "Anxiety scale (HAM-A, earlier)",
+              "est": -1.55,
+              "lo": -2.45,
+              "hi": -0.65,
+              "dir": "good"
+            }
+          ]
+        }
       }
     ]
   }
