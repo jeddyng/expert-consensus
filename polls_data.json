@@ -107668,7 +107668,7 @@
     "source": "Sackett, Zhang, Berry & Lievens (2022, Journal of Applied Psychology, PMID 34968080)",
     "panel": "I/O Psychology (Sackett & Selection Panels)",
     "discipline": "Psychology & Behavioral Science",
-    "cohort": "I/O meta-analytic methodology researchers",
+    "cohort": "re-analyzed personnel selection meta-analyses (Sackett et al. 2022)",
     "sourceType": "meta",
     "consensusShift": true,
     "date": "November 1, 2022",
@@ -107679,99 +107679,68 @@
     ],
     "questions": [
       {
-        "label": "Structured employment interviews · Revised Operational Validity (r)",
-        "text": "Recalculated criterion-related validity estimate after fixing range-restriction overcorrection (#1 ranked; Sackett et al. 2022).",
-        "type": "rating",
+        "label": "Revised Operational Validities vs. Legacy Estimates (r)",
+        "text": "After fixing systematic range-restriction overcorrection across five classical methods, how strongly do major hiring assessments predict job performance?",
+        "type": "meta",
         "total": 100,
-        "rating": {
-          "mean": 0.42,
+        "meta": {
+          "verdict": "Structured Interviews #1; Validities Drop .10–.20",
+          "tone": "agree",
+          "metric": "Operational Validity (r)",
           "min": 0,
           "max": 0.6,
-          "mid": 0.3,
-          "minLabel": "r = 0.00",
-          "midLabel": "0.30 Moderate",
-          "maxLabel": "0.60 Strong Validity",
-          "maj": "r = 0.42"
-        }
-      },
-      {
-        "label": "Job knowledge tests · Revised Operational Validity (r)",
-        "text": "Recalculated criterion-related validity estimate after fixing range-restriction overcorrection (superseding legacy .50+ estimates; Sackett et al. 2022).",
-        "type": "rating",
-        "total": 100,
-        "rating": {
-          "mean": 0.4,
-          "min": 0,
-          "max": 0.6,
-          "mid": 0.3,
-          "minLabel": "r = 0.00",
-          "midLabel": "0.30 Moderate",
-          "maxLabel": "0.60 Strong Validity",
-          "maj": "r = 0.40"
-        }
-      },
-      {
-        "label": "Integrity tests · Revised Operational Validity (r)",
-        "text": "Recalculated criterion-related validity estimate after fixing range-restriction overcorrection (superseding legacy .50+ estimates; Sackett et al. 2022).",
-        "type": "rating",
-        "total": 100,
-        "rating": {
-          "mean": 0.4,
-          "min": 0,
-          "max": 0.6,
-          "mid": 0.3,
-          "minLabel": "r = 0.00",
-          "midLabel": "0.30 Moderate",
-          "maxLabel": "0.60 Strong Validity",
-          "maj": "r = 0.40"
-        }
-      },
-      {
-        "label": "Work sample tests · Revised Operational Validity (r)",
-        "text": "Recalculated criterion-related validity estimate after fixing range-restriction overcorrection (superseding legacy .50+ estimates; Sackett et al. 2022).",
-        "type": "rating",
-        "total": 100,
-        "rating": {
-          "mean": 0.33,
-          "min": 0,
-          "max": 0.6,
-          "mid": 0.3,
-          "minLabel": "r = 0.00",
-          "midLabel": "0.30 Moderate",
-          "maxLabel": "0.60 Strong Validity",
-          "maj": "r = 0.33"
-        }
-      },
-      {
-        "label": "General cognitive ability (GCA) tests · Revised Operational Validity (r)",
-        "text": "Recalculated criterion-related validity estimate after fixing range-restriction overcorrection (revised down from ~.51; Sackett et al. 2022).",
-        "type": "rating",
-        "total": 100,
-        "rating": {
-          "mean": 0.31,
-          "min": 0,
-          "max": 0.6,
-          "mid": 0.3,
-          "minLabel": "r = 0.00",
-          "midLabel": "0.30 Moderate",
-          "maxLabel": "0.60 Strong Validity",
-          "maj": "r = 0.31"
-        }
-      },
-      {
-        "label": "Methodological Shift · Artifact-Distribution Overcorrection",
-        "text": "Do all five classical range-restriction artifact-distribution correction methods systematically inflate selection validities?",
-        "type": "evidence",
-        "total": 100,
-        "evidence": {
-          "display": "verdict",
-          "barPct": null,
-          "metric": "Validity Revision Delta",
-          "scoreText": "-0.10 to -0.20 r Lower",
-          "verdict": "Structured Interviews #1; Validities Lower Than Legacy",
-          "tone": "disagree",
-          "summary": "Legacy corrections inflated r by .10–.20 points; structured interviews lead at r≈.42 while GCA falls to r≈.31.",
-          "metaRight": "Sackett et al. 2022 · J. Appl. Psychol."
+          "nullVal": 0,
+          "noPlus": true,
+          "leftLabel": "0.00 (No prediction)",
+          "rightLabel": "0.60 (Strong prediction) →",
+          "studies": "Re-analysis of selection meta-analyses",
+          "design": "Range-restriction audit",
+          "pubBias": "Fixed artifact overcorrection",
+          "plainSummary": "Legacy hiring charts inflated test scores by 0.10 to 0.20 points because they over-corrected for range restriction. Once fixed, structured interviews rank #1 (r = 0.42), job knowledge tests rank #2 (r = 0.40), and empirically keyed biodata ranks #3 (r = 0.38). Work samples (0.33), integrity tests (0.31), and general cognitive ability tests (0.31) remain useful but are weaker than older textbooks claimed.",
+          "rows": [
+            {
+              "label": "Structured employment interviews",
+              "est": 0.42,
+              "dir": "good",
+              "valText": "r = 0.42 (point)"
+            },
+            {
+              "label": "Job knowledge tests",
+              "est": 0.4,
+              "dir": "good",
+              "valText": "r = 0.40 (point)"
+            },
+            {
+              "label": "Biodata (empirically keyed)",
+              "est": 0.38,
+              "dir": "good",
+              "valText": "r = 0.38 (point)"
+            },
+            {
+              "label": "Work sample tests",
+              "est": 0.33,
+              "dir": "good",
+              "valText": "r = 0.33 (down from 0.54)"
+            },
+            {
+              "label": "Integrity tests",
+              "est": 0.31,
+              "dir": "good",
+              "valText": "r = 0.31 (down from 0.41)"
+            },
+            {
+              "label": "General cognitive ability (GMA)",
+              "est": 0.31,
+              "dir": "neutral",
+              "valText": "r = 0.31 (down from 0.51)"
+            },
+            {
+              "label": "Conscientiousness (personality)",
+              "est": 0.19,
+              "dir": "neutral",
+              "valText": "r = 0.19 (point)"
+            }
+          ]
         },
         "quotes": []
       }
@@ -108037,7 +108006,7 @@
     "source": "Masi et al. (2011, Personality and Social Psychology Review, PMC3865701, 20 RCTs)",
     "panel": "Loneliness & Social Isolation Delphi",
     "discipline": "Psychology & Behavioral Science",
-    "cohort": "randomized loneliness-intervention trials (Masi et al. meta-analysis)",
+    "cohort": "20 randomized loneliness-intervention trials (Masi et al. 2011 meta-analysis)",
     "sourceType": "meta",
     "date": "January 1, 2011",
     "topics": [
@@ -119299,7 +119268,7 @@
     "date": "November 1, 2021",
     "panel": "Macroeconomic Meta-Analyses",
     "discipline": "Economics",
-    "cohort": "Meta-analysis of 48 primary empirical studies (826 debt-growth estimates)",
+    "cohort": "48 primary empirical studies (826 public-debt/growth estimates)",
     "source": "Heimberger (2021/2023, wiiw WP 211 / J. Econ. Surveys, 48 Studies / 826 Estimates)",
     "sourceType": "meta",
     "topics": [
@@ -119368,7 +119337,7 @@
     "date": "March 1, 2019",
     "panel": "Political Psychology Meta-Analyses",
     "discipline": "Psychology & Behavioral Science",
-    "cohort": "Ditto et al. meta-analysis (k = 51 studies, N > 18,000) vs. Jost et al. cross-national reviews",
+    "cohort": "Ditto et al. (2019) meta-analysis (k = 51, N > 18,000) vs. Jost et al. reviews",
     "source": "Ditto et al. (2019, Persp. Psychol. Sci., N > 18,000) vs. Jost et al. (2018, Curr. Opin. Psych.)",
     "sourceType": "meta",
     "topics": [
@@ -119700,7 +119669,7 @@
     "date": "December 9, 2024",
     "panel": "Habit Formation Behavioral Science",
     "discipline": "Psychology & Behavioral Science",
-    "cohort": "20 health-behavior habit intervention studies (N = 2,601, mean age 21.5–73.5 yrs)",
+    "cohort": "20 health-behavior habit intervention studies (N = 2,601)",
     "source": "Singh, Murphy, Maher & Smith (2024, Healthcare, 20 Studies / N = 2,601)",
     "sourceType": "meta",
     "topics": [
@@ -135376,6 +135345,4200 @@
             }
           ]
         }
+      }
+    ]
+  },
+  {
+    "title": "The Standard Errors of Persistence: Spatial-Noise Audit of 27 Historical Persistence Papers",
+    "url": "https://www.ucd.ie/economics/t4media/WP19_13.pdf",
+    "source": "Morgan Kelly (2019, UCD Centre for Economic Research WP19/13; 27 Papers)",
+    "panel": "Economic History & Cliometrics Audits",
+    "discipline": "Economics",
+    "cohort": "27 landmark historical persistence studies audited with spatial noise simulations",
+    "sourceType": "clearinghouse",
+    "consensusShift": true,
+    "date": "June 1, 2019",
+    "topics": [
+      "Economic History",
+      "Colonialism",
+      "Metascience"
+    ],
+    "questions": [
+      {
+        "label": "False-Positive Rate When Outcome Is Pure Spatial Noise (p < 0.05 Share)",
+        "text": "Under severe spatial autocorrelation, if you replace the modern outcome (e.g., GDP or trust) with random smooth spatial noise, how often does each landmark persistence study still look \"significant\" at p < 0.05?",
+        "type": "meta",
+        "total": 27,
+        "meta": {
+          "verdict": "Severe Spatial False-Positive Risk in ~3/4 of Papers",
+          "tone": "disagree",
+          "metric": "Noise p < 0.05 Rate (Table A1–A3)",
+          "min": 0,
+          "max": 1,
+          "nullVal": 0.05,
+          "noPlus": true,
+          "leftLabel": "0.05 (Expected false-positive rate)",
+          "rightLabel": "1.00 (Almost always spurious) →",
+          "studies": "27 persistence papers (Tables A1–A3)",
+          "design": "Spatial-noise placebo audit",
+          "pubBias": "Tests spatial autocorrelation",
+          "plainSummary": "If a statistical test is properly calibrated, random noise should pass p < 0.05 only 5% of the time (0.05). In Morgan Kelly's 2019 audit, many famous persistence papers triggered false hits 30% to 74% of the time on smooth spatial noise. Classic colonial papers with lower spatial clustering—such as Nunn's slave trade (0.12) and Scramble for Africa borders (0.05)—held up far better than European regional papers like Caicedo's Missions (0.74).",
+          "rows": [
+            {
+              "label": "Michalopoulos & Papaioannou: Scramble (10°)",
+              "est": 0.05,
+              "dir": "good",
+              "valText": "5% (at target 0.05)"
+            },
+            {
+              "label": "La Porta et al.: Law & Finance (30°)",
+              "est": 0.12,
+              "dir": "good",
+              "valText": "12% false-positive rate"
+            },
+            {
+              "label": "Nunn: Africa's Slave Trades (10°)",
+              "est": 0.12,
+              "dir": "good",
+              "valText": "12% false-positive rate"
+            },
+            {
+              "label": "AJR: Reversal of Fortune (30°)",
+              "est": 0.21,
+              "dir": "neutral",
+              "valText": "21% false-positive rate"
+            },
+            {
+              "label": "AJR: Colonial Origins (30°)",
+              "est": 0.3,
+              "dir": "bad",
+              "valText": "30% false-positive rate"
+            },
+            {
+              "label": "Nunn & Wantchekon: Mistrust (10°)",
+              "est": 0.43,
+              "dir": "bad",
+              "valText": "43% false-positive rate"
+            },
+            {
+              "label": "Banerjee & Iyer: Colonial Land (8°)",
+              "est": 0.46,
+              "dir": "bad",
+              "valText": "46% false-positive rate"
+            },
+            {
+              "label": "Ashraf & Galor: Out of Africa (30°)",
+              "est": 0.55,
+              "dir": "bad",
+              "valText": "55% false-positive rate"
+            },
+            {
+              "label": "Becker & Woessmann: Weber (3°)",
+              "est": 0.66,
+              "dir": "bad",
+              "valText": "66% false-positive rate"
+            },
+            {
+              "label": "Caicedo: The Mission (3°)",
+              "est": 0.71,
+              "dir": "bad",
+              "valText": "71% false-positive rate"
+            }
+          ]
+        },
+        "quotes": []
+      },
+      {
+        "label": "Noise Replacing the Historical Variable (Noise Beats Original Share)",
+        "text": "When the original colonial or historical variable is replaced by random spatial noise (mid-range correlation), how often does pure noise fit the data BETTER than the real history variable?",
+        "type": "evidence",
+        "total": 27,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Noise Outperforms Real Predictor (Tables A1–A3)",
+          "scoreText": "0% (AJR/Nunn) up to 50% (Caicedo)",
+          "verdict": "Mixed Robustness Across Colonial vs. Regional Papers",
+          "tone": "mixed",
+          "summary": "Noise beat AJR Colonial Origins 0% of the time and Nunn's slave trade 1% (at 20°), but beat Banerjee-Iyer 24%, Becker-Woessmann 41%, and Caicedo 50%.",
+          "metaRight": "Kelly 2019 · WP19/13 Tables A1–A3"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "The Colonial Origins of Comparative Development (64 Former Colonies, Table 4)",
+    "url": "https://economics.mit.edu/sites/default/files/publications/colonial-origins-of-comparative-development.pdf",
+    "source": "Acemoglu, Johnson & Robinson (2001, American Economic Review, 91(5): 1369–1401)",
+    "panel": "Economic History & Cliometrics Audits",
+    "discipline": "Economics",
+    "cohort": "64 former European colonies (Table 4 cross-country regressions)",
+    "sourceType": "clearinghouse",
+    "consensusShift": false,
+    "date": "December 1, 2001",
+    "topics": [
+      "Colonialism",
+      "Institutions",
+      "Economic History"
+    ],
+    "questions": [
+      {
+        "label": "Table 4 · Effect of Property-Rights Institutions on Log 1995 GDP per Capita",
+        "text": "In former European colonies, how much does a 1-point gain in protection against expropriation (0–10 scale) raise log GDP per capita when instrumented with historical European settler mortality?",
+        "type": "meta",
+        "total": 64,
+        "meta": {
+          "verdict": "Large Positive IV Institutional Effect (Table 4)",
+          "tone": "strong-agree",
+          "metric": "Log GDP Effect per +1 Inst. Point (β, SE)",
+          "min": 0,
+          "max": 1.5,
+          "nullVal": 0,
+          "noPlus": true,
+          "leftLabel": "0.0 (No effect)",
+          "rightLabel": "1.5 log pts (Huge income gain) →",
+          "studies": "64 former colonies (base sample)",
+          "design": "2SLS instrumental variable (Table 4)",
+          "pubBias": "Disputed by Albouy 2012 (see audit)",
+          "plainSummary": "Using historical European settler mortality as an instrumental variable, Acemoglu, Johnson, and Robinson estimate that a 1-point improvement in property-rights protection multiplies long-run income sharply (2SLS β = 0.94 vs. OLS β = 0.52). The result remains large without Neo-Europes (1.28) or Africa (0.58) and with continent dummies (0.98). Later critics (see Albouy 2012) challenged the underlying mortality data.",
+          "rows": [
+            {
+              "label": "OLS baseline (col. 1, N=64)",
+              "est": 0.52,
+              "dir": "good",
+              "valText": "β = 0.52 (SE 0.06)"
+            },
+            {
+              "label": "2SLS without Africa (col. 5, N=37)",
+              "est": 0.58,
+              "dir": "good",
+              "valText": "β = 0.58 (SE 0.10)"
+            },
+            {
+              "label": "2SLS base sample (col. 1, N=64)",
+              "est": 0.94,
+              "dir": "good",
+              "valText": "β = 0.94 (SE 0.16)"
+            },
+            {
+              "label": "2SLS + continent dummies (col. 7, N=64)",
+              "est": 0.98,
+              "dir": "good",
+              "valText": "β = 0.98 (SE 0.30)"
+            },
+            {
+              "label": "2SLS + latitude control (col. 2, N=64)",
+              "est": 1,
+              "dir": "good",
+              "valText": "β = 1.00 (SE 0.22)"
+            },
+            {
+              "label": "2SLS without Neo-Europes (col. 3, N=60)",
+              "est": 1.28,
+              "dir": "good",
+              "valText": "β = 1.28 (SE 0.36)"
+            }
+          ]
+        },
+        "quotes": []
+      },
+      {
+        "label": "First Stage · Log Settler Mortality Predicting Expropriation Protection",
+        "text": "Did higher historical European settler mortality predict weaker modern property-rights institutions in the first-stage regression?",
+        "type": "evidence",
+        "total": 64,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "First-Stage Slope (Panel B, Table 4)",
+          "scoreText": "β = -0.61 (SE 0.13, R² = 0.27)",
+          "verdict": "Strong Inverse Link in Original Data",
+          "tone": "agree",
+          "summary": "In the base 64-colony sample, higher log settler mortality predicts weaker property-rights protection (-0.61, SE 0.13); R² = 0.47 excluding Africa.",
+          "metaRight": "AJR 2001 · Table 4 Panel B"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Settler Mortality Data Audit: Comment on Colonial Origins (Albouy 2012)",
+    "url": "https://www.aeaweb.org/articles?id=10.1257/aer.102.6.3059",
+    "source": "David Y. Albouy (2012, American Economic Review, 102(6): 3059–3076)",
+    "panel": "Economic History & Cliometrics Audits",
+    "discipline": "Economics",
+    "cohort": "re-audit of AJR 2001 64-colony settler mortality dataset (36 conjectured)",
+    "sourceType": "clearinghouse",
+    "consensusShift": true,
+    "date": "October 1, 2012",
+    "topics": [
+      "Colonialism",
+      "Institutions",
+      "Economic History"
+    ],
+    "questions": [
+      {
+        "label": "Data Coding Audit · Conjectured & Incomparable Mortality Rates",
+        "text": "How reliable is the historical European settler mortality dataset used to establish the causal \"colonial origins\" theory of economic development?",
+        "type": "evidence",
+        "total": 64,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Share of Sample With Borrowed Rates",
+          "scoreText": "36 of 64 Colonies (56.3%)",
+          "verdict": "Substantial Coding Inconsistencies Found",
+          "tone": "disagree",
+          "summary": "36 of 64 colonies used mortality rates borrowed from other regions, mixing peacetime troops with soldiers on campaign and biasing the instrument.",
+          "metaRight": "Albouy 2012 · AER 102(6)"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Weak-Instrument Robustness · Does First Stage Survive Source Controls?",
+        "text": "When regressions control for whether mortality rates came from peacetime barracks, active campaigns, or African laborers, does the settler-mortality IV stay strong?",
+        "type": "evidence",
+        "total": 64,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "First-Stage F-Statistic & Confidence Sets",
+          "scoreText": "Weak Instrument / Wide Unbounded CIs",
+          "verdict": "Results Sensitive to Sample Corrections",
+          "tone": "mixed",
+          "summary": "Adding mortality-source controls or dropping conjectured countries weakens the first stage sharply, producing wide weak-instrument-robust confidence sets.",
+          "metaRight": "Albouy 2012 · AER Comment"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Reversal of Fortune: Pre-1500 Prosperity vs. Modern Income Among Former Colonies",
+    "url": "https://economics.mit.edu/sites/default/files/publications/reversal-of-fortune.pdf",
+    "source": "Acemoglu, Johnson & Robinson (2002, Quarterly Journal of Economics, 117(4): 1231–1294)",
+    "panel": "Economic History & Cliometrics Audits",
+    "discipline": "Economics",
+    "cohort": "41–91 former European colonies (1500 vs. 1995 descriptive comparison, Table I)",
+    "sourceType": "clearinghouse",
+    "consensusShift": false,
+    "date": "November 1, 2002",
+    "topics": [
+      "Colonialism",
+      "Economic History",
+      "Institutions"
+    ],
+    "questions": [
+      {
+        "label": "Table I · Below-Median vs. Above-Median 1500 Urbanization (Former Colonies)",
+        "text": "Among former European colonies, how did regions that were POOR (sparsely urbanized) in 1500 compare to regions that were RICH (heavily urbanized) in 1500 by 1995?",
+        "type": "rating",
+        "total": 41,
+        "rating": {
+          "mean": 8.45,
+          "min": 5,
+          "max": 10,
+          "mid": 7.5,
+          "minLabel": "5.0 Log GDP (~$148)",
+          "midLabel": "7.5 (~$1,800)",
+          "maxLabel": "10.0 Log GDP (~$22,000)",
+          "badgeLabel": "Poor-1500 Now Richer (8.8 vs. 8.1)",
+          "footerLabel": "Table I: 1995 Log GDP/capita (PPP) — 41 former colonies",
+          "groups": [
+            {
+              "label": "Below median urbanization in 1500 (n=21; e.g. US, Aus, Can)",
+              "mean": 8.8
+            },
+            {
+              "label": "Above median urbanization in 1500 (n=20; e.g. Mughal, Inca)",
+              "mean": 8.1
+            }
+          ]
+        },
+        "plainSummary": "Former colonies that were poor and sparsely populated in 1500 averaged higher income by 1995 (log GDP 8.8 vs. 8.1). In 1900, European settlement share was 5 times larger in those formerly poor colonies (30.5% vs. 6.0%), supporting an institutional reversal rather than fixed geography.",
+        "quotes": []
+      },
+      {
+        "label": "Mechanism Check · European Settlements (1900) & Constraints at Independence",
+        "text": "How did European settlement intensity in 1900 and early executive constraints differ between colonies below vs. above median 1500 urbanization?",
+        "type": "evidence",
+        "total": 41,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Table I Institutional Reversal Indicators",
+          "scoreText": "30.5% vs. 6.0% Settlers; Exec 3.8 vs. 2.8",
+          "verdict": "Institutional Reversal Tracked Settlement",
+          "tone": "agree",
+          "summary": "Colonies below median 1500 urbanization had 30.5% European settlement in 1900 (vs. 6.0%), higher expropriation protection (7.5 vs. 6.3) and constraints (3.8 vs. 2.8).",
+          "metaRight": "AJR 2002 · QJE Table I"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Legal Origin or Colonial History? Disentangling Common Law vs. Colonizer Identity",
+    "url": "https://academic.oup.com/jla/article/3/2/379/9462666",
+    "source": "Klerman, Mahoney, Spamann & Weinstein (2011, Journal of Legal Analysis, 3(2): 379–409)",
+    "panel": "Economic History & Cliometrics Audits",
+    "discipline": "Economics",
+    "cohort": "re-analysis of LLSV 49-country legal-origin & former-colony sample",
+    "sourceType": "clearinghouse",
+    "consensusShift": true,
+    "date": "December 1, 2011",
+    "topics": [
+      "Colonialism",
+      "Legal Origins",
+      "Economic History"
+    ],
+    "questions": [
+      {
+        "label": "GDP Growth Test · Legal System (Common vs. Civil Law) vs. Colonizer Identity",
+        "text": "Do former British colonies grow faster because of British common-law legal origins, or because of broader non-legal colonial policies (such as education and administration)?",
+        "type": "evidence",
+        "total": 49,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "LLSV Sample Disentanglement Test",
+          "scoreText": "Common-Law Growth Edge Disappears",
+          "verdict": "Colonial Policy Beats Legal Origin for Growth",
+          "tone": "disagree",
+          "summary": "Once regressions control for the pre-independence colonizing power or initial human capital, the apparent GDP growth advantage of common law disappears.",
+          "metaRight": "Klerman et al. 2011 · J. Legal Anal."
+        },
+        "quotes": []
+      },
+      {
+        "label": "Regulatory & Financial Outcomes · Where Legal Origins Still Matter",
+        "text": "When colonizer identity is separated from legal origin, do legal origins still explain modern regulatory and financial variables?",
+        "type": "evidence",
+        "total": 49,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Non-Growth Legal/Regulatory Outcomes",
+          "scoreText": "Mixed Evidence (Both Matter)",
+          "verdict": "Mixed — Colonizer Dominates Growth, Not All Law",
+          "tone": "mixed",
+          "summary": "While non-legal colonial history dominates long-run GDP growth, results for contemporary financial and regulatory outcomes are mixed across specifications.",
+          "metaRight": "Klerman et al. 2011 · 49 Countries"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Impacts of Colonialism Across 83 African & Asian Countries: Systematic Research Survey",
+    "url": "https://jwsr.pitt.edu/ojs/jwsr/article/view/507",
+    "source": "Ziltener & Künzler (2013, Journal of World-Systems Research, 19(2): 290–311)",
+    "panel": "Economic History & Cliometrics Audits",
+    "discipline": "Economics",
+    "cohort": "83 former colonies in Africa & Asia (~90% of 1920 colonized population)",
+    "sourceType": "clearinghouse",
+    "consensusShift": false,
+    "date": "August 26, 2013",
+    "topics": [
+      "Colonialism",
+      "Economic History",
+      "Africa & Asia"
+    ],
+    "questions": [
+      {
+        "label": "Dimensional Synthesis · Political, Economic & Social Colonial Impact",
+        "text": "Across 83 former Asian and African colonies, did European colonial rule transform economies and societies uniformly?",
+        "type": "evidence",
+        "total": 83,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "83-Country Coding Framework",
+          "scoreText": "Highly Diverse · ~90% of 1920 Pop.",
+          "verdict": "Uneven Impacts — Strongest in Sub-Saharan Africa",
+          "tone": "mixed",
+          "summary": "Political transformation was widest in Sub-Saharan Africa where prior centralized states were weaker; colonial extraction varied sharply across regions.",
+          "metaRight": "Ziltener & Künzler 2013 · JWSR"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Infrastructure & Capital Export Skew · Railways (1865–1914)",
+        "text": "How heavily were colonial capital exports concentrated in strategic extraction infrastructure like railways?",
+        "type": "evidence",
+        "total": 83,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Share of British Capital Exports (1865–1914)",
+          "scoreText": "42% Went to Railway Expansion",
+          "verdict": "Extraction- & Strategy-Focused Infrastructure",
+          "tone": "agree",
+          "summary": "Between 1865 and 1914, railway expansion absorbed 42% of British capital exports, driven by export routes, mining access, and military strategy.",
+          "metaRight": "Ziltener & Künzler 2013 · p. 301"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Institutions and Economic Performance: A Meta-Regression Analysis",
+    "url": "https://eprints.staffs.ac.uk/id/eprint/1568",
+    "source": "Efendic, Pugh & Adnett (2011, European Journal of Political Economy, 27(3): 586–599)",
+    "panel": "Historical & Colonial Economics Meta-Analyses",
+    "discipline": "Economics",
+    "cohort": "empirical cross-country institutions-performance studies (FAT-PET MRA)",
+    "sourceType": "meta",
+    "consensusShift": false,
+    "date": "September 1, 2011",
+    "topics": [
+      "Institutions",
+      "Economic History",
+      "Publication Bias"
+    ],
+    "questions": [
+      {
+        "label": "Output Levels vs. Short-Run Growth Rates (FAT-PET Meta-Regression)",
+        "text": "After correcting for publication bias and endogeneity, do formal institutions cause higher economic performance across countries?",
+        "type": "evidence",
+        "total": 100,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Levels vs. Growth Specifications",
+          "scoreText": "Strong in Levels · Weak in Growth",
+          "verdict": "Output Levels Robust; Growth Specs Fragile",
+          "tone": "agree",
+          "summary": "Formal institutions show large positive effects on output levels, but growth-rate models often fail to prove a robust effect after controlling for bias.",
+          "metaRight": "Efendic et al. 2011 · EJPE"
+        },
+        "plainSummary": "Stronger institutions (property rights, rule of law) clearly predict higher income LEVELS across countries. However, studies of short-run GDP growth rates often fail to prove a reliable effect once publication bias and reverse causality are removed.",
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Does Democracy Cause Growth? Meta-Analysis of 2,047 Regressions (188 Studies)",
+    "url": "https://ideas.repec.org/a/eee/poleco/v61y2020ics0176268019301065.html",
+    "source": "Colagrossi, Rossignoli & Maggioni (2020, European Journal of Political Economy, 61)",
+    "panel": "Historical & Colonial Economics Meta-Analyses",
+    "discipline": "Economics",
+    "cohort": "188 studies & 2,047 econometric models (36 years; 111 human-capital comparisons)",
+    "sourceType": "meta",
+    "consensusShift": true,
+    "date": "January 1, 2020",
+    "topics": [
+      "Democracy",
+      "Economic Growth",
+      "Economic History"
+    ],
+    "questions": [
+      {
+        "label": "Direct Effect of Democracy vs. Human Capital After Publication-Bias Controls",
+        "text": "Across 36 years and 2,047 econometric models, does democracy directly raise economic growth, and how large is it compared to human capital?",
+        "type": "evidence",
+        "total": 188,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Democracy vs. Human Capital (111 Studies)",
+          "scoreText": "Positive Direct Effect (~1/3 of Human Capital)",
+          "verdict": "Positive but Modest (~1/3 of Education Effect)",
+          "tone": "agree",
+          "summary": "Across 188 studies (2,047 models), democracy shows a positive direct growth effect that survives bias controls, roughly one-third the size of human capital.",
+          "metaRight": "Colagrossi et al. 2020 · EJPE"
+        },
+        "plainSummary": "Pooling 2,047 regressions shows democracy helps economic growth slightly even after fixing publication bias. However, the direct effect is modest—about one-third as large as human capital (education and skills)—and varies sharply across world regions and decades.",
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Democracy and Economic Growth: Meta-Analysis of 483 Regressions (84 Studies)",
+    "url": "https://doi.org/10.1111/j.1540-5907.2007.00299.x",
+    "source": "Doucouliagos & Ulubaşoğlu (2008, American Journal of Political Science, 52(1): 61–83)",
+    "panel": "Historical & Colonial Economics Meta-Analyses",
+    "discipline": "Economics",
+    "cohort": "84 published studies (483 regression estimates)",
+    "sourceType": "meta",
+    "consensusShift": false,
+    "date": "January 1, 2008",
+    "topics": [
+      "Democracy",
+      "Institutions",
+      "Economic Growth"
+    ],
+    "questions": [
+      {
+        "label": "Distribution of 483 Published Democracy–Growth Regression Estimates",
+        "text": "Across 483 published regression estimates in 84 studies, what share found negative vs. positive, significant vs. insignificant effects of democracy on growth?",
+        "type": "categorical",
+        "total": 483,
+        "options": [
+          {
+            "label": "Positive & insignificant",
+            "pct": 37
+          },
+          {
+            "label": "Positive & significant",
+            "pct": 27
+          },
+          {
+            "label": "Negative & insignificant",
+            "pct": 21
+          },
+          {
+            "label": "Negative & significant",
+            "pct": 15
+          }
+        ],
+        "plainSummary": "Individual studies scatter across positive and negative results, giving a near-zero direct link. Yet the meta-analysis finds democracy boosts growth indirectly via higher education (human capital), lower inflation, higher stability, and stronger economic freedom.",
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Aid Effectiveness on Growth: 40 Years of Macro Research (97 Studies)",
+    "url": "https://doi.org/10.1111/j.1467-6419.2009.00577.x",
+    "source": "Doucouliagos & Paldam (2008/2009, EJPE & Journal of Economic Surveys, 23(3): 433–461)",
+    "panel": "Historical & Colonial Economics Meta-Analyses",
+    "discipline": "Economics",
+    "cohort": "97 post-colonial aid-effectiveness studies (543 growth estimates in 68 core papers)",
+    "sourceType": "meta",
+    "consensusShift": true,
+    "date": "July 1, 2009",
+    "topics": [
+      "Foreign Aid",
+      "Development",
+      "Post-Colonial Economy"
+    ],
+    "questions": [
+      {
+        "label": "40-Year Macro Aid–Growth Verdict (Publication-Bias Audit)",
+        "text": "After 40 years of cross-country macro regressions (1968–2004), has foreign development aid systematically boosted aggregate GDP growth?",
+        "type": "evidence",
+        "total": 97,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "97 Studies (543 Core Growth Estimates)",
+          "scoreText": "Near-Zero / Insignificant Mean Effect",
+          "verdict": "No Systematic Macro Growth Effect Established",
+          "tone": "disagree",
+          "summary": "Pooling 40 years of aid-growth studies shows small positive averages shrink toward zero after adjusting for publication bias against negative findings.",
+          "metaRight": "Doucouliagos & Paldam 2009 · JES"
+        },
+        "plainSummary": "Across 97 studies of post-colonial foreign aid, the average effect on national GDP growth is small, statistically uncertain, and close to zero. Journals tend to hold back negative results, which made aid look slightly better in early summaries than the full evidence supports.",
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Common Currencies & International Trade: Historical Unions vs. the Euro (2 Meta-Analyses)",
+    "url": "https://ideas.repec.org/a/bla/jecsur/v19y2005i3p347-365.html",
+    "source": "Rose & Stanley (2005, J. Econ. Surveys, 34 studies) vs. Havránek (2010, Rev. World Econ.)",
+    "panel": "Historical & Colonial Economics Meta-Analyses",
+    "discipline": "Economics",
+    "cohort": "34 studies / 754 estimates (Rose & Stanley 2005) & updated euro split (Havránek 2010)",
+    "sourceType": "meta",
+    "consensusShift": true,
+    "date": "September 1, 2010",
+    "topics": [
+      "Trade History",
+      "Currency Unions",
+      "Economic History"
+    ],
+    "questions": [
+      {
+        "label": "Historical Currency Unions vs. the Modern Eurozone Trade Effect",
+        "text": "Does sharing a single currency substantially boost bilateral trade between nations once publication bias is removed?",
+        "type": "meta",
+        "total": 34,
+        "meta": {
+          "verdict": "Large for Non-Euro Unions; Insignificant for Euro",
+          "tone": "mixed",
+          "metric": "Bilateral Trade Boost (%)",
+          "min": 0,
+          "max": 100,
+          "nullVal": 0,
+          "fmt": "pct",
+          "leftLabel": "0% (No trade boost)",
+          "rightLabel": "+100% trade increase →",
+          "studies": "34 studies / 754 estimates (2005) + 2010 update",
+          "design": "FAT-PET meta-regression comparison",
+          "pubBias": "Strong publication bias detected",
+          "plainSummary": "Early papers claimed currency unions tripled trade. Pooling 754 estimates, Rose & Stanley (2005) cut that to +30%–90%. Havránek (2010) then showed the split: historical/colonial non-euro currency unions still gain over 60% after bias correction, while the Eurozone effect is statistically insignificant.",
+          "rows": [
+            {
+              "label": "Rose & Stanley (2005) lower bound",
+              "est": 60,
+              "lo": 30,
+              "hi": 90,
+              "dir": "good",
+              "valText": "+30% to +90% (range)"
+            },
+            {
+              "label": "Havránek (2010) non-euro unions (bias-adj.)",
+              "est": 60,
+              "dir": "good",
+              "valText": ">+60% (significant)"
+            },
+            {
+              "label": "Havránek (2010) Eurozone (bias-adj.)",
+              "est": 0,
+              "dir": "null",
+              "valText": "Insignificant (n.s.)"
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Protestant Missionaries & Liberal Democracy: Original Claim vs. Robustness Audit",
+    "url": "https://www.cambridge.org/core/journals/british-journal-of-political-science/article/conversionary-protestants-do-not-cause-democracy/2CFD54F658D3D69AE548FEF1FCE855C8",
+    "source": "Woodberry (2012, APSR) vs. Nikolova & Polansky (2021, BJPS, 51(4): 1723–1733)",
+    "panel": "Economic History & Cliometrics Audits",
+    "discipline": "Economics",
+    "cohort": "global former-colony democracy regressions (APSR 2012 vs. BJPS 2021 audit)",
+    "sourceType": "clearinghouse",
+    "consensusShift": true,
+    "date": "October 1, 2021",
+    "topics": [
+      "Colonialism",
+      "Democracy",
+      "Historical Persistence"
+    ],
+    "questions": [
+      {
+        "label": "Active Replication Split · Woodberry (2012) vs. Nikolova & Polansky (2021)",
+        "text": "Does the historic prevalence of conversionary Protestant missionaries robustly explain modern liberal democracy across former colonies?",
+        "type": "evidence",
+        "total": 100,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Original Variance Claim vs. Expanded Audit",
+          "scoreText": "~50% Variance (2012) → Sensitive (2021)",
+          "verdict": "Contested — Fails Expanded Specs in Audit",
+          "tone": "mixed",
+          "summary": "Woodberry (2012) reported Protestant missions explained ~50% of democracy variance; Nikolova & Polansky (2021) found results break under broader measures.",
+          "metaRight": "APSR 2012 vs. BJPS 2021"
+        },
+        "plainSummary": "Woodberry (2012) famously claimed colonial Protestant missionaries explained about half the global gap in democracy through printing presses and mass schooling. A 2021 replication by Nikolova & Polansky found that expanding the democracy index and time period breaks the core finding. Woodberry later disputed their coding.",
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "No Evidence for Nudging After Adjusting for Publication Bias (RoBMA Re-Analysis)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9351501/",
+    "source": "Maier, Bartoš, Stanley, Shanks, Harris & Wagenmakers (2022, PNAS, PMC9351501)",
+    "panel": "Labor, Development & Public Finance Meta-Analyses",
+    "discipline": "Economics",
+    "cohort": "re-analysis of Mertens et al. nudge meta-analysis (334+ estimates across 6 domains)",
+    "sourceType": "meta",
+    "consensusShift": true,
+    "date": "August 2, 2022",
+    "topics": [
+      "Behavioral Economics",
+      "Nudging",
+      "Publication Bias"
+    ],
+    "questions": [
+      {
+        "label": "Table 1 · Unadjusted Random-Effects vs. RoBMA Bias-Adjusted Nudge Effects (d)",
+        "text": "Does behavioral \"nudging\" (choice architecture) still show a reliable average effect on human behavior after correcting for publication bias?",
+        "type": "meta",
+        "total": 334,
+        "meta": {
+          "verdict": "Average Effect Collapses Near Zero After Bias Fix",
+          "tone": "disagree",
+          "metric": "Effect Size (d / 95% CI or CrI)",
+          "min": -0.5,
+          "max": 0.9,
+          "nullVal": 0,
+          "leftLabel": "← Backfires",
+          "rightLabel": "Larger behavior change →",
+          "studies": "Table 1 · 6 behavioral domains",
+          "design": "RoBMA publication-bias audit",
+          "pubBias": "Severe bias (Egger b = 2.10; BF > 10)",
+          "plainSummary": "The original nudge meta-analysis reported a medium average effect (d = 0.43), especially for food (0.66) and choice-structure nudges (0.58). After correcting for severe publication bias with RoBMA, the combined average dropped to 0.04 [0.00, 0.14]—and Finance and Information nudges collapsed to 0.00. High heterogeneity means some specific nudges may still work, even though the average claim fails.",
+          "rows": [
+            {
+              "label": "Combined — unadjusted (raw)",
+              "est": 0.43,
+              "lo": 0.38,
+              "hi": 0.48,
+              "dir": "neutral",
+              "valText": "0.43 [0.38, 0.48]"
+            },
+            {
+              "label": "Combined — RoBMA bias-adjusted",
+              "est": 0.04,
+              "lo": 0,
+              "hi": 0.14,
+              "dir": "null",
+              "valText": "0.04 [0.00, 0.14]"
+            },
+            {
+              "label": "Structure nudges — RoBMA adjusted",
+              "est": 0.12,
+              "lo": 0,
+              "hi": 0.43,
+              "dir": "null",
+              "valText": "0.12 [0.00, 0.43]"
+            },
+            {
+              "label": "Food nudges — RoBMA adjusted",
+              "est": 0.02,
+              "lo": -0.09,
+              "hi": 0.32,
+              "dir": "null",
+              "valText": "0.02 [-0.09, 0.32]"
+            },
+            {
+              "label": "Environment nudges — RoBMA adjusted",
+              "est": 0.01,
+              "lo": -0.18,
+              "hi": 0.25,
+              "dir": "null",
+              "valText": "0.01 [-0.18, 0.25]"
+            },
+            {
+              "label": "Health nudges — RoBMA adjusted",
+              "est": 0.01,
+              "lo": 0,
+              "hi": 0.1,
+              "dir": "null",
+              "valText": "0.01 [0.00, 0.10]"
+            },
+            {
+              "label": "Assistance nudges — RoBMA adjusted",
+              "est": 0.01,
+              "lo": 0,
+              "hi": 0.07,
+              "dir": "null",
+              "valText": "0.01 [0.00, 0.07]"
+            },
+            {
+              "label": "Information nudges — RoBMA adjusted",
+              "est": 0,
+              "lo": 0,
+              "hi": 0,
+              "dir": "null",
+              "valText": "0.00 [0.00, 0.00]"
+            },
+            {
+              "label": "Finance nudges — RoBMA adjusted",
+              "est": 0,
+              "lo": 0,
+              "hi": 0,
+              "dir": "null",
+              "valText": "0.00 [0.00, 0.00]"
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "What Fiscal Policy Is Most Effective? Meta-Regression of 1,069 Multipliers (104 Studies)",
+    "url": "https://doi.org/10.1093/oep/gpv008",
+    "source": "Sebastian Gechert (2015, Oxford Economic Papers, 67(3): 553–578)",
+    "panel": "Labor, Development & Public Finance Meta-Analyses",
+    "discipline": "Economics",
+    "cohort": "104 empirical studies (1,069 reported fiscal multiplier estimates)",
+    "sourceType": "meta",
+    "consensusShift": false,
+    "date": "July 1, 2015",
+    "topics": [
+      "Fiscal Policy",
+      "Multipliers",
+      "Macroeconomics"
+    ],
+    "questions": [
+      {
+        "label": "Public Investment vs. General Spending vs. Tax/Transfer Multipliers",
+        "text": "Across 1,069 fiscal multiplier estimates, which stimulus tool produces the largest GDP boost per dollar spent?",
+        "type": "evidence",
+        "total": 104,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Relative Multiplier Gaps (1,069 Estimates)",
+          "scoreText": "Public Inv. > Spending (~1.0) > Taxes (+0.3–0.4)",
+          "verdict": "Public Investment Leads; Spending Beats Tax Cuts",
+          "tone": "agree",
+          "summary": "Public spending multipliers average near 1.0 (0.3–0.4 higher than tax/transfer multipliers), while public investment exceeds general spending by ~0.5.",
+          "metaRight": "Gechert 2015 · OEP (104 studies)"
+        },
+        "plainSummary": "Pooling 104 studies shows direct government spending boosts GDP by about $1 per $1 spent—roughly 0.3 to 0.4 units more than tax cuts or transfers. Public investment (roads, grids, infrastructure) performs even better, adding about 0.5 units above general government spending.",
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Publication Selection Bias in Minimum-Wage Research (64 US Studies, 1,474 Estimates)",
+    "url": "https://doi.org/10.1111/j.1467-8543.2009.00723.x",
+    "source": "Doucouliagos & Stanley (2009, British Journal of Industrial Relations, 47(2): 406–428)",
+    "panel": "Labor, Development & Public Finance Meta-Analyses",
+    "discipline": "Economics",
+    "cohort": "64 US minimum-wage studies (1,474 employment elasticity estimates)",
+    "sourceType": "meta",
+    "consensusShift": true,
+    "date": "June 1, 2009",
+    "topics": [
+      "Minimum Wage",
+      "Labor Economics",
+      "Publication Bias"
+    ],
+    "questions": [
+      {
+        "label": "True Employment Elasticity After Adjusting for Publication Bias",
+        "text": "Do US minimum-wage increases reliably reduce low-wage employment once publication bias against null findings is removed?",
+        "type": "evidence",
+        "total": 64,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Bias-Adjusted Elasticity (1,474 Estimates)",
+          "scoreText": "Near Zero (Bias > Average Effect)",
+          "verdict": "Little or No Negative Employment Effect Remains",
+          "tone": "disagree",
+          "summary": "Strong publication selection favors negative findings; once corrected, little or no evidence of a negative minimum-wage employment effect remains.",
+          "metaRight": "Doucouliagos & Stanley 2009 · BJIR"
+        },
+        "plainSummary": "Journals published negative minimum-wage job-loss results more often than zero or positive ones. This bias was actually larger than the average reported job-loss effect itself. Once corrected, the 64-study US record shows little or no average employment drop.",
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Average Impact of Microcredit Expansions: Bayesian Hierarchical Analysis of 7 RCTs",
+    "url": "https://www.aeaweb.org/articles?id=10.1257/app.20170299",
+    "source": "Rachael Meager (2019, American Economic Journal: Applied Economics, 11(1): 57–91)",
+    "panel": "Labor, Development & Public Finance Meta-Analyses",
+    "discipline": "Economics",
+    "cohort": "7 randomized microcredit expansion trials across 6 countries",
+    "sourceType": "meta",
+    "consensusShift": true,
+    "date": "January 1, 2019",
+    "topics": [
+      "Microcredit",
+      "Development Economics",
+      "RCTs"
+    ],
+    "questions": [
+      {
+        "label": "Transformative Poverty Relief vs. Modest Average Effects",
+        "text": "Do microcredit expansions deliver large average gains in household business profits and consumption across developing countries?",
+        "type": "evidence",
+        "total": 7,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "7 RCTs · ~60% Cross-Study Variance = Noise",
+          "scoreText": "Modest / Negligible Average Impact",
+          "verdict": "Unlikely to Be Transformative on Average",
+          "tone": "mixed",
+          "summary": "Joint Bayesian analysis of 7 RCTs finds average consumption and business impacts are modest or negligible; households with prior business experience benefit most.",
+          "metaRight": "Meager 2019 · AEJ Applied"
+        },
+        "plainSummary": "Microcredit was once pitched as a silver bullet for global poverty. Pooling 7 randomized trials across 6 countries shows average impacts on household consumption and business income are small and possibly near zero. Roughly 60% of the spread between studies is statistical noise, though existing business owners benefit more.",
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Meta-Analytic Assessment of the Effect of Immigration on Native Wages (348–1,572 Estimates)",
+    "url": "https://doi.org/10.1111/j.0950-0804.2005.00255.x",
+    "source": "Longhi, Nijkamp & Poot (2005, J. Econ. Surveys, 19(3): 451–477; 2010 extension)",
+    "panel": "Labor, Development & Public Finance Meta-Analyses",
+    "discipline": "Economics",
+    "cohort": "18 primary wage studies (348 estimates); 45-study extension (1,572 effect sizes)",
+    "sourceType": "meta",
+    "consensusShift": false,
+    "date": "July 1, 2005",
+    "topics": [
+      "Immigration",
+      "Wages",
+      "Labor Economics"
+    ],
+    "questions": [
+      {
+        "label": "Unconditional Average Wage Elasticity From Immigration",
+        "text": "When immigrant labor supply rises by 1%, how much do native-born wages typically change across empirical studies?",
+        "type": "evidence",
+        "total": 348,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Average Wage Elasticity (348 Estimates)",
+          "scoreText": "Approx. −0.1% per +1% Immigrant Share",
+          "verdict": "Very Small Negative Local Average Effect",
+          "tone": "mixed",
+          "summary": "Pooling 348 estimates (18 studies) yields an unconditional average wage elasticity near −0.1, meaning a 10% larger immigrant share trims local wages ~1%.",
+          "metaRight": "Longhi, Nijkamp & Poot 2005 · JES"
+        },
+        "plainSummary": "Across 348 wage estimates from 18 studies (and a broader 1,572-estimate labor-market extension), the average wage effect of immigration is tiny—around −0.1% for each 1% rise in immigrant share.",
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Corruption's Direct Effects on Per-Capita Income Growth (29 Studies, 327 Estimates)",
+    "url": "https://doi.org/10.1111/joes.12035",
+    "source": "Mehmet Ugur (2014, Journal of Economic Surveys, 28(3): 472–490)",
+    "panel": "Labor, Development & Public Finance Meta-Analyses",
+    "discipline": "Economics",
+    "cohort": "29 primary studies (327 direct corruption-growth estimates)",
+    "sourceType": "meta",
+    "consensusShift": false,
+    "date": "July 1, 2014",
+    "topics": [
+      "Corruption",
+      "Economic Growth",
+      "Governance"
+    ],
+    "questions": [
+      {
+        "label": "PET/FAT vs. Multivariate Meta-Regression of Corruption on Growth",
+        "text": "Does corruption have a robust, direct negative effect on GDP-per-capita growth across all countries and measurement methods?",
+        "type": "evidence",
+        "total": 327,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "327 Estimates · 29 Primary Studies",
+          "scoreText": "Negative in LICs / Long-Run; Not Uniform",
+          "verdict": "Not Robust Overall — Worse in Low-Income States",
+          "tone": "mixed",
+          "summary": "Basic bias-corrected tests show negative direct effects, but multivariate controls show they concentrate in low-income countries and long-run models.",
+          "metaRight": "Ugur 2014 · J. Econ. Surveys"
+        },
+        "plainSummary": "Simple bias-corrected tests suggest corruption lowers GDP growth directly. However, when researchers control for study differences, the drag is not uniform across all countries. It hits hardest in low-income countries and over long time horizons, and looks weaker in 2SLS models.",
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Guessing as a Learning Intervention: Meta-Analysis of the Prequestion / Pretesting Effect",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37640836/",
+    "source": "St Hilaire, Chan & Ahn (2024, Psychonomic Bulletin & Review, PMID 37640836)",
+    "panel": "Education & Learning Meta-Analyses",
+    "discipline": "Higher Education & Media",
+    "cohort": "97 specific-effect & 91 general-effect prequestion studies (preregistered)",
+    "sourceType": "meta",
+    "consensusShift": false,
+    "date": "February 1, 2024",
+    "topics": [
+      "Learning Science",
+      "Memory",
+      "Education"
+    ],
+    "questions": [
+      {
+        "label": "Specific Tested Material vs. General Untested Material Spillover (Hedges' g)",
+        "text": "Does trying to guess quiz answers BEFORE studying a chapter or lecture improve memory—both for the guessed questions and for untested material in the same lesson?",
+        "type": "meta",
+        "total": 97,
+        "meta": {
+          "verdict": "Strong Targeted Boost; Zero Spillover",
+          "tone": "agree",
+          "metric": "Hedges' g (point estimate)",
+          "min": -0.2,
+          "max": 0.8,
+          "nullVal": 0,
+          "leftLabel": "← Hurts learning",
+          "rightLabel": "Better recall →",
+          "studies": "k = 97 specific · k = 91 general",
+          "design": "Preregistered meta-analysis",
+          "plainSummary": "Guessing answers before you read—even when your guesses are wrong—boosts later recall of that exact material moderately (g = 0.54 across 97 studies). However, it provides essentially zero spillover help for untested details in the same text (g = 0.04 across 91 studies). Use prequestions to aim your attention at the key concepts you need to remember.",
+          "rows": [
+            {
+              "label": "Pretested / specific material (k=97)",
+              "est": 0.54,
+              "dir": "good",
+              "valText": "g = +0.54 (point)"
+            },
+            {
+              "label": "Untested / general spillover (k=91)",
+              "est": 0.04,
+              "dir": "null",
+              "valText": "g = +0.04 (near zero)"
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Do Growth Mindset Interventions Impact Students' Academic Achievement? (63 Studies, N = 97,672)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36326645/",
+    "source": "Macnamara & Burgoyne (2023, Psychological Bulletin, PMID 36326645)",
+    "panel": "Education & Learning Meta-Analyses",
+    "discipline": "Higher Education & Media",
+    "cohort": "63 growth-mindset academic-achievement studies (N = 97,672 students)",
+    "sourceType": "meta",
+    "consensusShift": true,
+    "date": "February 1, 2023",
+    "topics": [
+      "Education",
+      "Growth Mindset",
+      "Publication Bias"
+    ],
+    "questions": [
+      {
+        "label": "Overall vs. Manipulation-Checked vs. Highest-Quality Trials (d)",
+        "text": "Do growth-mindset interventions reliably raise student grades and test scores, especially in the most rigorous studies?",
+        "type": "meta",
+        "total": 97672,
+        "meta": {
+          "verdict": "Tiny Raw Effect; Null in Best Trials",
+          "tone": "disagree",
+          "metric": "Mean Effect Size (d, 95% CI)",
+          "min": -0.15,
+          "max": 0.25,
+          "nullVal": 0,
+          "leftLabel": "← Lower grades",
+          "rightLabel": "Higher grades →",
+          "studies": "63 studies · N = 97,672",
+          "design": "3 nested meta-analyses",
+          "pubBias": "Larger effects when authors had financial stake",
+          "plainSummary": "Across all 63 studies (nearly 98,000 students), growth-mindset programs show a tiny average boost (d = 0.05) that turns non-significant after adjusting for publication bias. In studies that actually moved mindset (0.04) and in the 6 highest-quality trials (0.02), the result crosses zero. Authors with financial incentives reported significantly larger effects.",
+          "rows": [
+            {
+              "label": "All studies (k=63, N=97,672)",
+              "est": 0.05,
+              "lo": 0.02,
+              "hi": 0.09,
+              "dir": "neutral",
+              "valText": "+0.05 [+0.02, +0.09]"
+            },
+            {
+              "label": "Verified mindset shift (k=13, N=18,355)",
+              "est": 0.04,
+              "lo": -0.01,
+              "hi": 0.1,
+              "dir": "null",
+              "valText": "+0.04 [-0.01, +0.10]"
+            },
+            {
+              "label": "Highest-quality design (k=6, N=13,571)",
+              "est": 0.02,
+              "lo": -0.06,
+              "hi": 0.1,
+              "dir": "null",
+              "valText": "+0.02 [-0.06, +0.10]"
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Working Memory Training Does Not Produce \"Far Transfer\" to Intelligence (87 Studies)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4968033/",
+    "source": "Melby-Lervåg, Redick & Hulme (2016, Perspectives on Psychological Science, PMC4968033)",
+    "panel": "Education & Learning Meta-Analyses",
+    "discipline": "Higher Education & Media",
+    "cohort": "87 publications & 145 experimental working-memory training comparisons",
+    "sourceType": "meta",
+    "consensusShift": true,
+    "date": "July 1, 2016",
+    "topics": [
+      "Brain Training",
+      "Intelligence",
+      "Cognitive Science"
+    ],
+    "questions": [
+      {
+        "label": "Near Transfer vs. Far Transfer (IQ, Reading & Arithmetic)",
+        "text": "Do commercial \"brain-training\" working-memory games improve general intelligence, reading comprehension, or math skills?",
+        "type": "evidence",
+        "total": 145,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "87 Publications · 145 Comparisons",
+          "scoreText": "No Far Transfer vs. Active Controls",
+          "verdict": "Refutes General IQ / Real-World Transfer",
+          "tone": "disagree",
+          "summary": "Trainees get better at similar memory games, but no reliable gain appears on IQ, verbal ability, reading, or arithmetic versus active control groups.",
+          "metaRight": "Melby-Lervåg et al. 2016 · PMC4968033"
+        },
+        "plainSummary": "Practicing computerized memory games makes you better at closely matching memory tasks right afterward. However, across 145 experimental comparisons, gains do not carry over to IQ, reading comprehension, or math when compared against active control groups.",
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Is Bilingualism Associated With Enhanced Executive Functioning in Adults? (152 Studies)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29494195/",
+    "source": "Lehtonen et al. (2018, Psychological Bulletin, 144(4): 394–425, PMID 29494195)",
+    "panel": "Education & Learning Meta-Analyses",
+    "discipline": "Higher Education & Media",
+    "cohort": "152 adult bilingualism studies (891 effect sizes across 6 domains)",
+    "sourceType": "meta",
+    "consensusShift": true,
+    "date": "April 1, 2018",
+    "topics": [
+      "Bilingualism",
+      "Executive Function",
+      "Publication Bias"
+    ],
+    "questions": [
+      {
+        "label": "Bilingual Advantage After Publication-Bias Correction",
+        "text": "Do bilingual adults outperform monolinguals on general attention, task-switching, inhibition, or working-memory tests?",
+        "type": "evidence",
+        "total": 891,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "152 Studies · 891 Effect Sizes (6 Domains)",
+          "scoreText": "No Evidence Remains After Bias Fix",
+          "verdict": "Null After Bias Correction; Small Fluency Dip",
+          "tone": "disagree",
+          "summary": "Tiny pre-correction edges in inhibition, shifting, and working memory vanish after adjusting for publication bias; verbal fluency shows a small deficit.",
+          "metaRight": "Lehtonen et al. 2018 · Psych. Bull."
+        },
+        "plainSummary": "Many headlines claim speaking two languages upgrades general brain control. After pooling 891 effect sizes from 152 studies and removing publication bias, no reliable advantage remained in attention, switching, inhibition, or working memory. Bilinguals showed a slight disadvantage on rapid verbal-fluency tests.",
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Small Class Sizes for Improving Student Achievement (Campbell Review, 127 Studies)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8428040/",
+    "source": "Filges, Sonne-Schmidt & Nielsen (2018, Campbell Systematic Reviews, PMC8428040)",
+    "panel": "Education & Learning Meta-Analyses",
+    "discipline": "Higher Education & Media",
+    "cohort": "127 K–12 studies across 41 countries (10 studies in pooled meta-analyses)",
+    "sourceType": "meta",
+    "consensusShift": false,
+    "date": "October 1, 2018",
+    "topics": [
+      "Education Policy",
+      "Class Size",
+      "Campbell Review"
+    ],
+    "questions": [
+      {
+        "label": "Reading vs. Mathematics Achievement (Non-STAR Pooled SMD, 95% CI)",
+        "text": "Does cutting K–12 class sizes deliver substantial gains in reading and math scores compared to regular-sized classes?",
+        "type": "meta",
+        "total": 127,
+        "meta": {
+          "verdict": "Very Small Reading Gain; Null Math Effect",
+          "tone": "mixed",
+          "metric": "SMD (95% CI)",
+          "min": -0.3,
+          "max": 0.45,
+          "nullVal": 0,
+          "leftLabel": "← Hurts scores",
+          "rightLabel": "Higher scores →",
+          "studies": "127 screened · 5 non-STAR + 4 STAR pooled",
+          "design": "Campbell systematic review",
+          "plainSummary": "Reducing class size is one of the most expensive education policies. Non-STAR studies show only a tiny reading gain (SMD = 0.11, equal to a 53% chance a random small-class student outscores a large-class peer) and no statistically clear math gain (−0.03, crossing zero). The 1980s Tennessee STAR trial was slightly larger (0.15–0.34).",
+          "rows": [
+            {
+              "label": "Reading (non-STAR pooled)",
+              "est": 0.11,
+              "lo": 0.05,
+              "hi": 0.16,
+              "dir": "good",
+              "valText": "+0.11 [+0.05, +0.16]"
+            },
+            {
+              "label": "Mathematics (non-STAR pooled)",
+              "est": -0.03,
+              "lo": -0.22,
+              "hi": 0.16,
+              "dir": "null",
+              "valText": "−0.03 [-0.22, +0.16]"
+            },
+            {
+              "label": "Reading (STAR RCT range)",
+              "est": 0.255,
+              "lo": 0.17,
+              "hi": 0.34,
+              "dir": "neutral",
+              "valText": "+0.17 to +0.34"
+            },
+            {
+              "label": "Math (STAR RCT range)",
+              "est": 0.24,
+              "lo": 0.15,
+              "hi": 0.33,
+              "dir": "neutral",
+              "valText": "+0.15 to +0.33"
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Phonics Training for English-Speaking Poor Readers (Cochrane Review, 14 RCTs)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6517252/",
+    "source": "McArthur et al. (2018, Cochrane Database Syst. Rev., PMC6517252)",
+    "panel": "Education & Learning Meta-Analyses",
+    "discipline": "Higher Education & Media",
+    "cohort": "14 randomized/quasi-randomized phonics trials (N = 923 poor readers)",
+    "sourceType": "meta",
+    "consensusShift": false,
+    "date": "November 22, 2018",
+    "topics": [
+      "Reading",
+      "Phonics",
+      "Cochrane Review"
+    ],
+    "questions": [
+      {
+        "label": "Effect of Structured Phonics Training Across 7 Literacy Outcomes (SMD, 95% CI)",
+        "text": "For English-speaking children and youth struggling with reading, how much does structured phonics training improve word accuracy, fluency, spelling, and comprehension?",
+        "type": "meta",
+        "total": 923,
+        "meta": {
+          "verdict": "Effective for Decoding & Fluency; Uncertain Comprehension",
+          "tone": "agree",
+          "metric": "SMD (95% CI)",
+          "min": -0.2,
+          "max": 1.5,
+          "nullVal": 0,
+          "leftLabel": "← Worse reading",
+          "rightLabel": "Better reading →",
+          "studies": "14 RCTs / quasi-RCTs · N = 923",
+          "design": "Cochrane GRADE review",
+          "plainSummary": "Structured phonics clearly improves struggling readers' accuracy and fluency when sounding out words (SMD 0.39 to 0.84). Effects on spelling (+0.47) and reading comprehension (+0.28) lean positive but still cross zero because fewer trials measured them.",
+          "rows": [
+            {
+              "label": "Irregular word accuracy (mod. cert., k=4)",
+              "est": 0.84,
+              "lo": 0.3,
+              "hi": 1.39,
+              "dir": "good",
+              "valText": "+0.84 [+0.30, +1.39]"
+            },
+            {
+              "label": "Irregular word accuracy (all, k=10)",
+              "est": 0.67,
+              "lo": 0.26,
+              "hi": 1.07,
+              "dir": "good",
+              "valText": "+0.67 [+0.26, +1.07]"
+            },
+            {
+              "label": "Regular/novel word accuracy (k=11)",
+              "est": 0.51,
+              "lo": 0.13,
+              "hi": 0.9,
+              "dir": "good",
+              "valText": "+0.51 [+0.13, +0.90]"
+            },
+            {
+              "label": "Regular word fluency (mod. cert., k=4)",
+              "est": 0.45,
+              "lo": 0.19,
+              "hi": 0.72,
+              "dir": "good",
+              "valText": "+0.45 [+0.19, +0.72]"
+            },
+            {
+              "label": "Non-word fluency (mod. cert., k=3)",
+              "est": 0.39,
+              "lo": 0.1,
+              "hi": 0.68,
+              "dir": "good",
+              "valText": "+0.39 [+0.10, +0.68]"
+            },
+            {
+              "label": "Spelling (k=3)",
+              "est": 0.47,
+              "lo": -0.07,
+              "hi": 1.01,
+              "dir": "null",
+              "valText": "+0.47 [-0.07, +1.01]"
+            },
+            {
+              "label": "Reading comprehension (k=5)",
+              "est": 0.28,
+              "lo": -0.07,
+              "hi": 0.62,
+              "dir": "null",
+              "valText": "+0.28 [-0.07, +0.62]"
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Effects of Tutoring on PreK–12 Learning: Systematic Review & Meta-Analysis (96 RCTs)",
+    "url": "https://www.nber.org/papers/w27476",
+    "source": "Nickow, Oreopoulos & Quan (2020 NBER WP 27476 / 2024 AERJ)",
+    "panel": "Education & Learning Meta-Analyses",
+    "discipline": "Higher Education & Media",
+    "cohort": "96 randomized PreK–12 tutoring evaluations",
+    "sourceType": "meta",
+    "consensusShift": false,
+    "date": "February 1, 2024",
+    "topics": [
+      "Tutoring",
+      "Education Policy",
+      "RCTs"
+    ],
+    "questions": [
+      {
+        "label": "Pooled Learning Gain: Working Paper (0.37 SD) vs. Final Peer-Reviewed Sample (0.29 SD)",
+        "text": "How large are average student learning gains from structured PreK–12 tutoring across randomized field experiments?",
+        "type": "meta",
+        "total": 96,
+        "meta": {
+          "verdict": "Consistent Medium-Sized Learning Gains",
+          "tone": "strong-agree",
+          "metric": "Pooled Effect Size (SD)",
+          "min": 0,
+          "max": 0.5,
+          "nullVal": 0,
+          "leftLabel": "0.00 (No gain)",
+          "rightLabel": "+0.50 SD (Large gain) →",
+          "studies": "96 RCT evaluations (PreK–12)",
+          "design": "Systematic review & meta-analysis",
+          "plainSummary": "High-dosage tutoring is one of the strongest proven levers in schooling: +0.37 SD in the 2020 NBER working paper and +0.29 SD in the tightened 2024 peer-reviewed sample. Gains are largest with teachers or paraprofessionals, earlier grades, during school hours, and at least 3 sessions per week.",
+          "rows": [
+            {
+              "label": "NBER WP 27476 pooled (2020)",
+              "est": 0.37,
+              "dir": "good",
+              "valText": "+0.37 SD (point)"
+            },
+            {
+              "label": "AERJ final RCT sample (2024)",
+              "est": 0.29,
+              "dir": "good",
+              "valText": "+0.29 SD (point)"
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Custodial Sanctions and Reoffending: Meta-Analytic Review of 116 Studies",
+    "url": "https://doi.org/10.1086/715100",
+    "source": "Petrich, Pratt, Jonson & Cullen (2021, Crime and Justice, 50: 353–424)",
+    "panel": "Criminology & Policing Meta-Analyses (Campbell)",
+    "discipline": "Sociology, Criminology & Anthropology",
+    "cohort": "116 studies comparing incarceration vs. non-custodial sanctions",
+    "sourceType": "meta",
+    "consensusShift": false,
+    "date": "September 1, 2021",
+    "topics": [
+      "Incarceration",
+      "Recidivism",
+      "Criminology"
+    ],
+    "questions": [
+      {
+        "label": "Does Prison Deter Repeat Offending vs. Non-Custodial Sanctions?",
+        "text": "Compared with probation or other non-custodial penalties, does sending offenders to prison reduce their chance of reoffending after release?",
+        "type": "evidence",
+        "total": 116,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "116 Studies · Standardized Correlation (r)",
+          "scoreText": "Null to Slight Criminogenic Effect",
+          "verdict": "No Deterrent Benefit — Slight Increase in Reoffending",
+          "tone": "disagree",
+          "summary": "Across 116 studies, custodial sanctions do not prevent reoffending compared with non-custodial penalties; estimates range from zero to slightly higher recidivism.",
+          "metaRight": "Petrich et al. 2021 · Crime & Justice"
+        },
+        "plainSummary": "Prison keeps offenders incapacitated while locked up, but it does not scare them away from future crime afterward. Across 116 studies, incarceration had either zero effect or slightly raised reoffending compared with probation or community alternatives.",
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "'Scared Straight' & Juvenile Awareness Programs for Preventing Delinquency (Cochrane, 9 RCTs)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11973542/",
+    "source": "Petrosino, Turpin-Petrosino, Hollis-Peel & Lavenberg (2013, Cochrane / Campbell, PMC11973542)",
+    "panel": "Criminology & Policing Meta-Analyses (Campbell)",
+    "discipline": "Sociology, Criminology & Anthropology",
+    "cohort": "9 randomized / quasi-randomized US trials (N = 946 at-risk juveniles)",
+    "sourceType": "meta",
+    "consensusShift": true,
+    "date": "April 30, 2013",
+    "topics": [
+      "Crime Prevention",
+      "Juvenile Justice",
+      "Cochrane Review"
+    ],
+    "questions": [
+      {
+        "label": "Odds Ratio for Official Post-Program Criminal Offending (95% CI)",
+        "text": "Do organized prison visits designed to scare at-risk youths away from crime reduce delinquency compared with doing nothing?",
+        "type": "meta",
+        "total": 946,
+        "meta": {
+          "verdict": "Backfires — Increases Delinquency vs. Doing Nothing",
+          "tone": "disagree",
+          "metric": "Odds Ratio (95% CI)",
+          "logScale": true,
+          "min": 0.7,
+          "max": 3.4,
+          "nullVal": 1,
+          "leftLabel": "← Less crime",
+          "rightLabel": "More crime (backfires) →",
+          "studies": "7 RCTs pooled (of 9 included; N = 946)",
+          "design": "Cochrane / Campbell RCT meta-analysis",
+          "plainSummary": "Every pooled model finds the same warning: youths sent through \"Scared Straight\" prison visits committed MORE crime afterward than similar youths left alone (random-effects OR = 1.72, 95% CI 1.13–2.62). Dropping weaker studies did not remove the harm.",
+          "rows": [
+            {
+              "label": "Fixed-effect pooled (k=7)",
+              "est": 1.68,
+              "lo": 1.2,
+              "hi": 2.36,
+              "dir": "bad",
+              "valText": "OR 1.68 [1.20, 2.36]"
+            },
+            {
+              "label": "Random-effects pooled (k=7)",
+              "est": 1.72,
+              "lo": 1.13,
+              "hi": 2.62,
+              "dir": "bad",
+              "valText": "OR 1.72 [1.13, 2.62]"
+            },
+            {
+              "label": "Sensitivity: drop weak random.",
+              "est": 1.47,
+              "lo": 1.03,
+              "hi": 2.11,
+              "dir": "bad",
+              "valText": "OR 1.47 [1.03, 2.11]"
+            },
+            {
+              "label": "Sensitivity: drop high attrition",
+              "est": 1.96,
+              "lo": 1.25,
+              "hi": 3.08,
+              "dir": "bad",
+              "valText": "OR 1.96 [1.25, 3.08]"
+            },
+            {
+              "label": "Sensitivity: drop both",
+              "est": 1.68,
+              "lo": 1.1,
+              "hi": 2.58,
+              "dir": "bad",
+              "valText": "OR 1.68 [1.10, 2.58]"
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Restorative Justice Conferencing for Young Offenders (Cochrane, 4 RCTs, N = 1,447)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7388302/",
+    "source": "Livingstone, Macdonald & Carr (2013, Cochrane Database Syst. Rev., PMC7388302)",
+    "panel": "Criminology & Policing Meta-Analyses (Campbell)",
+    "discipline": "Sociology, Criminology & Anthropology",
+    "cohort": "4 randomized trials (N = 1,447 young offenders aged 7–21)",
+    "sourceType": "meta",
+    "consensusShift": false,
+    "date": "February 28, 2013",
+    "topics": [
+      "Restorative Justice",
+      "Juvenile Justice",
+      "Cochrane Review"
+    ],
+    "questions": [
+      {
+        "label": "Re-Arrest, Remorse & Victim Satisfaction vs. Normal Courts (OR, 95% CI)",
+        "text": "Compared with standard youth courts, does restorative justice conferencing reduce re-arrest or boost offender remorse and victim satisfaction?",
+        "type": "meta",
+        "total": 1447,
+        "meta": {
+          "verdict": "No Clear Re-Arrest Effect; Low Power",
+          "tone": "mixed",
+          "metric": "Odds Ratio (95% CI)",
+          "logScale": true,
+          "min": 0.04,
+          "max": 30,
+          "nullVal": 1,
+          "leftLabel": "← Lower odds",
+          "rightLabel": "Higher odds →",
+          "studies": "4 RCTs · N = 1,447 youth offenders",
+          "design": "Cochrane systematic review",
+          "plainSummary": "Across 4 youth RCTs, restorative justice conferencing showed no statistically clear difference in re-arrest (OR = 1.00 [0.59, 1.71]) versus regular court. Remorse (1.73) and victim satisfaction (4.05) leaned positive, but wide confidence intervals show the sample was too small for firm conclusions.",
+          "rows": [
+            {
+              "label": "Re-arrested (vs. court)",
+              "est": 1,
+              "lo": 0.59,
+              "hi": 1.71,
+              "dir": "null",
+              "valText": "OR 1.00 [0.59, 1.71]"
+            },
+            {
+              "label": "Youth remorse after conf.",
+              "est": 1.73,
+              "lo": 0.97,
+              "hi": 3.1,
+              "dir": "null",
+              "valText": "OR 1.73 [0.97, 3.10]"
+            },
+            {
+              "label": "Recognition of wrongdoing",
+              "est": 1.97,
+              "lo": 0.81,
+              "hi": 4.8,
+              "dir": "null",
+              "valText": "OR 1.97 [0.81, 4.80]"
+            },
+            {
+              "label": "Youth self-perception",
+              "est": 0.95,
+              "lo": 0.55,
+              "hi": 1.63,
+              "dir": "null",
+              "valText": "OR 0.95 [0.55, 1.63]"
+            },
+            {
+              "label": "Youth satisfaction",
+              "est": 0.42,
+              "lo": 0.04,
+              "hi": 4.07,
+              "dir": "null",
+              "valText": "OR 0.42 [0.04, 4.07]"
+            },
+            {
+              "label": "Victim satisfaction",
+              "est": 4.05,
+              "lo": 0.56,
+              "hi": 29.04,
+              "dir": "null",
+              "valText": "OR 4.05 [0.56, 29.04]"
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Housing First Approaches for Homelessness: Meta-Analysis of Randomized Trials",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6581117/",
+    "source": "Baxter, Tweed, Katikireddi & Thomson (2019, J. Epidemiol. Community Health, PMC6581117)",
+    "panel": "Criminology & Policing Meta-Analyses (Campbell)",
+    "discipline": "Sociology, Criminology & Anthropology",
+    "cohort": "4 randomized controlled trials of Housing First vs. treatment as usual",
+    "sourceType": "meta",
+    "consensusShift": false,
+    "date": "May 1, 2019",
+    "topics": [
+      "Homelessness",
+      "Housing First",
+      "Public Health"
+    ],
+    "questions": [
+      {
+        "label": "Emergency Visits, Hospitalizations & Housing Stability (IRR / RR, 95% CI)",
+        "text": "Does giving homeless adults immediate permanent housing without requiring prior sobriety reduce hospital use and keep them housed?",
+        "type": "meta",
+        "total": 4,
+        "meta": {
+          "verdict": "Large Housing Gain; Fewer ER & Hospital Visits",
+          "tone": "strong-agree",
+          "metric": "Ratio (95% CI)",
+          "logScale": true,
+          "min": 0.4,
+          "max": 4.2,
+          "nullVal": 1,
+          "leftLabel": "← Fewer ER / hospital visits",
+          "rightLabel": "Higher rate (housing) →",
+          "studies": "4 RCTs (high risk of bias noted)",
+          "design": "Random-effects RCT meta-analysis",
+          "plainSummary": "Housing First sharply raised the chance adults stayed housed at 18–24 months (RR = 2.46, more than double). It also cut emergency department visits by 37% (IRR = 0.63) and hospitalizations by 24% (IRR = 0.76), with no clear increase in substance use.",
+          "rows": [
+            {
+              "label": "Emergency dept. visits (IRR)",
+              "est": 0.63,
+              "lo": 0.48,
+              "hi": 0.82,
+              "dir": "good",
+              "valText": "IRR 0.63 [0.48, 0.82]"
+            },
+            {
+              "label": "Hospitalizations (IRR)",
+              "est": 0.76,
+              "lo": 0.7,
+              "hi": 0.83,
+              "dir": "good",
+              "valText": "IRR 0.76 [0.70, 0.83]"
+            },
+            {
+              "label": "Housed at 18–24 months (RR)",
+              "est": 2.46,
+              "lo": 1.58,
+              "hi": 3.84,
+              "dir": "good",
+              "valText": "RR 2.46 [1.58, 3.84]"
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Minimal Persuasive Effects of Campaign Contact in General Elections (49 Field Experiments)",
+    "url": "https://doi.org/10.1017/S0003055417000363",
+    "source": "Kalla & Broockman (2018, American Political Science Review, 112(1): 148–166)",
+    "panel": "Political Science, Media & Sociology Meta-Analyses",
+    "discipline": "Political Science & IR",
+    "cohort": "49 randomized field experiments (40 prior + 9 large original experiments)",
+    "sourceType": "meta",
+    "consensusShift": true,
+    "date": "February 1, 2018",
+    "topics": [
+      "Elections",
+      "Campaigns",
+      "Persuasion"
+    ],
+    "questions": [
+      {
+        "label": "Average Vote-Choice Shift From Canvassing, Phone Calls & Mail/Ads",
+        "text": "Do door-to-door canvassing, phone calls, and campaign ads measurably persuade voters to switch candidates in general elections?",
+        "type": "evidence",
+        "total": 49,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "49 Randomized Field Experiments",
+          "scoreText": "Effectively Zero Average Effect",
+          "verdict": "Minimal Persuasion in General Elections",
+          "tone": "disagree",
+          "summary": "Pooling 49 field experiments, the best estimate of general-election campaign contact persuading vote choice is effectively zero; rare early gains fade quickly.",
+          "metaRight": "Kalla & Broockman 2018 · APSR"
+        },
+        "plainSummary": "Campaigns spend billions trying to flip undecided voters in general elections. Combining 40 past experiments with 9 new large-scale tests shows the average persuasive effect is effectively zero, except in rare cases with unpopular candidate stances or very early contact that quickly fades.",
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Ethnic Diversity and Social Trust: Meta-Analysis of 87 Studies (1,001 Estimates)",
+    "url": "https://doi.org/10.1146/annurev-polisci-052918-020708",
+    "source": "Dinesen, Schaeffer & Sønderskov (2020, Annual Review of Political Science, 23: 441–465)",
+    "panel": "Political Science, Media & Sociology Meta-Analyses",
+    "discipline": "Political Science & IR",
+    "cohort": "87 studies (1,001 empirical diversity–trust estimates)",
+    "sourceType": "meta",
+    "consensusShift": false,
+    "date": "May 1, 2020",
+    "topics": [
+      "Social Trust",
+      "Diversity",
+      "Political Sociology"
+    ],
+    "questions": [
+      {
+        "label": "Relationship Between Ethnic Diversity and Social Trust (Local vs. National)",
+        "text": "Across 87 studies, is higher ethnic diversity statistically associated with lower social trust—and does proximity matter?",
+        "type": "evidence",
+        "total": 1001,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "87 Studies · 1,001 Estimates",
+          "scoreText": "Statistically Significant Negative Link",
+          "verdict": "Negative Association, Strongest Locally",
+          "tone": "mixed",
+          "summary": "Meta-analysis finds a statistically significant negative link between ethnic diversity and social trust, stronger for trust in neighbors than national trust.",
+          "metaRight": "Dinesen et al. 2020 · ARPS"
+        },
+        "plainSummary": "Pooling 1,001 estimates finds a small but consistent negative link between ethnic diversity and social trust. The link is stronger inside immediate neighborhoods (trusting neighbors) than at the broader national level, and remains after standard controls.",
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Micro-Breaks (<10 Min) for Vigor, Fatigue & Task Performance (22 Samples, N = 2,335)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9432722/",
+    "source": "Albulescu, Macsinga, Rusu, Sulea, Bodnaru & Tulbure (2022, PLOS ONE, PMC9432722)",
+    "panel": "Management, Work & Finance Meta-Analyses",
+    "discipline": "Business, Finance & Accounting",
+    "cohort": "22 independent samples (N = 2,335 workers & students)",
+    "sourceType": "meta",
+    "consensusShift": false,
+    "date": "August 31, 2022",
+    "topics": [
+      "Productivity",
+      "Micro-Breaks",
+      "Workplace"
+    ],
+    "questions": [
+      {
+        "label": "Table 3 · Overall Effects of Micro-Breaks on Vigor, Fatigue & Performance (d, 95% CI)",
+        "text": "Do short breaks under 10 minutes boost energy, reduce fatigue, and lift overall work performance?",
+        "type": "meta",
+        "total": 2335,
+        "meta": {
+          "verdict": "Boosts Vigor & Cuts Fatigue; Null Overall Performance",
+          "tone": "mixed",
+          "metric": "Cohen's d (95% CI)",
+          "min": -0.5,
+          "max": 1.2,
+          "nullVal": 0,
+          "leftLabel": "← Worse",
+          "rightLabel": "Better →",
+          "studies": "Table 3 · k = 9–15 samples",
+          "design": "Random-effects meta-analysis",
+          "heterogeneity": "Performance I² = 59.45%",
+          "plainSummary": "Micro-breaks under 10 minutes reliably restore energy (vigor d = +0.36) and cut fatigue (+0.35), so they help prevent afternoon burnout. However, overall task performance (+0.16) crosses zero. Meta-regression shows longer breaks (>10 min) are needed to recover performance after demanding mental work.",
+          "rows": [
+            {
+              "label": "Vigor (k=9, n=913)",
+              "est": 0.36,
+              "lo": 0.16,
+              "hi": 0.55,
+              "dir": "good",
+              "valText": "+0.36 [+0.16, +0.55]"
+            },
+            {
+              "label": "Fatigue reduction (k=9, n=803)",
+              "est": 0.35,
+              "lo": 0.19,
+              "hi": 0.5,
+              "dir": "good",
+              "valText": "+0.35 [+0.19, +0.50]"
+            },
+            {
+              "label": "Overall performance (k=15, n=1,132)",
+              "est": 0.16,
+              "lo": -0.04,
+              "hi": 0.37,
+              "dir": "null",
+              "valText": "+0.16 [-0.04, +0.37]"
+            },
+            {
+              "label": "Perf. — clerical tasks (k=2)",
+              "est": 0.56,
+              "lo": 0.01,
+              "hi": 1.12,
+              "dir": "good",
+              "valText": "+0.56 [+0.01, +1.12]"
+            },
+            {
+              "label": "Perf. — creative tasks (k=3)",
+              "est": 0.38,
+              "lo": 0.11,
+              "hi": 0.64,
+              "dir": "good",
+              "valText": "+0.38 [+0.11, +0.64]"
+            },
+            {
+              "label": "Perf. — cognitive tasks (k=9)",
+              "est": -0.09,
+              "lo": -0.39,
+              "hi": 0.2,
+              "dir": "null",
+              "valText": "−0.09 [-0.39, +0.20]"
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Does Monitoring Goal Progress Promote Goal Attainment? (138 RCTs, N = 19,951)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26479070/",
+    "source": "Harkin, Webb, Chang, Prestwich et al. (2016, Psychological Bulletin, PMID 26479070)",
+    "panel": "Psychiatry & Behavioral Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "138 randomized goal-monitoring interventions (N = 19,951)",
+    "sourceType": "meta",
+    "consensusShift": false,
+    "date": "February 1, 2016",
+    "topics": [
+      "Goals",
+      "Behavior Change",
+      "Habits"
+    ],
+    "questions": [
+      {
+        "label": "Effect of Progress-Monitoring Interventions on Monitoring & Goal Attainment (d+, 95% CI)",
+        "text": "Does tracking your progress—especially writing it down or sharing it—reliably help you hit your goals?",
+        "type": "meta",
+        "total": 19951,
+        "meta": {
+          "verdict": "Moderate-to-Large Gain When Recorded/Shared",
+          "tone": "strong-agree",
+          "metric": "Effect Size d+ (95% CI)",
+          "min": 0,
+          "max": 2.4,
+          "nullVal": 0,
+          "leftLabel": "0.0 (No effect)",
+          "rightLabel": "Stronger attainment →",
+          "studies": "138 RCTs · N = 19,951",
+          "design": "Random-effects meta-analysis",
+          "plainSummary": "Tracking progress works reliably: across 138 randomized studies, goal attainment rose by d+ = 0.40 (95% CI 0.32–0.48). Gains were largest when people physically wrote down or logged their progress and reported outcomes publicly rather than tracking silently in their heads.",
+          "rows": [
+            {
+              "label": "Frequency of monitoring (mediator)",
+              "est": 1.98,
+              "lo": 1.71,
+              "hi": 2.24,
+              "dir": "good",
+              "valText": "+1.98 [+1.71, +2.24]"
+            },
+            {
+              "label": "Overall goal attainment",
+              "est": 0.4,
+              "lo": 0.32,
+              "hi": 0.48,
+              "dir": "good",
+              "valText": "+0.40 [+0.32, +0.48]"
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Implementation Intentions (\"If–Then\" Plans) and Goal Achievement (94 Independent Tests)",
+    "url": "https://doi.org/10.1016/S0065-2601(06)38002-1",
+    "source": "Gollwitzer & Sheeran (2006, Advances in Experimental Social Psychology, 38: 69–119)",
+    "panel": "Psychiatry & Behavioral Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "94 independent tests of if-then plans vs. standard goal intentions",
+    "sourceType": "meta",
+    "consensusShift": false,
+    "date": "January 1, 2006",
+    "topics": [
+      "Habits",
+      "Goals",
+      "Behavior Change"
+    ],
+    "questions": [
+      {
+        "label": "Effect of Specific \"If X, Then Y\" Plans vs. Vague Intentions (d)",
+        "text": "How much more likely are people to reach a goal when they form a concrete \"If situation X happens, then I will do Y\" plan?",
+        "type": "meta",
+        "total": 94,
+        "meta": {
+          "verdict": "Medium-to-Large Boost (d = 0.65)",
+          "tone": "strong-agree",
+          "metric": "Effect Size (d, point)",
+          "min": 0,
+          "max": 1,
+          "nullVal": 0,
+          "leftLabel": "0.00 (No gain)",
+          "rightLabel": "+1.00 (Large gain) →",
+          "studies": "94 independent tests",
+          "design": "Meta-analysis (AESP Vol. 38)",
+          "plainSummary": "Writing a specific \"If situation X, then I will do Y\" cue boosts goal completion by d = 0.65 over merely wanting to achieve the goal. Linking action to an automatic cue reduces reliance on willpower in the moment.",
+          "rows": [
+            {
+              "label": "If-then plans vs. goal-only (k=94)",
+              "est": 0.65,
+              "dir": "good",
+              "valText": "d = +0.65 (point)"
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Telecommuting / Remote Work: Meta-Analysis of 46 Natural-Setting Studies (N = 12,883)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18020794/",
+    "source": "Gajendran & Harrison (2007, Journal of Applied Psychology, 92(6): 1524–1541)",
+    "panel": "Management, Work & Finance Meta-Analyses",
+    "discipline": "Business, Finance & Accounting",
+    "cohort": "46 natural-setting employee studies (N = 12,883)",
+    "sourceType": "meta",
+    "consensusShift": false,
+    "date": "November 1, 2007",
+    "topics": [
+      "Remote Work",
+      "Workplace",
+      "Management"
+    ],
+    "questions": [
+      {
+        "label": "Hybrid vs. High-Intensity Remote Work (>2.5 Days/Week)",
+        "text": "Does working from home harm workplace relationships, performance, and job satisfaction?",
+        "type": "evidence",
+        "total": 12883,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "46 Studies · N = 12,883 Employees",
+          "scoreText": "Small Net Benefits; >2.5d Hurts Coworker Ties",
+          "verdict": "Net Positive Overall; Nuance at High Intensity",
+          "tone": "agree",
+          "summary": "Telecommuting shows small benefits for autonomy, satisfaction, performance, and turnover; above 2.5 days/week, it trims work-family conflict more but harms coworker ties.",
+          "metaRight": "Gajendran & Harrison 2007 · JAP"
+        },
+        "plainSummary": "Working remotely slightly improves autonomy, job satisfaction, performance, and retention without hurting team ties overall. However, high-intensity remote work (more than 2.5 days per week) brings a trade-off: less work-family conflict, but weaker coworker relationships.",
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "ESG and Corporate Financial Performance: Second-Order Synthesis of ~2,200 Studies",
+    "url": "https://doi.org/10.1080/20430795.2015.1118917",
+    "source": "Friede, Busch & Bassen (2015, J. Sustainable Finance & Investment, 5(4): 210–233)",
+    "panel": "Management, Work & Finance Meta-Analyses",
+    "discipline": "Business, Finance & Accounting",
+    "cohort": "~2,200 unique empirical ESG–CFP studies (second-order meta-review)",
+    "sourceType": "meta",
+    "consensusShift": false,
+    "date": "December 15, 2015",
+    "topics": [
+      "ESG",
+      "Corporate Finance",
+      "Investing"
+    ],
+    "questions": [
+      {
+        "label": "Share of Empirical Studies Finding Non-Negative ESG–Performance Links",
+        "text": "Across over 2,000 empirical studies since the 1970s, does corporate ESG alignment hurt or help financial performance?",
+        "type": "evidence",
+        "total": 2200,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "~2,200 Primary Studies Aggregated",
+          "scoreText": "~90% Non-Negative Findings",
+          "verdict": "Majority Positive / Non-Negative Correlation",
+          "tone": "agree",
+          "summary": "Roughly 90% of aggregated empirical studies report a non-negative link between ESG criteria and corporate financial performance, with a large majority positive.",
+          "metaRight": "Friede, Busch & Bassen 2015 · JSFI"
+        },
+        "plainSummary": "Roughly 90% of over 2,200 primary studies find no financial penalty from ESG practices, and most report a positive correlation. Note: correlation does not separate whether ESG boosts profits or profitable firms simply afford higher ESG spending.",
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "When Combinations of Humans and AI Are Useful: Meta-Analysis of 106 Experiments",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11659167/",
+    "source": "Vaccaro, Almaatouq & Malone (2024, Nature Human Behaviour, PMC11659167)",
+    "panel": "AI, Computing & HCI Meta-Analyses",
+    "discipline": "Mathematics & Computer Science",
+    "cohort": "106 human-AI experiments (370 effect sizes, 2020–2023)",
+    "sourceType": "meta",
+    "consensusShift": true,
+    "date": "October 28, 2024",
+    "topics": [
+      "AI",
+      "Human-AI Interaction",
+      "Decision-Making"
+    ],
+    "questions": [
+      {
+        "label": "Human+AI Team vs. Best of Human Alone or AI Alone (Hedges' g, 95% CI)",
+        "text": "Does pairing humans with AI outperform the better of a human working alone or AI working alone?",
+        "type": "meta",
+        "total": 106,
+        "meta": {
+          "verdict": "Losses in Decisions; Gains in Creation / Human > AI",
+          "tone": "mixed",
+          "metric": "Hedges' g (95% CI)",
+          "min": -0.9,
+          "max": 0.9,
+          "nullVal": 0,
+          "leftLabel": "← Worse than best solo",
+          "rightLabel": "Synergy gain →",
+          "studies": "106 experiments · 370 effect sizes",
+          "design": "Preregistered systematic review & meta-analysis",
+          "plainSummary": "On average, human–AI teams performed worse than the best solo agent (human OR AI alone): g = −0.23. Decision tasks suffered losses (−0.27), while open-ended creation leaned positive (+0.19, crossing zero). The sharpest split: teams gained when humans outperformed AI (+0.46), but lost when AI beat humans (−0.54).",
+          "rows": [
+            {
+              "label": "All human+AI vs. best solo",
+              "est": -0.23,
+              "lo": -0.39,
+              "hi": -0.07,
+              "dir": "bad",
+              "valText": "−0.23 [-0.39, -0.07]"
+            },
+            {
+              "label": "Decision-making tasks",
+              "est": -0.27,
+              "lo": -0.44,
+              "hi": -0.1,
+              "dir": "bad",
+              "valText": "−0.27 [-0.44, -0.10]"
+            },
+            {
+              "label": "Content-creation tasks",
+              "est": 0.19,
+              "lo": -0.09,
+              "hi": 0.48,
+              "dir": "null",
+              "valText": "+0.19 [-0.09, +0.48]"
+            },
+            {
+              "label": "When human > AI alone",
+              "est": 0.46,
+              "lo": 0.28,
+              "hi": 0.66,
+              "dir": "good",
+              "valText": "+0.46 [+0.28, +0.66]"
+            },
+            {
+              "label": "When AI > human alone",
+              "est": -0.54,
+              "lo": -0.71,
+              "hi": -0.37,
+              "dir": "bad",
+              "valText": "−0.54 [-0.71, -0.37]"
+            },
+            {
+              "label": "vs. human alone (all tasks)",
+              "est": 0.64,
+              "lo": 0.53,
+              "hi": 0.74,
+              "dir": "good",
+              "valText": "+0.64 [+0.53, +0.74]"
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Deep Learning vs. Health-Care Professionals in Medical Imaging Diagnosis (82 Studies)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33323251/",
+    "source": "Liu et al. (2019, The Lancet Digital Health, PMID 33323251)",
+    "panel": "AI, Computing & HCI Meta-Analyses",
+    "discipline": "Mathematics & Computer Science",
+    "cohort": "82 imaging studies / 147 cohorts (14 external-validation head-to-head)",
+    "sourceType": "meta",
+    "consensusShift": false,
+    "date": "October 1, 2019",
+    "topics": [
+      "Medical AI",
+      "Diagnostics",
+      "Deep Learning"
+    ],
+    "questions": [
+      {
+        "label": "External-Validation Head-to-Head Accuracy (14 Same-Sample Studies, %)",
+        "text": "When tested on outside patient samples directly against clinicians, how accurate are deep-learning imaging models?",
+        "type": "meta",
+        "total": 14,
+        "meta": {
+          "verdict": "Equivalent Diagnostic Accuracy (Weak Reporting Noted)",
+          "tone": "agree",
+          "metric": "Pooled % (95% CI)",
+          "min": 75,
+          "max": 100,
+          "nullVal": 86.4,
+          "fmt": "pct",
+          "leftLabel": "75%",
+          "rightLabel": "100% →",
+          "studies": "82 total · 14 externally validated head-to-head",
+          "design": "Hierarchical diagnostic meta-analysis",
+          "plainSummary": "In the 14 studies comparing deep-learning models and clinicians head-to-head on outside data, accuracy was virtually tied: sensitivity 87.0% vs. 86.4% and specificity 92.5% vs. 90.5%. However, only 25 of 82 studies performed external validation, flagging a major gap in real-world testing.",
+          "rows": [
+            {
+              "label": "Deep learning — sensitivity",
+              "est": 87,
+              "lo": 83,
+              "hi": 90.2,
+              "dir": "good",
+              "valText": "87.0% [83.0, 90.2]"
+            },
+            {
+              "label": "Clinicians — sensitivity",
+              "est": 86.4,
+              "lo": 79.9,
+              "hi": 91,
+              "dir": "neutral",
+              "valText": "86.4% [79.9, 91.0]"
+            },
+            {
+              "label": "Deep learning — specificity",
+              "est": 92.5,
+              "lo": 85.1,
+              "hi": 96.4,
+              "dir": "good",
+              "valText": "92.5% [85.1, 96.4]"
+            },
+            {
+              "label": "Clinicians — specificity",
+              "est": 90.5,
+              "lo": 80.6,
+              "hi": 95.7,
+              "dir": "neutral",
+              "valText": "90.5% [80.6, 95.7]"
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Vaccines Are Not Associated With Autism: Meta-Analysis of 1.26 Million Children",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24814559/",
+    "source": "Taylor, Swerdfeger & Eslick (2014, Vaccine, 32(29): 3623–3629, PMID 24814559)",
+    "panel": "Clinical & Medical Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "5 cohort studies (N = 1,256,407) & 5 case-control studies (N = 9,920)",
+    "sourceType": "meta",
+    "consensusShift": false,
+    "date": "June 17, 2014",
+    "topics": [
+      "Vaccines",
+      "Autism",
+      "Public Health"
+    ],
+    "questions": [
+      {
+        "label": "Odds Ratios for Autism / ASD Across Vaccines, MMR, Thimerosal & Mercury",
+        "text": "Do childhood vaccines, MMR, thimerosal, or mercury exposure raise the risk of autism or autism spectrum disorder?",
+        "type": "meta",
+        "total": 1266327,
+        "meta": {
+          "verdict": "No Association With Autism Across 1.27M Children",
+          "tone": "strong-agree",
+          "metric": "Odds Ratio (95% CI)",
+          "logScale": true,
+          "min": 0.6,
+          "max": 1.45,
+          "nullVal": 1,
+          "leftLabel": "← Lower odds",
+          "rightLabel": "Higher autism odds →",
+          "studies": "5 cohorts (1.26M) + 5 case-control (9,920)",
+          "design": "Pooled cohort & case-control meta-analysis",
+          "plainSummary": "Across over 1.26 million children, no vaccine exposure increased autism risk. Every cohort estimate sits right on 1.0 (no effect): vaccines overall 0.99, MMR 0.84, thimerosal 1.00, and mercury 1.00. Case-control pooled odds were slightly below 1.0.",
+          "rows": [
+            {
+              "label": "Cohorts: vaccination -> autism",
+              "est": 0.99,
+              "lo": 0.92,
+              "hi": 1.06,
+              "dir": "null",
+              "valText": "OR 0.99 [0.92, 1.06]"
+            },
+            {
+              "label": "Cohorts: vaccination -> ASD",
+              "est": 0.91,
+              "lo": 0.68,
+              "hi": 1.2,
+              "dir": "null",
+              "valText": "OR 0.91 [0.68, 1.20]"
+            },
+            {
+              "label": "Cohorts: MMR -> autism",
+              "est": 0.84,
+              "lo": 0.7,
+              "hi": 1.01,
+              "dir": "null",
+              "valText": "OR 0.84 [0.70, 1.01]"
+            },
+            {
+              "label": "Cohorts: thimerosal -> autism",
+              "est": 1,
+              "lo": 0.77,
+              "hi": 1.31,
+              "dir": "null",
+              "valText": "OR 1.00 [0.77, 1.31]"
+            },
+            {
+              "label": "Cohorts: mercury (Hg) -> autism",
+              "est": 1,
+              "lo": 0.93,
+              "hi": 1.07,
+              "dir": "null",
+              "valText": "OR 1.00 [0.93, 1.07]"
+            },
+            {
+              "label": "Case-control (by condition)",
+              "est": 0.9,
+              "lo": 0.83,
+              "hi": 0.98,
+              "dir": "good",
+              "valText": "OR 0.90 [0.83, 0.98]"
+            },
+            {
+              "label": "Case-control (by exposure)",
+              "est": 0.85,
+              "lo": 0.76,
+              "hi": 0.95,
+              "dir": "good",
+              "valText": "OR 0.85 [0.76, 0.95]"
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Aspirin for Primary Cardiovascular Prevention: Benefit vs. Major Bleeding (13 RCTs)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6439678/",
+    "source": "Zheng & Roddick (2019, JAMA, 321(3): 277–287, PMC6439678)",
+    "panel": "Clinical & Medical Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "13 primary-prevention RCTs (N = 164,225; 1.05M person-years)",
+    "sourceType": "meta",
+    "consensusShift": true,
+    "date": "January 22, 2019",
+    "topics": [
+      "Aspirin",
+      "Cardiology",
+      "Medical Reversal"
+    ],
+    "questions": [
+      {
+        "label": "Cardiovascular Event Reduction vs. Major Bleeding Risk (HR, 95% CrI)",
+        "text": "For healthy adults with no known heart disease, does daily preventive aspirin reduce cardiovascular events more than it increases major bleeding?",
+        "type": "meta",
+        "total": 164225,
+        "meta": {
+          "verdict": "Tight Trade-Off: NNT 265 vs. Bleeding NNH 210",
+          "tone": "mixed",
+          "metric": "Hazard Ratio (95% CrI)",
+          "logScale": true,
+          "min": 0.75,
+          "max": 1.7,
+          "nullVal": 1,
+          "leftLabel": "← Lower risk (benefit)",
+          "rightLabel": "Higher risk (harm) →",
+          "studies": "13 RCTs · N = 164,225 (1.05M p-yrs)",
+          "design": "Bayesian & frequentist meta-analysis",
+          "plainSummary": "In healthy adults without prior heart disease, aspirin cut major cardiovascular events by 11% (HR = 0.89; 1 event prevented per 265 people treated). However, it raised major bleeding by 43% (HR = 1.43; 1 major bleed caused per 210 people treated). That narrow trade-off pushed guidelines away from routine daily aspirin.",
+          "rows": [
+            {
+              "label": "Composite CV events (NNT = 265)",
+              "est": 0.89,
+              "lo": 0.84,
+              "hi": 0.95,
+              "dir": "good",
+              "valText": "HR 0.89 [0.84, 0.95]"
+            },
+            {
+              "label": "Major bleeding events (NNH = 210)",
+              "est": 1.43,
+              "lo": 1.3,
+              "hi": 1.56,
+              "dir": "bad",
+              "valText": "HR 1.43 [1.30, 1.56]"
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Blue-Light Filtering Spectacle Lenses for Eye Strain & Sleep (Cochrane Review, 17 RCTs)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10436683/",
+    "source": "Singh et al. (2023, Cochrane Database Syst. Rev., PMC10436683, PMID 37593770)",
+    "panel": "Clinical & Medical Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "17 randomized trials (N = 619 adults; 6 trials evaluated sleep)",
+    "sourceType": "meta",
+    "consensusShift": true,
+    "date": "August 18, 2023",
+    "topics": [
+      "Blue Light Glasses",
+      "Eye Strain",
+      "Cochrane Review"
+    ],
+    "questions": [
+      {
+        "label": "Cochrane 2023 Verdict · Digital Eye Strain, Visual Acuity & Sleep (Not Pooled)",
+        "text": "Do blue-light filtering spectacle lenses reduce computer eye strain, improve visual performance, or reliably improve sleep quality compared with ordinary lenses? (17 RCTs, N = 619; visual fatigue MD +9.76 [−33.95, 53.47]; CFF −1.13 Hz [−3.00, 0.74]; BCVA 0.00 [−0.02, 0.02] logMAR; 6 sleep RCTs inconsistent.)",
+        "type": "evidence",
+        "total": 619,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "17 RCTs (N = 619) · High Heterogeneity",
+          "scoreText": "No Meaningful Eye-Strain Benefit",
+          "verdict": "Little to No Short-Term Benefit (Low–Mod. Certainty)",
+          "tone": "disagree",
+          "summary": "Cochrane did not pool the 17 trials due to differing designs. Standard blue-light lenses showed no clear short-term drop in eye strain or gain in visual acuity.",
+          "metaRight": "Singh et al. 2023 · Cochrane PMC10436683"
+        },
+        "plainSummary": "Cochrane declined to pool these 17 trials into one forest plot because populations and follow-ups differed too widely. In the largest trials, standard blue-light glasses showed no clear drop in digital eye strain (MD +9.76, 95% CI −33.95 to 53.47), flicker fatigue (−1.13 Hz, −3.00 to 0.74), or acuity change (0.00 logMAR, −0.02 to 0.02). Sleep findings across 6 small RCTs were mixed (3 improved, 3 null; very low certainty).",
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Physical Interventions to Interrupt Respiratory Viruses (Cochrane Review, 78 RCTs)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9885521/",
+    "source": "Jefferson et al. (2023, Cochrane Database Syst. Rev., PMC9885521)",
+    "panel": "Clinical & Medical Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "78 randomized & cluster-randomized trials (hand hygiene & masking)",
+    "sourceType": "meta",
+    "consensusShift": false,
+    "date": "January 30, 2023",
+    "topics": [
+      "Masks",
+      "Hand Hygiene",
+      "Cochrane Review"
+    ],
+    "questions": [
+      {
+        "label": "Community Masks, N95 vs. Surgical Masks & Hand Hygiene (RR, 95% CI)",
+        "text": "What do pooled randomized trials show for face masks, N95 respirators vs. surgical masks, and hand hygiene in reducing respiratory virus spread?",
+        "type": "meta",
+        "total": 276917,
+        "meta": {
+          "verdict": "Hand Hygiene Modestly Helps; Mask RCTs Uncertain",
+          "tone": "mixed",
+          "metric": "Risk Ratio (95% CI)",
+          "logScale": true,
+          "min": 0.4,
+          "max": 1.5,
+          "nullVal": 1,
+          "leftLabel": "← Fewer infections",
+          "rightLabel": "More infections →",
+          "studies": "78 RCTs (note: low adherence in many)",
+          "design": "Cochrane GRADE review",
+          "plainSummary": "Pooled RCTs did not show a clear infection drop from community surgical-mask interventions (RR 0.95 for ILI, 1.01 for lab-confirmed flu/COVID) or N95 vs. surgical masks (1.10 lab-confirmed), though authors emphasize low adherence and wide intervals prevent firm conclusions. Hand hygiene showed a modest 14% drop in acute respiratory illness (RR 0.86, moderate certainty).",
+          "rows": [
+            {
+              "label": "Hand hygiene -> ARI (k=9, N=52,105)",
+              "est": 0.86,
+              "lo": 0.81,
+              "hi": 0.9,
+              "dir": "good",
+              "valText": "RR 0.86 [0.81, 0.90]"
+            },
+            {
+              "label": "Hand hygiene -> composite (k=19)",
+              "est": 0.89,
+              "lo": 0.83,
+              "hi": 0.94,
+              "dir": "good",
+              "valText": "RR 0.89 [0.83, 0.94]"
+            },
+            {
+              "label": "Hand hygiene -> ILI (k=11)",
+              "est": 0.94,
+              "lo": 0.81,
+              "hi": 1.09,
+              "dir": "null",
+              "valText": "RR 0.94 [0.81, 1.09]"
+            },
+            {
+              "label": "Community masks -> ILI (k=9, N=276,917)",
+              "est": 0.95,
+              "lo": 0.84,
+              "hi": 1.09,
+              "dir": "null",
+              "valText": "RR 0.95 [0.84, 1.09]"
+            },
+            {
+              "label": "Community masks -> lab-confirmed (k=6)",
+              "est": 1.01,
+              "lo": 0.72,
+              "hi": 1.42,
+              "dir": "null",
+              "valText": "RR 1.01 [0.72, 1.42]"
+            },
+            {
+              "label": "N95 vs. surgical -> ILI (k=5)",
+              "est": 0.82,
+              "lo": 0.66,
+              "hi": 1.03,
+              "dir": "null",
+              "valText": "RR 0.82 [0.66, 1.03]"
+            },
+            {
+              "label": "N95 vs. surgical -> lab flu (k=5)",
+              "est": 1.1,
+              "lo": 0.9,
+              "hi": 1.34,
+              "dir": "null",
+              "valText": "RR 1.10 [0.90, 1.34]"
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Knee Arthroscopy vs. Conservative Care for Degenerative Knee Disease (13 RCTs)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5541494/",
+    "source": "Brignardello-Petersen et al. (2017, BMJ Open, PMC5541494)",
+    "panel": "Clinical & Medical Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "13 RCTs comparing arthroscopic surgery vs. conservative/sham care",
+    "sourceType": "meta",
+    "consensusShift": true,
+    "date": "May 11, 2017",
+    "topics": [
+      "Orthopedics",
+      "Surgery",
+      "Medical Reversal"
+    ],
+    "questions": [
+      {
+        "label": "Pain & Function Difference on 100-Point Scale (MD, 95% CI)",
+        "text": "Does arthroscopic knee surgery meaningfully improve pain or function over 2 years compared with physical therapy or sham surgery?",
+        "type": "meta",
+        "total": 13,
+        "meta": {
+          "verdict": "No Important Long-Term Benefit (High Certainty)",
+          "tone": "disagree",
+          "metric": "Mean Diff. / 100 pts (95% CI)",
+          "min": -2,
+          "max": 12,
+          "nullVal": 0,
+          "leftLabel": "← Favors rehab",
+          "rightLabel": "Favors surgery →",
+          "studies": "13 RCTs · 12 obs. complication studies",
+          "design": "BMJ RapidRecs GRADE review",
+          "plainSummary": "On a 100-point scale, patients typically need ~10–12 points to feel a meaningful improvement. Knee arthroscopy gave only ~5 points at 3 months, fading to ~3 points at 2 years (crossing zero for both pain and function).",
+          "rows": [
+            {
+              "label": "Pain up to 3 months",
+              "est": 5.4,
+              "lo": 2,
+              "hi": 8.8,
+              "dir": "neutral",
+              "valText": "+5.4 [+2.0, +8.8]"
+            },
+            {
+              "label": "Pain up to 2 years",
+              "est": 3.1,
+              "lo": -0.2,
+              "hi": 6.4,
+              "dir": "null",
+              "valText": "+3.1 [-0.2, +6.4]"
+            },
+            {
+              "label": "Function up to 3 months",
+              "est": 4.9,
+              "lo": 1.5,
+              "hi": 8.4,
+              "dir": "neutral",
+              "valText": "+4.9 [+1.5, +8.4]"
+            },
+            {
+              "label": "Function up to 2 years",
+              "est": 3.2,
+              "lo": -0.5,
+              "hi": 6.8,
+              "dir": "null",
+              "valText": "+3.2 [-0.5, +6.8]"
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Placebo Interventions for All Clinical Conditions (Cochrane Review, 202 Trials)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7156905/",
+    "source": "Hróbjartsson & Gøtzsche (2010, Cochrane Database Syst. Rev., PMC7156905)",
+    "panel": "Clinical & Medical Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "202 randomized trials across 60 clinical conditions (placebo vs. no treatment)",
+    "sourceType": "meta",
+    "consensusShift": true,
+    "date": "January 20, 2010",
+    "topics": [
+      "Placebo",
+      "Clinical Trials",
+      "Cochrane Review"
+    ],
+    "questions": [
+      {
+        "label": "Placebo vs. No Treatment on Continuous Outcomes (SMD, 95% CI)",
+        "text": "When patients are randomized to a placebo versus no treatment at all, how large are true placebo effects across medicine?",
+        "type": "meta",
+        "total": 10525,
+        "meta": {
+          "verdict": "Small Subjective Effects Only; No Broad Cure",
+          "tone": "mixed",
+          "metric": "SMD (95% CI; negative = benefit)",
+          "min": -1.3,
+          "max": 0.15,
+          "nullVal": 0,
+          "leftLabel": "← Placebo helps",
+          "rightLabel": "No benefit →",
+          "studies": "158 continuous (n=10,525) + 44 binary (n=6,041)",
+          "design": "Cochrane meta-analysis",
+          "heterogeneity": "I² = 42% (asymmetric funnel)",
+          "plainSummary": "Across 60 medical conditions, placebos did not produce major clinical cures. Effects were small (SMD −0.23 overall) and twice as large on self-reported feelings (−0.26) as observer-measured outcomes (−0.13). Pain (−0.28) and nausea (−0.25) showed modest effects, while smoking, depression, obesity, blood pressure, and insomnia showed no clear benefit.",
+          "rows": [
+            {
+              "label": "All continuous outcomes (k=158)",
+              "est": -0.23,
+              "lo": -0.28,
+              "hi": -0.17,
+              "dir": "good",
+              "valText": "−0.23 [-0.28, -0.17]"
+            },
+            {
+              "label": "Patient-reported outcomes",
+              "est": -0.26,
+              "lo": -0.32,
+              "hi": -0.19,
+              "dir": "good",
+              "valText": "−0.26 [-0.32, -0.19]"
+            },
+            {
+              "label": "Observer-reported outcomes",
+              "est": -0.13,
+              "lo": -0.24,
+              "hi": -0.02,
+              "dir": "neutral",
+              "valText": "−0.13 [-0.24, -0.02]"
+            },
+            {
+              "label": "Pain trials (pooled; variable)",
+              "est": -0.28,
+              "lo": -0.36,
+              "hi": -0.19,
+              "dir": "good",
+              "valText": "−0.28 [-0.36, -0.19]"
+            },
+            {
+              "label": "Nausea trials",
+              "est": -0.25,
+              "lo": -0.46,
+              "hi": -0.04,
+              "dir": "good",
+              "valText": "−0.25 [-0.46, -0.04]"
+            },
+            {
+              "label": "Non-acupuncture pain (k=3)",
+              "est": -0.13,
+              "lo": -0.28,
+              "hi": 0.03,
+              "dir": "null",
+              "valText": "−0.13 [-0.28, +0.03]"
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Calcium or Vitamin D Supplements & Fracture Incidence in Older Adults (33 RCTs)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5820727/",
+    "source": "Zhao, Zeng, Wang & Liu (2017, JAMA, 318(24): 2466–2482, PMC5820727)",
+    "panel": "Clinical & Medical Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "33 RCTs (N = 51,145 community-dwelling adults >50)",
+    "sourceType": "meta",
+    "consensusShift": true,
+    "date": "December 26, 2017",
+    "topics": [
+      "Vitamin D",
+      "Calcium",
+      "Medical Reversal"
+    ],
+    "questions": [
+      {
+        "label": "Hip Fracture Risk vs. Placebo / No Treatment (RR, 95% CI)",
+        "text": "Do routine calcium, vitamin D, or combined calcium + vitamin D supplements prevent hip fractures in older adults living at home?",
+        "type": "meta",
+        "total": 51145,
+        "meta": {
+          "verdict": "No Fracture Prevention Benefit Found",
+          "tone": "disagree",
+          "metric": "Risk Ratio (95% CI)",
+          "logScale": true,
+          "min": 0.75,
+          "max": 2.55,
+          "nullVal": 1,
+          "leftLabel": "← Fewer fractures",
+          "rightLabel": "More fractures →",
+          "studies": "33 RCTs · N = 51,145 adults >50",
+          "design": "Random-effects RCT meta-analysis",
+          "plainSummary": "For healthy older adults living in the community (not nursing homes), routine calcium, vitamin D, or combined pills did not prevent hip, spine, or total fractures—every 95% confidence interval crossed 1.0 regardless of dose or baseline vitamin D level.",
+          "rows": [
+            {
+              "label": "Calcium alone -> hip fracture",
+              "est": 1.53,
+              "lo": 0.97,
+              "hi": 2.42,
+              "dir": "null",
+              "valText": "RR 1.53 [0.97, 2.42]"
+            },
+            {
+              "label": "Vitamin D alone -> hip fracture",
+              "est": 1.21,
+              "lo": 0.99,
+              "hi": 1.47,
+              "dir": "null",
+              "valText": "RR 1.21 [0.99, 1.47]"
+            },
+            {
+              "label": "Calcium + Vit D -> hip fracture",
+              "est": 1.09,
+              "lo": 0.85,
+              "hi": 1.39,
+              "dir": "null",
+              "valText": "RR 1.09 [0.85, 1.39]"
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Water Fluoridation for Preventing Dental Caries (Cochrane 2024 Update, 157 Studies)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11449566/",
+    "source": "Iheozor-Ejiofor et al. (2024, Cochrane Database Syst. Rev., PMC11449566)",
+    "panel": "Clinical & Medical Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "157 controlled community studies (pre- vs. post-1975 toothpaste era)",
+    "sourceType": "meta",
+    "consensusShift": true,
+    "date": "October 4, 2024",
+    "topics": [
+      "Fluoridation",
+      "Public Health",
+      "Cochrane Review"
+    ],
+    "questions": [
+      {
+        "label": "Post-1975 Contemporary Caries Effect (Mean Diff., 95% CI)",
+        "text": "Now that fluoride toothpaste is widespread (post-1975), how large is the extra cavity reduction from starting community water fluoridation?",
+        "type": "meta",
+        "total": 157,
+        "meta": {
+          "verdict": "Smaller Benefit Since Fluoride Toothpaste (Low Certainty)",
+          "tone": "mixed",
+          "metric": "Mean Diff. (95% CI)",
+          "min": -0.15,
+          "max": 0.6,
+          "nullVal": 0,
+          "leftLabel": "← Worse / no benefit",
+          "rightLabel": "Extra protection →",
+          "studies": "157 studies (21 initiation · 135 fluorosis)",
+          "design": "Cochrane GRADE update (2024)",
+          "plainSummary": "Before fluoride toothpaste existed, water fluoridation had much larger apparent effects. After 1975, extra cavity protection shrank to roughly one-quarter of a tooth (dmft MD 0.24 [-0.03, 0.52]) and 3–4 percentage points more caries-free kids—both low-certainty intervals crossing zero. At 0.7 ppm, ~12% had fluorosis of aesthetic concern.",
+          "rows": [
+            {
+              "label": "Primary dmft change (post-1975)",
+              "est": 0.24,
+              "lo": -0.03,
+              "hi": 0.52,
+              "dir": "null",
+              "valText": "+0.24 [-0.03, +0.52]"
+            },
+            {
+              "label": "Caries-free primary (share shift)",
+              "est": 0.04,
+              "lo": -0.01,
+              "hi": 0.09,
+              "dir": "null",
+              "valText": "+4 pp [-1, +9 pp]"
+            },
+            {
+              "label": "Caries-free permanent (share shift)",
+              "est": 0.03,
+              "lo": -0.01,
+              "hi": 0.07,
+              "dir": "null",
+              "valText": "+3 pp [-1, +7 pp]"
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "14 Popular Named Diets for Weight Loss & Heart Risk (BMJ NMA, 121 RCTs, N = 21,942)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7190064/",
+    "source": "Ge et al. (2020, BMJ, 369: m696, PMC7190064)",
+    "panel": "Nutrition & Lifestyle Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "121 randomized diet trials (N = 21,942 overweight/obese adults)",
+    "sourceType": "meta",
+    "consensusShift": false,
+    "date": "April 1, 2020",
+    "topics": [
+      "Diets",
+      "Weight Loss",
+      "Nutrition"
+    ],
+    "questions": [
+      {
+        "label": "6-Month Weight Loss vs. Usual Diet (kg; 12-Month Fadeout Noted)",
+        "text": "Do low-carb, low-fat, Atkins, Zone, or DASH diets differ substantially for weight loss at 6 and 12 months?",
+        "type": "meta",
+        "total": 21942,
+        "meta": {
+          "verdict": "Similar 6-Month Loss; Most Fade by 12 Months",
+          "tone": "agree",
+          "metric": "6-Month Weight Loss (kg, point)",
+          "min": 0,
+          "max": 6.5,
+          "nullVal": 0,
+          "noPlus": true,
+          "leftLabel": "0 kg (Usual diet)",
+          "rightLabel": "More weight lost (6 mo) →",
+          "studies": "121 RCTs · N = 21,942 adults",
+          "design": "Bayesian network meta-analysis",
+          "plainSummary": "At 6 months, low-carb (4.63 kg) and low-fat (4.37 kg) produced almost identical weight loss—and popular branded plans differed by only 1–2 kg. By 12 months, weight loss and heart-risk benefits largely faded across ALL diets except Mediterranean, showing adherence matters more than picking one diet tribe.",
+          "rows": [
+            {
+              "label": "Atkins (6 months)",
+              "est": 5.5,
+              "dir": "good",
+              "valText": "−5.5 kg (mod. cert.)"
+            },
+            {
+              "label": "Low-carb pattern (6 months)",
+              "est": 4.63,
+              "dir": "good",
+              "valText": "−4.63 kg (mod. cert.)"
+            },
+            {
+              "label": "Low-fat pattern (6 months)",
+              "est": 4.37,
+              "dir": "good",
+              "valText": "−4.37 kg (mod. cert.)"
+            },
+            {
+              "label": "Zone (6 months)",
+              "est": 4.1,
+              "dir": "good",
+              "valText": "−4.1 kg (mod. cert.)"
+            },
+            {
+              "label": "DASH (6 months)",
+              "est": 3.6,
+              "dir": "good",
+              "valText": "−3.6 kg (mod. cert.)"
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Coffee Consumption & Health: Umbrella Review of 218 Meta-Analyses (BMJ)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5696634/",
+    "source": "Poole et al. (2017, BMJ, 359: j5024, PMC5696634)",
+    "panel": "Nutrition & Lifestyle Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "201 observational & 17 interventional meta-analyses",
+    "sourceType": "meta",
+    "consensusShift": false,
+    "date": "November 22, 2017",
+    "topics": [
+      "Coffee",
+      "Nutrition",
+      "Umbrella Review"
+    ],
+    "questions": [
+      {
+        "label": "3–4 Cups/Day Benefits vs. Pregnancy Risks (RR / OR, 95% CI)",
+        "text": "Is regular coffee drinking linked with harm or benefit across major adult diseases—and what about pregnancy?",
+        "type": "meta",
+        "total": 218,
+        "meta": {
+          "verdict": "Net Beneficial at 3–4 Cups/Day; Caution in Pregnancy",
+          "tone": "agree",
+          "metric": "RR / OR (95% CI)",
+          "logScale": true,
+          "min": 0.65,
+          "max": 2.1,
+          "nullVal": 1,
+          "leftLabel": "← Lower risk",
+          "rightLabel": "Higher risk →",
+          "studies": "201 obs. + 17 interventional meta-analyses",
+          "design": "BMJ umbrella review",
+          "plainSummary": "Outside pregnancy, coffee links more often with lower risk than harm—peaking around 3–4 cups/day (all-cause mortality RR 0.83, heart mortality 0.81, cancer 0.82). During pregnancy, high intake links with higher odds of low birth weight (OR 1.31) and pregnancy loss (1.46). Observational links cannot prove causation alone.",
+          "rows": [
+            {
+              "label": "CV mortality (3–4 cups vs. none)",
+              "est": 0.81,
+              "lo": 0.72,
+              "hi": 0.9,
+              "dir": "good",
+              "valText": "RR 0.81 [0.72, 0.90]"
+            },
+            {
+              "label": "Incident cancer (high vs. low)",
+              "est": 0.82,
+              "lo": 0.74,
+              "hi": 0.89,
+              "dir": "good",
+              "valText": "RR 0.82 [0.74, 0.89]"
+            },
+            {
+              "label": "All-cause mortality (3–4 cups)",
+              "est": 0.83,
+              "lo": 0.79,
+              "hi": 0.88,
+              "dir": "good",
+              "valText": "RR 0.83 [0.79, 0.88]"
+            },
+            {
+              "label": "Cardiovascular disease (3–4 cups)",
+              "est": 0.85,
+              "lo": 0.8,
+              "hi": 0.9,
+              "dir": "good",
+              "valText": "RR 0.85 [0.80, 0.90]"
+            },
+            {
+              "label": "Pregnancy: 2nd trim. preterm (OR)",
+              "est": 1.12,
+              "lo": 1.02,
+              "hi": 1.22,
+              "dir": "bad",
+              "valText": "OR 1.12 [1.02, 1.22]"
+            },
+            {
+              "label": "Pregnancy: low birth weight (OR)",
+              "est": 1.31,
+              "lo": 1.03,
+              "hi": 1.67,
+              "dir": "bad",
+              "valText": "OR 1.31 [1.03, 1.67]"
+            },
+            {
+              "label": "Pregnancy: pregnancy loss (OR)",
+              "est": 1.46,
+              "lo": 1.06,
+              "hi": 1.99,
+              "dir": "bad",
+              "valText": "OR 1.46 [1.06, 1.99]"
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Omega-3 Fatty Acids & Cardiovascular Disease (Cochrane 2020, 86 RCTs, N = 162,796)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7049091/",
+    "source": "Abdelhamid et al. (2020, Cochrane Database Syst. Rev., PMC7049091)",
+    "panel": "Nutrition & Lifestyle Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "86 RCTs (12–88 mo; N = 162,796 adults)",
+    "sourceType": "meta",
+    "consensusShift": true,
+    "date": "February 29, 2020",
+    "topics": [
+      "Omega-3",
+      "Cardiology",
+      "Supplements"
+    ],
+    "questions": [
+      {
+        "label": "Long-Chain Omega-3 (EPA/DHA) & Plant ALA vs. Control (RR, 95% CI)",
+        "text": "Do fish-oil omega-3 supplements (EPA/DHA) or plant omega-3 (ALA) substantially lower death, stroke, or heart attacks?",
+        "type": "meta",
+        "total": 162796,
+        "meta": {
+          "verdict": "Little/No All-Cause Effect; Small CHD & Triglyceride Benefit",
+          "tone": "mixed",
+          "metric": "Risk Ratio (95% CI)",
+          "logScale": true,
+          "min": 0.5,
+          "max": 1.35,
+          "nullVal": 1,
+          "leftLabel": "← Lower CV risk",
+          "rightLabel": "Higher CV risk →",
+          "studies": "86 RCTs · N = 162,796 (28 low risk bias)",
+          "design": "Cochrane GRADE review",
+          "plainSummary": "Fish-oil omega-3 capsules show little or no effect on all-cause death (RR 0.97, high certainty), stroke (1.02), or arrhythmia (0.99). They cut blood triglycerides ~15% and slightly lower coronary events (0.91; 167 people treated to prevent 1 event). Plant ALA slightly lowered arrhythmia (0.73) in 2 trials.",
+          "rows": [
+            {
+              "label": "LCn3 -> all-cause mortality (k=45)",
+              "est": 0.97,
+              "lo": 0.93,
+              "hi": 1.01,
+              "dir": "null",
+              "valText": "RR 0.97 [0.93, 1.01]"
+            },
+            {
+              "label": "LCn3 -> CV events (k=43)",
+              "est": 0.96,
+              "lo": 0.92,
+              "hi": 1.01,
+              "dir": "null",
+              "valText": "RR 0.96 [0.92, 1.01]"
+            },
+            {
+              "label": "LCn3 -> CV mortality (k=29)",
+              "est": 0.92,
+              "lo": 0.86,
+              "hi": 0.99,
+              "dir": "good",
+              "valText": "RR 0.92 [0.86, 0.99]"
+            },
+            {
+              "label": "LCn3 -> CHD events (NNTB=167, k=32)",
+              "est": 0.91,
+              "lo": 0.85,
+              "hi": 0.97,
+              "dir": "good",
+              "valText": "RR 0.91 [0.85, 0.97]"
+            },
+            {
+              "label": "LCn3 -> stroke (k=31)",
+              "est": 1.02,
+              "lo": 0.94,
+              "hi": 1.12,
+              "dir": "null",
+              "valText": "RR 1.02 [0.94, 1.12]"
+            },
+            {
+              "label": "LCn3 -> arrhythmia (k=30)",
+              "est": 0.99,
+              "lo": 0.92,
+              "hi": 1.06,
+              "dir": "null",
+              "valText": "RR 0.99 [0.92, 1.06]"
+            },
+            {
+              "label": "ALA (plant) -> arrhythmia (k=2)",
+              "est": 0.73,
+              "lo": 0.55,
+              "hi": 0.97,
+              "dir": "good",
+              "valText": "RR 0.73 [0.55, 0.97]"
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Short Post-Meal Walking (2–5 Min) vs. Standing vs. Prolonged Sitting (7 Crossover RCTs)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9325803/",
+    "source": "Buffey et al. (2022, Sports Medicine, 52(8): 1765–1787, PMC9325803)",
+    "panel": "Sports & Exercise Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "7 acute 1-day randomized crossover trials (glucose, insulin & SBP)",
+    "sourceType": "meta",
+    "consensusShift": false,
+    "date": "February 11, 2022",
+    "topics": [
+      "Walking",
+      "Blood Sugar",
+      "Sedentary Behavior"
+    ],
+    "questions": [
+      {
+        "label": "Postprandial Glucose & Insulin Attenuation (Cohen's Δ, 95% CI)",
+        "text": "Does breaking up prolonged sitting with 2–5 minutes of standing or light walking blunt blood sugar and insulin spikes?",
+        "type": "meta",
+        "total": 7,
+        "meta": {
+          "verdict": "Light Walking Strongly Beats Standing & Sitting",
+          "tone": "strong-agree",
+          "metric": "Effect Size Δ (95% CI)",
+          "min": -1.3,
+          "max": 0.1,
+          "nullVal": 0,
+          "leftLabel": "← Lower glucose / insulin spike",
+          "rightLabel": "No change →",
+          "studies": "7 crossover RCTs (glucose k=7, insulin k=4)",
+          "design": "Randomized crossover meta-analysis",
+          "plainSummary": "Brief standing breaks lowered post-meal blood sugar modestly compared with sitting (Δ = −0.31). Short light-intensity walks—typically 2 to 5 minutes every 20–30 minutes—cut blood sugar (−0.72) and insulin (−0.83) far more strongly, and beat standing head-to-head. Neither changed same-day blood pressure.",
+          "rows": [
+            {
+              "label": "Light walking vs. sit — insulin",
+              "est": -0.83,
+              "lo": -1.18,
+              "hi": -0.48,
+              "dir": "good",
+              "valText": "−0.83 [-1.18, -0.48]"
+            },
+            {
+              "label": "Light walking vs. sit — glucose",
+              "est": -0.72,
+              "lo": -1.03,
+              "hi": -0.41,
+              "dir": "good",
+              "valText": "−0.72 [-1.03, -0.41]"
+            },
+            {
+              "label": "Light walking vs. stand — insulin",
+              "est": -0.54,
+              "lo": -0.75,
+              "hi": -0.33,
+              "dir": "good",
+              "valText": "−0.54 [-0.75, -0.33]"
+            },
+            {
+              "label": "Standing vs. sit — glucose",
+              "est": -0.31,
+              "lo": -0.6,
+              "hi": -0.03,
+              "dir": "good",
+              "valText": "−0.31 [-0.60, -0.03]"
+            },
+            {
+              "label": "Light walking vs. stand — glucose",
+              "est": -0.3,
+              "lo": -0.52,
+              "hi": -0.08,
+              "dir": "good",
+              "valText": "−0.30 [-0.52, -0.08]"
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Warm Shower or Bath 1–2 Hours Before Bed to Improve Sleep (17 Studies)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31102877/",
+    "source": "Haghayegh et al. (2019, Sleep Medicine Reviews, 46: 124–135, PMID 31102877)",
+    "panel": "Nutrition & Lifestyle Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "17 studies (13 pooled quantitatively) on water-based passive body heating",
+    "sourceType": "meta",
+    "consensusShift": false,
+    "date": "August 1, 2019",
+    "topics": [
+      "Sleep",
+      "Circadian Rhythm",
+      "Lifestyle"
+    ],
+    "questions": [
+      {
+        "label": "Sleep Onset Latency Reduction (40–42.5°C Water, 10+ Min, 1–2 Hr Before Bed)",
+        "text": "Does taking a warm shower or bath 1–2 hours before bedtime shorten the time it takes to fall asleep?",
+        "type": "meta",
+        "total": 13,
+        "meta": {
+          "verdict": "Moderate Drop in Time to Fall Asleep",
+          "tone": "agree",
+          "metric": "Cohen's d (95% CI)",
+          "min": -0.9,
+          "max": 0.1,
+          "nullVal": 0,
+          "leftLabel": "← Faster sleep onset",
+          "rightLabel": "No effect →",
+          "studies": "17 included · 13 in quantitative synthesis",
+          "design": "Systematic review & meta-analysis",
+          "plainSummary": "A 10+ minute warm shower or bath (40–42.5°C / 104–108.5°F) taken 1–2 hours before bed speeds up falling asleep (d = −0.43, cutting objective sleep-onset time from ~24.6 to ~17.4 minutes in 11 trials). Warming the skin sends blood to hands and feet, dumping core body heat afterward to trigger sleep.",
+          "rows": [
+            {
+              "label": "Sleep onset latency (SOL, 11 trials)",
+              "est": -0.43,
+              "lo": -0.76,
+              "hi": -0.1,
+              "dir": "good",
+              "valText": "−0.43 [-0.76, -0.10]"
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Anger Venting & Cardio vs. Calming Activities: Meta-Analysis of 154 Studies (N = 10,189)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38518585/",
+    "source": "Kjærvik & Bushman (2024, Clinical Psychology Review, 109: 102414, PMID 38518585)",
+    "panel": "Psychiatry & Behavioral Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "154 studies (184 independent samples, N = 10,189 participants)",
+    "sourceType": "meta",
+    "consensusShift": true,
+    "date": "April 1, 2024",
+    "topics": [
+      "Anger",
+      "Mental Health",
+      "Emotion Regulation"
+    ],
+    "questions": [
+      {
+        "label": "Arousal-Decreasing vs. Arousal-Increasing Activities for Anger (Hedges' g, 95% CI)",
+        "text": "Does \"letting anger out\" (venting, punching bags, jogging) reduce anger—or do calming activities (deep breathing, mindfulness) work better?",
+        "type": "meta",
+        "total": 10189,
+        "meta": {
+          "verdict": "Calming Works (g = −0.63); Venting / Cardio Fail (−0.02)",
+          "tone": "strong-agree",
+          "metric": "Hedges' g (95% CI)",
+          "min": -0.95,
+          "max": 0.25,
+          "nullVal": 0,
+          "leftLabel": "← Reduces anger & aggression",
+          "rightLabel": "No drop / worse →",
+          "studies": "154 studies · 184 samples · N = 10,189",
+          "design": "Meta-analytic review",
+          "plainSummary": "Popular advice to \"vent\" anger, hit a punching bag, or run it off showed virtually zero overall effect on anger (g = −0.02, crossing zero). Activities that lower physical arousal—deep breathing, mindfulness, meditation, progressive relaxation—reliably cut anger and aggression (g = −0.63) across ages, genders, and cultures.",
+          "rows": [
+            {
+              "label": "Arousal-decreasing (breathing, mindfulness)",
+              "est": -0.63,
+              "lo": -0.82,
+              "hi": -0.43,
+              "dir": "good",
+              "valText": "−0.63 [-0.82, -0.43]"
+            },
+            {
+              "label": "Arousal-increasing (venting, bag, jogging)",
+              "est": -0.02,
+              "lo": -0.13,
+              "hi": 0.09,
+              "dir": "null",
+              "valText": "−0.02 [-0.13, +0.09]"
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Procedures to Change Implicit Measures (IAT): Network Meta-Analysis of 492 Studies",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6687518/",
+    "source": "Forscher et al. (2019, J. Personality & Social Psychology, PMC6687518)",
+    "panel": "Psychiatry & Behavioral Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "492 studies (N = 87,418 participants)",
+    "sourceType": "meta",
+    "consensusShift": true,
+    "date": "October 1, 2019",
+    "topics": [
+      "Implicit Bias",
+      "IAT",
+      "Social Psychology"
+    ],
+    "questions": [
+      {
+        "label": "Implicit Score Shifts vs. Explicit Attitude & Real-World Behavior Changes",
+        "text": "Do short bias-training procedures reliably shift implicit association (IAT) scores—and do those shifts change real-world behavior?",
+        "type": "evidence",
+        "total": 87418,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "492 Studies · N = 87,418 Participants",
+          "scoreText": "|d| < 0.30 Implicit; Trivial Behavior Change",
+          "verdict": "Small IAT Shift; Did Not Change Behavior",
+          "tone": "disagree",
+          "summary": "Brief single-session interventions shifted implicit scores slightly (|d| < .30), shifted explicit beliefs less, and produced trivial changes in behavior.",
+          "metaRight": "Forscher et al. 2019 · PMC6687518"
+        },
+        "plainSummary": "Across 492 studies and 87,418 people, short anti-bias exercises slightly moved implicit test scores (|d| under 0.30), but those changes did NOT translate into or mediate changes in real-world behavior. Bias tests also warned implicit effects may be inflated.",
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Multilab Preregistered Replication of the Ego-Depletion Effect (23 Labs, N = 2,141)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27474142/",
+    "source": "Hagger, Chatzisarantis et al. (2016, Perspect. Psychol. Sci., PMID 27474142)",
+    "panel": "Replicability & Metascience Audits",
+    "discipline": "Physics & Natural Sciences",
+    "cohort": "23 independent laboratories (N = 2,141, preregistered protocol)",
+    "sourceType": "meta",
+    "consensusShift": true,
+    "date": "July 1, 2016",
+    "topics": [
+      "Replication Crisis",
+      "Willpower",
+      "Psychology"
+    ],
+    "questions": [
+      {
+        "label": "Ego-Depletion \"Willpower Battery\" Effect Size Across 23 Labs (d, 95% CI)",
+        "text": "Does exerting self-control on one task deplete a limited willpower resource and impair the next task?",
+        "type": "meta",
+        "total": 2141,
+        "meta": {
+          "verdict": "Effect Near Zero in 23-Lab Replication",
+          "tone": "disagree",
+          "metric": "Cohen's d (95% CI)",
+          "min": -0.2,
+          "max": 0.7,
+          "nullVal": 0,
+          "leftLabel": "← Reverse effect",
+          "rightLabel": "Depletion effect →",
+          "studies": "23 labs · N = 2,141 (preregistered)",
+          "design": "Registered Replication Report (RRR)",
+          "plainSummary": "Classic willpower-battery theory claimed hard self-control drains a finite mental tank. When 23 labs ran the exact same preregistered experiment on 2,141 people, the effect was virtually zero (d = 0.04, 95% CI −0.07 to +0.15).",
+          "rows": [
+            {
+              "label": "23-lab pooled replication (N=2,141)",
+              "est": 0.04,
+              "lo": -0.07,
+              "hi": 0.15,
+              "dir": "null",
+              "valText": "+0.04 [-0.07, +0.15]"
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Agronomic & Economic Impacts of Genetically Modified Crops (147 Studies)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4218791/",
+    "source": "Klümper & Qaim (2014, PLOS ONE, 9(11): e111629, PMC4218791)",
+    "panel": "Ecology, Agriculture & Earth Science Meta-Analyses",
+    "discipline": "Physics & Natural Sciences",
+    "cohort": "147 primary GM farm-survey & field-trial studies worldwide",
+    "sourceType": "meta",
+    "consensusShift": false,
+    "date": "November 3, 2014",
+    "topics": [
+      "GMOs",
+      "Agriculture",
+      "Food Security"
+    ],
+    "questions": [
+      {
+        "label": "Table 2 · Average % Difference: GM vs. Non-GM Crops (All GM Traits, 95% CI)",
+        "text": "Across 147 global farm studies, how does adopting GM soybean, maize, or cotton change yields, pesticide use, production costs, and farmer profits?",
+        "type": "meta",
+        "total": 147,
+        "meta": {
+          "verdict": "Higher Yields & Profits; Lower Chemical Pesticides",
+          "tone": "strong-agree",
+          "metric": "GM vs. Non-GM % Diff. (95% CI)",
+          "min": -55,
+          "max": 95,
+          "nullVal": 0,
+          "fmt": "pct",
+          "leftLabel": "← Lower than non-GM",
+          "rightLabel": "Higher than non-GM →",
+          "studies": "Table 2 · 147 studies (115–451 obs/row)",
+          "design": "Global meta-regression",
+          "plainSummary": "On average, GM crops cut chemical pesticide quantity by 37% and pesticide cost by 39%, raised crop yields by 22%, and lifted farmer profits by 68%. Total production cost showed no clear change (+3.25%, crossing zero). Gains were larger for insect-resistant (Bt) crops and farmers in developing countries.",
+          "rows": [
+            {
+              "label": "Pesticide cost (n=193/m=57)",
+              "est": -39.15,
+              "lo": -46.96,
+              "hi": -31.33,
+              "dir": "good",
+              "valText": "−39.2% [-47.0, -31.3]"
+            },
+            {
+              "label": "Pesticide quantity (n=121/m=37)",
+              "est": -36.93,
+              "lo": -48.01,
+              "hi": -25.86,
+              "dir": "good",
+              "valText": "−36.9% [-48.0, -25.9]"
+            },
+            {
+              "label": "Total production cost (n=115/m=46)",
+              "est": 3.25,
+              "lo": -1.76,
+              "hi": 8.25,
+              "dir": "null",
+              "valText": "+3.3% [-1.8, +8.3]"
+            },
+            {
+              "label": "Crop yield (n=451/m=100)",
+              "est": 21.57,
+              "lo": 15.65,
+              "hi": 27.48,
+              "dir": "good",
+              "valText": "+21.6% [+15.7, +27.5]"
+            },
+            {
+              "label": "Farmer profit (n=136/m=42)",
+              "est": 68.21,
+              "lo": 46.31,
+              "hi": 90.12,
+              "dir": "good",
+              "valText": "+68.2% [+46.3, +90.1]"
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Organic vs. Conventional Crop Yield Gap: 115-Study Hierarchical Meta-Analysis",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4286047/",
+    "source": "Ponisio et al. (2015, Proc. R. Soc. B, 282: 20141396, PMC4286047)",
+    "panel": "Ecology, Agriculture & Earth Science Meta-Analyses",
+    "discipline": "Physics & Natural Sciences",
+    "cohort": "115 studies (>1,000 yield-comparison observations)",
+    "sourceType": "meta",
+    "consensusShift": false,
+    "date": "January 22, 2015",
+    "topics": [
+      "Organic Farming",
+      "Agriculture",
+      "Sustainability"
+    ],
+    "questions": [
+      {
+        "label": "Organic Yield Gap vs. Conventional Under Standard & Diversified Farming (%)",
+        "text": "How much lower are organic crop yields than conventional yields, and how much do multi-cropping and crop rotation narrow the gap?",
+        "type": "meta",
+        "total": 115,
+        "meta": {
+          "verdict": "19% Lower Overall; Halved to 8–9% With Diversification",
+          "tone": "mixed",
+          "metric": "Yield Diff. % (mean ± SE)",
+          "min": -30,
+          "max": 5,
+          "nullVal": 0,
+          "fmt": "pct",
+          "leftLabel": "← Lower than conventional",
+          "rightLabel": "Parity (0%) →",
+          "studies": "115 studies · >1,000 observations",
+          "design": "Hierarchical meta-analysis",
+          "plainSummary": "Organic farms yielded 19.2% less than conventional farms on average—smaller than older estimates. When organic farms used multi-cropping or crop rotations (without conventional farms doing the same), the gap shrank by more than half to just 8%–9%.",
+          "rows": [
+            {
+              "label": "All organic vs. conventional",
+              "est": -19.2,
+              "lo": -22.9,
+              "hi": -15.5,
+              "dir": "bad",
+              "valText": "−19.2% (±3.7%)"
+            },
+            {
+              "label": "With multi-cropping (organic)",
+              "est": -9,
+              "lo": -13,
+              "hi": -5,
+              "dir": "neutral",
+              "valText": "−9% (±4%)"
+            },
+            {
+              "label": "With crop rotations (organic)",
+              "est": -8,
+              "lo": -13,
+              "hi": -3,
+              "dir": "neutral",
+              "valText": "−8% (±5%)"
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Urban Green Spaces & All-Cause Mortality: Meta-Analysis of 8.3 Million Adults",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6873641/",
+    "source": "Rojas-Rueda, Nieuwenhuijsen, Gascon et al. (2019, Lancet Planet. Health, PMC6873641)",
+    "panel": "Ecology, Agriculture & Earth Science Meta-Analyses",
+    "discipline": "Physics & Natural Sciences",
+    "cohort": "9 longitudinal cohorts across 7 countries (N = 8,324,652)",
+    "sourceType": "meta",
+    "consensusShift": false,
+    "date": "November 1, 2019",
+    "topics": [
+      "Green Spaces",
+      "Urban Health",
+      "Mortality"
+    ],
+    "questions": [
+      {
+        "label": "All-Cause Mortality per +0.1 NDVI Surrounding Greenness (500 m Buffer, HR)",
+        "text": "Do people living near more trees and vegetation experience lower all-cause mortality rates over time?",
+        "type": "meta",
+        "total": 8324652,
+        "meta": {
+          "verdict": "4% Lower Mortality per +0.1 Greenness Unit",
+          "tone": "agree",
+          "metric": "Hazard Ratio (95% CI)",
+          "logScale": true,
+          "min": 0.9,
+          "max": 1.04,
+          "nullVal": 1,
+          "leftLabel": "← Lower mortality risk",
+          "rightLabel": "Higher risk →",
+          "studies": "9 cohorts · 7 countries · N = 8.32M",
+          "design": "WHO-funded random-effects meta-analysis",
+          "heterogeneity": "I² = 95%",
+          "plainSummary": "Across 8.3 million people in 7 countries, each 0.1-unit jump in satellite-measured greenness (NDVI) within 500 m of home matched a 4% lower risk of death from any cause (HR 0.96 [0.94, 0.97]). High heterogeneity (I² = 95%) means local context matters.",
+          "rows": [
+            {
+              "label": "All-cause mortality (+0.1 NDVI, ≤500 m)",
+              "est": 0.96,
+              "lo": 0.94,
+              "hi": 0.97,
+              "dir": "good",
+              "valText": "HR 0.96 [0.94, 0.97]"
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Earth's Equilibrium Climate Sensitivity Using Multiple Lines of Evidence (WCRP)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7524012/",
+    "source": "Sherwood et al. (2020, Reviews of Geophysics, 58(4), PMC7524012)",
+    "panel": "Ecology, Agriculture & Earth Science Meta-Analyses",
+    "discipline": "Physics & Natural Sciences",
+    "cohort": "WCRP Bayesian synthesis of 3 lines of evidence (feedbacks, historical & paleoclimate)",
+    "sourceType": "meta",
+    "consensusShift": false,
+    "date": "December 1, 2020",
+    "topics": [
+      "Climate Sensitivity",
+      "CO2",
+      "Earth Science"
+    ],
+    "questions": [
+      {
+        "label": "Equilibrium Warming per Doubling of Atmospheric CO2 (Effective S, Kelvin / °C)",
+        "text": "Combining climate physics, historical warming, and paleoclimate ice-age records, how much does Earth eventually warm if atmospheric CO2 doubles?",
+        "type": "meta",
+        "total": 3,
+        "meta": {
+          "verdict": "Tightened Range: 2.6–3.9°C (66% Likely Range)",
+          "tone": "strong-agree",
+          "metric": "Warming (°C / K) Ranges",
+          "min": 1.5,
+          "max": 6,
+          "nullVal": 3,
+          "noPlus": true,
+          "unit": "°C",
+          "leftLabel": "1.5°C (Low end)",
+          "rightLabel": "6.0°C (High tail) →",
+          "studies": "3 independent lines of evidence",
+          "design": "WCRP Bayesian PDF synthesis",
+          "plainSummary": "For 40 years, climate sensitivity stayed between 1.5°C and 4.5°C. Combining cloud/feedback physics, historical warming, and ice-age cooling lifted the bottom end and narrowed the likely (66%) range to 2.6–3.9°C per CO2 doubling (90% range: 2.3–4.7°C). Warming below 2.0°C is virtually ruled out.",
+          "rows": [
+            {
+              "label": "Baseline 66% likely range",
+              "est": 3.25,
+              "lo": 2.6,
+              "hi": 3.9,
+              "dir": "bad",
+              "valText": "2.6–3.9°C (66%)"
+            },
+            {
+              "label": "Baseline 5–95% range",
+              "est": 3.5,
+              "lo": 2.3,
+              "hi": 4.7,
+              "dir": "bad",
+              "valText": "2.3–4.7°C (90%)"
+            },
+            {
+              "label": "Robustness 66% outer bounds",
+              "est": 3.4,
+              "lo": 2.3,
+              "hi": 4.5,
+              "dir": "neutral",
+              "valText": "2.3–4.5°C (robust 66%)"
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Heritability of 17,804 Human Traits: 50 Years of Twin Studies (14.56M Twin Pairs)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25985137/",
+    "source": "Polderman et al. (2015, Nature Genetics, 47(7): 702–709, PMID 25985137)",
+    "panel": "Genetics & Evolutionary Biology Meta-Analyses",
+    "discipline": "Biology, Neuroscience & Bioethics",
+    "cohort": "2,748 twin-study publications (14,558,903 twin pairs; 17,804 traits)",
+    "sourceType": "meta",
+    "consensusShift": false,
+    "date": "July 1, 2015",
+    "topics": [
+      "Genetics",
+      "Heritability",
+      "Twin Studies"
+    ],
+    "questions": [
+      {
+        "label": "Mean Reported Heritability & Share Fitting Simple Additive Genetic Model",
+        "text": "Across 50 years of published twin studies covering physical, medical, and behavioral traits, what share of trait variation tracks genetic differences?",
+        "type": "meta",
+        "total": 14558903,
+        "meta": {
+          "verdict": "Mean Heritability 49%; 69% Fit Additive Model",
+          "tone": "agree",
+          "metric": "Percentage (%)",
+          "min": 0,
+          "max": 100,
+          "nullVal": 50,
+          "fmt": "pct",
+          "leftLabel": "0% (All environment)",
+          "rightLabel": "100% (All genetic) →",
+          "studies": "2,748 pubs · 17,804 traits · 14.56M pairs",
+          "design": "Comprehensive twin meta-analysis",
+          "plainSummary": "Across 17,804 human traits, average heritability is 49%—meaning genetics and environment roughly split trait variation within a studied population. For 69% of traits, twin similarity fits simple additive genetics with minimal influence from shared childhood home environments. Heritability describes group variation, not individual destiny.",
+          "rows": [
+            {
+              "label": "Mean heritability across 17,804 traits",
+              "est": 49,
+              "dir": "neutral",
+              "valText": "49% (point)"
+            },
+            {
+              "label": "Traits fitting additive genetic model",
+              "est": 69,
+              "dir": "good",
+              "valText": "69% (point)"
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Long Working Hours (≥55 hrs/wk), Heart Disease & Stroke (N = 603,838 + WHO/ILO)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26298822/",
+    "source": "Kivimäki et al. (2015, Lancet, N=603,838) & Pega et al. (2021, WHO/ILO, PMC8204267)",
+    "panel": "Clinical & Medical Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "25 studies / 24 IPD-Work cohorts (N = 603,838 CHD; N = 528,908 stroke)",
+    "sourceType": "meta",
+    "consensusShift": false,
+    "date": "May 17, 2021",
+    "topics": [
+      "Work Hours",
+      "Stroke",
+      "Occupational Health"
+    ],
+    "questions": [
+      {
+        "label": "Dose-Response Risk vs. Standard 35–40 Hours/Week (RR, 95% CI)",
+        "text": "Compared with working 35–40 hours a week, do long workweeks raise the risk of coronary heart disease and stroke?",
+        "type": "meta",
+        "total": 603838,
+        "meta": {
+          "verdict": "33% Higher Stroke & 13% Higher CHD Risk at ≥55 hrs/wk",
+          "tone": "strong-agree",
+          "metric": "Risk Ratio (95% CI)",
+          "logScale": true,
+          "min": 0.85,
+          "max": 1.75,
+          "nullVal": 1,
+          "leftLabel": "← Lower risk",
+          "rightLabel": "Higher disease risk →",
+          "studies": "25 studies · N = 603,838 · WHO/ILO 194 countries",
+          "design": "Individual-participant-data meta-analysis",
+          "plainSummary": "Working ≥55 hours/week raises stroke risk by 33% (RR 1.33) and coronary heart disease risk by 13% (RR 1.13) compared with 35–40 hours/week, following a clear step-by-step dose response. WHO/ILO (2021) estimated 745,194 global deaths in 2016 linked to long working hours.",
+          "rows": [
+            {
+              "label": "Stroke: 41–48 hrs/wk vs. 35–40",
+              "est": 1.1,
+              "lo": 0.94,
+              "hi": 1.28,
+              "dir": "null",
+              "valText": "RR 1.10 [0.94, 1.28]"
+            },
+            {
+              "label": "CHD: ≥55 hrs/wk vs. 35–40",
+              "est": 1.13,
+              "lo": 1.02,
+              "hi": 1.26,
+              "dir": "bad",
+              "valText": "RR 1.13 [1.02, 1.26]"
+            },
+            {
+              "label": "Stroke: 49–54 hrs/wk vs. 35–40",
+              "est": 1.27,
+              "lo": 1.03,
+              "hi": 1.56,
+              "dir": "bad",
+              "valText": "RR 1.27 [1.03, 1.56]"
+            },
+            {
+              "label": "Stroke: ≥55 hrs/wk vs. 35–40",
+              "est": 1.33,
+              "lo": 1.11,
+              "hi": 1.61,
+              "dir": "bad",
+              "valText": "RR 1.33 [1.11, 1.61]"
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Children's Screen Time & Behavior Problems (87 Studies, N = 159,425)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8928099/",
+    "source": "Eirich, McArthur, Anhorn et al. (2022, JAMA Psychiatry, PMC8928099)",
+    "panel": "Psychiatry & Behavioral Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "87 studies / 98 samples (N = 159,425 children aged ≤12 yrs)",
+    "sourceType": "meta",
+    "consensusShift": false,
+    "date": "May 1, 2022",
+    "topics": [
+      "Screen Time",
+      "Children",
+      "Mental Health"
+    ],
+    "questions": [
+      {
+        "label": "Correlation Between Screen Time Duration & Child Behavior Problems (r, 95% CI)",
+        "text": "How strongly does daily screen time correlate with externalizing (aggression/ADHD) and internalizing (anxiety/depression) problems in children 12 and under?",
+        "type": "meta",
+        "total": 159425,
+        "meta": {
+          "verdict": "Small Significant Correlations (r = 0.07–0.11)",
+          "tone": "mixed",
+          "metric": "Correlation r (95% CI)",
+          "min": 0,
+          "max": 0.25,
+          "nullVal": 0,
+          "leftLabel": "0.00 (No link)",
+          "rightLabel": "Stronger problem link →",
+          "studies": "87 studies · 98 samples · N = 159,425",
+          "design": "PRISMA random-effects meta-analysis",
+          "heterogeneity": "I² = 87.8%",
+          "plainSummary": "Across 159,425 children, more screen time shows small, statistically significant links with externalizing behaviors like aggression (r = 0.11) and internalizing symptoms like anxiety or sadness (r = 0.07). High heterogeneity (I² = 88%) and observational designs mean screens explain a small share of risk and cannot prove causation alone.",
+          "rows": [
+            {
+              "label": "Externalizing (90 samples)",
+              "est": 0.11,
+              "lo": 0.1,
+              "hi": 0.12,
+              "dir": "bad",
+              "valText": "r = +0.11 [+0.10, +0.12]"
+            },
+            {
+              "label": "Internalizing (43 samples)",
+              "est": 0.07,
+              "lo": 0.05,
+              "hi": 0.08,
+              "dir": "bad",
+              "valText": "r = +0.07 [+0.05, +0.08]"
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Problematic Social Media Use & Youth Depression, Anxiety & Stress (18 Studies, N = 9,269)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9052033/",
+    "source": "Shannon, Bush, Villeneuve et al. (2022, JMIR Mental Health, PMC9052033)",
+    "panel": "Psychiatry & Behavioral Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "18 studies of adolescents & young adults (N = 9,269)",
+    "sourceType": "meta",
+    "consensusShift": false,
+    "date": "April 14, 2022",
+    "topics": [
+      "Social Media",
+      "Youth Mental Health",
+      "Anxiety"
+    ],
+    "questions": [
+      {
+        "label": "Moderate Correlations With Problematic (Addictive-Pattern) Use (r)",
+        "text": "How strongly does problematic/compulsive social media use correlate with depression, anxiety, and stress in adolescents and young adults?",
+        "type": "meta",
+        "total": 9269,
+        "meta": {
+          "verdict": "Moderate Positive Link (r = 0.27–0.35)",
+          "tone": "agree",
+          "metric": "Correlation r (point)",
+          "min": 0,
+          "max": 0.5,
+          "nullVal": 0,
+          "leftLabel": "0.00 (No link)",
+          "rightLabel": "Stronger distress link →",
+          "studies": "18 studies · N = 9,269 youth",
+          "design": "Meta-regression review",
+          "plainSummary": "Problematic social media use (compulsive checking, distress when offline) correlates roughly 3× more strongly with youth distress (r = 0.27–0.35) than raw child screen-time duration alone (r = 0.07–0.11). Because studies are observational, distress may also drive compulsive scrolling.",
+          "rows": [
+            {
+              "label": "Anxiety (p < .001)",
+              "est": 0.348,
+              "dir": "bad",
+              "valText": "r = +0.35 (point)"
+            },
+            {
+              "label": "Stress (p < .001)",
+              "est": 0.313,
+              "dir": "bad",
+              "valText": "r = +0.31 (point)"
+            },
+            {
+              "label": "Depression (p < .001)",
+              "est": 0.273,
+              "dir": "bad",
+              "valText": "r = +0.27 (point)"
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Racial Bias in Mock Juror Decision-Making: Meta-Analytic Review",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16382353/",
+    "source": "Mitchell, Haw, Pfeifer & Meissner (2005, Law and Human Behavior, 29(6): 621–637, PMID 16382353)",
+    "panel": "Law & Justice Meta-Analyses",
+    "discipline": "Law & Legal Theory",
+    "cohort": "meta-analysis of mock-juror racial-bias experiments (defendant out-group treatment)",
+    "sourceType": "meta",
+    "consensusShift": false,
+    "date": "December 1, 2005",
+    "topics": [
+      "Juries",
+      "Racial Bias",
+      "Criminal Law"
+    ],
+    "questions": [
+      {
+        "label": "Out-Group Defendant Bias in Mock Juror Verdicts & Sentencing",
+        "text": "Across experimental mock-juror studies, do jurors treat racial out-group defendants more harshly than in-group defendants?",
+        "type": "evidence",
+        "total": 100,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Out-Group vs. In-Group Treatment",
+          "scoreText": "Small Significant Bias Across Studies",
+          "verdict": "Small Statistically Significant Juror Bias",
+          "tone": "agree",
+          "summary": "Mock jurors show a small but statistically significant bias against racial out-group defendants; the gap widens under specific case moderators.",
+          "metaRight": "Mitchell et al. 2005 · Law Hum. Behav."
+        },
+        "plainSummary": "Earlier reviews disagreed on whether jury racial bias exists. Defining bias as harsher treatment of racial out-group defendants, this meta-analysis found a small but statistically significant bias overall, with larger gaps in specific trial contexts.",
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Impacts of Early Childhood Education on Medium- & Long-Term Outcomes (22 Studies)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6107077/",
+    "source": "McCoy, Yoshikawa, Ziol-Guest et al. (2017, Educational Researcher, PMC6107077)",
+    "panel": "Public Policy & Social Program Meta-Analyses",
+    "discipline": "Public Policy & Governance",
+    "cohort": "22 high-quality experimental & quasi-experimental ECE studies (1960–2016)",
+    "sourceType": "meta",
+    "consensusShift": false,
+    "date": "November 1, 2017",
+    "topics": [
+      "Early Childhood",
+      "Education Policy",
+      "Public Policy"
+    ],
+    "questions": [
+      {
+        "label": "Special Education, Grade Retention & High School Graduation Gains (SD)",
+        "text": "Do high-quality early childhood education (preschool) programs produce lasting reductions in special education placement, grade retention, and dropout rates?",
+        "type": "meta",
+        "total": 22,
+        "meta": {
+          "verdict": "Lasting Gains (+8 to +11 Percentage Points)",
+          "tone": "strong-agree",
+          "metric": "Effect Size (d, point; pp shift)",
+          "min": 0,
+          "max": 0.45,
+          "nullVal": 0,
+          "leftLabel": "0.00 (No lasting gain)",
+          "rightLabel": "+0.45 SD (Large gain) →",
+          "studies": "22 rigorous studies (1960–2016)",
+          "design": "Meta-analysis (RCT / QE)",
+          "plainSummary": "Even when early test-score boosts fade, preschool delivers lasting real-world milestones across 22 rigorous studies: 8.1 percentage points less special-education placement (d = 0.33), 8.3 points less grade retention (d = 0.26), and 11.4 points higher high school graduation (d = 0.24).",
+          "rows": [
+            {
+              "label": "Special education drop (−8.1 pp)",
+              "est": 0.33,
+              "dir": "good",
+              "valText": "d = 0.33 SD (−8.1 pp)"
+            },
+            {
+              "label": "Grade retention drop (−8.3 pp)",
+              "est": 0.26,
+              "dir": "good",
+              "valText": "d = 0.26 SD (−8.3 pp)"
+            },
+            {
+              "label": "High school graduation (+11.4 pp)",
+              "est": 0.24,
+              "dir": "good",
+              "valText": "d = 0.24 SD (+11.4 pp)"
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Cash Transfers & Child Nutritional Outcomes (BMJ Global Health 2022, 129 Estimates)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8977747/",
+    "source": "Manley, Alderman & Gentilini (2022, BMJ Global Health, PMC8977747)",
+    "panel": "Public Policy & Social Program Meta-Analyses",
+    "discipline": "Public Policy & Governance",
+    "cohort": "quantitative impact evaluations of cash transfers (129 estimates, under-5s)",
+    "sourceType": "meta",
+    "consensusShift": false,
+    "date": "April 1, 2022",
+    "topics": [
+      "Cash Transfers",
+      "Nutrition",
+      "Poverty"
+    ],
+    "questions": [
+      {
+        "label": "Child Stunting, Wasting, Diarrhea & Animal-Source Food Shifts (% Diff., 95% CI)",
+        "text": "Do cash transfer programs targeted to low-income families with young children reduce stunting, wasting, and illness while improving diet quality?",
+        "type": "meta",
+        "total": 129,
+        "meta": {
+          "verdict": "Small Stunting/Wasting Drops; Larger Diet Gains",
+          "tone": "agree",
+          "metric": "Percentage-Point Change (95% CI)",
+          "min": -4,
+          "max": 9.5,
+          "nullVal": 0,
+          "fmt": "pct",
+          "leftLabel": "← Lower incidence (better)",
+          "rightLabel": "Higher intake (better) →",
+          "studies": "129 estimates (LMICs, GDP < $10k)",
+          "design": "Random-effects meta-analysis",
+          "plainSummary": "Cash transfers produce small but real drops in child stunting (−1.35%), wasting (−1.31%), and diarrhea (−1.74%), and a larger jump in animal-source food consumption (+6.72%). Height-for-age z-scores rose slightly (+0.024 [0.004, 0.044]), while weight-for-height showed no clear change.",
+          "rows": [
+            {
+              "label": "Diarrhea incidence",
+              "est": -1.74,
+              "lo": -2.79,
+              "hi": -0.68,
+              "dir": "good",
+              "valText": "−1.74% [-2.79, -0.68]"
+            },
+            {
+              "label": "Stunting prevalence",
+              "est": -1.35,
+              "lo": -2.35,
+              "hi": -0.35,
+              "dir": "good",
+              "valText": "−1.35% [-2.35, -0.35]"
+            },
+            {
+              "label": "Wasting prevalence",
+              "est": -1.31,
+              "lo": -2.16,
+              "hi": -0.46,
+              "dir": "good",
+              "valText": "−1.31% [-2.16, -0.46]"
+            },
+            {
+              "label": "Animal-source foods intake",
+              "est": 6.72,
+              "lo": 5.24,
+              "hi": 8.2,
+              "dir": "good",
+              "valText": "+6.72% [+5.24, +8.20]"
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Female Representation on Corporate Boards & Firm Financial Performance (20 Studies)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4473005/",
+    "source": "Pletzer, Nikolova, Kedzior & Voelpel (2015, PLOS ONE, PMC4473005)",
+    "panel": "Management, Work & Finance Meta-Analyses",
+    "discipline": "Business, Finance & Accounting",
+    "cohort": "20 peer-reviewed studies across 3,097 companies (mean 14% female directors)",
+    "sourceType": "meta",
+    "consensusShift": false,
+    "date": "June 18, 2015",
+    "topics": [
+      "Corporate Boards",
+      "Diversity",
+      "Firm Performance"
+    ],
+    "questions": [
+      {
+        "label": "Correlation Between Female Board Share & Firm Financial Performance (r, 95% CI)",
+        "text": "Across 3,097 firms worldwide, is the percentage of women on a corporate board directly correlated with higher or lower firm financial performance?",
+        "type": "meta",
+        "total": 3097,
+        "meta": {
+          "verdict": "Null Correlation (r = 0.01, Non-Significant)",
+          "tone": "mixed",
+          "metric": "Correlation r (95% CI)",
+          "min": -0.15,
+          "max": 0.15,
+          "nullVal": 0,
+          "leftLabel": "← Lower performance",
+          "rightLabel": "Higher performance →",
+          "studies": "20 studies · N = 3,097 companies",
+          "design": "Random-effects meta-analysis",
+          "plainSummary": "Across 3,097 companies in both rich and developing countries, board gender share alone shows essentially zero statistical link with financial performance (r = 0.01, 95% CI −0.04 to +0.07). Claims of large automatic profit gains—or losses—from board quotas alone are not supported by pooled firm data.",
+          "rows": [
+            {
+              "label": "Female board % -> firm performance",
+              "est": 0.01,
+              "lo": -0.04,
+              "hi": 0.07,
+              "dir": "null",
+              "valText": "r = +0.01 [-0.04, +0.07]"
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Job Satisfaction & Job Performance Relationship (312 Samples, N = 54,417)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11393302/",
+    "source": "Judge, Thoresen, Bono & Patton (2001, Psychological Bulletin, 127(3): 376–407, PMID 11393302)",
+    "panel": "Management, Work & Finance Meta-Analyses",
+    "discipline": "Business, Finance & Accounting",
+    "cohort": "312 samples (N = 54,417 employees)",
+    "sourceType": "meta",
+    "consensusShift": true,
+    "date": "May 1, 2001",
+    "topics": [
+      "Job Satisfaction",
+      "Productivity",
+      "Workplace"
+    ],
+    "questions": [
+      {
+        "label": "Corrected True Correlation Between Satisfaction & Job Performance (r)",
+        "text": "Are happier employees actually more productive at work—or was the classic 1980s \"weak r = 0.17\" verdict wrong?",
+        "type": "meta",
+        "total": 54417,
+        "meta": {
+          "verdict": "Moderate Positive Link (r = 0.30, Stronger Than 1985)",
+          "tone": "agree",
+          "metric": "Mean True Correlation (r)",
+          "min": 0,
+          "max": 0.5,
+          "nullVal": 0,
+          "leftLabel": "0.00 (No link)",
+          "rightLabel": "+0.50 (Strong link) →",
+          "studies": "312 samples · N = 54,417",
+          "design": "Quantitative meta-analysis",
+          "plainSummary": "Earlier textbooks dismissed the \"happy worker = productive worker\" link as tiny. Across 312 samples and 54,417 employees, Judge et al. estimated a moderate true correlation of r = 0.30—meaning satisfaction and performance travel together, though correlation does not prove which causes which.",
+          "rows": [
+            {
+              "label": "Overall satisfaction -> performance",
+              "est": 0.3,
+              "dir": "good",
+              "valText": "r = +0.30 (point)"
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Human Brain Volume & IQ: Meta-Analytical Multiverse (86 Studies, N = 26,000+)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9096623/",
+    "source": "Pietschnig et al. (2015 NBR & 2022 Royal Society Open Science, PMC9096623)",
+    "panel": "Genetics & Evolutionary Biology Meta-Analyses",
+    "discipline": "Biology, Neuroscience & Bioethics",
+    "cohort": "86 MRI studies / 194 independent samples (454 effect sizes, N = 26,000+)",
+    "sourceType": "meta",
+    "consensusShift": false,
+    "date": "May 11, 2022",
+    "topics": [
+      "Neuroscience",
+      "Intelligence",
+      "Brain Volume"
+    ],
+    "questions": [
+      {
+        "label": "Multiverse Range of Brain Volume–IQ Correlations (r)",
+        "text": "Across MRI brain-volume studies, how strong is the true correlation between total brain volume and IQ after testing all reasonable analytical choices?",
+        "type": "meta",
+        "total": 26000,
+        "meta": {
+          "verdict": "Consistent Modest Correlation (r ≈ 0.24)",
+          "tone": "agree",
+          "metric": "Correlation r (multiverse range)",
+          "min": 0,
+          "max": 0.45,
+          "nullVal": 0,
+          "leftLabel": "0.00 (No link)",
+          "rightLabel": "+0.45 (Moderate) →",
+          "studies": "86 studies · 194 samples · N = 26,000+",
+          "design": "Specification-curve / multiverse meta-analysis",
+          "pubBias": "Mild selective reporting & decline effect",
+          "plainSummary": "Testing hundreds of reasonable model choices across 26,000+ MRI scans converges on r = 0.24 (explaining ~6% of IQ variance), matching the 2015 estimate. Selective reporting inflated older figures slightly, and 75% of reasonable specifications stay at or below r = 0.26.",
+          "rows": [
+            {
+              "label": "Core summary estimate (r)",
+              "est": 0.24,
+              "dir": "neutral",
+              "valText": "r = +0.24 (point)"
+            },
+            {
+              "label": "Extreme multiverse span",
+              "est": 0.235,
+              "lo": 0.1,
+              "hi": 0.37,
+              "dir": "neutral",
+              "valText": "0.10 to 0.37 (full span)"
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Gut Microbiota Alterations in Psychiatric Disorders (59 Case-Control Studies)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8444066/",
+    "source": "Nikolova et al. (2021, JAMA Psychiatry, 78(12): 1343–1354, PMC8444066)",
+    "panel": "Genetics & Evolutionary Biology Meta-Analyses",
+    "discipline": "Biology, Neuroscience & Bioethics",
+    "cohort": "59 case-control studies (34 pooled alpha-diversity: 1,519 patients, 1,429 controls)",
+    "sourceType": "meta",
+    "consensusShift": false,
+    "date": "December 1, 2021",
+    "topics": [
+      "Microbiome",
+      "Psychiatry",
+      "Neuroscience"
+    ],
+    "questions": [
+      {
+        "label": "Gut Microbial Richness & Diversity in Patients vs. Controls (SMD, 95% CI)",
+        "text": "Do people with major depression, bipolar disorder, psychosis, or anxiety share lower gut microbial diversity and distinct bacteria?",
+        "type": "meta",
+        "total": 2948,
+        "meta": {
+          "verdict": "Lower Richness & Shared Anti-Inflammatory Loss",
+          "tone": "agree",
+          "metric": "SMD (95% CI)",
+          "min": -0.95,
+          "max": 0.15,
+          "nullVal": 0,
+          "leftLabel": "← Lower richness in patients",
+          "rightLabel": "No difference →",
+          "studies": "59 studies · 34 pooled (n=2,948)",
+          "design": "Umbrella & random-effects meta-analysis",
+          "plainSummary": "Across depression, bipolar, schizophrenia, and anxiety, gut microbes showed a shared pattern rather than disease-unique signatures: lower richness (observed species SMD −0.26; Chao1 −0.50), fewer anti-inflammatory butyrate-producers, and more pro-inflammatory genera. Causality and medication confounding remain open.",
+          "rows": [
+            {
+              "label": "Chao1 richness (patients vs. ctrl)",
+              "est": -0.5,
+              "lo": -0.79,
+              "hi": -0.21,
+              "dir": "bad",
+              "valText": "−0.50 [-0.79, -0.21]"
+            },
+            {
+              "label": "Observed species richness",
+              "est": -0.26,
+              "lo": -0.47,
+              "hi": -0.06,
+              "dir": "bad",
+              "valText": "−0.26 [-0.47, -0.06]"
+            },
+            {
+              "label": "Phylogenetic diversity",
+              "est": -0.24,
+              "lo": -0.47,
+              "hi": -0.001,
+              "dir": "bad",
+              "valText": "−0.24 [-0.47, -0.001]"
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "title": "Behavioral Interventions for Household Climate Action (3.09M Observations)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6778105/",
+    "source": "Nisa, Bélanger, Schumpe & Faller (2019, Nature Communications, PMC6778105)",
+    "panel": "Climate & Energy Policy Meta-Analyses",
+    "discipline": "Engineering, Energy & Climate Policy",
+    "cohort": "randomized controlled trials comprising 3,092,678 household observations",
+    "sourceType": "meta",
+    "consensusShift": true,
+    "date": "October 4, 2019",
+    "topics": [
+      "Climate Policy",
+      "Behavior Change",
+      "Nudging"
+    ],
+    "questions": [
+      {
+        "label": "Effect of Purely Behavioral Interventions on Household Emissions/Action (d, 95% CI)",
+        "text": "Can behavioral nudges, norms, and information campaigns alone meaningfully cut household greenhouse-gas behaviors—and do gains last after the program stops?",
+        "type": "meta",
+        "total": 3092678,
+        "meta": {
+          "verdict": "Very Small Active Effect; No Sustained Gain",
+          "tone": "disagree",
+          "metric": "Cohen's d (95% CI; neg. = less emissions)",
+          "min": -0.25,
+          "max": 0.05,
+          "nullVal": 0,
+          "leftLabel": "← Cuts climate impact",
+          "rightLabel": "No effect →",
+          "studies": "RCT meta-analysis · 3,092,678 obs.",
+          "design": "Random-effects RCT meta-analysis",
+          "plainSummary": "Information, social-comparison, and nudge campaigns cut household climate impact by only a tiny amount while actively running (d = −0.093, 95% CI −0.160 to −0.055)—and showed zero evidence of lasting change after the campaign stopped. Structural levers like pricing or standards carry far more weight.",
+          "rows": [
+            {
+              "label": "Active household RCTs (3.09M obs.)",
+              "est": -0.093,
+              "lo": -0.16,
+              "hi": -0.055,
+              "dir": "good",
+              "valText": "d = −0.093 [-0.160, -0.055]"
+            }
+          ]
+        },
+        "quotes": []
       }
     ]
   }
