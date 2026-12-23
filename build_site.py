@@ -247,6 +247,13 @@ PANEL_COHORTS = {
     'Animal Welfare & Veterinary Ethics Panels': 'animal welfare scientists & veterinary ethics Delphi panels',
     'American Economic Historians (Whaples 1995)': 'economic historians (EHA PhDs: economists vs. historians, N = 85)',
     'IGM Consensus & Polarization Audit (Gordon & Dahl)': 'IGM Economic Experts Panel audit (N = 41 economists, 80 polls)',
+    'Clinical & Medical Meta-Analyses': 'clinical RCT & network meta-analyses (Lancet, BMJ, Cochrane, World Psychiatry)',
+    'Nutrition & Lifestyle Meta-Analyses': 'nutrition, sleep & lifestyle meta-analyses / umbrella reviews (BMJ, JAMA, JAHA)',
+    'Sports & Exercise Meta-Analyses': 'resistance training & sports-science RCT meta-analyses (BJSM)',
+    'Psychiatry & Behavioral Meta-Analyses': 'clinical psychology, meditation & developmental meta-analyses (JAMA, JFP)',
+    'Criminology & Policing Meta-Analyses (Campbell)': 'Campbell Systematic Reviews experimental & quasi-experimental meta-analyses',
+    'Climate & Energy Policy Meta-Analyses': 'causal ex-post climate & carbon-pricing meta-analyses (Nature Comms)',
+    'Replicability & Metascience Audits': 'large-scale replication & meta-analysis bias audits (Science, Nature Human Behaviour)',
     'Global Philosophers on Moral Expertise': 'published philosophers across 96 countries (N = 4,087)',
     'Ethics Professors vs. Non-Ethicist Academics (Schwitzgebel & Rust)': 'US ethics professors (N = 198), non-ethicist philosophers (N = 208) & non-philosophy professors (N = 167)',
     'AAAI AI Researchers (2025 Presidential Panel)': 'AAAI AI researchers (N = 475: 67% academia, 19% corporate research)',
@@ -340,8 +347,8 @@ PANEL_SOURCE_TYPES = {
     'Happiness Research (Delphi)': 'academic',
     'Well-Being & Income Research': 'academic',
     'Political Polarization Intervention Mega-Study': 'academic',
-    'I/O Psychology (Sackett & Selection Panels)': 'academic',
-    'Loneliness & Social Isolation Delphi': 'academic',
+    'I/O Psychology (Sackett & Selection Panels)': 'meta',
+    'Loneliness & Social Isolation Delphi': 'meta',
     'Gender-Affirming & Pediatric Clinicians': 'practitioner',
     'Astrobiology Consensus Panel': 'academic',
     'Academic Biologists (Life Beginning Survey)': 'academic',
@@ -374,8 +381,8 @@ PANEL_SOURCE_TYPES = {
     'Urban Planning & Walkability Delphis': 'academic',
     'IAU General Assembly Astronomers': 'academic',
     'Cosmology & Astrophysics Evidence Audits': 'clearinghouse',
-    'Macroeconomic Meta-Analyses': 'clearinghouse',
-    'Political Psychology Meta-Analyses': 'clearinghouse',
+    'Macroeconomic Meta-Analyses': 'meta',
+    'Political Psychology Meta-Analyses': 'meta',
     'Cross-Cultural Values & Morality Audits': 'clearinghouse',
     'Habit Formation Behavioral Science': 'clearinghouse',
     'Swedish Riksdag & Panel of Politicians': 'practitioner',
@@ -414,6 +421,13 @@ PANEL_SOURCE_TYPES = {
     'Animal Welfare & Veterinary Ethics Panels': 'academic',
     'American Economic Historians (Whaples 1995)': 'academic',
     'IGM Consensus & Polarization Audit (Gordon & Dahl)': 'academic',
+    'Clinical & Medical Meta-Analyses': 'meta',
+    'Nutrition & Lifestyle Meta-Analyses': 'meta',
+    'Sports & Exercise Meta-Analyses': 'meta',
+    'Psychiatry & Behavioral Meta-Analyses': 'meta',
+    'Criminology & Policing Meta-Analyses (Campbell)': 'meta',
+    'Climate & Energy Policy Meta-Analyses': 'meta',
+    'Replicability & Metascience Audits': 'meta',
     'Global Philosophers on Moral Expertise': 'academic',
     'Ethics Professors vs. Non-Ethicist Academics (Schwitzgebel & Rust)': 'academic',
     'AAAI AI Researchers (2025 Presidential Panel)': 'academic',
@@ -1116,6 +1130,13 @@ a:hover {
   color: #14532d;
 }
 
+.source-pill.meta {
+  background: #ecfeff;
+  border-color: #67e8f9;
+  color: #155e75;
+  font-weight: 600;
+}
+
 .source-pill.shift {
   background: #f5f3ff;
   border-color: #ddd6fe;
@@ -1680,6 +1701,192 @@ a:hover {
   white-space: nowrap;
 }
 
+/* Meta-analysis mini forest plot */
+.meta-wrap {
+  margin-top: 0.35rem;
+}
+
+.meta-axis-head {
+  display: grid;
+  grid-template-columns: minmax(195px, 265px) minmax(0, 1fr) 136px;
+  gap: 0.65rem;
+  align-items: end;
+  font-size: 0.72rem;
+  color: var(--ink-muted);
+  margin-bottom: 0.35rem;
+}
+
+.meta-axis-labels {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.meta-axis-metric {
+  text-align: right;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.meta-forest-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.34rem;
+}
+
+.meta-forest-row {
+  display: grid;
+  grid-template-columns: minmax(195px, 265px) minmax(0, 1fr) 136px;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.16rem 0;
+}
+
+.meta-row-label {
+  font-size: 0.82rem;
+  font-weight: 500;
+  line-height: 1.3;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+
+.meta-track {
+  position: relative;
+  height: 22px;
+  background: var(--surface-subtle);
+  border-radius: 4px;
+  border: 1px solid var(--border);
+}
+
+.meta-null-line {
+  position: absolute;
+  top: -2px;
+  bottom: -2px;
+  width: 0;
+  border-left: 1.5px dashed #64748b;
+  z-index: 1;
+}
+
+.meta-whisker {
+  position: absolute;
+  top: 50%;
+  height: 3px;
+  transform: translateY(-50%);
+  border-radius: 2px;
+  z-index: 2;
+}
+
+.meta-whisker::before,
+.meta-whisker::after {
+  content: '';
+  position: absolute;
+  top: -3.5px;
+  width: 1.5px;
+  height: 10px;
+  background: inherit;
+}
+
+.meta-whisker::before { left: 0; }
+.meta-whisker::after { right: 0; }
+
+.meta-point {
+  position: absolute;
+  top: 50%;
+  width: 9px;
+  height: 9px;
+  transform: translate(-50%, -50%) rotate(45deg);
+  border: 1.5px solid #ffffff;
+  box-shadow: 0 0 0 1px rgba(15, 23, 42, 0.2);
+  z-index: 3;
+}
+
+.meta-whisker.is-good, .meta-point.is-good { background: var(--a); }
+.meta-whisker.is-bad, .meta-point.is-bad { background: var(--d); }
+.meta-whisker.is-null, .meta-point.is-null { background: #94a3b8; }
+.meta-whisker.is-neutral, .meta-point.is-neutral { background: var(--accent); }
+
+.meta-row-val {
+  text-align: right;
+  font-size: 0.77rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.meta-row-val.is-null {
+  color: var(--ink-muted);
+  font-weight: 500;
+}
+
+.meta-ticks {
+  display: grid;
+  grid-template-columns: minmax(195px, 265px) minmax(0, 1fr) 136px;
+  gap: 0.65rem;
+  margin-top: 0.25rem;
+  font-size: 0.7rem;
+  color: var(--ink-muted);
+}
+
+.meta-ticks-bar {
+  position: relative;
+  height: 15px;
+}
+
+.meta-tick-lbl {
+  position: absolute;
+  top: 0;
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+
+.meta-tick-lbl.is-start { transform: none; left: 0 !important; }
+.meta-tick-lbl.is-end { transform: translateX(-100%); left: 100% !important; }
+.meta-tick-lbl.is-null-lbl { font-weight: 600; color: var(--ink); }
+
+.meta-plain-box {
+  margin-top: 0.55rem;
+  padding: 0.6rem 0.85rem;
+  border-radius: 6px;
+  border: 1px solid #cffafe;
+  border-left: 3.5px solid #0891b2;
+  background: #f0fdfa;
+  font-size: 0.86rem;
+  color: #1e293b;
+  line-height: 1.5;
+}
+
+.meta-plain-box strong {
+  color: #155e75;
+}
+
+.meta-chips {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem 0.75rem;
+  margin-top: 0.45rem;
+  font-size: 0.76rem;
+  color: var(--ink-muted);
+}
+
+.meta-chip-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.meta-chip {
+  display: inline-block;
+  padding: 0.1rem 0.48rem;
+  border-radius: 4px;
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  color: var(--ink-muted);
+  font-size: 0.72rem;
+}
+
 /* Expert quotes disclosure */
 .quotes-details {
   margin-top: 0.75rem;
@@ -1926,6 +2133,18 @@ a:hover {
     grid-column: 1 / -1;
     height: 14px;
   }
+  .meta-axis-head, .meta-ticks {
+    display: none;
+  }
+  .meta-forest-row {
+    grid-template-columns: 1fr auto;
+    gap: 0.2rem 0.5rem;
+    padding: 0.25rem 0;
+  }
+  .meta-track {
+    grid-column: 1 / -1;
+    height: 18px;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -1959,7 +2178,7 @@ a:hover {
 
     <div class="toolbar">
       <div class="search-wrap">
-        <input type="search" class="search-input" id="search" aria-label="Search polls" placeholder="Search topics, propositions, or sources">
+        <input type="search" class="search-input" id="search" aria-label="Search polls" placeholder="Search topics, claims, or sources">
       </div>
       <select class="ctrl-select" id="discipline-select" aria-label="Filter by discipline">
         <option value="all">All disciplines</option>
@@ -1973,6 +2192,7 @@ a:hover {
         <option value="disagree">Disagreement</option>
         <option value="mixed">Uncertain or mixed</option>
         <option value="nonlikert">Multi-choice or scale</option>
+        <option value="meta">Meta-analyses</option>
         <option value="evidence">Empirical clearinghouses</option>
         <option value="practitioner">Practitioner surveys</option>
         <option value="reversal">Consensus shifts &amp; reversals</option>
@@ -2289,6 +2509,13 @@ const PANEL_LABELS = {
   'Animal Welfare & Veterinary Ethics Panels': 'Animal Welfare & Veterinary Ethics Panels',
   'American Economic Historians (Whaples 1995)': 'American Economic Historians (Whaples 1995 JEH)',
   'IGM Consensus & Polarization Audit (Gordon & Dahl)': 'IGM Consensus Audit (Gordon & Dahl 2013 NBER)',
+  'Clinical & Medical Meta-Analyses': 'Clinical & Medical Meta-Analyses (Lancet / BMJ / Cochrane)',
+  'Nutrition & Lifestyle Meta-Analyses': 'Nutrition & Lifestyle Meta-Analyses (BMJ / JAMA / JAHA)',
+  'Sports & Exercise Meta-Analyses': 'Sports & Exercise Meta-Analyses (BJSM)',
+  'Psychiatry & Behavioral Meta-Analyses': 'Psychiatry & Behavioral Meta-Analyses (JAMA / JFP)',
+  'Criminology & Policing Meta-Analyses (Campbell)': 'Criminology & Policing Meta-Analyses (Campbell Reviews)',
+  'Climate & Energy Policy Meta-Analyses': 'Climate & Energy Policy Meta-Analyses (Nature Comms)',
+  'Replicability & Metascience Audits': 'Replicability & Metascience Audits (Science / Nat. Hum. Behav.)',
   'Global Philosophers on Moral Expertise': 'Global Philosophers on Moral Expertise (Niv & Sulitzeanu-Kenan 2022)',
   'Ethics Professors vs. Non-Ethicist Academics (Schwitzgebel & Rust)': 'Ethics Professors vs. Other Academics (Schwitzgebel & Rust 2014)',
   'AAAI AI Researchers (2025 Presidential Panel)': 'AAAI 2025 Presidential Panel Community Survey (N = 475)',
@@ -2303,6 +2530,7 @@ const SOURCE_TYPE_LABELS = {
   academic: 'Academic panel',
   practitioner: 'Practitioner / executive survey',
   clearinghouse: 'Empirical clearinghouse',
+  meta: 'Meta-Analysis',
 };
 
 function slugify(d) {
@@ -2746,6 +2974,94 @@ function renderEvidence(q, cohort) {
   </div>`;
 }
 
+function renderMeta(q, cohort) {
+  const m = q.meta;
+  if (!m) return '';
+  const nullVal = m.nullVal != null ? Number(m.nullVal) : 0;
+  const isLog = !!m.logScale;
+  const minV = Number(m.min != null ? m.min : (isLog ? 0.5 : -1));
+  const maxV = Number(m.max != null ? m.max : (isLog ? 2.0 : 1));
+  const toX = v => {
+    const num = Number(v);
+    const pct = isLog
+      ? ((Math.log(Math.max(1e-6, num)) - Math.log(Math.max(1e-6, minV))) / (Math.log(maxV) - Math.log(minV))) * 100
+      : ((num - minV) / (maxV - minV)) * 100;
+    return Math.max(1.5, Math.min(98.5, pct));
+  };
+  const nullX = toX(nullVal);
+  const unit = m.unit || '';
+  const fmtV = v => {
+    const n = Number(v);
+    if (m.fmt === 'pct') return `${n > 0 ? '+' : ''}${n.toFixed(1)}%`;
+    if (isLog) return n.toFixed(2);
+    return `${n > 0 && !m.noPlus ? '+' : ''}${n.toFixed(2)}${unit}`;
+  };
+  const rowsHtml = (m.rows || []).map(row => {
+    const est = Number(row.est);
+    const hasCI = row.lo != null && row.hi != null;
+    const lo = hasCI ? Number(row.lo) : est;
+    const hi = hasCI ? Number(row.hi) : est;
+    const crossesNull = hasCI && lo <= nullVal && hi >= nullVal;
+    const tone = (row.dir === 'null' || crossesNull)
+      ? 'is-null'
+      : row.dir === 'bad'
+      ? 'is-bad'
+      : row.dir === 'neutral'
+      ? 'is-neutral'
+      : 'is-good';
+    const estX = toX(est);
+    const loX = toX(lo);
+    const hiX = toX(hi);
+    const valText = row.valText || (hasCI
+      ? `${fmtV(est)} [${fmtV(lo)}, ${fmtV(hi)}]`
+      : fmtV(est));
+    const titleText = `${row.label}: ${valText}${crossesNull ? ' (crosses null / n.s.)' : ''}`;
+    return `<div class="meta-forest-row">
+      <span class="meta-row-label">${escapeHtml(row.label)}</span>
+      <div class="meta-track" title="${escapeHtml(titleText)}">
+        <div class="meta-null-line" style="left:${nullX.toFixed(1)}%"></div>
+        ${hasCI ? `<div class="meta-whisker ${tone}" style="left:${loX.toFixed(1)}%;width:${Math.max(0.8, hiX - loX).toFixed(1)}%"></div>` : ''}
+        <div class="meta-point ${tone}" style="left:${estX.toFixed(1)}%"></div>
+      </div>
+      <span class="meta-row-val${tone === 'is-null' ? ' is-null' : ''}">${escapeHtml(valText)}</span>
+    </div>`;
+  }).join('');
+
+  const nullLabel = isLog ? '1.0 (No effect)' : (m.fmt === 'pct' ? '0% (No effect)' : '0 (No effect)');
+  const chips = [
+    m.studies ? `<span class="meta-chip">${escapeHtml(m.studies)}</span>` : '',
+    m.design ? `<span class="meta-chip">Design: ${escapeHtml(m.design)}</span>` : '',
+    m.pubBias ? `<span class="meta-chip">Pub bias: ${escapeHtml(m.pubBias)}</span>` : '',
+    m.heterogeneity ? `<span class="meta-chip">${escapeHtml(m.heterogeneity)}</span>` : '',
+  ].filter(Boolean).join('');
+
+  return `<div class="meta-wrap">
+    <div class="meta-axis-head">
+      <span></span>
+      <div class="meta-axis-labels">
+        <span>${escapeHtml(m.leftLabel || '')}</span>
+        <span>${escapeHtml(m.rightLabel || '')}</span>
+      </div>
+      <span class="meta-axis-metric">${escapeHtml(m.metric || 'Effect (95% CI)')}</span>
+    </div>
+    <div class="meta-forest-list">${rowsHtml}</div>
+    <div class="meta-ticks">
+      <span></span>
+      <div class="meta-ticks-bar">
+        <span class="meta-tick-lbl is-start">${escapeHtml(fmtV(minV))}</span>
+        <span class="meta-tick-lbl is-null-lbl" style="left:${nullX.toFixed(1)}%">${escapeHtml(nullLabel)}</span>
+        <span class="meta-tick-lbl is-end">${escapeHtml(fmtV(maxV))}</span>
+      </div>
+      <span></span>
+    </div>
+    ${m.plainSummary ? `<div class="meta-plain-box"><strong>In plain English:</strong> ${escapeHtml(m.plainSummary)}</div>` : ''}
+    <div class="meta-chips">
+      <div class="meta-chip-group">${chips}</div>
+      <span>${formatCohortFooter(q.total, cohort)}</span>
+    </div>
+  </div>`;
+}
+
 const openQuotes = new Set();
 const expandedAllQuotes = new Set();
 
@@ -2968,14 +3284,17 @@ function getFiltered() {
     if (panelFilter !== 'all' && d.panel !== panelFilter) return false;
     if (quotesOnly && !d.questions.some(q => getQuoteCount(q) > 0)) return false;
     if (consensusFilter !== 'all') {
-      if (consensusFilter === 'evidence') {
+      if (consensusFilter === 'meta') {
+        const st = d.sourceType || PANEL_SOURCE_TYPES[d.panel] || 'academic';
+        if (st !== 'meta' && !d.questions.some(q => q.type === 'meta')) return false;
+      } else if (consensusFilter === 'evidence') {
         if (!d.questions.some(q => q.type === 'evidence')) return false;
       } else if (consensusFilter === 'practitioner') {
         if ((d.sourceType || PANEL_SOURCE_TYPES[d.panel] || 'academic') !== 'practitioner') return false;
       } else if (consensusFilter === 'reversal') {
         if (!d.consensusShift) return false;
       } else if (consensusFilter === 'nonlikert') {
-        const ok = d.questions.some(q => q.type === 'categorical' || q.type === 'open' || q.type === 'rating' || q.type === 'evidence' || (q.options && q.options.length));
+        const ok = d.questions.some(q => q.type === 'categorical' || q.type === 'open' || q.type === 'rating' || q.type === 'evidence' || q.type === 'meta' || (q.options && q.options.length));
         if (!ok) return false;
       } else {
         const ok = d.questions.some(q => {
@@ -2996,6 +3315,7 @@ function getFiltered() {
         ...d.questions.map(q => (q.label || '') + ' ' + (q.text || '') + ' ' + (q.evidence ? q.evidence.metric + ' ' + q.evidence.summary : '')),
         ...d.questions.flatMap(q => (q.options || []).map(o => o.label)),
         ...d.questions.flatMap(q => (q.rating && Array.isArray(q.rating.groups)) ? q.rating.groups.map(g => g.label || g.group || '') : []),
+        ...d.questions.map(q => q.meta ? ((q.meta.verdict || '') + ' ' + (q.meta.metric || '') + ' ' + (q.meta.plainSummary || '') + ' ' + (q.meta.rows || []).map(r => r.label).join(' ')) : ''),
       ].join(' ');
       if (!matchers.every(rx => rx.test(searchableText))) return false;
     }
@@ -3038,6 +3358,19 @@ function renderPolls(highlightSlug = '') {
     const stLabel = SOURCE_TYPE_LABELS[st] || 'Academic panel';
     const qsHtml = d.questions.map((q, qIdx) => {
       const cohort = getCohort(q, d);
+      if (q.type === 'meta' && q.meta) {
+        const m = q.meta;
+        const vCls = VERDICT_CLASS[m.tone === 'strong-agree' ? 'Strong Agree' : m.tone === 'agree' ? 'Agree' : m.tone === 'disagree' ? 'Disagree' : 'Mixed'] || 'verdict-categorical';
+        return `<div class="question-item">
+          <div class="q-head">
+            <span class="q-label">${escapeHtml(q.label || 'Meta-analysis')}</span>
+            <span class="verdict ${vCls}">${escapeHtml(m.verdict || 'Meta-Analysis')}</span>
+          </div>
+          <div class="q-statement">${escapeHtml(q.text || '')}</div>
+          ${renderMeta(q, cohort)}
+          ${renderQuotes(q, `${d._slug}-${qIdx}`, true)}
+        </div>`;
+      }
       if (q.type === 'evidence' && q.evidence) {
         const ev = q.evidence;
         const vCls = VERDICT_CLASS[ev.tone === 'strong-agree' ? 'Strong Agree' : ev.tone === 'agree' ? 'Agree' : ev.tone === 'disagree' ? 'Disagree' : 'Mixed'] || 'verdict-categorical';

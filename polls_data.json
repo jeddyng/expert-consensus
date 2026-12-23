@@ -107669,7 +107669,7 @@
     "panel": "I/O Psychology (Sackett & Selection Panels)",
     "discipline": "Psychology & Behavioral Science",
     "cohort": "I/O meta-analytic methodology researchers",
-    "sourceType": "clearinghouse",
+    "sourceType": "meta",
     "consensusShift": true,
     "date": "November 1, 2022",
     "topics": [
@@ -108038,7 +108038,7 @@
     "panel": "Loneliness & Social Isolation Delphi",
     "discipline": "Psychology & Behavioral Science",
     "cohort": "randomized loneliness-intervention trials (Masi et al. meta-analysis)",
-    "sourceType": "clearinghouse",
+    "sourceType": "meta",
     "date": "January 1, 2011",
     "topics": [
       "Loneliness",
@@ -119301,7 +119301,7 @@
     "discipline": "Economics",
     "cohort": "Meta-analysis of 48 primary empirical studies (826 debt-growth estimates)",
     "source": "Heimberger (2021/2023, wiiw WP 211 / J. Econ. Surveys, 48 Studies / 826 Estimates)",
-    "sourceType": "clearinghouse",
+    "sourceType": "meta",
     "topics": [
       "Public Debt",
       "Economic Growth",
@@ -119370,7 +119370,7 @@
     "discipline": "Psychology & Behavioral Science",
     "cohort": "Ditto et al. meta-analysis (k = 51 studies, N > 18,000) vs. Jost et al. cross-national reviews",
     "source": "Ditto et al. (2019, Persp. Psychol. Sci., N > 18,000) vs. Jost et al. (2018, Curr. Opin. Psych.)",
-    "sourceType": "clearinghouse",
+    "sourceType": "meta",
     "topics": [
       "Political Psychology",
       "Partisan Bias",
@@ -119702,7 +119702,7 @@
     "discipline": "Psychology & Behavioral Science",
     "cohort": "20 health-behavior habit intervention studies (N = 2,601, mean age 21.5–73.5 yrs)",
     "source": "Singh, Murphy, Maher & Smith (2024, Healthcare, 20 Studies / N = 2,601)",
-    "sourceType": "clearinghouse",
+    "sourceType": "meta",
     "topics": [
       "Habit Formation",
       "Automaticity",
@@ -132731,7 +132731,7 @@
           },
           {
             "label": "50% symbolic AI",
-            "pct": 37.0
+            "pct": 37
           },
           {
             "label": "75% or more symbolic AI",
@@ -132838,7 +132838,7 @@
             },
             {
               "label": "Embodied AI: embodiment is important for future AI (43% A / 32% SA)",
-              "mean": 75.0
+              "mean": 75
             },
             {
               "label": "Reasoning requires: explanations can be provided",
@@ -132846,7 +132846,7 @@
             },
             {
               "label": "Embodied AI: physical robotics is useful (52%) or essential (20%)",
-              "mean": 72.0
+              "mean": 72
             },
             {
               "label": "Reasoning requires: involves multiple steps to conclude",
@@ -132862,7 +132862,7 @@
             },
             {
               "label": "Embodied AI: artificial evolution is a promising route",
-              "mean": 35.0
+              "mean": 35
             },
             {
               "label": "Reasoning requires: formal system and solver is used",
@@ -133015,7 +133015,7 @@
           "p_u": 28.07,
           "p_d": 10.53,
           "p_sd": 3.51,
-          "p_no": 0.0,
+          "p_no": 0,
           "maj": "Agree"
         },
         "quotes": []
@@ -133038,15 +133038,15 @@
           "groups": [
             {
               "label": "Public perception–reality mismatch is hindering AI research",
-              "mean": 90.0
+              "mean": 90
             },
             {
               "label": "Perception does NOT match AI R&D reality (47% D / 32% SD)",
-              "mean": 79.0
+              "mean": 79
             },
             {
               "label": "New neural architectures important for AI trustworthiness",
-              "mean": 77.0
+              "mean": 77
             },
             {
               "label": "Military AI raises significant ethical concerns (36.8% SA / 37.9% A)",
@@ -133054,27 +133054,27 @@
             },
             {
               "label": "New neural architectures important for AI factuality",
-              "mean": 73.0
+              "mean": 73
             },
             {
               "label": "External fact-checking tools important for AI factuality",
-              "mean": 70.0
+              "mean": 70
             },
             {
               "label": "Enabling models to describe reasoning important for trust",
-              "mean": 70.0
+              "mean": 70
             },
             {
               "label": "Understandable non-neural models important for trust",
-              "mean": 61.0
+              "mean": 61
             },
             {
               "label": "Trustworthiness as currently formulated is ill-defined",
-              "mean": 59.0
+              "mean": 59
             },
             {
               "label": "Human-like personalities important for improving trust",
-              "mean": 24.0
+              "mean": 24
             }
           ]
         },
@@ -133105,7 +133105,7 @@
         "rating": {
           "min": 0,
           "max": 100,
-          "mean": 42.0,
+          "mean": 42,
           "unipolar": true,
           "compactGroups": true,
           "minLabel": "0% agree",
@@ -133365,15 +133365,15 @@
           "groups": [
             {
               "label": "Offshore — 2020 expert forecast for 2035",
-              "mean": 17.0
+              "mean": 17
             },
             {
               "label": "Offshore (Europe) — 2015 expert forecast for 2030",
-              "mean": 11.0
+              "mean": 11
             },
             {
               "label": "Offshore (Europe) — 2019 actual realized",
-              "mean": 7.0
+              "mean": 7
             },
             {
               "label": "Onshore — 2020 expert forecast for 2035",
@@ -133591,7 +133591,7 @@
           "groups": [
             {
               "label": "Direct air capture & sequestration (DACCS, >1,000 yr)",
-              "mean": 9.0
+              "mean": 9
             },
             {
               "label": "Wood for construction (<100 yr)",
@@ -133603,7 +133603,7 @@
             },
             {
               "label": "Biochar (100–1,000 yr)",
-              "mean": 8.0
+              "mean": 8
             },
             {
               "label": "Mineral carbonation (>1,000 yr)",
@@ -133619,11 +133619,11 @@
             },
             {
               "label": "Afforestation (<100 yr)",
-              "mean": 7.0
+              "mean": 7
             },
             {
               "label": "Soil carbon storage (<100 yr)",
-              "mean": 7.0
+              "mean": 7
             },
             {
               "label": "Seaweed cultivation (100–1,000 yr)",
@@ -133631,7 +133631,7 @@
             },
             {
               "label": "Bioenergy with CCS (BECCS, >1,000 yr)",
-              "mean": 6.0
+              "mean": 6
             },
             {
               "label": "Coastal blue carbon (<100 yr)",
@@ -133740,6 +133740,1642 @@
           ]
         },
         "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10870815/",
+    "title": "Effect of Exercise for Depression: Network Meta-Analysis of 218 Randomized Trials",
+    "panel": "Clinical & Medical Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "source": "Noetel et al. (2024, BMJ, 218 RCTs, N = 14,170)",
+    "sourceType": "meta",
+    "date": "February 14, 2024",
+    "topics": [
+      "Meta-Analysis",
+      "Mental Health"
+    ],
+    "questions": [
+      {
+        "label": "Figure 4 · Exercise Modalities, CBT & SSRIs vs. Active Controls (Hedges' g, 95% CrI)",
+        "text": "Bayesian multilevel network meta-analysis comparing exercise modalities, CBT, and SSRIs against active controls (usual care, placebo tablet, stretching, social support) in adults meeting clinical cut-offs for major depression. Negative values indicate larger reductions in depressive symptoms.",
+        "type": "meta",
+        "total": 14170,
+        "meta": {
+          "metric": "Hedges' g (95% CrI)",
+          "verdict": "Effective Across Modalities",
+          "tone": "strong-agree",
+          "nullVal": 0,
+          "min": -1.5,
+          "max": 0.25,
+          "leftLabel": "← Larger depression reduction",
+          "rightLabel": "Worse →",
+          "studies": "218 RCTs (495 arms)",
+          "design": "RCTs only",
+          "pubBias": "Robust to pub bias",
+          "heterogeneity": "CINeMA: Low–Very low (blinding)",
+          "plainSummary": "Walking/jogging (g = −0.63), yoga (−0.55), and strength training (−0.49) cut depressive symptoms by moderate amounts comparable to CBT (−0.55) and SSRIs (−0.26). Dance scored largest (−0.96) but rested on only 5 small trials.",
+          "rows": [
+            {
+              "label": "Dance (k=5, n=107)",
+              "est": -0.96,
+              "lo": -1.36,
+              "hi": -0.56,
+              "dir": "good"
+            },
+            {
+              "label": "Walking or jogging (k=51, n=1,210)",
+              "est": -0.63,
+              "lo": -0.8,
+              "hi": -0.46,
+              "dir": "good"
+            },
+            {
+              "label": "Yoga (k=33, n=1,047)",
+              "est": -0.55,
+              "lo": -0.73,
+              "hi": -0.36,
+              "dir": "good"
+            },
+            {
+              "label": "CBT alone (k=20, n=712)",
+              "est": -0.55,
+              "lo": -0.75,
+              "hi": -0.37,
+              "dir": "good"
+            },
+            {
+              "label": "Strength training (k=22, n=643)",
+              "est": -0.49,
+              "lo": -0.69,
+              "hi": -0.29,
+              "dir": "good"
+            },
+            {
+              "label": "Mixed aerobic exercise (k=51, n=1,286)",
+              "est": -0.43,
+              "lo": -0.61,
+              "hi": -0.25,
+              "dir": "good"
+            },
+            {
+              "label": "Tai chi or qigong (k=12, n=343)",
+              "est": -0.42,
+              "lo": -0.65,
+              "hi": -0.21,
+              "dir": "good"
+            },
+            {
+              "label": "SSRIs alone (k=16, n=432)",
+              "est": -0.26,
+              "lo": -0.5,
+              "hi": -0.01,
+              "dir": "good"
+            }
+          ]
+        }
+      },
+      {
+        "label": "Figure 8 · Intensity Dose-Response Curve (Hedges' g vs. Active Controls)",
+        "text": "Predicted reduction in depressive symptoms by prescribed exercise intensity. Effects scaled with intensity rather than total weekly energy expenditure.",
+        "type": "meta",
+        "total": 14170,
+        "meta": {
+          "metric": "Hedges' g (95% CrI)",
+          "verdict": "Higher Intensity = Bigger Drop",
+          "tone": "agree",
+          "nullVal": 0,
+          "min": -1.3,
+          "max": 0.2,
+          "leftLabel": "← Larger depression reduction",
+          "rightLabel": "Worse →",
+          "studies": "218 RCTs",
+          "design": "RCTs only",
+          "pubBias": "Robust to pub bias",
+          "plainSummary": "Light exercise (walking, gentle yoga) already produces a clinically meaningful drop, while vigorous exercise (running, intervals) delivers an even stronger average reduction.",
+          "rows": [
+            {
+              "label": "Vigorous (running, intervals)",
+              "est": -0.74,
+              "lo": -1.1,
+              "hi": -0.38,
+              "dir": "good"
+            },
+            {
+              "label": "Light (walking, hatha yoga)",
+              "est": -0.58,
+              "lo": -0.82,
+              "hi": -0.33,
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5889788/",
+    "title": "Comparative Efficacy & Acceptability of 21 Antidepressants for Major Depression (522 Double-Blind RCTs)",
+    "panel": "Clinical & Medical Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "source": "Cipriani et al. (2018, The Lancet, 522 RCTs, N = 116,477)",
+    "sourceType": "meta",
+    "date": "February 21, 2018",
+    "topics": [
+      "Meta-Analysis",
+      "Psychiatry"
+    ],
+    "questions": [
+      {
+        "label": "Placebo-Controlled Efficacy & Dropout Bounds (Odds Ratio, 95% CrI)",
+        "text": "Landmark network meta-analysis of 522 published and unpublished double-blind RCTs (116,477 adults) evaluating acute unipolar major depressive disorder. For response efficacy, OR > 1 favors the drug; for dropout acceptability, OR < 1 means fewer dropouts than placebo.",
+        "type": "meta",
+        "total": 116477,
+        "meta": {
+          "metric": "Odds Ratio vs. Placebo",
+          "verdict": "All 21 Beat Placebo",
+          "tone": "strong-agree",
+          "logScale": true,
+          "nullVal": 1,
+          "min": 0.65,
+          "max": 2.6,
+          "leftLabel": "← Lower OR (fewer dropouts)",
+          "rightLabel": "Higher OR (more response / dropouts) →",
+          "studies": "522 double-blind RCTs",
+          "design": "RCTs only",
+          "pubBias": "Unpublished data included",
+          "heterogeneity": "GRADE: Moderate–Very low",
+          "plainSummary": "All 21 antidepressants outperformed placebo in acute response (OR 1.37 to 2.13), though effect sizes in placebo trials were modest. Only agomelatine and fluoxetine had fewer dropouts than placebo.",
+          "rows": [
+            {
+              "label": "Highest efficacy — Amitriptyline (OR > 1 good)",
+              "est": 2.13,
+              "lo": 1.89,
+              "hi": 2.41,
+              "dir": "good"
+            },
+            {
+              "label": "Lowest efficacy — Reboxetine (still > placebo)",
+              "est": 1.37,
+              "lo": 1.16,
+              "hi": 1.63,
+              "dir": "good"
+            },
+            {
+              "label": "Best dropout rate — Agomelatine (OR < 1 good)",
+              "est": 0.84,
+              "lo": 0.72,
+              "hi": 0.97,
+              "dir": "good"
+            },
+            {
+              "label": "Lower dropouts — Fluoxetine (OR < 1 good)",
+              "est": 0.88,
+              "lo": 0.8,
+              "hi": 0.96,
+              "dir": "good"
+            },
+            {
+              "label": "Worst dropout rate — Clomipramine (OR > 1 bad)",
+              "est": 1.3,
+              "lo": 1.01,
+              "hi": 1.68,
+              "dir": "bad"
+            }
+          ]
+        }
+      },
+      {
+        "label": "Head-to-Head Trial Rankings Across All 21 Drugs",
+        "text": "In direct head-to-head RCTs, top efficacy (OR 1.19–1.96) went to agomelatine, amitriptyline, escitalopram, mirtazapine, paroxetine, venlafaxine, and vortioxetine; lowest dropouts (OR 0.43–0.77) went to agomelatine, citalopram, escitalopram, fluoxetine, sertraline, and vortioxetine.",
+        "type": "evidence",
+        "total": 116477,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Head-to-head OR ranges",
+          "scoreText": "Efficacy 1.19–1.96 vs. 0.51–0.84",
+          "verdict": "Clear Tolerability Spread",
+          "tone": "agree",
+          "summary": "Escitalopram, agomelatine, and vortioxetine stood out on both efficacy and tolerability; amitriptyline and venlafaxine led efficacy with higher dropouts.",
+          "metaRight": "522 RCTs · 96 low RoB"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6953550/",
+    "title": "Psychotherapy vs. Pharmacotherapy vs. Combination for Adult Depression (101 RCTs)",
+    "panel": "Clinical & Medical Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "source": "Cuijpers et al. (2020, World Psychiatry, 101 RCTs, N = 11,910)",
+    "sourceType": "meta",
+    "date": "February 1, 2020",
+    "topics": [
+      "Meta-Analysis",
+      "Mental Health"
+    ],
+    "questions": [
+      {
+        "label": "Acute Treatment Response (50% Improvement) & Acceptability (Relative Risk, 95% CI)",
+        "text": "Random-effects network meta-analysis comparing psychotherapy, antidepressant pharmacotherapy, and combined treatment across 101 RCTs (mostly moderate-to-severe adult depression).",
+        "type": "meta",
+        "total": 11910,
+        "meta": {
+          "metric": "Relative Risk (95% CI)",
+          "verdict": "Combined Wins · Mono Equal",
+          "tone": "agree",
+          "logScale": true,
+          "nullVal": 1,
+          "min": 0.8,
+          "max": 1.6,
+          "leftLabel": "← Worse",
+          "rightLabel": "Better response / acceptability →",
+          "studies": "101 RCTs",
+          "design": "RCTs only",
+          "pubBias": "Systematic search",
+          "heterogeneity": "Moderate-to-severe MDD",
+          "plainSummary": "Therapy alone and medication alone work almost identically in the short term (RR = 0.99), though patients stick with therapy more often. Combining both boosts response rates by 25–27% over either alone.",
+          "rows": [
+            {
+              "label": "Response: Combined vs. psychotherapy alone",
+              "est": 1.27,
+              "lo": 1.14,
+              "hi": 1.39,
+              "dir": "good"
+            },
+            {
+              "label": "Response: Combined vs. pharmacotherapy alone",
+              "est": 1.25,
+              "lo": 1.14,
+              "hi": 1.37,
+              "dir": "good"
+            },
+            {
+              "label": "Response: Psychotherapy vs. pharmacotherapy",
+              "est": 0.99,
+              "lo": 0.92,
+              "hi": 1.08,
+              "dir": "null"
+            },
+            {
+              "label": "Acceptability: Combined vs. pharmacotherapy",
+              "est": 1.23,
+              "lo": 1.05,
+              "hi": 1.45,
+              "dir": "good"
+            },
+            {
+              "label": "Acceptability: Psychotherapy vs. pharmacotherapy",
+              "est": 1.17,
+              "lo": 1.02,
+              "hi": 1.32,
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8429344/",
+    "title": "Sustained 12-Month Response in Major Depression: Psychotherapy & Combined Therapy Outlast Antidepressants Alone (81 RCTs)",
+    "panel": "Clinical & Medical Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "source": "Furukawa et al. (2021, World Psychiatry, 81 RCTs, N = 13,722)",
+    "sourceType": "meta",
+    "date": "October 1, 2021",
+    "topics": [
+      "Meta-Analysis",
+      "Mental Health"
+    ],
+    "questions": [
+      {
+        "label": "Sustained Response Without Relapse at ~12 Months (Odds Ratio, 95% CI)",
+        "text": "Network meta-analysis tracking acute treatment responders through maintenance follow-up (mean 42.2 weeks, range 24–104 weeks). Compares combined treatment (COM), psychotherapy (PSY), pharmacotherapy (PHA), and standard care (STD).",
+        "type": "meta",
+        "total": 13722,
+        "meta": {
+          "metric": "Odds Ratio (95% CI)",
+          "verdict": "PSY & COM More Enduring",
+          "tone": "strong-agree",
+          "logScale": true,
+          "nullVal": 1,
+          "min": 0.85,
+          "max": 5.5,
+          "leftLabel": "← Lower sustained response",
+          "rightLabel": "Higher sustained response →",
+          "studies": "81 RCTs",
+          "design": "RCTs w/ maintenance follow-up",
+          "pubBias": "Systematic search",
+          "heterogeneity": "Avg 29% sustained on STD (+12–16 pp)",
+          "plainSummary": "Starting with psychotherapy or combined treatment keeps patients relapse-free over the next year far more often than medication or standard care alone (+12 to +16 percentage points over STD's 29% baseline).",
+          "rows": [
+            {
+              "label": "Combined vs. standard care (continued)",
+              "est": 2.9,
+              "lo": 1.68,
+              "hi": 5.01,
+              "dir": "good"
+            },
+            {
+              "label": "Combined vs. pharma (continued)",
+              "est": 2.52,
+              "lo": 1.66,
+              "hi": 3.85,
+              "dir": "good"
+            },
+            {
+              "label": "Combined vs. standard care (discretionary)",
+              "est": 1.97,
+              "lo": 1.51,
+              "hi": 2.58,
+              "dir": "good"
+            },
+            {
+              "label": "Psychotherapy vs. standard care (discretionary)",
+              "est": 1.83,
+              "lo": 1.2,
+              "hi": 2.78,
+              "dir": "good"
+            },
+            {
+              "label": "Combined vs. pharma (discretionary)",
+              "est": 1.8,
+              "lo": 1.21,
+              "hi": 2.67,
+              "dir": "good"
+            },
+            {
+              "label": "Psychotherapy vs. standard care (continued)",
+              "est": 1.76,
+              "lo": 0.97,
+              "hi": 3.21,
+              "dir": "null"
+            },
+            {
+              "label": "Psychotherapy vs. pharma (discretionary)",
+              "est": 1.66,
+              "lo": 1.13,
+              "hi": 2.44,
+              "dir": "good"
+            },
+            {
+              "label": "Psychotherapy vs. pharma (continued)",
+              "est": 1.53,
+              "lo": 1,
+              "hi": 2.35,
+              "dir": "null"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8092457/",
+    "title": "Reduction in Saturated Fat Intake for Cardiovascular Disease: Cochrane Review of 15 Long-Term RCTs",
+    "panel": "Nutrition & Lifestyle Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "source": "Hooper et al. (2020, Cochrane CD011737, 15 RCTs, N = 56,675)",
+    "sourceType": "meta",
+    "date": "May 19, 2020",
+    "topics": [
+      "Meta-Analysis",
+      "Cardiovascular Disease"
+    ],
+    "questions": [
+      {
+        "label": "Long-Term (≥24 Months) Randomized Trials of Reducing Saturated Fat (Risk Ratio, 95% CI)",
+        "text": "Cochrane systematic review of 15 non-multifactorial RCTs (16 comparisons, 56,675 adults, ≥24 months duration) assessing reduced saturated fat intake on cardiovascular morbidity and mortality.",
+        "type": "meta",
+        "total": 56675,
+        "meta": {
+          "metric": "Risk Ratio (95% CI)",
+          "verdict": "−17% Combined CVD Events",
+          "tone": "agree",
+          "logScale": true,
+          "nullVal": 1,
+          "min": 0.65,
+          "max": 1.25,
+          "leftLabel": "← Lower risk with less sat fat",
+          "rightLabel": "Higher risk →",
+          "studies": "15 RCTs (≥24 mo)",
+          "design": "RCTs only",
+          "pubBias": "Funnel & sensitivity checked",
+          "heterogeneity": "I² = 67% (CVD) · GRADE: Moderate",
+          "plainSummary": "Cutting saturated fat for 2+ years cut combined cardiovascular events by 17% (RR 0.83; NNTB = 56 over ~4 years in primary prevention), with little or no measurable effect on all-cause or CVD mortality.",
+          "rows": [
+            {
+              "label": "Combined CVD events (12 RCTs, n=53,758)",
+              "est": 0.83,
+              "lo": 0.7,
+              "hi": 0.98,
+              "dir": "good"
+            },
+            {
+              "label": "Cardiovascular mortality (10 RCTs, n=53,421)",
+              "est": 0.95,
+              "lo": 0.8,
+              "hi": 1.12,
+              "dir": "null"
+            },
+            {
+              "label": "All-cause mortality (11 RCTs, n=55,858)",
+              "est": 0.96,
+              "lo": 0.9,
+              "hi": 1.03,
+              "dir": "null"
+            },
+            {
+              "label": "Non-fatal myocardial infarction",
+              "est": 0.97,
+              "lo": 0.87,
+              "hi": 1.07,
+              "dir": "null"
+            },
+            {
+              "label": "Coronary heart disease mortality",
+              "est": 0.97,
+              "lo": 0.82,
+              "hi": 1.16,
+              "dir": "null"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10899807/",
+    "title": "Ultra-Processed Food Exposure & 32 Adverse Health Outcomes: Umbrella Review of 45 Meta-Analyses (N = 9.9 Million)",
+    "panel": "Nutrition & Lifestyle Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "source": "Lane et al. (2024, BMJ, 45 Pooled Analyses, N = 9,888,373)",
+    "sourceType": "meta",
+    "date": "February 28, 2024",
+    "topics": [
+      "Meta-Analysis",
+      "Nutrition"
+    ],
+    "questions": [
+      {
+        "label": "All 11 Convincing (Class I) & Highly Suggestive (Class II) Associations (RR / OR / HR, 95% CI)",
+        "text": "Umbrella review grading 45 pooled epidemiological meta-analyses of Nova ultra-processed food exposure across 9.89 million participants. Direct adverse associations appeared in 32 of 45 (71%) outcomes; GRADE quality was 4 moderate, 22 low, and 19 very low.",
+        "type": "meta",
+        "total": 9888373,
+        "meta": {
+          "metric": "RR / OR / HR (95% CI)",
+          "verdict": "Consistent Adverse Links",
+          "tone": "disagree",
+          "logScale": true,
+          "nullVal": 1,
+          "min": 0.9,
+          "max": 2,
+          "leftLabel": "← Lower risk",
+          "rightLabel": "Higher risk w/ UPF exposure →",
+          "studies": "45 pooled meta-analyses",
+          "design": "Observational cohorts",
+          "pubBias": "Class I–V credibility graded",
+          "heterogeneity": "GRADE: 4 Mod / 22 Low / 19 V.Low",
+          "plainSummary": "Higher ultra-processed food intake consistently tracks worse health across 32 outcomes — including +50% CVD mortality and +12% type 2 diabetes per serving tier (GRADE moderate) — though observational evidence limits strict causal proof.",
+          "rows": [
+            {
+              "label": "Heart-disease mortality (Class II, HR)",
+              "est": 1.66,
+              "lo": 1.51,
+              "hi": 1.84,
+              "dir": "bad"
+            },
+            {
+              "label": "Obesity, prevalent (Class II, OR)",
+              "est": 1.55,
+              "lo": 1.36,
+              "hi": 1.77,
+              "dir": "bad"
+            },
+            {
+              "label": "Common mental disorders (Class I, OR)",
+              "est": 1.53,
+              "lo": 1.43,
+              "hi": 1.63,
+              "dir": "bad"
+            },
+            {
+              "label": "CVD mortality, incident (Class I, RR)",
+              "est": 1.5,
+              "lo": 1.37,
+              "hi": 1.63,
+              "dir": "bad"
+            },
+            {
+              "label": "Anxiety outcomes (Class I, OR)",
+              "est": 1.48,
+              "lo": 1.37,
+              "hi": 1.59,
+              "dir": "bad"
+            },
+            {
+              "label": "Adverse sleep outcomes (Class II, OR)",
+              "est": 1.41,
+              "lo": 1.24,
+              "hi": 1.61,
+              "dir": "bad"
+            },
+            {
+              "label": "Wheezing, prevalent (Class II, RR)",
+              "est": 1.4,
+              "lo": 1.27,
+              "hi": 1.55,
+              "dir": "bad"
+            },
+            {
+              "label": "Type 2 diabetes, incident (Class II, OR)",
+              "est": 1.4,
+              "lo": 1.23,
+              "hi": 1.59,
+              "dir": "bad"
+            },
+            {
+              "label": "Depression, incident (Class II, HR)",
+              "est": 1.22,
+              "lo": 1.16,
+              "hi": 1.28,
+              "dir": "bad"
+            },
+            {
+              "label": "All-cause mortality (Class II, RR)",
+              "est": 1.21,
+              "lo": 1.15,
+              "hi": 1.27,
+              "dir": "bad"
+            },
+            {
+              "label": "Type 2 diabetes dose-resp. (Class I, Mod.)",
+              "est": 1.12,
+              "lo": 1.11,
+              "hi": 1.13,
+              "dir": "bad"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10066463/",
+    "title": "Daily Alcohol Intake & All-Cause Mortality: Meta-Analysis Refuting Moderate-Drinking Protection (107 Cohorts, N = 4.84M)",
+    "panel": "Nutrition & Lifestyle Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "source": "Zhao, Stockwell et al. (2023, JAMA Netw. Open, 107 Cohorts, N = 4.84M)",
+    "sourceType": "meta",
+    "date": "March 31, 2023",
+    "topics": [
+      "Meta-Analysis",
+      "Epidemiology"
+    ],
+    "questions": [
+      {
+        "label": "Table 2 · Unadjusted \"J-Curve\" Illusion vs. Fully Adjusted Relative Risk (vs. Lifetime Nondrinkers)",
+        "text": "Systematic review and meta-analysis of 107 prospective cohorts (724 risk estimates, 4,838,825 participants, 425,564 deaths). Corrects for former-drinker (\"sick-quitter\") bias, median age, sex, and study-level quality criteria.",
+        "type": "meta",
+        "total": 4838825,
+        "meta": {
+          "metric": "Relative Risk (95% CI)",
+          "verdict": "No Low-Volume Protection",
+          "tone": "disagree",
+          "logScale": true,
+          "nullVal": 1,
+          "min": 0.75,
+          "max": 1.6,
+          "leftLabel": "← Lower mortality risk",
+          "rightLabel": "Higher mortality risk →",
+          "studies": "107 cohorts (724 RRs)",
+          "design": "Observational cohorts",
+          "pubBias": "Abstainer bias corrected",
+          "heterogeneity": "425,564 deaths",
+          "plainSummary": "The famous \"1–2 drinks helps you live longer\" effect (unadjusted RR 0.85) vanishes once sick-quitter bias and cohort quality are controlled (adjusted RR 0.93, n.s.). Mortality rises significantly at ≥45 g/day overall (and ≥25 g/day in women).",
+          "rows": [
+            {
+              "label": "Low-volume 1.3–25 g/d (UNADJUSTED bias)",
+              "est": 0.85,
+              "lo": 0.81,
+              "hi": 0.88,
+              "dir": "neutral"
+            },
+            {
+              "label": "Occasional <1.3 g/d (Fully adjusted)",
+              "est": 0.96,
+              "lo": 0.86,
+              "hi": 1.06,
+              "dir": "null"
+            },
+            {
+              "label": "Low-volume 1.3–25 g/d (Fully adjusted)",
+              "est": 0.93,
+              "lo": 0.85,
+              "hi": 1.01,
+              "dir": "null"
+            },
+            {
+              "label": "Medium 25–45 g/d (Fully adjusted)",
+              "est": 1.05,
+              "lo": 0.96,
+              "hi": 1.14,
+              "dir": "null"
+            },
+            {
+              "label": "High 45–65 g/d (Fully adjusted)",
+              "est": 1.19,
+              "lo": 1.07,
+              "hi": 1.32,
+              "dir": "bad"
+            },
+            {
+              "label": "Higher ≥65 g/d (Fully adjusted)",
+              "est": 1.35,
+              "lo": 1.23,
+              "hi": 1.47,
+              "dir": "bad"
+            },
+            {
+              "label": "Former drinkers vs. abstainers (sick-quitter)",
+              "est": 1.26,
+              "lo": 1.12,
+              "hi": 1.42,
+              "dir": "bad"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5634263/",
+    "title": "Sleep Duration & All-Cause Mortality / Cardiovascular Events: Dose-Response Meta-Analysis (67 Studies, N = 3.58M)",
+    "panel": "Nutrition & Lifestyle Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "source": "Yin et al. (2017, JAHA, 67 Articles / 141 Reports, N = 3.58M)",
+    "sourceType": "meta",
+    "date": "September 9, 2017",
+    "topics": [
+      "Meta-Analysis",
+      "Sleep Medicine"
+    ],
+    "questions": [
+      {
+        "label": "U-Shaped Risk Moving Away From ~7 Hours/Day Reference (Relative Risk, 95% CI)",
+        "text": "Dose-response meta-analysis of 67 prospective cohort articles (3,582,016 participants; 241,107 deaths) showing lowest risk around ~7 hours of sleep per day. Both shorter and longer sleep tracks higher mortality and cardiovascular risk.",
+        "type": "meta",
+        "total": 3582016,
+        "meta": {
+          "metric": "Relative Risk (95% CI)",
+          "verdict": "U-Shape · Optimal ≈7 hrs",
+          "tone": "agree",
+          "logScale": true,
+          "nullVal": 1,
+          "min": 0.95,
+          "max": 1.45,
+          "leftLabel": "← Lower risk",
+          "rightLabel": "Higher risk vs. ~7 hrs →",
+          "studies": "67 studies (141 reports)",
+          "design": "Prospective cohorts",
+          "pubBias": "Follow-up 2.3–34 yrs",
+          "heterogeneity": "I² = 31–76%",
+          "plainSummary": "Risk bottoms out at ~7 hours/day. Each hour shorter raises mortality and CVD risk ~5–7%; each hour longer tracks ~12–18% higher risk (though reverse causality from underlying illness likely inflates long-sleep risk).",
+          "rows": [
+            {
+              "label": "Per −1 hr shorter: All-cause mortality",
+              "est": 1.06,
+              "lo": 1.04,
+              "hi": 1.07,
+              "dir": "bad"
+            },
+            {
+              "label": "Per −1 hr shorter: Total CVD",
+              "est": 1.06,
+              "lo": 1.03,
+              "hi": 1.08,
+              "dir": "bad"
+            },
+            {
+              "label": "Per −1 hr shorter: Coronary heart disease",
+              "est": 1.07,
+              "lo": 1.03,
+              "hi": 1.12,
+              "dir": "bad"
+            },
+            {
+              "label": "Per −1 hr shorter: Stroke",
+              "est": 1.05,
+              "lo": 1.01,
+              "hi": 1.09,
+              "dir": "bad"
+            },
+            {
+              "label": "Per +1 hr longer: All-cause mortality",
+              "est": 1.13,
+              "lo": 1.11,
+              "hi": 1.15,
+              "dir": "bad"
+            },
+            {
+              "label": "Per +1 hr longer: Total CVD",
+              "est": 1.12,
+              "lo": 1.08,
+              "hi": 1.16,
+              "dir": "bad"
+            },
+            {
+              "label": "Per +1 hr longer: Coronary heart disease",
+              "est": 1.05,
+              "lo": 1,
+              "hi": 1.1,
+              "dir": "null"
+            },
+            {
+              "label": "Per +1 hr longer: Stroke",
+              "est": 1.18,
+              "lo": 1.14,
+              "hi": 1.21,
+              "dir": "bad"
+            },
+            {
+              "label": "Extreme shortest vs. 7 hr: Mortality",
+              "est": 1.13,
+              "lo": 1.09,
+              "hi": 1.17,
+              "dir": "bad"
+            },
+            {
+              "label": "Extreme longest vs. 7 hr: Mortality",
+              "est": 1.35,
+              "lo": 1.29,
+              "hi": 1.41,
+              "dir": "bad"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8683964/",
+    "title": "Intermittent Fasting & Obesity-Related Health Outcomes: Umbrella Review of 11 RCT Meta-Analyses (130 RCTs)",
+    "panel": "Nutrition & Lifestyle Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "source": "Patikorn et al. (2021, JAMA Netw. Open, 11 Meta-Analyses / 130 RCTs)",
+    "sourceType": "meta",
+    "date": "December 17, 2021",
+    "topics": [
+      "Meta-Analysis",
+      "Nutrition"
+    ],
+    "questions": [
+      {
+        "label": "Table 2 · All 6 Moderate-to-High GRADE Outcomes (Out of 104 Associations Evaluated)",
+        "text": "Umbrella review recalculating random-effects mean differences (MD, 95% CI) across 11 RCT meta-analyses of intermittent fasting (MADF = modified alternate-day fasting, ADF = zero-calorie alternate-day fasting, 5:2 diet) vs. regular diet (RD) or continuous energy restriction (CER).",
+        "type": "meta",
+        "total": 1528,
+        "meta": {
+          "metric": "Mean Diff. (95% CI)",
+          "verdict": "Only 6/104 Mod–High GRADE",
+          "tone": "agree",
+          "nullVal": 0,
+          "min": -3.2,
+          "max": 0.4,
+          "leftLabel": "← Reduction with fasting",
+          "rightLabel": "Increase →",
+          "studies": "11 meta-analyses (130 RCTs)",
+          "design": "RCTs only",
+          "pubBias": "AMSTAR-2: 7 Mod / 4 Low",
+          "heterogeneity": "All 6 shown have I² = 0%",
+          "plainSummary": "Out of 104 fasting outcomes checked, only 6 reached moderate-to-high certainty: alternate-day fasting trims ~1.4–2.0 kg of weight/fat mass and lowers BMI (−1.20) over 1–6 months, though it also trims a small amount of lean mass (−0.70 kg).",
+          "rows": [
+            {
+              "label": "BMI — MADF vs. RD (High, 1–2 mo, kg/m²)",
+              "est": -1.2,
+              "lo": -1.44,
+              "hi": -0.96,
+              "dir": "good"
+            },
+            {
+              "label": "Fat mass — 0-cal ADF vs. RD/CER (Mod., kg)",
+              "est": -1.99,
+              "lo": -2.59,
+              "hi": -1.38,
+              "dir": "good"
+            },
+            {
+              "label": "Body weight — MADF vs. CER 2–3 mo (Mod., kg)",
+              "est": -1.65,
+              "lo": -2.73,
+              "hi": -0.58,
+              "dir": "good"
+            },
+            {
+              "label": "Body weight — MADF vs. CER 2–6 mo (Mod., kg)",
+              "est": -1.42,
+              "lo": -2.44,
+              "hi": -0.41,
+              "dir": "good"
+            },
+            {
+              "label": "Fasting insulin — 5:2 vs. CER (Mod., mIU/mL)",
+              "est": -1,
+              "lo": -1.77,
+              "hi": -0.39,
+              "dir": "good"
+            },
+            {
+              "label": "Fat-free mass — MADF vs. CER (Mod., kg)",
+              "est": -0.7,
+              "lo": -1.38,
+              "hi": -0.02,
+              "dir": "bad"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5867436/",
+    "title": "Protein Supplementation & Resistance Training Gains in Muscle Mass & Strength (49 RCTs, 1.62 g/kg/day Ceiling)",
+    "panel": "Sports & Exercise Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "source": "Morton et al. (2018, BJSM, 49 RCTs, N = 1,863)",
+    "sourceType": "meta",
+    "date": "March 1, 2018",
+    "topics": [
+      "Meta-Analysis",
+      "Strength & Nutrition"
+    ],
+    "questions": [
+      {
+        "label": "Random-Effects Gains From Protein Supplementation During ≥6-Week Training (kg, 95% CI)",
+        "text": "Systematic review, meta-analysis, and meta-regression of 49 randomized controlled trials (1,863 healthy adults) testing protein supplementation added to prolonged resistance exercise training (≥6 weeks).",
+        "type": "meta",
+        "total": 1863,
+        "meta": {
+          "metric": "Mean Diff. (kg, 95% CI)",
+          "verdict": "Clear Gains Up to 1.62 g/kg",
+          "tone": "strong-agree",
+          "nullVal": 0,
+          "min": -0.2,
+          "max": 4.6,
+          "unit": " kg",
+          "leftLabel": "← Less gain / attenuation",
+          "rightLabel": "Extra gain w/ protein →",
+          "studies": "49 RCTs",
+          "design": "RCTs only (≥6 wk)",
+          "pubBias": "A priori covariates",
+          "heterogeneity": "p < 0.05 on all primary outcomes",
+          "plainSummary": "Extra protein boosts 1RM strength by +2.49 kg and fat-free mass by +0.30 kg overall (+0.75 kg in trained lifters), with slightly smaller muscle-gain benefits at older ages (−0.01 kg/yr).",
+          "rows": [
+            {
+              "label": "1RM Strength gain (all adults)",
+              "est": 2.49,
+              "lo": 0.64,
+              "hi": 4.33,
+              "dir": "good"
+            },
+            {
+              "label": "Fat-free mass (resistance-trained)",
+              "est": 0.75,
+              "lo": 0.09,
+              "hi": 1.4,
+              "dir": "good"
+            },
+            {
+              "label": "Fat-free mass (overall)",
+              "est": 0.3,
+              "lo": 0.09,
+              "hi": 0.52,
+              "dir": "good"
+            },
+            {
+              "label": "Age attenuation per year (p=0.002)",
+              "est": -0.01,
+              "lo": -0.02,
+              "hi": 0,
+              "dir": "bad"
+            }
+          ]
+        }
+      },
+      {
+        "label": "Two-Phase Breakpoint · Optimal Daily Total Protein Ceiling",
+        "text": "At what total daily protein intake do resistance-training fat-free mass gains plateau?",
+        "type": "evidence",
+        "total": 1863,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Protein plateau",
+          "scoreText": "1.62 g/kg/day (~0.73 g/lb)",
+          "verdict": "Plateaus at 1.62 g/kg/day",
+          "tone": "strong-agree",
+          "summary": "No further FFM gains beyond 1.62 g/kg/day total protein. Muscle fiber CSA rose +310 µm² (+51 to +570) and mid-femur CSA +7.2 mm² (+0.20 to +14.30).",
+          "metaRight": "49 RCTs · N = 1,863"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10579494/",
+    "title": "Resistance Training Prescription (Load, Sets & Frequency): Bayesian Network Meta-Analysis of 178 Strength & 119 Hypertrophy RCTs",
+    "panel": "Sports & Exercise Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "source": "Currier et al. (2023, BJSM, 178 Strength / 119 Hypertrophy RCTs)",
+    "sourceType": "meta",
+    "date": "September 1, 2023",
+    "topics": [
+      "Meta-Analysis",
+      "Strength & Hypertrophy"
+    ],
+    "questions": [
+      {
+        "label": "Figure 3A · Muscle Strength Prescriptions vs. No Exercise (SMD, 95% CrI; 178 RCTs)",
+        "text": "Bayesian network meta-analysis comparing 12 combinations of load (H ≥80% 1RM, L <80% 1RM), sets (M = multiset, S = single-set), and weekly frequency (1, 2, ≥3x/wk) against non-exercise control (CTRL).",
+        "type": "meta",
+        "total": 5097,
+        "meta": {
+          "metric": "SMD vs. Control (95% CrI)",
+          "verdict": "Heavy Multiset 3x/wk #1",
+          "tone": "strong-agree",
+          "nullVal": 0,
+          "min": -1,
+          "max": 2.6,
+          "leftLabel": "← Worse",
+          "rightLabel": "Stronger →",
+          "studies": "178 RCTs (45% women)",
+          "design": "RCTs only (Bayesian NMA)",
+          "pubBias": "Threshold analysis robust",
+          "plainSummary": "All resistance training beats no exercise, with heavy (≥80% 1RM), multi-set, 3x/week training ranked #1 for maximal strength (SMD 1.60). Only single-set 1x/week crossed zero.",
+          "rows": [
+            {
+              "label": "HM3: ≥80% 1RM, multiset, 3x/wk (#1)",
+              "est": 1.6,
+              "lo": 1.38,
+              "hi": 1.82,
+              "dir": "good"
+            },
+            {
+              "label": "HS1: ≥80% 1RM, single-set, 1x/wk",
+              "est": 0.79,
+              "lo": -0.88,
+              "hi": 2.45,
+              "dir": "null"
+            },
+            {
+              "label": "LS1: <80% 1RM, single-set, 1x/wk",
+              "est": 0.75,
+              "lo": -0.16,
+              "hi": 1.68,
+              "dir": "null"
+            }
+          ]
+        }
+      },
+      {
+        "label": "Figure 3B · Muscle Hypertrophy Prescriptions vs. No Exercise (SMD, 95% CrI; 119 RCTs)",
+        "text": "Same Bayesian network meta-analysis framework evaluated for muscle hypertrophy outcomes across 119 RCTs (n = 3,364; 47% women).",
+        "type": "meta",
+        "total": 3364,
+        "meta": {
+          "metric": "SMD vs. Control (95% CrI)",
+          "verdict": "Multiset Drives Hypertrophy",
+          "tone": "agree",
+          "nullVal": 0,
+          "min": -0.7,
+          "max": 1.3,
+          "leftLabel": "← Worse",
+          "rightLabel": "More muscle growth →",
+          "studies": "119 RCTs (47% women)",
+          "design": "RCTs only (Bayesian NMA)",
+          "pubBias": "Threshold analysis robust",
+          "plainSummary": "Multiple sets mattered more than load alone for muscle growth: higher-load multiset 2x/week ranked #1 (SMD 0.66), while single-set and once-weekly protocols had wide intervals crossing zero.",
+          "rows": [
+            {
+              "label": "HM2: ≥80% 1RM, multiset, 2x/wk (#1)",
+              "est": 0.66,
+              "lo": 0.47,
+              "hi": 0.85,
+              "dir": "good"
+            },
+            {
+              "label": "HM1: ≥80% 1RM, multiset, 1x/wk",
+              "est": 0.4,
+              "lo": -0.35,
+              "hi": 1.17,
+              "dir": "null"
+            },
+            {
+              "label": "HS3: ≥80% 1RM, single-set, 3x/wk",
+              "est": 0.34,
+              "lo": -0.02,
+              "hi": 0.71,
+              "dir": "null"
+            },
+            {
+              "label": "HS2: ≥80% 1RM, single-set, 2x/wk",
+              "est": 0.1,
+              "lo": -0.57,
+              "hi": 0.8,
+              "dir": "null"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4142584/",
+    "title": "Meditation Programs for Psychological Stress & Well-Being: Meta-Analysis of 47 Active-Controlled RCTs",
+    "panel": "Psychiatry & Behavioral Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "source": "Goyal et al. (2014, JAMA Intern. Med., 47 RCTs, N = 3,320)",
+    "sourceType": "meta",
+    "date": "March 1, 2014",
+    "topics": [
+      "Meta-Analysis",
+      "Mindfulness"
+    ],
+    "questions": [
+      {
+        "label": "Mindfulness Meditation vs. Nonspecific Active Control (Effect Size SMD, 95% CI)",
+        "text": "Systematic review of 17,801 citations yielding 47 active-controlled RCTs (controlling for placebo/expectancy) in adult clinical populations. Positive values indicate improvement relative to active control.",
+        "type": "meta",
+        "total": 3320,
+        "meta": {
+          "metric": "Effect Size (SMD, 95% CI)",
+          "verdict": "Small-to-Moderate Benefits",
+          "tone": "agree",
+          "nullVal": 0,
+          "min": -0.1,
+          "max": 0.75,
+          "leftLabel": "← Worse",
+          "rightLabel": "Improvement vs. active control →",
+          "studies": "47 active-controlled RCTs",
+          "design": "RCTs w/ active controls",
+          "pubBias": "4-domain SOE graded",
+          "heterogeneity": "Moderate SOE (anx/dep/pain)",
+          "plainSummary": "Mindfulness gives small-to-moderate relief for anxiety, depression, and pain over active placebo — no better than drugs, exercise, or CBT — and low or insufficient evidence for mood, attention, sleep, or weight.",
+          "rows": [
+            {
+              "label": "Anxiety — 8 weeks (Mod. SOE)",
+              "est": 0.38,
+              "lo": 0.12,
+              "hi": 0.64,
+              "dir": "good"
+            },
+            {
+              "label": "Pain (Mod. SOE)",
+              "est": 0.33,
+              "lo": 0.03,
+              "hi": 0.62,
+              "dir": "good"
+            },
+            {
+              "label": "Depression — 8 weeks (Mod. SOE)",
+              "est": 0.3,
+              "lo": 0,
+              "hi": 0.59,
+              "dir": "null"
+            },
+            {
+              "label": "Depression — 3–6 months (Mod. SOE)",
+              "est": 0.23,
+              "lo": 0.05,
+              "hi": 0.42,
+              "dir": "good"
+            },
+            {
+              "label": "Anxiety — 3–6 months (Mod. SOE)",
+              "est": 0.22,
+              "lo": 0.02,
+              "hi": 0.43,
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7992110/",
+    "title": "Spanking and Child Outcomes: Meta-Analysis of 75 Studies & 111 Effect Sizes (N = 160,927 Children)",
+    "panel": "Psychiatry & Behavioral Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "source": "Gershoff & Grogan-Kaylor (2016, J. Fam. Psychol., 111 Effects, N = 160,927)",
+    "sourceType": "meta",
+    "date": "June 1, 2016",
+    "topics": [
+      "Meta-Analysis",
+      "Child Development"
+    ],
+    "questions": [
+      {
+        "label": "Summary Across 17 Child Outcome Domains (111 Unique Effect Sizes)",
+        "text": "Does spanking improve child behavior or carry detrimental risks distinct from physical abuse?",
+        "type": "evidence",
+        "total": 160927,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Significant detrimental domains",
+          "scoreText": "13 of 17 harmful (0 beneficial)",
+          "verdict": "Consistent Harm Linked",
+          "tone": "disagree",
+          "summary": "13 of 17 mean effect sizes significantly linked spanking to worse child outcomes. Effects did not substantially differ from physical abuse or by study design.",
+          "metaRight": "111 effects · N = 160,927"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8356344/",
+    "title": "Body-Worn Cameras' Effects on Police Officers & Citizen Behavior (30 Experimental/QE Studies)",
+    "panel": "Criminology & Policing Meta-Analyses (Campbell)",
+    "discipline": "Sociology, Criminology & Anthropology",
+    "source": "Lum et al. (2020, Campbell Systematic Reviews, 30 Studies / 116 Effects)",
+    "sourceType": "meta",
+    "date": "September 9, 2020",
+    "topics": [
+      "Meta-Analysis",
+      "Policing"
+    ],
+    "questions": [
+      {
+        "label": "Table 5 · Overall Mean % Change With Body-Worn Cameras (RIRR, 95% CI)",
+        "text": "Inverse-variance weighted random-effects Campbell review of 30 independent RCT and quasi-experimental evaluations comparing officers wearing BWCs to officers without BWCs.",
+        "type": "meta",
+        "total": 30,
+        "meta": {
+          "metric": "Mean % Change (95% CI)",
+          "verdict": "Complaints −16.6% · Force n.s.",
+          "tone": "mixed",
+          "nullVal": 0,
+          "min": -45,
+          "max": 45,
+          "fmt": "pct",
+          "leftLabel": "← Reduction with BWCs",
+          "rightLabel": "Increase with BWCs →",
+          "studies": "30 studies (116 effects)",
+          "design": "RCTs & quasi-experimental",
+          "pubBias": "Sensitivity checks reported",
+          "heterogeneity": "High on force & arrests",
+          "plainSummary": "Cameras reliably lower citizen complaints (−16.6%), but average effects on officer use of force (−6.8%), arrests (−3.9%), stops, and officer assaults all cross zero — cameras alone do not uniformly shift police behavior.",
+          "rows": [
+            {
+              "label": "Citizen complaints (k=22)",
+              "est": -16.6,
+              "lo": -30,
+              "hi": -0.7,
+              "dir": "good"
+            },
+            {
+              "label": "Officer use of force (k=26)",
+              "est": -6.8,
+              "lo": -19.5,
+              "hi": 7.9,
+              "dir": "null"
+            },
+            {
+              "label": "Traffic stops / tickets (k=5)",
+              "est": -5,
+              "lo": -33.1,
+              "hi": 34.8,
+              "dir": "null"
+            },
+            {
+              "label": "Arrests (k=13)",
+              "est": -3.9,
+              "lo": -12.7,
+              "hi": 5.8,
+              "dir": "null"
+            },
+            {
+              "label": "Dispatched calls for service (k=6)",
+              "est": 2.6,
+              "lo": -3,
+              "hi": 8.6,
+              "dir": "null"
+            },
+            {
+              "label": "Officer-initiated calls (k=8)",
+              "est": 3.8,
+              "lo": -5.2,
+              "hi": 13.5,
+              "dir": "null"
+            },
+            {
+              "label": "Assaults/resistance on officers (k=15)",
+              "est": 15.9,
+              "lo": -4.9,
+              "hi": 41.3,
+              "dir": "null"
+            }
+          ]
+        }
+      },
+      {
+        "label": "Table 14 · Implementation Fidelity Moderator on Use of Force (% Change, 95% CI)",
+        "text": "Use-of-force impact stratified by whether agencies strictly enforced activation rules (high vs. unsure vs. low fidelity; Q_between = 11.32, p = 0.003).",
+        "type": "meta",
+        "total": 26,
+        "meta": {
+          "metric": "Mean % Change (95% CI)",
+          "verdict": "High Fidelity: −29.2% Force",
+          "tone": "agree",
+          "nullVal": 0,
+          "min": -55,
+          "max": 55,
+          "fmt": "pct",
+          "leftLabel": "← Fewer force incidents",
+          "rightLabel": "More force incidents →",
+          "studies": "k = 26 force tests",
+          "design": "Moderator subgroup",
+          "heterogeneity": "Q_between p = 0.003",
+          "plainSummary": "Policy execution matters hugely: when officers had little discretion and high compliance, use of force dropped 29.2%. Low-fidelity deployments trended in the opposite direction (+20.1%, n.s.).",
+          "rows": [
+            {
+              "label": "High fidelity / restricted discretion (k=5)",
+              "est": -29.2,
+              "lo": -46.4,
+              "hi": -6.5,
+              "dir": "good"
+            },
+            {
+              "label": "Unsure fidelity (k=11)",
+              "est": -17.1,
+              "lo": -32.8,
+              "hi": 2.2,
+              "dir": "null"
+            },
+            {
+              "label": "Low fidelity (k=10)",
+              "est": 20.1,
+              "lo": -1.4,
+              "hi": 46.2,
+              "dir": "null"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8356500/",
+    "title": "Hot Spots Policing of Small Geographic Areas Effects on Crime (65 Studies, 78 Tests)",
+    "panel": "Criminology & Policing Meta-Analyses (Campbell)",
+    "discipline": "Sociology, Criminology & Anthropology",
+    "source": "Braga et al. (2019, Campbell Systematic Reviews, 65 Studies / 78 Tests)",
+    "sourceType": "meta",
+    "date": "September 1, 2019",
+    "topics": [
+      "Meta-Analysis",
+      "Policing"
+    ],
+    "questions": [
+      {
+        "label": "Figure 2, Figure 9, Figure 10 & Table 5 · Crime-Reduction Effect Sizes (Standardized Mean Diff.)",
+        "text": "Random-effects Campbell review of focused police interventions at micro-geographic crime hot spots (27 RCTs, 38 quasi-experiments; 62 of 78 tests reported noteworthy reductions). Positive values favor crime reduction.",
+        "type": "meta",
+        "total": 73,
+        "meta": {
+          "metric": "SMD (95% CI where reported)",
+          "verdict": "Small Reliable Crime Drop",
+          "tone": "strong-agree",
+          "nullVal": 0,
+          "min": -0.05,
+          "max": 0.28,
+          "leftLabel": "← Backfire",
+          "rightLabel": "Crime reduction →",
+          "studies": "65 studies (73 main tests)",
+          "design": "27 RCTs / 38 QE",
+          "pubBias": "Trim-and-fill: +0.103",
+          "heterogeneity": "All crime types p < 0.05",
+          "plainSummary": "Focusing police on tiny high-crime places modestly cuts crime (+0.132; +0.103 after trim-and-fill bias adjustment). Problem-oriented policing (+0.164) outperforms extra traditional patrol (+0.108), with largest gains on drug offenses (+0.244).",
+          "rows": [
+            {
+              "label": "Overall random-effects mean (k=73)",
+              "est": 0.132,
+              "lo": 0.097,
+              "hi": 0.165,
+              "dir": "good"
+            },
+            {
+              "label": "Trim-and-fill bias-adjusted (+11 imputed)",
+              "est": 0.103,
+              "lo": 0.067,
+              "hi": 0.138,
+              "dir": "good"
+            },
+            {
+              "label": "Problem-oriented policing (POP, p<.001)",
+              "est": 0.164,
+              "dir": "good",
+              "valText": "+0.164 (point)"
+            },
+            {
+              "label": "Increased traditional patrol (p<.001)",
+              "est": 0.108,
+              "dir": "good",
+              "valText": "+0.108 (point)"
+            },
+            {
+              "label": "Drug offenses (k=10, p<.05)",
+              "est": 0.244,
+              "dir": "good",
+              "valText": "+0.244 (point)"
+            },
+            {
+              "label": "Disorder offenses (k=15, p<.05)",
+              "est": 0.161,
+              "dir": "good",
+              "valText": "+0.161 (point)"
+            },
+            {
+              "label": "Property crimes (k=26, p<.05)",
+              "est": 0.124,
+              "dir": "good",
+              "valText": "+0.124 (point)"
+            },
+            {
+              "label": "Violent crimes (k=44, p<.05)",
+              "est": 0.102,
+              "dir": "good",
+              "valText": "+0.102 (point)"
+            }
+          ]
+        }
+      },
+      {
+        "label": "Figure 6 · Adjacent-Area Diffusion vs. Displacement (40 Tests)",
+        "text": "Do hot-spots crackdowns merely push crime around the corner (displacement), or do crime-control benefits spill over into nearby blocks (diffusion)?",
+        "type": "categorical",
+        "total": 40,
+        "options": [
+          {
+            "label": "Diffusion of crime-control benefits (29/40)",
+            "pct": 72.5
+          },
+          {
+            "label": "Crime displacement (11/40)",
+            "pct": 27.5
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11099057/",
+    "title": "Ex-Post Effectiveness of Carbon Pricing Across 21 Global Schemes (80 Causal Studies, 483 Effect Sizes)",
+    "panel": "Climate & Energy Policy Meta-Analyses",
+    "discipline": "Engineering, Energy & Climate Policy",
+    "source": "Döbbeling-Hildebrandt et al. (2024, Nat. Commun., 80 Studies / 483 Effects)",
+    "sourceType": "meta",
+    "date": "May 16, 2024",
+    "topics": [
+      "Meta-Analysis",
+      "Carbon Pricing"
+    ],
+    "questions": [
+      {
+        "label": "Figure 1 · Emissions Reductions After Introducing Carbon Pricing (% Change, 95% CI)",
+        "text": "Machine-learning-assisted systematic review screening 16,748 studies to synthesize 80 causal ex-post evaluations (483 effect sizes) across 21 enacted carbon tax and cap-and-trade schemes globally. 17 of 21 schemes achieved statistically significant reductions.",
+        "type": "meta",
+        "total": 483,
+        "meta": {
+          "metric": "Emissions % Change (95% CI)",
+          "verdict": "17/21 Schemes Cut Emissions",
+          "tone": "strong-agree",
+          "nullVal": 0,
+          "min": -18,
+          "max": 2,
+          "fmt": "pct",
+          "leftLabel": "← Emissions reduction",
+          "rightLabel": "Increase →",
+          "studies": "80 causal studies (483 effects)",
+          "design": "Quasi-experimental ex-post",
+          "pubBias": "Corrected: −6.8% [−8.1, −5.6]",
+          "heterogeneity": "17/21 schemes significant",
+          "plainSummary": "Real-world carbon taxes and cap-and-trade cut emissions immediately by 5% to 21% across 17 of 21 evaluated schemes (−4% to −15% after publication-bias correction; pooled high-power mean −6.8%).",
+          "rows": [
+            {
+              "label": "8 Chinese pilot ETS (46 studies)",
+              "est": -13.1,
+              "lo": -15.2,
+              "hi": -11.1,
+              "dir": "good"
+            },
+            {
+              "label": "Overall unadjusted mean (21 schemes)",
+              "est": -10.4,
+              "dir": "good",
+              "valText": "−10.4% (point)"
+            },
+            {
+              "label": "EU ETS (13 studies)",
+              "est": -7.3,
+              "lo": -10.5,
+              "hi": -4,
+              "dir": "good"
+            },
+            {
+              "label": "Bias-adjusted high-power mean (~30% subset)",
+              "est": -6.8,
+              "lo": -8.1,
+              "hi": -5.6,
+              "dir": "good"
+            },
+            {
+              "label": "British Columbia carbon tax (7 studies)",
+              "est": -5.4,
+              "lo": -9.6,
+              "hi": -1.2,
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "url": "https://wiiw.ac.at/do-corporate-tax-cuts-boost-economic-growth-dlp-5821.pdf",
+    "title": "Do Corporate Tax Cuts Boost Economic Growth? Meta-Regression Analysis of 42 Studies (441 Estimates)",
+    "panel": "Macroeconomic Meta-Analyses",
+    "discipline": "Economics",
+    "source": "Gechert & Heimberger (2022, EER / wiiw WP 201, 42 Studies / 441 Estimates)",
+    "sourceType": "meta",
+    "date": "August 1, 2022",
+    "topics": [
+      "Meta-Analysis",
+      "Tax Policy"
+    ],
+    "questions": [
+      {
+        "label": "Meta-Regression Publication-Bias Test · Corporate Income Taxes & GDP Growth",
+        "text": "After correcting for publication selection bias across 441 empirical estimates from 42 primary studies, do corporate tax cuts reliably boost GDP growth?",
+        "type": "evidence",
+        "total": 441,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Bias-adjusted growth effect",
+          "scoreText": "Zero effect cannot be rejected",
+          "verdict": "Zero Effect After Fix",
+          "tone": "mixed",
+          "summary": "Strong publication bias favors growth-enhancing tax-cut results. After bias correction, the average effect on GDP growth cannot be distinguished from zero.",
+          "metaRight": "42 studies · 441 estimates"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31873200/",
+    "title": "Comparing Meta-Analyses and Preregistered Multiple-Laboratory Replication Projects (15 Pairs)",
+    "panel": "Replicability & Metascience Audits",
+    "discipline": "Physics & Natural Sciences",
+    "source": "Kvarven, Strømland & Johannesson (2020, Nat. Hum. Behav., 15 Pairs)",
+    "sourceType": "meta",
+    "date": "April 1, 2020",
+    "topics": [
+      "Meta-Analysis",
+      "Replicability"
+    ],
+    "questions": [
+      {
+        "label": "Meta-Analysis vs. Multi-Lab Replication Divergence (15 Matched Pairs)",
+        "text": "How often did published psychology meta-analyses significantly disagree with bias-free, preregistered multi-lab replications on the exact same topic? Meta-analytic effect sizes averaged nearly 3× larger, and three statistical bias-correction methods failed to close the gap.",
+        "type": "categorical",
+        "total": 15,
+        "options": [
+          {
+            "label": "Meta-analysis differed significantly (12/15 pairs)",
+            "pct": 80
+          },
+          {
+            "label": "No significant difference (3/15 pairs)",
+            "pct": 20
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26315443/",
+    "title": "Estimating the Reproducibility of Psychological Science (100 Direct Replications)",
+    "panel": "Replicability & Metascience Audits",
+    "discipline": "Psychology & Behavioral Science",
+    "source": "Open Science Collaboration (2015, Science, 100 High-Powered Replications)",
+    "sourceType": "meta",
+    "date": "August 28, 2015",
+    "topics": [
+      "Meta-Analysis",
+      "Replicability"
+    ],
+    "questions": [
+      {
+        "label": "Replicability Benchmarks Across 100 Replicated Psychology Studies (%)",
+        "text": "High-powered replications of 100 experimental and correlational studies from three leading psychology journals using original materials where available.",
+        "type": "rating",
+        "total": 100,
+        "rating": {
+          "min": 0,
+          "max": 100,
+          "mean": 56.2,
+          "unipolar": true,
+          "compactGroups": true,
+          "minLabel": "0%",
+          "maxLabel": "100%",
+          "badgeLabel": "36% Significant · 50% Effect Size",
+          "footerLabel": "Key reproducibility benchmarks (k = 100 psychology studies)",
+          "groups": [
+            {
+              "label": "Original studies statistically significant",
+              "mean": 97
+            },
+            {
+              "label": "Combined original + replication significant",
+              "mean": 68
+            },
+            {
+              "label": "Mean replication magnitude vs. original",
+              "mean": 50
+            },
+            {
+              "label": "Original effect inside replication 95% CI",
+              "mean": 47
+            },
+            {
+              "label": "Subjectively rated replicated",
+              "mean": 39
+            },
+            {
+              "label": "Replications statistically significant",
+              "mean": 36
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31346273/",
+    "title": "Evaluating the Replicability of Social Science Experiments in Nature and Science (2010–2015, 21 Studies)",
+    "panel": "Replicability & Metascience Audits",
+    "discipline": "Physics & Natural Sciences",
+    "source": "Camerer et al. (2018, Nat. Hum. Behav., 21 High-Powered Replications)",
+    "sourceType": "meta",
+    "date": "August 27, 2018",
+    "topics": [
+      "Meta-Analysis",
+      "Replicability"
+    ],
+    "questions": [
+      {
+        "label": "Replicability Benchmarks Across 21 Nature & Science Experiments (%)",
+        "text": "Preregistered replications (average sample size ~5× larger than originals) of 21 systematically selected social-science experiments published in Nature and Science between 2010 and 2015.",
+        "type": "rating",
+        "total": 21,
+        "rating": {
+          "min": 0,
+          "max": 100,
+          "mean": 62.5,
+          "unipolar": true,
+          "compactGroups": true,
+          "minLabel": "0%",
+          "maxLabel": "100%",
+          "badgeLabel": "62% Replicated · 50% Effect Size",
+          "footerLabel": "Benchmarks across 21 Nature/Science replications (5× sample size)",
+          "groups": [
+            {
+              "label": "Relative effect size of true positives",
+              "mean": 71
+            },
+            {
+              "label": "Bayesian estimated true-positive rate",
+              "mean": 67
+            },
+            {
+              "label": "Significant same-direction replication (13/21)",
+              "mean": 62
+            },
+            {
+              "label": "Mean replication effect size vs. original",
+              "mean": 50
+            }
+          ]
+        }
       }
     ]
   }
