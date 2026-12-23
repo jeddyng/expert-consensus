@@ -147843,5 +147843,1531 @@
         "plainSummary": "Yes on average—lowering tuition raised marginal students’ log wages by 0.125 and cut smoking by 0.131. Still, the authors note graduating college is not the right payoff for everyone."
       }
     ]
+  },
+  {
+    "title": "Presidential Greatness Project 2024: APSA Scholars Rate All 45 U.S. Presidents (N = 154)",
+    "panel": "Presidential Greatness Project (APSA)",
+    "discipline": "Political Science & IR",
+    "sourceType": "academic",
+    "date": "February 18, 2024",
+    "topics": [
+      "US Presidency",
+      "History",
+      "Partisanship"
+    ],
+    "source": "Rottinghaus & Vaughn (2024, Presidential Greatness Project White Paper, N = 154 APSA Scholars)",
+    "cohort": "APSA presidential scholars (N = 154; 95 Dem, 15 Rep, 44 Ind)",
+    "url": "https://qzg.wvf.mybluehost.me/wp-content/uploads/2024/05/Presidential-Greatness-White-Paper-2024.pdf",
+    "questions": [
+      {
+        "label": "Overall Greatness Score (0–100) · All 45 U.S. Presidents (Table 1)",
+        "text": "Average greatness ratings from 154 APSA Presidents & Executive Politics Section scholars (0 = failure, 50 = average, 100 = great; fielded Nov–Dec 2023). Lincoln leads (93.87), followed by FDR (90.83) and Washington (90.32). Biggest 2015→2024 movers: Obama (+9 to #7), Grant (+9 to #17), Jackson (−12 to #21), Coolidge (−7 to #34).",
+        "plainQ": "How do political scientists rank all 45 US presidents from best to worst on a 0 to 100 scale?",
+        "type": "rating",
+        "total": 154,
+        "rating": {
+          "mean": 52.89,
+          "min": 0,
+          "max": 100,
+          "mid": 50,
+          "minLabel": "0 = Failure",
+          "midLabel": "50 = Average",
+          "maxLabel": "100 = Great",
+          "maj": "Mean 52.9 / 100",
+          "groups": [
+            {
+              "label": "#1 Abraham Lincoln",
+              "mean": 93.87
+            },
+            {
+              "label": "#2 Franklin D. Roosevelt",
+              "mean": 90.83
+            },
+            {
+              "label": "#3 George Washington",
+              "mean": 90.32
+            },
+            {
+              "label": "#4 Theodore Roosevelt",
+              "mean": 78.58
+            },
+            {
+              "label": "#5 Thomas Jefferson",
+              "mean": 77.53
+            },
+            {
+              "label": "#6 Harry S. Truman",
+              "mean": 75.34
+            },
+            {
+              "label": "#7 Barack Obama",
+              "mean": 73.8
+            },
+            {
+              "label": "#8 Dwight D. Eisenhower",
+              "mean": 73.73
+            },
+            {
+              "label": "#9 Lyndon B. Johnson",
+              "mean": 72.86
+            },
+            {
+              "label": "#10 John F. Kennedy",
+              "mean": 68.37
+            },
+            {
+              "label": "#11 James Madison",
+              "mean": 67.16
+            },
+            {
+              "label": "#12 Bill Clinton",
+              "mean": 66.42
+            },
+            {
+              "label": "#13 John Adams",
+              "mean": 62.66
+            },
+            {
+              "label": "#14 Joe Biden",
+              "mean": 62.66
+            },
+            {
+              "label": "#15 Woodrow Wilson",
+              "mean": 61.8
+            },
+            {
+              "label": "#16 Ronald Reagan",
+              "mean": 61.62
+            },
+            {
+              "label": "#17 Ulysses S. Grant",
+              "mean": 60.93
+            },
+            {
+              "label": "#18 James Monroe",
+              "mean": 60.15
+            },
+            {
+              "label": "#19 George H.W. Bush",
+              "mean": 58.54
+            },
+            {
+              "label": "#20 John Quincy Adams",
+              "mean": 55.41
+            },
+            {
+              "label": "#21 Andrew Jackson",
+              "mean": 54.7
+            },
+            {
+              "label": "#22 Jimmy Carter",
+              "mean": 54.26
+            },
+            {
+              "label": "#23 William H. Taft",
+              "mean": 51.67
+            },
+            {
+              "label": "#24 William McKinley",
+              "mean": 51.23
+            },
+            {
+              "label": "#25 James K. Polk",
+              "mean": 49.83
+            },
+            {
+              "label": "#26 Grover Cleveland",
+              "mean": 48.31
+            },
+            {
+              "label": "#27 Gerald Ford",
+              "mean": 46.09
+            },
+            {
+              "label": "#28 Martin Van Buren",
+              "mean": 45.46
+            },
+            {
+              "label": "#29 Rutherford B. Hayes",
+              "mean": 41.15
+            },
+            {
+              "label": "#30 James A. Garfield",
+              "mean": 40.98
+            },
+            {
+              "label": "#31 Benjamin Harrison",
+              "mean": 40.64
+            },
+            {
+              "label": "#32 George W. Bush",
+              "mean": 40.43
+            },
+            {
+              "label": "#33 Chester A. Arthur",
+              "mean": 39.61
+            },
+            {
+              "label": "#34 Calvin Coolidge",
+              "mean": 39.38
+            },
+            {
+              "label": "#35 Richard Nixon",
+              "mean": 36.41
+            },
+            {
+              "label": "#36 Herbert Hoover",
+              "mean": 34.08
+            },
+            {
+              "label": "#37 John Tyler",
+              "mean": 32.99
+            },
+            {
+              "label": "#38 Zachary Taylor",
+              "mean": 32.97
+            },
+            {
+              "label": "#39 Millard Fillmore",
+              "mean": 30.33
+            },
+            {
+              "label": "#40 Warren G. Harding",
+              "mean": 27.76
+            },
+            {
+              "label": "#41 William Henry Harrison",
+              "mean": 26.01
+            },
+            {
+              "label": "#42 Franklin Pierce",
+              "mean": 24.6
+            },
+            {
+              "label": "#43 Andrew Johnson",
+              "mean": 21.56
+            },
+            {
+              "label": "#44 James Buchanan",
+              "mean": 16.71
+            },
+            {
+              "label": "#45 Donald Trump",
+              "mean": 10.92
+            }
+          ]
+        },
+        "plainSummary": "Lincoln (93.9), FDR (90.8), and Washington (90.3) top all 45 presidents. Trump (10.9), Buchanan (16.7), and Andrew Johnson (21.6) rank at the bottom. Obama and Grant jumped 9 spots since 2015, while Jackson fell 12."
+      },
+      {
+        "label": "Partisan Scholar Splits · Democrat vs. Republican Ratings (Table 3) & Mt. Rushmore",
+        "text": "Democratic (n=95) vs. Republican (n=15) scholar ratings (0–100): Lincoln 94.73 Dem vs 94.31 Rep; Washington 90.19 vs 96.94; FDR 93.13 vs 86.75; Obama 77.57 vs 61.56; Reagan 58.64 vs 80.56; Biden 66.88 vs 47.69; Buchanan 16.33 vs 14.50; Trump 6.66 vs 31.38. Next on Mt. Rushmore: FDR 65.4%, Obama 11%, Eisenhower/Madison/JFK 4% each.",
+        "plainQ": "Do Democratic and Republican political scientists agree on the best and worst presidents?",
+        "type": "evidence",
+        "total": 154,
+        "evidence": {
+          "display": "verdict",
+          "tone": "mixed",
+          "metric": "Table 3 Partisan Gaps (0–100)",
+          "scoreText": "Agree on Top 3 · Sharp Split on Recent",
+          "metaRight": "95 Dem vs. 15 Rep scholars",
+          "summary": "Dem and Rep scholars agree on Lincoln (94.7 vs 94.3) and Buchanan (16.3 vs 14.5), but split ~20–25 pts on Reagan, Biden, and Trump (6.7 vs 31.4)."
+        },
+        "plainSummary": "Both sides rate Lincoln, Washington, and FDR at the top and Buchanan near the bottom. They split by about 20 to 25 points on Reagan (58.6 Dem vs. 80.6 Rep), Biden (66.9 vs. 47.7), and Trump (6.7 vs. 31.4)."
+      }
+    ]
+  },
+  {
+    "title": "Siena College 2022 Presidential Experts Survey: 20-Attribute Historical Rankings (N = 141)",
+    "panel": "Siena College Presidential Experts",
+    "discipline": "Political Science & IR",
+    "sourceType": "academic",
+    "date": "June 22, 2022",
+    "topics": [
+      "US Presidency",
+      "History",
+      "Leadership"
+    ],
+    "source": "Siena College Research Institute (2022 Presidential Experts Survey, Final Ranking PDF)",
+    "cohort": "historians & political scientists (Siena 2022)",
+    "url": "https://web.archive.org/web/20230707003510if_/https://scri.siena.edu/wp-content/uploads/2022/06/PDF-Ranking-FINAL-REAL.pdf",
+    "questions": [
+      {
+        "label": "2022 Top 10 Presidents · Ordinal Ranks Across 20 Leadership Attributes",
+        "text": "Siena ranks 45 presidents across 20 equal-weighted categories (1–5 scale, published as ordinal ranks 1–45): #1 FDR (up from #2 in 2018; #1 economy, leadership, foreign policy), #2 Lincoln (#1 in 10 of 20 categories incl. integrity, intelligence, communication), #3 Washington (#1 luck, appointments), #4 T. Roosevelt, #5 Jefferson, #6 Eisenhower, #7 Truman, #8 LBJ (first Top 10, up from #16), #9 JFK, #10 Madison.",
+        "plainQ": "Which 10 US presidents ranked highest across 20 leadership categories in Siena’s 2022 survey?",
+        "type": "evidence",
+        "total": 141,
+        "evidence": {
+          "display": "verdict",
+          "tone": "strong-agree",
+          "metric": "Siena 2022 Top 10 Overall",
+          "scoreText": "#1 FDR · #2 Lincoln · #3 Washington",
+          "metaRight": "LBJ enters Top 10 (#16→#8)",
+          "summary": "Top 10: FDR (#1), Lincoln (#2, leads 10/20 categories), Washington (#3), TR, Jefferson, Eisenhower, Truman, LBJ (#8, up from #16), JFK, Madison."
+        },
+        "plainSummary": "FDR took #1 overall, followed by Lincoln (#2, #1 in half of all 20 traits) and Washington (#3). Lyndon B. Johnson jumped from #16 to #8 to enter the Top 10 for the first time."
+      },
+      {
+        "label": "Bottom Tier & Long-Run Reappraisal Movers (1982–2022)",
+        "text": "Bottom rankings: #41 Pierce, #42 Harding, #43 Trump (#45 integrity, intelligence, background, foreign policy), #44 Buchanan (#45 overall ability, risk-taking, domestic), #45 Andrew Johnson (last in 7 of 20 categories). Notable movers: Grant rose #36 (1982) → #21 (2022); Obama rose #17 (2018) → #11 (2022); Jackson fell #9 (1990) → #23 (2022); Reagan fell #13 → #18; Biden debuted #19.",
+        "plainQ": "Who ranked at the bottom in Siena 2022, and which presidents rose or fell most over time?",
+        "type": "evidence",
+        "total": 141,
+        "evidence": {
+          "display": "verdict",
+          "tone": "mixed",
+          "metric": "Bottom Ranks & Movers (1982–2022)",
+          "scoreText": "Grant #36→#21 · Jackson #9→#23",
+          "metaRight": "#43 Trump · #44 Buchanan · #45 A. Johnson",
+          "summary": "Bottom 3: Trump (#43), Buchanan (#44), and Andrew Johnson (#45). Grant climbed 15 spots since 1982, while Jackson dropped 14 spots since 1990."
+        },
+        "plainSummary": "Andrew Johnson (#45), Buchanan (#44), and Trump (#43) finished last. Over four decades, Grant climbed 15 spots (#36 to #21) while Jackson fell 14 spots (#9 to #23)."
+      }
+    ]
+  },
+  {
+    "title": "ArchaeoGLOBE Project: Global Archaeological Consensus on Early Human Land Use (N = 255 Archaeologists, 146 Regions)",
+    "panel": "ArchaeoGLOBE Archaeologists (Science)",
+    "discipline": "Sociology, Criminology & Anthropology",
+    "sourceType": "academic",
+    "consensusShift": true,
+    "date": "August 30, 2019",
+    "topics": [
+      "Archaeology",
+      "Anthropocene",
+      "Land Use"
+    ],
+    "source": "Stephens et al. (2019, Science, 365:897–902, doi:10.1126/science.aax1192; 711 Assessments)",
+    "cohort": "global archaeologists (N = 255 across 146 regions)",
+    "url": "https://faculty.washington.edu/bmarwick/PDFs/Stephens-et-al-2019-10.1126-science.aax1192.pdf",
+    "questions": [
+      {
+        "label": "Share of 146 Global Regions With Active Land-Use Practices by 3,000 yr B.P. (1000 BCE)",
+        "text": "Percentage of 146 global regions (excluding Antarctica) rated by 255 archaeologists (711 regional questionnaires) for major land-use modes by 3,000 years ago (1000 BCE), plus intensive agriculture by 2,000 yr B.P. (0 CE).",
+        "plainQ": "By 3,000 years ago (1000 BCE), how much of Earth’s regions already had farming, herding, or reduced foraging?",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 255,
+        "options": [
+          {
+            "label": "Foraging reduced below widespread (≤20% land) by 3,000 BP",
+            "pct": 63
+          },
+          {
+            "label": "Extensive agriculture common+ (≥1% land) by 3,000 BP (75/146)",
+            "pct": 51.4
+          },
+          {
+            "label": "Intensive agriculture common+ by 2,000 BP (65/146)",
+            "pct": 44.5
+          },
+          {
+            "label": "Pastoralism common+ (≥1% land) by 3,000 BP (64/146)",
+            "pct": 43.8
+          },
+          {
+            "label": "Widespread foraging (>20% land) remaining at 3,000 BP",
+            "pct": 37
+          }
+        ],
+        "plainSummary": "By 1000 BCE, over half of Earth’s regions (51%) practiced shifting farming and 44% practiced herding. Foraging was no longer widespread in 63% of regions."
+      },
+      {
+        "label": "Challenge to HYDE 3.2 Models · Earlier Anthropogenic Land Transformation",
+        "text": "Across 130 regions making up modern agricultural land (>1% crop area in HYDE at 2000 CE): 69 regions (53.1%; 54% of global crop area) reached common (≥1%) agriculture earlier than HYDE 3.2 estimated (21.8% of crop area >1,000 years earlier). At widespread (≥20%) scale, >67 regions (56% of crop area) were earlier than HYDE (22.0% >1,000 years earlier).",
+        "plainQ": "Do archaeologists think humans transformed Earth’s land much earlier than standard climate-model maps assumed?",
+        "type": "evidence",
+        "total": 255,
+        "evidence": {
+          "display": "verdict",
+          "tone": "strong-agree",
+          "metric": "ArchaeoGLOBE vs. HYDE 3.2",
+          "scoreText": "54%–56% of Crop Area Earlier (>21% >1,000 yr)",
+          "metaRight": "130 agricultural regions · Science 2019",
+          "summary": "Compared with HYDE 3.2 models, archaeologists place farming onset earlier across 54%–56% of modern crop area (~22% over 1,000 years earlier)."
+        },
+        "plainSummary": "Yes. Across 54% to 56% of today’s farmland area, archaeologists found farming began earlier than the standard HYDE map assumed—often more than 1,000 years earlier."
+      }
+    ]
+  },
+  {
+    "title": "World Management Survey (WMS): Structured Management Across 34 Countries & Firm/Hospital Outcomes",
+    "panel": "World Management Survey (LSE / Stanford)",
+    "discipline": "Business, Finance & Accounting",
+    "sourceType": "clearinghouse",
+    "date": "June 1, 2016",
+    "topics": [
+      "Management",
+      "Productivity",
+      "Healthcare Quality"
+    ],
+    "source": "Bloom, Sadun & Van Reenen (LSE CEP DP1433, 15,489 Interviews; & DP1500, 1,960 Hospitals)",
+    "cohort": "manufacturing firm & hospital interviews (34 countries, DP1433)",
+    "url": "https://cep.lse.ac.uk/pubs/download/dp1433.pdf",
+    "questions": [
+      {
+        "label": "Mean Structured Management Score (1–5 Scale) · 20 Major Countries (DP1433 Figure 1)",
+        "text": "Double-blind interview scores across 18 core management practices (operations monitoring, targets, and people incentives; 1 = worst, 5 = best) from 15,489 manufacturing interviews across 11,383 firms.",
+        "plainQ": "Which countries run factories with the strongest day-to-day management practices?",
+        "type": "rating",
+        "total": 15489,
+        "rating": {
+          "mean": 2.86,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1 = Unstructured",
+          "midLabel": "3 = Moderate",
+          "maxLabel": "5 = Best practice",
+          "maj": "US 3.31 #1",
+          "groups": [
+            {
+              "label": "United States",
+              "mean": 3.308
+            },
+            {
+              "label": "Japan",
+              "mean": 3.23
+            },
+            {
+              "label": "Germany",
+              "mean": 3.21
+            },
+            {
+              "label": "Sweden",
+              "mean": 3.188
+            },
+            {
+              "label": "Canada",
+              "mean": 3.142
+            },
+            {
+              "label": "Great Britain",
+              "mean": 3.033
+            },
+            {
+              "label": "France",
+              "mean": 3.015
+            },
+            {
+              "label": "Australia",
+              "mean": 2.997
+            },
+            {
+              "label": "Italy",
+              "mean": 2.978
+            },
+            {
+              "label": "Mexico",
+              "mean": 2.899
+            },
+            {
+              "label": "Poland",
+              "mean": 2.887
+            },
+            {
+              "label": "Singapore",
+              "mean": 2.861
+            },
+            {
+              "label": "New Zealand",
+              "mean": 2.851
+            },
+            {
+              "label": "Spain",
+              "mean": 2.748
+            },
+            {
+              "label": "Greece",
+              "mean": 2.72
+            },
+            {
+              "label": "China",
+              "mean": 2.712
+            },
+            {
+              "label": "Brazil",
+              "mean": 2.684
+            },
+            {
+              "label": "India",
+              "mean": 2.611
+            },
+            {
+              "label": "Nigeria",
+              "mean": 2.516
+            },
+            {
+              "label": "Mozambique (lowest)",
+              "mean": 2.027
+            }
+          ]
+        },
+        "plainSummary": "The US (3.31), Japan (3.23), Germany (3.21), and Sweden (3.19) lead structured management. Developing economies trail sharply, down to Mozambique (2.03)."
+      },
+      {
+        "label": "Performance Effects per +1 SD Management · TFP, Profit, Growth & Hospital Mortality",
+        "text": "Each +1 SD higher management score links to +0.102*** Olley-Pakes TFP (~10%; +0.316 raw log value added), +0.989*** pp ROCE, +4.0 pp 5-year sales growth, and +0.6 pp survival, explaining ~30% of cross-country TFP gaps vs. the US (DP1433 Table 3). Across 478 hospitals (DP1500 Table 3; 1,960 interviews in 9 countries), +1 SD management cuts 30-day risk-adjusted heart-attack (AMI) mortality by −0.188 to −0.223 SD.",
+        "plainQ": "Does better management actually boost factory profits, national productivity, and hospital survival?",
+        "type": "evidence",
+        "total": 15489,
+        "evidence": {
+          "display": "verdict",
+          "tone": "strong-agree",
+          "metric": "Per +1 SD Management Score",
+          "scoreText": "+10% TFP · −0.19 to −0.22 SD AMI Deaths",
+          "metaRight": "DP1433 (15,489) · DP1500 (1,960 hospitals)",
+          "summary": "+1 SD management links to ~10% higher TFP, +4 pp 5-yr sales growth, ~30% of cross-country TFP gaps, and 0.19–0.22 SD lower heart-attack mortality."
+        },
+        "plainSummary": "Yes. Better management links to ~10% higher productivity, faster sales growth, and ~30% of productivity gaps between countries. Better-managed hospitals also had significantly fewer heart-attack deaths."
+      }
+    ]
+  },
+  {
+    "title": "Revised Academic Consensus Definition of Terrorism (3 Consultation Rounds, 260 Definitions)",
+    "panel": "Terrorism Consensus Panel (Schmid)",
+    "discipline": "Political Science & IR",
+    "sourceType": "academic",
+    "date": "May 1, 2012",
+    "topics": [
+      "Terrorism",
+      "Political Violence",
+      "Definitions"
+    ],
+    "source": "Schmid (2011/2012, Perspectives on Terrorism, 6(2):158–159; Routledge Handbook)",
+    "cohort": "terrorism scholars & practitioners (3 consultation rounds)",
+    "url": "https://sgsnow.wordpress.com/wp-content/uploads/2020/11/schmid-revised-definition.pdf",
+    "questions": [
+      {
+        "label": "Core Consensus Criteria · Fear-Generating Political Violence & Victim ≠ Target",
+        "text": "Synthesizing 260 prior definitions through three rounds of consultations among academics and counter-terrorism professionals, Schmid’s 12-point revised consensus defines terrorism as both a doctrine and conspiratorial practice of calculated, fear-generating political violence without legal/moral restraints—where direct victims (usually civilians/non-combatants) serve as message generators to intimidate wider audiences and coerce conflict parties, usually within a serial campaign.",
+        "plainQ": "How do terrorism scholars distinguish terrorism from ordinary crime or assassination?",
+        "type": "evidence",
+        "total": 0,
+        "evidence": {
+          "display": "verdict",
+          "tone": "strong-agree",
+          "metric": "12-Element Consensus Definition",
+          "scoreText": "Civilian Victims · Wider Fear · Political Aim",
+          "metaRight": "3 consultation rounds · 260 definitions",
+          "summary": "Terrorism targets civilians/non-combatants as message generators to spread fear, coerce wider audiences, and advance political aims in a campaign."
+        },
+        "plainSummary": "Unlike ordinary crime or assassination, terrorism hurts civilians mainly to send a message of fear to a wider public and pressure leaders for political goals."
+      },
+      {
+        "label": "Contexts & Perpetrators · Non-State, Transnational & State Repression",
+        "text": "The consensus covers three contexts: (i) illegal state repression, (ii) propagandistic agitation by non-state actors in peacetime or outside conflict zones, and (iii) illicit irregular-warfare tactics. Perpetrators can include individuals, small groups, diffuse transnational networks, or state and state-sponsored clandestine agents (death squads, hit teams).",
+        "plainQ": "Does the academic consensus limit terrorism to non-state groups, or can states commit it too?",
+        "type": "evidence",
+        "total": 0,
+        "evidence": {
+          "display": "verdict",
+          "tone": "agree",
+          "metric": "Scope of Actors & Contexts",
+          "scoreText": "3 Contexts · Non-State & State Actors",
+          "metaRight": "Schmid 2011/2012 Consensus",
+          "summary": "Includes three contexts: illegal state repression, peacetime non-state violence, and illicit irregular-warfare tactics by state or non-state actors."
+        },
+        "plainSummary": "It covers both non-state groups and states. Scholars include illegal state repression, peacetime attacks, and unlawful irregular-warfare tactics."
+      }
+    ]
+  },
+  {
+    "title": "Poland — Panel Ekonomistów „Rzeczpospolitej”: Defense Financing, Fuel Subsidies & Health Contributions (2026)",
+    "panel": "Poland (Panel Ekonomistów „Rzeczpospolitej”)",
+    "discipline": "Economics",
+    "sourceType": "academic",
+    "date": "August 10, 2026",
+    "topics": [
+      "Poland",
+      "Fiscal Policy",
+      "Defense Spending"
+    ],
+    "source": "Panel Ekonomistów „Rzeczpospolitej” (via money.pl, interia.pl & rynekzdrowia.pl, 2026)",
+    "cohort": "Polish economists (Panel Ekonomistów „Rzeczpospolitej”)",
+    "url": "https://www.money.pl/finanse/rezerwy-zlota-na-zbrojenia-ekonomisci-sceptyczni-7263105975363808a.html",
+    "questions": [
+      {
+        "label": "NBP Gold Profits for Defense Spending (Mar 2026, N = 17)",
+        "text": "Poland’s central bank (NBP) should realize profits from rising gold-reserve values to support Poland’s defense spending.",
+        "plainQ": "Should Poland’s central bank cash in gains from its gold reserves to pay for defense?",
+        "type": "categorical",
+        "total": 17,
+        "options": [
+          {
+            "label": "Disagree (12/17)",
+            "pct": 70.6
+          },
+          {
+            "label": "Undecided / Other (4/17)",
+            "pct": 23.5
+          },
+          {
+            "label": "Agree (1/17)",
+            "pct": 5.9
+          }
+        ],
+        "plainSummary": "71% of Polish economists (12 of 17) oppose tapping central-bank gold profits for defense. Only 6% (1 of 17) agree."
+      },
+      {
+        "label": "EU SAFE vs. \"Polski SAFE 0%\" Defense Financing (Mar 2026, N = 15)",
+        "text": "Which mechanism is the better solution for financing Poland’s defense spending?",
+        "plainQ": "Which defense-funding plan do Polish economists prefer: the EU SAFE program or a domestic 0% version?",
+        "type": "categorical",
+        "total": 15,
+        "options": [
+          {
+            "label": "EU SAFE (14/15)",
+            "pct": 93.3
+          },
+          {
+            "label": "Other / Undecided (1/15)",
+            "pct": 6.7
+          },
+          {
+            "label": "Polski SAFE 0% (0/15)",
+            "pct": 0
+          }
+        ],
+        "plainSummary": "93% (14 of 15) backed the EU SAFE mechanism, and zero backed the domestic \"Polski SAFE 0%\" proposal."
+      },
+      {
+        "label": "End \"Ceny Paliwa Niżej\" (CPN) Fuel Subsidy Program (May 2026, N = 18)",
+        "text": "Should the government end the CPN fuel price-cap/tax-cut program (~1.6B PLN/month) rather than extending it?",
+        "plainQ": "Should Poland stop its temporary fuel subsidy program?",
+        "type": "categorical",
+        "total": 18,
+        "options": [
+          {
+            "label": "End CPN / Agree (11/18)",
+            "pct": 61.1
+          },
+          {
+            "label": "Continue / Disagree (4/18)",
+            "pct": 22.2
+          },
+          {
+            "label": "Undecided (3/18)",
+            "pct": 16.7
+          }
+        ],
+        "plainSummary": "61% (11 of 18) say end the fuel subsidy program because it is too costly. 22% want to keep it."
+      },
+      {
+        "label": "Progressive Income-Linked Health Contribution (Aug 2026, N = 16)",
+        "text": "Should Poland introduce a progressive health-insurance contribution tied to income, regardless of employment or business tax form?",
+        "plainQ": "Should Poland charge a higher percentage health-insurance fee on higher incomes across all work types?",
+        "type": "categorical",
+        "total": 16,
+        "options": [
+          {
+            "label": "Agree (7/16)",
+            "pct": 43.8
+          },
+          {
+            "label": "Disagree (7/16)",
+            "pct": 43.8
+          },
+          {
+            "label": "Undecided / No stance (2/16)",
+            "pct": 12.5
+          }
+        ],
+        "plainSummary": "Polish economists split evenly: 7 agree (44%), 7 disagree (44%), and 2 are undecided (13%)."
+      }
+    ]
+  },
+  {
+    "title": "National Tax Association Economists on Tax Policy: 1934 vs. 1994 vs. 2013 & U.S. Public Gaps",
+    "panel": "National Tax Association Economists (Slemrod)",
+    "discipline": "Economics",
+    "sourceType": "academic",
+    "consensusShift": true,
+    "date": "March 1, 1995",
+    "topics": [
+      "Tax Policy",
+      "Corporate Tax",
+      "Redistribution"
+    ],
+    "source": "Slemrod (1995, National Tax Journal, 48(1):121–147, N = 503) & Lim, Slemrod & Wilking (2014)",
+    "cohort": "National Tax Association economists (1994 N = 503; 1934 N = 52)",
+    "url": "https://web.archive.org/web/20190429021611id_/https://www.ntanet.org/NTJ/48/1/ntj-v48n01p121-47-professional-opinions-about-tax.pdf",
+    "questions": [
+      {
+        "label": "Income vs. Consumption Taxes · % Yes (1994 vs. 1934 & 2013 vs. Public)",
+        "text": "Share of National Tax Association economists supporting income- and consumption-tax proposals (% Yes among Yes/No voters; 1994 N = 503 vs. 1934 N = 52 senior public-finance professors). In 2013 follow-up (Lim, Slemrod & Wilking 2014): extending sales tax to services hit 85% among economists vs. 17% public; top marginal rate ≥50% was 18% economists vs. 17% public.",
+        "plainQ": "How did US tax economists’ views on income and sales taxes shift from 1934 to 1994 and 2013?",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 503,
+        "options": [
+          {
+            "label": "State retail sales tax (1994; 1934: 12%)",
+            "pct": 91
+          },
+          {
+            "label": "Graduated personal income tax (1994; 1934: 100%)",
+            "pct": 80
+          },
+          {
+            "label": "Extend sales tax to services (1994; 2013: 85% vs 17% public)",
+            "pct": 77
+          },
+          {
+            "label": "Sales taxes are regressive (1994)",
+            "pct": 77
+          },
+          {
+            "label": "Replace much/all income tax with VAT (1994)",
+            "pct": 36
+          },
+          {
+            "label": "Flat-rate income tax (1994)",
+            "pct": 28
+          },
+          {
+            "label": "Top marginal income tax rate ≥50% (1994; 2013: 18%)",
+            "pct": 13
+          },
+          {
+            "label": "Higher tax rate on unearned/capital income (1994; 1934: 66%)",
+            "pct": 7
+          }
+        ],
+        "plainSummary": "Most backed graduated income taxes (80%) and taxing services (77% in 1994; 85% in 2013 vs. 17% public). Support for higher rates on investment income plunged from 66% (1934) to 7% (1994)."
+      },
+      {
+        "label": "Corporate Tax, Incidence, Capital Gains & Wealth Taxes (1994 % Yes)",
+        "text": "Share of NTA economists answering Yes on corporate tax burden, integration, capital gains, estate/gift, and wealth taxation (1934 baselines: net corporate tax 98%, inheritance tax 92%, gift tax 90%).",
+        "plainQ": "Who do US tax economists think really pays corporate taxes, and which capital taxes do they support?",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 503,
+        "options": [
+          {
+            "label": "Corporate taxes largely passed to workers & consumers",
+            "pct": 75
+          },
+          {
+            "label": "Integrate corporate & personal income taxes",
+            "pct": 72
+          },
+          {
+            "label": "Federal inheritance tax (1934: 92%)",
+            "pct": 72
+          },
+          {
+            "label": "Gift tax (1934: 90%)",
+            "pct": 71
+          },
+          {
+            "label": "Net corporate income tax (1934: 98%)",
+            "pct": 70
+          },
+          {
+            "label": "Full inflation indexing of capital income",
+            "pct": 70
+          },
+          {
+            "label": "Tax real realized cap gains as ordinary income",
+            "pct": 65
+          },
+          {
+            "label": "Annual wealth tax",
+            "pct": 59
+          }
+        ],
+        "plainSummary": "75% said corporate taxes are largely passed to workers and consumers. About 7 in 10 backed inheritance taxes, gift taxes, and combining corporate and personal taxes."
+      },
+      {
+        "label": "Redistribution, NIT, Deficits & Mortgage Deduction (1994 & 2013 vs. Public)",
+        "text": "Core equity, macro, and compliance propositions (% Yes). In Lim, Slemrod & Wilking (2014): 85% of tax economists said redistribution is a legitimate role (vs. 25% of the public), and a majority favored eliminating the mortgage-interest deduction (vs. 90% of the public favoring keeping it).",
+        "plainQ": "Where do US tax economists clash most sharply with ordinary voters?",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 503,
+        "options": [
+          {
+            "label": "Compliance & administrative costs matter",
+            "pct": 98
+          },
+          {
+            "label": "Free trade with incidental tariffs (1934: 64%)",
+            "pct": 91
+          },
+          {
+            "label": "Large federal deficits harm the economy",
+            "pct": 89
+          },
+          {
+            "label": "Negative income tax (NIT)",
+            "pct": 71
+          },
+          {
+            "label": "Redistribution is a legitimate role (2013: 85% vs 25% public)",
+            "pct": 68
+          },
+          {
+            "label": "Lower marginal rates raise work effort",
+            "pct": 57
+          },
+          {
+            "label": "Keep mortgage interest deductible (53% oppose)",
+            "pct": 47
+          }
+        ],
+        "plainSummary": "Tax economists overwhelmingly endorse free trade (91%), deficit caution (89%), and a negative income tax (71%). By 2013, 85% backed redistribution (vs. 25% public) and most opposed the mortgage deduction."
+      }
+    ]
+  },
+  {
+    "title": "Voting-Theory Specialists Rate 18 Electoral Rules: \"And the Loser Is... Plurality Voting\" (N = 22)",
+    "panel": "Voting-Theory Specialists (Laslier)",
+    "discipline": "Political Science & IR",
+    "sourceType": "academic",
+    "date": "April 26, 2011",
+    "topics": [
+      "Voting Systems",
+      "Social Choice",
+      "Electoral Reform"
+    ],
+    "source": "Laslier (2012, Electoral Systems / Chateau du Baffy Workshop Table 2, N = 22 Experts)",
+    "cohort": "social-choice & voting-theory specialists (N = 22)",
+    "url": "https://rangevoting.net/assets/documents/DuBaffy2010_Laslier.pdf",
+    "questions": [
+      {
+        "label": "Approval Votes Across 18 Single-Winner Voting Rules (Table 2, Out of 22 Experts)",
+        "text": "Twenty-two voting-theory specialists (1 abstained; avg 3.55 approvals/ballot) voted by Approval Voting on 18 single-winner electoral rules at the 2010 Chateau du Baffy workshop in Normandy. Approval Voting was the sole rule crossing 50% (15/22), while Plurality / First-Past-the-Post received zero votes (0/22).",
+        "plainQ": "When voting-theory mathematicians pick the best voting system, which wins and how does ordinary pick-one voting do?",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 22,
+        "options": [
+          {
+            "label": "Approval Voting (15/22)",
+            "pct": 68.2
+          },
+          {
+            "label": "Alternative Vote / IRV / Hare (10/22)",
+            "pct": 45.5
+          },
+          {
+            "label": "Copeland (9/22)",
+            "pct": 40.9
+          },
+          {
+            "label": "Kemeny (8/22)",
+            "pct": 36.4
+          },
+          {
+            "label": "Two-Round Majority Runoff (6/22)",
+            "pct": 27.3
+          },
+          {
+            "label": "Coombs (6/22)",
+            "pct": 27.3
+          },
+          {
+            "label": "Simpson / Minimax (5/22)",
+            "pct": 22.7
+          },
+          {
+            "label": "Majority Judgment (5/22)",
+            "pct": 22.7
+          },
+          {
+            "label": "Borda Count (4/22)",
+            "pct": 18.2
+          },
+          {
+            "label": "Black (3/22)",
+            "pct": 13.6
+          },
+          {
+            "label": "Range / Score Voting (2/22)",
+            "pct": 9.1
+          },
+          {
+            "label": "Plurality / First-Past-the-Post (0/22)",
+            "pct": 0
+          }
+        ],
+        "plainSummary": "Approval Voting won easily with 15 of 22 votes (68%), followed by IRV (46%) and Copeland (41%). Ordinary pick-one Plurality voting got zero votes (0 of 22)."
+      }
+    ]
+  },
+  {
+    "title": "Gender & Economic Policy Views Among U.S. AEA Economists (N = 143)",
+    "panel": "AEA Gender & Economic Policy (May et al.)",
+    "discipline": "Economics",
+    "sourceType": "academic",
+    "date": "April 1, 2014",
+    "topics": [
+      "Gender Gap",
+      "Redistribution",
+      "Minimum Wage"
+    ],
+    "source": "May, McGarvey & Whaples (2014, Contemporary Economic Policy, Tables 5–7, N = 143 AEA Members)",
+    "cohort": "AEA male & female economists (65 women, 78 men)",
+    "url": "https://www.semanticscholar.org/paper/ARE-DISAGREEMENTS-AMONG-MALE-AND-FEMALE-ECONOMISTS-May-McGarvey/315a9bcf0c03f52c6118fcb5be48296639075284",
+    "questions": [
+      {
+        "label": "Table 6 · Income Distribution, Minimum Wage, Taxes & Mandates (Female vs. Male, 1–5)",
+        "text": "Adjusted mean scores (1 = Strongly Disagree to 5 = Strongly Agree, controlling for PhD decade and sector) plus binary % gaps (Table 6, N = 115): More equal US income distribution (F 73% vs M 41% agree); Minimum wage raises unskilled unemployment (F 38% vs M 12% disagree); Link trade to labor standards (F 52% vs M 22% agree); Employer health mandate (F 47% vs M 16% agree); More progressive taxes (F 83% vs M 41%).",
+        "plainQ": "Do male and female economists disagree about taxes, minimum wage, and inequality even with the same training?",
+        "type": "rating",
+        "total": 115,
+        "rating": {
+          "mean": 3.16,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1 = Strongly Disagree",
+          "midLabel": "3 = Neutral",
+          "maxLabel": "5 = Strongly Agree",
+          "maj": "Large Gender Gaps",
+          "groups": [
+            {
+              "label": "More equal income (Female)",
+              "mean": 3.86
+            },
+            {
+              "label": "More equal income (Male)",
+              "mean": 3.14
+            },
+            {
+              "label": "Min wage raises unemployment (Female)",
+              "mean": 2.91
+            },
+            {
+              "label": "Min wage raises unemployment (Male)",
+              "mean": 3.85
+            },
+            {
+              "label": "Link trade to labor standards (Female)",
+              "mean": 3.34
+            },
+            {
+              "label": "Link trade to labor standards (Male)",
+              "mean": 2.41
+            },
+            {
+              "label": "Employer health mandate (Female)",
+              "mean": 3.31
+            },
+            {
+              "label": "Employer health mandate (Male)",
+              "mean": 2.39
+            }
+          ]
+        },
+        "plainSummary": "Yes—even with similar PhD vintages and jobs. Female economists are much more likely to favor redistribution (73% vs. 41%) and progressive taxes (83% vs. 41%), and less likely to say minimum wages kill jobs."
+      },
+      {
+        "label": "Table 5 · Regulation, Vouchers, Wal-Mart & Core Methodology (Female vs. Male, 1–5)",
+        "text": "No significant gender gap appeared on core economic methodology (Group 1, n.s.). On market interventions (Table 5, N = 122), female economists disagreed more with \"US excessive regulation\" (62% vs 41%), education vouchers (40% vs 13%), and Wal-Mart net benefits (22% vs 8%).",
+        "plainQ": "Do male and female economists agree on basic economic methods, and split mainly on market regulation?",
+        "type": "rating",
+        "total": 122,
+        "rating": {
+          "mean": 3.19,
+          "min": 1,
+          "max": 5,
+          "mid": 3,
+          "minLabel": "1 = Strongly Disagree",
+          "midLabel": "3 = Neutral",
+          "maxLabel": "5 = Strongly Agree",
+          "maj": "Policy Gap Only",
+          "groups": [
+            {
+              "label": "US excessive regulation (Female)",
+              "mean": 2.38
+            },
+            {
+              "label": "US excessive regulation (Male)",
+              "mean": 2.93
+            },
+            {
+              "label": "Education vouchers (Female)",
+              "mean": 2.99
+            },
+            {
+              "label": "Education vouchers (Male)",
+              "mean": 3.75
+            },
+            {
+              "label": "Wal-Mart benefits > costs (Female)",
+              "mean": 3.3
+            },
+            {
+              "label": "Wal-Mart benefits > costs (Male)",
+              "mean": 4.07
+            }
+          ]
+        },
+        "plainSummary": "Both groups share core economic methods. Gaps widen on policy: men favor school vouchers (3.75 vs. 2.99) and Wal-Mart’s net benefits (4.07 vs. 3.30) more than women."
+      },
+      {
+        "label": "Table 7 · Gender Wage Gap & Economics Faculty Opportunities (Female vs. Male)",
+        "text": "Largest gaps of the entire survey: Wage gap explained by human capital/choices (disagree: F 74% vs M 23%; mean F 2.22 vs M 3.46); Equal job opportunities exist (disagree: F 58% vs M 16%; mean 2.55 vs 3.62); Economics faculty opportunities favor men (F 76% vs M 21%; mean 2.04 vs 3.13); Graduate education favors men (F 52% vs M 15%).",
+        "plainQ": "How differently do male and female economists view the gender wage gap and fairness in economics?",
+        "type": "evidence",
+        "total": 122,
+        "evidence": {
+          "display": "verdict",
+          "tone": "mixed",
+          "metric": "Table 7 Largest Gender Splits",
+          "scoreText": "30–55 pp Gaps Across All 4 Items",
+          "metaRight": "N = 122 AEA economists",
+          "summary": "74% of women (vs. 23% men) reject that choices explain the wage gap. 76% of women (vs. 21% men) say economics faculty hiring favors men."
+        },
+        "plainSummary": "These were the biggest gaps in the study. 74% of female economists (vs. 23% of men) reject that personal choices explain the wage gap, and 76% (vs. 21%) say economics favors men."
+      }
+    ]
+  },
+  {
+    "title": "Cross-Country Capital Structure Choice: Survey of 87 European CFOs Across 16 Countries",
+    "panel": "Corporate Financial Executives (Graham et al.)",
+    "discipline": "Business, Finance & Accounting",
+    "sourceType": "practitioner",
+    "date": "December 1, 2004",
+    "topics": [
+      "Capital Structure",
+      "Corporate Finance",
+      "CFO Survey"
+    ],
+    "source": "Bancel & Mittoo (2004, Financial Management, 33(4):103–132, Tables III–V, N = 87 European CFOs)",
+    "cohort": "European corporate CFOs across 16 countries (N = 87)",
+    "url": "https://www.semanticscholar.org/paper/Cross-Country-Determinants-of-Capital-Structure-A-Bancel-Mittoo/bb4e7efca80338f07c0d993f8151cb61846b5c07",
+    "questions": [
+      {
+        "label": "Table III · Top Debt-Policy Determinants (% Important / Very Important, 0–4 Scale)",
+        "text": "Share of European CFOs rating each factor 3 or 4 (\"important or very important\") in choosing corporate debt levels and maturity (US Graham & Harvey comparison for financial flexibility: 59.38%).",
+        "plainQ": "What matters most to European CFOs when deciding how much debt a company should carry?",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 87,
+        "options": [
+          {
+            "label": "Financial flexibility (US: 59.4%)",
+            "pct": 90.8
+          },
+          {
+            "label": "Match debt maturity to asset life",
+            "pct": 77
+          },
+          {
+            "label": "Credit rating",
+            "pct": 73.2
+          },
+          {
+            "label": "Minimize WACC",
+            "pct": 69.8
+          },
+          {
+            "label": "Long-term debt against bad times",
+            "pct": 69.8
+          },
+          {
+            "label": "Interest tax shield",
+            "pct": 58.1
+          },
+          {
+            "label": "Earnings / cash-flow volatility",
+            "pct": 50
+          },
+          {
+            "label": "Bankruptcy / distress costs",
+            "pct": 31
+          }
+        ],
+        "plainSummary": "Financial flexibility topped European CFO priorities at 91% (far above 59% in the US), followed by matching debt length to assets (77%) and credit ratings (73%)."
+      },
+      {
+        "label": "Tables IV–V · Common Stock & Convertible Issuance Drivers (% Important)",
+        "text": "Share of European CFOs rating each factor important or very important when issuing common equity or convertible bonds.",
+        "plainQ": "What drives European CFOs when issuing new stock or convertible bonds?",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 87,
+        "options": [
+          {
+            "label": "EPS dilution",
+            "pct": 66
+          },
+          {
+            "label": "Target debt-to-equity ratio",
+            "pct": 59.3
+          },
+          {
+            "label": "High recent stock price",
+            "pct": 59.3
+          },
+          {
+            "label": "Convertibles as delayed common stock",
+            "pct": 57.1
+          },
+          {
+            "label": "Market under/overvaluation",
+            "pct": 53.7
+          }
+        ],
+        "plainSummary": "Two-thirds of European CFOs worry most about diluting earnings per share (66%). Nearly 60% time issuance around a high stock price or target debt ratio."
+      }
+    ]
+  },
+  {
+    "title": "IPO Pricing, Bidding & Allocation: Survey of 57 European Institutional Investors (2,017 IPOs/yr)",
+    "panel": "Investment Bankers & IPO Practitioners",
+    "discipline": "Business, Finance & Accounting",
+    "sourceType": "practitioner",
+    "date": "April 1, 2009",
+    "topics": [
+      "IPOs",
+      "Bookbuilding",
+      "Institutional Investors"
+    ],
+    "source": "Jenkinson & Jones (2009, Review of Financial Studies, 22(4):1477–1506, N = 57 Investors / 49 Firms)",
+    "cohort": "European institutional IPO investors (N = 57 across 49 firms)",
+    "url": "https://repec.udesa.edu.ar/pub/Finanzas/Journals/Review%20of%20Financial%20Studies/2009/Vol.%2022%20Issue%204/37335602.pdf",
+    "questions": [
+      {
+        "label": "Table 4 · Order Type in Hot (Well-Subscribed) vs. Weak (Poorly Subscribed) IPOs",
+        "text": "Among 57 fund managers, CIOs, analysts, and dealers assessing ~2,017 IPOs per year (median 20/yr): in well-subscribed IPOs, 46% submit strike bids (price-insensitive), 45% limit bids, and 9% step bids. In poorly subscribed IPOs, bids swing to 7% strike, 80% limit, and 13% step. Overall, 71% bid below true valuation and 74% widen discounts on weak deals.",
+        "plainQ": "Do big institutional investors change how they bid when an IPO is hot versus weak?",
+        "type": "evidence",
+        "total": 57,
+        "evidence": {
+          "display": "verdict",
+          "tone": "strong-agree",
+          "metric": "Table 4 Bidding Shift",
+          "scoreText": "46%→7% Strike · 71% Bid Below Value",
+          "metaRight": "N = 57 investors · ~2,017 IPOs/yr",
+          "summary": "In weak IPOs, limit bids jump from 45% to 80% (strike drops 46%→7%). 71% set limit bids below true valuation and 74% widen discounts."
+        },
+        "plainSummary": "Yes. On weak IPOs, 80% switch to strict price-limit bids (up from 45%). Most investors (71%) bid below what they think the stock is worth."
+      },
+      {
+        "label": "Figure 4 · What Actually Wins IPO Allocations & Value of Roadshows",
+        "text": "Rated allocation drivers: brokerage business with the bookrunner ranked #1 (z ≈ +0.78), ahead of large fund size (+0.68), long-term investor (+0.57), and frequent subscriber (+0.34). Only 25% always build independent valuation models (19% never do), and nearly 80% say sell-side meetings/roadshows have little or no valuation impact.",
+        "plainQ": "What actually gets a fund manager shares in a hot IPO—brokerage fees or good research?",
+        "type": "evidence",
+        "total": 57,
+        "evidence": {
+          "display": "verdict",
+          "tone": "agree",
+          "metric": "IPO Allocation Drivers",
+          "scoreText": "#1 Brokerage Business (+0.78 z)",
+          "metaRight": "~80%: roadshows have low impact",
+          "summary": "Brokerage commissions to the lead bank ranked #1 for winning allocations, ahead of fund size. Nearly 80% say roadshows add little valuation insight."
+        },
+        "plainSummary": "Paying trading commissions to the lead bank ranked #1 for winning IPO shares, beating long-term holding or fund size. Almost 80% say management roadshows add little value."
+      }
+    ]
+  },
+  {
+    "title": "Incentivized Resume Rating (IRR): Employer Preferences & Hiring Bias Without Deception (N = 158 Employers)",
+    "panel": "Higher Education & Labor Economics Audits",
+    "discipline": "Economics",
+    "sourceType": "clearinghouse",
+    "date": "December 1, 2019",
+    "topics": [
+      "Hiring",
+      "Discrimination",
+      "Internships"
+    ],
+    "source": "Kessler, Low & Sullivan (2019, AER; Wharton WP Nov 2018, 72 Penn + 86 Pitt Employers)",
+    "cohort": "real recruiting employers (72 Penn, 86 Pitt; 6,320 ratings)",
+    "url": "https://faculty.wharton.upenn.edu/wp-content/uploads/2018/09/KesslerLowSullivan.pdf",
+    "questions": [
+      {
+        "label": "Human Capital Signals · Penn (2,880 Ratings, 1–10 Scale) & Pitt Replication (3,440)",
+        "text": "Using non-deceptive Incentivized Resume Rating (employers evaluate hypothetical résumés to be matched with real seniors): at Penn (N = 72, 2,880 ratings), GPA (+2.195*** per point), Top Internship (+0.902***, ~0.5 GPA pts), Second Internship (+0.463***), Wharton (+0.416***), and Engineering (+0.387***) drove interest, while Work-for-Money (+0.149) and Technical Skills (−0.068) were null. At Pitt (N = 86, 3,440), gains concentrated in target majors.",
+        "plainQ": "When real recruiters rate college résumés, what moves the needle most—GPA, internships, or listed skills?",
+        "type": "evidence",
+        "total": 158,
+        "evidence": {
+          "display": "verdict",
+          "tone": "strong-agree",
+          "metric": "Penn IRR Interest (1–10 Scale)",
+          "scoreText": "GPA +2.20 · Top Intern +0.90 · Skills −0.07",
+          "metaRight": "72 Penn + 86 Pitt employers",
+          "summary": "GPA (+2.20) and a top internship (+0.90, ~0.5 GPA pts) dominated recruiter interest. Unrelated paid work (+0.15) and listed skills (−0.07) were null."
+        },
+        "plainSummary": "GPA (+2.20 per point) and a top internship (+0.90, worth half a GPA point) mattered most. Listing technical skills alone (−0.07) or paid side jobs (+0.15) did not help at Penn."
+      },
+      {
+        "label": "Race & Gender Bias · Zero in Humanities/SocSci vs. Large Penalty in STEM & Fatigue",
+        "text": "At Penn, the overall \"Not a White Male\" rating gap was null (−0.117, n.s.) and zero in Humanities/Social Sciences (−0.011), but large and significant in STEM (−0.399* to −0.516***, ~0.25 GPA points or up to 10 pp callback gap), driven by White women (−0.545** to −0.612**) and non-White men (−0.507* to −0.567*). Fatigue amplified bias in the second half of rating blocks (−0.385**), and top internships yielded less boost (−0.367**).",
+        "plainQ": "Did recruiters show race or gender bias in non-deceptive résumé tests—and where?",
+        "type": "evidence",
+        "total": 158,
+        "evidence": {
+          "display": "verdict",
+          "tone": "mixed",
+          "metric": "Not-a-White-Male Gap (1–10 Scale)",
+          "scoreText": "Null Overall · STEM −0.40 to −0.52 (10 pp)",
+          "metaRight": "Fatigue gap: −0.39 late in block",
+          "summary": "Overall bias was null (−0.12) and zero in humanities (−0.01), but STEM penalized women and minorities (−0.40 to −0.52), worsening with rater fatigue."
+        },
+        "plainSummary": "There was no gap overall or in humanities/social science roles. In STEM roles, women and non-White men scored 0.40 to 0.52 points lower—worth roughly 0.25 GPA points—especially late in review sessions."
+      }
+    ]
+  },
+  {
+    "title": "Toward a Consensus on Dyslexia: Multinational Delphi Study (JCPP 2025, N = 58 Experts)",
+    "panel": "Dyslexia Delphi Consensus (JCPP 2025)",
+    "discipline": "Psychology & Behavioral Science",
+    "sourceType": "academic",
+    "date": "February 24, 2025",
+    "topics": [
+      "Dyslexia",
+      "Learning Disorders",
+      "Education"
+    ],
+    "source": "Carroll, Holden, Kirby, Thompson, Snowling et al. (2025, JCPP, PMC12198935 & OSF R1/R2)",
+    "cohort": "dyslexia academics, psychologists & educators (N = 58 R1, 57 R2)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12198935/",
+    "questions": [
+      {
+        "label": "Accepted Consensus Definition Statements (≥80% Cutoff; 42 Statements Accepted)",
+        "text": "Expert agreement (strongly + somewhat agree) on the nine core Table 2 definition statements from OSF Round 1/Round 2 reports (58 experts R1, 57 R2; 44% academics, 27% specialist teachers, 9% educational psychologists).",
+        "plainQ": "What core facts about dyslexia did at least 80% of dyslexia experts agree on in 2025?",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 58,
+        "options": [
+          {
+            "label": "Multiple genetic & environmental influences (trajectory)",
+            "pct": 100
+          },
+          {
+            "label": "Exists on a continuum of severity",
+            "pct": 98
+          },
+          {
+            "label": "Processing difficulties affecting reading & spelling",
+            "pct": 93
+          },
+          {
+            "label": "Working memory, speed & orthography contribute",
+            "pct": 91
+          },
+          {
+            "label": "Literacy weak vs. age, teaching & other skills",
+            "pct": 89
+          },
+          {
+            "label": "Can affect math, comprehension & other languages",
+            "pct": 88
+          },
+          {
+            "label": "Fluency & spelling are key markers across ages",
+            "pct": 86
+          },
+          {
+            "label": "Phonological deficit common, not sole cause",
+            "pct": 86
+          },
+          {
+            "label": "Frequently co-occurs with ADHD, DLD, dyscalculia",
+            "pct": 84
+          }
+        ],
+        "plainSummary": "Experts strongly agree dyslexia is a continuum of reading and spelling difficulties shaped by genes and environment (93%–100%), often linked with ADHD or DLD (84%). Phonological deficits alone do not explain every case (86%)."
+      },
+      {
+        "label": "Common Myths & Rejected Claims (R1 / R2 % Agreement)",
+        "text": "Panel verdicts testing contested claims: Visual stress is NOT confined to dyslexia (94% agree; separate condition 85%; original causal link failed at 69%). Little evidence dyslexia gives creativity or visual-spatial advantages (82% agree). IQ-discrepancy alone is insufficient (79%). Rejected: \"Neurodiversity is a better term than dyslexia\" (11% agree, 70% disagree) and \"Poor visual attention causes dyslexia\" (35% agree, 40% disagree).",
+        "plainQ": "Do experts think dyslexia gives special creative gifts, is caused by visual stress, or should be renamed \"neurodiversity\"?",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 58,
+        "options": [
+          {
+            "label": "Visual stress is NOT confined to dyslexia",
+            "pct": 94
+          },
+          {
+            "label": "Little evidence for creativity/spatial advantage",
+            "pct": 82
+          },
+          {
+            "label": "IQ-discrepancy useful, NOT sufficient alone",
+            "pct": 79
+          },
+          {
+            "label": "Poor visual attention is a causal factor (rejected)",
+            "pct": 35
+          },
+          {
+            "label": "\"Neurodiversity\" better term than dyslexia (rejected)",
+            "pct": 11
+          }
+        ],
+        "plainSummary": "82% agree there is little proof dyslexia boosts creativity or visual-spatial talent. 94% say visual stress is not unique to dyslexia, and only 11% would replace the term with \"neurodiversity.\""
+      }
+    ]
+  },
+  {
+    "title": "Planetary Science Taxonomy Audit: Geophysical vs. Orbital-Clearing Definition of \"Planet\"",
+    "panel": "Planetary Science Taxonomy Audit (Metzger et al.)",
+    "discipline": "Physics & Natural Sciences",
+    "sourceType": "clearinghouse",
+    "date": "February 1, 2022",
+    "topics": [
+      "Astronomy",
+      "Pluto",
+      "Taxonomy"
+    ],
+    "source": "Metzger, Grundy, Sykes, Stern, Bell, Detelich, Runyon & Summers (2022, Icarus, arXiv:2110.15285)",
+    "cohort": "historical planetary-science bibliometric audit (1610–2021)",
+    "url": "https://arxiv.org/pdf/2110.15285",
+    "questions": [
+      {
+        "label": "Bibliometric Audit · \"Secondary Planets\" Drift & Modern Resurgence (149 Examples)",
+        "text": "Tracing 400 years of astronomy literature, Metzger et al. show scientists classified moons as \"secondary planets\" from Galileo (1610) to the 1920s. Usage decayed gradually (Gaussian R² = 0.9984) during the 1910–1955 planetary-science downturn (satellite papers fell 61%, 157/yr→62/yr), not from a scientific paradigm shift. Since 1960, planetary scientists used \"planet\" for moons in 149 documented examples.",
+        "plainQ": "Did planetary scientists abandon calling moons and Pluto \"planets\" because of new discoveries, or by gradual habit?",
+        "type": "evidence",
+        "total": 0,
+        "evidence": {
+          "display": "verdict",
+          "tone": "agree",
+          "metric": "400-Year Literature Audit",
+          "scoreText": "R² = 0.9984 Drift · 149 Modern Uses",
+          "metaRight": "Metzger et al. 2022 · Icarus",
+          "summary": "Moons dropped from \"secondary planets\" via gradual lexical drift (R² = 0.9984) during a 1910–1955 downturn, not new science. 149 modern uses persist."
+        },
+        "plainSummary": "By gradual habit during a quiet period in planetary science (1910–1955), not a scientific breakthrough. Since 1960, researchers still called moons \"planets\" in 149 published cases."
+      },
+      {
+        "label": "\"Earth as a Planet\" Test · Zero Mentions of Orbital Clearing",
+        "text": "Auditing the \"Earth as a Planet\" research literature and Caltech’s GE 11A planetary science syllabus (Tables 1–2), Metzger et al. found 0 mentions of orbital clearing—arguing geophysical roundness/complexity (not the IAU 2006 dynamical rule) is the concept planetary scientists actually use.",
+        "plainQ": "Do planetary scientists actually use the IAU’s \"cleared its orbit\" rule when teaching or writing about Earth?",
+        "type": "evidence",
+        "total": 0,
+        "evidence": {
+          "display": "verdict",
+          "tone": "disagree",
+          "metric": "Orbital-Clearing Mentions (Tables 1–2)",
+          "scoreText": "0 Mentions in Earth-as-Planet Literature",
+          "metaRight": "IAU 2006 rule vs. geophysical view",
+          "summary": "A review of \"Earth as a Planet\" literature and Caltech’s GE 11A syllabus found 0 mentions of orbital clearing, favoring geophysical taxonomy."
+        },
+        "plainSummary": "No. The audit found zero mentions of \"clearing its orbit\" in the checked \"Earth as a Planet\" literature or Caltech’s planetary-science syllabus."
+      }
+    ]
+  },
+  {
+    "title": "Intuitive Toxicology & Chemophobia: European Risk Assessors (N = 131) vs. Public (N = 965–5,631)",
+    "panel": "European Toxicologists vs. Public (ETH Zurich)",
+    "discipline": "Medicine, Health & Nutrition",
+    "sourceType": "academic",
+    "date": "October 1, 2024",
+    "topics": [
+      "Toxicology",
+      "Chemophobia",
+      "Risk Perception"
+    ],
+    "source": "Bearth, Roth, Wilks & Siegrist (2024, Risk Analysis, N=131 vs 965) & Siegrist & Bearth (2019, N=5,631)",
+    "cohort": "European human-health risk assessors (N = 131) vs. public (N = 965)",
+    "url": "https://www.research-collection.ethz.ch/server/api/core/bitstreams/279abb7b-4325-4190-bf0a-c45a9687e5fc/content",
+    "questions": [
+      {
+        "label": "Risk Assessors (N = 131) vs. Public (N = 965) · Trust in Toxicology Methods (% Agree)",
+        "text": "Share agreeing (+ strongly agreeing) on validity of toxicology testing methods (all differences p < 0.001, Bearth et al. 2024 Table 1): In vivo hazard ID (95% RA vs 59% Public); In vitro (90% vs 64%); In silico computer modeling (87% vs 37%); Chemical read-across (80% vs 36%); In vivo accurately describes human toxicity (68% vs 35%).",
+        "plainQ": "How differently do toxicology experts and the public trust lab, animal, and computer safety tests?",
+        "type": "rating",
+        "total": 1096,
+        "rating": {
+          "mean": 63.1,
+          "min": 0,
+          "max": 100,
+          "mid": 50,
+          "minLabel": "0% Agree",
+          "midLabel": "50%",
+          "maxLabel": "100% Agree",
+          "maj": "Experts Much Higher",
+          "groups": [
+            {
+              "label": "In vivo hazard ID (Experts)",
+              "mean": 95
+            },
+            {
+              "label": "In vivo hazard ID (Public)",
+              "mean": 59
+            },
+            {
+              "label": "In vitro hazard ID (Experts)",
+              "mean": 90
+            },
+            {
+              "label": "In vitro hazard ID (Public)",
+              "mean": 64
+            },
+            {
+              "label": "In silico modeling (Experts)",
+              "mean": 87
+            },
+            {
+              "label": "In silico modeling (Public)",
+              "mean": 37
+            },
+            {
+              "label": "Read-across transfer (Experts)",
+              "mean": 80
+            },
+            {
+              "label": "Read-across transfer (Public)",
+              "mean": 36
+            },
+            {
+              "label": "In vivo predicts humans (Experts)",
+              "mean": 68
+            },
+            {
+              "label": "In vivo predicts humans (Public)",
+              "mean": 35
+            }
+          ]
+        },
+        "plainSummary": "Toxicologists trust safety tests far more than the public does—especially computer modeling (87% vs. 37%) and read-across between similar chemicals (80% vs. 36%)."
+      },
+      {
+        "label": "8-Country Chemophobia Baseline (N = 5,631, Siegrist & Bearth 2019, Nature Chemistry)",
+        "text": "Pooled European consumer survey (~700 each in 8 countries: AT, FR, DE, IT, PL, SE, CH, UK) measuring fear of chemicals and basic dose-response knowledge.",
+        "plainQ": "How afraid are ordinary Europeans of \"chemicals,\" and do they understand that dose determines poison?",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 5631,
+        "options": [
+          {
+            "label": "Wrong: toxic synthetic chemical always harmful at any dose",
+            "pct": 76
+          },
+          {
+            "label": "Try to avoid chemical substances in daily life",
+            "pct": 40
+          },
+          {
+            "label": "Wish to live in a world without chemical substances",
+            "pct": 39
+          },
+          {
+            "label": "Chemical substances scare me",
+            "pct": 30
+          },
+          {
+            "label": "Correct: synthetic NaCl identical to sea salt",
+            "pct": 18
+          },
+          {
+            "label": "Correct: dose matters for synthetic chemical harm",
+            "pct": 9
+          }
+        ],
+        "plainSummary": "76% wrongly think any toxic synthetic chemical is harmful regardless of dose (only 9% answered right). About 40% try to avoid chemicals daily, and only 18% know lab salt equals sea salt."
+      }
+    ]
+  },
+  {
+    "title": "Global Biodiversity Experts on Drivers of Loss, Synergies & Conservation Priorities",
+    "panel": "Global Biodiversity Experts (Isbell et al.)",
+    "discipline": "Biology, Neuroscience & Bioethics",
+    "sourceType": "academic",
+    "date": "July 18, 2022",
+    "topics": [
+      "Biodiversity",
+      "Conservation",
+      "Global South"
+    ],
+    "source": "Isbell et al. (2022, Frontiers in Ecology and the Environment, 21(2):94–103, doi:10.1002/fee.2536)",
+    "cohort": "global biodiversity experts (OpenAlex verified abstract)",
+    "url": "https://doi.org/10.1002/fee.2536",
+    "questions": [
+      {
+        "label": "Overwhelming Consensus & Underrepresented-Expert Priority Split (OpenAlex Abstract)",
+        "text": "Surveying thousands of biodiversity experts worldwide (focusing on taxa and freshwater, terrestrial, or marine systems they know best), Isbell et al. report overwhelming consensus on several core points—including that multiple drivers of biodiversity loss interact synergistically—alongside significant demographic/geographic differences: women and Global South experts gave higher loss estimates and placed less emphasis on acquiring new protected areas than peers.",
+        "plainQ": "Do biodiversity experts agree that threats multiply each other—and do experts from the Global South set different priorities?",
+        "type": "evidence",
+        "total": 0,
+        "evidence": {
+          "display": "verdict",
+          "tone": "strong-agree",
+          "metric": "Global Biodiversity Survey",
+          "scoreText": "Synergistic Drivers · Regional Priority Split",
+          "metaRight": "Isbell et al. 2022 (Abstract)",
+          "summary": "Strong consensus that drivers of biodiversity loss interact synergistically. Women and Global South experts prioritize new protected areas less."
+        },
+        "plainSummary": "Experts strongly agree multiple threats amplify each other. Women and Global South scientists also estimate higher losses and put less focus on buying new protected land."
+      }
+    ]
+  },
+  {
+    "title": "Nine Years of the ifo–F.A.Z. Economists Panel: Consensus Meta-Study (Geißendörfer et al. 2025)",
+    "panel": "Germany",
+    "discipline": "Economics",
+    "sourceType": "meta",
+    "date": "March 1, 2025",
+    "topics": [
+      "Germany",
+      "Economist Consensus",
+      "Covid-19"
+    ],
+    "source": "Geißendörfer, Gründler, Potrafke & Schlepper (2025, Perspektiven der Wirtschaftspolitik, 26(1):14–23)",
+    "cohort": "9-year ifo–F.A.Z. economists panel meta-study",
+    "url": "https://doi.org/10.1515/pwp-2024-0040",
+    "questions": [
+      {
+        "label": "Three Core Findings Across 9 Years of German Policy Debates (OpenAlex Abstract)",
+        "text": "Reviewing nine years of major economic- and fiscal-policy debates in the ifo–F.A.Z. Ökonomenpanel, Geißendörfer et al. (2025) report three core findings: (1) economists hold a broad spectrum of views across many economic-policy debates, (2) consensus fluctuates sharply over time—hitting its lowest point in 2020–2021 during Covid-19, and (3) consensus clusters more tightly within subfields/locations.",
+        "plainQ": "Over nine years of Germany’s top economist panel, when did economists disagree the most?",
+        "type": "evidence",
+        "total": 0,
+        "evidence": {
+          "display": "verdict",
+          "tone": "mixed",
+          "metric": "9-Year Consensus Meta-Study",
+          "scoreText": "Lowest Consensus in 2020–2021 (Covid-19)",
+          "metaRight": "Geißendörfer et al. 2025 (Abstract)",
+          "summary": "German economists show wide disagreement across policy topics, hitting their lowest consensus in 2020–2021 during the Covid-19 shock."
+        },
+        "plainSummary": "German economists often disagree across policy topics. Their agreement dropped to its lowest point in 2020 and 2021, when Covid-19 hit the economy with new problems."
+      }
+    ]
+  },
+  {
+    "title": "U.S. Health Economists on Canadian-Style Single-Payer Health Insurance (Morrisey & Cawley 2008)",
+    "panel": "US Health Economists (Morrisey & Cawley)",
+    "discipline": "Economics",
+    "sourceType": "academic",
+    "date": "August 1, 2008",
+    "topics": [
+      "Healthcare Policy",
+      "Single-Payer",
+      "Health Economics"
+    ],
+    "source": "Morrisey & Cawley (2008, J. Health Politics, Policy & Law, PMID 18617672; quoted via PNHP)",
+    "cohort": "US academic health economists (fall 2005 survey)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18617672/",
+    "questions": [
+      {
+        "label": "Most Divisive Proposition · Canadian-Style Universal & Compulsory Insurance",
+        "text": "Surveying U.S. health economists (fall 2005, compared against 1989 and 1995 waves), Morrisey & Cawley found high consensus on facts but sharp value-driven disagreement. The most divisive statement—\"The United States should adopt a Canadian-style system of universal and compulsory health insurance\"—drew 47% agreement (exact Disagree/DK split behind journal paywall).",
+        "plainQ": "In a national survey, how many US health economists agreed the US should adopt a Canadian-style single-payer system?",
+        "type": "evidence",
+        "total": 0,
+        "evidence": {
+          "display": "verdict",
+          "tone": "mixed",
+          "metric": "Single-Payer Support (Fall 2005)",
+          "scoreText": "47% Agree (Most Divisive Item)",
+          "metaRight": "Morrisey & Cawley 2008 (JHPPL / PNHP)",
+          "summary": "47% of US health economists agreed the US should adopt Canadian-style universal compulsory insurance. Facts saw consensus; value items split sharply."
+        },
+        "plainSummary": "47% agreed—making it the most divisive item in the survey. Health economists agreed on many facts, but split sharply on questions driven by values."
+      }
+    ]
   }
 ]
