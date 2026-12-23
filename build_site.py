@@ -232,29 +232,21 @@ PANEL_COHORTS = {
     'SAEE Economists vs. Public (Kaiser / Caplan)': 'PhD economists (N = 250) vs. US public (N = 1,510)',
     'Sapienza & Zingales (IGM vs. Public)': 'IGM economic experts vs. US Financial Trust Index public',
     'Presidential Historians (C-SPAN)': 'US presidential historians & biographers (C-SPAN 2021, N = 142)',
-    'Biomedical Research Integrity Surveys': 'biomedical researchers & journal corresponding authors',
     'Sociology & Social Science Many-Analysts': 'sociology & social science research teams (73 teams, 161 analysts)',
-    'Supply Chain & Operations Executives': 'corporate supply chain executives & directors (N = 470)',
-    'Internal & Government Auditors (IIA / National Audit)': 'chief audit executives (IIA, N = 373) & government auditors (N = 326)',
-    'Terrorism & Counter-Terrorism Researchers': 'terrorism & counter-terrorism scholars (N = 75–118)',
-    'Structural Biologists & Biochemists': 'experimental structural biology PIs (N = 427) & metabolomics biochemists',
     'Biophysics & Bioimaging Consortia (MISEV / ITRUSST)': 'extracellular-vesicle biophysicists (N ≈ 1,000) & ultrasound safety experts',
     'European Cardiologists (EHRA / ESC)': 'European cardiologists & electrophysiologists (EHRA, N = 181–184)',
     'Running & Endurance Science Panels': 'running footwear, endurance & sports-medicine Delphi panels',
-    'Field Anthropologists & Archaeologists (SAFE)': 'field anthropologists, archaeologists & field scientists (N = 666)',
-    'US Humanities & Academic Faculty (Ithaka S+R)': 'US humanities, social science & STEM faculty (N = 5,200–7,615)',
     'Clinical & Medical Nutrition Delphis': 'clinical nutritionists, physicians & medical educators',
     'Linguistics & Language Science (Grambank / CATALISE)': 'comparative linguists (Grambank) & language-disorder specialists (N = 59)',
-    'Zoo Keepers & Captive Wildlife Staff': 'zoo keepers, curators & captive primate staff (N = 116–421)',
+    'Zoo Keepers & Captive Wildlife Staff': 'zoo keepers & captive wildlife staff (N = 116–177)',
     'Wildlife Biologists & Zoology Policy Panels': 'wildlife biologists, ecologists & megafauna policy specialists',
-    'Earth Scientists & Geologists': 'Earth scientists, climatologists & BGS field geologists',
+    'Earth Scientists & Geologists': 'Earth scientists & climatologists (Doran, Verheggen, Pew, Carlton, Cook)',
     'Global Bond Issuers (Green & Sovereign)': 'corporate, municipal & sovereign green bond issuers (N = 86)',
-    'Social Workers (Clinical & EBP Surveys)': 'practicing clinical & transplant social workers (N = 141–341)',
     'Global Public Health Experts (Nature Delphi)': 'public health experts across 112 countries (Nature Delphi, N = 386)',
-    'Educators & Educational Neuroscientists': 'educators, neuroscientists & general public controls',
-    'K–3 Literacy Teachers (RAND / Fordham)': 'nationally representative US K–3 public-school teachers (N = 1,244)',
-    'Neonatology & Infant Care Consensus Panels': 'international neonatologists & 10-society pediatric allergy panels',
+    'Neonatology & Infant Care Consensus Panels': 'international neonatologists & pediatric care Delphi panels (LiST / WHO)',
     'Animal Welfare & Veterinary Ethics Panels': 'animal welfare scientists & veterinary ethics Delphi panels',
+    'American Economic Historians (Whaples 1995)': 'economic historians (EHA PhDs: economists vs. historians, N = 85)',
+    'IGM Consensus & Polarization Audit (Gordon & Dahl)': 'IGM Economic Experts Panel audit (N = 41 economists, 80 polls)',
 }
 
 PANEL_SOURCE_TYPES = {
@@ -401,29 +393,21 @@ PANEL_SOURCE_TYPES = {
     'SAEE Economists vs. Public (Kaiser / Caplan)': 'academic',
     'Sapienza & Zingales (IGM vs. Public)': 'academic',
     'Presidential Historians (C-SPAN)': 'academic',
-    'Biomedical Research Integrity Surveys': 'academic',
     'Sociology & Social Science Many-Analysts': 'academic',
-    'Supply Chain & Operations Executives': 'practitioner',
-    'Internal & Government Auditors (IIA / National Audit)': 'practitioner',
-    'Terrorism & Counter-Terrorism Researchers': 'academic',
-    'Structural Biologists & Biochemists': 'academic',
     'Biophysics & Bioimaging Consortia (MISEV / ITRUSST)': 'academic',
     'European Cardiologists (EHRA / ESC)': 'practitioner',
     'Running & Endurance Science Panels': 'academic',
-    'Field Anthropologists & Archaeologists (SAFE)': 'academic',
-    'US Humanities & Academic Faculty (Ithaka S+R)': 'academic',
     'Clinical & Medical Nutrition Delphis': 'practitioner',
     'Linguistics & Language Science (Grambank / CATALISE)': 'academic',
     'Zoo Keepers & Captive Wildlife Staff': 'practitioner',
     'Wildlife Biologists & Zoology Policy Panels': 'academic',
     'Earth Scientists & Geologists': 'academic',
     'Global Bond Issuers (Green & Sovereign)': 'practitioner',
-    'Social Workers (Clinical & EBP Surveys)': 'practitioner',
     'Global Public Health Experts (Nature Delphi)': 'academic',
-    'Educators & Educational Neuroscientists': 'academic',
-    'K–3 Literacy Teachers (RAND / Fordham)': 'practitioner',
     'Neonatology & Infant Care Consensus Panels': 'practitioner',
     'Animal Welfare & Veterinary Ethics Panels': 'academic',
+    'American Economic Historians (Whaples 1995)': 'academic',
+    'IGM Consensus & Polarization Audit (Gordon & Dahl)': 'academic',
 }
 
 
@@ -562,6 +546,7 @@ def normalize_and_split(data):
         'quotesSurveyCount': quotes_survey_count,
         'distinctPanels': len(all_panel_counts),
         'distinctDisciplines': len(discipline_counts),
+        'buildTs': int(datetime.now().timestamp()),
         'disciplineCounts': discipline_counts,
         'allPanelCounts': all_panel_counts,
         'panelCountsByDiscipline': panel_counts_by_disc,
@@ -793,7 +778,7 @@ a:hover {
 /* Workspace toolbar */
 .toolbar {
   display: grid;
-  grid-template-columns: minmax(200px, 1.45fr) minmax(165px, 1.15fr) minmax(165px, 1.15fr) minmax(145px, 0.95fr) minmax(115px, 0.75fr);
+  grid-template-columns: minmax(235px, 1.65fr) minmax(160px, 1.05fr) minmax(160px, 1.05fr) minmax(185px, 1.15fr) minmax(120px, 0.72fr);
   gap: 0.65rem;
   align-items: center;
   margin-bottom: 0.9rem;
@@ -851,7 +836,7 @@ a:hover {
 
 .ctrl-select {
   height: 40px;
-  padding: 0 0.7rem;
+  padding: 0 0.65rem;
   border: 1px solid var(--border-strong);
   border-radius: 6px;
   background: var(--surface);
@@ -932,35 +917,120 @@ a:hover {
   cursor: pointer;
 }
 
+.toolbar-btn {
+  height: 30px;
+  padding: 0 0.7rem;
+  border: 1px solid var(--border-strong);
+  border-radius: 5px;
+  background: var(--surface);
+  color: var(--ink);
+  font-family: 'Inter', sans-serif;
+  font-size: var(--text-sm);
+  font-weight: 500;
+  cursor: pointer;
+  transition: border-color 160ms var(--ease), background-color 160ms var(--ease), color 160ms var(--ease);
+}
+
+.toolbar-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-tint);
+}
+
 /* Editorial poll list sheet */
 .sheet {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  margin-top: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  margin-top: 1.15rem;
 }
 
 .poll-row {
-  padding: 1.6rem 1.75rem;
-  border-bottom: 1px solid var(--border);
-  transition: background-color 180ms var(--ease);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1.3rem 1.55rem;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+  transition: border-color 160ms var(--ease), box-shadow 160ms var(--ease), background-color 160ms var(--ease);
 }
 
-.poll-row:last-child {
-  border-bottom: none;
+.poll-row:hover {
+  border-color: var(--border-strong);
+  box-shadow: 0 3px 10px rgba(15, 23, 42, 0.06);
 }
 
 .poll-row.highlighted {
   background: var(--accent-tint);
+  border-color: var(--accent);
+}
+
+.poll-row.is-collapsed {
+  padding-top: 1.05rem;
+  padding-bottom: 1.05rem;
+}
+
+.poll-row.is-collapsed .poll-body {
+  display: none;
+}
+
+.poll-row.is-collapsed .poll-links {
+  margin-bottom: 0;
 }
 
 .poll-header {
   display: flex;
-  align-items: baseline;
+  align-items: flex-start;
   justify-content: space-between;
-  gap: 1rem;
-  flex-wrap: wrap;
-  margin-bottom: 0.35rem;
+  gap: 0.9rem;
+  margin-bottom: 0.4rem;
+}
+
+.poll-header.is-clickable {
+  cursor: pointer;
+}
+
+.poll-header-main {
+  min-width: 0;
+  flex: 1;
+}
+
+.card-toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  flex-shrink: 0;
+  padding: 0.28rem 0.65rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface-subtle);
+  color: var(--ink-muted);
+  font-family: 'Inter', sans-serif;
+  font-size: 0.76rem;
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: border-color 150ms var(--ease), color 150ms var(--ease), background-color 150ms var(--ease);
+}
+
+.card-toggle-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-tint);
+}
+
+.card-chevron {
+  display: inline-block;
+  font-size: 0.72rem;
+  line-height: 1;
+  transition: transform 150ms var(--ease);
+}
+
+.poll-row.is-collapsed .card-chevron {
+  transform: rotate(-90deg);
+}
+
+.poll-body {
+  margin-top: 0.15rem;
 }
 
 .poll-title {
@@ -1566,6 +1636,38 @@ a:hover {
   height: 20px;
 }
 
+.rating-group-list.is-compact {
+  gap: 0.28rem;
+  margin: 0.45rem 0 0.4rem;
+}
+
+.rating-group-list.is-compact .rating-group-row {
+  display: grid;
+  grid-template-columns: minmax(195px, 265px) minmax(0, 1fr) 68px;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.14rem 0;
+}
+
+.rating-group-list.is-compact .rating-group-name {
+  font-size: 0.82rem;
+  font-weight: 500;
+  line-height: 1.3;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+
+.rating-group-list.is-compact .rating-bar-track {
+  height: 16px;
+}
+
+.rating-group-list.is-compact .rating-group-val {
+  text-align: right;
+  font-size: 0.8rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
 /* Expert quotes disclosure */
 .quotes-details {
   margin-top: 0.75rem;
@@ -1747,6 +1849,9 @@ a:hover {
   text-align: center;
   color: var(--ink-muted);
   font-size: var(--text-base);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
 }
 
 @media (max-width: 980px) {
@@ -1795,6 +1900,19 @@ a:hover {
   }
   .poll-row {
     padding: 1.2rem 1rem;
+  }
+  .poll-header {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  .rating-group-list.is-compact .rating-group-row {
+    grid-template-columns: 1fr auto;
+    gap: 0.2rem 0.5rem;
+    padding: 0.25rem 0;
+  }
+  .rating-group-list.is-compact .rating-bar-track {
+    grid-column: 1 / -1;
+    height: 14px;
   }
 }
 
@@ -1857,6 +1975,7 @@ a:hover {
     <div class="toolbar-sub">
       <div id="result-count">Loading archive…</div>
       <div class="toolbar-sub-right">
+        <button type="button" class="toolbar-btn" id="toggle-all-cards">Collapse all</button>
         <label class="check-label">
           <input type="checkbox" id="quotes-only">
           <span>With expert quotes</span>
@@ -1910,6 +2029,7 @@ window.__INITIAL_POLLS__ = __INITIAL_POLLS_JSON__;
 <script>
 let DATA = Array.isArray(window.__INITIAL_POLLS__) ? window.__INITIAL_POLLS__ : [];
 const ARCHIVE_META = window.__ARCHIVE_META__ || null;
+const ASSET_V = (ARCHIVE_META && ARCHIVE_META.buildTs) ? ('?v=' + ARCHIVE_META.buildTs) : '';
 let dataLoaded = DATA.length > 0;
 let fullDataLoaded = false;
 let userInteracted = false;
@@ -2142,29 +2262,21 @@ const PANEL_LABELS = {
   'SAEE Economists vs. Public (Kaiser / Caplan)': 'SAEE Economists vs. Public (Caplan 2002)',
   'Sapienza & Zingales (IGM vs. Public)': 'Sapienza & Zingales (IGM Experts vs. US Public 2013)',
   'Presidential Historians (C-SPAN)': 'Presidential Historians (C-SPAN Surveys)',
-  'Biomedical Research Integrity Surveys': 'Biomedical Research Integrity Surveys',
   'Sociology & Social Science Many-Analysts': 'Many-Analysts Social Science (Breznau et al.)',
-  'Supply Chain & Operations Executives': 'Supply Chain & Operations Executives',
-  'Internal & Government Auditors (IIA / National Audit)': 'Internal & Government Auditors (IIA / National Audit)',
-  'Terrorism & Counter-Terrorism Researchers': 'Terrorism & Counter-Terrorism Scholars',
-  'Structural Biologists & Biochemists': 'Structural Biologists & Biochemists',
   'Biophysics & Bioimaging Consortia (MISEV / ITRUSST)': 'Biophysics & Bioimaging Consortia (MISEV / ITRUSST)',
   'European Cardiologists (EHRA / ESC)': 'European Cardiologists (EHRA / ESC)',
   'Running & Endurance Science Panels': 'Running & Endurance Science Panels',
-  'Field Anthropologists & Archaeologists (SAFE)': 'Field Anthropologists & Archaeologists (SAFE)',
-  'US Humanities & Academic Faculty (Ithaka S+R)': 'US Humanities & Academic Faculty (Ithaka S+R)',
   'Clinical & Medical Nutrition Delphis': 'Clinical & Medical Nutrition Delphis',
   'Linguistics & Language Science (Grambank / CATALISE)': 'Linguistics & Language Science (Grambank / CATALISE)',
   'Zoo Keepers & Captive Wildlife Staff': 'Zoo Keepers & Captive Wildlife Staff',
   'Wildlife Biologists & Zoology Policy Panels': 'Wildlife Biologists & Zoology Policy Panels',
   'Earth Scientists & Geologists': 'Earth Scientists & Geologists',
   'Global Bond Issuers (Green & Sovereign)': 'Global Bond Issuers (Green & Sovereign)',
-  'Social Workers (Clinical & EBP Surveys)': 'Social Workers (Clinical & EBP Surveys)',
   'Global Public Health Experts (Nature Delphi)': 'Global Public Health Experts (Nature Delphi)',
-  'Educators & Educational Neuroscientists': 'Educators & Educational Neuroscientists',
-  'K–3 Literacy Teachers (RAND / Fordham)': 'US K–3 Literacy Teachers (RAND / Fordham)',
   'Neonatology & Infant Care Consensus Panels': 'Neonatology & Infant Care Consensus Panels',
   'Animal Welfare & Veterinary Ethics Panels': 'Animal Welfare & Veterinary Ethics Panels',
+  'American Economic Historians (Whaples 1995)': 'American Economic Historians (Whaples 1995 JEH)',
+  'IGM Consensus & Polarization Audit (Gordon & Dahl)': 'IGM Consensus Audit (Gordon & Dahl 2013 NBER)',
 };
 
 const PANEL_COHORTS = __PANEL_COHORTS_JSON__;
@@ -2316,7 +2428,7 @@ function classifyRating(r) {
   if (r.polarity === 'falseness' || /extremely false/i.test(maxLbl)) {
     return { kind: 'bipolar-falseness', isPct };
   }
-  if (/unimportant|not at all important/i.test(minLbl)) {
+  if (r.unipolar || /unimportant|not at all important|\b(?:low|minor|no effect|none|lowest|not important|unknown)\b/i.test(minLbl)) {
     return { kind: 'unipolar', isPct };
   }
   const isBipolarAgree = (min === 1 && max === 5) ||
@@ -2439,9 +2551,16 @@ function renderRating(q, cohort) {
     : [min, min + (max - min) * 0.25, mid, min + (max - min) * 0.75, max];
   const ticksHtml = `<div class="rating-ticks">${tickCount.map(t => `<span>${t}${unit}</span>`).join('')}</div>`;
 
-  if (Array.isArray(r.groups) && r.groups.length >= 2) {
+  const groupsArr = (Array.isArray(r.groups) && r.groups.length >= 2)
+    ? r.groups
+    : ((r.unipolar && Array.isArray(r.breakdown) && r.breakdown.length >= 4 && r.breakdown.every(b => typeof (b.mean ?? b.pct) === 'number'))
+      ? r.breakdown.map(b => ({ label: b.group || b.label, mean: b.mean ?? b.pct }))
+      : null);
+
+  if (groupsArr) {
     const isRank = !!r.rankScale || meta.kind === 'rank';
-    const groupRows = r.groups.map((g, gIdx) => {
+    const isCompact = !isRank && meta.kind === 'unipolar' && (groupsArr.length > 6 || !!r.compactGroups);
+    const groupRows = groupsArr.map((g, gIdx) => {
       const gLbl = escapeHtml(g.label || g.group || '');
       const gMean = Number(g.mean);
       const gNorm = Math.max(0, Math.min(1, (gMean - min) / (max - min)));
@@ -2457,7 +2576,7 @@ function renderRating(q, cohort) {
           <div class="rating-bar-fill ${gTone}" style="width:${gPromPct.toFixed(1)}%"></div>
         </div>`;
       } else if (meta.kind === 'unipolar') {
-        const gTone = gNorm >= 0.6 ? 'ev-strong-agree' : (gNorm <= 0.35 ? 'ev-disagree' : '');
+        const gTone = gNorm >= 0.70 ? 'ev-strong-agree' : (gNorm >= 0.50 ? '' : (gNorm >= 0.35 ? 'ev-mixed' : 'ev-disagree'));
         trackHtml = `<div class="rating-bar-track" title="${gLbl}: ${escapeHtml(gValStr)}">
           <div class="rating-bar-fill ${gTone}" style="width:${gPos.toFixed(1)}%"></div>
         </div>`;
@@ -2477,6 +2596,16 @@ function renderRating(q, cohort) {
           </div>
         </div>`;
       }
+      if (isCompact) {
+        const compactVal = meta.isPct
+          ? `${fmtScore(gMean, max)}%`
+          : (max >= 100 ? fmtScore(gMean, max) : `${fmtScore(gMean, max)} / ${fmtScore(max, max)}`);
+        return `<div class="rating-group-row">
+          <span class="rating-group-name">${gLbl}</span>
+          ${trackHtml}
+          <span class="rating-group-val">${escapeHtml(compactVal)}</span>
+        </div>`;
+      }
       return `<div class="rating-group-row">
         <div class="rating-group-head">
           <span class="rating-group-name">${gLbl}</span>
@@ -2485,17 +2614,17 @@ function renderRating(q, cohort) {
         ${trackHtml}
       </div>`;
     }).join('');
-    const footerLeft = extraStr
-      ? extraStr
-      : (r.footerLabel ? escapeHtml(r.footerLabel) : `<strong>Group comparison</strong> (${r.groups.length} cohorts)`);
+    const footerLeft = r.footerLabel
+      ? escapeHtml(r.footerLabel)
+      : (extraStr ? extraStr : `<strong>Mean ${escapeHtml(meanStr)}</strong> (${groupsArr.length} items)`);
     return `<div class="rating-wrap">
       <div class="rating-scale-labels">
         <span>${escapeHtml(minLbl)}</span>
         ${(meta.kind === 'unipolar' || isRank) ? '' : `<span>${escapeHtml(midLbl)}</span>`}
         <span>${escapeHtml(maxLbl)}</span>
       </div>
-      <div class="rating-group-list">${groupRows}</div>
-      ${isRank ? '' : ticksHtml}
+      <div class="rating-group-list${isCompact ? ' is-compact' : ''}">${groupRows}</div>
+      ${(isRank || isCompact) ? '' : ticksHtml}
       <div class="rating-breakdown">
         <span>${footerLeft}</span>
         <span>${formatCohortFooter(q.total, cohort)}</span>
@@ -2605,7 +2734,7 @@ const expandedAllQuotes = new Set();
 function ensureQuotesLoaded() {
   if (QUOTES_MAP) return Promise.resolve(QUOTES_MAP);
   if (!quotesPromise) {
-    quotesPromise = fetch('quotes.json')
+    quotesPromise = fetch('quotes.json' + ASSET_V)
       .then(res => {
         if (!res.ok) throw new Error('HTTP ' + res.status);
         return res.json();
@@ -2710,6 +2839,25 @@ let quotesOnly = false;
 let perPage = 30;
 let showCount = 30;
 let displayOrder = [];
+let globalCollapseMode = 'auto';
+const cardCollapseOverrides = new Map();
+
+function isCardCollapsed(d, highlightSlug, matchCount) {
+  if (highlightSlug && d._slug === highlightSlug) return false;
+  if (cardCollapseOverrides.has(d._slug)) return cardCollapseOverrides.get(d._slug);
+  if (globalCollapseMode === 'collapsed') return true;
+  if (globalCollapseMode === 'expanded') return false;
+  if (matchCount <= 3) return false;
+  return (d.questions && d.questions.length >= 6);
+}
+
+function syncToggleAllBtn() {
+  const btn = document.getElementById('toggle-all-cards');
+  if (!btn) return;
+  const rows = document.querySelectorAll('#grid .poll-row');
+  const allCollapsed = rows.length > 0 && [...rows].every(r => r.classList.contains('is-collapsed'));
+  btn.textContent = allCollapsed ? 'Expand all' : 'Collapse all';
+}
 
 // Insights workspace state
 let insightsDiscipline = 'all';
@@ -2829,6 +2977,7 @@ function getFiltered() {
         (d.topics || []).join(' '),
         ...d.questions.map(q => (q.label || '') + ' ' + (q.text || '') + ' ' + (q.evidence ? q.evidence.metric + ' ' + q.evidence.summary : '')),
         ...d.questions.flatMap(q => (q.options || []).map(o => o.label)),
+        ...d.questions.flatMap(q => (q.rating && Array.isArray(q.rating.groups)) ? q.rating.groups.map(g => g.label || g.group || '') : []),
       ].join(' ');
       if (!matchers.every(rx => rx.test(searchableText))) return false;
     }
@@ -2981,10 +3130,18 @@ function renderPolls(highlightSlug = '') {
       </div>`;
     }).join('');
 
-    return `<article class="poll-row${highlightSlug === d._slug ? ' highlighted' : ''}" id="${d._slug}">
-      <div class="poll-header">
-        <h2 class="poll-title"><a href="${d.url}" target="_blank" rel="noopener">${escapeHtml(d.title)}</a></h2>
-        <div class="poll-meta"><span class="panel-name">${escapeHtml(d.panel)}</span> · ${escapeHtml(disc)} · ${escapeHtml(d.date || 'Date unavailable')}${escapeHtml(topicsStr)}</div>
+    const qCount = d.questions.length;
+    const collapsed = isCardCollapsed(d, highlightSlug, items.length);
+    return `<article class="poll-row${highlightSlug === d._slug ? ' highlighted' : ''}${collapsed ? ' is-collapsed' : ''}" id="${d._slug}" data-slug="${d._slug}">
+      <div class="poll-header is-clickable">
+        <div class="poll-header-main">
+          <h2 class="poll-title"><a href="${d.url}" target="_blank" rel="noopener">${escapeHtml(d.title)}</a></h2>
+          <div class="poll-meta"><span class="panel-name">${escapeHtml(d.panel)}</span> · ${escapeHtml(disc)} · ${escapeHtml(d.date || 'Date unavailable')}${escapeHtml(topicsStr)}</div>
+        </div>
+        <button type="button" class="card-toggle-btn" data-toggle-card="${d._slug}" aria-expanded="${!collapsed}" aria-controls="body-${d._slug}">
+          <span class="card-toggle-text">${collapsed ? 'Expand' : 'Collapse'} (${qCount}q)</span>
+          <span class="card-chevron" aria-hidden="true">▾</span>
+        </button>
       </div>
       <div class="poll-links">
         <a href="${d.url}" target="_blank" rel="noopener">Source (${escapeHtml(d.source || 'Panel')})</a>
@@ -2993,11 +3150,12 @@ function renderPolls(highlightSlug = '') {
         <span class="source-pill ${st}">${escapeHtml(stLabel)}</span>
         ${d.consensusShift ? '<span class="source-pill shift">Consensus shift</span>' : ''}
       </div>
-      ${qsHtml}
+      <div class="poll-body" id="body-${d._slug}">${qsHtml}</div>
     </article>`;
   }).join('');
 
   document.getElementById('load-more').style.display = showCount < totalCount ? 'block' : 'none';
+  syncToggleAllBtn();
 }
 
 // Navigation
@@ -3048,6 +3206,25 @@ document.getElementById('grid').addEventListener('toggle', e => {
 }, true);
 
 document.getElementById('grid').addEventListener('click', e => {
+  const cardToggle = e.target.closest('.card-toggle-btn');
+  const headerClick = !cardToggle && !e.target.closest('a, button') ? e.target.closest('.poll-header.is-clickable') : null;
+  if (cardToggle || headerClick) {
+    const art = (cardToggle || headerClick).closest('.poll-row');
+    if (art && art.dataset.slug) {
+      const nextCollapsed = !art.classList.contains('is-collapsed');
+      art.classList.toggle('is-collapsed', nextCollapsed);
+      cardCollapseOverrides.set(art.dataset.slug, nextCollapsed);
+      const tBtn = art.querySelector('.card-toggle-btn');
+      if (tBtn) {
+        tBtn.setAttribute('aria-expanded', String(!nextCollapsed));
+        const qLen = art.querySelectorAll('.poll-body > .question-item').length;
+        const txtEl = tBtn.querySelector('.card-toggle-text');
+        if (txtEl) txtEl.textContent = `${nextCollapsed ? 'Expand' : 'Collapse'} (${qLen}q)`;
+      }
+      syncToggleAllBtn();
+    }
+    return;
+  }
   const expandBtn = e.target.closest('[data-expand-quotes]');
   if (expandBtn) {
     const key = expandBtn.dataset.expandQuotes;
@@ -3121,6 +3298,24 @@ document.getElementById('per-page').addEventListener('change', e => {
 document.getElementById('quotes-only').addEventListener('change', e => {
   userInteracted = true;
   quotesOnly = e.target.checked; showCount = perPage; renderPolls();
+});
+document.getElementById('toggle-all-cards').addEventListener('click', () => {
+  const rows = document.querySelectorAll('#grid .poll-row');
+  const allCollapsed = rows.length > 0 && [...rows].every(r => r.classList.contains('is-collapsed'));
+  const nextCollapsed = !allCollapsed;
+  globalCollapseMode = nextCollapsed ? 'collapsed' : 'expanded';
+  cardCollapseOverrides.clear();
+  rows.forEach(art => {
+    art.classList.toggle('is-collapsed', nextCollapsed);
+    const tBtn = art.querySelector('.card-toggle-btn');
+    if (tBtn) {
+      tBtn.setAttribute('aria-expanded', String(!nextCollapsed));
+      const qLen = art.querySelectorAll('.poll-body > .question-item').length;
+      const txtEl = tBtn.querySelector('.card-toggle-text');
+      if (txtEl) txtEl.textContent = `${nextCollapsed ? 'Expand' : 'Collapse'} (${qLen}q)`;
+    }
+  });
+  syncToggleAllBtn();
 });
 document.getElementById('load-more').addEventListener('click', () => {
   userInteracted = true;
@@ -3340,7 +3535,7 @@ if (dataLoaded && ARCHIVE_META) {
   renderPolls(initialSlug);
 }
 
-fetch('polls.json')
+fetch('polls.json' + ASSET_V)
   .then(res => {
     if (!res.ok) throw new Error('HTTP ' + res.status);
     return res.json();

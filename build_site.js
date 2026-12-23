@@ -139,6 +139,7 @@ const meta = {
   quotesSurveyCount,
   distinctPanels: Object.keys(allPanelCounts).length,
   distinctDisciplines: Object.keys(disciplineCounts).length,
+  buildTs: Math.floor(Date.now() / 1000),
   disciplineCounts,
   allPanelCounts,
   panelCountsByDiscipline,

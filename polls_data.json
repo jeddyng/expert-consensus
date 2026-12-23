@@ -127003,235 +127003,6 @@
     ]
   },
   {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2685008/",
-    "title": "How Many Scientists Fabricate and Falsify Research? Meta-Analysis of Misconduct Surveys",
-    "panel": "Biomedical Research Integrity Surveys",
-    "source": "Fanelli (2009, PLOS ONE, 21 Surveys Systematic Review / 18 Meta-Analyzed)",
-    "discipline": "Biology, Neuroscience & Bioethics",
-    "topic": "Research Integrity",
-    "topics": [
-      "Biomedicine",
-      "Misconduct",
-      "Meta-Analysis",
-      "QRPs"
-    ],
-    "date": "May 29, 2009",
-    "cohort": "biomedical researchers & journal corresponding authors",
-    "sourceType": "academic",
-    "questions": [
-      {
-        "label": "Pooled Prevalence · Self-Admitted vs. Colleague-Observed Misconduct & QRPs",
-        "text": "First meta-analysis standardizing 18 scientist/biomedical surveys on behaviors distorting scientific knowledge (fabrication, falsification, data cooking; excluding plagiarism). Self-reports yield lower rates than colleague observations, especially for mail surveys or explicit \"fabrication\" wording.",
-        "type": "categorical",
-        "multiSelect": true,
-        "total": 18,
-        "options": [
-          {
-            "label": "Observed colleagues committing other QRPs (upper bound)",
-            "pct": 72
-          },
-          {
-            "label": "Self-admitted other questionable research practices (upper bound)",
-            "pct": 33.7
-          },
-          {
-            "label": "Observed colleagues fabricating/falsifying data (k=12; CI 9.91–19.72%)",
-            "pct": 14.1
-          },
-          {
-            "label": "Self-admitted fabricating/falsifying/modifying data (k=7; CI 0.86–4.45%)",
-            "pct": 2
-          }
-        ],
-        "quotes": []
-      }
-    ]
-  },
-  {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3202014/",
-    "title": "Honorary and Ghost Authorship in Six Leading High-Impact Biomedical Journals",
-    "panel": "Biomedical Research Integrity Surveys",
-    "source": "Wislar et al. (2011, BMJ, N = 630 Corresponding Authors)",
-    "discipline": "Biology, Neuroscience & Bioethics",
-    "topic": "Research Integrity",
-    "topics": [
-      "Biomedicine",
-      "Authorship",
-      "ICMJE",
-      "Publishing Ethics"
-    ],
-    "date": "October 25, 2011",
-    "cohort": "biomedical researchers & journal corresponding authors",
-    "sourceType": "academic",
-    "questions": [
-      {
-        "label": "ICMJE Non-Compliance · Honorary & Ghost Authorship Prevalence (N = 630/896, 70.3%)",
-        "text": "Cross-sectional survey of corresponding authors in Annals of Internal Medicine, JAMA, Lancet, Nature Medicine, NEJM, and PLoS Medicine. Combined inappropriate authorship declined from 29.2% (1996) to 21.0% (2008, p = 0.004), driven by falling ghost authorship (11.5% -> 7.9%, p = 0.023).",
-        "type": "categorical",
-        "multiSelect": true,
-        "total": 630,
-        "options": [
-          {
-            "label": "Honorary authorship — Original research articles",
-            "pct": 25
-          },
-          {
-            "label": "Any honorary and/or ghost authorship (CI 18.0–24.3%)",
-            "pct": 21
-          },
-          {
-            "label": "Honorary authorship — Overall (96/545; journal range 12.2–29.3%)",
-            "pct": 17.6
-          },
-          {
-            "label": "Honorary authorship — Review articles",
-            "pct": 15
-          },
-          {
-            "label": "Ghost authorship — Original research articles",
-            "pct": 11.9
-          },
-          {
-            "label": "Honorary authorship — Editorials / opinion",
-            "pct": 11.2
-          },
-          {
-            "label": "Ghost authorship — Overall (49/622; journal range 2.1–11.0%)",
-            "pct": 7.9
-          },
-          {
-            "label": "Ghost authorship — Review articles (editorials: 5.3%)",
-            "pct": 6
-          }
-        ],
-        "quotes": []
-      }
-    ]
-  },
-  {
-    "url": "https://carolynstein.github.io/files/papers/alphafold.pdf",
-    "title": "AlphaFold2 and Experimental Structural Biology: Complement or Substitute?",
-    "panel": "Structural Biologists & Biochemists",
-    "source": "Hill & Stein (Oct 2026, Northwestern / UC Berkeley, N = 427 PIs & 181,365 PDB Structures)",
-    "discipline": "Biology, Neuroscience & Bioethics",
-    "topic": "Biochemistry & Structural Biology",
-    "topics": [
-      "Biochemistry",
-      "AlphaFold",
-      "Structural Biology",
-      "AI in Science"
-    ],
-    "date": "October 1, 2026",
-    "cohort": "experimental structural biology PIs (N = 427) & metabolomics biochemists",
-    "sourceType": "academic",
-    "questions": [
-      {
-        "label": "Do You Trust AlphaFold2 Enough to Skip Experimental Validation? (N = 427 PIs)",
-        "text": "Active PDB-depositing structural biology PIs surveyed on whether AlphaFold2 predictions eliminate wet-lab structure determination. 71% never or usually do not skip validation, while only 6% trust AlphaFold2 always/mostly.",
-        "type": "categorical",
-        "multiSelect": true,
-        "total": 427,
-        "options": [
-          {
-            "label": "Never or usually do NOT trust enough to skip validation (29% + 42%)",
-            "pct": 71
-          },
-          {
-            "label": "Neutral / shifted focus to proteins AI predicts poorly (52% pivoted)",
-            "pct": 52
-          },
-          {
-            "label": "Disagree AlphaFold2 caused pivot to hard targets",
-            "pct": 22
-          },
-          {
-            "label": "Trust AlphaFold2 always or most of the time to skip wet-lab",
-            "pct": 6
-          }
-        ],
-        "quotes": []
-      },
-      {
-        "label": "Empirical PDB Output · Did AI Replace Experimental Biochemistry?",
-        "text": "How did experimental 3D structure solving change after AlphaFold2 released nearly every known protein prediction in 2021?",
-        "type": "evidence",
-        "total": 427,
-        "evidence": {
-          "display": "verdict",
-          "barPct": null,
-          "metric": "181,365 PDB Structures + N = 427 PIs",
-          "scoreText": "+13% structures/yr (6.8 -> 7.7) · +23–31% dark proteins",
-          "verdict": "Strong Complement, Not Substitute",
-          "tone": "strong-agree",
-          "summary": "AlphaFold templates jumped >60% in novel X-ray molecular replacement, shrinking the MR gap from 35pp to <10pp while shifting basic research onto unsolved proteins.",
-          "metaRight": "Hill & Stein 2026 · N = 427"
-        },
-        "quotes": []
-      }
-    ]
-  },
-  {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5192046/",
-    "title": "Computational & Analytical Workflows in Metabolomics: International Community Survey",
-    "panel": "Structural Biologists & Biochemists",
-    "source": "Weber et al. (2017, Metabolomics, N = 71 Biochemists)",
-    "discipline": "Biology, Neuroscience & Bioethics",
-    "topic": "Biochemistry & Metabolomics",
-    "topics": [
-      "Biochemistry",
-      "Metabolomics",
-      "Open Data",
-      "Bioinformatics"
-    ],
-    "date": "January 11, 2017",
-    "cohort": "experimental structural biology PIs (N = 427) & metabolomics biochemists",
-    "sourceType": "academic",
-    "questions": [
-      {
-        "label": "Platforms, Workflow Bottlenecks & Open-Source Adoption (N = 71)",
-        "text": "59-question community survey of metabolomics researchers (80% academic, 61% combined wet+dry lab). Open repository deposits rose steeply from 7% (2014) to 41% (2016), while 99% (51% yes, 48% possibly) are open to harmonized Galaxy workflows.",
-        "type": "categorical",
-        "multiSelect": true,
-        "total": 71,
-        "options": [
-          {
-            "label": "Would/possibly adopt harmonized Galaxy workflows (51% + 48%)",
-            "pct": 99
-          },
-          {
-            "label": "Use open-source LC-MS software (XCMS 70%, mzMine 26%)",
-            "pct": 84
-          },
-          {
-            "label": "Analytical platform: LC-MS (GC-MS 30%, NMR 26%, DIMS 16%)",
-            "pct": 83
-          },
-          {
-            "label": "Top bottleneck: Data processing & statistical analysis",
-            "pct": 68
-          },
-          {
-            "label": "Anticipate data access / anonymization limits",
-            "pct": 63
-          },
-          {
-            "label": "Lack dedicated bioinformatics support",
-            "pct": 51
-          },
-          {
-            "label": "Bottleneck: Data curation & annotation",
-            "pct": 45
-          },
-          {
-            "label": "Deposit data in open repositories (up from 7% in 2014)",
-            "pct": 41
-          }
-        ],
-        "quotes": []
-      }
-    ]
-  },
-  {
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10850029/",
     "title": "MISEV2023: Global Biophysics & Characterization Consensus for Extracellular Vesicles",
     "panel": "Biophysics & Bioimaging Consortia (MISEV / ITRUSST)",
@@ -127502,92 +127273,6 @@
     ]
   },
   {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7365446/",
-    "title": "Running Footwear Features & Midsole Hardness: 3-Round Expert Delphi",
-    "panel": "Running & Endurance Science Panels",
-    "source": "Honert, Mohr, Lam & Nigg (2020, PLOS ONE, N = 29 R1 / 24 R3 Experts)",
-    "discipline": "Medicine, Health & Nutrition",
-    "topic": "Running Science",
-    "topics": [
-      "Running",
-      "Biomechanics",
-      "Footwear",
-      "Super Shoes"
-    ],
-    "date": "July 16, 2020",
-    "cohort": "running biomechanics & endurance scientists",
-    "sourceType": "academic",
-    "questions": [
-      {
-        "label": "Table 4 · Consensus on Important Running Shoe Features (N = 29 R1 / 24 R3)",
-        "text": "Academics, industry footwear engineers, clinicians, and coaches voted on 20 shoe design features. Toe spring flipped from rejected in R1 (66%) to 92% consensus in R3 after re-nomination. Rejected features (<75%): heel counter, medial post, midfoot stiffness, upper elasticity (72%), insole (69%), lacing (68%), rocker (59%), heel flares (55%), forefoot flares (45%).",
-        "type": "categorical",
-        "multiSelect": true,
-        "total": 29,
-        "options": [
-          {
-            "label": "Shoe mass (High-caliber target <175g: 72%)",
-            "pct": 100
-          },
-          {
-            "label": "Upper breathability (High preferred across all levels: 100%)",
-            "pct": 97
-          },
-          {
-            "label": "Forefoot midsole hardness (optimal value: NO consensus)",
-            "pct": 93
-          },
-          {
-            "label": "Rearfoot midsole hardness (optimal value: NO consensus)",
-            "pct": 93
-          },
-          {
-            "label": "Toe spring (Round 3 re-vote; R1 was 66%)",
-            "pct": 92
-          },
-          {
-            "label": "Heel stack height",
-            "pct": 90
-          },
-          {
-            "label": "Midsole thickness",
-            "pct": 86
-          },
-          {
-            "label": "Forefoot bending stiffness (Novice Low 64%, Rec Med 100%, Elite High 84%)",
-            "pct": 83
-          },
-          {
-            "label": "Outsole traction",
-            "pct": 83
-          },
-          {
-            "label": "Heel-to-toe drop & torsional stiffness (tied)",
-            "pct": 79
-          }
-        ],
-        "quotes": []
-      },
-      {
-        "label": "Table 5 Surprise · Midsole Hardness Non-Consensus",
-        "text": "Do running footwear experts agree on optimal rearfoot/forefoot midsole hardness for novice, recreational, or elite runners?",
-        "type": "evidence",
-        "total": 24,
-        "evidence": {
-          "display": "verdict",
-          "barPct": null,
-          "metric": "Optimal Cushioning Softness",
-          "scoreText": "Most common answer: \"I don’t know\"",
-          "verdict": "No Expert Consensus",
-          "tone": "mixed",
-          "summary": "Despite rating midsole hardness 93% important, experts reached zero consensus on optimal values at any runner level—citing unknown feature function (4/10).",
-          "metaRight": "PLOS ONE 2020 · N = 24 R3"
-        },
-        "quotes": []
-      }
-    ]
-  },
-  {
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9794057/",
     "title": "FENDLE Delphi: Determinants of Endurance Running Performance (26 Consensus Factors)",
     "panel": "Running & Endurance Science Panels",
@@ -127642,67 +127327,6 @@
           {
             "label": "Recovery speed",
             "pct": 66.7
-          }
-        ],
-        "quotes": []
-      }
-    ]
-  },
-  {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11874359/",
-    "title": "AMSSM Runner Health Consortium Modified Delphi: Standardized Endurance Injury Surveillance",
-    "panel": "Running & Endurance Science Panels",
-    "source": "Tenforde et al. (2025, BJSM, N = 28 Sports Medicine & Running Experts)",
-    "discipline": "Medicine, Health & Nutrition",
-    "topic": "Running Science",
-    "topics": [
-      "Running",
-      "Sports Medicine",
-      "Injury Surveillance",
-      "Para Athletes"
-    ],
-    "date": "February 26, 2025",
-    "cohort": "running biomechanics & endurance scientists",
-    "sourceType": "academic",
-    "questions": [
-      {
-        "label": "Consensus Injury Definition & Surveillance Item Retention",
-        "text": "How should prospective running studies define a reportable running-related injury and what risk domains must surveys track?",
-        "type": "evidence",
-        "total": 28,
-        "evidence": {
-          "display": "verdict",
-          "barPct": null,
-          "metric": "3 Rounds (100% R1, 96% R2–3 · ≥80% cutoff)",
-          "scoreText": "117 Retained Items (107 voted + 10 core)",
-          "verdict": "Standardized Injury Definition",
-          "tone": "strong-agree",
-          "summary": "Defines injury as running/Para musculoskeletal pain modifying training ≥7 days or 3 consecutive sessions; spans diet/LEA, shoes, mental health & prior injury.",
-          "metaRight": "BJSM 2025 · N = 28 experts"
-        },
-        "quotes": []
-      },
-      {
-        "label": "Round-by-Round Consensus Item Acceptance (124 Initial Items)",
-        "text": "Items rated on clarity, relevance, and importance (≥80% on all three required for inclusion). Two accepted items were removed for redundancy; 18 failed consensus in R3.",
-        "type": "categorical",
-        "total": 124,
-        "options": [
-          {
-            "label": "Accepted in Round 1 (53 items)",
-            "pct": 42.7
-          },
-          {
-            "label": "Accepted in Round 2 (34 items)",
-            "pct": 27.4
-          },
-          {
-            "label": "Accepted in Round 3 (22 items)",
-            "pct": 17.7
-          },
-          {
-            "label": "Did not achieve consensus in R3 / removed (15 items net)",
-            "pct": 12.1
           }
         ],
         "quotes": []
@@ -127916,86 +127540,195 @@
     "sourceType": "academic",
     "questions": [
       {
-        "label": "Overall Score (0–1,000) · Top 10 & Bottom 4 US Presidents (2021)",
-        "text": "Composite score across 10 equal-weighted leadership categories (0–100 each; max 1,000) rated by 142 historians, biographers, and presidential scholars (2000–2021 waves). Notable long-run movers: Ulysses S. Grant rose from #33 (2000) to #20 (2021), Dwight Eisenhower #9 to #5, while Andrew Jackson fell #13 to #22.",
+        "label": "Overall Leadership Score (0–1,000) · All 44 Ranked U.S. Presidents (2021)",
+        "text": "Composite score across 10 equal-weighted leadership categories (0–100 each; max 1,000) rated by 142 historians, biographers, and presidential scholars across the 2000–2021 C-SPAN surveys. Notable long-run movers: Ulysses S. Grant rose from #33 (2000) to #20 (2021) and Dwight Eisenhower rose #9 to #5, while Andrew Jackson fell #13 to #22.",
         "type": "rating",
         "total": 142,
         "rating": {
-          "scale": "Composite Leadership Score (0–1,000)",
           "min": 0,
           "max": 1000,
+          "mean": 549.1,
+          "unipolar": true,
+          "compactGroups": true,
           "minLabel": "0 (Lowest)",
           "maxLabel": "1,000 (Highest)",
-          "midLabel": "500",
-          "mean": 584,
-          "metricLabel": "#1 Lincoln 897 · #2 Washington 851 · #3 FDR 841 · #44 Buchanan 227",
-          "breakdown": [
+          "badgeLabel": "All 44 Presidents · Mean 549.1/1000",
+          "footerLabel": "All 44 ranked U.S. presidents (2021 C-SPAN mean 549.1 / 1,000)",
+          "groups": [
             {
-              "group": "#1 Abraham Lincoln (2000: #1)",
+              "label": "#1 Abraham Lincoln",
               "mean": 897
             },
             {
-              "group": "#2 George Washington (2000: #3)",
+              "label": "#2 George Washington",
               "mean": 851
             },
             {
-              "group": "#3 Franklin D. Roosevelt (2000: #2)",
+              "label": "#3 Franklin D. Roosevelt",
               "mean": 841
             },
             {
-              "group": "#4 Theodore Roosevelt (2000: #4)",
+              "label": "#4 Theodore Roosevelt",
               "mean": 785
             },
             {
-              "group": "#5 Dwight D. Eisenhower (2000: #9)",
+              "label": "#5 Dwight D. Eisenhower (2000: #9)",
               "mean": 734
             },
             {
-              "group": "#6 Harry S. Truman (2000: #5)",
+              "label": "#6 Harry S. Truman",
               "mean": 713
             },
             {
-              "group": "#7 Thomas Jefferson (2000: #7)",
+              "label": "#7 Thomas Jefferson",
               "mean": 704
             },
             {
-              "group": "#8 John F. Kennedy (2000: #8)",
+              "label": "#8 John F. Kennedy",
               "mean": 699
             },
             {
-              "group": "#9 Ronald Reagan (2000: #11)",
+              "label": "#9 Ronald Reagan",
               "mean": 681
             },
             {
-              "group": "#10 Barack Obama (2017: #12)",
+              "label": "#10 Barack Obama (2017: #12)",
               "mean": 664
             },
             {
-              "group": "#11 Lyndon B. Johnson",
+              "label": "#11 Lyndon B. Johnson",
               "mean": 654
             },
             {
-              "group": "#20 Ulysses S. Grant (2000: #33)",
+              "label": "#12 James Monroe",
+              "mean": 643
+            },
+            {
+              "label": "#13 Woodrow Wilson (2000: #6)",
+              "mean": 617
+            },
+            {
+              "label": "#14 William McKinley",
+              "mean": 612
+            },
+            {
+              "label": "#15 John Adams",
+              "mean": 609
+            },
+            {
+              "label": "#16 James Madison",
+              "mean": 604
+            },
+            {
+              "label": "#17 John Quincy Adams",
+              "mean": 603
+            },
+            {
+              "label": "#18 James K. Polk",
+              "mean": 599
+            },
+            {
+              "label": "#19 William J. Clinton",
+              "mean": 594
+            },
+            {
+              "label": "#20 Ulysses S. Grant (2000: #33)",
               "mean": 590
             },
             {
-              "group": "#22 Andrew Jackson (2000: #13)",
+              "label": "#21 George H. W. Bush",
+              "mean": 585
+            },
+            {
+              "label": "#22 Andrew Jackson (2000: #13)",
               "mean": 568
             },
             {
-              "group": "#41 Donald J. Trump (first entry)",
+              "label": "#23 William Howard Taft",
+              "mean": 543
+            },
+            {
+              "label": "#24 Calvin Coolidge",
+              "mean": 535
+            },
+            {
+              "label": "#25 Grover Cleveland",
+              "mean": 523
+            },
+            {
+              "label": "#26 Jimmy Carter",
+              "mean": 506
+            },
+            {
+              "label": "#27 James A. Garfield",
+              "mean": 506
+            },
+            {
+              "label": "#28 Gerald R. Ford",
+              "mean": 498
+            },
+            {
+              "label": "#29 George W. Bush (2009: #36)",
+              "mean": 495
+            },
+            {
+              "label": "#30 Chester A. Arthur",
+              "mean": 472
+            },
+            {
+              "label": "#31 Richard M. Nixon",
+              "mean": 464
+            },
+            {
+              "label": "#32 Benjamin Harrison",
+              "mean": 462
+            },
+            {
+              "label": "#33 Rutherford B. Hayes",
+              "mean": 456
+            },
+            {
+              "label": "#34 Martin Van Buren",
+              "mean": 455
+            },
+            {
+              "label": "#35 Zachary Taylor",
+              "mean": 449
+            },
+            {
+              "label": "#36 Herbert Hoover",
+              "mean": 396
+            },
+            {
+              "label": "#37 Warren G. Harding",
+              "mean": 388
+            },
+            {
+              "label": "#38 Millard Fillmore",
+              "mean": 378
+            },
+            {
+              "label": "#39 John Tyler",
+              "mean": 354
+            },
+            {
+              "label": "#40 William Henry Harrison",
+              "mean": 354
+            },
+            {
+              "label": "#41 Donald J. Trump (first entry)",
               "mean": 312
             },
             {
-              "group": "#42 Franklin Pierce",
+              "label": "#42 Franklin Pierce",
               "mean": 312
             },
             {
-              "group": "#43 Andrew Johnson",
+              "label": "#43 Andrew Johnson",
               "mean": 230
             },
             {
-              "group": "#44 James Buchanan",
+              "label": "#44 James Buchanan",
               "mean": 227
             }
           ]
@@ -128131,621 +127864,6 @@
           "summary": "Coded model-design choices explain just 2.6% of estimate variance and prior beliefs/expertise <=1.2%; teams produced large negative to large positive effects.",
           "metaRight": "PNAS 2022 · 1,253 models"
         },
-        "quotes": []
-      }
-    ]
-  },
-  {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9759337/",
-    "title": "Can Supply Chain Risk Management Practices Mitigate Disruption Impacts? Evidence from Corporate Executives",
-    "panel": "Supply Chain & Operations Executives",
-    "source": "El Baz & Ruel (2021, Int. J. Production Economics, N = 470)",
-    "discipline": "Business, Finance & Accounting",
-    "topic": "Operations & Risk Management",
-    "topics": [
-      "Supply Chain",
-      "Risk Management",
-      "Resilience",
-      "Corporate Operations"
-    ],
-    "date": "March 1, 2021",
-    "cohort": "corporate supply chain executives & directors (N = 470)",
-    "sourceType": "practitioner",
-    "questions": [
-      {
-        "label": "PLS-SEM Effects · SCRM Practices Driving Supply Chain Resilience (R² = 0.285)",
-        "text": "Standardized path coefficients (β) from 470 corporate supply chain practitioners (43.9% SC managers, 26.8% directors, 7.9% VPs, 6.4% ops directors; 39.1% revenue >= €1B) testing which Supply Chain Risk Management (SCRM) practices drive resilience during COVID-19 disruptions. Disruption directly hurt robustness (β = −0.264***) but affected resilience fully through SCRM mediation (indirect −0.094***; direct n.s.).",
-        "type": "categorical",
-        "multiSelect": true,
-        "total": 470,
-        "options": [
-          {
-            "label": "Risk Mitigation -> Resilience (total effect β = 0.437***; direct 0.190***)",
-            "pct": 43.7
-          },
-          {
-            "label": "Risk Control -> Resilience (direct β = 0.344***; total 0.342***)",
-            "pct": 34.4
-          },
-          {
-            "label": "Risk Identification -> Resilience (total β = 0.342***; direct 0.300***)",
-            "pct": 34.2
-          },
-          {
-            "label": "Risk Assessment -> Resilience (direct β = 0.265***; indirect 0.318***)",
-            "pct": 26.5
-          },
-          {
-            "label": "Risk Identification -> Robustness (total β = 0.319***; direct 0.145**)",
-            "pct": 31.9
-          }
-        ],
-        "quotes": []
-      },
-      {
-        "label": "Disruption Mediation · Resilience vs. Robustness",
-        "text": "Does operational disruption directly destroy supply chain resilience, or is the impact mediated by risk management?",
-        "type": "evidence",
-        "total": 470,
-        "evidence": {
-          "display": "verdict",
-          "barPct": null,
-          "metric": "Full Mediation (Resilience R² = 0.285)",
-          "scoreText": "Indirect β = −0.094*** (Direct n.s.)",
-          "verdict": "SCRM Fully Mediates Resilience",
-          "tone": "strong-agree",
-          "summary": "Disruptions directly impair robustness (β = −0.264***, R² = 0.200) while resilience losses transmit fully through weakened risk-management practices.",
-          "metaRight": "IJPE 2021 · N = 470 firms"
-        },
-        "quotes": []
-      }
-    ]
-  },
-  {
-    "url": "https://www.theiia.org/globalassets/site/content/research/pulse-of-internal-audit/2026-north-american-pulse-of-internal-audit.pdf",
-    "title": "2026 North American Pulse of Internal Audit: Funding, Audit Plans & Independence",
-    "panel": "Internal & Government Auditors (IIA / National Audit)",
-    "source": "Institute of Internal Auditors (2026, N = 373 CAEs)",
-    "discipline": "Business, Finance & Accounting",
-    "topic": "Internal Audit & Governance",
-    "topics": [
-      "Audit",
-      "SOX",
-      "Cybersecurity",
-      "Corporate Governance"
-    ],
-    "date": "March 15, 2026",
-    "cohort": "chief audit executives (IIA, N = 373) & government auditors (N = 326)",
-    "sourceType": "practitioner",
-    "questions": [
-      {
-        "label": "Funding Sufficiency · Internal Audit Capacity (2024 vs. 2025, n = 370)",
-        "text": "Chief Audit Executives (84% US, 13% Canada, 3% Caribbean) evaluating whether internal audit funding is sufficient to execute the audit plan. Mostly/completely sufficient funding dropped 8 points (53% -> 45%) while insufficient funding rose 8 points (22% -> 30%). Strategy-aligned teams fare far better (59% vs. 29% sufficient).",
-        "type": "categorical",
-        "total": 370,
-        "options": [
-          {
-            "label": "Mostly or completely sufficient (down from 53% in 2024)",
-            "pct": 45
-          },
-          {
-            "label": "Moderately sufficient (unchanged YoY)",
-            "pct": 25
-          },
-          {
-            "label": "Not sufficient (up from 22% in 2024)",
-            "pct": 30
-          }
-        ],
-        "quotes": []
-      },
-      {
-        "label": "Audit Plan Allocation · Average Share of Hours (n = 371)",
-        "text": "Share of total internal audit plan allocated across 12 risk domains. Publicly traded SOX filers devote 30% to financial reporting/SOX vs. 4% at non-SOX entities, while non-SOX teams devote 22% to operational audits vs. 11% at SOX firms.",
-        "type": "categorical",
-        "total": 371,
-        "options": [
-          {
-            "label": "Operational reviews (11% SOX vs. 22% non-SOX)",
-            "pct": 17
-          },
-          {
-            "label": "Financial reporting & SOX testing (30% SOX vs. 4% non-SOX)",
-            "pct": 16
-          },
-          {
-            "label": "Compliance / regulatory (non-SOX)",
-            "pct": 15
-          },
-          {
-            "label": "Cybersecurity (9%) & IT audits (8%) combined",
-            "pct": 17
-          },
-          {
-            "label": "Other financial & accounting audits",
-            "pct": 7
-          },
-          {
-            "label": "Enterprise risk management (ERM)",
-            "pct": 6
-          },
-          {
-            "label": "Fraud investigation & testing",
-            "pct": 5
-          },
-          {
-            "label": "Third-party, external audit, governance (4% each) & ESG (1%)",
-            "pct": 13
-          }
-        ],
-        "quotes": []
-      },
-      {
-        "label": "Non-Audit Duties Held by CAEs (Multi-Select, n = 366)",
-        "text": "86% of Chief Audit Executives hold at least one non-audit management responsibility outside core assurance, raising classic independence watchpoints. Overall, 85% report functionally to the audit committee/board (95% publicly traded vs. 67% public sector).",
-        "type": "categorical",
-        "multiSelect": true,
-        "total": 366,
-        "options": [
-          {
-            "label": "Any non-audit responsibility outside assurance",
-            "pct": 86
-          },
-          {
-            "label": "Fraud investigation",
-            "pct": 47
-          },
-          {
-            "label": "Ethics / whistleblower hotline",
-            "pct": 36
-          },
-          {
-            "label": "Enterprise risk management (ERM)",
-            "pct": 34
-          },
-          {
-            "label": "SOX program management (80% at public companies)",
-            "pct": 31
-          },
-          {
-            "label": "Compliance function oversight",
-            "pct": 27
-          }
-        ],
-        "quotes": []
-      }
-    ]
-  },
-  {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4974212/",
-    "title": "Evaluating Government Audit Quality Across Ranks, Tenure & Age (Stratified National Survey)",
-    "panel": "Internal & Government Auditors (IIA / National Audit)",
-    "source": "Lee et al. (2016, SpringerPlus, N = 326 Government Auditors)",
-    "discipline": "Business, Finance & Accounting",
-    "topic": "Public-Sector Audit",
-    "topics": [
-      "Audit",
-      "Public Sector",
-      "Audit Quality"
-    ],
-    "date": "August 4, 2016",
-    "cohort": "chief audit executives (IIA, N = 373) & government auditors (N = 326)",
-    "sourceType": "practitioner",
-    "questions": [
-      {
-        "label": "Age & Rank Gradient in Perceived Government Audit Quality",
-        "text": "Do senior government auditors rate public-sector audit quality higher than junior auditors across four institutional dimensions?",
-        "type": "evidence",
-        "total": 326,
-        "evidence": {
-          "display": "verdict",
-          "barPct": null,
-          "metric": "5-Point Scale · 96.2% Response Rate",
-          "scoreText": "Mission 3.70->4.17 · Prof. 3.31->4.16",
-          "verdict": "Large Seniority Perception Gap",
-          "tone": "agree",
-          "summary": "Across 48.95% of Taiwan’s national audit workforce (326/339 returned), scores climb sharply with age: Mission 4.58 (AAG), Client 3.29->3.92, Culture 3.58->3.89.",
-          "metaRight": "SpringerPlus 2016 · N = 326"
-        },
-        "quotes": []
-      },
-      {
-        "label": "Sample Composition by Audit Division (N = 326)",
-        "text": "Stratified survey achieving a 96.2% response rate across nearly half of the entire government audit workforce (10 assistant auditor generals, 146 senior auditors, 31 senior inspectors, 118 auditors, 21 inspectors).",
-        "type": "categorical",
-        "total": 326,
-        "options": [
-          {
-            "label": "Local city or county Audit Offices",
-            "pct": 46
-          },
-          {
-            "label": "City Audit Divisions",
-            "pct": 30.1
-          },
-          {
-            "label": "National Audit Office",
-            "pct": 16.9
-          },
-          {
-            "label": "Audit Division on Education & Agriculture",
-            "pct": 7
-          }
-        ],
-        "quotes": []
-      }
-    ]
-  },
-  {
-    "url": "https://pt.icct.nl/sites/default/files/2023-04/Article%204_13.pdf",
-    "title": "Towards Open and Reproducible Terrorism Studies: Researcher Attitudes vs. Actual Practice",
-    "panel": "Terrorism & Counter-Terrorism Researchers",
-    "source": "Schumann, van der Vegt, Gill & Schuurman (2019, Perspectives on Terrorism, N = 75)",
-    "discipline": "Political Science & IR",
-    "topic": "Terrorism Studies",
-    "topics": [
-      "Terrorism",
-      "Open Science",
-      "Reproducibility"
-    ],
-    "date": "October 1, 2019",
-    "cohort": "terrorism & counter-terrorism scholars (N = 75–118)",
-    "sourceType": "academic",
-    "questions": [
-      {
-        "label": "Table 1 · Share of Terrorism Scholars Who NEVER Engage in Open Science Activities",
-        "text": "Despite very favorable overall attitudes toward open science (M = 88.33/100, SD = 16.30), Table 1 shows steep non-adoption across 75 terrorism researchers. Only 7% strongly agree open science helps hiring/promotion and 13% for grant success.",
-        "type": "categorical",
-        "multiSelect": true,
-        "total": 75,
-        "options": [
-          {
-            "label": "Never conduct replication studies",
-            "pct": 79
-          },
-          {
-            "label": "Never perform open peer reviews",
-            "pct": 79
-          },
-          {
-            "label": "Never preregister studies or analyses",
-            "pct": 70
-          },
-          {
-            "label": "Never post preprints",
-            "pct": 54
-          },
-          {
-            "label": "Never share analysis code",
-            "pct": 51
-          },
-          {
-            "label": "Never share datasets",
-            "pct": 30
-          },
-          {
-            "label": "Never use open-source software",
-            "pct": 30
-          },
-          {
-            "label": "Never publish open access",
-            "pct": 24
-          }
-        ],
-        "quotes": []
-      },
-      {
-        "label": "Perceived Barriers to Open Science (1–5 Scale)",
-        "text": "Mean severity ratings across institutional and practical barriers preventing open research in terrorism studies, alongside sensitive counterterrorism data and misuse concerns.",
-        "type": "rating",
-        "total": 75,
-        "rating": {
-          "scale": "Barrier Severity (1 = Not at all to 5 = Major Barrier)",
-          "min": 1,
-          "max": 5,
-          "minLabel": "1 (Minor)",
-          "maxLabel": "5 (Major)",
-          "midLabel": "3",
-          "mean": 3.04,
-          "metricLabel": "Top barrier: Financial costs (3.31/5)",
-          "breakdown": [
-            {
-              "group": "Financial costs (APC / infrastructure)",
-              "mean": 3.31
-            },
-            {
-              "group": "Lack of professional incentives",
-              "mean": 3.1
-            },
-            {
-              "group": "Lack of field-specific best practices",
-              "mean": 3.1
-            },
-            {
-              "group": "Lack of knowledge / training",
-              "mean": 3.06
-            },
-            {
-              "group": "Time constraints",
-              "mean": 2.64
-            }
-          ]
-        },
-        "quotes": []
-      }
-    ]
-  },
-  {
-    "url": "https://pt.icct.nl/sites/default/files/import/pdf/locating-cyberterrorism-how-terrorism-researchers-use-and-view-the-cyber-lexicon--lee-jarvis-and-stuart-macdonald.pdf",
-    "title": "Locating Cyberterrorism: How Terrorism Researchers Use and Avoid the Cyber Lexicon",
-    "panel": "Terrorism & Counter-Terrorism Researchers",
-    "source": "Jarvis & Macdonald (2014, Perspectives on Terrorism, N = 118 Across 24 Countries)",
-    "discipline": "Political Science & IR",
-    "topic": "Cyberterrorism",
-    "topics": [
-      "Terrorism",
-      "Cybersecurity",
-      "Terminology"
-    ],
-    "date": "April 1, 2014",
-    "cohort": "terrorism & counter-terrorism scholars (N = 75–118)",
-    "sourceType": "academic",
-    "questions": [
-      {
-        "label": "Purposeful Avoidance of Cyberterrorism Terms by Discipline (N = 118)",
-        "text": "Share of terrorism researchers across 24 countries / 6 continents who purposefully avoid one or more of 12 cyberterrorism terms (overall 42%, 50/118). Most avoided terms were \"cyber jihad\" (27 respondents — seen as misleading/stigmatizing), \"pure cyberterrorism\" (24), and \"cyber militarism\" (13).",
-        "type": "categorical",
-        "multiSelect": true,
-        "total": 118,
-        "options": [
-          {
-            "label": "Independent Researchers / Analysts (4/5)",
-            "pct": 80
-          },
-          {
-            "label": "Engineering / Computer Science / Cyber (10/17)",
-            "pct": 59
-          },
-          {
-            "label": "Overall Terrorism Researcher Sample (50/118)",
-            "pct": 42.4
-          },
-          {
-            "label": "Literature / History Backgrounds (2/9)",
-            "pct": 22.2
-          }
-        ],
-        "quotes": []
-      },
-      {
-        "label": "Most Accepted vs. Least Familiar Cyber Terms",
-        "text": "Which terms in the cyber-conflict lexicon enjoy broad expert consensus vs. scholarly skepticism?",
-        "type": "evidence",
-        "total": 118,
-        "evidence": {
-          "display": "verdict",
-          "barPct": null,
-          "metric": "24-Country Lexicon Survey",
-          "scoreText": "Avoided: cyber jihad (27), pure cyberterror (24)",
-          "verdict": "Terminological Fragmentation",
-          "tone": "mixed",
-          "summary": "Cyberwarfare, information warfare, and cybercrime dominate standard use, while <30% are familiar with cyber dissidence, cracktivism, or pure cyberterrorism.",
-          "metaRight": "Persp. Terror. 2014 · N = 118"
-        },
-        "quotes": []
-      }
-    ]
-  },
-  {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4100871/",
-    "title": "Survey of Academic Field Experiences (SAFE): Harassment, Assault & Field-Site Policies",
-    "panel": "Field Anthropologists & Archaeologists (SAFE)",
-    "source": "Clancy, Nelson, Rutherford & Hinde (2014, PLOS ONE, N = 666)",
-    "discipline": "Sociology, Criminology & Anthropology",
-    "topic": "Fieldwork Safety",
-    "topics": [
-      "Anthropology",
-      "Archaeology",
-      "Fieldwork",
-      "Research Culture"
-    ],
-    "date": "July 16, 2014",
-    "cohort": "field anthropologists, archaeologists & field scientists (N = 666)",
-    "sourceType": "academic",
-    "questions": [
-      {
-        "label": "Prevalence of Sexual Harassment, Assault & Policy Gaps at Field Sites",
-        "text": "International survey of 666 field scientists across 30 countries (47.9% anthropologists [n=319], 23.9% archaeologists [n=159] = 71.8% anthropology/archaeology, plus 10.2% biologists, 4.7% zoologists, 4.4% geologists; 58% trainees, 26.9% faculty; 77.5% women).",
-        "type": "categorical",
-        "multiSelect": true,
-        "total": 666,
-        "options": [
-          {
-            "label": "Observed/heard inappropriate sexual remarks (448/619)",
-            "pct": 72.4
-          },
-          {
-            "label": "Personally experienced sexual harassment (423/658)",
-            "pct": 64
-          },
-          {
-            "label": "Women experiencing sexual harassment (361/512; men 41% [56/138])",
-            "pct": 70.5
-          },
-          {
-            "label": "Personally experienced sexual assault (140/644)",
-            "pct": 21.7
-          },
-          {
-            "label": "Women experiencing sexual assault (131/504; men 6% [8/133])",
-            "pct": 26
-          },
-          {
-            "label": "Ever worked at a field site with a Code of Conduct (251/666)",
-            "pct": 37.7
-          },
-          {
-            "label": "Ever worked at a site with a Sexual Harassment Policy (148/666)",
-            "pct": 22.2
-          }
-        ],
-        "quotes": []
-      },
-      {
-        "label": "Power Asymmetry & Trainee Vulnerability (Table 2)",
-        "text": "Who experiences field-site harassment and assault, and who commits it?",
-        "type": "evidence",
-        "total": 666,
-        "evidence": {
-          "display": "verdict",
-          "barPct": null,
-          "metric": "OR = 3.5 Harassment · OR = 5.5 Assault (Women vs Men)",
-          "scoreText": "84–86% of targeted women were trainees",
-          "verdict": "Vertical Hierarchy Drives Abuse",
-          "tone": "disagree",
-          "summary": "Trainees account for 84% of harassed women and 86% of assaulted women; perpetrators against women are mostly superiors (vertical), vs peers for men (p=0.0003).",
-          "metaRight": "PLOS ONE 2014 · 30 countries"
-        },
-        "quotes": []
-      }
-    ]
-  },
-  {
-    "url": "https://sr.ithaka.org/publications/ithaka-sr-us-faculty-survey-2021/",
-    "title": "Ithaka S+R US Faculty Survey 2021: Humanities Monographs, Open Access & Research Integrity",
-    "panel": "US Humanities & Academic Faculty (Ithaka S+R)",
-    "source": "Blankstein / Ithaka S+R (2021 US Faculty Survey, N = 7,615; 2,206 Humanities)",
-    "discipline": "Higher Education & Media",
-    "topic": "Humanities & Publishing",
-    "topics": [
-      "Humanities",
-      "Cultural Studies",
-      "Open Access",
-      "Academic Publishing"
-    ],
-    "date": "July 14, 2022",
-    "cohort": "US humanities, social science & STEM faculty (N = 5,200–7,615)",
-    "sourceType": "academic",
-    "questions": [
-      {
-        "label": "Disciplinary Divide · Print Monographs Are Important for Research & Teaching",
-        "text": "Share of faculty agreeing print monographs are important to their scholarly needs (N = 7,615: 29% Humanities [n=2,206], 33% Social Sciences [2,533], 32% Sciences [2,464], 4% Medical [309]; 5.2% response rate, ±1 pp MOE).",
-        "type": "categorical",
-        "multiSelect": true,
-        "total": 7615,
-        "options": [
-          {
-            "label": "Humanities faculty (vs. growing electronic monograph uptake)",
-            "pct": 73
-          },
-          {
-            "label": "Social Sciences faculty",
-            "pct": 40
-          },
-          {
-            "label": "Natural Sciences faculty",
-            "pct": 27
-          }
-        ],
-        "quotes": []
-      },
-      {
-        "label": "Open Access Transition & Research Fraud Protocol Attitudes",
-        "text": "Faculty views on replacing subscription journals with open access (by age cohort), publication formats used often/occasionally, and confidence in anti-fraud protocols.",
-        "type": "categorical",
-        "multiSelect": true,
-        "total": 7615,
-        "options": [
-          {
-            "label": "Publish in peer-reviewed journals (often/occasionally)",
-            "pct": 90
-          },
-          {
-            "label": "Support replacing subscriptions with open access (ages 22–44)",
-            "pct": 70
-          },
-          {
-            "label": "Support open-access transition (all faculty; 65+: 57%)",
-            "pct": 63
-          },
-          {
-            "label": "Publish scholarly monographs or edited volumes",
-            "pct": 59
-          },
-          {
-            "label": "Deposit peer-reviewed articles in institutional repository",
-            "pct": 30
-          },
-          {
-            "label": "Medical faculty: sufficient anti-fraud protocols exist (~25%)",
-            "pct": 25
-          },
-          {
-            "label": "Faculty should pay open-access fees from personal funds",
-            "pct": 4
-          }
-        ],
-        "quotes": []
-      }
-    ]
-  },
-  {
-    "url": "https://sr.ithaka.org/publications/us-instructor-survey-2024/",
-    "title": "Ithaka S+R US Instructor Survey 2024: Public Engagement, Curricular Diversity & OER",
-    "panel": "US Humanities & Academic Faculty (Ithaka S+R)",
-    "source": "Love & Blankstein / Ithaka S+R (2024 US Instructor Survey, N ≈ 5,200)",
-    "discipline": "Higher Education & Media",
-    "topic": "Higher Education & Pedagogy",
-    "topics": [
-      "Humanities",
-      "Cultural Studies",
-      "Public Engagement",
-      "OER"
-    ],
-    "date": "August 22, 2024",
-    "cohort": "US humanities, social science & STEM faculty (N = 5,200–7,615)",
-    "sourceType": "academic",
-    "questions": [
-      {
-        "label": "Public Audience Engagement & Grant Fundraising by Broad Discipline",
-        "text": "Share of US higher-education instructors (1,562 Humanities [30%], 2,246 Social Sciences [43%]) engaging audiences beyond academia vs. managing grant fundraising, plus instructional diversity & OER adoption.",
-        "type": "categorical",
-        "multiSelect": true,
-        "total": 5200,
-        "options": [
-          {
-            "label": "Value institutional support to diversify curricula / address bias",
-            "pct": 63
-          },
-          {
-            "label": "Social Scientists engaging public audiences beyond academia",
-            "pct": 58
-          },
-          {
-            "label": "Scientists managing research grants & fundraising",
-            "pct": 57
-          },
-          {
-            "label": "Humanities scholars engaging public audiences beyond academia",
-            "pct": 52
-          },
-          {
-            "label": "Instructors replacing traditional materials with OERs",
-            "pct": 50
-          },
-          {
-            "label": "Scientists engaging public audiences beyond academia",
-            "pct": 43
-          },
-          {
-            "label": "Social Scientists managing research grants & fundraising",
-            "pct": 41
-          },
-          {
-            "label": "Humanities scholars managing research grants & fundraising",
-            "pct": 34
-          }
-        ],
         "quotes": []
       }
     ]
@@ -128902,48 +128020,51 @@
           "midLabel": "3",
           "mean": 2.91,
           "metricLabel": "Top: Reputation (4.37) & Signal (4.20) vs. Greenium (2.34)",
-          "breakdown": [
+          "groups": [
             {
-              "group": "Reputational benefits (n=81)",
+              "label": "Reputational benefits (n=81)",
               "mean": 4.37
             },
             {
-              "group": "Market signal (n=84)",
+              "label": "Market signal (n=84)",
               "mean": 4.2
             },
             {
-              "group": "Curb climate change (n=83)",
+              "label": "Curb climate change (n=83)",
               "mean": 3.8
             },
             {
-              "group": "Shareholder expectations (n=77)",
+              "label": "Shareholder expectations (n=77)",
               "mean": 2.86
             },
             {
-              "group": "Financial flexibility (n=83)",
+              "label": "Financial flexibility (n=83)",
               "mean": 2.7
             },
             {
-              "group": "Investor pressure (n=81)",
+              "label": "Investor pressure (n=81)",
               "mean": 2.69
             },
             {
-              "group": "Changing business model (n=81)",
+              "label": "Changing business model (n=81)",
               "mean": 2.52
             },
             {
-              "group": "Cheaper pricing / \"greenium\" (n=80)",
+              "label": "Cheaper pricing / \"greenium\" (n=80)",
               "mean": 2.34
             },
             {
-              "group": "Public policy / regulation (n=81)",
+              "label": "Public policy / regulation (n=81)",
               "mean": 2.17
             },
             {
-              "group": "Increase stock price (n=61)",
+              "label": "Increase stock price (n=61)",
               "mean": 1.44
             }
-          ]
+          ],
+          "unipolar": true,
+          "compactGroups": true,
+          "badgeLabel": "10 Motives · Mean 2.91/5"
         },
         "quotes": []
       },
@@ -128999,32 +128120,35 @@
           "midLabel": "3",
           "mean": 2.5,
           "metricLabel": "Top barrier: Market not sufficiently evolved (3.79/5)",
-          "breakdown": [
+          "groups": [
             {
-              "group": "Market not sufficiently evolved",
+              "label": "Market not sufficiently evolved",
               "mean": 3.79
             },
             {
-              "group": "Lack of awareness",
+              "label": "Lack of awareness",
               "mean": 3.22
             },
             {
-              "group": "Investor appetite",
+              "label": "Investor appetite",
               "mean": 2.3
             },
             {
-              "group": "Lack of suitable projects",
+              "label": "Lack of suitable projects",
               "mean": 2.1
             },
             {
-              "group": "Lack of stakeholder buy-in",
+              "label": "Lack of stakeholder buy-in",
               "mean": 2.05
             },
             {
-              "group": "Balance-sheet constraints",
+              "label": "Balance-sheet constraints",
               "mean": 1.52
             }
-          ]
+          ],
+          "unipolar": true,
+          "compactGroups": true,
+          "badgeLabel": "6 Constraints · Mean 2.50/5"
         },
         "quotes": []
       }
@@ -129228,32 +128352,35 @@
           "midLabel": "4",
           "mean": 4.82,
           "metricLabel": "Top barrier: Time constraints (5.4/7) · Keeper–mgmt gap (4.3 vs 2.9)",
-          "breakdown": [
+          "groups": [
             {
-              "group": "Time constraints",
+              "label": "Time constraints",
               "mean": 5.4
             },
             {
-              "group": "Time to observe animal response",
+              "label": "Time to observe animal response",
               "mean": 5.1
             },
             {
-              "group": "Limited funds / budget",
+              "label": "Limited funds / budget",
               "mean": 5
             },
             {
-              "group": "Number of animals in care",
+              "label": "Number of animals in care",
               "mean": 4.8
             },
             {
-              "group": "Extra workload for colleagues",
+              "label": "Extra workload for colleagues",
               "mean": 4.6
             },
             {
-              "group": "Management priority (Keepers 4.3 vs. Mgmt 2.9)",
+              "label": "Management priority (Keepers 4.3 vs. Mgmt 2.9)",
               "mean": 4
             }
-          ]
+          ],
+          "unipolar": true,
+          "compactGroups": true,
+          "badgeLabel": "6 Barriers · Mean 4.82/7"
         },
         "quotes": []
       }
@@ -129292,60 +128419,6 @@
           "summary": "Median fulfilment POMP is 70/100; physical needs (4.5/5) top psychological (3/5). Female keepers score higher (OR 4.82); links to job satisfaction (ρ=0.241).",
           "metaRight": "Animals 2020 · N = 116 keepers"
         },
-        "quotes": []
-      }
-    ]
-  },
-  {
-    "url": "https://www.jzar.org/jzar/article/view/634/403",
-    "title": "Professional Primate Keepers and Online Primate Imagery: Awareness vs. Social-Media Sharing",
-    "panel": "Zoo Keepers & Captive Wildlife Staff",
-    "source": "Daniels, Cheyne, Waters & Svensson (2021, JZAR, N = 421 Primate Keepers)",
-    "discipline": "Biology, Neuroscience & Bioethics",
-    "topic": "Zoo Keeping & Conservation",
-    "topics": [
-      "Zoo Keepers",
-      "Zookeepers",
-      "Primates",
-      "Social Media",
-      "Pet Trade"
-    ],
-    "date": "October 31, 2021",
-    "cohort": "zoo keepers, curators & captive primate staff (N = 116–421)",
-    "sourceType": "practitioner",
-    "questions": [
-      {
-        "label": "Primate Photo Sharing Behavior & Awareness of Pet-Trade Studies (N = 421)",
-        "text": "Global survey of primate keepers (54% North America, 41% Europe, 4% Australasia; 71% paid keepers, 16% managers, 11% unpaid). Fewer than half knew of IUCN/research warnings that human–primate selfies fuel the illegal pet trade.",
-        "type": "categorical",
-        "multiSelect": true,
-        "total": 421,
-        "options": [
-          {
-            "label": "Shared photos of primates WITHOUT humans online",
-            "pct": 82
-          },
-          {
-            "label": "Shared photos with humans for husbandry purposes",
-            "pct": 65
-          },
-          {
-            "label": "Shared posing/selfie photos WITHOUT husbandry purpose",
-            "pct": 56
-          },
-          {
-            "label": "Aware of studies linking online imagery to pet trade (183/421)",
-            "pct": 43
-          },
-          {
-            "label": "Say workplace social-media rules aren’t strict enough (75/421)",
-            "pct": 18
-          },
-          {
-            "label": "Never shared any image of primates in their care (61/421)",
-            "pct": 14
-          }
-        ],
         "quotes": []
       }
     ]
@@ -129438,44 +128511,47 @@
           "midLabel": "2 (Trade-off)",
           "mean": 2.67,
           "metricLabel": "Top (4/4): Stop logging, hunting & extractive fishing",
-          "breakdown": [
+          "groups": [
             {
-              "group": "Ceasing/reducing logging (old-growth priority)",
+              "label": "Ceasing/reducing logging (old-growth priority)",
               "mean": 4
             },
             {
-              "group": "Restricting terrestrial hunting",
+              "label": "Restricting terrestrial hunting",
               "mean": 4
             },
             {
-              "group": "Restricting extractive aquatic fishing",
+              "label": "Restricting extractive aquatic fishing",
               "mean": 4
             },
             {
-              "group": "Reducing mining impacts",
+              "label": "Reducing mining impacts",
               "mean": 3
             },
             {
-              "group": "Leaving deadwood in forests",
+              "label": "Leaving deadwood in forests",
               "mean": 3
             },
             {
-              "group": "Eliminating artificial wildlife feeding (trade-off)",
+              "label": "Eliminating artificial wildlife feeding (trade-off)",
               "mean": 2
             },
             {
-              "group": "Cropland / grassland abandonment (trade-off)",
+              "label": "Cropland / grassland abandonment (trade-off)",
               "mean": 2
             },
             {
-              "group": "Leaving carrion in the field (trade-off)",
+              "label": "Leaving carrion in the field (trade-off)",
               "mean": 2
             },
             {
-              "group": "Self-sustaining population reinforcement (unknown)",
+              "label": "Self-sustaining population reinforcement (unknown)",
               "mean": 0
             }
-          ]
+          ],
+          "unipolar": true,
+          "compactGroups": true,
+          "badgeLabel": "9 Interventions · Mean 2.67/4"
         },
         "quotes": []
       }
@@ -129540,180 +128616,6 @@
           {
             "label": "Farnsworth & Lichter (2012) — AMS / AGU members (n=489)",
             "pct": 84
-          }
-        ],
-        "quotes": []
-      }
-    ]
-  },
-  {
-    "url": "https://se.copernicus.org/articles/6/727/2015/se-6-727-2015.pdf",
-    "title": "British Geological Survey Expert Elicitation on Uncertainty in Mapped Geological Boundaries",
-    "panel": "Earth Scientists & Geologists",
-    "source": "Lark et al. (2015, Solid Earth, N = 5 BGS Field Geologists)",
-    "discipline": "Physics & Natural Sciences",
-    "topic": "Geology & Spatial Uncertainty",
-    "topics": [
-      "Earth Science",
-      "Geology",
-      "Mapping",
-      "Expert Elicitation"
-    ],
-    "date": "June 17, 2015",
-    "cohort": "Earth scientists, climatologists & BGS field geologists",
-    "sourceType": "academic",
-    "questions": [
-      {
-        "label": "Consensus Rate on Field-Boundary Error Distributions",
-        "text": "Can experienced geological surveyors converge on quantitative positional error models for mapped geological lines?",
-        "type": "evidence",
-        "total": 5,
-        "evidence": {
-          "display": "verdict",
-          "barPct": null,
-          "metric": "Structured SHELF-Style Elicitation · 6 Scenarios",
-          "scoreText": "5 of 6 Scenarios Reached Consensus (83.3%)",
-          "verdict": "Viable Except Complex Drift",
-          "tone": "agree",
-          "summary": "Five British Geological Survey geologists agreed on error bounds in 5/6 mapping contexts, failing consensus only on complex superficial deposit boundaries.",
-          "metaRight": "Solid Earth 2015 · BGS trial"
-        },
-        "quotes": []
-      }
-    ]
-  },
-  {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5019282/",
-    "title": "Evidence-Based Practice Familiarity, Training Gaps & Behavior Among Dutch Social Workers",
-    "panel": "Social Workers (Clinical & EBP Surveys)",
-    "source": "van der Zwet et al. (2016, Research on Social Work Practice, N = 341)",
-    "discipline": "Public Policy & Governance",
-    "topic": "Social Work & Evidence-Based Practice",
-    "topics": [
-      "Social Work",
-      "Evidence-Based Practice",
-      "Training"
-    ],
-    "date": "September 1, 2016",
-    "cohort": "practicing clinical & transplant social workers (N = 141–341)",
-    "sourceType": "practitioner",
-    "questions": [
-      {
-        "label": "Self-Reported Familiarity with the Evidence-Based Practice Process (N = 341)",
-        "text": "National sample of Dutch social workers (75.7% female, mean 14.3 yrs practice; 54.5% adult services, 19.4% youth, 12.3% vulnerable groups, 11.1% elderly). 70.4% had NO student EBP coursework and 80.4% had NO continuing EBP education.",
-        "type": "categorical",
-        "total": 341,
-        "options": [
-          {
-            "label": "Very little familiarity with EBP process (n=157)",
-            "pct": 46
-          },
-          {
-            "label": "No familiarity with EBP process (n=139)",
-            "pct": 40.8
-          },
-          {
-            "label": "Quite a bit of familiarity (n=45)",
-            "pct": 13.2
-          }
-        ],
-        "quotes": []
-      },
-      {
-        "label": "EBPPAS Scale Means · Attitudes Outpace Actual EBP Behavior (1–5 Scale)",
-        "text": "Per-item means on the 45-item EBP Process Assessment Scale. Prior student EBP coursework significantly raised actual behavior scores (22.32 vs 17.75, p < 0.001).",
-        "type": "rating",
-        "total": 341,
-        "rating": {
-          "scale": "EBPPAS Per-Item Mean (1 = Low to 5 = High)",
-          "min": 1,
-          "max": 5,
-          "minLabel": "1 (Low)",
-          "maxLabel": "5 (High)",
-          "midLabel": "3",
-          "mean": 2.88,
-          "metricLabel": "Attitude (3.2) vs. Actual Behavior (2.3)",
-          "breakdown": [
-            {
-              "group": "Attitude toward EBP",
-              "mean": 3.2
-            },
-            {
-              "group": "Familiarity with EBP",
-              "mean": 3.1
-            },
-            {
-              "group": "Perceived feasibility",
-              "mean": 3
-            },
-            {
-              "group": "Intentions to use EBP",
-              "mean": 2.8
-            },
-            {
-              "group": "Actual EBP behavior",
-              "mean": 2.3
-            }
-          ]
-        },
-        "quotes": []
-      }
-    ]
-  },
-  {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13672900/",
-    "title": "US Transplant Social Workers on Psychosocial & Caregiver Assessment Protocols",
-    "panel": "Social Workers (Clinical & EBP Surveys)",
-    "source": "Chen et al. (2026, Progress in Transplantation, N = 141 US TSWs)",
-    "discipline": "Public Policy & Governance",
-    "topic": "Social Work & Healthcare",
-    "topics": [
-      "Social Work",
-      "Transplant Care",
-      "Psychosocial Assessment"
-    ],
-    "date": "October 1, 2026",
-    "cohort": "practicing clinical & transplant social workers (N = 141–341)",
-    "sourceType": "practitioner",
-    "questions": [
-      {
-        "label": "Domains Included in Routine Transplant Psychosocial Assessments (N = 141)",
-        "text": "National US survey of transplant social workers (97.9% MSW, 83.7% highest clinical licensure, mean 17.6 yrs practice). Near-universal alignment on identifying support networks and caregiver availability, but wide divergence on corroborative verification and unique medical needs.",
-        "type": "categorical",
-        "multiSelect": true,
-        "total": 141,
-        "options": [
-          {
-            "label": "Identify patient’s social support network",
-            "pct": 99.3
-          },
-          {
-            "label": "Evaluate caregiver availability (both top two: 96.5%)",
-            "pct": 97.2
-          },
-          {
-            "label": "Assess post-transplant transportation",
-            "pct": 95
-          },
-          {
-            "label": "Evaluate caregiver ability",
-            "pct": 90.8
-          },
-          {
-            "label": "Assess relationship stability",
-            "pct": 85.8
-          },
-          {
-            "label": "Evaluate caregiver willingness",
-            "pct": 83.7
-          },
-          {
-            "label": "Collect corroborative confirmation of caregiver adequacy (text least freq.)",
-            "pct": 58.2
-          },
-          {
-            "label": "Identify unique post-transplant medical support needs (text least freq.)",
-            "pct": 58.2
           }
         ],
         "quotes": []
@@ -129850,202 +128752,6 @@
     ]
   },
   {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5554523/",
-    "title": "Dispelling the Myth: Training in Neuroscience Reduces — But Does Not Eliminate — Neuromyths",
-    "panel": "Educators & Educational Neuroscientists",
-    "source": "Macdonald et al. (2017, Front. Psychol., Public N=3,045 · Educators N=598 · High-Neuro N=234)",
-    "discipline": "Higher Education & Media",
-    "topic": "Educational Studies & Neuromyths",
-    "topics": [
-      "Education",
-      "Neuromyths",
-      "Learning Styles",
-      "Neuroscience"
-    ],
-    "date": "August 10, 2017",
-    "cohort": "educators, neuroscientists & general public controls",
-    "sourceType": "academic",
-    "questions": [
-      {
-        "label": "Table 5 · Educators Endorsing Classic Neuromyths (vs. Public & High-Neuroscience)",
-        "text": "Share of Educators (N=598) answering incorrectly (endorsing the myth), contrasted with General Public (N=3,045) and High-Neuroscience Exposure (N=234). Average myth endorsement fell across expertise: 68% Public -> 56% Educators -> 46% High-Neuroscience.",
-        "type": "categorical",
-        "multiSelect": true,
-        "total": 598,
-        "options": [
-          {
-            "label": "Preferred learning styles boost learning (Public 93% · High-Neuro 78%)",
-            "pct": 76
-          },
-          {
-            "label": "Sensory-dominated learning styles (Public 88% · High-Neuro 68%)",
-            "pct": 71
-          },
-          {
-            "label": "Dyslexia = seeing letters backwards (Public 76% · High-Neuro 50%)",
-            "pct": 59
-          },
-          {
-            "label": "Classical music boosts reasoning (Public 59% · High-Neuro 43%)",
-            "pct": 55
-          },
-          {
-            "label": "Sugar reduces children’s attention (Public 59% · High-Neuro 39%)",
-            "pct": 50
-          },
-          {
-            "label": "Left-brained vs. right-brained learners (Public 64% · High-Neuro 32%)",
-            "pct": 49
-          },
-          {
-            "label": "Humans use only 10% of their brain (Public 36% · High-Neuro 14%)",
-            "pct": 33
-          }
-        ],
-        "quotes": []
-      }
-    ]
-  },
-  {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3475349/",
-    "title": "Neuromyths in Education: Prevalence and Predictors Among UK and Dutch Teachers",
-    "panel": "Educators & Educational Neuroscientists",
-    "source": "Dekker et al. (2012, Frontiers in Psychology, N = 242 Teachers)",
-    "discipline": "Higher Education & Media",
-    "topic": "Educational Studies & Neuromyths",
-    "topics": [
-      "Education",
-      "Neuromyths",
-      "Teachers",
-      "Brain Gym"
-    ],
-    "date": "October 18, 2012",
-    "cohort": "educators, neuroscientists & general public controls",
-    "sourceType": "academic",
-    "questions": [
-      {
-        "label": "Table 1 · Teachers Believing Neuromyths (UK vs. Netherlands, N = 242)",
-        "text": "Overall, teachers believed 49% of 15 classic neuromyths. Paradoxically, greater general brain knowledge positively predicted believing MORE neuromyths (B = 0.240, p = 0.001).",
-        "type": "categorical",
-        "multiSelect": true,
-        "total": 242,
-        "options": [
-          {
-            "label": "Learning styles (UK 93% · NL 96%) — avg",
-            "pct": 94.5
-          },
-          {
-            "label": "Left-brain / right-brain dominance (UK 91% · NL 86%) — avg",
-            "pct": 88.5
-          },
-          {
-            "label": "Brain Gym coordination exercises (UK 88% · NL 82%) — avg",
-            "pct": 85
-          },
-          {
-            "label": "Omega-3 boosts achievement (UK 69% · NL 54%) — avg",
-            "pct": 61.5
-          },
-          {
-            "label": "Sugar reduces attention (UK 57% · NL 55%) — avg",
-            "pct": 56
-          },
-          {
-            "label": "Use only 10% of brain (UK 48% · NL 46%) — avg",
-            "pct": 47
-          },
-          {
-            "label": "Drinking water prevents brain shrinking (UK 29% · NL 16%) — avg",
-            "pct": 22.5
-          }
-        ],
-        "quotes": []
-      }
-    ]
-  },
-  {
-    "url": "https://fordhaminstitute.org/sites/default/files/publication/pdfs/teachers-desk-science-reading-progress-report-final-429.pdf",
-    "title": "From the Teacher’s Desk: A Science of Reading Progress Report (US K–3 Teachers)",
-    "panel": "K–3 Literacy Teachers (RAND / Fordham)",
-    "source": "Griffith & Fitzpatrick (April 2026, Fordham Institute / RAND ATP, N = 1,244)",
-    "discipline": "Higher Education & Media",
-    "topic": "Early Literacy & Education Policy",
-    "topics": [
-      "Education",
-      "Science of Reading",
-      "Phonics",
-      "K-3 Teachers"
-    ],
-    "date": "April 29, 2026",
-    "cohort": "nationally representative US K–3 public-school teachers (N = 1,244)",
-    "sourceType": "practitioner",
-    "questions": [
-      {
-        "label": "Instructional Approach, Training & Curriculum Usage (N = 1,244, 41.6% Completion)",
-        "text": "Nationally representative RAND American Teacher Panel survey of US K–3 ELA/ESL public-school teachers. Nearly half rely on structured phonics, yet ~1/3 still use balanced literacy/cueing and 41% in high-poverty schools do not express a clear preference for phonics over cueing (54th vs. 44th percentile SoR knowledge gap).",
-        "type": "categorical",
-        "multiSelect": true,
-        "total": 1244,
-        "options": [
-          {
-            "label": "Favor phonics over cueing (30% both equally, 2% cueing)",
-            "pct": 68
-          },
-          {
-            "label": "Recent PD emphasized phonics \"a lot\" (SoR overall: 52%)",
-            "pct": 56
-          },
-          {
-            "label": "Take \"structured\" phonics approach (~33% balanced, ~20% eclectic)",
-            "pct": 50
-          },
-          {
-            "label": "High-poverty teachers NOT clearly favoring phonics over cueing",
-            "pct": 41
-          },
-          {
-            "label": "Use i-Ready Reading (42% high-poverty vs. 31% low-poverty)",
-            "pct": 33
-          },
-          {
-            "label": "Answered all 3 reading-comprehension quiz items correctly",
-            "pct": 23
-          },
-          {
-            "label": "Preservice college prep emphasized phonics \"a lot\"",
-            "pct": 23
-          },
-          {
-            "label": "Still use Benchmark Advance (discredited 3-cueing concerns)",
-            "pct": 19
-          },
-          {
-            "label": "Still use Fountas & Pinnell",
-            "pct": 16
-          }
-        ],
-        "quotes": []
-      },
-      {
-        "label": "State Policy Audit · What Actually Raises Teacher Reading-Science Knowledge?",
-        "text": "Across 18 state Science of Reading policies evaluated, which one predicts stronger teacher knowledge?",
-        "type": "evidence",
-        "total": 1244,
-        "evidence": {
-          "display": "verdict",
-          "barPct": null,
-          "metric": "18 State Literacy Policies Audited",
-          "scoreText": "1 of 18 Significant: SoR Licensure Exam",
-          "verdict": "Licensure Tests & In-Service PD Work",
-          "tone": "agree",
-          "summary": "Only requiring a Science of Reading-aligned initial licensure test predicted higher scores; UFLI Foundations is now #1 curriculum (CKLA users also score higher).",
-          "metaRight": "Fordham / RAND 2026 · N = 1,244"
-        },
-        "quotes": []
-      }
-    ]
-  },
-  {
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3231885/",
     "title": "LiST Delphi: Neonatal Resuscitation Effectiveness on Intrapartum & Preterm Mortality",
     "panel": "Neonatology & Infant Care Consensus Panels",
@@ -130155,43 +128861,6 @@
             "pct": 15
           }
         ],
-        "quotes": []
-      }
-    ]
-  },
-  {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4522975/",
-    "title": "Ten-Society Pediatric Consensus Reversing Delayed Peanut Avoidance in High-Risk Infants",
-    "panel": "Neonatology & Infant Care Consensus Panels",
-    "source": "Fleischer et al. / AAP, AAAAI, ACAAI, EAACI, WAO & 5 Societies (2015, WAO J.)",
-    "discipline": "Medicine, Health & Nutrition",
-    "topic": "Pediatric Allergy & Infant Nutrition",
-    "topics": [
-      "Infant Care",
-      "Peanut Allergy",
-      "Pediatrics",
-      "Consensus Shift"
-    ],
-    "date": "June 15, 2015",
-    "cohort": "international neonatologists & 10-society pediatric allergy panels",
-    "sourceType": "practitioner",
-    "consensusShift": true,
-    "questions": [
-      {
-        "label": "Consensus Reversal · Pre-2008 Avoidance vs. Early Introduction (4–11 Months)",
-        "text": "Should high-risk infants (severe eczema/egg allergy) avoid peanut until age 3, or introduce it early?",
-        "type": "evidence",
-        "total": 10,
-        "evidence": {
-          "display": "verdict",
-          "barPct": null,
-          "metric": "10 Global Allergy & Pediatric Societies (LEAP RCT)",
-          "scoreText": "11–25% ARR · Up to 80% RRR",
-          "verdict": "Reversed to Early Introduction",
-          "tone": "strong-agree",
-          "summary": "AAP, AAAAI, ACAAI, EAACI, WAO, ASCIA, CSACI, IAACI, JSA & SPD reversed avoidance advice, recommending peanut introduction at 4–11 months in high-risk infants.",
-          "metaRight": "WAO J. 2015 · 10 Societies"
-        },
         "quotes": []
       }
     ]
@@ -130350,6 +129019,3346 @@
           "metaRight": "PMC5155311 · 56 invited / 40 R2"
         },
         "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://doi.org/10.1017/S0022050700040602#whaples-1995-p1",
+    "title": "Where Is There Consensus Among American Economic Historians? Part 1 — Colonial Economy, Revolution, Constitution & Antebellum Tariffs (Props #1–13)",
+    "panel": "American Economic Historians (Whaples 1995)",
+    "discipline": "Economics",
+    "source": "Whaples (1995, Journal of Economic History, N = 85 EHA PhDs)",
+    "date": "March 1, 1995",
+    "topics": [
+      "Economic History",
+      "American Revolution"
+    ],
+    "questions": [
+      {
+        "label": "Prop #1 · Colonial Living Standards",
+        "text": "On the eve of the Revolution, free white Americans enjoyed one of the highest standards of living in the world. (Economists: 83% agree / 12% proviso / 5% disagree; Historians: 81% / 16% / 3%)",
+        "type": "proviso",
+        "total": 85,
+        "proviso": {
+          "p_a": 82.1,
+          "p_ap": 13.8,
+          "p_d": 4.1,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #2 · Indentured Servitude",
+        "text": "Indentured servitude solved a capital-market imperfection that enabled poor Europeans to finance migration to America. (Economists: 82% agree / 11% proviso / 7% disagree; Historians: 67% / 21% / 13%)",
+        "type": "proviso",
+        "total": 85,
+        "proviso": {
+          "p_a": 74.7,
+          "p_ap": 15.5,
+          "p_d": 9.8,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #3 · Northern Farmers & Markets",
+        "text": "Eighteenth-century Northern rural farmers were largely isolated from the market economy. (Economists: 6% agree / 33% proviso / 61% disagree; Historians: 9% / 20% / 71%)",
+        "type": "proviso",
+        "total": 85,
+        "proviso": {
+          "p_a": 7.4,
+          "p_ap": 27,
+          "p_d": 65.6,
+          "maj": "Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #4 · Colonial Debts & Revolution",
+        "text": "Colonists' debts to British merchants were a most powerful cause of the American Revolution. (Economists: 0% agree / 8% proviso / 92% disagree; Historians: 12% / 15% / 74%; Pr 97/95)",
+        "type": "proviso",
+        "total": 85,
+        "proviso": {
+          "p_a": 5.5,
+          "p_ap": 11.2,
+          "p_d": 83.3,
+          "maj": "Strong Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #5 · British Merchant Behavior",
+        "text": "British and Scottish merchant behavior in the 1760s–1770s was a primary cause of the Revolution. (Economists: 10% agree / 31% proviso / 59% disagree; Historians: 12% / 15% / 73%)",
+        "type": "proviso",
+        "total": 85,
+        "proviso": {
+          "p_a": 10.9,
+          "p_ap": 23.7,
+          "p_d": 65.4,
+          "maj": "Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #6 · Navigation Acts Costs",
+        "text": "The economic costs of British Navigation Acts trade restrictions on the colonies were small. (Economists: 60% agree / 29% proviso / 12% disagree; Historians: 65% / 24% / 11%)",
+        "type": "proviso",
+        "total": 85,
+        "proviso": {
+          "p_a": 62,
+          "p_ap": 26.6,
+          "p_d": 11.4,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #7 · British Policy Spark",
+        "text": "The economic burden of British imperial policies was the spark to the American Revolution. (Economists: 21% agree / 26% proviso / 53% disagree; Historians: 13% / 29% / 58%)",
+        "type": "proviso",
+        "total": 85,
+        "proviso": {
+          "p_a": 17.3,
+          "p_ap": 27.4,
+          "p_d": 55.3,
+          "maj": "Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #8 · Constitution Delegates' Interests",
+        "text": "Personal economic interests of Constitutional Convention delegates significantly affected their voting. (Economists: 27% agree / 43% proviso / 30% disagree; Historians: 25% / 22% / 53%; Pr 91/95)",
+        "type": "proviso",
+        "total": 85,
+        "proviso": {
+          "p_a": 26.1,
+          "p_ap": 33.4,
+          "p_d": 40.5,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #9 · Cotton Export Engine",
+        "text": "Export trade, especially cotton, was of prime importance in stimulating the early/antebellum U.S. economy. (Economists: 36% agree / 33% proviso / 31% disagree; Historians: 56% / 28% / 17%)",
+        "type": "proviso",
+        "total": 85,
+        "proviso": {
+          "p_a": 45,
+          "p_ap": 30.5,
+          "p_d": 24.5,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #10 · Antebellum Tariffs North vs. South",
+        "text": "Antebellum tariffs harmed the South and benefited the North. (Economists: 49% agree / 44% proviso / 7% disagree; Historians: 34% / 37% / 29%; Pr 96/98)",
+        "type": "proviso",
+        "total": 85,
+        "proviso": {
+          "p_a": 42.1,
+          "p_ap": 40.8,
+          "p_d": 17.1,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #11 · Free-Land Policy Drain",
+        "text": "Nineteenth-century U.S. free-land policy represented a net drain on productive capacity. (Economists: 16% agree / 14% proviso / 70% disagree; Historians: 3% / 13% / 84%)",
+        "type": "proviso",
+        "total": 85,
+        "proviso": {
+          "p_a": 10,
+          "p_ap": 13.5,
+          "p_d": 76.5,
+          "maj": "Strong Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #12 · Female Wage Ratio & Industry",
+        "text": "A lower female-to-male earnings ratio in the Northeast helped it industrialize before the South. (Economists: 17% agree / 34% proviso / 49% disagree; Historians: 23% / 20% / 57%)",
+        "type": "proviso",
+        "total": 85,
+        "proviso": {
+          "p_a": 19.8,
+          "p_ap": 27.6,
+          "p_d": 52.6,
+          "maj": "Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #13 · Cotton Textiles & Tariffs",
+        "text": "Before 1833, the U.S. cotton textile industry depended almost entirely on tariff protection. (Economists: 30% agree / 36% proviso / 33% disagree; Historians: 9% / 36% / 55%; Pr 94/92)",
+        "type": "proviso",
+        "total": 85,
+        "proviso": {
+          "p_a": 20.5,
+          "p_ap": 36.2,
+          "p_d": 43.3,
+          "maj": "Agree"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://doi.org/10.1017/S0022050700040602#whaples-1995-p2",
+    "title": "Where Is There Consensus Among American Economic Historians? Part 2 — Slavery, Agrarian Populism & the Post-Civil War South (Props #14–26)",
+    "panel": "American Economic Historians (Whaples 1995)",
+    "discipline": "Economics",
+    "source": "Whaples (1995, Journal of Economic History, N = 85 EHA PhDs)",
+    "date": "March 1, 1995",
+    "topics": [
+      "Economic History",
+      "Slavery & Reconstruction"
+    ],
+    "questions": [
+      {
+        "label": "Prop #14 · Planter Rationality",
+        "text": "Slavery was irrationally maintained by planters indifferent to their own economic interests. (Economists: 2% agree / 4% proviso / 93% disagree; Historians: 3% / 8% / 90%)",
+        "type": "proviso",
+        "total": 85,
+        "proviso": {
+          "p_a": 2.5,
+          "p_ap": 5.8,
+          "p_d": 91.7,
+          "maj": "Strong Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #15 · Was Slavery Moribund?",
+        "text": "The slave system was economically moribund on the eve of the Civil War. (Economists: 0% agree / 2% proviso / 98% disagree; Historians: 3% / 3% / 95%)",
+        "type": "proviso",
+        "total": 85,
+        "proviso": {
+          "p_a": 1.4,
+          "p_ap": 2.5,
+          "p_d": 96.1,
+          "maj": "Strong Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #16 · Slave Agriculture Efficiency",
+        "text": "Slave agriculture was considerably more efficient than nonslave Southern farming (Fogel & Engerman thesis). (Economists: 48% agree / 24% proviso / 28% disagree; Historians: 30% / 35% / 35%)",
+        "type": "proviso",
+        "total": 85,
+        "proviso": {
+          "p_a": 39.7,
+          "p_ap": 29,
+          "p_d": 31.3,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #17 · Material Conditions of Slaves",
+        "text": "Material (not psychological) living conditions of slaves compared favorably to free industrial workers. (Economists: 23% agree / 35% proviso / 42% disagree; Historians: 22% / 19% / 58%)",
+        "type": "proviso",
+        "total": 85,
+        "proviso": {
+          "p_a": 22.6,
+          "p_ap": 27.8,
+          "p_d": 49.6,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #18 · Agrarian Protest & Commercialization",
+        "text": "Midwestern agrarian protest (1870–1900) reacted primarily to the commercialization of agriculture. (Economists: 30% agree / 41% proviso / 30% disagree; Historians: 38% / 32% / 30%)",
+        "type": "proviso",
+        "total": 85,
+        "proviso": {
+          "p_a": 33.5,
+          "p_ap": 36.7,
+          "p_d": 29.8,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #19 · Agrarian Protest & Price Movements",
+        "text": "Agrarian protest reacted primarily to movements in agricultural prices. (Economists: 19% agree / 47% proviso / 35% disagree; Historians: 49% / 46% / 5%; Pr 99/99)",
+        "type": "proviso",
+        "total": 85,
+        "proviso": {
+          "p_a": 32.6,
+          "p_ap": 46.3,
+          "p_d": 21.1,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #20 · Agrarian Protest & Farm Decline",
+        "text": "Agrarian protest reacted primarily to the deteriorating economic status of farmers. (Economists: 22% agree / 24% proviso / 54% disagree; Historians: 34% / 37% / 29%; Pr 92/97)",
+        "type": "proviso",
+        "total": 85,
+        "proviso": {
+          "p_a": 27.5,
+          "p_ap": 30,
+          "p_d": 42.5,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #21 · Postbellum Merchant Monopoly",
+        "text": "Postbellum rural merchant monopolies exploited farmers into excessive cotton growing through credit. (Economists: 27% agree / 24% proviso / 49% disagree; Historians: 36% / 42% / 21%; Pr 96/98)",
+        "type": "proviso",
+        "total": 85,
+        "proviso": {
+          "p_a": 31.2,
+          "p_ap": 32.4,
+          "p_d": 36.4,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #22 · Postbellum Cotton Crop Mix",
+        "text": "The postbellum Southern cotton crop mix was economically inefficient. (Economists: 26% agree / 14% proviso / 60% disagree; Historians: 31% / 25% / 44%)",
+        "type": "proviso",
+        "total": 85,
+        "proviso": {
+          "p_a": 28.3,
+          "p_ap": 19,
+          "p_d": 52.7,
+          "maj": "Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #23 · Sharecropping & Growth",
+        "text": "Sharecropping impeded economic growth in the postbellum South. (Economists: 26% agree / 21% proviso / 52% disagree; Historians: 47% / 20% / 33%)",
+        "type": "proviso",
+        "total": 85,
+        "proviso": {
+          "p_a": 35.8,
+          "p_ap": 20.6,
+          "p_d": 43.6,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #24 · Black Economic Gains 1865–1915",
+        "text": "American Blacks achieved substantial economic gains in the half-century after 1865. (Economists: 47% agree / 26% proviso / 26% disagree; Historians: 27% / 27% / 46%)",
+        "type": "proviso",
+        "total": 85,
+        "proviso": {
+          "p_a": 38,
+          "p_ap": 26.6,
+          "p_d": 35.4,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #25 · White Competition & Racial Coercion",
+        "text": "Economic competition among whites played an important part in protecting Blacks from racial coercion. (Economists: 26% agree / 40% proviso / 34% disagree; Historians: 0% / 22% / 78%; sharpest E–H split, Pr 99/99)",
+        "type": "proviso",
+        "total": 85,
+        "proviso": {
+          "p_a": 14.1,
+          "p_ap": 31.7,
+          "p_d": 54.2,
+          "maj": "Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #26 · 1930s Laws & Southern Convergence",
+        "text": "The South's modern economic convergence began when 1930s federal farm and labor laws broke the regional labor market. (Economists: 38% agree / 24% proviso / 38% disagree; Historians: 50% / 23% / 27%)",
+        "type": "proviso",
+        "total": 85,
+        "proviso": {
+          "p_a": 43.5,
+          "p_ap": 23.5,
+          "p_d": 33,
+          "maj": "Agree"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://doi.org/10.1017/S0022050700040602#whaples-1995-p3",
+    "title": "Where Is There Consensus Among American Economic Historians? Part 3 — Banking, Railroads, Labor, the Great Depression & the New Deal (Props #27–40)",
+    "panel": "American Economic Historians (Whaples 1995)",
+    "discipline": "Economics",
+    "source": "Whaples (1995, Journal of Economic History, N = 85 EHA PhDs)",
+    "date": "March 1, 1995",
+    "topics": [
+      "Economic History",
+      "Great Depression"
+    ],
+    "questions": [
+      {
+        "label": "Prop #27 · Jackson & 1830s Crisis",
+        "text": "The 1830s inflation and financial crisis originated largely beyond President Jackson's Second Bank actions. (Economists: 72% agree / 15% proviso / 13% disagree; Historians: 69% / 28% / 3%)",
+        "type": "proviso",
+        "total": 85,
+        "proviso": {
+          "p_a": 70.6,
+          "p_ap": 21,
+          "p_d": 8.4,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #28 · Antebellum Free Banking",
+        "text": "Antebellum \"free banking\" hurt the U.S. economy. (Economists: 0% agree / 2% proviso / 98% disagree; Historians: 17% / 17% / 67%; Pr 99/99)",
+        "type": "proviso",
+        "total": 85,
+        "proviso": {
+          "p_a": 7.8,
+          "p_ap": 8.9,
+          "p_d": 83.3,
+          "maj": "Strong Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #29 · Gold Standard Stabilization",
+        "text": "The late 19th- and early 20th-century Gold Standard effectively stabilized prices and business cycles. (Economists: 12% agree / 24% proviso / 63% disagree; Historians: 12% / 21% / 67%)",
+        "type": "proviso",
+        "total": 85,
+        "proviso": {
+          "p_a": 12.1,
+          "p_ap": 22.7,
+          "p_d": 65.2,
+          "maj": "Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #30 · Railroads Indispensable?",
+        "text": "Without railroads, the 19th-century American economy would have grown very little. (Economists: 9% agree / 2% proviso / 89% disagree; Historians: 13% / 21% / 66%; Pr 99/99)",
+        "type": "proviso",
+        "total": 85,
+        "proviso": {
+          "p_a": 10.8,
+          "p_ap": 10.7,
+          "p_d": 78.5,
+          "maj": "Strong Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #31 · Women's Labor Participation",
+        "text": "Women's long-run labor-force participation rose more from economic developments than from shifts in social norms. (Economists: 26% agree / 53% proviso / 21% disagree; Historians: 66% / 19% / 14%; Pr 99/58)",
+        "type": "proviso",
+        "total": 85,
+        "proviso": {
+          "p_a": 44.6,
+          "p_ap": 37.6,
+          "p_d": 17.8,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #32 · Workweek Decline & Wages",
+        "text": "The pre-Depression decline in the manufacturing workweek was primarily due to economic growth and higher wages. (Economists: 54% agree / 28% proviso / 18% disagree; Historians: 63% / 19% / 19%)",
+        "type": "proviso",
+        "total": 85,
+        "proviso": {
+          "p_a": 57.8,
+          "p_ap": 23.8,
+          "p_d": 18.4,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #33 · Workweek Decline & Unions",
+        "text": "The pre-Depression decline in the manufacturing workweek was primarily due to labor unions. (Economists: 5% agree / 24% proviso / 71% disagree; Historians: 6% / 32% / 62%)",
+        "type": "proviso",
+        "total": 85,
+        "proviso": {
+          "p_a": 5.5,
+          "p_ap": 27.7,
+          "p_d": 66.8,
+          "maj": "Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #34 · Monetary Cause of Depression",
+        "text": "Monetary forces were the primary cause of the Great Depression. (Economists: 14% agree / 33% proviso / 52% disagree; Historians: 17% / 17% / 66%)",
+        "type": "proviso",
+        "total": 85,
+        "proviso": {
+          "p_a": 15.5,
+          "p_ap": 25.8,
+          "p_d": 58.7,
+          "maj": "Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #35 · Money Demand 1930–1931Q3",
+        "text": "Money demand fell faster than money supply during 1930 through 1931Q3. (Economists: 48% agree / 12% proviso / 40% disagree; Historians: 46% / 23% / 31%)",
+        "type": "proviso",
+        "total": 85,
+        "proviso": {
+          "p_a": 47.1,
+          "p_ap": 17,
+          "p_d": 35.9,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #36 · Fed Powers to Halt Deflation",
+        "text": "The Federal Reserve had ample powers to cut short the Great Depression deflation and banking collapse. (Economists: 32% agree / 43% proviso / 25% disagree; Historians: 31% / 47% / 22%)",
+        "type": "proviso",
+        "total": 85,
+        "proviso": {
+          "p_a": 31.5,
+          "p_ap": 44.8,
+          "p_d": 23.7,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #37 · Autonomous Spending Drop",
+        "text": "A fall in autonomous spending, especially investment, primarily explains the onset of the Great Depression. (Economists: 18% agree / 44% proviso / 39% disagree; Historians: 23% / 29% / 49%)",
+        "type": "proviso",
+        "total": 85,
+        "proviso": {
+          "p_a": 20.1,
+          "p_ap": 36.7,
+          "p_d": 43.2,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #38 · Smoot-Hawley Tariff",
+        "text": "Passage of the Smoot-Hawley Tariff exacerbated the Great Depression. (Economists: 60% agree / 26% proviso / 14% disagree; Historians: 64% / 21% / 15%)",
+        "type": "proviso",
+        "total": 85,
+        "proviso": {
+          "p_a": 61.8,
+          "p_ap": 23.7,
+          "p_d": 14.5,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #39 · New Deal Lengthened Depression",
+        "text": "Taken as a whole, government policies of the New Deal served to lengthen and deepen the Great Depression. (Economists: 27% agree / 22% proviso / 51% disagree; Historians: 6% / 21% / 74%; Pr 97/95)",
+        "type": "proviso",
+        "total": 85,
+        "proviso": {
+          "p_a": 17.3,
+          "p_ap": 21.4,
+          "p_d": 61.3,
+          "maj": "Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #40 · Pre-Depression Volatility",
+        "text": "Cyclical volatility of GNP and unemployment was greater before the Great Depression than after WWII. (Economists: 54% agree / 24% proviso / 22% disagree; Historians: 73% / 23% / 3%; Pr 95/97)",
+        "type": "proviso",
+        "total": 85,
+        "proviso": {
+          "p_a": 63,
+          "p_ap": 23.6,
+          "p_d": 13.4,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://www.jstor.org/stable/1801612#kearl-1979-p1",
+    "title": "A Confusion of Economists? Part 1 — Trade, Money, Minimum Wage & Galbraith's Corporate State (1976 Survey, Props #1–10)",
+    "panel": "AEA Survey",
+    "discipline": "Economics",
+    "source": "Kearl, Pope, Whiting & Wimmer (1979, AER, 1976 U.S. Survey, N = 211)",
+    "date": "May 1, 1979",
+    "topics": [
+      "History of Economics",
+      "Trade & Monetary Policy"
+    ],
+    "questions": [
+      {
+        "label": "Prop #1 · Tariffs & Quotas",
+        "text": "Tariffs and import quotas reduce general economic welfare.",
+        "type": "proviso",
+        "total": 211,
+        "proviso": {
+          "p_a": 81,
+          "p_ap": 16,
+          "p_d": 3,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #2 · Guaranteed Job Program",
+        "text": "The government should be an employer of last resort and initiate a guaranteed job program.",
+        "type": "proviso",
+        "total": 211,
+        "proviso": {
+          "p_a": 26,
+          "p_ap": 27,
+          "p_d": 47,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #3 · Money Supply vs. Interest Rate",
+        "text": "The money supply is a more important target than interest rates for monetary policy. (Stratum split: 58% of elite top-7 full professors disagreed vs. 74% of other academics agreeing.)",
+        "type": "proviso",
+        "total": 211,
+        "proviso": {
+          "p_a": 48,
+          "p_ap": 23,
+          "p_d": 29,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #4 · Cash vs. In-Kind Transfers",
+        "text": "Cash payments are superior to transfers-in-kind.",
+        "type": "proviso",
+        "total": 211,
+        "proviso": {
+          "p_a": 68,
+          "p_ap": 24,
+          "p_d": 8,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #5 · Flexible Exchange Rates",
+        "text": "Flexible exchange rates offer an effective international monetary arrangement.",
+        "type": "proviso",
+        "total": 211,
+        "proviso": {
+          "p_a": 61,
+          "p_ap": 34,
+          "p_d": 5,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #6 · Galbraith's \"Corporate State\"",
+        "text": "The \"Corporate State,\" as depicted by Galbraith, accurately describes the context and structure of the U.S. economy. (Stratum split: 80% of elite top-7 full professors disagreed vs. 60% of other academics agreeing.)",
+        "type": "proviso",
+        "total": 211,
+        "proviso": {
+          "p_a": 18,
+          "p_ap": 34,
+          "p_d": 48,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #7 · Minimum Wage & Youth Unemployment",
+        "text": "A minimum wage increases unemployment among young and unskilled workers.",
+        "type": "proviso",
+        "total": 211,
+        "proviso": {
+          "p_a": 68,
+          "p_ap": 22,
+          "p_d": 10,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #8 · Inflation-Indexed Tax Brackets",
+        "text": "The government should index the income tax rate structure for inflation.",
+        "type": "proviso",
+        "total": 211,
+        "proviso": {
+          "p_a": 41,
+          "p_ap": 27,
+          "p_d": 32,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #9 · Fiscal Stimulus",
+        "text": "Fiscal policy has a significant stimulative impact on a less than fully employed economy.",
+        "type": "proviso",
+        "total": 211,
+        "proviso": {
+          "p_a": 65,
+          "p_ap": 27,
+          "p_d": 8,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #10 · More Equal Income Distribution",
+        "text": "The distribution of income in the United States should be more equal.",
+        "type": "proviso",
+        "total": 211,
+        "proviso": {
+          "p_a": 40,
+          "p_ap": 31,
+          "p_d": 29,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://www.jstor.org/stable/1801612#kearl-1979-p2",
+    "title": "A Confusion of Economists? Part 2 — Antitrust, Inflation, Negative Income Tax, Rent Controls & Effluent Taxes (1976 Survey, Props #11–20)",
+    "panel": "AEA Survey",
+    "discipline": "Economics",
+    "source": "Kearl, Pope, Whiting & Wimmer (1979, AER, 1976 U.S. Survey, N = 211)",
+    "date": "May 1, 1979",
+    "topics": [
+      "History of Economics",
+      "Regulation & Welfare"
+    ],
+    "questions": [
+      {
+        "label": "Prop #11 · Defense Spending",
+        "text": "National defense expenditures should be reduced from the present level.",
+        "type": "proviso",
+        "total": 211,
+        "proviso": {
+          "p_a": 36,
+          "p_ap": 30,
+          "p_d": 34,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #12 · Vigorous Antitrust",
+        "text": "Antitrust laws should be used vigorously to reduce monopoly power from its current level.",
+        "type": "proviso",
+        "total": 211,
+        "proviso": {
+          "p_a": 49,
+          "p_ap": 36,
+          "p_d": 15,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #13 · Monetary Theory of Inflation",
+        "text": "Inflation is primarily a monetary phenomenon.",
+        "type": "proviso",
+        "total": 211,
+        "proviso": {
+          "p_a": 27,
+          "p_ap": 30,
+          "p_d": 43,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #14 · Negative Income Tax",
+        "text": "The government should restructure the welfare system along lines of a \"negative income tax.\"",
+        "type": "proviso",
+        "total": 211,
+        "proviso": {
+          "p_a": 58,
+          "p_ap": 34,
+          "p_d": 8,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #15 · Wage-Price Controls",
+        "text": "Wage-price controls should be used to control inflation.",
+        "type": "proviso",
+        "total": 211,
+        "proviso": {
+          "p_a": 6,
+          "p_ap": 22,
+          "p_d": 72,
+          "maj": "Strong Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #16 · Rent Ceilings",
+        "text": "A ceiling on rents reduces the quantity and quality of housing available.",
+        "type": "proviso",
+        "total": 211,
+        "proviso": {
+          "p_a": 78,
+          "p_ap": 20,
+          "p_d": 2,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #17 · Fixed Money-Growth Rule",
+        "text": "The Fed should be instructed to increase the money supply at a fixed rate.",
+        "type": "proviso",
+        "total": 211,
+        "proviso": {
+          "p_a": 14,
+          "p_ap": 25,
+          "p_d": 61,
+          "maj": "Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #18 · Effluent Taxes vs. Ceilings",
+        "text": "Effluent taxes represent a better approach to pollution control than imposition of pollution ceilings.",
+        "type": "proviso",
+        "total": 211,
+        "proviso": {
+          "p_a": 50,
+          "p_ap": 31,
+          "p_d": 19,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #19 · Inflation-Indexed Bond",
+        "text": "The government should issue an inflation-indexed security.",
+        "type": "proviso",
+        "total": 211,
+        "proviso": {
+          "p_a": 33,
+          "p_ap": 25,
+          "p_d": 42,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #20 · Reduce Government Spending",
+        "text": "The level of government spending should be reduced (disregarding expenditures for stabilization).",
+        "type": "proviso",
+        "total": 211,
+        "proviso": {
+          "p_a": 34,
+          "p_ap": 23,
+          "p_d": 43,
+          "maj": "Agree"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://www.jstor.org/stable/1801612#kearl-1979-p3",
+    "title": "A Confusion of Economists? Part 3 — Deregulation, Oil Prices, Redistribution, Phillips Curve & Labor Unions (1976 Survey, Props #21–30)",
+    "panel": "AEA Survey",
+    "discipline": "Economics",
+    "source": "Kearl, Pope, Whiting & Wimmer (1979, AER, 1976 U.S. Survey, N = 211)",
+    "date": "May 1, 1979",
+    "topics": [
+      "History of Economics",
+      "Macroeconomics & Labor"
+    ],
+    "questions": [
+      {
+        "label": "Prop #21 · Fed Constant Money Growth Capacity",
+        "text": "The Fed has the capacity to achieve a constant rate of growth of the money supply if it so desired. (Note: 1979 AER Table 1 misprinted disagree as 34%, summing to 110%; Table 2 mean 2.1 confirms 24% disagree.)",
+        "type": "proviso",
+        "total": 211,
+        "proviso": {
+          "p_a": 35,
+          "p_ap": 41,
+          "p_d": 24,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #22 · ICC/CAB Deregulation",
+        "text": "Reducing the regulatory power of the ICC, CAB et al. would improve the efficiency of the U.S. economy.",
+        "type": "proviso",
+        "total": 211,
+        "proviso": {
+          "p_a": 47,
+          "p_ap": 31,
+          "p_d": 22,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #23 · Cyclically Balanced Budget",
+        "text": "The federal budget should be balanced over the business cycle rather than yearly.",
+        "type": "proviso",
+        "total": 211,
+        "proviso": {
+          "p_a": 53,
+          "p_ap": 30,
+          "p_d": 17,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #24 · Oil Companies & Oil Prices",
+        "text": "The fundamental cause of the rise in oil prices of the past three years is the monopoly power of the large oil companies. (96% of elite top-7 full professors disagreed.)",
+        "type": "proviso",
+        "total": 211,
+        "proviso": {
+          "p_a": 11,
+          "p_ap": 14,
+          "p_d": 75,
+          "maj": "Strong Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #25 · Redistribution Role",
+        "text": "The redistribution of income is a legitimate role for government in the context of the U.S. economy.",
+        "type": "proviso",
+        "total": 211,
+        "proviso": {
+          "p_a": 52,
+          "p_ap": 29,
+          "p_d": 19,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #26 · Short-Run Phillips Trade-Off",
+        "text": "In the short run, unemployment can be reduced by increasing the rate of inflation.",
+        "type": "proviso",
+        "total": 211,
+        "proviso": {
+          "p_a": 31,
+          "p_ap": 33,
+          "p_d": 36,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #27 · Ford Fiscal Policy",
+        "text": "The fiscal policy proposed by the Ford Administration for the coming year is too restrictive.",
+        "type": "proviso",
+        "total": 211,
+        "proviso": {
+          "p_a": 40,
+          "p_ap": 19,
+          "p_d": 41,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #28 · Deposit Interest Ceilings",
+        "text": "The ceiling on interest paid on time deposits should be removed.",
+        "type": "proviso",
+        "total": 211,
+        "proviso": {
+          "p_a": 76,
+          "p_ap": 18,
+          "p_d": 6,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #29 · Consumer Protection Laws",
+        "text": "\"Consumer protection\" laws generally reduce economic efficiency.",
+        "type": "proviso",
+        "total": 211,
+        "proviso": {
+          "p_a": 24,
+          "p_ap": 28,
+          "p_d": 48,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #30 · Labor Union Power",
+        "text": "The economic power of labor unions should be significantly curtailed.",
+        "type": "proviso",
+        "total": 211,
+        "proviso": {
+          "p_a": 32,
+          "p_ap": 38,
+          "p_d": 30,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://doi.org/10.2307/2117401#alston-1992-p1",
+    "title": "Is There a Consensus Among Economists in the 1990s? Part 1 — Trade, Deficits, USSR Shock Therapy, Minimum Wage & Antitrust (Props #1–3, 5–13)",
+    "panel": "AEA Survey",
+    "discipline": "Economics",
+    "source": "Alston, Kearl & Vaughan (1992, AER, 1990 U.S. Survey, N = 464)",
+    "date": "May 1, 1992",
+    "topics": [
+      "History of Economics",
+      "Trade & Fiscal Policy"
+    ],
+    "questions": [
+      {
+        "label": "Prop #1 · Tariffs & Quotas",
+        "text": "Tariffs and import quotas usually reduce general economic welfare. (Props #4, #14, and #16 appear separately in the classic 1992 card.)",
+        "type": "proviso",
+        "total": 464,
+        "proviso": {
+          "p_a": 71.9,
+          "p_ap": 21.5,
+          "p_d": 6.6,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #2 · Large Federal Deficit",
+        "text": "A large federal budget deficit has an adverse effect on the economy.",
+        "type": "proviso",
+        "total": 464,
+        "proviso": {
+          "p_a": 35.7,
+          "p_ap": 48.4,
+          "p_d": 15.9,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #3 · Money Supply vs. Interest Rate",
+        "text": "The money supply is a more important target than interest rates for monetary policy.",
+        "type": "proviso",
+        "total": 464,
+        "proviso": {
+          "p_a": 35.4,
+          "p_ap": 23.1,
+          "p_d": 41.5,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #5 · Flexible Exchange Rates",
+        "text": "Flexible and floating exchange rates offer an effective international monetary arrangement.",
+        "type": "proviso",
+        "total": 464,
+        "proviso": {
+          "p_a": 57.1,
+          "p_ap": 34.3,
+          "p_d": 8.6,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #6 · USSR \"Cold Turkey\" Reform",
+        "text": "In the USSR, rapid \"cold turkey\" transition reform is better than a gradual approach.",
+        "type": "proviso",
+        "total": 464,
+        "proviso": {
+          "p_a": 27.8,
+          "p_ap": 31.1,
+          "p_d": 41.1,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #7 · Minimum Wage & Youth Unemployment",
+        "text": "A minimum wage increases unemployment among young and unskilled workers.",
+        "type": "proviso",
+        "total": 464,
+        "proviso": {
+          "p_a": 56.8,
+          "p_ap": 22.5,
+          "p_d": 20.7,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #8 · Self-Correcting Economy",
+        "text": "The economy tends to return to full employment automatically without discretionary stabilization.",
+        "type": "proviso",
+        "total": 464,
+        "proviso": {
+          "p_a": 21.6,
+          "p_ap": 30,
+          "p_d": 48.4,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #9 · Fiscal Policy Stimulus",
+        "text": "Fiscal policy has a significant stimulative impact on a less than fully employed economy.",
+        "type": "proviso",
+        "total": 464,
+        "proviso": {
+          "p_a": 59.9,
+          "p_ap": 30.9,
+          "p_d": 9.2,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #10 · More Equal Income Distribution",
+        "text": "The distribution of income in the United States should be more equal.",
+        "type": "proviso",
+        "total": 464,
+        "proviso": {
+          "p_a": 48.7,
+          "p_ap": 24.5,
+          "p_d": 26.8,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #11 · Wage Contracts & Full Employment",
+        "text": "Long-term wage contracts prevent continuous full employment in the economy.",
+        "type": "proviso",
+        "total": 464,
+        "proviso": {
+          "p_a": 5.3,
+          "p_ap": 21.2,
+          "p_d": 73.5,
+          "maj": "Strong Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #12 · Vigorous Antitrust",
+        "text": "Antitrust laws should be enforced vigorously to reduce monopoly power from its current level.",
+        "type": "proviso",
+        "total": 464,
+        "proviso": {
+          "p_a": 35.1,
+          "p_ap": 37.1,
+          "p_d": 27.8,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #13 · Monetary Theory of Inflation",
+        "text": "Inflation is primarily a monetary phenomenon.",
+        "type": "proviso",
+        "total": 464,
+        "proviso": {
+          "p_a": 40.3,
+          "p_ap": 30.8,
+          "p_d": 28.9,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://doi.org/10.2307/2117401#alston-1992-p2",
+    "title": "Is There a Consensus Among Economists in the 1990s? Part 2 — Wage-Price Controls, Monetary Rules, EPA Regulation, Oil Prices & Phillips Curve (Props #15, 17–28)",
+    "panel": "AEA Survey",
+    "discipline": "Economics",
+    "source": "Alston, Kearl & Vaughan (1992, AER, 1990 U.S. Survey, N = 464)",
+    "date": "May 1, 1992",
+    "topics": [
+      "History of Economics",
+      "Regulation & Macro"
+    ],
+    "questions": [
+      {
+        "label": "Prop #15 · Wage-Price Controls",
+        "text": "Wage-price controls should be used to control inflation.",
+        "type": "proviso",
+        "total": 464,
+        "proviso": {
+          "p_a": 8.4,
+          "p_ap": 17.7,
+          "p_d": 73.9,
+          "maj": "Strong Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #17 · Fixed Money-Growth Rule",
+        "text": "The Fed should be instructed to increase the money supply at a fixed rate.",
+        "type": "proviso",
+        "total": 464,
+        "proviso": {
+          "p_a": 13.7,
+          "p_ap": 31.2,
+          "p_d": 55.1,
+          "maj": "Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #18 · Effluent Taxes & Permits",
+        "text": "Effluent taxes and marketable pollution permits represent a better approach to pollution control than ceilings.",
+        "type": "proviso",
+        "total": 464,
+        "proviso": {
+          "p_a": 56.3,
+          "p_ap": 22.9,
+          "p_d": 20.8,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #19 · Inflation-Indexed Bond",
+        "text": "The government should issue an inflation-indexed security.",
+        "type": "proviso",
+        "total": 464,
+        "proviso": {
+          "p_a": 33.9,
+          "p_ap": 27.7,
+          "p_d": 38.4,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #20 · Reduce Government Spending/GNP",
+        "text": "The level of government spending should be reduced as a percentage of GNP.",
+        "type": "proviso",
+        "total": 464,
+        "proviso": {
+          "p_a": 35.9,
+          "p_ap": 19.2,
+          "p_d": 44.9,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #21 · Fed Constant Money Growth Capacity",
+        "text": "The Fed has the capacity to achieve a constant rate of growth of the money supply if it so desired.",
+        "type": "proviso",
+        "total": 464,
+        "proviso": {
+          "p_a": 26,
+          "p_ap": 36.6,
+          "p_d": 37.4,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #22 · U.S. Agricultural Resources",
+        "text": "Too many resources are currently devoted to U.S. agriculture.",
+        "type": "proviso",
+        "total": 464,
+        "proviso": {
+          "p_a": 51.9,
+          "p_ap": 25.5,
+          "p_d": 22.6,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #23 · Reduce EPA Power",
+        "text": "Reducing the regulatory power of the EPA would improve the efficiency of the U.S. economy.",
+        "type": "proviso",
+        "total": 464,
+        "proviso": {
+          "p_a": 10.8,
+          "p_ap": 25.8,
+          "p_d": 63.4,
+          "maj": "Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #24 · Cyclically Balanced Budget",
+        "text": "The federal budget should be balanced over the business cycle rather than yearly.",
+        "type": "proviso",
+        "total": 464,
+        "proviso": {
+          "p_a": 61.1,
+          "p_ap": 25.2,
+          "p_d": 13.7,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #25 · Oil Companies & Gulf War Prices",
+        "text": "The rise in gasoline prices after Iraq's invasion of Kuwait resulted primarily from oil-company monopoly power.",
+        "type": "proviso",
+        "total": 464,
+        "proviso": {
+          "p_a": 11.5,
+          "p_ap": 20.5,
+          "p_d": 68,
+          "maj": "Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #26 · Redistribution Role",
+        "text": "The redistribution of income is a legitimate role for government in the United States.",
+        "type": "proviso",
+        "total": 464,
+        "proviso": {
+          "p_a": 57.2,
+          "p_ap": 25.7,
+          "p_d": 17.1,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #27 · Short-Run Phillips Trade-Off",
+        "text": "In the short run, unemployment can be reduced by increasing the rate of inflation.",
+        "type": "proviso",
+        "total": 464,
+        "proviso": {
+          "p_a": 18,
+          "p_ap": 41.8,
+          "p_d": 40.2,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #28 · Supply Shocks",
+        "text": "Supply shocks rather than aggregate demand are the major source of macroeconomic disturbances.",
+        "type": "proviso",
+        "total": 464,
+        "proviso": {
+          "p_a": 12.7,
+          "p_ap": 29.7,
+          "p_d": 57.6,
+          "maj": "Disagree"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://doi.org/10.2307/2117401#alston-1992-p3",
+    "title": "Is There a Consensus Among Economists in the 1990s? Part 3 — Natural Rate, Transition Privatization, Rational Expectations, Tax Cuts & Trade Deficits (Props #29–40)",
+    "panel": "AEA Survey",
+    "discipline": "Economics",
+    "source": "Alston, Kearl & Vaughan (1992, AER, 1990 U.S. Survey, N = 464)",
+    "date": "May 1, 1992",
+    "topics": [
+      "History of Economics",
+      "Tax & Macroeconomics"
+    ],
+    "questions": [
+      {
+        "label": "Prop #29 · Natural Rate of Unemployment",
+        "text": "There is a natural rate of unemployment to which the economy tends in the long run.",
+        "type": "proviso",
+        "total": 464,
+        "proviso": {
+          "p_a": 34.6,
+          "p_ap": 34.4,
+          "p_d": 31,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #30 · Consumer Protection Laws",
+        "text": "\"Consumer protection\" laws generally reduce economic efficiency.",
+        "type": "proviso",
+        "total": 464,
+        "proviso": {
+          "p_a": 18.7,
+          "p_ap": 24.4,
+          "p_d": 56.9,
+          "maj": "Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #31 · Privatize at Transition Onset",
+        "text": "In transition economies such as Poland, state enterprises should be privatized at the onset of reform.",
+        "type": "proviso",
+        "total": 464,
+        "proviso": {
+          "p_a": 36.1,
+          "p_ap": 39.5,
+          "p_d": 24.4,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #32 · Rational Expectations",
+        "text": "Rational expectations prevent systematic monetary policy from causing predictable output swings.",
+        "type": "proviso",
+        "total": 464,
+        "proviso": {
+          "p_a": 17.1,
+          "p_ap": 35.7,
+          "p_d": 47.2,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #33 · Aggregate Demand Short Run Only",
+        "text": "Changes in aggregate demand affect real GNP in the short run only.",
+        "type": "proviso",
+        "total": 464,
+        "proviso": {
+          "p_a": 21.4,
+          "p_ap": 33.2,
+          "p_d": 45.4,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #34 · Large Trade Deficit",
+        "text": "A large balance-of-trade deficit has an adverse effect on the economy.",
+        "type": "proviso",
+        "total": 464,
+        "proviso": {
+          "p_a": 27,
+          "p_ap": 38.3,
+          "p_d": 34.7,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #35 · Marginal Tax Cuts & Work",
+        "text": "Lower marginal income tax rates increase work effort and labor supply.",
+        "type": "proviso",
+        "total": 464,
+        "proviso": {
+          "p_a": 22.8,
+          "p_ap": 33.1,
+          "p_d": 44.1,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #36 · Collusion Among Large Firms",
+        "text": "Collusion is likely to be widespread among large U.S. firms.",
+        "type": "proviso",
+        "total": 464,
+        "proviso": {
+          "p_a": 41,
+          "p_ap": 31,
+          "p_d": 28,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #37 · Trade Deficit & Competitiveness",
+        "text": "The U.S. trade deficit is due primarily to U.S. inability to compete in world markets.",
+        "type": "proviso",
+        "total": 464,
+        "proviso": {
+          "p_a": 18.2,
+          "p_ap": 29.9,
+          "p_d": 51.9,
+          "maj": "Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #38 · Competitive Model vs. Game Theory",
+        "text": "The competitive model is generally more useful than game theory for analyzing market outcomes.",
+        "type": "proviso",
+        "total": 464,
+        "proviso": {
+          "p_a": 25.9,
+          "p_ap": 33.2,
+          "p_d": 40.9,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #39 · Lower Capital Gains Tax",
+        "text": "A lower capital gains tax boosts investment and economic growth.",
+        "type": "proviso",
+        "total": 464,
+        "proviso": {
+          "p_a": 21.3,
+          "p_ap": 28.5,
+          "p_d": 50.2,
+          "maj": "Disagree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #40 · Retaliate Against Dumping",
+        "text": "The U.S. should retaliate against foreign dumping and export subsidies.",
+        "type": "proviso",
+        "total": 464,
+        "proviso": {
+          "p_a": 15.4,
+          "p_ap": 35.9,
+          "p_d": 48.7,
+          "maj": "Agree"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://doi.org/10.2307/2117401#alston-1992-shifts",
+    "title": "1976 to 1990 Shifts in U.S. Economist Consensus & PhD Vintage Effects (Alston, Kearl & Vaughan 1992, Tables 2–3)",
+    "panel": "AEA Survey",
+    "discipline": "Economics",
+    "source": "Alston, Kearl & Vaughan (1992, AER, Tables 2–3, N = 464 vs. 211)",
+    "date": "May 1, 1992",
+    "consensusShift": true,
+    "topics": [
+      "History of Economics",
+      "Consensus Shifts"
+    ],
+    "questions": [
+      {
+        "label": "Table 2 · Matched 4-Strata Shifts (1976 → 1990)",
+        "text": "Comparing matched occupational strata across 21 repeated propositions from Kearl et al. (1976) to Alston et al. (1990), how much did U.S. economist consensus shift?",
+        "type": "evidence",
+        "total": 464,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Significant shifts",
+          "scoreText": "10 of 21 items changed",
+          "verdict": "10/21 Shifted Significantly",
+          "tone": "mixed",
+          "summary": "Monetarism split: monetary-inflation rose 27→39%, while money-target (48→34%), Fed control (36→25%), Phillips (31→16%) and antitrust (49→36%) fell.",
+          "metaRight": "Table 2 · 4 matched strata"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 2 · Unconditional Agree (%) Shifts on 10 Major Repeated Items (1976 vs. 1990)",
+        "text": "Percentage of matched-strata U.S. economists choosing \"Generally Agree\" (unconditional) in 1976 vs. 1990 on the largest longitudinal movers.",
+        "type": "rating",
+        "total": 464,
+        "rating": {
+          "min": 0,
+          "max": 100,
+          "mean": 49,
+          "unipolar": true,
+          "compactGroups": true,
+          "minLabel": "0% generally agree",
+          "maxLabel": "100% generally agree",
+          "badgeLabel": "1976 → 1990 Shifts (10 Movers)",
+          "footerLabel": "Matched-strata unconditional \"Generally Agree\" % (Table 2)",
+          "groups": [
+            {
+              "label": "Tariffs reduce welfare (1976)",
+              "mean": 81
+            },
+            {
+              "label": "Tariffs reduce welfare (1990)",
+              "mean": 76
+            },
+            {
+              "label": "Cash > in-kind (1976)",
+              "mean": 68
+            },
+            {
+              "label": "Cash > in-kind (1990)",
+              "mean": 62
+            },
+            {
+              "label": "Min wage youth unemp (1976)",
+              "mean": 68
+            },
+            {
+              "label": "Min wage youth unemp (1990)",
+              "mean": 61
+            },
+            {
+              "label": "Negative income tax (1976)",
+              "mean": 58
+            },
+            {
+              "label": "Negative income tax (1990)",
+              "mean": 48
+            },
+            {
+              "label": "Vigorous antitrust (1976)",
+              "mean": 49
+            },
+            {
+              "label": "Vigorous antitrust (1990)",
+              "mean": 36
+            },
+            {
+              "label": "Money supply target (1976)",
+              "mean": 48
+            },
+            {
+              "label": "Money supply target (1990)",
+              "mean": 34
+            },
+            {
+              "label": "Fed control of money (1976)",
+              "mean": 36
+            },
+            {
+              "label": "Fed control of money (1990)",
+              "mean": 25
+            },
+            {
+              "label": "Phillips trade-off (1976)",
+              "mean": 31
+            },
+            {
+              "label": "Phillips trade-off (1990)",
+              "mean": 16
+            },
+            {
+              "label": "Inflation monetary (1976)",
+              "mean": 27
+            },
+            {
+              "label": "Inflation monetary (1990)",
+              "mean": 39
+            }
+          ]
+        }
+      },
+      {
+        "label": "Table 3 · PhD Degree Vintage Effects",
+        "text": "Does an economist's PhD graduation cohort drive disagreement—or do active frontier researchers converge regardless of degree vintage?",
+        "type": "evidence",
+        "total": 464,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Vintage effect",
+          "scoreText": "16/40 overall · 0/40 top-10",
+          "verdict": "Vanishes at Top-10 Univ.",
+          "tone": "agree",
+          "summary": "Degree vintage was significant on 16 of 40 items across all economists, yet on 0 of 40 items among active researchers at top-10 departments.",
+          "metaRight": "Table 3 · N = 464"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://doi.org/10.1080/00220485.2014.889963#fuller-2014-p1",
+    "title": "Consensus Among Economists (2011 Update): Part 1 — International Trade, Capital Controls & Immigration (Props #1–7)",
+    "panel": "AEA Survey",
+    "discipline": "Economics",
+    "source": "Fuller & Geide-Stevenson (2014, Journal of Economic Education, 2011 AEA Survey, N = 568)",
+    "date": "April 1, 2014",
+    "consensusShift": true,
+    "topics": [
+      "International Trade",
+      "Consensus Shifts"
+    ],
+    "questions": [
+      {
+        "label": "Prop #1 · Tariffs & Quotas",
+        "text": "Tariffs and import quotas usually reduce general economic welfare.",
+        "type": "proviso",
+        "total": 568,
+        "proviso": {
+          "p_a": 69.6,
+          "p_ap": 25.4,
+          "p_d": 5,
+          "maj": "Strong Agree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": "1990",
+            "ag": 95
+          },
+          {
+            "year": "2000",
+            "ag": 94
+          },
+          {
+            "year": "2011",
+            "ag": 95
+          }
+        ]
+      },
+      {
+        "label": "Prop #2 · Large Trade Deficit",
+        "text": "A large balance-of-trade deficit has an adverse effect on the economy.",
+        "type": "proviso",
+        "total": 568,
+        "proviso": {
+          "p_a": 21.6,
+          "p_ap": 41,
+          "p_d": 37.4,
+          "maj": "Agree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": "1990",
+            "ag": 67
+          },
+          {
+            "year": "2000",
+            "ag": 51
+          },
+          {
+            "year": "2011",
+            "ag": 63
+          }
+        ]
+      },
+      {
+        "label": "Prop #3 · Floating Exchange Rates",
+        "text": "Flexible and floating exchange rates offer an effective international monetary arrangement.",
+        "type": "proviso",
+        "total": 568,
+        "proviso": {
+          "p_a": 71,
+          "p_ap": 26.3,
+          "p_d": 2.7,
+          "maj": "Strong Agree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": "2000",
+            "ag": 95
+          },
+          {
+            "year": "2011",
+            "ag": 97
+          }
+        ]
+      },
+      {
+        "label": "Prop #4 · Trade Deficit & FX Manipulation",
+        "text": "The U.S. trade deficit results primarily from foreign non-tariff barriers and currency manipulation.",
+        "type": "proviso",
+        "total": 568,
+        "proviso": {
+          "p_a": 7.9,
+          "p_ap": 17.2,
+          "p_d": 74.9,
+          "maj": "Strong Disagree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": "2000",
+            "ag": 9
+          },
+          {
+            "year": "2011",
+            "ag": 25
+          }
+        ]
+      },
+      {
+        "label": "Prop #5 · Capital Flow Restrictions",
+        "text": "Restrictions on short-term international capital flows are essential for financial stability in developing countries. (Significant shift: 56%→74%, p = 0.00.)",
+        "type": "proviso",
+        "total": 568,
+        "proviso": {
+          "p_a": 31.5,
+          "p_ap": 42.5,
+          "p_d": 26,
+          "maj": "Strong Agree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": "2000",
+            "ag": 56
+          },
+          {
+            "year": "2011",
+            "ag": 74
+          }
+        ]
+      },
+      {
+        "label": "Prop #6 · World Population Growth",
+        "text": "The benefits of expanding world population outweigh the costs.",
+        "type": "proviso",
+        "total": 568,
+        "proviso": {
+          "p_a": 19.9,
+          "p_ap": 30.5,
+          "p_d": 49.6,
+          "maj": "Agree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": "2000",
+            "ag": 36
+          },
+          {
+            "year": "2011",
+            "ag": 50
+          }
+        ]
+      },
+      {
+        "label": "Prop #7 · Immigration & Average U.S. Wages",
+        "text": "Easing restrictions on immigration depresses the average wage of U.S. workers.",
+        "type": "proviso",
+        "total": 568,
+        "proviso": {
+          "p_a": 16.4,
+          "p_ap": 35,
+          "p_d": 48.6,
+          "maj": "Agree"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://doi.org/10.1080/00220485.2014.889963#fuller-2014-p2",
+    "title": "Consensus Among Economists (2011 Update): Part 2 — Macroeconomics, Efficient Markets, Fiscal Policy & Fed Mandate Reversals (Props #8–21)",
+    "panel": "AEA Survey",
+    "discipline": "Economics",
+    "source": "Fuller & Geide-Stevenson (2014, Journal of Economic Education, 2011 AEA Survey, N = 568)",
+    "date": "April 1, 2014",
+    "consensusShift": true,
+    "topics": [
+      "Macroeconomics",
+      "Consensus Shifts"
+    ],
+    "questions": [
+      {
+        "label": "Prop #8 · Self-Correcting GDP",
+        "text": "An economy tends to return to potential GDP automatically over time.",
+        "type": "proviso",
+        "total": 568,
+        "proviso": {
+          "p_a": 16.6,
+          "p_ap": 40.4,
+          "p_d": 43,
+          "maj": "Agree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": "2000",
+            "ag": 63
+          },
+          {
+            "year": "2011",
+            "ag": 57
+          }
+        ]
+      },
+      {
+        "label": "Prop #9 · Aggregate Demand Short Run Only",
+        "text": "Changes in aggregate demand affect real GDP in the short run only.",
+        "type": "proviso",
+        "total": 568,
+        "proviso": {
+          "p_a": 29,
+          "p_ap": 34.8,
+          "p_d": 36.2,
+          "maj": "Agree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": "2000",
+            "ag": 62
+          },
+          {
+            "year": "2011",
+            "ag": 64
+          }
+        ]
+      },
+      {
+        "label": "Prop #10 · Natural Rate of Unemployment",
+        "text": "There is a natural rate of unemployment to which the economy tends in the long run.",
+        "type": "proviso",
+        "total": 568,
+        "proviso": {
+          "p_a": 37.7,
+          "p_ap": 37.7,
+          "p_d": 24.6,
+          "maj": "Strong Agree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": "2000",
+            "ag": 68
+          },
+          {
+            "year": "2011",
+            "ag": 75
+          }
+        ]
+      },
+      {
+        "label": "Prop #11 · Short-Run Phillips Trade-Off",
+        "text": "In the short run, unemployment can be reduced by increasing the rate of inflation.",
+        "type": "proviso",
+        "total": 568,
+        "proviso": {
+          "p_a": 13.5,
+          "p_ap": 37.8,
+          "p_d": 48.7,
+          "maj": "Agree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": "2000",
+            "ag": 50
+          },
+          {
+            "year": "2011",
+            "ag": 51
+          }
+        ]
+      },
+      {
+        "label": "Prop #12 · Inflation & Money Growth",
+        "text": "Inflation is caused primarily by too much growth in the money supply.",
+        "type": "proviso",
+        "total": 568,
+        "proviso": {
+          "p_a": 42,
+          "p_ap": 36.4,
+          "p_d": 21.6,
+          "maj": "Strong Agree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": "2000",
+            "ag": 83
+          },
+          {
+            "year": "2011",
+            "ag": 79
+          }
+        ]
+      },
+      {
+        "label": "Prop #13 · Efficient Market Hypothesis",
+        "text": "Financial asset prices generally reflect all publicly available information.",
+        "type": "proviso",
+        "total": 568,
+        "proviso": {
+          "p_a": 19.6,
+          "p_ap": 41.2,
+          "p_d": 39.2,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #14 · Fiscal Stimulus",
+        "text": "Fiscal policy has a significant stimulative impact on a less than fully employed economy.",
+        "type": "proviso",
+        "total": 568,
+        "proviso": {
+          "p_a": 46.6,
+          "p_ap": 34.2,
+          "p_d": 19.2,
+          "maj": "Strong Agree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": "1990",
+            "ag": 91
+          },
+          {
+            "year": "2000",
+            "ag": 86
+          },
+          {
+            "year": "2011",
+            "ag": 81
+          }
+        ]
+      },
+      {
+        "label": "Prop #15 · Large Federal Deficit",
+        "text": "A large federal budget deficit has an adverse effect on the economy.",
+        "type": "proviso",
+        "total": 568,
+        "proviso": {
+          "p_a": 29.9,
+          "p_ap": 45.4,
+          "p_d": 24.7,
+          "maj": "Strong Agree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": "2000",
+            "ag": 80
+          },
+          {
+            "year": "2011",
+            "ag": 75
+          }
+        ]
+      },
+      {
+        "label": "Prop #16 · Cyclically Balanced Budget",
+        "text": "The federal budget should be balanced over the business cycle rather than yearly.",
+        "type": "proviso",
+        "total": 568,
+        "proviso": {
+          "p_a": 67,
+          "p_ap": 22.7,
+          "p_d": 10.3,
+          "maj": "Strong Agree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": "2000",
+            "ag": 90
+          },
+          {
+            "year": "2011",
+            "ag": 90
+          }
+        ]
+      },
+      {
+        "label": "Prop #17 · Eliminate Structural Deficit",
+        "text": "Eliminating the structural federal deficit requires both spending cuts and tax increases.",
+        "type": "proviso",
+        "total": 568,
+        "proviso": {
+          "p_a": 51,
+          "p_ap": 32.1,
+          "p_d": 16.9,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #18 · Reduce Government Spending/GDP",
+        "text": "The level of government spending should be reduced relative to GDP.",
+        "type": "proviso",
+        "total": 568,
+        "proviso": {
+          "p_a": 33.6,
+          "p_ap": 21.2,
+          "p_d": 45.2,
+          "maj": "Agree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": "2000",
+            "ag": 49
+          },
+          {
+            "year": "2011",
+            "ag": 55
+          }
+        ]
+      },
+      {
+        "label": "Prop #19 · Leave Business Cycle to the Fed",
+        "text": "Stabilizing the business cycle should be left to the Federal Reserve while avoiding activist fiscal policy. (Post-2008 REVERSAL: 72%→44%, p = 0.00.)",
+        "type": "proviso",
+        "total": 568,
+        "proviso": {
+          "p_a": 15.1,
+          "p_ap": 28.7,
+          "p_d": 56.2,
+          "maj": "Disagree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": "2000",
+            "ag": 72
+          },
+          {
+            "year": "2011",
+            "ag": 44
+          }
+        ]
+      },
+      {
+        "label": "Prop #20 · Fed Constant Money Growth Capacity",
+        "text": "The Fed has the capacity to achieve a constant rate of growth of the money supply if it so desired.",
+        "type": "proviso",
+        "total": 568,
+        "proviso": {
+          "p_a": 24.4,
+          "p_ap": 41.8,
+          "p_d": 33.8,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #21 · Fed Focus on Low Inflation Only",
+        "text": "The Federal Reserve should focus on maintaining low inflation rather than dual mandates. (Post-2008 REVERSAL: 72%→44%, p = 0.00.)",
+        "type": "proviso",
+        "total": 568,
+        "proviso": {
+          "p_a": 20.3,
+          "p_ap": 23.8,
+          "p_d": 55.9,
+          "maj": "Disagree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": "2000",
+            "ag": 72
+          },
+          {
+            "year": "2011",
+            "ag": 44
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "url": "https://doi.org/10.1080/00220485.2014.889963#fuller-2014-p3",
+    "title": "Consensus Among Economists (2011 Update): Part 3 — Taxation, Minimum Wage, Fossil Fuel Taxes, Antitrust & Gender Pay (Props #22–32)",
+    "panel": "AEA Survey",
+    "discipline": "Economics",
+    "source": "Fuller & Geide-Stevenson (2014, Journal of Economic Education, 2011 AEA Survey, N = 568)",
+    "date": "April 1, 2014",
+    "topics": [
+      "Tax Policy",
+      "Environment & Labor"
+    ],
+    "questions": [
+      {
+        "label": "Prop #22 · Fiscal Policy & Long-Run Growth",
+        "text": "Well-designed fiscal policy (e.g., public investment or tax structure) can boost long-run economic growth.",
+        "type": "proviso",
+        "total": 568,
+        "proviso": {
+          "p_a": 52.2,
+          "p_ap": 34.9,
+          "p_d": 12.9,
+          "maj": "Strong Agree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": "2000",
+            "ag": 85
+          },
+          {
+            "year": "2011",
+            "ag": 87
+          }
+        ]
+      },
+      {
+        "label": "Prop #23 · Lower Marginal Tax & Work Effort",
+        "text": "Lower marginal income tax rates increase work effort and labor supply. (Note: Table 1 prints AG/DG 43/57 typo; raw responses are 22.9% A + 33.1% AP = 56.0% vs. 42.8% D, i.e., 57/43 agree.)",
+        "type": "proviso",
+        "total": 568,
+        "proviso": {
+          "p_a": 23.2,
+          "p_ap": 33.5,
+          "p_d": 43.3,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #24 · Lower Capital Gains Tax",
+        "text": "A lower capital gains tax boosts investment and economic growth.",
+        "type": "proviso",
+        "total": 568,
+        "proviso": {
+          "p_a": 24.4,
+          "p_ap": 30.2,
+          "p_d": 45.4,
+          "maj": "Agree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": "2000",
+            "ag": 62
+          },
+          {
+            "year": "2011",
+            "ag": 55
+          }
+        ]
+      },
+      {
+        "label": "Prop #25 · Tax Dividends & Cap Gains Like Labor",
+        "text": "Dividends and capital gains should be taxed at the same rate as labor income.",
+        "type": "proviso",
+        "total": 568,
+        "proviso": {
+          "p_a": 35.5,
+          "p_ap": 24.8,
+          "p_d": 39.7,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #26 · Minimum Wage & Youth Unemployment",
+        "text": "A minimum wage increases unemployment among young and unskilled workers.",
+        "type": "proviso",
+        "total": 568,
+        "proviso": {
+          "p_a": 40,
+          "p_ap": 34.5,
+          "p_d": 25.5,
+          "maj": "Strong Agree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": "1990",
+            "ag": 82
+          },
+          {
+            "year": "2000",
+            "ag": 73
+          },
+          {
+            "year": "2011",
+            "ag": 74
+          }
+        ]
+      },
+      {
+        "label": "Prop #27 · Reduce EPA Power",
+        "text": "Reducing the regulatory power of the EPA would improve the efficiency of the U.S. economy.",
+        "type": "proviso",
+        "total": 568,
+        "proviso": {
+          "p_a": 18.5,
+          "p_ap": 16.1,
+          "p_d": 65.4,
+          "maj": "Disagree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": "2000",
+            "ag": 39
+          },
+          {
+            "year": "2011",
+            "ag": 35
+          }
+        ]
+      },
+      {
+        "label": "Prop #28 · Pollution Taxes & Tradable Permits",
+        "text": "Effluent taxes and marketable pollution permits are a better approach to pollution control than ceilings.",
+        "type": "proviso",
+        "total": 568,
+        "proviso": {
+          "p_a": 59.4,
+          "p_ap": 29.5,
+          "p_d": 11.1,
+          "maj": "Strong Agree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": "2000",
+            "ag": 94
+          },
+          {
+            "year": "2011",
+            "ag": 89
+          }
+        ]
+      },
+      {
+        "label": "Prop #29 · Higher Fossil Fuel Taxes",
+        "text": "The benefits of higher taxes on fossil fuels outweigh the costs.",
+        "type": "proviso",
+        "total": 568,
+        "proviso": {
+          "p_a": 60.1,
+          "p_ap": 20.1,
+          "p_d": 19.8,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #30 · Vigorous Antitrust",
+        "text": "Antitrust laws should be enforced vigorously to reduce monopoly power.",
+        "type": "proviso",
+        "total": 568,
+        "proviso": {
+          "p_a": 56.2,
+          "p_ap": 31.2,
+          "p_d": 12.6,
+          "maj": "Strong Agree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": "1990",
+            "ag": 70
+          },
+          {
+            "year": "2000",
+            "ag": 73
+          },
+          {
+            "year": "2011",
+            "ag": 87
+          }
+        ]
+      },
+      {
+        "label": "Prop #31 · Public Job Training",
+        "text": "Public job-training programs are an effective remedy for structural unemployment.",
+        "type": "proviso",
+        "total": 568,
+        "proviso": {
+          "p_a": 22.9,
+          "p_ap": 40.4,
+          "p_d": 36.7,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #32 · Gender Pay Gap & Individual Choices",
+        "text": "Relatively few gender differences in pay and promotion remain unexplained by individual choices and human capital.",
+        "type": "proviso",
+        "total": 568,
+        "proviso": {
+          "p_a": 28.1,
+          "p_ap": 27.4,
+          "p_d": 44.5,
+          "maj": "Agree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": "2000",
+            "ag": 60
+          },
+          {
+            "year": "2011",
+            "ag": 56
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "url": "https://doi.org/10.1080/00220485.2014.889963#fuller-2014-p4",
+    "title": "Consensus Among Economists (2011 Update): Part 4 — Inequality, Social Mobility, Welfare & Economic Methodology (Props #33–44)",
+    "panel": "AEA Survey",
+    "discipline": "Economics",
+    "source": "Fuller & Geide-Stevenson (2014, Journal of Economic Education, 2011 AEA Survey, N = 568)",
+    "date": "April 1, 2014",
+    "consensusShift": true,
+    "topics": [
+      "Inequality & Welfare",
+      "Methodology"
+    ],
+    "questions": [
+      {
+        "label": "Prop #33 · Inequality Has Little Impact on Growth",
+        "text": "The distribution of income and wealth has little impact on economic growth. (Significant drop: 47%→27%, p = 0.00.)",
+        "type": "proviso",
+        "total": 568,
+        "proviso": {
+          "p_a": 8.8,
+          "p_ap": 17.9,
+          "p_d": 73.3,
+          "maj": "Strong Disagree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": "2000",
+            "ag": 47
+          },
+          {
+            "year": "2011",
+            "ag": 27
+          }
+        ]
+      },
+      {
+        "label": "Prop #34 · Low Social Mobility Hurts Growth",
+        "text": "Low socioeconomic mobility reduces optimism and hampers long-run economic growth.",
+        "type": "proviso",
+        "total": 568,
+        "proviso": {
+          "p_a": 67,
+          "p_ap": 28,
+          "p_d": 5,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #35 · Globalization & U.S. Inequality",
+        "text": "The global economy is the primary driver of rising income inequality in the United States.",
+        "type": "proviso",
+        "total": 568,
+        "proviso": {
+          "p_a": 13.8,
+          "p_ap": 27.3,
+          "p_d": 58.9,
+          "maj": "Disagree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": "2000",
+            "ag": 25
+          },
+          {
+            "year": "2011",
+            "ag": 41
+          }
+        ]
+      },
+      {
+        "label": "Prop #36 · More Equal Income Distribution",
+        "text": "The distribution of income in the United States should be more equal.",
+        "type": "proviso",
+        "total": 568,
+        "proviso": {
+          "p_a": 51.4,
+          "p_ap": 26.1,
+          "p_d": 22.5,
+          "maj": "Strong Agree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": "2000",
+            "ag": 68
+          },
+          {
+            "year": "2011",
+            "ag": 77
+          }
+        ]
+      },
+      {
+        "label": "Prop #37 · Redistribution Legitimate",
+        "text": "The redistribution of income is a legitimate role for government in the United States.",
+        "type": "proviso",
+        "total": 568,
+        "proviso": {
+          "p_a": 47.9,
+          "p_ap": 28.3,
+          "p_d": 23.8,
+          "maj": "Strong Agree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": "2000",
+            "ag": 83
+          },
+          {
+            "year": "2011",
+            "ag": 76
+          }
+        ]
+      },
+      {
+        "label": "Prop #38 · Welfare Time Limits",
+        "text": "Welfare reform time limits improved overall well-being.",
+        "type": "proviso",
+        "total": 568,
+        "proviso": {
+          "p_a": 27.2,
+          "p_ap": 47.9,
+          "p_d": 24.9,
+          "maj": "Strong Agree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": "2000",
+            "ag": 76
+          },
+          {
+            "year": "2011",
+            "ag": 75
+          }
+        ]
+      },
+      {
+        "label": "Prop #39 · Expand the EITC",
+        "text": "The Earned Income Tax Credit (EITC) should be expanded.",
+        "type": "proviso",
+        "total": 568,
+        "proviso": {
+          "p_a": 34.2,
+          "p_ap": 33.2,
+          "p_d": 32.6,
+          "maj": "Agree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": "2000",
+            "ag": 80
+          },
+          {
+            "year": "2011",
+            "ag": 67
+          }
+        ]
+      },
+      {
+        "label": "Prop #40 · Competitive Model vs. Game Theory",
+        "text": "The competitive model is generally more useful than game theory for analyzing market outcomes.",
+        "type": "proviso",
+        "total": 568,
+        "proviso": {
+          "p_a": 21.2,
+          "p_ap": 35.3,
+          "p_d": 43.5,
+          "maj": "Agree"
+        },
+        "quotes": [],
+        "history": [
+          {
+            "year": "1990",
+            "ag": 66
+          },
+          {
+            "year": "2011",
+            "ag": 57
+          }
+        ]
+      },
+      {
+        "label": "Prop #41 · Teach Institutions & Law",
+        "text": "Undergraduate economics should emphasize institutions and law more heavily relative to formal theory.",
+        "type": "proviso",
+        "total": 568,
+        "proviso": {
+          "p_a": 22.4,
+          "p_ap": 29.4,
+          "p_d": 48.2,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #42 · Equal Attention to Gov & Market Failure",
+        "text": "Economics textbooks should give equal attention to government failures and market failures.",
+        "type": "proviso",
+        "total": 568,
+        "proviso": {
+          "p_a": 40.6,
+          "p_ap": 34.5,
+          "p_d": 24.9,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #43 · Representative Rational Agent",
+        "text": "Macroeconomic models based on a representative rational agent provide a useful basis for policy.",
+        "type": "proviso",
+        "total": 568,
+        "proviso": {
+          "p_a": 13.4,
+          "p_ap": 45.1,
+          "p_d": 41.5,
+          "maj": "Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Prop #44 · Positive vs. Normative Separation",
+        "text": "Economists can cleanly separate positive policy analysis from normative value judgments.",
+        "type": "proviso",
+        "total": 568,
+        "proviso": {
+          "p_a": 18.9,
+          "p_ap": 39.4,
+          "p_d": 41.7,
+          "maj": "Agree"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://www.nber.org/papers/w18728",
+    "title": "Views Among Economists: Professional Consensus or Point-Counterpoint? (Audit of 2,834 IGM Votes)",
+    "panel": "IGM Consensus & Polarization Audit (Gordon & Dahl)",
+    "discipline": "Economics",
+    "source": "Gordon & Dahl (2013, NBER WP 18728, N = 41 IGM Economists / 80 Polls)",
+    "date": "January 1, 2013",
+    "topics": [
+      "Consensus Meta-Analysis",
+      "Polarization"
+    ],
+    "questions": [
+      {
+        "label": "Appendix Table 3 · Individual Votes Relative to Panel Majority (2,834 Votes)",
+        "text": "Across the first 80 IGM Economic Experts Panel questions (41 economists, 2,834 individual votes), 32 of 80 questions drew 0% dissent from the majority view.",
+        "type": "categorical",
+        "total": 2834,
+        "options": [
+          {
+            "label": "Agree with consensus majority",
+            "pct": 69.6,
+            "count": 1972
+          },
+          {
+            "label": "Uncertain or no opinion",
+            "pct": 24.5,
+            "count": 693
+          },
+          {
+            "label": "Disagree with consensus majority",
+            "pct": 6,
+            "count": 169
+          }
+        ]
+      },
+      {
+        "label": "Homogeneity Test · Chicago vs. Market-Failure Camps",
+        "text": "Do elite U.S. economists cluster into liberal \"market-failure\" vs. conservative \"Chicago price-theory\" ideological camps when voting on policy?",
+        "type": "evidence",
+        "total": 41,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Camp clustering",
+          "scoreText": "p = 0.70 (none detected)",
+          "verdict": "No Ideological Camps",
+          "tone": "disagree",
+          "summary": "No systematic clustering by PhD school, university, or party (Chicago vs. market-failure p=0.70). Same-party DC staffers correlated slightly (+0.068, t=1.84).",
+          "metaRight": "N = 41 · 80 polls"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Tables 1–2 · Drivers of Certainty & Confidence (1–10 Scale, Mean 6.1)",
+        "text": "What explains lower uncertainty, lower rejection of consensus, and higher self-reported confidence among IGM panelists?",
+        "type": "evidence",
+        "total": 2834,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Large-lit uncertainty",
+          "scoreText": "−23.4 pp uncertainty",
+          "verdict": "Evidence Drives Consensus",
+          "tone": "agree",
+          "summary": "Large empirical literature cuts uncertainty −23.4 pp and dissent −6.6 pp. Higher confidence: Chicago +1.51, MIT +1.31, Harvard +0.81, experts +0.68.",
+          "metaRight": "Tables 1–2 · N = 2,834"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Appendix Table 4 · Top 5 Most-Contested IGM Panel Questions (% Disagreeing with Consensus)",
+        "text": "Share of panel votes opposing the majority view on the five most divisive questions. Across individuals, dissent ranged from 0% (Raj Chetty, 0/60) to 16.4% (Edward Lazear, 9/55) and 13.8% (Angus Deaton, 11/80).",
+        "type": "rating",
+        "total": 41,
+        "rating": {
+          "min": 0,
+          "max": 100,
+          "mean": 25.3,
+          "unipolar": true,
+          "compactGroups": true,
+          "minLabel": "0% dissent",
+          "maxLabel": "100% dissent",
+          "badgeLabel": "Top 5 Dissent Questions",
+          "footerLabel": "Individual dissent range: 0% (Chetty 0/60) to 16.4% (Lazear 9/55)",
+          "groups": [
+            {
+              "label": "Fracking & U.S. industrial exports",
+              "mean": 34.4
+            },
+            {
+              "label": "Soda taxes / large-bottle bans",
+              "mean": 29
+            },
+            {
+              "label": "Euro sovereign debt default",
+              "mean": 21.2
+            },
+            {
+              "label": "Universal school vouchers",
+              "mean": 21.1
+            },
+            {
+              "label": "Private college tuition & faculty pay",
+              "mean": 20.6
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "url": "https://doi.org/10.1257/aer.103.3.636#sapienza-2013-t1",
+    "title": "Economic Experts vs. Average Americans: Complete Table 1 Policy Gaps (13 Additional Propositions) & Carbon-Tax Rebate Distrust",
+    "panel": "Sapienza & Zingales (IGM vs. Public)",
+    "discipline": "Economics",
+    "source": "Sapienza & Zingales (2013, AER 103(3), IGM EEP vs. FTI Public)",
+    "date": "May 1, 2013",
+    "topics": [
+      "Expert-Public Gap",
+      "Trust & Bailouts"
+    ],
+    "questions": [
+      {
+        "label": "Table 1 · School Vouchers",
+        "text": "Giving parents vouchers for private or charter schools would make most students better off. (Gap Δ = 5 pp; EEP uncertain: 42.9%.)",
+        "type": "rating",
+        "total": 1035,
+        "rating": {
+          "min": 0,
+          "max": 100,
+          "mean": 53.9,
+          "unipolar": true,
+          "minLabel": "0% agree",
+          "maxLabel": "100% agree",
+          "badgeLabel": "EEP 51.4% vs. Public 56.3%",
+          "groups": [
+            {
+              "label": "IGM Economic Experts (EEP)",
+              "mean": 51.4
+            },
+            {
+              "label": "U.S. Public (FTI)",
+              "mean": 56.3
+            }
+          ]
+        }
+      },
+      {
+        "label": "Table 1 · Auto Bailouts (Benefits > Costs)",
+        "text": "The U.S. auto-industry bailouts produced benefits exceeding their costs. (Gap Δ = 6 pp; EEP uncertain: 30.3%.)",
+        "type": "rating",
+        "total": 1035,
+        "rating": {
+          "min": 0,
+          "max": 100,
+          "mean": 54.8,
+          "unipolar": true,
+          "minLabel": "0% agree",
+          "maxLabel": "100% agree",
+          "badgeLabel": "EEP 57.6% vs. Public 52.0%",
+          "groups": [
+            {
+              "label": "IGM Economic Experts (EEP)",
+              "mean": 57.6
+            },
+            {
+              "label": "U.S. Public (FTI)",
+              "mean": 52
+            }
+          ]
+        }
+      },
+      {
+        "label": "Table 1 · Risky Student Loans",
+        "text": "High default risk makes many federal student loans poor investments for taxpayers and students. (Gap Δ = 9 pp; EEP uncertain: 27.3%.)",
+        "type": "rating",
+        "total": 1035,
+        "rating": {
+          "min": 0,
+          "max": 100,
+          "mean": 65.4,
+          "unipolar": true,
+          "minLabel": "0% agree",
+          "maxLabel": "100% agree",
+          "badgeLabel": "EEP 69.7% vs. Public 61.1%",
+          "groups": [
+            {
+              "label": "IGM Economic Experts (EEP)",
+              "mean": 69.7
+            },
+            {
+              "label": "U.S. Public (FTI)",
+              "mean": 61.1
+            }
+          ]
+        }
+      },
+      {
+        "label": "Table 1 · 2009 Stimulus (Benefits > Costs)",
+        "text": "Taking into account all economic effects, the 2009 ARRA stimulus benefits exceeded its costs. (Gap Δ = 9 pp; EEP uncertain: 33.3%.)",
+        "type": "rating",
+        "total": 1035,
+        "rating": {
+          "min": 0,
+          "max": 100,
+          "mean": 48.1,
+          "unipolar": true,
+          "minLabel": "0% agree",
+          "maxLabel": "100% agree",
+          "badgeLabel": "EEP 52.8% vs. Public 43.4%",
+          "groups": [
+            {
+              "label": "IGM Economic Experts (EEP)",
+              "mean": 52.8
+            },
+            {
+              "label": "U.S. Public (FTI)",
+              "mean": 43.4
+            }
+          ]
+        }
+      },
+      {
+        "label": "Table 1 · Large Banks Efficiency vs. Support",
+        "text": "Large U.S. banks are big mainly because of efficiency rather than implicit government support. (Gap Δ = 22 pp; EEP uncertain: 76.9%.)",
+        "type": "rating",
+        "total": 1035,
+        "rating": {
+          "min": 0,
+          "max": 100,
+          "mean": 28.7,
+          "unipolar": true,
+          "minLabel": "0% agree",
+          "maxLabel": "100% agree",
+          "badgeLabel": "EEP 18.0% vs. Public 39.5%",
+          "groups": [
+            {
+              "label": "IGM Economic Experts (EEP)",
+              "mean": 18
+            },
+            {
+              "label": "U.S. Public (FTI)",
+              "mean": 39.5
+            }
+          ]
+        }
+      },
+      {
+        "label": "Table 1 · CEOs Are Overpaid",
+        "text": "U.S. CEOs are systematically overpaid relative to their economic contribution. (Gap Δ = 27 pp; EEP uncertain: 51.5%.)",
+        "type": "rating",
+        "total": 1035,
+        "rating": {
+          "min": 0,
+          "max": 100,
+          "mean": 53.1,
+          "unipolar": true,
+          "minLabel": "0% agree",
+          "maxLabel": "100% agree",
+          "badgeLabel": "EEP 39.4% vs. Public 66.8%",
+          "groups": [
+            {
+              "label": "IGM Economic Experts (EEP)",
+              "mean": 39.4
+            },
+            {
+              "label": "U.S. Public (FTI)",
+              "mean": 66.8
+            }
+          ]
+        }
+      },
+      {
+        "label": "Table 1 · Auto Bailouts & 2010 Unemployment",
+        "text": "The 2010 U.S. unemployment rate was lower than it would have been without the auto bailouts. (Gap Δ = 30 pp; EEP uncertain: 12.1%.)",
+        "type": "rating",
+        "total": 1035,
+        "rating": {
+          "min": 0,
+          "max": 100,
+          "mean": 69.8,
+          "unipolar": true,
+          "minLabel": "0% agree",
+          "maxLabel": "100% agree",
+          "badgeLabel": "EEP 84.9% vs. Public 54.8%",
+          "groups": [
+            {
+              "label": "IGM Economic Experts (EEP)",
+              "mean": 84.9
+            },
+            {
+              "label": "U.S. Public (FTI)",
+              "mean": 54.8
+            }
+          ]
+        }
+      },
+      {
+        "label": "Table 1 · 2008 Bank Bailouts (Benefits > Costs)",
+        "text": "The 2008 bank bailouts (TARP) generated net economic benefits exceeding their costs. (Gap Δ = 31 pp; EEP uncertain: 15.2%.)",
+        "type": "rating",
+        "total": 1035,
+        "rating": {
+          "min": 0,
+          "max": 100,
+          "mean": 54.2,
+          "unipolar": true,
+          "minLabel": "0% agree",
+          "maxLabel": "100% agree",
+          "badgeLabel": "EEP 69.7% vs. Public 38.7%",
+          "groups": [
+            {
+              "label": "IGM Economic Experts (EEP)",
+              "mean": 69.7
+            },
+            {
+              "label": "U.S. Public (FTI)",
+              "mean": 38.7
+            }
+          ]
+        }
+      },
+      {
+        "label": "Table 1 · Tax Hikes & Federal Revenue",
+        "text": "Raising federal income tax rates on current brackets would increase total tax revenue. (Gap Δ = 31 pp; EEP uncertain: 2.6%.)",
+        "type": "rating",
+        "total": 1035,
+        "rating": {
+          "min": 0,
+          "max": 100,
+          "mean": 81.9,
+          "unipolar": true,
+          "minLabel": "0% agree",
+          "maxLabel": "100% agree",
+          "badgeLabel": "EEP 97.4% vs. Public 66.4%",
+          "groups": [
+            {
+              "label": "IGM Economic Experts (EEP)",
+              "mean": 97.4
+            },
+            {
+              "label": "U.S. Public (FTI)",
+              "mean": 66.4
+            }
+          ]
+        }
+      },
+      {
+        "label": "Table 1 · Bank Size & Implicit Gov Support",
+        "text": "Large U.S. banks benefit from implicit government guarantees that inflate their size. (Gap Δ = 32 pp; EEP uncertain: 56.4%.)",
+        "type": "rating",
+        "total": 1035,
+        "rating": {
+          "min": 0,
+          "max": 100,
+          "mean": 49.3,
+          "unipolar": true,
+          "minLabel": "0% agree",
+          "maxLabel": "100% agree",
+          "badgeLabel": "EEP 33.3% vs. Public 65.3%",
+          "groups": [
+            {
+              "label": "IGM Economic Experts (EEP)",
+              "mean": 33.3
+            },
+            {
+              "label": "U.S. Public (FTI)",
+              "mean": 65.3
+            }
+          ]
+        }
+      },
+      {
+        "label": "Table 1 · Fannie Mae & Freddie Mac Subsidies",
+        "text": "Fannie Mae and Freddie Mac do not pass their implicit taxpayer subsidies through to borrowers. (Gap Δ = 35 pp; EEP uncertain: 60.0%.)",
+        "type": "rating",
+        "total": 1035,
+        "rating": {
+          "min": 0,
+          "max": 100,
+          "mean": 49.1,
+          "unipolar": true,
+          "minLabel": "0% agree",
+          "maxLabel": "100% agree",
+          "badgeLabel": "EEP 31.4% vs. Public 66.8%",
+          "groups": [
+            {
+              "label": "IGM Economic Experts (EEP)",
+              "mean": 31.4
+            },
+            {
+              "label": "U.S. Public (FTI)",
+              "mean": 66.8
+            }
+          ]
+        }
+      },
+      {
+        "label": "Table 1 · U.S. Gasoline Prices",
+        "text": "U.S. gasoline prices are determined primarily by market factors rather than collusion. (Gap Δ = 38 pp; EEP uncertain: 7.7%.)",
+        "type": "rating",
+        "total": 1035,
+        "rating": {
+          "min": 0,
+          "max": 100,
+          "mean": 73.3,
+          "unipolar": true,
+          "minLabel": "0% agree",
+          "maxLabel": "100% agree",
+          "badgeLabel": "EEP 92.3% vs. Public 54.3%",
+          "groups": [
+            {
+              "label": "IGM Economic Experts (EEP)",
+              "mean": 92.3
+            },
+            {
+              "label": "U.S. Public (FTI)",
+              "mean": 54.3
+            }
+          ]
+        }
+      },
+      {
+        "label": "Table 1 · 2009 ARRA Stimulus & Unemployment",
+        "text": "The 2009 ARRA stimulus lowered the U.S. unemployment rate relative to no stimulus. (Gap Δ = 46 pp; EEP uncertain: 2.8%.)",
+        "type": "rating",
+        "total": 1035,
+        "rating": {
+          "min": 0,
+          "max": 100,
+          "mean": 68.7,
+          "unipolar": true,
+          "minLabel": "0% agree",
+          "maxLabel": "100% agree",
+          "badgeLabel": "EEP 91.7% vs. Public 45.6%",
+          "groups": [
+            {
+              "label": "IGM Economic Experts (EEP)",
+              "mean": 91.7
+            },
+            {
+              "label": "U.S. Public (FTI)",
+              "mean": 45.6
+            }
+          ]
+        }
+      },
+      {
+        "label": "pp. 639–641 · Carbon-Tax Rebate Trust Mechanism",
+        "text": "When Americans who know fuel-economy mandates raise car prices are offered a revenue-neutral gas tax with an offsetting rebate, why do most still reject it?",
+        "type": "evidence",
+        "total": 1000,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Distrust government rebate",
+          "scoreText": "51% distrust gov (vs. 14% experts)",
+          "verdict": "Gov Distrust Blocks Carbon Tax",
+          "tone": "disagree",
+          "summary": "70% know CAFE rules raise car prices, yet only 17% switch to a rebated gas tax: 51% distrust government to rebate the money and 14% distrust experts.",
+          "metaRight": "FTI experiment · pp. 639–641"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://doi.org/10.1257/jep.11.3.105",
+    "title": "Bridging the Gap Between the Public's and Economists' Views of the Economy: Macro Facts, Real Wages, Living Standards & Price Formation",
+    "panel": "SAEE Economists vs. Public (Kaiser / Caplan)",
+    "discipline": "Economics",
+    "source": "Blendon, Benson, Brodie, Morin, Altman, Gitterman, Brossard & James (1997, JEP, N = 250 Economists vs. 1,511 Public)",
+    "date": "August 1, 1997",
+    "topics": [
+      "Expert-Public Gap",
+      "Economic Literacy"
+    ],
+    "questions": [
+      {
+        "label": "Table 1 · Public Factual Accuracy on 7 Official U.S. Economic Indicators (% Correct)",
+        "text": "Percentage of U.S. adults answering correctly on objective macroeconomic facts relative to official BLS/BEA statistics (1996). College graduates outperform non-college adults, yet majorities still miss key trends (e.g., 59% thought elderly poverty rose; 46% thought full-time jobs fell).",
+        "type": "rating",
+        "total": 1511,
+        "rating": {
+          "min": 0,
+          "max": 100,
+          "mean": 25,
+          "unipolar": true,
+          "compactGroups": true,
+          "minLabel": "0% correct",
+          "maxLabel": "100% correct",
+          "badgeLabel": "Mean 25.0% Correct (7 Facts)",
+          "footerLabel": "Total public % correct (College vs. Non-college shown in labels)",
+          "groups": [
+            {
+              "label": "Economy growing slowly (Coll 56% / Non 37%)",
+              "mean": 42
+            },
+            {
+              "label": "Unemp. lower vs. 5 yrs ago (Coll 53% / Non 31%)",
+              "mean": 37
+            },
+            {
+              "label": "Full-time jobs increased (Coll 41% / Non 25%)",
+              "mean": 29
+            },
+            {
+              "label": "Inflation lower vs. 5 yrs ago (Coll 30% / Non 12%)",
+              "mean": 16
+            },
+            {
+              "label": "Elderly poverty fell 20 yrs (Coll 18% / Non 14%)",
+              "mean": 15
+            },
+            {
+              "label": "Named inflation 2.9% ±0.5% (Coll 29% / Non 10%)",
+              "mean": 15
+            },
+            {
+              "label": "Named unemp. 5.4% ±0.5% (Coll 24% / Non 7%)",
+              "mean": 11
+            }
+          ]
+        }
+      },
+      {
+        "label": "Table 2 · Past 20 Years: Share Saying Wages & Family Incomes Fell Behind Cost of Living",
+        "text": "Economists and the public differ drastically on whether wages and family incomes kept pace with inflation (on average worker wages, 18% of economists said rising faster and 38% said even vs. 7% and 21% of the public).",
+        "type": "rating",
+        "total": 1761,
+        "rating": {
+          "min": 0,
+          "max": 100,
+          "mean": 51.3,
+          "unipolar": true,
+          "minLabel": "0% falling behind",
+          "maxLabel": "100% falling behind",
+          "badgeLabel": "Wages 71% vs. 42% · Incomes 70% vs. 22%",
+          "groups": [
+            {
+              "label": "U.S. Public: average worker wages falling behind",
+              "mean": 71
+            },
+            {
+              "label": "PhD Economists: average worker wages falling behind",
+              "mean": 42
+            },
+            {
+              "label": "U.S. Public: family incomes falling behind",
+              "mean": 70
+            },
+            {
+              "label": "PhD Economists: family incomes falling behind",
+              "mean": 22
+            }
+          ]
+        }
+      },
+      {
+        "label": "Table 4 · Next 5 Years: Share Expecting U.S. Standard of Living to Rise",
+        "text": "Share expecting the overall U.S. standard of living to rise over the next five years (Economists: 50% rise, 41% same, 8% fall; Public: 24% rise, 46% same, 29% fall).",
+        "type": "rating",
+        "total": 1761,
+        "rating": {
+          "min": 0,
+          "max": 100,
+          "mean": 37,
+          "unipolar": true,
+          "minLabel": "0% expect rise",
+          "maxLabel": "100% expect rise",
+          "badgeLabel": "Economists 50% vs. Public 24%",
+          "groups": [
+            {
+              "label": "PhD Economists (41% same · 8% fall)",
+              "mean": 50
+            },
+            {
+              "label": "U.S. Public (46% same · 29% fall)",
+              "mean": 24
+            }
+          ]
+        }
+      },
+      {
+        "label": "Table 5 · Next Generation's Standard of Living: College-Grad Pessimism Paradox",
+        "text": "Share expecting the next generation to enjoy a higher standard of living than today (Total public: 38% higher, 35% same, 27% lower). Strikingly, college graduates were substantially more pessimistic than non-college adults.",
+        "type": "rating",
+        "total": 1761,
+        "rating": {
+          "min": 0,
+          "max": 100,
+          "mean": 38.7,
+          "unipolar": true,
+          "minLabel": "0% expect higher",
+          "maxLabel": "100% expect higher",
+          "badgeLabel": "College 26% vs. Non-Coll. 42%",
+          "groups": [
+            {
+              "label": "PhD Economists (31% same · 20% lower)",
+              "mean": 48
+            },
+            {
+              "label": "Non-College Public (34% same · 24% lower)",
+              "mean": 42
+            },
+            {
+              "label": "College Graduates (38% same · 36% lower)",
+              "mean": 26
+            }
+          ]
+        }
+      },
+      {
+        "label": "p. 116 · What Drives Rising Prices? Supply & Demand vs. Corporate Manipulation",
+        "text": "Sharp divergence in basic price-formation beliefs: economists overwhelmingly attribute gas price swings to supply and demand, while large majorities of the public blame corporate or oil-company manipulation.",
+        "type": "rating",
+        "total": 1761,
+        "rating": {
+          "min": 0,
+          "max": 100,
+          "mean": 64.3,
+          "unipolar": true,
+          "minLabel": "0%",
+          "maxLabel": "100%",
+          "badgeLabel": "85% Econ S&D vs. 69% Public Manipulation",
+          "groups": [
+            {
+              "label": "Economists: gas prices driven by supply & demand",
+              "mean": 85
+            },
+            {
+              "label": "Public: gas prices driven by oil-company manipulation",
+              "mean": 75
+            },
+            {
+              "label": "Public: rising prices driven by corporate manipulation",
+              "mean": 69
+            },
+            {
+              "label": "Public: rising prices driven by supply & demand",
+              "mean": 28
+            }
+          ]
+        }
+      },
+      {
+        "label": "Tables 6–7 · Even College Graduates Diverge Sharply from PhD Economists (% \"Major Reason\" Economy Underperforms)",
+        "text": "Paired comparison between college-educated Americans and PhD economists rating seven alleged \"major reasons\" the U.S. economy is not doing better (complementing Caplan 2002's total-public comparison).",
+        "type": "rating",
+        "total": 1761,
+        "rating": {
+          "min": 0,
+          "max": 100,
+          "mean": 33.3,
+          "unipolar": true,
+          "compactGroups": true,
+          "minLabel": "0% major reason",
+          "maxLabel": "100% major reason",
+          "badgeLabel": "College Grads vs. PhD Economists",
+          "footerLabel": "Share citing factor as a \"major reason\" economy isn't doing better",
+          "groups": [
+            {
+              "label": "Federal deficit — College grads",
+              "mean": 76
+            },
+            {
+              "label": "Federal deficit — PhD economists",
+              "mean": 32
+            },
+            {
+              "label": "CEO pay — College grads",
+              "mean": 59
+            },
+            {
+              "label": "CEO pay — PhD economists",
+              "mean": 12
+            },
+            {
+              "label": "Outsourcing — College grads",
+              "mean": 53
+            },
+            {
+              "label": "Outsourcing — PhD economists",
+              "mean": 6
+            },
+            {
+              "label": "Welfare — College grads",
+              "mean": 52
+            },
+            {
+              "label": "Welfare — PhD economists",
+              "mean": 11
+            },
+            {
+              "label": "Corporate downsizing — College grads",
+              "mean": 50
+            },
+            {
+              "label": "Corporate downsizing — PhD economists",
+              "mean": 5
+            },
+            {
+              "label": "Foreign aid — College grads",
+              "mean": 47
+            },
+            {
+              "label": "Foreign aid — PhD economists",
+              "mean": 1
+            },
+            {
+              "label": "High taxes — College grads",
+              "mean": 44
+            },
+            {
+              "label": "High taxes — PhD economists",
+              "mean": 18
+            }
+          ]
+        }
       }
     ]
   }
