@@ -2871,9 +2871,9 @@ function renderCategorical(q, cohort) {
     </div>`;
   }).join('');
   const cohortNote = formatCohortFooter(q.total, cohort);
-  const note = q.multiSelect
-    ? `${cohortNote} · multiple selections allowed`
-    : cohortNote;
+  const note = q.batteryLabel
+    ? `${cohortNote} · ${q.batteryFooter || `each item rated separately (${q.batteryLabel})`}`
+    : (q.multiSelect ? `${cohortNote} · multiple selections allowed` : cohortNote);
   return `<div class="cat-chart">
     <div class="cat-list">${rows}</div>
     <div class="cat-axis"><span>0%</span><span>25%</span><span>50%</span><span>75%</span><span>100%</span></div>
@@ -3260,23 +3260,30 @@ function renderPlainExplainer(q, d, cohort) {
       const sd = Math.round(c.p_sd || 0);
       const u = Math.round(c.p_u || 0);
       if (agree >= 75) {
-        verdictText = `Strong agreement. ${agree}% of ${who} agree (${sa}% strongly), ${disagree}% disagree, and ${u}% are uncertain.`;
+        const strongNote = sa > 0 ? ` (${sa}% strongly)` : '';
+        const uTail = u > 0 ? `, ${disagree}% disagree, and ${u}% are uncertain.` : ` and ${disagree}% disagree.`;
+        verdictText = `Strong agreement. ${agree}% of ${who} agree${strongNote}${uTail}`;
       } else if (disagree >= 75) {
-        verdictText = `Strong disagreement. ${disagree}% of ${who} disagree (${sd}% strongly), ${agree}% agree, and ${u}% are uncertain.`;
+        const strongNote = sd > 0 ? ` (${sd}% strongly)` : '';
+        const uTail = u > 0 ? `, ${agree}% agree, and ${u}% are uncertain.` : ` and ${agree}% agree.`;
+        verdictText = `Strong disagreement. ${disagree}% of ${who} disagree${strongNote}${uTail}`;
       } else if (agree >= 55) {
         const qualifier = disagree < 5
           ? (u >= 15 ? 'with notable uncertainty' : 'with little opposition')
           : 'with some disagreement';
-        verdictText = `Majority agreement, ${qualifier}. ${agree}% of ${who} agree, ${disagree}% disagree, and ${u}% are uncertain.`;
+        const uTail = u > 0 ? `, ${disagree}% disagree, and ${u}% are uncertain.` : ` and ${disagree}% disagree.`;
+        verdictText = `Majority agreement, ${qualifier}. ${agree}% of ${who} agree${uTail}`;
       } else if (disagree >= 55) {
         const qualifier = agree < 5
           ? (u >= 15 ? 'with notable uncertainty' : 'with little support')
           : 'with some support';
-        verdictText = `Majority disagreement, ${qualifier}. ${disagree}% of ${who} disagree, ${agree}% agree, and ${u}% are uncertain.`;
+        const uTail = u > 0 ? `, ${agree}% agree, and ${u}% are uncertain.` : ` and ${agree}% agree.`;
+        verdictText = `Majority disagreement, ${qualifier}. ${disagree}% of ${who} disagree${uTail}`;
       } else if (u >= 40) {
         verdictText = `High uncertainty. ${u}% of ${who} are unsure (${agree}% agree, ${disagree}% disagree), so this question stays unsettled.`;
       } else {
-        verdictText = `No consensus. ${whoCap} are split: ${agree}% agree, ${disagree}% disagree, and ${u}% are uncertain.`;
+        const uTail = u > 0 ? `, ${disagree}% disagree, and ${u}% are uncertain.` : ` and ${disagree}% disagree.`;
+        verdictText = `No consensus. ${whoCap} are split: ${agree}% agree${uTail}`;
       }
       if (c.w_sa != null && c.w_a != null) {
         const wAgree = Math.round((c.w_sa || 0) + (c.w_a || 0));
@@ -3302,7 +3309,9 @@ function renderPlainExplainer(q, d, cohort) {
         const top = sorted[0];
         const second = sorted[1];
         if (top) {
-          if (q.multiSelect) {
+          if (q.batteryLabel) {
+            verdictText = `Each item was rated separately (${q.batteryLabel}). Highest: "${top.label}" (${top.pct}%)${second ? `, followed by "${second.label}" (${second.pct}%)` : ''}.`;
+          } else if (q.multiSelect) {
             verdictText = `More than one answer was allowed. Top choice: "${top.label}" (${top.pct}%)${second ? `, followed by "${second.label}" (${second.pct}%)` : ''}.`;
           } else if ((Number(top.pct) || 0) >= 50) {
             verdictText = `A majority of ${who} (${top.pct}%) chose "${top.label}"${second ? `, ahead of "${second.label}" (${second.pct}%)` : ''}.`;
@@ -3838,7 +3847,11 @@ function renderPolls(highlightSlug = '') {
           const tiedCount = opts.filter(o => (Number(o.pct) || 0) === maxPct).length;
           const topLbl = opts[0] ? opts[0].label : 'Multi-choice';
           const shortTop = topLbl.length > 42 ? topLbl.slice(0, 42) + '...' : topLbl;
-          if (q.multiSelect && tiedCount >= 2 && maxPct > 0) {
+          if (q.batteryLabel) {
+            verdictText = (tiedCount >= 2 && maxPct > 0)
+              ? `${q.batteryLabel} · ${tiedCount} tied at ${maxPct}%`
+              : `${q.batteryLabel} · Top: ${maxPct}%`;
+          } else if (q.multiSelect && tiedCount >= 2 && maxPct > 0) {
             verdictText = `Multi-select · ${tiedCount} tied at ${maxPct}%`;
           } else {
             verdictText = q.multiSelect ? `Multi-select · Top: ${shortTop}` : `Top choice: ${shortTop}`;

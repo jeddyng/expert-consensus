@@ -33562,36 +33562,23 @@
       {
         "label": "Question 2",
         "text": "Some countries have initiated fiscal programmes to stimulate the economy this year. A proposal for Switzerland to launch a fiscal programme is, in your opinion,",
-        "type": "categorical",
-        "total": 167,
-        "options": [
-          {
-            "label": "to be supported",
-            "pct": 24
-          },
-          {
-            "label": "rather to be supported",
-            "pct": 23.4
-          },
-          {
-            "label": "rather to be rejected",
-            "pct": 19.2
-          },
-          {
-            "label": "to be rejected",
-            "pct": 16.2
-          },
-          {
-            "label": "neither to be supported nor rejected",
-            "pct": 15.6
-          },
-          {
-            "label": "I prefer not to answer",
-            "pct": 1.8
-          }
-        ],
         "quotes": [],
-        "plainQ": "Should Switzerland launch a new government spending or tax stimulus program this year to boost its economy?"
+        "plainQ": "Should Switzerland launch a new government spending or tax stimulus program this year to boost its economy?",
+        "consensus": {
+          "sa": 40,
+          "a": 39,
+          "u": 26,
+          "d": 32,
+          "sd": 27,
+          "no": 3,
+          "total": 167,
+          "p_sa": 24,
+          "p_a": 23.4,
+          "p_u": 15.6,
+          "p_d": 19.2,
+          "p_sd": 16.2,
+          "p_no": 1.8
+        }
       },
       {
         "label": "Question 3",
@@ -33668,36 +33655,23 @@
       {
         "label": "Question 6",
         "text": "The Swiss National Bank (SNB) wants to distribute up to CHF 6 billion annually to the Confederation and the cantons. Should the Confederation earmark its part of the profit disbursement for debt reduction? In your view, such earmarking is",
-        "type": "categorical",
-        "total": 167,
-        "options": [
-          {
-            "label": "to be rejected",
-            "pct": 25.3
-          },
-          {
-            "label": "rather to be supported",
-            "pct": 21.7
-          },
-          {
-            "label": "to be supported",
-            "pct": 17.5
-          },
-          {
-            "label": "neither to be supported nor rejected",
-            "pct": 13.3
-          },
-          {
-            "label": "rather to be rejected",
-            "pct": 12.7
-          },
-          {
-            "label": "I prefer not to answer",
-            "pct": 9.6
-          }
-        ],
         "quotes": [],
-        "plainQ": "Should Switzerland's federal government set aside its share of Swiss National Bank profit payouts specifically to pay down pandemic debt?"
+        "plainQ": "Should Switzerland's federal government set aside its share of Swiss National Bank profit payouts specifically to pay down pandemic debt?",
+        "consensus": {
+          "sa": 29,
+          "a": 36,
+          "u": 22,
+          "d": 21,
+          "sd": 42,
+          "no": 16,
+          "total": 166,
+          "p_sa": 17.5,
+          "p_a": 21.7,
+          "p_u": 13.3,
+          "p_d": 12.7,
+          "p_sd": 25.3,
+          "p_no": 9.6
+        }
       }
     ],
     "discipline": "Economics"
@@ -73728,140 +73702,6 @@
     ]
   },
   {
-    "title": "Peer Review, Open Access, Article Charges & Editorial Governance in Mathematics",
-    "url": "https://doi.org/10.4171/news/103/9",
-    "date": "March 15, 2017",
-    "discipline": "Mathematics & Computer Science",
-    "panel": "Research Mathematicians (EMS)",
-    "source": "Neylon, Roberts & Wilson (2017, European Mathematical Society Newsletter — N=1,000)",
-    "topics": [
-      "Mathematics Publishing",
-      "Peer Review",
-      "Open Science"
-    ],
-    "questions": [
-      {
-        "label": "Market Competition & Article Processing Charges",
-        "text": "Author publication charges (APCs) in mathematics are not a problem because competition in the commercial journal market will take care of them.",
-        "consensus": {
-          "sa": 0,
-          "a": 20,
-          "u": 0,
-          "d": 980,
-          "sd": 0,
-          "no": 0,
-          "dna": 0,
-          "total": 1000,
-          "p_sa": 0,
-          "p_a": 2,
-          "p_u": 0,
-          "p_d": 98,
-          "p_sd": 0,
-          "p_no": 0,
-          "maj": "Strong Disagree"
-        },
-        "quotes": [],
-        "plainQ": "Will competition among commercial math journals keep author publication fees from becoming a problem?"
-      },
-      {
-        "label": "Need for Reform in Mathematical Journals",
-        "text": "Existing mathematical journals require substantive reform and improvement rather than the status quo being completely acceptable.",
-        "consensus": {
-          "sa": 0,
-          "a": 780,
-          "u": 0,
-          "d": 220,
-          "sd": 0,
-          "no": 0,
-          "dna": 0,
-          "total": 1000,
-          "p_sa": 0,
-          "p_a": 78,
-          "p_u": 0,
-          "p_d": 22,
-          "p_sd": 0,
-          "p_no": 0,
-          "maj": "Strong Agree"
-        },
-        "quotes": [],
-        "plainQ": "Do current math journals need major reforms instead of keeping things as they are?"
-      },
-      {
-        "label": "Editorial Board Action When Publisher Blocks Reform",
-        "text": "What should a mathematics journal's editorial board do if its efforts to reform the journal are blocked by the publisher?",
-        "type": "categorical",
-        "multiSelect": false,
-        "total": 1000,
-        "options": [
-          {
-            "label": "Continue negotiating / pursue other leverage",
-            "pct": 34.5
-          },
-          {
-            "label": "Resign en masse to launch a new community-controlled journal",
-            "pct": 32
-          },
-          {
-            "label": "Resign to join a better existing mathematics journal",
-            "pct": 29
-          },
-          {
-            "label": "Settle for the status quo",
-            "pct": 4.5
-          }
-        ],
-        "quotes": [],
-        "plainQ": "If a publisher blocks a math journal's editors from reforming it, should they keep negotiating, resign to start a community journal, join another journal, or accept the status quo?"
-      },
-      {
-        "label": "Table 1 · Most Urgent Problems in Mathematics Journals",
-        "text": "Among mathematicians identifying specific journal failures, which areas most urgently require reform?",
-        "type": "categorical",
-        "multiSelect": true,
-        "total": 466,
-        "options": [
-          {
-            "label": "Peer review rigor and refereeing quality",
-            "pct": 30,
-            "count": 139
-          },
-          {
-            "label": "Refereeing speed and publication efficiency",
-            "pct": 24,
-            "count": 115
-          },
-          {
-            "label": "Subscription prices and author fees",
-            "pct": 21,
-            "count": 101
-          },
-          {
-            "label": "Other editorial/production quality",
-            "pct": 17,
-            "count": 83
-          },
-          {
-            "label": "Open access availability",
-            "pct": 15,
-            "count": 72
-          },
-          {
-            "label": "Publishing ethics",
-            "pct": 7,
-            "count": 35
-          },
-          {
-            "label": "Editorial governance and transparency",
-            "pct": 6,
-            "count": 27
-          }
-        ],
-        "quotes": [],
-        "plainQ": "Among math journals' problems, which area needs fixing most urgently: review quality, review speed, prices and fees, or production quality?"
-      }
-    ]
-  },
-  {
     "title": "AI Safety Prioritization, Lethal Autonomous Weapons & Military AI Research",
     "url": "https://jair.org/index.php/jair/article/view/12862#safety-military",
     "date": "August 20, 2021",
@@ -80858,7 +80698,7 @@
         "plainQ": "How much legal protection do law professors think people living 100 or more years from now receive today versus how much protection they should receive?"
       },
       {
-        "label": "Philosophical Level · Feasibility of Law Protecting the Long-Term Future",
+        "label": "Philosophical Level · Feasibility of Law Protecting the Long-Term Future (% Agree)",
         "text": "Share agreeing (>= 5 on 1–7 scale) that legal mechanisms provide predictable, feasible ways to influence the far future across 100+ year and 1,000+ year horizons (N = 516).",
         "type": "categorical",
         "multiSelect": true,
@@ -80874,15 +80714,16 @@
             "pct": 72.8
           },
           {
-            "label": "Agree-or-neutral that law can influence 1,000+ yr future (40.9% agree)",
+            "label": "Agree or neutral (incl. neutral): law can influence 1,000+ yr future",
             "pct": 61.4
           },
           {
-            "label": "Explicitly agree law can feasibly influence 1,000+ yr future",
+            "label": "Agree (excluding neutral): law can feasibly influence 1,000+ yr future",
             "pct": 40.9
           }
         ],
-        "plainQ": "Can legal tools work in a realistic, predictable way to shape human welfare 100 or 1,000 years from now?"
+        "plainQ": "Can legal tools work in a realistic, predictable way to shape human welfare 100 or 1,000 years from now?",
+        "batteryLabel": "% Agree"
       },
       {
         "label": "Doctrinal Level · Legal Basis for Standing (Locus Standi) Across 9 Entities (N = 136)",
@@ -80972,7 +80813,8 @@
             "pct": 62.9
           }
         ],
-        "plainQ": "Which areas of law, such as environmental, constitutional, property, or international law, give realistic ways to help people living 100 or more years from now?"
+        "plainQ": "Which areas of law, such as environmental, constitutional, property, or international law, give realistic ways to help people living 100 or more years from now?",
+        "batteryLabel": "% Agree"
       },
       {
         "label": "Applied Level · Feasibility of Law Mitigating Climate vs. AI Catastrophic Risks (100+ Yrs)",
@@ -80991,7 +80833,8 @@
             "pct": 56.3
           }
         ],
-        "plainQ": "How well can laws realistically and predictably reduce catastrophic risks from climate change versus artificial intelligence over 100 or more years?"
+        "plainQ": "How well can laws realistically and predictably reduce catastrophic risks from climate change versus artificial intelligence over 100 or more years?",
+        "batteryLabel": "% Agree"
       },
       {
         "label": "Applied Level (Fig. 6) · Perceived Efficacy of Constitutional Mechanisms (1–7 Scale)",
@@ -85209,10 +85052,11 @@
             "pct": 4.4
           }
         ],
-        "plainQ": "Why do CFOs treat dividend payments as a strict promise while treating stock buybacks as flexible cash payouts made after investment plans?"
+        "plainQ": "Why do CFOs treat dividend payments as a strict promise while treating stock buybacks as flexible cash payouts made after investment plans?",
+        "batteryLabel": "% Agree"
       },
       {
-        "label": "Table 4 · Dividend Conservatism & Rejection of Academic Costly Signaling (n = 166)",
+        "label": "Table 4 · Dividend Conservatism vs. Costly Signaling (% of CFOs Agreeing, n = 166)",
         "text": "Share of dividend-paying CFOs agreeing with Lintner (1956) smoothing rules versus costly academic signaling hypotheses (burning cash via external capital, taxes, or forgone investments).",
         "type": "categorical",
         "multiSelect": true,
@@ -85248,19 +85092,20 @@
             "pct": 41.7
           },
           {
-            "label": "REJECTED · Signal strength by paying div & raising external capital (-0.6)",
+            "label": "Signal strength by paying div & raising external capital (mean -0.6; theory rejected)",
             "pct": 17.9
           },
           {
-            "label": "REJECTED · Signal by showing firm can bear investor tax penalty (-0.6)",
+            "label": "Signal by showing firm can bear investor tax penalty (mean -0.6; rejected)",
             "pct": 16.6
           },
           {
-            "label": "REJECTED · Signal by paying div even if passing up good projects (-1.0)",
+            "label": "Signal by paying div even if passing up good projects (mean -1.0; rejected)",
             "pct": 9
           }
         ],
-        "plainQ": "Do CFOs follow classic rules to keep dividends steady and avoid cuts, or do they use dividends as a costly signal to investors?"
+        "plainQ": "Do CFOs follow classic rules to keep dividends steady and avoid cuts, or do they use dividends as a costly signal to investors?",
+        "batteryLabel": "% Agree"
       },
       {
         "label": "Table 5 · Factors Driving Dividend Policy Decisions (% Important or Very Important)",
@@ -85311,7 +85156,8 @@
             "pct": 8.4
           }
         ],
-        "plainQ": "Which factors (such as past payout habits, steady profits, or attracting big investors) drive how companies set dividends?"
+        "plainQ": "Which factors (such as past payout habits, steady profits, or attracting big investors) drive how companies set dividends?",
+        "batteryLabel": "% Important / Very Important"
       },
       {
         "label": "Tables 6 & 8 · Drivers of Share Repurchases (% Important or Very Important, n = 167)",
@@ -85370,7 +85216,8 @@
             "pct": 20.3
           }
         ],
-        "plainQ": "What reasons (such as an undervalued stock price, extra cash, or boosting earnings per share) lead CFOs to buy back company stock?"
+        "plainQ": "What reasons (such as an undervalued stock price, extra cash, or boosting earnings per share) lead CFOs to buy back company stock?",
+        "batteryLabel": "% Important / Very Important"
       },
       {
         "label": "Table 9 & Sec. 5.1 · Non-Payers’ Initiation Outlook & Impact of the 2003 Dividend Tax Cut",
@@ -95994,7 +95841,8 @@
             "pct": 24.2
           }
         ],
-        "plainQ": "Can science fully explain consciousness through biology and evolution, or can machines become conscious while physical facts still leave an explanatory gap?"
+        "plainQ": "Can science fully explain consciousness through biology and evolution, or can machines become conscious while physical facts still leave an explanatory gap?",
+        "batteryLabel": "% Definitely / Probably Yes"
       },
       {
         "label": "Fig. 4 · Sentience Across Non-Human Animals & Infants (% Definitely / Probably Yes)",
@@ -96558,7 +96406,7 @@
       },
       {
         "label": "Fig. 12 & ESPAI 2023 · 30-Year AI Risks Deserving Substantial or Extreme Concern",
-        "text": "Share of published AI researchers rating each scenario as deserving “substantial” or “extreme” concern over the next 30 years (top 2023/2024 comparative figures; deepfake disinformation remained #1 at 86% in 2023 and 83% in 2024). Meanwhile only 22% (n = 520) expect users in 5 years to understand the true internal reasons behind AI decisions.",
+        "text": "Share of published AI researchers rating each scenario as deserving “substantial” or “extreme” concern over the next 30 years (top 2023/2024 comparative figures; deepfake disinformation remained #1 at 86% in 2023 and 83% in 2024).",
         "type": "categorical",
         "total": 760,
         "multiSelect": true,
@@ -96582,13 +96430,29 @@
           {
             "label": "AI systems worsen economic inequality",
             "pct": 71
-          },
-          {
-            "label": "Users will know true reasons for AI decisions within 5 years (Sec. 3.6)",
-            "pct": 22
           }
         ],
-        "plainQ": "Which 30-year AI risks—like deepfake disinformation, opinion manipulation, biological weapons, or authoritarian control—cause AI researchers substantial or extreme concern?"
+        "plainQ": "Which 30-year AI risks—like deepfake disinformation, opinion manipulation, biological weapons, or authoritarian control—cause AI researchers substantial or extreme concern?",
+        "batteryLabel": "% Substantial/Extreme Concern"
+      },
+      {
+        "label": "Sec. 3.6 · Will Users Know the True Reasons Behind AI Decisions Within 5 Years?",
+        "text": "Published AI researchers (n = 520) asked whether users in 5 years will understand the true internal reasons behind AI decisions: only 22% expect they will.",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 520,
+        "options": [
+          {
+            "label": "Agree: expect users will know true reasons within 5 years",
+            "pct": 22
+          },
+          {
+            "label": "Neutral or disagree / do not expect",
+            "pct": 78
+          }
+        ],
+        "quotes": [],
+        "plainQ": "Do AI researchers expect users within 5 years to understand the real reasons behind AI decisions?"
       }
     ]
   },
@@ -100644,11 +100508,12 @@
         "plainQ": "How much responsibility do major online platforms and fact checkers bear for stopping AI disinformation, according to researchers, fact checkers, and journalists?"
       },
       {
-        "label": "Pooled Expert Agreement on Core AI-Disinformation Risks (% Agree)",
+        "label": "Core AI-Disinformation Risks (% Agree, N = 92)",
         "text": "Consensus proportions across the N = 92 EDMO sample on 7-point risk statements (90% agreed it causes real-vs-fake confusion; 45% strongly agreed).",
         "type": "categorical",
-        "total": 92,
         "multiSelect": true,
+        "batteryLabel": "% Agree",
+        "total": 92,
         "options": [
           {
             "label": "Causes confusion about what is real vs. fake",
@@ -100657,22 +100522,34 @@
           {
             "label": "Will undermine democratic debate",
             "pct": 69
-          },
+          }
+        ],
+        "quotes": [],
+        "plainQ": "Do misinformation experts agree that generative AI will confuse people about what is real and weaken democratic debate?"
+      },
+      {
+        "label": "Skepticism & Mixed Views on AI-Disinformation Framing (N = 92)",
+        "text": "Non-agreement items from the same N = 92 EDMO 7-point battery, shown separately so % Disagree and % Neutral are not mixed with % Agree.",
+        "type": "categorical",
+        "multiSelect": true,
+        "batteryLabel": "% Holding Stated View",
+        "total": 92,
+        "options": [
           {
-            "label": "Disagree: simply a moral panic over new tech",
+            "label": "Disagreed it is \"simply a moral panic over new tech\"",
             "pct": 33
           },
           {
-            "label": "Neutral on disrupting political decision-making",
+            "label": "Were neutral on disrupting political decision-making",
             "pct": 32
           },
           {
-            "label": "Disagree: merely a variation of old mis/disinfo",
+            "label": "Disagreed it is \"merely a variation of old mis/disinfo\"",
             "pct": 25
           }
         ],
         "quotes": [],
-        "plainQ": "Will generative AI disinformation confuse people about what is real, weaken democratic debate, or disrupt political choices, or is concern overblown?"
+        "plainQ": "How many misinformation experts reject calling AI disinformation a 'moral panic' or 'just old disinformation,' or stay neutral on political disruption?"
       }
     ]
   },
@@ -107224,7 +107101,8 @@
             "pct": 75
           }
         ],
-        "plainQ": "Should clinicians avoid mood stabilizers and antipsychotic drugs such as lithium or sodium valproate in routine care for severe childhood irritability?"
+        "plainQ": "Should clinicians avoid mood stabilizers and antipsychotic drugs such as lithium or sodium valproate in routine care for severe childhood irritability?",
+        "batteryLabel": "% Rejecting"
       },
       {
         "label": "Diagnostic Controversies & Misdiagnosis Concerns (Table 3, % Consensus)",
@@ -122271,7 +122149,7 @@
     ],
     "questions": [
       {
-        "label": "Delphi Consensus vs. Eliminated Criteria (Rounds 1–2, >=80% Threshold)",
+        "label": "Delphi Criteria Agreement Rates (Rounds 1–2, % Agree; ≥80% Required to Pass)",
         "text": "Urban planning and social-justice experts (N = 11 Round 1 / N = 8 Round 2) validated inclusive accessibility & decent housing (91%) and socially diverse culturally neutral public space (91%), while rejecting the Round 1 \"high-quality service\" criterion (64%) and dropping \"balanced mix of affordable housing\" as unmeasurable.",
         "type": "categorical",
         "multiSelect": true,
@@ -122295,12 +122173,13 @@
             "pct": 86
           },
           {
-            "label": "Comprehensive \"high-quality\" service standard (REJECTED R1 <80%)",
+            "label": "Comprehensive \"high-quality\" service standard (64% agreed — below 80% cutoff)",
             "pct": 64
           }
         ],
         "quotes": [],
-        "plainQ": "Which fairness rules—such as accessible services, decent housing, and inclusive public spaces—did urban planning experts keep or drop for a 15-minute city framework?"
+        "plainQ": "Which fairness rules—such as accessible services, decent housing, and inclusive public spaces—did urban planning experts keep or drop for a 15-minute city framework?",
+        "batteryLabel": "% Agree"
       },
       {
         "label": "Adopted Policies · Housing, Mixed-Use Density & Inclusive Active Mobility",
@@ -124585,10 +124464,11 @@
           }
         ],
         "quotes": [],
-        "plainQ": "How strongly do judges and lawyers in Cairo and Alexandria agree that Egyptian courts uphold appeal rights, personal safety, conflict rules, and fair trials?"
+        "plainQ": "How strongly do judges and lawyers in Cairo and Alexandria agree that Egyptian courts uphold appeal rights, personal safety, conflict rules, and fair trials?",
+        "batteryLabel": "% Agree"
       },
       {
-        "label": "Systemic Deficits, Gender Bias & Reform Priorities (Judges Flagged 2 Dimensions vs. Lawyers 7)",
+        "label": "Systemic Deficits, Gender Bias & Reform Priorities (% Agreeing, N = 200)",
         "text": "While judges flagged only 2 problematic dimensions (expression/association and judgment enforcement) vs. 7 flagged by lawyers, pooled respondents cited gender selection gaps (82%), external budget influence (60%), and urgent reforms to job security and independence (83%).",
         "type": "categorical",
         "multiSelect": true,
@@ -124624,7 +124504,7 @@
             "pct": 60
           },
           {
-            "label": "Disagree judicial selection relies on competitive exams (53%)",
+            "label": "Judicial selection does not rely on competitive exams (53%)",
             "pct": 53
           },
           {
@@ -124633,7 +124513,8 @@
           }
         ],
         "quotes": [],
-        "plainQ": "Which problems in Egypt's court system—such as gender gaps in hiring, outside budget pressure, and weak job security—need urgent reform?"
+        "plainQ": "Which problems in Egypt's court system—such as gender gaps in hiring, outside budget pressure, and weak job security—need urgent reform?",
+        "batteryLabel": "% Agree"
       }
     ]
   },
@@ -128436,50 +128317,259 @@
     "sourceType": "academic",
     "questions": [
       {
-        "label": "Fig. 2 · Foundational Aging Tenets (Share Taking Dominant Side, 7-Point Likert)",
-        "text": "Share of 37 responding aging-biology symposium participants (out of 71; 26 established researchers/professors) taking the stated side strongly/moderately/slightly. Note: on 9 of 16 questions, no clear trend (<65% on one side) emerged.",
-        "type": "categorical",
-        "multiSelect": true,
-        "total": 37,
-        "options": [
-          {
-            "label": "Aging does NOT proceed uniformly across tissues (disagreed)",
-            "pct": 86
-          },
-          {
-            "label": "Aging is heterogeneous & cannot use a single metric",
-            "pct": 86
-          },
-          {
-            "label": "Important for the field to have a consensus definition",
-            "pct": 81
-          },
-          {
-            "label": "Largely understandable as a cellular/molecular process",
-            "pct": 75
-          },
-          {
-            "label": "Hallmarks/Pillars do a comprehensive job describing mechanisms",
-            "pct": 72
-          },
-          {
-            "label": "Mortality rates/survival curves are a reasonable proxy",
-            "pct": 72
-          },
-          {
-            "label": "Aging is undesirable & should be treated, cured, or minimized",
-            "pct": 69
-          },
-          {
-            "label": "Aging will be reversible with the right technologies",
-            "pct": 42
-          }
-        ],
+        "label": "Fig. 2 · Aging Is Multi-Dimensional & Cannot Use a Single Metric",
+        "text": "\"Aging cannot and should not be measured by a single metric because it is multi-dimensional and heterogeneous.\" (7-point Likert, n = 37; 86.5% agree, 5.4% neutral, 8.1% disagree.)",
+        "consensus": {
+          "sa": 25,
+          "a": 7,
+          "u": 2,
+          "d": 3,
+          "sd": 0,
+          "no": 0,
+          "total": 37,
+          "p_sa": 67.6,
+          "p_a": 18.9,
+          "p_u": 5.4,
+          "p_d": 8.1,
+          "p_sd": 0,
+          "p_no": 0
+        },
         "quotes": [],
-        "plainQ": "Do aging biologists agree on core ideas, such as whether aging is a cellular process, varies across tissues, or needs a shared definition?"
+        "plainQ": "Is biological aging too multi-dimensional and varied to measure with one single score?"
       },
       {
-        "label": "Fig. 4B · Anti-Aging Interventions Likely to Slow Human Aging (Tolerable Side Effects)",
+        "label": "Fig. 2 · Aging Proceeds Uniformly Across Tissues",
+        "text": "\"Aging proceeds uniformly across tissues.\" (7-point Likert, n = 36; 86.1% disagree, 5.6% neutral, 8.3% agree.)",
+        "consensus": {
+          "sa": 0,
+          "a": 3,
+          "u": 2,
+          "d": 16,
+          "sd": 15,
+          "no": 0,
+          "total": 36,
+          "p_sa": 0,
+          "p_a": 8.3,
+          "p_u": 5.6,
+          "p_d": 44.4,
+          "p_sd": 41.7,
+          "p_no": 0
+        },
+        "quotes": [],
+        "plainQ": "Does biological aging happen at the same rate across all tissues in the body?"
+      },
+      {
+        "label": "Fig. 2 · Need for a Consensus Definition of Aging",
+        "text": "\"It is important for the field to have a consensus definition of aging.\" (7-point Likert, n = 37; 81.1% agree, 8.1% neutral, 10.8% disagree.)",
+        "consensus": {
+          "sa": 16,
+          "a": 14,
+          "u": 3,
+          "d": 3,
+          "sd": 1,
+          "no": 0,
+          "total": 37,
+          "p_sa": 43.3,
+          "p_a": 37.8,
+          "p_u": 8.1,
+          "p_d": 8.1,
+          "p_sd": 2.7,
+          "p_no": 0
+        },
+        "quotes": [],
+        "plainQ": "Do aging researchers need a shared, standard definition of what aging is?"
+      },
+      {
+        "label": "Fig. 2 · Aging as a Cellular & Molecular Process",
+        "text": "\"Aging biology can be understood largely as a cellular and molecular process.\" (7-point Likert, n = 36; 75.0% agree, 2.8% neutral, 22.2% disagree.)",
+        "consensus": {
+          "sa": 9,
+          "a": 18,
+          "u": 1,
+          "d": 8,
+          "sd": 0,
+          "no": 0,
+          "total": 36,
+          "p_sa": 25,
+          "p_a": 50,
+          "p_u": 2.8,
+          "p_d": 22.2,
+          "p_sd": 0,
+          "p_no": 0
+        },
+        "quotes": [],
+        "plainQ": "Can scientists explain biological aging mainly at the level of cells and molecules?"
+      },
+      {
+        "label": "Fig. 2 · Hallmarks & Pillars Describe Aging Mechanisms",
+        "text": "\"Some combination of the nine hallmarks (López-Otín et al. 2013) or the seven pillars (Kennedy et al. 2014) does a relatively comprehensive job of describing the mechanisms of aging.\" (7-point Likert, n = 36; 72.2% agree, 5.6% neutral, 22.2% disagree.)",
+        "consensus": {
+          "sa": 5,
+          "a": 21,
+          "u": 2,
+          "d": 8,
+          "sd": 0,
+          "no": 0,
+          "total": 36,
+          "p_sa": 13.9,
+          "p_a": 58.3,
+          "p_u": 5.6,
+          "p_d": 22.2,
+          "p_sd": 0,
+          "p_no": 0
+        },
+        "quotes": [],
+        "plainQ": "Do the well-known 'hallmarks' and 'pillars' of aging give a fairly complete map of how aging works?"
+      },
+      {
+        "label": "Fig. 2 · Mortality Rates & Survival Curves as Aging Proxy",
+        "text": "\"Mortality rates or survival curves are generally a reasonable proxy for aging at the organismal level.\" (7-point Likert, n = 36; 72.2% agree, 2.8% neutral, 25.0% disagree.)",
+        "consensus": {
+          "sa": 3,
+          "a": 23,
+          "u": 1,
+          "d": 7,
+          "sd": 2,
+          "no": 0,
+          "total": 36,
+          "p_sa": 8.3,
+          "p_a": 63.9,
+          "p_u": 2.8,
+          "p_d": 19.4,
+          "p_sd": 5.6,
+          "p_no": 0
+        },
+        "quotes": [],
+        "plainQ": "Are death rates and survival curves a reasonable way to measure how fast an organism ages?"
+      },
+      {
+        "label": "Fig. 2 · Aging Is Undesirable & Should Be Treated or Minimized",
+        "text": "\"Aging is an undesirable process that should be treated, cured, or minimized.\" (7-point Likert, n = 36; 69.4% agree, 8.3% neutral, 22.2% disagree.)",
+        "consensus": {
+          "sa": 14,
+          "a": 11,
+          "u": 3,
+          "d": 4,
+          "sd": 4,
+          "no": 0,
+          "total": 36,
+          "p_sa": 38.9,
+          "p_a": 30.6,
+          "p_u": 8.3,
+          "p_d": 11.1,
+          "p_sd": 11.1,
+          "p_no": 0
+        },
+        "quotes": [],
+        "plainQ": "Should scientists treat aging as an unwanted process to cure, slow, or minimize?"
+      },
+      {
+        "label": "Fig. 2 · Aging Mechanisms Are Similar Across Most Species",
+        "text": "\"Broadly speaking, aging mechanisms are similar in most species.\" (7-point Likert, n = 34; 61.8% agree, 5.9% neutral, 32.4% disagree.)",
+        "consensus": {
+          "sa": 3,
+          "a": 18,
+          "u": 2,
+          "d": 9,
+          "sd": 2,
+          "no": 0,
+          "total": 34,
+          "p_sa": 8.8,
+          "p_a": 52.9,
+          "p_u": 5.9,
+          "p_d": 26.5,
+          "p_sd": 5.9,
+          "p_no": 0
+        },
+        "quotes": [],
+        "plainQ": "Do most living species age through roughly the same underlying biological mechanisms?"
+      },
+      {
+        "label": "Fig. 2 · We Have a Good Understanding of Basic Aging Mechanisms",
+        "text": "\"We have a relatively good understanding of the basic biological mechanisms of aging.\" (7-point Likert, n = 37; 59.5% agree, 5.4% neutral, 35.1% disagree.)",
+        "consensus": {
+          "sa": 4,
+          "a": 18,
+          "u": 2,
+          "d": 8,
+          "sd": 5,
+          "no": 0,
+          "total": 37,
+          "p_sa": 10.8,
+          "p_a": 48.7,
+          "p_u": 5.4,
+          "p_d": 21.6,
+          "p_sd": 13.5,
+          "p_no": 0
+        },
+        "quotes": [],
+        "plainQ": "Do biologists already have a solid grasp of the basic mechanisms that drive aging?"
+      },
+      {
+        "label": "Fig. 2 · Aging Is Genetically Programmed (Not Just Evolutionary By-Product)",
+        "text": "\"Aging is genetically programmed and not just a by-product of imperfections or evolutionary constraints.\" (7-point Likert, n = 36; 38.9% agree, 8.3% neutral, 52.8% disagree.)",
+        "consensus": {
+          "sa": 2,
+          "a": 12,
+          "u": 3,
+          "d": 10,
+          "sd": 9,
+          "no": 0,
+          "total": 36,
+          "p_sa": 5.6,
+          "p_a": 33.3,
+          "p_u": 8.3,
+          "p_d": 27.8,
+          "p_sd": 25,
+          "p_no": 0
+        },
+        "quotes": [],
+        "plainQ": "Is aging an active genetic program rather than an unintended side effect of wear and evolutionary trade-offs?"
+      },
+      {
+        "label": "Fig. 2 · Aging Will Be Reversible With the Right Technologies",
+        "text": "\"Aging will be reversible with the right technologies.\" (7-point Likert, n = 36; 41.7% agree, 8.3% neutral, 50.0% disagree.)",
+        "consensus": {
+          "sa": 5,
+          "a": 10,
+          "u": 3,
+          "d": 13,
+          "sd": 5,
+          "no": 0,
+          "total": 36,
+          "p_sa": 13.9,
+          "p_a": 27.8,
+          "p_u": 8.3,
+          "p_d": 36.1,
+          "p_sd": 13.9,
+          "p_no": 0
+        },
+        "quotes": [],
+        "plainQ": "Will future technologies be able to reverse biological aging rather than just slow it?"
+      },
+      {
+        "label": "Fig. 2 · Potential to Extend Human Lifespan Beyond 150 Years",
+        "text": "\"Anti-aging interventions have the potential to dramatically extend human lifespan (beyond, say, 150 years).\" (7-point Likert, n = 34; 47.1% agree, 2.9% neutral, 50.0% disagree.)",
+        "consensus": {
+          "sa": 6,
+          "a": 10,
+          "u": 1,
+          "d": 9,
+          "sd": 8,
+          "no": 0,
+          "total": 34,
+          "p_sa": 17.6,
+          "p_a": 29.5,
+          "p_u": 2.9,
+          "p_d": 26.5,
+          "p_sd": 23.5,
+          "p_no": 0
+        },
+        "quotes": [],
+        "plainQ": "Could anti-aging treatments eventually extend human lifespan past 150 years?"
+      },
+      {
+        "label": "Fig. 4B · Anti-Aging Interventions Likely to Slow Human Aging (% Endorsing, Check All)",
         "text": "Multi-select question (n = 35): only lifestyle (32/35 = 91.4%) reached near-consensus and enhancing cell replication (2/35 = 5.7%) was nearly rejected; the other four classes (senolytics, pathway drugs/gene editing, macromolecular damage reduction, immune interventions) fell between 29% and 63%.",
         "type": "categorical",
         "multiSelect": true,
@@ -131807,43 +131897,64 @@
     "sourceType": "practitioner",
     "questions": [
       {
-        "label": "Table 4 · Taxonomic Disparity in Cognitive Enrichment Provision vs. Unmet Need",
-        "text": "61% direct animal keepers and 19.2% management across 5 continents reported which taxa currently receive cognitive enrichment (CE) and which SHOULD receive it but do not.",
+        "label": "Table 4 · Animal Groups Currently Receiving Cognitive Enrichment (% Reporting Provision)",
+        "text": "Zoo staff (61% direct animal keepers, 19.2% management across 5 continents) reporting which animal groups currently receive cognitive enrichment (CE) at their facility.",
         "type": "categorical",
         "multiSelect": true,
+        "batteryLabel": "% Currently Receiving",
         "total": 177,
         "options": [
           {
-            "label": "Carnivores — currently receive CE",
+            "label": "Carnivores",
             "pct": 76.3
           },
           {
-            "label": "Primates — currently receive CE",
+            "label": "Primates",
             "pct": 71.2
           },
           {
-            "label": "Reptiles — NOT receiving CE but keepers say they should",
+            "label": "Fish",
+            "pct": 16.9
+          },
+          {
+            "label": "Amphibians",
+            "pct": 16.9
+          }
+        ],
+        "quotes": [],
+        "plainQ": "Which animal groups in zoos most commonly receive cognitive enrichment today?"
+      },
+      {
+        "label": "Table 4 · Unmet Need: Groups Lacking Cognitive Enrichment That Keepers Say Should Get It (% Flagging Gap)",
+        "text": "Share of zoo staff reporting each animal group does NOT currently receive cognitive enrichment but SHOULD receive it.",
+        "type": "categorical",
+        "multiSelect": true,
+        "batteryLabel": "% Flagging Unmet Need",
+        "total": 177,
+        "options": [
+          {
+            "label": "Reptiles",
             "pct": 44.6
           },
           {
-            "label": "Other birds — NOT receiving CE but should",
+            "label": "Other birds",
             "pct": 40.1
           },
           {
-            "label": "Parrots — NOT receiving CE but should",
+            "label": "Parrots",
             "pct": 38.4
           },
           {
-            "label": "Fish — NOT receiving CE but should (16.9% currently receive)",
+            "label": "Fish",
             "pct": 37.9
           },
           {
-            "label": "Amphibians — NOT receiving CE but should (16.9% currently receive)",
+            "label": "Amphibians",
             "pct": 35.6
           }
         ],
         "quotes": [],
-        "plainQ": "Which animal groups in zoos currently receive cognitive enrichment, and which groups—such as reptiles or birds—do staff say need it but lack it?"
+        "plainQ": "Which zoo animal groups lack cognitive enrichment even though staff believe they should receive it?"
       },
       {
         "label": "Table 5 · Implementation Barriers (1 = No Effect to 7 = Significant Effect)",
@@ -148535,7 +148646,8 @@
             "pct": 7
           }
         ],
-        "plainSummary": "Most backed graduated income taxes (80%) and taxing services (77% in 1994; 85% in 2013 vs. 17% public). Support for higher rates on investment income plunged from 66% (1934) to 7% (1994)."
+        "plainSummary": "Most backed graduated income taxes (80%) and taxing services (77% in 1994; 85% in 2013 vs. 17% public). Support for higher rates on investment income plunged from 66% (1934) to 7% (1994).",
+        "batteryLabel": "% Yes"
       },
       {
         "label": "Corporate Tax, Incidence, Capital Gains & Wealth Taxes (1994 % Yes)",
@@ -148578,7 +148690,8 @@
             "pct": 59
           }
         ],
-        "plainSummary": "75% said corporate taxes are largely passed to workers and consumers. About 7 in 10 backed inheritance taxes, gift taxes, and combining corporate and personal taxes."
+        "plainSummary": "75% said corporate taxes are largely passed to workers and consumers. About 7 in 10 backed inheritance taxes, gift taxes, and combining corporate and personal taxes.",
+        "batteryLabel": "% Yes"
       },
       {
         "label": "Redistribution, NIT, Deficits & Mortgage Deduction (1994 & 2013 vs. Public)",
@@ -148617,7 +148730,8 @@
             "pct": 47
           }
         ],
-        "plainSummary": "Tax economists overwhelmingly endorse free trade (91%), deficit caution (89%), and a negative income tax (71%). By 2013, 85% backed redistribution (vs. 25% public) and most opposed the mortgage deduction."
+        "plainSummary": "Tax economists overwhelmingly endorse free trade (91%), deficit caution (89%), and a negative income tax (71%). By 2013, 85% backed redistribution (vs. 25% public) and most opposed the mortgage deduction.",
+        "batteryLabel": "% Yes"
       }
     ]
   },
@@ -149075,38 +149189,54 @@
             "pct": 84
           }
         ],
-        "plainSummary": "Experts strongly agree dyslexia is a continuum of reading and spelling difficulties shaped by genes and environment (93%–100%), often linked with ADHD or DLD (84%). Phonological deficits alone do not explain every case (86%)."
+        "plainSummary": "Experts strongly agree dyslexia is a continuum of reading and spelling difficulties shaped by genes and environment (93%–100%), often linked with ADHD or DLD (84%). Phonological deficits alone do not explain every case (86%).",
+        "batteryLabel": "% Agree"
       },
       {
-        "label": "Common Myths & Rejected Claims (R1 / R2 % Agreement)",
-        "text": "Panel verdicts testing contested claims: Visual stress is NOT confined to dyslexia (94% agree; separate condition 85%; original causal link failed at 69%). Little evidence dyslexia gives creativity or visual-spatial advantages (82% agree). IQ-discrepancy alone is insufficient (79%). Rejected: \"Neurodiversity is a better term than dyslexia\" (11% agree, 70% disagree) and \"Poor visual attention causes dyslexia\" (35% agree, 40% disagree).",
-        "plainQ": "Do experts think dyslexia gives special creative gifts, is caused by visual stress, or should be renamed \"neurodiversity\"?",
+        "label": "Agreed Myth-Debunking Statements (% Agree, R1 / R2)",
+        "text": "Statements debunking common dyslexia misconceptions that reached strong agreement: visual stress is not confined to dyslexia (94%; separate condition 85%), little evidence of creativity or visual-spatial advantage (82%), and IQ discrepancy alone is insufficient (79%).",
         "type": "categorical",
         "multiSelect": true,
+        "batteryLabel": "% Agree",
         "total": 58,
         "options": [
           {
-            "label": "Visual stress is NOT confined to dyslexia",
+            "label": "Visual stress is not confined to dyslexia",
             "pct": 94
           },
           {
-            "label": "Little evidence for creativity/spatial advantage",
+            "label": "Little evidence dyslexia confers creativity or visual-spatial advantages",
             "pct": 82
           },
           {
-            "label": "IQ-discrepancy useful, NOT sufficient alone",
+            "label": "IQ discrepancy can be useful but is not sufficient alone",
             "pct": 79
-          },
+          }
+        ],
+        "quotes": [],
+        "plainQ": "Do dyslexia experts agree that visual stress is not unique to dyslexia and that there is little proof of a dyslexia creativity advantage?",
+        "plainSummary": "82%–94% of dyslexia experts agree that visual stress is not confined to dyslexia, IQ discrepancy alone is insufficient, and little evidence supports a creativity or spatial-talent advantage."
+      },
+      {
+        "label": "Rejected Claims That Failed the 80% Cutoff (% Agreeing)",
+        "text": "Contested statements rejected by the Delphi panel for falling far below the 80% consensus cutoff (actual % agreeing shown; most panelists disagreed or stayed neutral).",
+        "type": "categorical",
+        "multiSelect": true,
+        "batteryLabel": "% Agreeing (Rejected)",
+        "total": 58,
+        "options": [
           {
-            "label": "Poor visual attention is a causal factor (rejected)",
+            "label": "Poor visual attention is a causal factor (40% disagreed)",
             "pct": 35
           },
           {
-            "label": "\"Neurodiversity\" better term than dyslexia (rejected)",
+            "label": "\"Neurodiversity\" is a better term than dyslexia (70% disagreed)",
             "pct": 11
           }
         ],
-        "plainSummary": "82% agree there is little proof dyslexia boosts creativity or visual-spatial talent. 94% say visual stress is not unique to dyslexia, and only 11% would replace the term with \"neurodiversity.\""
+        "quotes": [],
+        "plainQ": "Did dyslexia experts accept that poor visual attention causes dyslexia or that 'neurodiversity' should replace the term 'dyslexia'?",
+        "plainSummary": "Both claims were rejected: only 35% agreed poor visual attention causes dyslexia (40% disagreed), and just 11% favored replacing the term \"dyslexia\" with \"neurodiversity\" (70% disagreed)."
       }
     ]
   },
@@ -149235,17 +149365,13 @@
         "plainSummary": "Toxicologists trust safety tests far more than the public does—especially computer modeling (87% vs. 37%) and read-across between similar chemicals (80% vs. 36%)."
       },
       {
-        "label": "8-Country Chemophobia Baseline (N = 5,631, Siegrist & Bearth 2019, Nature Chemistry)",
-        "text": "Pooled European consumer survey (~700 each in 8 countries: AT, FR, DE, IT, PL, SE, CH, UK) measuring fear of chemicals and basic dose-response knowledge.",
-        "plainQ": "How afraid are ordinary Europeans of \"chemicals,\" and do they understand that dose determines poison?",
+        "label": "8-Country Public Chemophobia Attitudes (% Agree, N = 5,631, Siegrist & Bearth 2019)",
+        "text": "Pooled European consumer survey (~700 each in 8 countries: AT, FR, DE, IT, PL, SE, CH, UK) measuring everyday fear and avoidance of chemical substances.",
         "type": "categorical",
         "multiSelect": true,
+        "batteryLabel": "% Agree",
         "total": 5631,
         "options": [
-          {
-            "label": "Wrong: toxic synthetic chemical always harmful at any dose",
-            "pct": 76
-          },
           {
             "label": "Try to avoid chemical substances in daily life",
             "pct": 40
@@ -149257,17 +149383,32 @@
           {
             "label": "Chemical substances scare me",
             "pct": 30
-          },
+          }
+        ],
+        "quotes": [],
+        "plainQ": "How many European adults report fearing chemical substances or trying to avoid them in daily life?",
+        "plainSummary": "Across 8 European countries (N = 5,631), 40% try to avoid chemical substances, 39% wish for a chemical-free world, and 30% say chemicals scare them."
+      },
+      {
+        "label": "8-Country Public Toxicology Knowledge (% Answering Correctly, N = 5,631)",
+        "text": "Share of European consumers answering basic toxicology facts correctly (on the dose-response item, 76% gave the wrong answer that a toxic synthetic chemical is harmful at any dose, while only 9% answered correctly).",
+        "type": "categorical",
+        "multiSelect": true,
+        "batteryLabel": "% Correct",
+        "total": 5631,
+        "options": [
           {
-            "label": "Correct: synthetic NaCl identical to sea salt",
+            "label": "Correctly know synthetic NaCl is identical to sea salt",
             "pct": 18
           },
           {
-            "label": "Correct: dose matters for synthetic chemical harm",
+            "label": "Correctly know dose determines synthetic chemical harm (76% answered wrongly)",
             "pct": 9
           }
         ],
-        "plainSummary": "76% wrongly think any toxic synthetic chemical is harmful regardless of dose (only 9% answered right). About 40% try to avoid chemicals daily, and only 18% know lab salt equals sea salt."
+        "quotes": [],
+        "plainQ": "How many European adults correctly understand that synthetic table salt equals sea salt and that chemical harm depends on dose?",
+        "plainSummary": "Basic toxicology literacy is very low: only 18% knew synthetic table salt equals sea salt, and just 9% knew dose determines harm (76% wrongly believed any dose of a toxic synthetic chemical is harmful)."
       }
     ]
   },
