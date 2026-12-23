@@ -155850,6 +155850,2398 @@
               "hi": 72.2,
               "dir": "bad"
             }
+          ],
+          "noPlus": true
+        }
+      }
+    ]
+  },
+  {
+    "title": "Education Levels of 30 Major U.S. News Sources’ Audiences (Pew 2025)",
+    "url": "https://www.pewresearch.org/short-reads/2025/08/18/how-the-audiences-of-30-major-news-sources-differ-in-their-levels-of-education/",
+    "source": "Randolph & Lipka (August 18, 2025, Pew Research Center ATP Wave 165, N = 9,482)",
+    "panel": "Pew Research News Media Tracker (ATP)",
+    "discipline": "Higher Education & Media",
+    "cohort": "9,482 U.S. adults (Pew ATP Wave 165, March 2025)",
+    "sourceType": "clearinghouse",
+    "date": "August 18, 2025",
+    "topics": [
+      "News Audiences",
+      "Education",
+      "Media Demographics",
+      "Pew Research"
+    ],
+    "questions": [
+      {
+        "label": "Share of Regular Audience With a College Degree+ (%, vs. 36% U.S. Baseline)",
+        "text": "Among U.S. adults who regularly get news from each outlet, what share hold a bachelor’s degree or higher?",
+        "plainQ": "Which major news outlets have the highest share of college-educated readers and viewers?",
+        "plainSummary": "Print-first and public-radio outlets draw the highest shares of college graduates: The Atlantic (62%), Axios (59%), NPR (58%), and The New York Times (56%) sit well above the 36% U.S. adult baseline. Network TV (30%–32%), Fox News (27%), Joe Rogan (27%), Telemundo (16%), and Univision (15%) have smaller college-educated shares.",
+        "type": "rating",
+        "total": 9482,
+        "quotes": [],
+        "rating": {
+          "mean": 36,
+          "min": 0,
+          "max": 70,
+          "unipolar": true,
+          "compactGroups": true,
+          "minLabel": "0%",
+          "maxLabel": "70% College+",
+          "footerLabel": "U.S. adult baseline: 36% college+ (2024 CPS)",
+          "groups": [
+            {
+              "label": "The Atlantic",
+              "mean": 62
+            },
+            {
+              "label": "Axios",
+              "mean": 59
+            },
+            {
+              "label": "NPR",
+              "mean": 58
+            },
+            {
+              "label": "The New York Times",
+              "mean": 56
+            },
+            {
+              "label": "The Guardian",
+              "mean": 53
+            },
+            {
+              "label": "The Wall Street Journal",
+              "mean": 53
+            },
+            {
+              "label": "Politico",
+              "mean": 52
+            },
+            {
+              "label": "The Associated Press",
+              "mean": 52
+            },
+            {
+              "label": "BBC News",
+              "mean": 49
+            },
+            {
+              "label": "The Washington Post",
+              "mean": 47
+            },
+            {
+              "label": "HuffPost",
+              "mean": 47
+            },
+            {
+              "label": "The Hill",
+              "mean": 45
+            },
+            {
+              "label": "Forbes",
+              "mean": 42
+            },
+            {
+              "label": "PBS",
+              "mean": 41
+            },
+            {
+              "label": "CNN",
+              "mean": 38
+            },
+            {
+              "label": "New York Post",
+              "mean": 38
+            },
+            {
+              "label": "The Daily Wire",
+              "mean": 37
+            },
+            {
+              "label": "MSNBC",
+              "mean": 37
+            },
+            {
+              "label": "U.S. Adults Overall (CPS Baseline)",
+              "mean": 36
+            },
+            {
+              "label": "USA Today",
+              "mean": 34
+            },
+            {
+              "label": "Breitbart",
+              "mean": 34
+            },
+            {
+              "label": "Newsweek",
+              "mean": 32
+            },
+            {
+              "label": "NBC News",
+              "mean": 32
+            },
+            {
+              "label": "ABC News",
+              "mean": 31
+            },
+            {
+              "label": "CBS News",
+              "mean": 30
+            },
+            {
+              "label": "Tucker Carlson Network",
+              "mean": 28
+            },
+            {
+              "label": "Newsmax",
+              "mean": 28
+            },
+            {
+              "label": "Fox News",
+              "mean": 27
+            },
+            {
+              "label": "The Joe Rogan Experience",
+              "mean": 27
+            },
+            {
+              "label": "Telemundo",
+              "mean": 16
+            },
+            {
+              "label": "Univision",
+              "mean": 15
+            }
+          ]
+        }
+      },
+      {
+        "label": "Share of Regular Audience With High School or Less (%)",
+        "text": "Among U.S. adults who regularly get news from each outlet, what share have a high school diploma or less education?",
+        "plainQ": "Which major news outlets draw the largest share of adults with a high school education or less?",
+        "plainSummary": "Spanish-language networks Univision (57%) and Telemundo (56%) lead in high-school-or-less audiences, matching broader U.S. Hispanic educational demographics. Among English-language outlets, Fox News (42%), CBS News (40%), and Tucker Carlson Network (40%) top the list, while The Atlantic (14%) and NPR (14%) sit lowest.",
+        "type": "rating",
+        "total": 9482,
+        "quotes": [],
+        "rating": {
+          "mean": 31,
+          "min": 0,
+          "max": 70,
+          "unipolar": true,
+          "compactGroups": true,
+          "minLabel": "0%",
+          "maxLabel": "70% HS or less",
+          "footerLabel": "30 outlets · High school diploma or less",
+          "groups": [
+            {
+              "label": "Univision",
+              "mean": 57
+            },
+            {
+              "label": "Telemundo",
+              "mean": 56
+            },
+            {
+              "label": "Fox News",
+              "mean": 42
+            },
+            {
+              "label": "CBS News",
+              "mean": 40
+            },
+            {
+              "label": "Tucker Carlson Network",
+              "mean": 40
+            },
+            {
+              "label": "NBC News",
+              "mean": 39
+            },
+            {
+              "label": "ABC News",
+              "mean": 39
+            },
+            {
+              "label": "The Joe Rogan Experience",
+              "mean": 38
+            },
+            {
+              "label": "Newsmax",
+              "mean": 37
+            },
+            {
+              "label": "USA Today",
+              "mean": 36
+            },
+            {
+              "label": "Newsweek",
+              "mean": 35
+            },
+            {
+              "label": "Breitbart",
+              "mean": 34
+            },
+            {
+              "label": "CNN",
+              "mean": 33
+            },
+            {
+              "label": "MSNBC",
+              "mean": 33
+            },
+            {
+              "label": "PBS",
+              "mean": 30
+            },
+            {
+              "label": "The Hill",
+              "mean": 29
+            },
+            {
+              "label": "New York Post",
+              "mean": 29
+            },
+            {
+              "label": "Forbes",
+              "mean": 28
+            },
+            {
+              "label": "The Daily Wire",
+              "mean": 26
+            },
+            {
+              "label": "HuffPost",
+              "mean": 25
+            },
+            {
+              "label": "BBC News",
+              "mean": 23
+            },
+            {
+              "label": "The Washington Post",
+              "mean": 22
+            },
+            {
+              "label": "The Wall Street Journal",
+              "mean": 21
+            },
+            {
+              "label": "Politico",
+              "mean": 20
+            },
+            {
+              "label": "The Associated Press",
+              "mean": 20
+            },
+            {
+              "label": "Axios",
+              "mean": 19
+            },
+            {
+              "label": "The New York Times",
+              "mean": 19
+            },
+            {
+              "label": "The Guardian",
+              "mean": 18
+            },
+            {
+              "label": "The Atlantic",
+              "mean": 14
+            },
+            {
+              "label": "NPR",
+              "mean": 14
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Age Profiles of 30 Major U.S. News Sources’ Audiences (Pew 2025)",
+    "url": "https://www.pewresearch.org/short-reads/2025/08/28/how-the-audiences-of-30-major-news-sources-differ-by-age/",
+    "source": "Randolph & Shearer (August 28, 2025, Pew Research Center ATP Wave 165, N = 9,482)",
+    "panel": "Pew Research News Media Tracker (ATP)",
+    "discipline": "Higher Education & Media",
+    "cohort": "9,482 U.S. adults (Pew ATP Wave 165, March 2025)",
+    "sourceType": "clearinghouse",
+    "date": "August 28, 2025",
+    "topics": [
+      "News Audiences",
+      "Age Demographics",
+      "Media Consumption",
+      "Pew Research"
+    ],
+    "questions": [
+      {
+        "label": "Median Age of Regular Audience (Years, vs. 47 U.S. Adult Median)",
+        "text": "What is the median age of regular U.S. news consumers for each of the 30 major news sources?",
+        "plainQ": "Which news outlets have the oldest and youngest audiences?",
+        "plainSummary": "Newsmax (63 yrs) and Breitbart (62 yrs) have the oldest audiences—over 15 years older than the U.S. adult median (47)—followed by legacy TV networks (55–58 yrs). Univision (39 yrs), Telemundo (42 yrs), The Daily Wire (42 yrs), The New York Times (43 yrs), Forbes (44 yrs), Joe Rogan (44 yrs), and Washington Post (44 yrs) draw the youngest audiences.",
+        "type": "rating",
+        "total": 9482,
+        "quotes": [],
+        "rating": {
+          "mean": 47,
+          "min": 0,
+          "max": 70,
+          "unit": " yrs",
+          "unipolar": true,
+          "compactGroups": true,
+          "minLabel": "0 yrs",
+          "maxLabel": "70 yrs",
+          "footerLabel": "U.S. adult median age: 47 yrs",
+          "groups": [
+            {
+              "label": "Newsmax",
+              "mean": 63
+            },
+            {
+              "label": "Breitbart",
+              "mean": 62
+            },
+            {
+              "label": "CBS News",
+              "mean": 58
+            },
+            {
+              "label": "NBC News",
+              "mean": 57
+            },
+            {
+              "label": "Newsweek",
+              "mean": 57
+            },
+            {
+              "label": "Tucker Carlson Network",
+              "mean": 57
+            },
+            {
+              "label": "MSNBC",
+              "mean": 56
+            },
+            {
+              "label": "PBS",
+              "mean": 56
+            },
+            {
+              "label": "ABC News",
+              "mean": 55
+            },
+            {
+              "label": "Fox News",
+              "mean": 55
+            },
+            {
+              "label": "Politico",
+              "mean": 53
+            },
+            {
+              "label": "The Hill",
+              "mean": 52
+            },
+            {
+              "label": "HuffPost",
+              "mean": 52
+            },
+            {
+              "label": "The Atlantic",
+              "mean": 51
+            },
+            {
+              "label": "Axios",
+              "mean": 51
+            },
+            {
+              "label": "BBC News",
+              "mean": 50
+            },
+            {
+              "label": "CNN",
+              "mean": 50
+            },
+            {
+              "label": "USA Today",
+              "mean": 50
+            },
+            {
+              "label": "NPR",
+              "mean": 48
+            },
+            {
+              "label": "The Associated Press",
+              "mean": 47
+            },
+            {
+              "label": "The Wall Street Journal",
+              "mean": 47
+            },
+            {
+              "label": "U.S. Adults Overall (Median)",
+              "mean": 47
+            },
+            {
+              "label": "The Guardian",
+              "mean": 46
+            },
+            {
+              "label": "New York Post",
+              "mean": 45
+            },
+            {
+              "label": "Forbes",
+              "mean": 44
+            },
+            {
+              "label": "The Joe Rogan Experience",
+              "mean": 44
+            },
+            {
+              "label": "The Washington Post",
+              "mean": 44
+            },
+            {
+              "label": "The New York Times",
+              "mean": 43
+            },
+            {
+              "label": "The Daily Wire",
+              "mean": 42
+            },
+            {
+              "label": "Telemundo",
+              "mean": 42
+            },
+            {
+              "label": "Univision",
+              "mean": 39
+            }
+          ]
+        }
+      },
+      {
+        "label": "Share of Regular Audience Aged 18–29 (%)",
+        "text": "What percentage of each news outlet’s regular U.S. audience is aged 18 to 29?",
+        "plainQ": "Which major news sources reach the highest share of young adults (18–29)?",
+        "plainSummary": "Young adults make up the largest share of regular audiences at The New York Times (27%), Univision (26%), The Daily Wire (25%), Forbes (24%), Joe Rogan (24%), and Telemundo (24%). Only 2% of Breitbart’s and 3% of Newsmax’s audiences are under 30.",
+        "type": "rating",
+        "total": 9482,
+        "quotes": [],
+        "rating": {
+          "mean": 16,
+          "min": 0,
+          "max": 40,
+          "unipolar": true,
+          "compactGroups": true,
+          "minLabel": "0%",
+          "maxLabel": "40% Ages 18–29",
+          "footerLabel": "12% of U.S. adults use none of these 30 outlets (19% ages 18–29)",
+          "groups": [
+            {
+              "label": "The New York Times",
+              "mean": 27
+            },
+            {
+              "label": "Univision",
+              "mean": 26
+            },
+            {
+              "label": "The Daily Wire",
+              "mean": 25
+            },
+            {
+              "label": "Forbes",
+              "mean": 24
+            },
+            {
+              "label": "The Joe Rogan Experience",
+              "mean": 24
+            },
+            {
+              "label": "Telemundo",
+              "mean": 24
+            },
+            {
+              "label": "The Washington Post",
+              "mean": 23
+            },
+            {
+              "label": "New York Post",
+              "mean": 22
+            },
+            {
+              "label": "The Wall Street Journal",
+              "mean": 21
+            },
+            {
+              "label": "The Associated Press",
+              "mean": 19
+            },
+            {
+              "label": "The Guardian",
+              "mean": 19
+            },
+            {
+              "label": "The Atlantic",
+              "mean": 18
+            },
+            {
+              "label": "Axios",
+              "mean": 17
+            },
+            {
+              "label": "CNN",
+              "mean": 17
+            },
+            {
+              "label": "NPR",
+              "mean": 17
+            },
+            {
+              "label": "Politico",
+              "mean": 16
+            },
+            {
+              "label": "USA Today",
+              "mean": 16
+            },
+            {
+              "label": "ABC News",
+              "mean": 15
+            },
+            {
+              "label": "BBC News",
+              "mean": 15
+            },
+            {
+              "label": "The Hill",
+              "mean": 15
+            },
+            {
+              "label": "Fox News",
+              "mean": 14
+            },
+            {
+              "label": "HuffPost",
+              "mean": 14
+            },
+            {
+              "label": "CBS News",
+              "mean": 12
+            },
+            {
+              "label": "NBC News",
+              "mean": 12
+            },
+            {
+              "label": "PBS",
+              "mean": 12
+            },
+            {
+              "label": "MSNBC",
+              "mean": 11
+            },
+            {
+              "label": "Newsweek",
+              "mean": 10
+            },
+            {
+              "label": "Tucker Carlson Network",
+              "mean": 7
+            },
+            {
+              "label": "Newsmax",
+              "mean": 3
+            },
+            {
+              "label": "Breitbart",
+              "mean": 2
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "The Political Gap Across 30 Major U.S. News Sources: Trust & Use (Pew 2025)",
+    "url": "https://www.pewresearch.org/journalism/2025/06/10/the-political-gap-in-americans-news-sources/",
+    "source": "Shearer, Eddy, Lipka & Matsa (June 10, 2025, Pew Research Center ATP Wave 165, N = 9,482)",
+    "panel": "Pew Research News Media Tracker (ATP)",
+    "discipline": "Higher Education & Media",
+    "cohort": "9,482 U.S. adults (Pew ATP Wave 165, March 2025)",
+    "sourceType": "clearinghouse",
+    "date": "June 10, 2025",
+    "topics": [
+      "Media Trust",
+      "Polarization",
+      "News Sources",
+      "Pew Research"
+    ],
+    "questions": [
+      {
+        "label": "Overall Trust in Each Outlet (% of All U.S. Adults)",
+        "text": "What share of all U.S. adults say they generally trust each of the 30 major news sources?",
+        "plainQ": "Which of the 30 major news outlets do Americans trust the most overall?",
+        "plainSummary": "Broadcast and public outlets top overall U.S. trust because they are widely known: ABC News (44%), NBC News (42%), PBS (41%), CBS News (39%), CNN (39%), Fox News (37%), and BBC News (35%). Lower-awareness outlets like Axios (6%) and Breitbart (5%) score lower largely because fewer adults know them.",
+        "type": "rating",
+        "total": 9482,
+        "quotes": [],
+        "rating": {
+          "mean": 20,
+          "min": 0,
+          "max": 60,
+          "unipolar": true,
+          "compactGroups": true,
+          "minLabel": "0%",
+          "maxLabel": "60% Trust",
+          "footerLabel": "Includes all U.S. adults (unfamiliar = not trusting)",
+          "groups": [
+            {
+              "label": "ABC News",
+              "mean": 44
+            },
+            {
+              "label": "NBC News",
+              "mean": 42
+            },
+            {
+              "label": "PBS",
+              "mean": 41
+            },
+            {
+              "label": "CBS News",
+              "mean": 39
+            },
+            {
+              "label": "CNN",
+              "mean": 39
+            },
+            {
+              "label": "Fox News",
+              "mean": 37
+            },
+            {
+              "label": "BBC News",
+              "mean": 35
+            },
+            {
+              "label": "The New York Times",
+              "mean": 32
+            },
+            {
+              "label": "The Associated Press",
+              "mean": 31
+            },
+            {
+              "label": "The Wall Street Journal",
+              "mean": 30
+            },
+            {
+              "label": "MSNBC",
+              "mean": 29
+            },
+            {
+              "label": "NPR",
+              "mean": 29
+            },
+            {
+              "label": "USA Today",
+              "mean": 27
+            },
+            {
+              "label": "The Washington Post",
+              "mean": 25
+            },
+            {
+              "label": "Forbes",
+              "mean": 23
+            },
+            {
+              "label": "Newsweek",
+              "mean": 19
+            },
+            {
+              "label": "The Joe Rogan Experience",
+              "mean": 17
+            },
+            {
+              "label": "New York Post",
+              "mean": 16
+            },
+            {
+              "label": "The Guardian",
+              "mean": 14
+            },
+            {
+              "label": "Politico",
+              "mean": 13
+            },
+            {
+              "label": "The Atlantic",
+              "mean": 11
+            },
+            {
+              "label": "Newsmax",
+              "mean": 11
+            },
+            {
+              "label": "Telemundo",
+              "mean": 9
+            },
+            {
+              "label": "Univision",
+              "mean": 9
+            },
+            {
+              "label": "The Daily Wire",
+              "mean": 8
+            },
+            {
+              "label": "The Hill",
+              "mean": 8
+            },
+            {
+              "label": "HuffPost",
+              "mean": 8
+            },
+            {
+              "label": "Tucker Carlson Network",
+              "mean": 8
+            },
+            {
+              "label": "Axios",
+              "mean": 6
+            },
+            {
+              "label": "Breitbart",
+              "mean": 5
+            }
+          ]
+        }
+      },
+      {
+        "label": "Partisan Trust Gap: Dem/Lean Dem Trust % Minus Rep/Lean Rep Trust % (pp)",
+        "text": "How wide is the partisan trust gap (Democratic trust minus Republican trust) across all 30 news sources?",
+        "plainQ": "Which news outlets show the widest trust split between Democrats and Republicans?",
+        "plainSummary": "CNN (+37 pp) and Fox News (−37 pp) tie for the widest raw partisan trust gap in opposite directions, followed by PBS (+36 pp), ABC (+35 pp), NBC (+35 pp), NPR (+35 pp), and Joe Rogan (−28 pp). New York Post (+2 pp) sits closest to even. Note: Tucker Carlson Network Chart 4 prints 15% Rep / 1% Dem (text states 14% Rep).",
+        "type": "rating",
+        "total": 9482,
+        "quotes": [],
+        "rating": {
+          "mean": 11,
+          "min": -50,
+          "max": 50,
+          "mid": 0,
+          "unit": " pp",
+          "bipolar": true,
+          "bipolarTone": "spectrum",
+          "compactGroups": true,
+          "minLabel": "-50 pp Rep-trusted",
+          "midLabel": "0 pp Even",
+          "maxLabel": "+50 pp Dem-trusted",
+          "footerLabel": "Neutral blue-grey spectrum (Dem % − Rep %)",
+          "groups": [
+            {
+              "label": "CNN",
+              "mean": 37
+            },
+            {
+              "label": "PBS",
+              "mean": 36
+            },
+            {
+              "label": "ABC News",
+              "mean": 35
+            },
+            {
+              "label": "NBC News",
+              "mean": 35
+            },
+            {
+              "label": "NPR",
+              "mean": 35
+            },
+            {
+              "label": "CBS News",
+              "mean": 33
+            },
+            {
+              "label": "The New York Times",
+              "mean": 33
+            },
+            {
+              "label": "BBC News",
+              "mean": 32
+            },
+            {
+              "label": "The Associated Press",
+              "mean": 31
+            },
+            {
+              "label": "MSNBC",
+              "mean": 31
+            },
+            {
+              "label": "The Washington Post",
+              "mean": 23
+            },
+            {
+              "label": "USA Today",
+              "mean": 19
+            },
+            {
+              "label": "The Atlantic",
+              "mean": 17
+            },
+            {
+              "label": "Politico",
+              "mean": 17
+            },
+            {
+              "label": "The Guardian",
+              "mean": 16
+            },
+            {
+              "label": "Newsweek",
+              "mean": 15
+            },
+            {
+              "label": "The Wall Street Journal",
+              "mean": 14
+            },
+            {
+              "label": "HuffPost",
+              "mean": 11
+            },
+            {
+              "label": "Forbes",
+              "mean": 10
+            },
+            {
+              "label": "Axios",
+              "mean": 9
+            },
+            {
+              "label": "Univision",
+              "mean": 8
+            },
+            {
+              "label": "The Hill",
+              "mean": 6
+            },
+            {
+              "label": "Telemundo",
+              "mean": 6
+            },
+            {
+              "label": "New York Post",
+              "mean": 2
+            },
+            {
+              "label": "Breitbart",
+              "mean": -9
+            },
+            {
+              "label": "The Daily Wire",
+              "mean": -11
+            },
+            {
+              "label": "Tucker Carlson Network",
+              "mean": -14
+            },
+            {
+              "label": "Newsmax",
+              "mean": -19
+            },
+            {
+              "label": "The Joe Rogan Experience",
+              "mean": -28
+            },
+            {
+              "label": "Fox News",
+              "mean": -37
+            }
+          ]
+        }
+      },
+      {
+        "label": "Regular News Use (% of All U.S. Adults)",
+        "text": "What share of all U.S. adults say they regularly get news from each of the 30 major outlets?",
+        "plainQ": "Which major news outlets do Americans use most regularly?",
+        "plainSummary": "Fox News (38%), ABC News (36%), NBC News (35%), CNN (33%), and CBS News (30%) draw the largest regular U.S. audiences. Joe Rogan (12%) matches The Washington Post (12%) and trails The Wall Street Journal (13%) and The New York Times (19%).",
+        "type": "rating",
+        "total": 9482,
+        "quotes": [],
+        "rating": {
+          "mean": 14,
+          "min": 0,
+          "max": 50,
+          "unipolar": true,
+          "compactGroups": true,
+          "minLabel": "0%",
+          "maxLabel": "50% Regular Use",
+          "footerLabel": "All U.S. adults · Regular news consumption",
+          "groups": [
+            {
+              "label": "Fox News",
+              "mean": 38
+            },
+            {
+              "label": "ABC News",
+              "mean": 36
+            },
+            {
+              "label": "NBC News",
+              "mean": 35
+            },
+            {
+              "label": "CNN",
+              "mean": 33
+            },
+            {
+              "label": "CBS News",
+              "mean": 30
+            },
+            {
+              "label": "MSNBC",
+              "mean": 22
+            },
+            {
+              "label": "The Associated Press",
+              "mean": 21
+            },
+            {
+              "label": "BBC News",
+              "mean": 21
+            },
+            {
+              "label": "PBS",
+              "mean": 21
+            },
+            {
+              "label": "NPR",
+              "mean": 20
+            },
+            {
+              "label": "The New York Times",
+              "mean": 19
+            },
+            {
+              "label": "USA Today",
+              "mean": 14
+            },
+            {
+              "label": "The Wall Street Journal",
+              "mean": 13
+            },
+            {
+              "label": "The Joe Rogan Experience",
+              "mean": 12
+            },
+            {
+              "label": "The Washington Post",
+              "mean": 12
+            },
+            {
+              "label": "Forbes",
+              "mean": 9
+            },
+            {
+              "label": "New York Post",
+              "mean": 9
+            },
+            {
+              "label": "The Guardian",
+              "mean": 8
+            },
+            {
+              "label": "Newsmax",
+              "mean": 8
+            },
+            {
+              "label": "Newsweek",
+              "mean": 8
+            },
+            {
+              "label": "Politico",
+              "mean": 8
+            },
+            {
+              "label": "The Daily Wire",
+              "mean": 6
+            },
+            {
+              "label": "Telemundo",
+              "mean": 6
+            },
+            {
+              "label": "Univision",
+              "mean": 6
+            },
+            {
+              "label": "The Atlantic",
+              "mean": 5
+            },
+            {
+              "label": "The Hill",
+              "mean": 5
+            },
+            {
+              "label": "HuffPost",
+              "mean": 5
+            },
+            {
+              "label": "Tucker Carlson Network",
+              "mean": 5
+            },
+            {
+              "label": "Axios",
+              "mean": 3
+            },
+            {
+              "label": "Breitbart",
+              "mean": 3
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "The Media-Distrust Paradox: What Americans Who Distrust National News Still Trust (Pew 2025)",
+    "url": "https://www.pewresearch.org/short-reads/2025/09/02/many-americans-who-generally-distrust-national-news-organizations-still-express-trust-in-certain-outlets/",
+    "source": "Liedke & Shearer (September 2, 2025, Pew Research Center ATP Wave 165, N = 9,482)",
+    "panel": "Pew Research News Media Tracker (ATP)",
+    "discipline": "Higher Education & Media",
+    "cohort": "9,482 U.S. adults (Pew ATP Wave 165, March 2025)",
+    "sourceType": "clearinghouse",
+    "consensusShift": true,
+    "date": "September 2, 2025",
+    "topics": [
+      "Media Trust",
+      "Distrust Paradox",
+      "Alternative Media",
+      "Pew Research"
+    ],
+    "questions": [
+      {
+        "label": "Trust in Each Outlet Among Adults Who Generally Distrust National News (%)",
+        "text": "Among U.S. adults who say they have little or no trust in national news organizations overall, which specific outlets do they still trust?",
+        "plainQ": "Which outlets are trusted by people who say they distrust national news?",
+        "plainSummary": "Six right-leaning or independent outlets are trusted MORE by people who distrust national news than by people who trust it: Fox News (40% vs 36%), Joe Rogan (29% vs 11%), Newsmax (17% vs 8%), Tucker Carlson (15% vs 5%), Daily Wire (12% vs 6%), and Breitbart (10% vs 3%). Meanwhile, PBS (21%), BBC (18%), and ABC (17%) still retain notable trust even among skeptics.",
+        "type": "rating",
+        "total": 9482,
+        "quotes": [],
+        "rating": {
+          "mean": 13,
+          "min": 0,
+          "max": 50,
+          "unipolar": true,
+          "compactGroups": true,
+          "minLabel": "0%",
+          "maxLabel": "50% Trust",
+          "footerLabel": "Subset: adults with \"not too much / no trust\" in national news",
+          "groups": [
+            {
+              "label": "Fox News",
+              "mean": 40
+            },
+            {
+              "label": "The Joe Rogan Experience",
+              "mean": 29
+            },
+            {
+              "label": "PBS",
+              "mean": 21
+            },
+            {
+              "label": "BBC News",
+              "mean": 18
+            },
+            {
+              "label": "ABC News",
+              "mean": 17
+            },
+            {
+              "label": "Newsmax",
+              "mean": 17
+            },
+            {
+              "label": "CNN",
+              "mean": 16
+            },
+            {
+              "label": "NBC News",
+              "mean": 16
+            },
+            {
+              "label": "The Wall Street Journal",
+              "mean": 15
+            },
+            {
+              "label": "Tucker Carlson Network",
+              "mean": 15
+            },
+            {
+              "label": "CBS News",
+              "mean": 14
+            },
+            {
+              "label": "Forbes",
+              "mean": 14
+            },
+            {
+              "label": "The New York Times",
+              "mean": 12
+            },
+            {
+              "label": "The Associated Press",
+              "mean": 12
+            },
+            {
+              "label": "NPR",
+              "mean": 12
+            },
+            {
+              "label": "USA Today",
+              "mean": 12
+            },
+            {
+              "label": "The Daily Wire",
+              "mean": 12
+            },
+            {
+              "label": "New York Post",
+              "mean": 11
+            },
+            {
+              "label": "MSNBC",
+              "mean": 10
+            },
+            {
+              "label": "Breitbart",
+              "mean": 10
+            },
+            {
+              "label": "The Washington Post",
+              "mean": 9
+            },
+            {
+              "label": "Newsweek",
+              "mean": 7
+            },
+            {
+              "label": "The Guardian",
+              "mean": 6
+            },
+            {
+              "label": "Univision",
+              "mean": 5
+            },
+            {
+              "label": "Politico",
+              "mean": 4
+            },
+            {
+              "label": "Telemundo",
+              "mean": 4
+            },
+            {
+              "label": "The Hill",
+              "mean": 4
+            },
+            {
+              "label": "The Atlantic",
+              "mean": 3
+            },
+            {
+              "label": "HuffPost",
+              "mean": 2
+            },
+            {
+              "label": "Axios",
+              "mean": 2
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "YouGov U.S. Trust in Media 2025: Net Trust Across 52 News Outlets & 15 Platforms",
+    "url": "https://yougov.com/en-us/articles/52272-trust-in-media-2025-which-news-sources-americans-use-and-trust",
+    "source": "Orth & Bialik (May 30, 2025, YouGov U.S. Poll, N = 2,211, MoE ±2.8%)",
+    "panel": "YouGov U.S. Trust in Media",
+    "discipline": "Higher Education & Media",
+    "cohort": "2,211 U.S. adult citizens (May 11–12, 2025, MoE ±2.8%)",
+    "sourceType": "clearinghouse",
+    "date": "May 30, 2025",
+    "topics": [
+      "Media Trust",
+      "YouGov",
+      "Social Media",
+      "Perceived Bias"
+    ],
+    "questions": [
+      {
+        "label": "Net Trust Across All 52 News Outlets (% Trustworthy Minus % Untrustworthy)",
+        "text": "How trustworthy or untrustworthy do U.S. adults rate 52 major news outlets? (Net = trustworthy minus untrustworthy.)",
+        "plainQ": "Which of 52 major news outlets do Americans trust or distrust most on net?",
+        "plainSummary": "The Weather Channel leads every outlet (+49 net trust), far ahead of BBC (+26), PBS (+25), Forbes (+24), ESPN (+21), and Wall Street Journal (+20). Fox News (0) and Newsmax (0) break even, while Breitbart (−7), Infowars (−15), and National Enquirer (−37) sit lowest. Average net trust across all 52 outlets is +8 (+28 among Democrats, −1 among Republicans).",
+        "type": "rating",
+        "total": 2211,
+        "quotes": [],
+        "rating": {
+          "mean": 8,
+          "min": -40,
+          "max": 60,
+          "mid": 0,
+          "bipolar": true,
+          "compactGroups": true,
+          "minLabel": "-40% Net distrust",
+          "midLabel": "0% Even",
+          "maxLabel": "+60% Net trust",
+          "footerLabel": "Average across 52 outlets: +8 (Dem +28, Rep −1)",
+          "groups": [
+            {
+              "label": "The Weather Channel",
+              "mean": 49
+            },
+            {
+              "label": "BBC",
+              "mean": 26
+            },
+            {
+              "label": "PBS",
+              "mean": 25
+            },
+            {
+              "label": "Forbes",
+              "mean": 24
+            },
+            {
+              "label": "ESPN",
+              "mean": 21
+            },
+            {
+              "label": "The Wall Street Journal",
+              "mean": 20
+            },
+            {
+              "label": "Reuters",
+              "mean": 17
+            },
+            {
+              "label": "The Associated Press",
+              "mean": 17
+            },
+            {
+              "label": "NPR",
+              "mean": 16
+            },
+            {
+              "label": "NBC",
+              "mean": 16
+            },
+            {
+              "label": "CBS",
+              "mean": 16
+            },
+            {
+              "label": "C-SPAN",
+              "mean": 15
+            },
+            {
+              "label": "TIME Magazine",
+              "mean": 15
+            },
+            {
+              "label": "USA Today",
+              "mean": 15
+            },
+            {
+              "label": "The New York Times",
+              "mean": 14
+            },
+            {
+              "label": "ABC",
+              "mean": 13
+            },
+            {
+              "label": "Bloomberg",
+              "mean": 13
+            },
+            {
+              "label": "The Financial Times",
+              "mean": 13
+            },
+            {
+              "label": "Business Insider",
+              "mean": 13
+            },
+            {
+              "label": "The Economist",
+              "mean": 12
+            },
+            {
+              "label": "The Guardian",
+              "mean": 12
+            },
+            {
+              "label": "Newsweek",
+              "mean": 10
+            },
+            {
+              "label": "Yahoo News",
+              "mean": 9
+            },
+            {
+              "label": "CNN",
+              "mean": 8
+            },
+            {
+              "label": "The Atlantic",
+              "mean": 8
+            },
+            {
+              "label": "The Washington Post",
+              "mean": 7
+            },
+            {
+              "label": "The New Yorker",
+              "mean": 7
+            },
+            {
+              "label": "The Hill",
+              "mean": 6
+            },
+            {
+              "label": "MSNBC",
+              "mean": 6
+            },
+            {
+              "label": "CNBC",
+              "mean": 6
+            },
+            {
+              "label": "The Los Angeles Times",
+              "mean": 6
+            },
+            {
+              "label": "Politico",
+              "mean": 6
+            },
+            {
+              "label": "ProPublica",
+              "mean": 5
+            },
+            {
+              "label": "New York Post",
+              "mean": 3
+            },
+            {
+              "label": "Fox Business Channel",
+              "mean": 2
+            },
+            {
+              "label": "Axios",
+              "mean": 2
+            },
+            {
+              "label": "National Review",
+              "mean": 2
+            },
+            {
+              "label": "The Daily Beast",
+              "mean": 1
+            },
+            {
+              "label": "Fox News",
+              "mean": 0
+            },
+            {
+              "label": "Newsmax",
+              "mean": 0
+            },
+            {
+              "label": "Daily Kos",
+              "mean": -1
+            },
+            {
+              "label": "The Daily Caller",
+              "mean": -1
+            },
+            {
+              "label": "The Federalist",
+              "mean": -1
+            },
+            {
+              "label": "HuffPost",
+              "mean": -2
+            },
+            {
+              "label": "One America News (OAN)",
+              "mean": -2
+            },
+            {
+              "label": "The Washington Examiner",
+              "mean": -2
+            },
+            {
+              "label": "Al Jazeera",
+              "mean": -3
+            },
+            {
+              "label": "Comedy Central",
+              "mean": -4
+            },
+            {
+              "label": "People",
+              "mean": -4
+            },
+            {
+              "label": "Breitbart News",
+              "mean": -7
+            },
+            {
+              "label": "Infowars",
+              "mean": -15
+            },
+            {
+              "label": "National Enquirer",
+              "mean": -37
+            }
+          ]
+        }
+      },
+      {
+        "label": "Net Trust in Social Platforms & ChatGPT as News Sources (%)",
+        "text": "How trustworthy do U.S. adults rate major social-media platforms and ChatGPT for news?",
+        "plainQ": "Which social media platforms do Americans trust or distrust for news?",
+        "plainSummary": "Only YouTube (+12) and LinkedIn (+4) earn positive net trust as news sources; Substack breaks even (0). TikTok (−26), Facebook (−22), Snapchat (−21), Truth Social (−15), and X/Twitter (−14) carry heavy net distrust. ChatGPT scores −5.",
+        "type": "rating",
+        "total": 2211,
+        "quotes": [],
+        "rating": {
+          "mean": -7,
+          "min": -30,
+          "max": 20,
+          "mid": 0,
+          "bipolar": true,
+          "compactGroups": true,
+          "minLabel": "-30% Net distrust",
+          "midLabel": "0% Even",
+          "maxLabel": "+20% Net trust",
+          "footerLabel": "Q23 · Net = % trustworthy minus % untrustworthy",
+          "groups": [
+            {
+              "label": "YouTube",
+              "mean": 12
+            },
+            {
+              "label": "LinkedIn",
+              "mean": 4
+            },
+            {
+              "label": "Substack",
+              "mean": 0
+            },
+            {
+              "label": "Bluesky",
+              "mean": -2
+            },
+            {
+              "label": "Nextdoor",
+              "mean": -4
+            },
+            {
+              "label": "ChatGPT",
+              "mean": -5
+            },
+            {
+              "label": "Reddit",
+              "mean": -6
+            },
+            {
+              "label": "Instagram",
+              "mean": -7
+            },
+            {
+              "label": "WhatsApp",
+              "mean": -8
+            },
+            {
+              "label": "Threads",
+              "mean": -9
+            },
+            {
+              "label": "X (Twitter)",
+              "mean": -14
+            },
+            {
+              "label": "Truth Social",
+              "mean": -15
+            },
+            {
+              "label": "Snapchat",
+              "mean": -21
+            },
+            {
+              "label": "Facebook",
+              "mean": -22
+            },
+            {
+              "label": "TikTok",
+              "mean": -26
+            }
+          ]
+        }
+      },
+      {
+        "label": "Perceived Ideology of U.S. News Sources Generally (Q12)",
+        "text": "Do U.S. adults think news sources generally lean liberal, moderate, conservative, or are not political?",
+        "plainQ": "Do Americans think the news media leans liberal, moderate, or conservative?",
+        "plainSummary": "More Americans call news sources generally liberal (30%) than moderate (25%) or conservative (13%), while 27% are unsure. Among Republicans, 52% see news as liberal versus 14% of Democrats.",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 2211,
+        "quotes": [],
+        "options": [
+          {
+            "label": "Liberal",
+            "pct": 30
+          },
+          {
+            "label": "Not sure",
+            "pct": 27
+          },
+          {
+            "label": "Moderate",
+            "pct": 25
+          },
+          {
+            "label": "Conservative",
+            "pct": 13
+          },
+          {
+            "label": "Not political",
+            "pct": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Reuters Institute Digital News Report (2025–2026): U.S. Brand Trust & AI News",
+    "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/united-states",
+    "source": "Egan, Graves, Jenkins & Newman (June 2025 & June 16, 2026, Reuters Institute / Oxford, 48 Markets)",
+    "panel": "Reuters Institute Digital News Report",
+    "discipline": "Higher Education & Media",
+    "cohort": "97,520 adults across 48 markets (U.S. N = 2,058, Jan–Feb 2026)",
+    "sourceType": "clearinghouse",
+    "date": "June 16, 2026",
+    "topics": [
+      "Media Trust",
+      "Global News",
+      "News Avoidance",
+      "AI News"
+    ],
+    "questions": [
+      {
+        "label": "U.S. News Brand Trust Among Aware Adults (DNR 2026, % Scoring 6–10/10)",
+        "text": "What share of U.S. adults familiar with each brand rate its news as trustworthy (6–10 on a 0–10 scale) in 2026?",
+        "plainQ": "Which news brands do Americans trust most in the 2026 Reuters Institute report?",
+        "plainSummary": "Local news still wins: Local TV (56%) and regional/local newspapers (53%) lead all national outlets, followed by BBC News (47%) and ABC, NBC, and NPR (44% each). Nearly every brand dropped from 2025, led by CBS (−10 pp, 48%→38%) and Fox News (−10 pp, 43%→33%). MS NOW (formerly MSNBC) scores 35%.",
+        "type": "rating",
+        "total": 2058,
+        "quotes": [],
+        "rating": {
+          "mean": 42,
+          "min": 0,
+          "max": 70,
+          "unipolar": true,
+          "compactGroups": true,
+          "minLabel": "0%",
+          "maxLabel": "70% Trust",
+          "footerLabel": "Base: aware U.S. respondents (excludes \"haven’t heard of\")",
+          "groups": [
+            {
+              "label": "Local television news",
+              "mean": 56
+            },
+            {
+              "label": "Regional or local newspaper",
+              "mean": 53
+            },
+            {
+              "label": "BBC News",
+              "mean": 47
+            },
+            {
+              "label": "ABC News",
+              "mean": 44
+            },
+            {
+              "label": "NBC News",
+              "mean": 44
+            },
+            {
+              "label": "NPR News",
+              "mean": 44
+            },
+            {
+              "label": "New York Times",
+              "mean": 43
+            },
+            {
+              "label": "Wall Street Journal",
+              "mean": 43
+            },
+            {
+              "label": "CNN",
+              "mean": 40
+            },
+            {
+              "label": "USA Today",
+              "mean": 39
+            },
+            {
+              "label": "CBS News",
+              "mean": 38
+            },
+            {
+              "label": "Washington Post",
+              "mean": 37
+            },
+            {
+              "label": "MS NOW (formerly MSNBC)",
+              "mean": 35
+            },
+            {
+              "label": "Fox News",
+              "mean": 33
+            },
+            {
+              "label": "Yahoo! News",
+              "mean": 31
+            }
+          ]
+        }
+      },
+      {
+        "label": "DNR 2026 Headline Global (48 Markets) & U.S. Indicators (%)",
+        "text": "How do global and U.S. news trust, avoidance, misinformation concern, paid news, and AI chatbot news use stand in 2026?",
+        "plainQ": "How are global and U.S. news trust, avoidance, and AI chatbot news use shifting?",
+        "plainSummary": "Global trust in news fell 3 points to 37% (lowest since 2015, dropping in 29 of 48 markets), while U.S. overall trust fell 5 points to 25%. News avoidance hit 42% globally (45% U.S.), and weekly AI chatbot news use reached 10% globally (16% among under-35s).",
+        "type": "rating",
+        "total": 97520,
+        "quotes": [],
+        "rating": {
+          "mean": 36,
+          "min": 0,
+          "max": 80,
+          "unipolar": true,
+          "compactGroups": true,
+          "minLabel": "0%",
+          "maxLabel": "80%",
+          "footerLabel": "48 markets (N = 97,520; U.S. N = 2,058)",
+          "groups": [
+            {
+              "label": "Concerned: real vs. fake online (Global)",
+              "mean": 62
+            },
+            {
+              "label": "News avoidance (U.S.)",
+              "mean": 45
+            },
+            {
+              "label": "News avoidance (Global)",
+              "mean": 42
+            },
+            {
+              "label": "Trust in \"news I use\" (U.S.)",
+              "mean": 41
+            },
+            {
+              "label": "Overall trust in news (Global)",
+              "mean": 37
+            },
+            {
+              "label": "Overall trust in news (U.S.)",
+              "mean": 25
+            },
+            {
+              "label": "Pay for online news (U.S.)",
+              "mean": 16
+            },
+            {
+              "label": "Weekly AI chatbot news (Global <35)",
+              "mean": 16
+            },
+            {
+              "label": "Weekly AI chatbot news (Global all)",
+              "mean": 10
+            }
+          ]
+        }
+      },
+      {
+        "label": "Comfort With AI-Produced News (DNR 2025, % Very/Somewhat Comfortable)",
+        "text": "How comfortable are U.S. and European audiences with news produced mainly by AI versus mainly by humans with AI help?",
+        "plainQ": "Are audiences comfortable with AI writing the news?",
+        "plainSummary": "Most Western audiences reject AI-led reporting. Only 19% in the U.S. and 15% in Europe are comfortable with news made mainly by AI with human oversight (vs. 38% and 30% for human-led with AI help). Comfort is highest in India (44%) and lowest in Croatia (9%) and Denmark, Finland, and Belgium (10%).",
+        "type": "categorical",
+        "multiSelect": true,
+        "batteryLabel": "comfort with AI-produced news",
+        "total": 2053,
+        "quotes": [],
+        "options": [
+          {
+            "label": "Mainly human + some AI help (USA)",
+            "pct": 38
+          },
+          {
+            "label": "Mainly human + some AI help (Europe)",
+            "pct": 30
+          },
+          {
+            "label": "Mainly AI + human oversight (USA)",
+            "pct": 19
+          },
+          {
+            "label": "Mainly AI + human oversight (Europe)",
+            "pct": 15
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "America’s News Influencers: Ideology, Gender & Platforms (Pew 2024–2025)",
+    "url": "https://www.pewresearch.org/journalism/2024/11/18/americas-news-influencers/",
+    "source": "Pew Research Center (November 18, 2024 & Nov 4, 2025 Fact Sheet; 500 Influencers, N = 10,658 / 5,153)",
+    "panel": "Pew Research News Media Tracker (ATP)",
+    "discipline": "Higher Education & Media",
+    "cohort": "500 popular U.S. news influencers & 10,658 U.S. adults (2025 N = 5,153)",
+    "sourceType": "clearinghouse",
+    "date": "November 18, 2024",
+    "topics": [
+      "News Influencers",
+      "Social Media",
+      "Partisanship",
+      "Pew Research"
+    ],
+    "questions": [
+      {
+        "label": "Explicit Political Orientation of 500 Popular News Influencers",
+        "text": "Among 500 prominent U.S. news influencers, what share express a clear political orientation?",
+        "plainQ": "Do most popular news influencers lean right, left, or stay neutral?",
+        "plainSummary": "Just over half (52%) express a clear political stance: 27% lean right, 21% lean left, and 3% identify as other (independent/libertarian), while 48% show no clear political orientation. On Facebook, 39% lean right vs 13% left; TikTok is close (28% left vs 25% right).",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 500,
+        "quotes": [],
+        "options": [
+          {
+            "label": "No clear orientation",
+            "pct": 48
+          },
+          {
+            "label": "Right-leaning",
+            "pct": 27
+          },
+          {
+            "label": "Left-leaning",
+            "pct": 21
+          },
+          {
+            "label": "Other (indep./mod./libertarian)",
+            "pct": 3
+          }
+        ]
+      },
+      {
+        "label": "Gender Composition of 500 Popular News Influencers",
+        "text": "What is the gender breakdown among the 500 sampled U.S. news influencers?",
+        "plainQ": "Are most popular U.S. news influencers men or women?",
+        "plainSummary": "Men make up 63% of top news influencers versus 30% women (6% undetermined, <1% nonbinary). Overall, 77% have no traditional newsroom affiliation (23% affiliated). In 2025, 21% of U.S. adults—and 38% of ages 18–29—regularly get news from news influencers.",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 500,
+        "quotes": [],
+        "options": [
+          {
+            "label": "Men",
+            "pct": 63
+          },
+          {
+            "label": "Women",
+            "pct": 30
+          },
+          {
+            "label": "Undetermined",
+            "pct": 6
+          },
+          {
+            "label": "Nonbinary (<1%)",
+            "pct": 0.5
+          }
+        ]
+      },
+      {
+        "label": "Platform Presence (% of 500 News Influencers Active on Each Site)",
+        "text": "Which social platforms host the largest share of America’s prominent news influencers?",
+        "plainQ": "Which platforms do top news influencers post on most?",
+        "plainSummary": "X/Twitter dominates at 85%, well ahead of Instagram (50%), YouTube (44%), Facebook (32%), Threads (30%), and TikTok (27%). Alternative platforms like Rumble (11%), Telegram (7%), and Truth Social (5%) are much smaller.",
+        "type": "categorical",
+        "multiSelect": true,
+        "batteryLabel": "platform presence",
+        "total": 500,
+        "quotes": [],
+        "options": [
+          {
+            "label": "X (formerly Twitter)",
+            "pct": 85
+          },
+          {
+            "label": "Instagram",
+            "pct": 50
+          },
+          {
+            "label": "YouTube",
+            "pct": 44
+          },
+          {
+            "label": "Facebook",
+            "pct": 32
+          },
+          {
+            "label": "Threads",
+            "pct": 30
+          },
+          {
+            "label": "TikTok",
+            "pct": 27
+          },
+          {
+            "label": "LinkedIn",
+            "pct": 12
+          },
+          {
+            "label": "Rumble",
+            "pct": 11
+          },
+          {
+            "label": "Telegram",
+            "pct": 7
+          },
+          {
+            "label": "Truth Social",
+            "pct": 5
+          },
+          {
+            "label": "Gab",
+            "pct": 4
+          },
+          {
+            "label": "Gettr",
+            "pct": 4
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Social Media & News in the U.S.: Platform Reach & Partisan Splits (Pew Oct 2026)",
+    "url": "https://www.pewresearch.org/journalism/fact-sheet/social-media-and-news-fact-sheet/",
+    "source": "Pew Research Center (October 19, 2026, ATP Wave 198, N = 5,166)",
+    "panel": "Pew Research News Media Tracker (ATP)",
+    "discipline": "Higher Education & Media",
+    "cohort": "5,166 U.S. adults (Pew ATP Wave 198, Aug 24–30, 2026)",
+    "sourceType": "clearinghouse",
+    "date": "October 19, 2026",
+    "topics": [
+      "Social Media",
+      "News Platforms",
+      "Partisan Gap",
+      "Pew Research"
+    ],
+    "questions": [
+      {
+        "label": "% of All U.S. Adults Who Regularly Get News on Each Platform (Aug 2026)",
+        "text": "What share of all U.S. adults regularly get news from each of 12 major social-media platforms?",
+        "plainQ": "Which social media platforms reach the most Americans for news?",
+        "plainSummary": "Facebook (40%) and YouTube (34%) lead overall U.S. social news reach, ahead of Instagram (23%) and TikTok (20%). X/Twitter dropped slightly to 10%, Reddit sits at 9%, and Rumble (2%), Truth Social (2%), and Bluesky (1%) remain small. Overall, 59% of adults get news on social media at least sometimes.",
+        "type": "categorical",
+        "multiSelect": true,
+        "batteryLabel": "all U.S. adults",
+        "total": 5166,
+        "quotes": [],
+        "options": [
+          {
+            "label": "Facebook",
+            "pct": 40
+          },
+          {
+            "label": "YouTube",
+            "pct": 34
+          },
+          {
+            "label": "Instagram",
+            "pct": 23
+          },
+          {
+            "label": "TikTok",
+            "pct": 20
+          },
+          {
+            "label": "X (Twitter)",
+            "pct": 10
+          },
+          {
+            "label": "Reddit",
+            "pct": 9
+          },
+          {
+            "label": "Nextdoor",
+            "pct": 8
+          },
+          {
+            "label": "LinkedIn",
+            "pct": 6
+          },
+          {
+            "label": "WhatsApp",
+            "pct": 5
+          },
+          {
+            "label": "Rumble",
+            "pct": 2
+          },
+          {
+            "label": "Truth Social",
+            "pct": 2
+          },
+          {
+            "label": "Bluesky",
+            "pct": 1
+          }
+        ]
+      },
+      {
+        "label": "% of Each Platform’s Own Users Who Regularly Get News There (Aug 2026)",
+        "text": "Among people who already use each platform, what share regularly get news on it?",
+        "plainQ": "On which platforms do users most heavily treat the app as a news source?",
+        "plainSummary": "Among each site’s own users, Facebook (57%), X/Twitter (57%), Truth Social (55%), TikTok (53%), and Rumble (53%) are the heaviest news hubs. LinkedIn (20%) and WhatsApp (16%) are used much less for news.",
+        "type": "categorical",
+        "multiSelect": true,
+        "batteryLabel": "% of that site’s users",
+        "total": 5166,
+        "quotes": [],
+        "options": [
+          {
+            "label": "Facebook",
+            "pct": 57
+          },
+          {
+            "label": "X (Twitter)",
+            "pct": 57
+          },
+          {
+            "label": "Truth Social",
+            "pct": 55
+          },
+          {
+            "label": "TikTok",
+            "pct": 53
+          },
+          {
+            "label": "Rumble",
+            "pct": 53
+          },
+          {
+            "label": "Instagram",
+            "pct": 46
+          },
+          {
+            "label": "Nextdoor",
+            "pct": 45
+          },
+          {
+            "label": "YouTube",
+            "pct": 41
+          },
+          {
+            "label": "Bluesky",
+            "pct": 39
+          },
+          {
+            "label": "Reddit",
+            "pct": 35
+          },
+          {
+            "label": "LinkedIn",
+            "pct": 20
+          },
+          {
+            "label": "WhatsApp",
+            "pct": 16
+          }
+        ]
+      },
+      {
+        "label": "Partisan News Reach Gap: Dem/Lean Dem % Minus Rep/Lean Rep % (pp, Aug 2026)",
+        "text": "Which social platforms reach more Democrats versus Republicans for regular news consumption?",
+        "plainQ": "Which social platforms skew more Democratic or Republican for news?",
+        "plainSummary": "Democrats are more likely than Republicans to get news on Instagram (+9 pp), Reddit (+9 pp), and TikTok (+7 pp). Republicans lead modestly on Facebook (−5 pp), X/Twitter (−4 pp), Rumble (−4 pp), and Truth Social (−4 pp), while YouTube (+1 pp) and LinkedIn (+1 pp) are nearly even.",
+        "type": "rating",
+        "total": 5166,
+        "quotes": [],
+        "rating": {
+          "mean": 1,
+          "min": -10,
+          "max": 10,
+          "mid": 0,
+          "unit": " pp",
+          "bipolar": true,
+          "bipolarTone": "spectrum",
+          "compactGroups": true,
+          "minLabel": "-10 pp Higher among Rep",
+          "midLabel": "0 pp Even",
+          "maxLabel": "+10 pp Higher among Dem",
+          "footerLabel": "Aug 2026 ATP Wave 198 (Dem % − Rep %; Bluesky 3% vs <1%)",
+          "groups": [
+            {
+              "label": "Instagram",
+              "mean": 9
+            },
+            {
+              "label": "Reddit",
+              "mean": 9
+            },
+            {
+              "label": "TikTok",
+              "mean": 7
+            },
+            {
+              "label": "WhatsApp",
+              "mean": 3
+            },
+            {
+              "label": "Bluesky",
+              "mean": 2.5
+            },
+            {
+              "label": "Nextdoor",
+              "mean": 2
+            },
+            {
+              "label": "YouTube",
+              "mean": 1
+            },
+            {
+              "label": "LinkedIn",
+              "mean": 1
+            },
+            {
+              "label": "X (Twitter)",
+              "mean": -4
+            },
+            {
+              "label": "Rumble",
+              "mean": -4
+            },
+            {
+              "label": "Truth Social",
+              "mean": -4
+            },
+            {
+              "label": "Facebook",
+              "mean": -5
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Agreement Across 6 Expert News-Domain Quality Rating Sets (11,520 Domains)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37719749/",
+    "source": "Lin, Lasser, Lewandowsky, Cole, Gully, Rand & Pennycook (September 2023, PNAS Nexus, PMID 37719749)",
+    "panel": "News Quality & Fact-Checking Studies (MIT / PNAS)",
+    "discipline": "Higher Education & Media",
+    "cohort": "6 expert rating sets across 11,520 news domains",
+    "sourceType": "academic",
+    "date": "September 1, 2023",
+    "topics": [
+      "News Quality",
+      "Fact-Checking",
+      "NewsGuard",
+      "Misinformation"
+    ],
+    "questions": [
+      {
+        "label": "Ensemble \"Wisdom of Experts\" Quality Rating (PC1, 0.00–1.00) Across 20 Domains",
+        "text": "When six independent expert rating sets are combined via PCA, where do 20 illustrative news domains land on a 0-to-1 quality scale?",
+        "plainQ": "How do six independent expert groups rank major news websites on quality?",
+        "plainSummary": "Combining NewsGuard, Ad Fontes, MBFC, professional fact-checkers, Lasser et al., and Iffy produces a 0-to-1 quality score: Reuters (1.00), AFP (0.95), The Economist (0.93), USA Today (0.90), Chicago Tribune (0.87), NYT (0.86), and Washington Post (0.82) lead. Fox News scores 0.53, Breitbart 0.30, Newsmax 0.29, Infowars 0.05, and NaturalNews 0.00.",
+        "type": "rating",
+        "total": 11520,
+        "quotes": [],
+        "rating": {
+          "mean": 0.54,
+          "min": 0,
+          "max": 1,
+          "unipolar": true,
+          "compactGroups": true,
+          "minLabel": "0.00 Lowest quality",
+          "maxLabel": "1.00 Highest quality",
+          "footerLabel": "Table 2 example imputed PC1 scores (11,520 total domains)",
+          "groups": [
+            {
+              "label": "Reuters",
+              "mean": 1
+            },
+            {
+              "label": "AFP",
+              "mean": 0.95
+            },
+            {
+              "label": "The Economist",
+              "mean": 0.93
+            },
+            {
+              "label": "USA Today",
+              "mean": 0.9
+            },
+            {
+              "label": "Chicago Tribune",
+              "mean": 0.87
+            },
+            {
+              "label": "The New York Times",
+              "mean": 0.86
+            },
+            {
+              "label": "The Washington Post",
+              "mean": 0.82
+            },
+            {
+              "label": "The Guardian",
+              "mean": 0.75
+            },
+            {
+              "label": "HuffPost",
+              "mean": 0.72
+            },
+            {
+              "label": "Common Dreams",
+              "mean": 0.54
+            },
+            {
+              "label": "Fox News",
+              "mean": 0.53
+            },
+            {
+              "label": "Raw Story",
+              "mean": 0.46
+            },
+            {
+              "label": "Breitbart",
+              "mean": 0.3
+            },
+            {
+              "label": "Newsmax",
+              "mean": 0.29
+            },
+            {
+              "label": "Zenith.news",
+              "mean": 0.23
+            },
+            {
+              "label": "HealthNutNews",
+              "mean": 0.15
+            },
+            {
+              "label": "WhatDoesItMean",
+              "mean": 0.15
+            },
+            {
+              "label": "BeforeItsNews",
+              "mean": 0.06
+            },
+            {
+              "label": "Infowars",
+              "mean": 0.05
+            },
+            {
+              "label": "NaturalNews",
+              "mean": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Cross-Source Agreement Across 6 Independent Expert Systems",
+        "text": "How strongly do NewsGuard, MBFC, Ad Fontes Media, professional fact-checkers, Lasser et al., and Iffy Index correlate with one another?",
+        "plainQ": "Do different expert media-rating organizations agree with each other?",
+        "type": "evidence",
+        "total": 11520,
+        "quotes": [],
+        "evidence": {
+          "display": "verdict",
+          "metric": "6 expert rating sets · 11,520 domains (NewsGuard, MBFC, AFM, Fact-Checkers, Lasser, Iffy)",
+          "scoreText": "Spearman ρ = 0.32–0.90 · Pearson r = 0.32–0.86",
+          "verdict": "Strong Relative Agreement Across Rating Systems",
+          "tone": "strong-agree",
+          "metaRight": "Lin et al. 2023 (PNAS Nexus)",
+          "summary": "Six independent expert raters correlated strongly (r = 0.32–0.86, ρ = 0.32–0.90) on relative domain quality, despite using different raw scales and cutoffs."
+        },
+        "plainSummary": "Although each organization scored outlets on slightly different criteria and scales (80% of fact-checker-rated sites fell below 0.60 vs 29% of Ad Fontes sites), pairwise rank correlations ranged from 0.32 to 0.90—showing broad expert consensus on relative news-source quality."
+      }
+    ]
+  },
+  {
+    "title": "Professional Fact-Checkers vs. Democrats & Republicans on 60 News Sources (PNAS 2019)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30692252/",
+    "source": "Pennycook & Rand (February 12, 2019, PNAS, PMID 30692252)",
+    "panel": "News Quality & Fact-Checking Studies (MIT / PNAS)",
+    "discipline": "Higher Education & Media",
+    "cohort": "8 professional fact-checkers vs. 1,980 U.S. adults (60 news sources)",
+    "sourceType": "academic",
+    "consensusShift": true,
+    "date": "February 12, 2019",
+    "topics": [
+      "Fact-Checking",
+      "News Quality",
+      "Crowdsourcing",
+      "Partisanship"
+    ],
+    "questions": [
+      {
+        "label": "Correlation (r) Between Public Trust & Fact-Checker Ratings (Fact-Checker ICC = 0.97)",
+        "text": "How closely do Democrats, Republicans, and politically balanced crowds agree with professional fact-checkers across all 60 outlets versus the 20 mainstream outlets only?",
+        "plainQ": "Do ordinary Democrats and Republicans agree with fact-checkers on which news sites are reliable?",
+        "plainSummary": "Across all 60 sources (mainstream, hyperpartisan, and fake news), politically balanced laypeople agreed strongly with fact-checkers (r = 0.90; Democrats 0.92, Republicans 0.73; fact-checker ICC = 0.97). However, inside the 20 mainstream outlets alone, agreement fell sharply—to r = 0.51 for Democrats, 0.32 balanced, and −0.05 for Republicans.",
+        "type": "rating",
+        "total": 1980,
+        "quotes": [],
+        "rating": {
+          "mean": 0.56,
+          "min": -0.2,
+          "max": 1,
+          "mid": 0,
+          "unit": " r",
+          "bipolar": true,
+          "compactGroups": true,
+          "minLabel": "-0.20 Opposite",
+          "midLabel": "0.00 Zero correlation",
+          "maxLabel": "+1.00 Full agreement",
+          "footerLabel": "Study 2 (Lucid, N = 970; 8 fact-checkers ICC = 0.97)",
+          "groups": [
+            {
+              "label": "All 60 sources: Democrats",
+              "mean": 0.92
+            },
+            {
+              "label": "All 60 sources: Balanced crowd",
+              "mean": 0.9
+            },
+            {
+              "label": "All 60 sources: Republicans",
+              "mean": 0.73
+            },
+            {
+              "label": "20 mainstream only: Democrats",
+              "mean": 0.51
+            },
+            {
+              "label": "20 mainstream only: Balanced crowd",
+              "mean": 0.32
+            },
+            {
+              "label": "20 mainstream only: Republicans",
+              "mean": -0.05
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Crowds vs. Professional Fact-Checkers on 207 Flagged Articles (Science Advances 2021)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34516925/",
+    "source": "Allen, Arechar, Pennycook & Rand (September 3, 2021, Science Advances, PMID 34516925)",
+    "panel": "News Quality & Fact-Checking Studies (MIT / PNAS)",
+    "discipline": "Higher Education & Media",
+    "cohort": "3 professional fact-checkers vs. 1,128 U.S. adults (207 Facebook-flagged articles)",
+    "sourceType": "academic",
+    "date": "September 3, 2021",
+    "topics": [
+      "Fact-Checking",
+      "Wisdom of Crowds",
+      "Misinformation",
+      "Headlines"
+    ],
+    "questions": [
+      {
+        "label": "Accuracy Correlation (r) & Classifier AUC: Small Balanced Crowds vs. Experts",
+        "text": "How well do small, politically balanced groups of laypeople reading only headlines and ledes match professional fact-checkers who researched each article?",
+        "plainQ": "Can a small balanced crowd judge news accuracy as well as professional fact-checkers?",
+        "plainSummary": "Just 8 balanced laypeople seeing the publisher (r = 0.58) or 12 without it (r = 0.57) matched the average agreement among three professional fact-checkers (r = 0.62; 0.56 on political news). At 26 raters, the crowd predicted modal fact-checker \"true\" ratings with AUC = 0.86 (source shown) and 0.83 (hidden).",
+        "type": "rating",
+        "total": 1128,
+        "quotes": [],
+        "rating": {
+          "mean": 0.65,
+          "min": 0,
+          "max": 1,
+          "unit": "",
+          "unipolar": true,
+          "compactGroups": true,
+          "minLabel": "0.00 No agreement",
+          "maxLabel": "1.00 Perfect agreement",
+          "footerLabel": "207 Facebook-flagged articles (109 political, 98 nonpolitical)",
+          "groups": [
+            {
+              "label": "Balanced crowd (k=26, Source) AUC",
+              "mean": 0.86
+            },
+            {
+              "label": "Balanced crowd (k=26, No Source) AUC",
+              "mean": 0.83
+            },
+            {
+              "label": "Fact-checkers inter-rater (Nonpolitical) r",
+              "mean": 0.69
+            },
+            {
+              "label": "4 journalists inter-rater r",
+              "mean": 0.67
+            },
+            {
+              "label": "Balanced crowd vs. fact-checkers (k=22, Source) r",
+              "mean": 0.66
+            },
+            {
+              "label": "Fact-checkers inter-rater (All articles) r",
+              "mean": 0.62
+            },
+            {
+              "label": "Balanced crowd vs. fact-checkers (k=8, Source) r",
+              "mean": 0.58
+            },
+            {
+              "label": "Balanced crowd vs. fact-checkers (k=12, No Source) r",
+              "mean": 0.57
+            },
+            {
+              "label": "Fact-checkers inter-rater (Political) r",
+              "mean": 0.56
+            }
           ]
         }
       }

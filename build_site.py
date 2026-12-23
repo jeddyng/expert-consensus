@@ -1738,7 +1738,7 @@ a:hover {
 
 .rating-group-list.is-compact .rating-group-row {
   display: grid;
-  grid-template-columns: minmax(195px, 265px) minmax(0, 1fr) 68px;
+  grid-template-columns: minmax(195px, 265px) minmax(0, 1fr) 74px;
   align-items: center;
   gap: 0.65rem;
   padding: 0.14rem 0;
@@ -2239,6 +2239,9 @@ body.hide-plain-notes .jargon-gloss {
   .rating-group-list.is-compact .rating-bar-track {
     grid-column: 1 / -1;
     height: 14px;
+  }
+  .rating-group-list.is-compact .rating-dot-stage {
+    grid-column: 1 / -1;
   }
   .meta-axis-head, .meta-ticks {
     display: none;
@@ -2816,6 +2819,9 @@ function classifyRating(r) {
   if (min === -2 && max === 2) {
     return { kind: 'bipolar-spectrum', isPct };
   }
+  if (r.bipolar || (min < 0 && max > 0 && !r.unipolar)) {
+    return { kind: r.bipolarTone === 'spectrum' ? 'bipolar-spectrum' : 'bipolar-agree', isPct };
+  }
   if (r.polarity === 'falseness' || /extremely false/i.test(maxLbl)) {
     return { kind: 'bipolar-falseness', isPct };
   }
@@ -2924,9 +2930,11 @@ function renderRating(q, cohort) {
   const minLbl = r.minLabel || `${fmtScore(min, max)} Strongly disagree`;
   const midLbl = r.midLabel || `${fmtScore(mid, max)} Neutral`;
   const maxLbl = r.maxLabel || `${fmtScore(max, max)} Strongly agree`;
-  const unit = meta.isPct ? '%' : '';
-  const meanShort = `${fmtScore(r.mean, max)}${unit}`;
-  const meanStr = meta.isPct ? `${fmtScore(r.mean, max)}%` : `${fmtScore(r.mean, max)} / ${fmtScore(max, max)}`;
+  const unit = r.unit != null ? r.unit : (meta.isPct ? '%' : '');
+  const isSigned = !!(r.signed || (min < 0 && max > 0));
+  const fmtSigned = v => (isSigned && Number(v) > 0 ? `+${fmtScore(v, max)}` : fmtScore(v, max));
+  const meanShort = `${fmtSigned(r.mean)}${unit}`;
+  const meanStr = unit ? `${fmtSigned(r.mean)}${unit}` : `${fmtSigned(r.mean)} / ${fmtScore(max, max)}`;
   const bLabel = r.breakdownLabel || '';
   const parts = (r.breakdown || []).map(b => {
     const lbl = b.group || b.label || '';
@@ -2940,7 +2948,7 @@ function renderRating(q, cohort) {
     : (min === 0 && max === 5) ? [0, 1, 2, 3, 4, 5]
     : (min === 0 && max === 10) ? [0, 2.5, 5, 7.5, 10]
     : [min, min + (max - min) * 0.25, mid, min + (max - min) * 0.75, max];
-  const ticksHtml = `<div class="rating-ticks">${tickCount.map(t => `<span>${fmtTick(t)}${unit}</span>`).join('')}</div>`;
+  const ticksHtml = `<div class="rating-ticks">${tickCount.map(t => `<span>${isSigned && Number(t) > 0 ? '+' : ''}${fmtTick(t)}${unit}</span>`).join('')}</div>`;
 
   const groupsArr = (Array.isArray(r.groups) && r.groups.length >= 2)
     ? r.groups
@@ -2950,7 +2958,7 @@ function renderRating(q, cohort) {
 
   if (groupsArr) {
     const isRank = !!r.rankScale || meta.kind === 'rank';
-    const isCompact = !isRank && meta.kind === 'unipolar' && (groupsArr.length > 6 || !!r.compactGroups);
+    const isCompact = !isRank && (groupsArr.length > 6 || !!r.compactGroups);
     const groupRows = groupsArr.map((g, gIdx) => {
       const gLbl = escapeHtml(g.label || g.group || '');
       const gMean = Number(g.mean);
@@ -2958,7 +2966,7 @@ function renderRating(q, cohort) {
       const gPos = gNorm * 100;
       const gValStr = isRank
         ? `Rank ${fmtScore(gMean, max)} / ${fmtScore(max, max)}`
-        : (meta.isPct ? `${fmtScore(gMean, max)}%` : `${fmtScore(gMean, max)} / ${fmtScore(max, max)}`);
+        : (unit ? `${fmtSigned(gMean)}${unit}` : `${fmtSigned(gMean)} / ${fmtScore(max, max)}`);
       let trackHtml = '';
       if (isRank) {
         const gPromPct = Math.max(12, Math.min(100, ((max + 0.5 - gMean) / (max - min + 0.5)) * 100));
@@ -2974,11 +2982,14 @@ function renderRating(q, cohort) {
       } else {
         const gLeft = Math.min(gPos, midPct);
         const gWidth = Math.max(0.8, Math.abs(gPos - midPct));
+        const zeroTol = (max - min) * 0.015;
         const gTone = meta.kind === 'bipolar-spectrum'
           ? 'is-neutral'
           : meta.kind === 'bipolar-falseness'
           ? (gNorm >= 0.57 ? 'is-disagree' : (gNorm <= 0.43 ? 'is-agree' : 'is-mixed'))
-          : (gNorm >= 0.57 ? 'is-agree' : (gNorm <= 0.43 ? 'is-disagree' : 'is-mixed'));
+          : (min < 0 && max > 0 && mid === 0
+            ? (gMean > zeroTol ? 'is-agree' : (gMean < -zeroTol ? 'is-disagree' : 'is-mixed'))
+            : (gNorm >= 0.57 ? 'is-agree' : (gNorm <= 0.43 ? 'is-disagree' : 'is-mixed')));
         trackHtml = `<div class="rating-dot-stage" title="${gLbl}: ${escapeHtml(gValStr)}">
           <div class="rating-rail">
             <div class="rating-mid-tick" style="left:${midPct.toFixed(1)}%"></div>
@@ -2988,9 +2999,11 @@ function renderRating(q, cohort) {
         </div>`;
       }
       if (isCompact) {
-        const compactVal = meta.isPct
-          ? `${fmtScore(gMean, max)}%`
-          : (max >= 100 ? fmtScore(gMean, max) : `${fmtScore(gMean, max)} / ${fmtScore(max, max)}`);
+        const compactVal = r.unit != null
+          ? `${fmtSigned(gMean)}${r.unit}`
+          : (meta.isPct
+            ? `${fmtSigned(gMean)}%`
+            : (max >= 100 ? fmtSigned(gMean) : `${fmtSigned(gMean)} / ${fmtScore(max, max)}`));
         return `<div class="rating-group-row">
           <span class="rating-group-name">${gLbl}</span>
           ${trackHtml}
