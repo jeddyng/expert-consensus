@@ -110060,8 +110060,8 @@
     "source": "Folk & Dunn (July 2023, Nature Human Behaviour, PMID 37474838, 494 Papers / 532 Experiments -> 57 Pre-Registered/Powered Trials)",
     "panel": "Well-Being & Income Research",
     "discipline": "Psychology & Behavioral Science",
-    "cohort": "systematic audit of 532 non-clinical happiness experiments",
-    "sourceType": "clearinghouse",
+    "cohort": "systematic audit of 532 non-clinical happiness studies",
+    "sourceType": "meta",
     "date": "July 20, 2023",
     "topics": [
       "Positive Psychology",
@@ -123187,7 +123187,7 @@
     "discipline": "Psychology & Behavioral Science",
     "cohort": "Scoping & conceptual synthesis of 136 empirical studies & 8 literature reviews",
     "source": "Gardner (2015, Health Psychology Review, 136 Empirical Studies / PMC4566897)",
-    "sourceType": "clearinghouse",
+    "sourceType": "meta",
     "topics": [
       "Habit Theory",
       "Automaticity",
@@ -146247,6 +146247,1600 @@
             }
           ]
         }
+      }
+    ]
+  },
+  {
+    "title": "Early Peanut & Egg Introduction for Infant Allergy Prevention (Consensus Reversal & Meta-Analysis)",
+    "panel": "Clinical & Medical Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "sourceType": "meta",
+    "consensusShift": true,
+    "date": "September 20, 2016",
+    "topics": [
+      "Allergies",
+      "Pediatrics",
+      "Infant Nutrition"
+    ],
+    "source": "Ierodiakonou et al. (2016, JAMA, PMID 27654604, 146 Studies) & Fleischer et al. (2015, WAO Journal, PMC4522975, 10 Societies)",
+    "cohort": "infant allergy-prevention RCTs (Ierodiakonou 2016; LEAP trial)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4522975/",
+    "questions": [
+      {
+        "label": "Meta-Analysis · Early Allergenic Food Introduction vs. Delayed Avoidance (RR)",
+        "text": "Does introducing peanut (4–11 months) or egg (4–6 months) during infancy lower food-allergy risk compared with delayed avoidance?",
+        "plainQ": "Does feeding peanut or egg to babies early lower their chance of getting an allergy later?",
+        "type": "meta",
+        "total": 146,
+        "meta": {
+          "verdict": "Early Peanut & Egg Cut Allergy Risk",
+          "tone": "strong-agree",
+          "metric": "Risk Ratio (95% CI)",
+          "logScale": true,
+          "min": 0.08,
+          "max": 1.5,
+          "nullVal": 1,
+          "leftLabel": "← Lower allergy risk",
+          "rightLabel": "Higher allergy risk →",
+          "studies": "146 studies (2–5 RCTs pooled per food)",
+          "design": "Random-effects RCT meta-analysis (GRADE)",
+          "pubBias": "Moderate certainty (imprecision/indirectness)",
+          "heterogeneity": "Peanut I²=66% · Egg I²=36%",
+          "plainSummary": "Babies given peanut at 4 to 11 months had 71% lower peanut allergy risk (RR 0.29). Babies given egg at 4 to 6 months had 44% lower egg allergy risk (RR 0.56).",
+          "rows": [
+            {
+              "label": "Early peanut (4–11 mo; 2 RCTs, N=1,550)",
+              "est": 0.29,
+              "lo": 0.11,
+              "hi": 0.74,
+              "dir": "good"
+            },
+            {
+              "label": "Early egg (4–6 mo; 5 RCTs, N=1,915)",
+              "est": 0.56,
+              "lo": 0.36,
+              "hi": 0.87,
+              "dir": "good"
+            }
+          ]
+        }
+      },
+      {
+        "label": "10-Society Consensus Reversal · Pre-2008 Avoidance vs. LEAP Trial (N = 640)",
+        "text": "Overturning pre-2008 advice to avoid peanuts until age 3, 10 global pediatric and allergy societies recommended early introduction (4–11 months) for high-risk infants after LEAP (N = 640 UK infants) cut age-5 allergy from 17.2% to 3.2% (81% RRR, 14% ARR, NNT = 7.1; NNT = 4 with minimally positive skin test). Ierodiakonou (2016) also found high-certainty evidence that gluten timing does not affect celiac disease risk.",
+        "plainQ": "Why did 10 medical groups reverse their old advice to keep peanuts away from babies until age 3?",
+        "type": "evidence",
+        "total": 640,
+        "evidence": {
+          "display": "verdict",
+          "tone": "strong-agree",
+          "metric": "LEAP Trial & 10-Society Shift",
+          "scoreText": "3.2% vs. 17.2% Allergy (81% Drop)",
+          "metaRight": "LEAP RCT (N=640) · 10 Allergy Societies",
+          "summary": "In high-risk infants, early peanut eating cut allergy from 17.2% to 3.2% (NNT = 7.1). Ten medical societies reversed prior avoidance rules."
+        },
+        "plainSummary": "In the LEAP trial of 640 high-risk babies, 3.2% who ate peanut early got an allergy by age 5, versus 17.2% who avoided it. That reversed old avoidance advice. Gluten timing did not change celiac risk."
+      }
+    ]
+  },
+  {
+    "title": "Intergroup Contact & Prejudice Reduction: Meta-Analysis of 515 Studies (N = 250,089)",
+    "panel": "Psychiatry & Behavioral Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "sourceType": "meta",
+    "date": "May 1, 2006",
+    "topics": [
+      "Prejudice",
+      "Social Psychology",
+      "Intergroup Contact"
+    ],
+    "source": "Pettigrew & Tropp (2006, Journal of Personality and Social Psychology, 90(5):751–783)",
+    "cohort": "713 independent samples across 515 studies (38 nations)",
+    "url": "https://ideas.wharton.upenn.edu/wp-content/uploads/2018/07/Pettigrew-Tropp.pdf",
+    "questions": [
+      {
+        "label": "Random-Effects Correlations · Contact vs. Prejudice Across Designs & Groups (r)",
+        "text": "Does direct contact between different social groups reduce prejudice, and does it require Allport’s structured optimal conditions?",
+        "plainQ": "Does spending time with people from other groups lower prejudice, even without special group rules?",
+        "type": "meta",
+        "total": 515,
+        "meta": {
+          "verdict": "Consistent Prejudice Drop (94% of Samples)",
+          "tone": "strong-agree",
+          "metric": "Mean r (95% CI)",
+          "min": -0.45,
+          "max": 0.05,
+          "nullVal": 0,
+          "leftLabel": "← Lower prejudice",
+          "rightLabel": "Higher prejudice →",
+          "studies": "515 studies (713 samples, 1,383 tests)",
+          "design": "Random-effects meta-analysis (38 nations)",
+          "pubBias": "Tested (not driven by selection/pub bias)",
+          "heterogeneity": "94% of samples inverse",
+          "plainSummary": "Contact reduced prejudice in 94% of samples (corrected r = -0.22). True experiments showed bigger drops (-0.34) than surveys (-0.20), and Allport conditions helped but were not required.",
+          "rows": [
+            {
+              "label": "True experiments (k=36, N=2,947)",
+              "est": -0.336,
+              "lo": -0.4,
+              "hi": -0.27,
+              "dir": "good"
+            },
+            {
+              "label": "Allport optimal programs (k=134, N=10,400)",
+              "est": -0.287,
+              "lo": -0.32,
+              "hi": -0.25,
+              "dir": "good"
+            },
+            {
+              "label": "Sexual orientation targets (k=42)",
+              "est": -0.271,
+              "lo": -0.32,
+              "hi": -0.22,
+              "dir": "good"
+            },
+            {
+              "label": "Physically disabled targets (k=93)",
+              "est": -0.243,
+              "lo": -0.28,
+              "hi": -0.21,
+              "dir": "good"
+            },
+            {
+              "label": "Quasi-experiments (k=168)",
+              "est": -0.237,
+              "lo": -0.27,
+              "hi": -0.21,
+              "dir": "good"
+            },
+            {
+              "label": "All samples, corrected (k=696, N=199,830)",
+              "est": -0.215,
+              "lo": -0.23,
+              "hi": -0.2,
+              "dir": "good"
+            },
+            {
+              "label": "Race & ethnicity targets (k=362)",
+              "est": -0.214,
+              "lo": -0.23,
+              "hi": -0.2,
+              "dir": "good"
+            },
+            {
+              "label": "No structured Allport rules (k=562)",
+              "est": -0.204,
+              "lo": -0.22,
+              "hi": -0.19,
+              "dir": "good"
+            },
+            {
+              "label": "Elderly targets (k=54)",
+              "est": -0.181,
+              "lo": -0.23,
+              "hi": -0.13,
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Friendships, Loneliness & Depressive Symptoms in Youth (16 Meta-Analyses, 233 Studies)",
+    "panel": "Psychiatry & Behavioral Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "sourceType": "meta",
+    "date": "August 1, 2020",
+    "topics": [
+      "Friendships",
+      "Loneliness",
+      "Youth Mental Health"
+    ],
+    "source": "Schwartz-Mette et al. (2020, Psychological Bulletin, 146(8):664–700, PMID 32406698)",
+    "cohort": "233 youth studies (589 unique effects across 16 meta-analyses)",
+    "url": "https://psycnet.apa.org/manuscript/2020-31786-001.pdf",
+    "questions": [
+      {
+        "label": "Friendship Quantity, Positive Quality & Conflict vs. Loneliness / Depression (r)",
+        "text": "Among children and adolescents, how strongly do number of friends, positive friendship quality, and negative friendship quality correlate with loneliness and depressive symptoms—both concurrently and over time?",
+        "plainQ": "For kids and teens, which matters more for loneliness and depression: how many friends they have, or how good those friendships feel?",
+        "type": "meta",
+        "total": 233,
+        "meta": {
+          "verdict": "Quality & Conflict Outweigh Friend Count",
+          "tone": "agree",
+          "metric": "Random-Effects r (95% CI)",
+          "min": -0.55,
+          "max": 0.35,
+          "nullVal": 0,
+          "leftLabel": "← Lower distress",
+          "rightLabel": "Higher distress →",
+          "studies": "233 studies (589 effects, 16 meta-analyses)",
+          "design": "Concurrent & longitudinal meta-analyses",
+          "pubBias": "Vevea-Woods checked (minimal drift)",
+          "plainSummary": "Positive friendship quality showed the strongest link to lower loneliness (r = -0.41). Over time, negative friendship conflict predicted higher depression (r = +0.20) more strongly than having more friends (-0.12) helped.",
+          "rows": [
+            {
+              "label": "Positive quality ↔ Loneliness (conc., k=52)",
+              "est": -0.41,
+              "lo": -0.48,
+              "hi": -0.34,
+              "dir": "good"
+            },
+            {
+              "label": "Number of friends ↔ Loneliness (conc., k=32)",
+              "est": -0.29,
+              "lo": -0.32,
+              "hi": -0.26,
+              "dir": "good"
+            },
+            {
+              "label": "Positive quality → Later loneliness (k=12)",
+              "est": -0.26,
+              "lo": -0.39,
+              "hi": -0.12,
+              "dir": "good"
+            },
+            {
+              "label": "Number of friends → Later loneliness (k=12)",
+              "est": -0.24,
+              "lo": -0.28,
+              "hi": -0.19,
+              "dir": "good"
+            },
+            {
+              "label": "Positive quality ↔ Depression (conc., k=233)",
+              "est": -0.23,
+              "lo": -0.26,
+              "hi": -0.21,
+              "dir": "good"
+            },
+            {
+              "label": "Positive quality → Later depression (k=58)",
+              "est": -0.11,
+              "lo": -0.14,
+              "hi": -0.07,
+              "dir": "good"
+            },
+            {
+              "label": "Negative quality → Later depression (k=13)",
+              "est": 0.2,
+              "lo": 0.14,
+              "hi": 0.26,
+              "dir": "bad"
+            },
+            {
+              "label": "Negative quality ↔ Depression (conc., k=58)",
+              "est": 0.26,
+              "lo": 0.22,
+              "hi": 0.3,
+              "dir": "bad"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Modifiable Parenting Factors & Youth Depression / Anxiety (181-Study Review & 27-Expert Delphi)",
+    "panel": "Psychiatry & Behavioral Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "sourceType": "meta",
+    "date": "March 1, 2014",
+    "topics": [
+      "Parenting",
+      "Youth Mental Health",
+      "Prevention"
+    ],
+    "source": "Yap, Pilkington, Ryan & Jorm (2014, Journal of Affective Disorders, PMID 24308895 & 24359862)",
+    "cohort": "181 peer-reviewed studies & 27-expert Delphi panel",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24308895/",
+    "questions": [
+      {
+        "label": "PRISMA Review of 181 Studies · Modifiable Parental Risk Factors (PMID 24308895)",
+        "text": "Which modifiable parenting behaviors carry a sound evidence base linking them to higher risk of adolescent depression and anxiety (ages 12–18)? Across 181 articles (140 depression, 17 anxiety, 24 both), Stouffer tests and meta-analyses identified sound evidence for four shared factors (both depression and anxiety) and two additional depression-specific factors.",
+        "plainQ": "Across 181 studies, which parenting habits are clearly tied to higher depression or anxiety in teens?",
+        "type": "evidence",
+        "total": 181,
+        "evidence": {
+          "display": "verdict",
+          "tone": "strong-agree",
+          "metric": "181-Study PRISMA Review",
+          "scoreText": "4 Shared Factors · 2 Depression-Specific",
+          "metaRight": "140 depression · 17 anxiety · 24 both",
+          "summary": "Less warmth, inter-parental conflict, over-involvement, and aversiveness raise both risks. Less autonomy granting and monitoring also raise depression risk."
+        },
+        "plainSummary": "Four habits raised both teen depression and anxiety: less warmth, more conflict between parents, over-involvement, and harshness. Less autonomy granting and less monitoring also raised depression risk."
+      },
+      {
+        "label": "3-Round Expert Delphi · Endorsed Preventive Parenting Strategies (PMID 24359862)",
+        "text": "Twenty-seven international youth mental-health experts evaluated 402 literature-derived parenting recommendations over three survey rounds. They endorsed 190 strategies (≥90% agreement) as important or essential, grouped into 11 practical domains covering warmth, autonomy, family rules, conflict minimization, health habits, problem solving, anxiety support, and help-seeking.",
+        "plainQ": "Out of 402 parenting tips reviewed by 27 experts, how many did almost everyone agree help prevent teen anxiety and depression?",
+        "type": "evidence",
+        "total": 27,
+        "evidence": {
+          "display": "verdict",
+          "tone": "agree",
+          "metric": "Delphi Consensus (≥90% Cutoff)",
+          "scoreText": "190 / 402 Strategies Endorsed",
+          "metaRight": "27 international experts · 3 rounds",
+          "summary": "Twenty-seven experts reached ≥90% agreement on 190 of 402 strategies across 11 topics, including warmth, autonomy, rules, and low home conflict."
+        },
+        "plainSummary": "At least 90% of the 27 experts agreed on 190 of 402 strategies. Those tips cover warmth, healthy autonomy, clear rules, lower conflict, good habits, and seeking professional help when needed."
+      }
+    ]
+  },
+  {
+    "title": "Effectiveness of 10 Student Learning Techniques: Comprehensive Evidence Review",
+    "panel": "Education & Learning Meta-Analyses",
+    "discipline": "Higher Education & Media",
+    "sourceType": "meta",
+    "date": "January 1, 2013",
+    "topics": [
+      "Study Methods",
+      "Learning Science",
+      "Memory"
+    ],
+    "source": "Dunlosky, Rawson, Marsh, Nathan & Willingham (2013, Psychological Science in the Public Interest, PMID 26173288)",
+    "cohort": "cognitive & educational psychology evidence review (10 techniques)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26173288/",
+    "questions": [
+      {
+        "label": "High-Utility Techniques (2 of 10) · Broadly Proven Across Ages & Classrooms",
+        "text": "Which student study techniques received Dunlosky et al.’s highest overall utility rating across learning conditions, student characteristics, materials, and criterion tasks? Only two: (1) Practice testing (self-quizzing and active recall) and (2) Distributed practice (spacing study across time rather than cramming).",
+        "plainQ": "Which study methods work best across different ages, subjects, and tests?",
+        "type": "evidence",
+        "total": 10,
+        "evidence": {
+          "display": "verdict",
+          "tone": "strong-agree",
+          "metric": "Official Utility Rating",
+          "scoreText": "High Utility (2 / 10)",
+          "metaRight": "Dunlosky et al. 2013 · PSPI",
+          "summary": "Practice testing (self-quizzing) and distributed practice (spacing sessions over time) boost learning across ages, materials, and real classrooms."
+        },
+        "plainSummary": "Only 2 of 10 methods earned the top rating: practice testing (quizzing yourself) and distributed practice (spreading study over time instead of cramming)."
+      },
+      {
+        "label": "Moderate-Utility Techniques (3 of 10) · Promising With Narrower Classroom Proof",
+        "text": "Three techniques earned Moderate Utility ratings because their benefits generalize across some variables but lack full classroom-scale or long-delay proof: (1) Elaborative interrogation (asking why a fact is true), (2) Self-explanation (explaining how new info links to known steps), and (3) Interleaved practice (mixing problem types).",
+        "plainQ": "Which study methods work reasonably well, but have less real-classroom proof than testing and spacing?",
+        "type": "evidence",
+        "total": 10,
+        "evidence": {
+          "display": "verdict",
+          "tone": "agree",
+          "metric": "Official Utility Rating",
+          "scoreText": "Moderate Utility (3 / 10)",
+          "metaRight": "Dunlosky et al. 2013 · PSPI",
+          "summary": "Elaborative interrogation, self-explanation, and interleaved practice show solid promise, though real-classroom evidence remained smaller than top-tier methods."
+        },
+        "plainSummary": "Three methods earned a medium rating: asking why facts are true, explaining steps in your own words, and mixing problem types. They help, but had less classroom testing at the time."
+      },
+      {
+        "label": "Low-Utility Techniques (5 of 10) · Weak Returns Despite Heavy Student Use",
+        "text": "Five widely used techniques received Low Utility ratings: (1) Rereading, (2) Highlighting/underlining, (3) Summarization (depends heavily on training), (4) Keyword mnemonic (limited to concrete pairs/short delays), and (5) Imagery use for text learning (inconsistent beyond concrete recall). The authors advise replacing rereading and highlighting with practice testing.",
+        "plainQ": "Do popular habits like highlighting and rereading actually help students learn?",
+        "type": "evidence",
+        "total": 10,
+        "evidence": {
+          "display": "verdict",
+          "tone": "disagree",
+          "metric": "Official Utility Rating",
+          "scoreText": "Low Utility (5 / 10)",
+          "metaRight": "Dunlosky et al. 2013 · PSPI",
+          "summary": "Highlighting, rereading, summarization, keyword mnemonics, and text imagery produce weak or inconsistent gains. Authors advise using practice testing instead."
+        },
+        "plainSummary": "Five popular methods earned a low rating: rereading, highlighting, summarizing, keyword mnemonics, and mental imagery for text. Students use rereading and highlighting most, yet they give weak gains."
+      }
+    ]
+  },
+  {
+    "title": "Visible Learning MetaX (v1.4, 2026): Synthesis of >2,103 Education Meta-Analyses (>300M Students)",
+    "panel": "Education & Learning Meta-Analyses",
+    "discipline": "Higher Education & Media",
+    "sourceType": "meta",
+    "date": "February 1, 2026",
+    "topics": [
+      "K–12 Education",
+      "Teaching",
+      "Effect Sizes"
+    ],
+    "source": "Hattie Visible Learning MetaX (v1.4, Feb 2026; >2,103 Meta-Analyses, >132,000 Studies)",
+    "cohort": "2,103+ education meta-analyses (>300M students)",
+    "url": "https://www.visiblelearningmetax.com/Influences?domain=none",
+    "questions": [
+      {
+        "label": "Major K–12 Achievement Influences vs. Hinge Point (d = 0.40)",
+        "text": "Which school practices and student factors clear Hattie’s average yearly-growth benchmark (hinge point d = 0.40), and which fall flat or harm achievement?",
+        "plainQ": "Across more than 2,100 education meta-analyses, which school practices beat a normal year of learning and which hurt?",
+        "type": "meta",
+        "total": 2103,
+        "meta": {
+          "verdict": "Teaching Methods Crush Structural Changes",
+          "tone": "strong-agree",
+          "metric": "Cohen's d (MetaX v1.4)",
+          "min": -0.35,
+          "max": 1.5,
+          "nullVal": 0.4,
+          "nullLabel": "0.40 (Hinge point)",
+          "leftLabel": "← Below avg / Harm",
+          "rightLabel": "Above 1-yr growth →",
+          "studies": ">2,103 MAs (>132,000 studies, >300M students)",
+          "design": "Second-order synthesis (point estimates)",
+          "pubBias": "Varies by Robustness Index (RI 1–5)",
+          "plainSummary": "Teacher efficacy (d = 1.34), phonics (0.97), spaced practice (0.62), metacognition (0.59), and direct instruction (0.56) beat the 0.40 hinge point. Smaller classes (0.14), learning styles (0.11), tracking (0.09), and grade retention (-0.24) sit well below.",
+          "rows": [
+            {
+              "label": "Collective teacher efficacy (3 MAs, 85 studies)",
+              "est": 1.34,
+              "dir": "good"
+            },
+            {
+              "label": "Teacher estimates of achievement (4 MAs)",
+              "est": 1.29,
+              "dir": "good"
+            },
+            {
+              "label": "Phonics instruction (10 MAs, 424 studies)",
+              "est": 0.97,
+              "dir": "good"
+            },
+            {
+              "label": "Reciprocal teaching (2 MAs, 38 studies)",
+              "est": 0.74,
+              "dir": "good"
+            },
+            {
+              "label": "Spaced vs. mass practice (7 MAs, 586 studies)",
+              "est": 0.62,
+              "dir": "good"
+            },
+            {
+              "label": "Meta-cognition strategies (22 MAs, 839 studies)",
+              "est": 0.59,
+              "dir": "good"
+            },
+            {
+              "label": "Direct instruction (8 MAs, 3,052 studies)",
+              "est": 0.56,
+              "dir": "good"
+            },
+            {
+              "label": "Feedback, overall (10 MAs, 1,116 studies)",
+              "est": 0.5,
+              "dir": "good"
+            },
+            {
+              "label": "Homework (12 MAs, 309 studies)",
+              "est": 0.29,
+              "dir": "neutral"
+            },
+            {
+              "label": "Reducing class size (9 MAs, 238 studies)",
+              "est": 0.14,
+              "dir": "neutral"
+            },
+            {
+              "label": "Matching teaching to learning style (4 MAs)",
+              "est": 0.11,
+              "dir": "neutral"
+            },
+            {
+              "label": "Tracking / streaming (15 MAs, 594 studies)",
+              "est": 0.09,
+              "dir": "neutral"
+            },
+            {
+              "label": "Summer vacation length (1 MA, 39 studies)",
+              "est": -0.09,
+              "dir": "bad"
+            },
+            {
+              "label": "Grade retention (10 MAs, 339 studies)",
+              "est": -0.24,
+              "dir": "bad"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Natural Forest Regeneration vs. Active Tree Planting in Tropical Forests (133 Studies)",
+    "panel": "Ecology, Agriculture & Earth Science Meta-Analyses",
+    "discipline": "Biology, Neuroscience & Bioethics",
+    "sourceType": "meta",
+    "date": "November 8, 2017",
+    "topics": [
+      "Forest Restoration",
+      "Biodiversity",
+      "Ecology"
+    ],
+    "source": "Crouzeilles et al. (2017, Science Advances, PMC5677348, 133 Studies)",
+    "cohort": "133 tropical forest restoration studies",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5677348/",
+    "questions": [
+      {
+        "label": "Adjusted Restoration Success · Biodiversity (+34% to +56%)",
+        "text": "After controlling for surrounding forest cover, rainfall, past disturbance, and time elapsed, natural regeneration outperformed active tree planting for all three biodiversity groups tested (plants, birds, invertebrates) by 34%–56%—though both still trailed old-growth reference forests (natural regeneration 7%–17% lower).",
+        "plainQ": "Does letting tropical forests regrow naturally restore more wildlife and plants than active tree planting?",
+        "type": "evidence",
+        "total": 133,
+        "evidence": {
+          "display": "verdict",
+          "tone": "strong-agree",
+          "metric": "Biodiversity Recovery (Adjusted)",
+          "scoreText": "+34% to +56% Higher Than Planting",
+          "metaRight": "133 studies · Plants, birds, invertebrates",
+          "summary": "Controlling for site conditions, natural regrowth beat active planting by 34% to 56% on biodiversity, while trailing old-growth forests by 7% to 17%."
+        },
+        "plainSummary": "When comparing similar sites, letting forests regrow naturally beat tree planting by 34% to 56% for plants, birds, and bugs. It still sat 7% to 17% below untouched old-growth forest."
+      },
+      {
+        "label": "Adjusted Restoration Success · Vegetation Structure (+19% to +56%)",
+        "text": "Across five vegetation-structure measures (cover, density, litter, biomass, height), natural regeneration beat active tree planting by 19%–56% after controlling for biotic and abiotic site conditions (7%–32% below reference forests). Without those controls, natural and active restoration looked indistinguishable—explaining why earlier unadjusted comparisons missed the advantage.",
+        "plainQ": "Does natural forest regrowth also beat tree planting on tree cover, height, and biomass?",
+        "type": "evidence",
+        "total": 133,
+        "evidence": {
+          "display": "verdict",
+          "tone": "agree",
+          "metric": "Vegetation Structure (Adjusted)",
+          "scoreText": "+19% to +56% Higher Than Planting",
+          "metaRight": "133 studies · Unadjusted diff = null",
+          "summary": "Natural regrowth beat planting by 19% to 56% on cover, density, litter, biomass, and height after site controls. Unadjusted comparisons missed this gap."
+        },
+        "plainSummary": "After matching site conditions, natural regrowth scored 19% to 56% higher than active planting on tree height, cover, and biomass. Unadjusted comparisons missed that gap because planting is often used on harder sites."
+      }
+    ]
+  },
+  {
+    "title": "Intelligence & Speed of Information Processing: 50-Year Meta-Analytic Review (172 Studies, N = 53,542)",
+    "panel": "Psychiatry & Behavioral Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "sourceType": "meta",
+    "date": "February 1, 2008",
+    "topics": [
+      "Intelligence",
+      "Reaction Time",
+      "Cognitive Speed"
+    ],
+    "source": "Sheppard & Vernon (2008, Personality and Individual Differences, 44(3):535–551)",
+    "cohort": "172 studies (N = 53,542; 1,146 correlations)",
+    "url": "https://www.self-experiments.org/wp-content/uploads/2025/11/intelligence_and_reaction_time.pdf",
+    "questions": [
+      {
+        "label": "N-Weighted Correlations · Mental Speed Tasks vs. General Intelligence (g)",
+        "text": "How strongly do faster reaction times and shorter visual/auditory inspection times correlate with general intelligence (g) across 50 years of research?",
+        "plainQ": "How closely is faster brain processing speed tied to higher IQ test scores?",
+        "type": "meta",
+        "total": 172,
+        "meta": {
+          "verdict": "Consistent Small-to-Moderate Link (r = −0.24)",
+          "tone": "agree",
+          "metric": "N-Weighted Mean r",
+          "min": -0.45,
+          "max": 0.05,
+          "nullVal": 0,
+          "leftLabel": "← Faster = higher g",
+          "rightLabel": "No link →",
+          "studies": "172 studies (1,146 correlations, N=53,542)",
+          "design": "50-year quantitative review (Tables 1–5)",
+          "pubBias": "Point estimates (no pooled CIs reported)",
+          "plainSummary": "Across 1,146 correlations, faster speed consistently matched higher general intelligence (mean r = -0.24). Complex tasks like odd-man-out RT and visual inspection time hit r = -0.36.",
+          "rows": [
+            {
+              "label": "Visual inspection time ↔ g (k=46)",
+              "est": -0.36,
+              "dir": "good"
+            },
+            {
+              "label": "Odd-man-out reaction time ↔ g (k=31)",
+              "est": -0.36,
+              "dir": "good"
+            },
+            {
+              "label": "Auditory inspection time ↔ g (k=15)",
+              "est": -0.31,
+              "dir": "good"
+            },
+            {
+              "label": "General speed of processing ↔ g (k=21)",
+              "est": -0.29,
+              "dir": "good"
+            },
+            {
+              "label": "Choice RT, 2–3 bits ↔ g (k=29–35)",
+              "est": -0.28,
+              "dir": "good"
+            },
+            {
+              "label": "Overall reaction time ↔ g (k=112)",
+              "est": -0.26,
+              "dir": "good"
+            },
+            {
+              "label": "All 1,146 correlations (overall mean)",
+              "est": -0.24,
+              "dir": "good"
+            },
+            {
+              "label": "1-bit reaction time ↔ g (k=36)",
+              "est": -0.22,
+              "dir": "good"
+            },
+            {
+              "label": "Long-term memory retrieval speed ↔ g (k=17)",
+              "est": -0.1,
+              "dir": "neutral"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Cooking Oils & Dietary Fats: Nordic Nutrition Recommendations 2023 Scoping Review",
+    "panel": "Nutrition & Lifestyle Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "sourceType": "meta",
+    "date": "February 1, 2024",
+    "topics": [
+      "Cooking Oils",
+      "Cardiovascular Disease",
+      "Nutrition"
+    ],
+    "source": "Rosqvist & Niinistö (2024, Food & Nutrition Research, PMC10870979, Table 1)",
+    "cohort": "systematic reviews & prospective cohorts (NNR 2023)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10870979/",
+    "questions": [
+      {
+        "label": "Food-Level Meta-Analyses · Olive Oil vs. Butter on Heart & Diabetes Outcomes (RR)",
+        "text": "At the whole-food level, how do olive oil and butter intakes relate to cardiovascular disease, stroke, and type 2 diabetes across published meta-analyses?",
+        "plainQ": "In long-term studies, how are olive oil and butter linked to heart disease, stroke, and type 2 diabetes?",
+        "type": "meta",
+        "total": 45,
+        "meta": {
+          "verdict": "Olive Oil Lower Risk · Butter Mostly Null",
+          "tone": "agree",
+          "metric": "Risk Ratio (95% CI)",
+          "logScale": true,
+          "min": 0.45,
+          "max": 1.3,
+          "nullVal": 1,
+          "leftLabel": "← Lower disease risk",
+          "rightLabel": "Higher disease risk →",
+          "studies": "Table 1 SRs/MAs (2–11 cohorts each)",
+          "design": "Scoping review of food-level MAs",
+          "pubBias": "AMSTAR2: mostly low/critically low confidence",
+          "plainSummary": "Olive oil intake linked to lower stroke (RR 0.60–0.76), CV events (0.72), and diabetes (0.84). Butter showed null CVD/stroke risk (1.00) and slightly lower diabetes (0.96). Treat food-level cohorts cautiously.",
+          "rows": [
+            {
+              "label": "Olive oil · Stroke, high vs low (2 cohorts)",
+              "est": 0.6,
+              "lo": 0.47,
+              "hi": 0.77,
+              "dir": "good"
+            },
+            {
+              "label": "Olive oil · CV events, high vs low (7 cohorts)",
+              "est": 0.72,
+              "lo": 0.57,
+              "hi": 0.91,
+              "dir": "good"
+            },
+            {
+              "label": "Olive oil · Stroke / 25 g/d (3 cohorts)",
+              "est": 0.76,
+              "lo": 0.67,
+              "hi": 0.86,
+              "dir": "good"
+            },
+            {
+              "label": "Olive oil · Type 2 diabetes, high vs low (4)",
+              "est": 0.84,
+              "lo": 0.77,
+              "hi": 0.92,
+              "dir": "good"
+            },
+            {
+              "label": "Olive oil · CHD / 25 g/d (5 cohorts)",
+              "est": 0.94,
+              "lo": 0.78,
+              "hi": 1.14,
+              "dir": "null"
+            },
+            {
+              "label": "Butter · Type 2 diabetes / 14 g/d (11 cohorts)",
+              "est": 0.96,
+              "lo": 0.93,
+              "hi": 0.99,
+              "dir": "good"
+            },
+            {
+              "label": "Butter · Any CVD / 14 g/d (4 cohorts)",
+              "est": 1,
+              "lo": 0.98,
+              "hi": 1.02,
+              "dir": "null"
+            },
+            {
+              "label": "Butter · Stroke / 10 g/d (4 cohorts)",
+              "est": 1,
+              "lo": 0.99,
+              "hi": 1.01,
+              "dir": "null"
+            }
+          ]
+        }
+      },
+      {
+        "label": "RCT Blood-Lipid Synthesis · LDL Cholesterol Effects Across Oils & Butter",
+        "text": "Butter raises LDL cholesterol compared with virtually all other fats and oils. Palm oil raises LDL versus unsaturated (MUFA/PUFA) oils, and coconut oil raises LDL versus other plant oils (though less than saturated animal fats). Canola/rapeseed oil lowers LDL versus olive oil, sunflower oil, and saturated-fat sources.",
+        "plainQ": "How do butter, coconut oil, palm oil, olive oil, and canola oil affect \"bad\" LDL cholesterol?",
+        "type": "evidence",
+        "total": 45,
+        "evidence": {
+          "display": "verdict",
+          "tone": "agree",
+          "metric": "LDL Cholesterol Ranking",
+          "scoreText": "Canola / Olive Beat Butter, Palm & Coconut",
+          "metaRight": "NNR 2023 Scoping Review (PMC10870979)",
+          "summary": "Butter, palm oil, and coconut oil raise LDL cholesterol relative to liquid plant oils. Canola/rapeseed oil lowered LDL even against olive and sunflower oils."
+        },
+        "plainSummary": "Butter raises LDL (\"bad\") cholesterol more than almost every oil. Palm and coconut oils raise LDL compared with liquid plant oils. Canola (rapeseed) oil lowered LDL compared with butter, olive, and sunflower oils."
+      }
+    ]
+  },
+  {
+    "title": "Climate Policies That Achieved Major Emission Reductions: Global Evaluation of 1,500 Policies Across 41 Countries",
+    "panel": "Climate & Energy Policy Meta-Analyses",
+    "discipline": "Engineering, Energy & Climate Policy",
+    "sourceType": "meta",
+    "date": "August 23, 2024",
+    "topics": [
+      "Climate Policy",
+      "Carbon Pricing",
+      "Emissions"
+    ],
+    "source": "Stechemesser et al. (2024, Science, 385(6711):884–892, PMID 39172830; Climate Policy Explorer)",
+    "cohort": "1,500 climate policies across 41 countries (1998–2022)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39172830/",
+    "questions": [
+      {
+        "label": "Global Ex-Post Evaluation · 63 Successful Interventions Cutting 0.6–1.8 Gt CO₂",
+        "text": "Using machine-learning difference-in-differences across 1,500 OECD CAPMF climate policies (1998–2022, 41 countries, 6 continents), Stechemesser et al. detected 63 successful policy interventions delivering 0.6–1.8 billion metric tonnes of CO₂ reductions (~19% average reduction per break). Scaling top sectoral effects could close 26%–41% of the 2030 emissions gap.",
+        "plainQ": "Out of 1,500 climate policies worldwide over 24 years, how many caused a big drop in carbon emissions?",
+        "type": "evidence",
+        "total": 1500,
+        "evidence": {
+          "display": "verdict",
+          "tone": "strong-agree",
+          "metric": "Major Emission Breaks (1998–2022)",
+          "scoreText": "63 / 1,500 Policies (0.6–1.8 Gt CO₂ Cut)",
+          "metaRight": "41 countries · ~19% avg drop per break",
+          "summary": "Only 63 policy breaks cut emissions sharply (0.6–1.8 Gt CO₂ total). Scaling proven policy designs could close 26% to 41% of the 2030 emissions gap."
+        },
+        "plainSummary": "Out of 1,500 climate policies across 41 countries, 63 produced big emission drops, averaging 19% each and cutting 0.6 to 1.8 billion tonnes of CO₂. Copying the best mixes could close 26% to 41% of the 2030 gap."
+      },
+      {
+        "label": "Policy Mixes vs. Standalone Rules · Pricing Incentives & Sector Breakdown",
+        "text": "Subsidies or bans alone rarely triggered large emission breaks; effective cases typically combined tax/price incentives with regulations or subsidies (67.8% of 59 nationally matched breaks in the official Climate Policy Explorer involved ≥2 national policies). Total structural breaks by sector: Buildings 24, Transport 19, Industry 16, Electricity 10 (69 total rows, 63 matched to CAPMF/EU policies).",
+        "plainQ": "Do single bans or subsidies work better than combining carbon pricing with rules?",
+        "type": "evidence",
+        "total": 1500,
+        "evidence": {
+          "display": "verdict",
+          "tone": "agree",
+          "metric": "Policy-Mix Share (Explorer CSV)",
+          "scoreText": "67.8% Multi-Policy Mixes (40 / 59)",
+          "metaRight": "Buildings 24 · Trans 19 · Ind 16 · Elec 10",
+          "summary": "Combining pricing with standards or subsidies drove most big cuts (67.8% of national CAPMF breaks). Standalone bans or subsidies rarely worked alone."
+        },
+        "plainSummary": "Single rules or subsidies rarely made big emission cuts by themselves. About 68% of matched national success cases used a mix of two or more policies, most often pairing taxes or prices with rules."
+      }
+    ]
+  },
+  {
+    "title": "US What Works Clearinghouse (WWC): Flagship K–12 & Postsecondary RCT Verdicts",
+    "panel": "US What Works Clearinghouse (WWC)",
+    "discipline": "Higher Education & Media",
+    "sourceType": "clearinghouse",
+    "date": "December 1, 2026",
+    "topics": [
+      "K–12 Education",
+      "Postsecondary",
+      "RCT Evidence"
+    ],
+    "source": "U.S. Dept. of Education, Institute of Education Sciences — What Works Clearinghouse (619 Intervention Reports)",
+    "cohort": "WWC reviewed education RCTs & quasi-experiments",
+    "url": "https://ies.ed.gov/ncee/wwc",
+    "questions": [
+      {
+        "label": "Strong Positive Effects · Behavior, Early Math, College Persistence & Charters",
+        "text": "Flagship interventions rated \"Positive effects\" by WWC (Improvement Index [II] = expected percentile gain): Good Behavior Game (Behavior II +32, 10 studies; Teacher Practice II +29), Pre-K Mathematics (II +15, 5 studies, 2,913 students), CUNY ASAP (Attainment II +17; Enrollment II +13; Credits II +10), and KIPP charter schools (Math II +12, 19,542 students; ELA II +8, 20,804 students).",
+        "plainQ": "Which school and college programs earned the US government’s top \"Positive effects\" rating?",
+        "type": "evidence",
+        "total": 0,
+        "evidence": {
+          "display": "verdict",
+          "tone": "strong-agree",
+          "metric": "WWC Rating: Positive Effects",
+          "scoreText": "GBG +32 · ASAP +17 · Pre-K Math +15 · KIPP +12",
+          "metaRight": "Improvement Index (percentile gain)",
+          "summary": "Good Behavior Game (+32 behavior), CUNY ASAP (+17 college completion), Pre-K Math (+15), and KIPP (+12 math, +8 reading) earned WWC Positive ratings."
+        },
+        "plainSummary": "Four flagship programs earned top ratings: Good Behavior Game (+32 percentile points on behavior), CUNY ASAP (+17 on degree completion), Pre-K Math (+15), and KIPP (+12 math, +8 reading)."
+      },
+      {
+        "label": "Reading & Literacy Programs · Mixed & Domain-Specific Results",
+        "text": "WWC separates literacy sub-skills strictly: Success for All earned Positive effects in Alphabetics (II +9, 8 studies) and Potentially positive in Fluency (II +12), but Mixed effects in Comprehension (9,733 students). READ 180 earned Positive in Comprehension (II +6) and Literacy Achievement (II +4), but No discernible effects in Alphabetics. Reading Recovery earned Potentially positive in Literacy (II +26, 1 study).",
+        "plainQ": "Do major reading programs raise every reading skill, or only certain ones?",
+        "type": "evidence",
+        "total": 0,
+        "evidence": {
+          "display": "verdict",
+          "tone": "mixed",
+          "metric": "WWC Literacy Sub-Domain Split",
+          "scoreText": "Positive Sub-Skills · Mixed/Null Others",
+          "metaRight": "Success for All · READ 180 · Reading Recovery",
+          "summary": "Success for All helped alphabetics (+9) with mixed comprehension. READ 180 helped comprehension (+6) with no alphabetics gain. Reading Recovery: +26 (1 study)."
+        },
+        "plainSummary": "Each reading program helped specific skills only. Success for All boosted phonics (+9) but had mixed comprehension. READ 180 boosted comprehension (+6) with no phonics effect. Reading Recovery showed +26 in 1 study."
+      },
+      {
+        "label": "Targeted vs. Null Domains · TFA, Cognitive Tutor Algebra I & Growth Mindset",
+        "text": "Teach for America showed Positive Math effects (II +4, 6 studies) and Potentially positive Science (II +7), but No discernible effects in ELA or Social Studies. Cognitive Tutor Algebra I earned Positive Algebra (II +4, 5 studies) but No discernible General Math (1 study). Postsecondary Growth Mindset showed Potentially positive Achievement (II +13, 5 studies) but No discernible College Enrollment or Progression.",
+        "plainQ": "What did federal reviews find for Teach for America, Cognitive Tutor Algebra, and Growth Mindset?",
+        "type": "evidence",
+        "total": 0,
+        "evidence": {
+          "display": "verdict",
+          "tone": "mixed",
+          "metric": "WWC Mixed / Narrow Findings",
+          "scoreText": "Modest Gains (+4 to +13) · Null Outcomes",
+          "metaRight": "TFA · Cognitive Tutor · Growth Mindset",
+          "summary": "TFA raised math (+4) with no ELA effect. Cognitive Tutor raised algebra (+4) only. Growth Mindset lifted grades (+13) with no enrollment or progression gain."
+        },
+        "plainSummary": "Effects were narrow. Teach for America helped math (+4) but not reading. Cognitive Tutor helped algebra (+4) only. College Growth Mindset raised grades (+13) but did not raise enrollment or graduation."
+      }
+    ]
+  },
+  {
+    "title": "J-PAL Policy Insights: Landmark Global Development RCT Syntheses",
+    "panel": "J-PAL Policy Insights",
+    "discipline": "Economics",
+    "sourceType": "clearinghouse",
+    "date": "December 1, 2026",
+    "topics": [
+      "Development Economics",
+      "Poverty",
+      "Global Health"
+    ],
+    "source": "Abdul Latif Jameel Poverty Action Lab (J-PAL Policy Insights Catalog, 64 Syntheses)",
+    "cohort": "global development RCT syntheses (J-PAL)",
+    "url": "https://www.povertyactionlab.org/policy-insights",
+    "questions": [
+      {
+        "label": "Education & Schooling · Teaching at the Right Level (TaRL) & Lowering School Costs",
+        "text": "Across 13 RCTs (Chile, India, Kenya, US), tailoring instruction to students’ learning levels (Pratham TaRL) raised test scores by +0.07 to +0.70 SD across 6 evaluations in 7 Indian states—ranking among the most cost-effective programs across 27 J-PAL studies. Across 31 RCTs, reducing schooling costs worked reliably: 18 of 18 high-quality CCT RCTs (12 countries) boosted school participation.",
+        "plainQ": "What global school programs consistently raise attendance and test scores at low cost?",
+        "type": "evidence",
+        "total": 0,
+        "evidence": {
+          "display": "verdict",
+          "tone": "strong-agree",
+          "metric": "TaRL & CCT School RCTs",
+          "scoreText": "+0.07 to +0.70 SD · 18/18 CCTs Positive",
+          "metaRight": "13 TaRL RCTs · 31 school-cost RCTs",
+          "summary": "Grouping kids by learning level (TaRL) boosted test scores by 0.07–0.70 SD. All 18 conditional cash transfer RCTs raised school attendance."
+        },
+        "plainSummary": "Teaching kids at their current skill level instead of grade level raised test scores up to 0.70 SD across India. All 18 conditional cash transfer trials raised school attendance."
+      },
+      {
+        "label": "Microcredit vs. Multifaceted Graduation Programs · Average Profit vs. Persistent Income",
+        "text": "Across 7 landmark LMIC RCTs (2003–2009), traditional microcredit did not trigger transformative income gains or higher average business profits for typical borrowers (flexible repayment and targeting top entrepreneurs look more promising). By contrast, multifaceted \"Graduation\" anti-poverty programs raised incomes 7%–65% and consumption 11%–30% at 1.5–3 years—persisting to Year 10 in West Bengal (+38% income, +22% consumption).",
+        "plainQ": "Which fights extreme poverty better: small business microloans or combined asset-and-training Graduation programs?",
+        "type": "evidence",
+        "total": 0,
+        "evidence": {
+          "display": "verdict",
+          "tone": "agree",
+          "metric": "Poverty Programs (LMIC RCTs)",
+          "scoreText": "Microcredit Flat · Graduation +7–65% Income",
+          "metaRight": "7 microcredit RCTs · 10-yr Graduation follow-up",
+          "summary": "Traditional microcredit rarely raised average business profits. Graduation programs raised income 7%–65% (+38% at Year 10 in West Bengal)."
+        },
+        "plainSummary": "Standard small loans did not raise average profits for most borrowers across 7 trials. Combined Graduation programs (assets, cash, coaching) lifted incomes 7% to 65%, with gains lasting 10 years."
+      },
+      {
+        "label": "Preventive Health Pricing · Free Distribution vs. User Fees (>12 RCTs, 8 Countries)",
+        "text": "Across more than a dozen RCTs in 8 countries over 15 years (bednets, water treatment, latrine slabs), charging small prices caused steep drops in take-up compared with free or heavily subsidized distribution. Higher prices did not effectively screen for households with greater health need (e.g., Zambia water-purification study).",
+        "plainQ": "Should global health groups give out bednets and water filters for free, or charge a small fee so people value them?",
+        "type": "evidence",
+        "total": 0,
+        "evidence": {
+          "display": "verdict",
+          "tone": "strong-agree",
+          "metric": "Price vs. Take-Up (>12 RCTs)",
+          "scoreText": "Free / Subsidized Far Beats Cost-Sharing",
+          "metaRight": "8 countries · 15 years of trials",
+          "summary": "Free or heavily subsidized distribution drove much higher use of bednets and clean water than small fees, without wasting products on low-need users."
+        },
+        "plainSummary": "Charging even small fees sharply reduced how many people took bednets and clean-water tools. Free distribution reached far more families in need."
+      },
+      {
+        "label": "Child Health Cash Transfers, Immunization & School-Based Deworming",
+        "text": "Across 21 studies (13 countries), all 8 conditional cash transfer (CCT) trials improved child health-service use, whereas 0 of 2 short-term unconditional transfers (UCTs) did so on average. Across 14 RCTs in 9 LMICs, pairing stronger delivery with small demand incentives boosted routine immunization. Across 8 RCTs (Burkina Faso, China, Kenya, US), school-based health/deworming raised learning and attendance.",
+        "plainQ": "What works best to get kids vaccinated, treated for worms, and visiting clinics in developing countries?",
+        "type": "evidence",
+        "total": 0,
+        "evidence": {
+          "display": "verdict",
+          "tone": "agree",
+          "metric": "Child Health RCT Syntheses",
+          "scoreText": "8/8 CCTs Positive · 0/2 Short UCTs",
+          "metaRight": "21 transfer · 14 vaccine · 8 school-health RCTs",
+          "summary": "Conditional transfers raised clinic visits (8/8 trials vs. 0/2 short unconditional). Delivery + small incentives lifted vaccines; school health boosted learning."
+        },
+        "plainSummary": "Conditional cash transfers raised clinic visits in all 8 trials, unlike 2 short unconditional ones. Better clinic supply plus small incentives raised vaccinations, and school health programs improved learning."
+      }
+    ]
+  },
+  {
+    "title": "Copenhagen Consensus Center (Best Things First): Top 12 Global Development Benefit-Cost Ratios",
+    "panel": "Copenhagen Consensus Center",
+    "discipline": "Economics",
+    "sourceType": "clearinghouse",
+    "date": "June 1, 2023",
+    "topics": [
+      "Benefit-Cost",
+      "Global Development",
+      "SDG Priorities"
+    ],
+    "source": "Copenhagen Consensus Center — Halftime SDG / 12 Best Investments ($41B/yr → $1.1T/yr Benefit)",
+    "cohort": "Halftime SDG benefit-cost syntheses (BCR per $1 spent)",
+    "url": "https://copenhagenconsensus.com/halftime-sustainable-development-goals-2016-2030/12-best-investments-world",
+    "questions": [
+      {
+        "label": "Top BCR Tiers · e-Procurement, Immunization, Chronic Disease & Trade ($36–$300+ per $1)",
+        "text": "Spending $41B/yr across all 12 best investments saves an estimated 4.2M lives/yr and generates $1.1T/yr in benefits. Highest returns per $1 spent: e-Government procurement ($38 low-income, >$300 lower-middle-income), childhood immunization ($101), tobacco tax ($101) / rules ($92), alcohol rules ($76) / tax ($53), salt rules ($36), and +5% global trade ($95 for poorer half; $11 globally; $7 rich countries).",
+        "plainQ": "Which global development policies return $36 to over $300 in social value for every $1 spent?",
+        "type": "evidence",
+        "total": 0,
+        "evidence": {
+          "display": "verdict",
+          "tone": "strong-agree",
+          "metric": "Benefit-Cost Ratio (per $1)",
+          "scoreText": "e-Proc >$300 · Vaccines $101 · Trade $95",
+          "metaRight": "$41B/yr saves 4.2M lives/yr ($1.1T/yr)",
+          "summary": "Top returns: lower-middle-income e-procurement (>$300), childhood vaccines ($101), tobacco tax ($101) and rules ($92), trade for poor countries ($95)."
+        },
+        "plainSummary": "Digital government purchasing returned up to $300+ per $1 spent. Childhood vaccines and tobacco taxes each returned $101. Expanding trade returned $95 per $1 for poorer countries."
+      },
+      {
+        "label": "Core Global Health & Education BCRs · Maternal, TaRL, Malaria & TB ($46–$87 per $1)",
+        "text": "Mid-top life-saving and learning investments per $1 spent: maternal and newborn health ($87; $3.7B/yr averting 161k maternal and >1.2M newborn deaths/yr), education via TaRL + structured pedagogy ($54; $8B/yr), malaria bednets ($48; 200k deaths averted/yr), and tuberculosis treatment ($46; 27M deaths averted to mid-century).",
+        "plainQ": "How much value per dollar do maternal care, basic reading/math reforms, malaria nets, and TB treatment deliver?",
+        "type": "evidence",
+        "total": 0,
+        "evidence": {
+          "display": "verdict",
+          "tone": "strong-agree",
+          "metric": "Benefit-Cost Ratio (per $1)",
+          "scoreText": "Maternal $87 · Ed $54 · Malaria $48 · TB $46",
+          "metaRight": "Copenhagen Consensus Halftime SDG",
+          "summary": "Maternal/newborn care returns $87 per $1, targeted schooling $54, malaria bednets $48, and tuberculosis care $46."
+        },
+        "plainSummary": "Every $1 spent returned $87 in maternal and newborn care, $54 in targeted teaching (TaRL), $48 in malaria bednets, and $46 in tuberculosis care."
+      },
+      {
+        "label": "Nutrition, Agriculture, Migration & Land Tenure BCRs ($18–$37+ per $1)",
+        "text": "Remaining top-12 SDG returns per $1 spent: pregnancy multi-micronutrient supplements (>$37; calcium $19), agricultural R&D ($33; >$2T net over 35 years), +10% high-skilled migration ($20), and Sub-Saharan African land-tenure security ($18; ~$400B household income gains).",
+        "plainQ": "What returns do pregnancy vitamins, farm research, skilled migration, and secure land rights produce?",
+        "type": "evidence",
+        "total": 0,
+        "evidence": {
+          "display": "verdict",
+          "tone": "agree",
+          "metric": "Benefit-Cost Ratio (per $1)",
+          "scoreText": "Micronutrients >$37 · Ag R&D $33 · Land $18",
+          "metaRight": "Skilled migration: $20 per $1",
+          "summary": "Pregnancy multi-micronutrients return >$37 per $1 (calcium $19), agricultural R&D $33, skilled migration $20, and land-tenure security $18."
+        },
+        "plainSummary": "Every $1 returned over $37 in pregnancy vitamins, $33 in farm research, $20 from more skilled migration, and $18 from secure African land rights."
+      }
+    ]
+  },
+  {
+    "title": "Global Marine Fisheries Management Audit: Assessed Stocks vs. Weak Governance",
+    "panel": "Water, Fisheries & Climate Audits",
+    "discipline": "Biology, Neuroscience & Bioethics",
+    "sourceType": "clearinghouse",
+    "date": "January 28, 2020",
+    "topics": [
+      "Fisheries",
+      "Ocean Conservation",
+      "Resource Governance"
+    ],
+    "source": "Hilborn et al. (2020, PNAS, PMC6995010, RAM Legacy Database: 882 Fish Stocks)",
+    "cohort": "882 scientifically assessed marine fish stocks (49% global catch)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6995010/",
+    "questions": [
+      {
+        "label": "Assessed Stocks (49% of Global Catch) · Stock Health vs. Overfishing",
+        "text": "Among 882 stocks in the RAM Legacy Database (635 with MSY reference points; 49% of global reported marine catch), average biomass rose after 2005 and stood above BMSY by 2016: 47% of stocks (52% of potential catch) are healthy (high biomass, low pressure), 19% are rebuilding under low pressure, 10% have high biomass with high pressure, and 24% (19% of catch) still need improvement.",
+        "plainQ": "Are fish populations collapsing everywhere, or recovering where scientists track and manage them?",
+        "type": "evidence",
+        "total": 882,
+        "evidence": {
+          "display": "verdict",
+          "tone": "agree",
+          "metric": "882 Assessed Stocks (2016)",
+          "scoreText": "47% Healthy · 19% Rebuilding · 24% Struggling",
+          "metaRight": "49% of global catch · PMC6995010",
+          "summary": "Where fish stocks are scientifically tracked, average abundance has increased since 2005. Still, 24% of assessed stocks remain overfished and low."
+        },
+        "plainSummary": "For the half of world fish catch that scientists track, fish numbers started rising after 2005. Nearly half (47%) are healthy and 19% are rebuilding, while 24% remain in bad shape."
+      },
+      {
+        "label": "Management Intensity Split · Unmanaged Regions Harvest 3× Harder",
+        "text": "Regions with weak fisheries management average 3-fold higher harvest rates and half the fish abundance of intensively managed regions. The unassessed ~51% of global catch (largely South/Southeast Asia, China, Middle East, Central/East Africa, and Central America) generally lacks science-based limits and is in far worse condition.",
+        "plainQ": "How big is the difference between strictly managed fisheries and weakly managed ones?",
+        "type": "evidence",
+        "total": 882,
+        "evidence": {
+          "display": "verdict",
+          "tone": "strong-agree",
+          "metric": "Weak vs. Intensive Management",
+          "scoreText": "3× Harvest Rate · Half the Fish Abundance",
+          "metaRight": "~51% global catch remains unassessed",
+          "summary": "Weakly managed fisheries pull 3× harder and hold half the fish abundance of well-managed regions. Unassessed regions face the worst risk."
+        },
+        "plainSummary": "Weakly managed regions fish 3 times as hard and keep only half as many fish as strictly managed regions. About half of world fish catch is still not scientifically tracked."
+      }
+    ]
+  },
+  {
+    "title": "The Paradox of Irrigation Efficiency & Price vs. Non-Price Urban Water Conservation",
+    "panel": "Water, Fisheries & Climate Audits",
+    "discipline": "Engineering, Energy & Climate Policy",
+    "sourceType": "clearinghouse",
+    "date": "August 24, 2018",
+    "topics": [
+      "Water Policy",
+      "Agriculture",
+      "Pricing"
+    ],
+    "source": "Grafton et al. (2018, Science, doi:10.1126/science.aat9314) & Olmstead & Stavins (2009, WRR)",
+    "cohort": "global basin water audits & urban water-policy literature",
+    "url": "https://doi.org/10.1126/science.aat9314",
+    "questions": [
+      {
+        "label": "Grafton et al. (2018, Science) · Does Higher Irrigation Efficiency Save Water?",
+        "text": "Subsidizing drip and sprinkler irrigation improves field-level water efficiency, yet Grafton et al. synthesize global basin evidence showing higher irrigation efficiency rarely reduces total basin water consumption—because saved water often shifts to thirstier crops or expanded acreage unless paired with strict extraction caps and water accounting.",
+        "plainQ": "If governments subsidize efficient drip irrigation for farms, does the whole region actually use less water?",
+        "type": "evidence",
+        "total": 0,
+        "evidence": {
+          "display": "verdict",
+          "tone": "disagree",
+          "metric": "Irrigation Efficiency Paradox",
+          "scoreText": "Higher Efficiency Rarely Cuts Total Use",
+          "metaRight": "Grafton et al. 2018 · Science",
+          "summary": "Higher farm irrigation efficiency rarely cuts basin-wide water use without hard extraction caps, as farmers often plant thirstier crops or more acres."
+        },
+        "plainSummary": "Making farm sprinklers and drip lines more efficient rarely saves water across a river basin. Without hard legal caps, farms tend to expand acreage or grow thirstier crops."
+      },
+      {
+        "label": "Olmstead & Stavins (2009, WRR) · Pricing vs. Rationing Rules in Cities",
+        "text": "Comparing market-based water pricing against prescriptive urban regulations (watering bans, appliance mandates), Olmstead & Stavins find empirical evidence that using prices to manage urban water demand is more cost-effective—and often easier to monitor and enforce—with no inherent equity or predictability advantage for command-and-control rules.",
+        "plainQ": "For cities facing drought, is raising water prices cheaper and more effective than strict watering bans?",
+        "type": "evidence",
+        "total": 0,
+        "evidence": {
+          "display": "verdict",
+          "tone": "agree",
+          "metric": "Urban Water Demand Instruments",
+          "scoreText": "Pricing More Cost-Effective Than Rules",
+          "metaRight": "Olmstead & Stavins 2009 · WRR",
+          "summary": "Price-based urban water conservation beats rationing and tech mandates on cost-effectiveness and monitoring, with similar equity and predictability."
+        },
+        "plainSummary": "Raising water prices cuts city water use at lower cost than lawn-watering bans or rules requiring specific toilets. Neither approach automatically beats the other on fairness."
+      }
+    ]
+  },
+  {
+    "title": "WMO Weather Modification Assessment: Can Cloud Seeding Enhance Catchment Precipitation?",
+    "panel": "Water, Fisheries & Climate Audits",
+    "discipline": "Physics & Natural Sciences",
+    "sourceType": "clearinghouse",
+    "date": "August 1, 2019",
+    "topics": [
+      "Cloud Seeding",
+      "Meteorology",
+      "Weather Modification"
+    ],
+    "source": "Flossmann et al. (2019, BAMS, 100(8), doi:10.1175/BAMS-D-18-0160.1 — WMO Expert Team Summary)",
+    "cohort": "WMO Expert Team on Weather Modification assessment",
+    "url": "https://doi.org/10.1175/BAMS-D-18-0160.1",
+    "questions": [
+      {
+        "label": "WMO Assessment Verdict · Cloud-Scale Physics vs. Ground Catchment Rain",
+        "text": "Summarizing the WMO Expert Team on Weather Modification assessment of winter orographic and convective cloud seeding, Flossmann et al. (2019) note strong progress in observing and simulating cloud microphysics—but emphasize that extending cloud-scale effects to verified water-catchment precipitation on the ground remains a key unresolved challenge requiring rigorous campaign design and evaluation.",
+        "plainQ": "Have scientists proven that cloud seeding reliably adds usable rain across an entire river basin?",
+        "type": "evidence",
+        "total": 0,
+        "evidence": {
+          "display": "verdict",
+          "tone": "mixed",
+          "metric": "WMO Precipitation Assessment",
+          "scoreText": "Cloud Physics Advanced · Basin Proof Pending",
+          "metaRight": "Flossmann et al. 2019 · BAMS (Abstract)",
+          "summary": "Cloud-scale physics has advanced, but proving catchment-scale rainfall gains on the ground remains an open research gap (full PDF bot-gated)."
+        },
+        "plainSummary": "Scientists understand small cloud changes much better than before. However, proving that cloud seeding creates reliable extra water across a full river basin remains an open gap."
+      }
+    ]
+  },
+  {
+    "title": "U.S. EPA (2016) Hydraulic Fracturing Water Audit & IEA (2022) Extractive Groundwater Assessment",
+    "panel": "Water, Fisheries & Climate Audits",
+    "discipline": "Engineering, Energy & Climate Policy",
+    "sourceType": "clearinghouse",
+    "date": "March 22, 2022",
+    "topics": [
+      "Fracking",
+      "Groundwater",
+      "Mining & Energy"
+    ],
+    "source": "U.S. EPA Final Report (EPA/600/R-16/236F, 2016) & IEA Commentary (Bredariol, 2022)",
+    "cohort": "federal environmental & IEA energy water assessments",
+    "url": "https://cfpub.epa.gov/si/si_public_record_report.cfm?Lab=NCEA&dirEntryId=332990",
+    "questions": [
+      {
+        "label": "EPA (2016) Final Verdict · Can Fracking Impact Drinking Water Resources?",
+        "text": "EPA’s multi-year national assessment found scientific evidence that hydraulic fracturing can impact drinking-water resources under 6 specific conditions: withdrawals during low water availability, large/high-concentration chemical or produced-water spills, poor well integrity, direct injection into groundwater, inadequately treated wastewater discharges, and unlined storage pits. Data gaps prevented estimating national impact frequency.",
+        "plainQ": "Did the US EPA find that fracking can contaminate or drain drinking water?",
+        "type": "evidence",
+        "total": 0,
+        "evidence": {
+          "display": "verdict",
+          "tone": "mixed",
+          "metric": "EPA Drinking-Water Verdict (2016)",
+          "scoreText": "Can Impact Under 6 Conditions · Freq Unknown",
+          "metaRight": "EPA/600/R-16/236F",
+          "summary": "Fracking can impact drinking water under 6 conditions (spills, bad wells, unlined pits, droughts). Data gaps prevented calculating national frequency."
+        },
+        "plainSummary": "Yes, under 6 conditions such as spills, cracked wells, unlined waste pits, or pumping in dry areas. Because of missing data, the EPA could not calculate how often it happens nationwide."
+      },
+      {
+        "label": "IEA (2022) · Freshwater Stress in Oil/Gas, Lithium & Copper Extraction",
+        "text": "Unconventional oil and gas wells often need >15M liters of water/yr; oil-sands mining uses 3–4 barrels of water per barrel of oil (other bitumen averages 0.4). Over 50% of global lithium and copper production sits in high water-stress regions, and lithium evaporation pools consume ~2M liters per tonne (though sites like Los Bronces recycle >78%).",
+        "plainQ": "How much freshwater do oil, gas, lithium, and copper mining use—and are they in dry regions?",
+        "type": "evidence",
+        "total": 0,
+        "evidence": {
+          "display": "verdict",
+          "tone": "agree",
+          "metric": "IEA Extractive Water Exposure",
+          "scoreText": ">50% Lithium/Copper in High Water Stress",
+          "metaRight": ">15M L/yr well · ~2M L/t lithium (IEA 2022)",
+          "summary": "Over half of lithium and copper mining sits in high-water-stress zones (~2M L/tonne lithium; oil sands 3–4 bbl/bbl). Recycling can exceed 78%."
+        },
+        "plainSummary": "More than half of global lithium and copper mines sit in dry areas. Lithium ponds use about 2 million liters per tonne, and fracking wells often need over 15 million liters per year."
+      }
+    ]
+  },
+  {
+    "title": "2005 IPCC Carbon Capture Report (SRCCS) Audit: 99% Retention Claim vs. 21-Year Project Record",
+    "panel": "Water, Fisheries & Climate Audits",
+    "discipline": "Engineering, Energy & Climate Policy",
+    "sourceType": "clearinghouse",
+    "date": "October 30, 2026",
+    "topics": [
+      "Carbon Capture",
+      "IPCC",
+      "Climate Governance"
+    ],
+    "source": "ProPublica Investigation of 2005 IPCC SRCCS & IEA CCUS Project Database (Worth et al., Oct 2026)",
+    "cohort": "IEA CCUS geological storage project audit (1996–2026)",
+    "url": "https://www.propublica.org/article/carbon-capture-storage-fossil-fuel-sally-benson",
+    "questions": [
+      {
+        "label": "Document Audit · Unretained Off-the-Record Poll Behind 99% / 1,000-Year Storage Claim",
+        "text": "ProPublica’s audit of the 2005 IPCC Special Report on Carbon Dioxide Capture and Storage found that with only 1 of 3 pilot sites rigorously testing long-term storage (Norway’s Sleipner; Algeria’s In Salah later failed), chapter authors ran an off-the-record survey without retaining records to assert well-managed sites would likely retain 99% of CO₂ for 1,000 years with \"no major technical or knowledge barriers.\"",
+        "plainQ": "Was the IPCC’s famous 2005 claim that underground carbon storage holds 99% for 1,000 years based on long-term test data?",
+        "type": "evidence",
+        "total": 0,
+        "evidence": {
+          "display": "verdict",
+          "tone": "disagree",
+          "metric": "2005 IPCC SRCCS Claim Basis",
+          "scoreText": "Off-the-Record Poll · 1 Rigorous Pilot",
+          "metaRight": "ProPublica Audit (Oct 2026)",
+          "summary": "The 99% / 1,000-year storage verdict rested on an undocumented poll of authors with only 1 long-running rigorous test site (Sleipner)."
+        },
+        "plainSummary": "No. At the time, only 1 of 3 big test sites had long-term proof. Authors relied on an informal, unrecorded survey to claim 99% storage for 1,000 years."
+      },
+      {
+        "label": "21-Year Real-World Outcome · 12 Large-Scale Storage Projects Since 1996",
+        "text": "Auditing the IEA CCUS database 21 years after the IPCC report, only 12 large-scale dedicated geological CO₂ storage projects have been built globally since 1996. Seven of those 12 experienced technical, financial, or performance issues, and combined they store less CO₂ than a single power plant emits in a year.",
+        "plainQ": "Over the last 30 years, how well have large-scale underground carbon storage sites actually performed?",
+        "type": "evidence",
+        "total": 12,
+        "evidence": {
+          "display": "verdict",
+          "tone": "disagree",
+          "metric": "IEA CCUS Real-World Track Record",
+          "scoreText": "7 of 12 Had Issues · <1 Power Plant/yr",
+          "metaRight": "12 large-scale projects since 1996",
+          "summary": "Of 12 large geological storage sites built since 1996, 7 hit technical, financial, or performance failures. Total buried CO₂ is under 1 power plant/yr."
+        },
+        "plainSummary": "Since 1996, only 12 big underground CO₂ storage sites were built. Seven ran into technical, money, or performance problems. Together they bury less CO₂ than one power plant emits in a year."
+      }
+    ]
+  },
+  {
+    "title": "Are Parliamentary Systems Better? & Consensus vs. Majoritarian Democracy (Lijphart Review)",
+    "panel": "Comparative Democracy & Governance Audits",
+    "discipline": "Political Science & IR",
+    "sourceType": "clearinghouse",
+    "date": "January 1, 2009",
+    "topics": [
+      "Parliamentary vs. Presidential",
+      "Democracy",
+      "Governance"
+    ],
+    "source": "Gerring, Thacker & Moreno (2009, BU Global Dataset) & Bormann (2010, Living Reviews in Democracy)",
+    "cohort": "global comparative-democracy empirical datasets",
+    "url": "https://www.bu.edu/sthacker/files/2012/01/Are-Parliamentary-Systems-Better.pdf",
+    "questions": [
+      {
+        "label": "Gerring, Thacker & Moreno (2009) · Parliamentary vs. Presidential Rule (14 Indicators)",
+        "text": "Testing a historical measure of parliamentary versus presidential rule across 14 indicators spanning political, economic, and human development, Gerring, Thacker & Moreno find a strong empirical association between long-run parliamentarism and better governance—especially in economic and human development outcomes.",
+        "plainQ": "Across countries worldwide, do parliamentary democracies govern better than presidential ones?",
+        "type": "evidence",
+        "total": 0,
+        "evidence": {
+          "display": "verdict",
+          "tone": "agree",
+          "metric": "14 Governance & Development Metrics",
+          "scoreText": "Parliamentarism Outperforms Globally",
+          "metaRight": "Gerring, Thacker & Moreno (2009)",
+          "summary": "Historical parliamentary rule correlates strongly with better economic, human-development, and governance indicators than presidential rule."
+        },
+        "plainSummary": "Countries with long histories of parliamentary government scored strongly better than presidential systems on economic growth, health, education, and governance measures."
+      },
+      {
+        "label": "Bormann (2010) · Limits of Lijphart’s Consensus vs. Majoritarian Typology",
+        "text": "Reviewing debates around Arend Lijphart’s Patterns of Democracy, Bormann concludes that the consensus-versus-majoritarian typology usefully categorizes established Western democracies, but struggles to capture institutional patterns outside established democracies—making broad global generalizations fragile.",
+        "plainQ": "Does Lijphart’s split between \"consensus\" and \"majoritarian\" democracies work well for the whole world?",
+        "type": "evidence",
+        "total": 0,
+        "evidence": {
+          "display": "verdict",
+          "tone": "mixed",
+          "metric": "Typology Generalizability Review",
+          "scoreText": "Useful in West · Limited Outside",
+          "metaRight": "Bormann 2010 · ETH Zurich",
+          "summary": "Lijphart’s typology classifies established Western democracies well, but fails to capture institutional patterns across newer or non-Western democracies."
+        },
+        "plainSummary": "Lijphart’s categories fit older Western democracies well. However, critics show they do not cleanly describe newer or non-Western democracies."
+      }
+    ]
+  },
+  {
+    "title": "When Does Hiring a Top-Tier Investment Bank Pay Off in M&A?",
+    "panel": "Investment Banking Fairness & M&A Audits",
+    "discipline": "Business, Finance & Accounting",
+    "sourceType": "clearinghouse",
+    "date": "February 1, 2012",
+    "topics": [
+      "M&A",
+      "Investment Banking",
+      "Corporate Finance"
+    ],
+    "source": "Golubov, Petmezas & Travlos (2012, Journal of Finance, doi:10.1111/j.1540-6261.2011.01712.x)",
+    "cohort": "empirical M&A acquisition advisory records",
+    "url": "https://utoronto.scholaris.ca/bitstreams/48c1e32f-abc8-4247-be4f-46114de7d883/download",
+    "questions": [
+      {
+        "label": "Public vs. Private M&A · Top-Tier Advisor Bidder Returns & Fees",
+        "text": "Contrary to earlier papers finding zero advisor effect, Golubov, Petmezas & Travlos (2012) show top-tier investment banks deliver higher bidder shareholder returns—but in public-target acquisitions only, where reputational stakes and skill demands are highest. That advantage averages $65.83M per public bidder via stronger synergy identification and capture, accompanied by premium advisory fees.",
+        "plainQ": "Do top-tier Wall Street banks actually earn bigger stock gains for companies buying other firms?",
+        "type": "evidence",
+        "total": 0,
+        "evidence": {
+          "display": "verdict",
+          "tone": "agree",
+          "metric": "Avg Bidder Gain (Public Deals)",
+          "scoreText": "+$65.83M (Public Only · Higher Fees)",
+          "metaRight": "Golubov et al. 2012 · J. Finance",
+          "summary": "Top-tier advisors add $65.83M average gain in public acquisitions via synergy capture, while charging premium fees. No advantage appears in private deals."
+        },
+        "plainSummary": "Yes, but only when buying a publicly traded company. On those deals, top-tier banks added about $65.83 million for the average buyer by finding and winning better synergies, while charging higher fees."
+      }
+    ]
+  },
+  {
+    "title": "College Major vs. Institutional Prestige: Causal Earnings Evidence (Norway IV & U.S. SSA Data)",
+    "panel": "Higher Education & Labor Economics Audits",
+    "discipline": "Economics",
+    "sourceType": "clearinghouse",
+    "date": "August 1, 2016",
+    "topics": [
+      "College Major",
+      "University Prestige",
+      "Earnings"
+    ],
+    "source": "Kirkeboen, Leuven & Mogstad (2016, QJE, doi:10.1093/qje/qjw019) & Dale & Krueger (2014, JHR)",
+    "cohort": "administrative admissions-cutoff & SSA earnings records",
+    "url": "https://doi.org/10.1093/qje/qjw019",
+    "questions": [
+      {
+        "label": "Kirkeboen, Leuven & Mogstad (2016, QJE) · Major Beats Institution Selectivity",
+        "text": "Using Norway’s centralized admissions cutoffs as natural experiments (knowing both chosen and next-best options), the authors find (1) large causal earnings gaps across fields of study even controlling for university quality, (2) relatively small causal earnings effects from attending a more selective institution, and (3) students tend to pick majors matching their comparative advantage.",
+        "plainQ": "For future pay, does what you major in matter more than how prestigious your university is?",
+        "type": "evidence",
+        "total": 0,
+        "evidence": {
+          "display": "verdict",
+          "tone": "strong-agree",
+          "metric": "Norway Admissions-Cutoff IV",
+          "scoreText": "Field of Study >> School Selectivity",
+          "metaRight": "Kirkeboen et al. 2016 · QJE",
+          "summary": "Causal payoff differences between college majors are large, while gains from attending a more selective institution are relatively small by comparison."
+        },
+        "plainSummary": "Yes. Choosing a higher-paying major drove much bigger earnings gains than getting into a more selective university."
+      },
+      {
+        "label": "Dale & Krueger (2014, JHR) · U.S. Selectivity Earnings Near Zero Once Selection-Adjusted",
+        "text": "Linking the 1976 and 1989 College and Beyond cohorts to U.S. Social Security Administration earnings (through 2007), naive regressions show big earnings premiums for selective colleges—but once controlling for the schools students applied to and were accepted by (unobserved ability), average selectivity returns fall close to zero, remaining large for Black and Hispanic students.",
+        "plainQ": "In the US, do elite colleges boost future pay once you compare students with similar ability?",
+        "type": "evidence",
+        "total": 0,
+        "evidence": {
+          "display": "verdict",
+          "tone": "mixed",
+          "metric": "U.S. SSA Selection-Adjusted Pay",
+          "scoreText": "Near-Zero Avg · Large for Black/Hispanic",
+          "metaRight": "Dale & Krueger 2014 · JHR (1976/1989)",
+          "summary": "Average earnings premiums for selective US colleges vanish after adjusting for student applications/ability, except remaining large for Black and Hispanic students."
+        },
+        "plainSummary": "On average, no—comparing students admitted to the same elite schools shows little pay gap. However, Black and Hispanic students still earned significantly more from attending more selective schools."
+      }
+    ]
+  },
+  {
+    "title": "Elite Colleges & Upward Mobility to Top Corporate Leadership (Chile RD)",
+    "panel": "Higher Education & Labor Economics Audits",
+    "discipline": "Economics",
+    "sourceType": "clearinghouse",
+    "date": "February 1, 2019",
+    "topics": [
+      "Elite Universities",
+      "Social Mobility",
+      "Top Incomes"
+    ],
+    "source": "Zimmerman (2019, American Economic Review, 109(1):1–43, doi:10.1257/aer.20171019)",
+    "cohort": "Chilean administrative income & corporate-board records (RD)",
+    "url": "https://doi.org/10.1257/aer.20171019",
+    "questions": [
+      {
+        "label": "Regression Discontinuity · Elite Business-Track Admission & Top 0.1% Attainment",
+        "text": "Only 1.8% of Chilean college students enter elite business-focused degree programs, yet they hold 41% of public-firm leadership posts and 39% of top 0.1% incomes. Crossing the admissions cutoff raises leadership positions +44% and top 0.1% income odds +51%—entirely driven by men from expensive private high schools, with zero effect for women or other high-school backgrounds.",
+        "plainQ": "Do elite business degrees help everyone reach the CEO suite and top 0.1%, or mainly students from wealthy schools?",
+        "type": "evidence",
+        "total": 0,
+        "evidence": {
+          "display": "verdict",
+          "tone": "mixed",
+          "metric": "Chile Admissions-Cutoff RD",
+          "scoreText": "+44% Execs · +51% Top 0.1% (Private-HS Men Only)",
+          "metaRight": "Zimmerman 2019 · AER",
+          "summary": "Admission raised executive roles 44% and top 0.1% income 51%, driven purely by male private-school grads (zero gain for women or public-school peers)."
+        },
+        "plainSummary": "Admission raised top leadership odds by 44% and top 0.1% income odds by 51%—but only for men from expensive private high schools. Women and other students saw zero gain."
+      }
+    ]
+  },
+  {
+    "title": "Do College Internships Cause Higher Callbacks & Earnings? (Field Audits & German IV)",
+    "panel": "Higher Education & Labor Economics Audits",
+    "discipline": "Economics",
+    "sourceType": "clearinghouse",
+    "date": "July 1, 2019",
+    "topics": [
+      "Internships",
+      "Hiring",
+      "Graduate Earnings"
+    ],
+    "source": "Nunley et al. (2016, Labour Econ.), Baert et al. (2021, EER) & Margaryan et al. (2019, IZA DP 12478)",
+    "cohort": "randomized résumé audits & German longitudinal IV study",
+    "url": "https://www.hum.utah.edu/_resources/documents/internships/major%20internship%20and%20employment.pdf",
+    "questions": [
+      {
+        "label": "Randomized Résumé Audits · Interview Callback Gains From Internships",
+        "text": "Randomly assigning internship experience to fictitious graduate résumés lifted interview callbacks by +14% in the U.S. (Nunley et al. 2016, Labour Economics — finding no callback boost from business degrees, and larger internship gains for non-business majors and high-GPA applicants) and by +12.6% in Belgium (Baert et al. 2021, 1,248 résumés sent to real job ads).",
+        "plainQ": "In real hiring experiments, does having a college internship on a résumé get more job interviews?",
+        "type": "evidence",
+        "total": 0,
+        "evidence": {
+          "display": "verdict",
+          "tone": "strong-agree",
+          "metric": "Interview Callback Lift (RCTs)",
+          "scoreText": "+14% (US) · +12.6% (Belgium)",
+          "metaRight": "Nunley 2016 · Baert 2021 (1,248 apps)",
+          "summary": "Adding a college internship boosted interview callbacks 14% in the US (business major: no boost) and 12.6% in Belgium."
+        },
+        "plainSummary": "Yes. Identical résumés with an internship got 14% more interview callbacks in the US and 12.6% more in Belgium. In the US test, a business degree alone did not help."
+      },
+      {
+        "label": "Margaryan et al. (2019, IZA DP 12478) · Causal Earnings Return of Internships",
+        "text": "Using mandatory firm-internship rules at German universities as an instrumental variable on longitudinal graduate surveys, completing a firm internship raised subsequent earnings by ~6% in both OLS and IV estimates and lowered unemployment risk during the first career year.",
+        "plainQ": "Do college internships lead to higher pay after graduation, not just more interviews?",
+        "type": "evidence",
+        "total": 0,
+        "evidence": {
+          "display": "verdict",
+          "tone": "agree",
+          "metric": "Causal Earnings Return (IV)",
+          "scoreText": "~+6% Earnings · Lower Early Unemployment",
+          "metaRight": "Margaryan et al. 2019 · IZA DP 12478",
+          "summary": "Mandatory-internship IV estimates show ~6% higher earnings and lower first-year unemployment after graduation."
+        },
+        "plainSummary": "Yes. Graduates who completed a firm internship earned about 6% more and faced lower risk of being jobless in their first year out of school."
+      }
+    ]
+  },
+  {
+    "title": "Do Higher College Grades Cause Better Labor-Market Outcomes? (Grade-Jump RD & Gendered Hiring Audit)",
+    "panel": "Higher Education & Labor Economics Audits",
+    "discipline": "Economics",
+    "sourceType": "clearinghouse",
+    "date": "November 1, 2026",
+    "topics": [
+      "Grades",
+      "GPA",
+      "Hiring Discrimination"
+    ],
+    "source": "Fondo, Nicolau & Paleo (2026, JMP) & Quadlin (2018, ASR, 2,106 Applications + 261 Managers)",
+    "cohort": "university grade-cutoff RD & US audit/survey experiments",
+    "url": "https://joaquinpaleo.github.io/jmp.pdf",
+    "questions": [
+      {
+        "label": "Fondo, Nicolau & Paleo (2026) · Transcript Grade Jumps (RD)",
+        "text": "Comparing students just above versus just below Uruguay’s discrete grade-jump cutoffs (where students see both raw score and label), a marginally higher first-semester grade raises next-semester GPA by +0.23 SD, lifts first-job hourly wages +17% to +21% (which fades quickly), trims weekly hours by 2.2–2.8 (monthly pay unchanged), and raises public-sector entry by +7 pp where rules explicitly score GPA.",
+        "plainQ": "Does getting a slightly higher letter grade on a college transcript actually boost future grades and pay?",
+        "type": "evidence",
+        "total": 0,
+        "evidence": {
+          "display": "verdict",
+          "tone": "mixed",
+          "metric": "Transcript Grade-Jump RD",
+          "scoreText": "+0.23 SD GPA · +17–21% Hourly (Fades)",
+          "metaRight": "Monthly pay flat · +7 pp public sector",
+          "summary": "Higher transcript labels lifted next GPA (+0.23 SD), public-sector entry (+7 pp), and short-lived hourly wages (+17–21%), leaving monthly pay unchanged."
+        },
+        "plainSummary": "Crossing a grade cutoff boosted next-term GPA by 0.23 SD and public-sector hiring by 7 points. First-job hourly pay rose 17%–21% briefly while hours fell, so monthly pay did not change."
+      },
+      {
+        "label": "Quadlin (2018, ASR) · Gendered Returns to High College GPA",
+        "text": "Submitting 2,106 fictitious U.S. job applications manipulating GPA, gender, and major (plus surveying 261 hiring managers), Quadlin found GPA mattered little for men—while high-achieving women were penalized, receiving callbacks at roughly half the rate of high-achieving men (nearly 1-to-3 in math majors) as managers rewarded likeability in women and competence in men.",
+        "plainQ": "Do straight-A women and straight-A men get the same job-callback boost from high college grades?",
+        "type": "evidence",
+        "total": 2106,
+        "evidence": {
+          "display": "verdict",
+          "tone": "disagree",
+          "metric": "2,106-App Hiring Audit (ASR)",
+          "scoreText": "High-GPA Men 2× Callbacks (3× in Math)",
+          "metaRight": "261 hiring managers surveyed",
+          "summary": "GPA mattered little for men. High-achieving women drew nearly half the callbacks of equally high-GPA men (one-third in math), reflecting likeability bias."
+        },
+        "plainSummary": "No. In 2,106 test applications, high-GPA men got nearly twice as many callbacks as high-GPA women—and 3 times as many in math—because managers penalized top-scoring women on perceived likeability."
+      }
+    ]
+  },
+  {
+    "title": "Weak Ties & Employee Referrals in Hiring (LinkedIn 20M-User Experiments & 9-Firm Audit)",
+    "panel": "Higher Education & Labor Economics Audits",
+    "discipline": "Economics",
+    "sourceType": "clearinghouse",
+    "date": "September 16, 2022",
+    "topics": [
+      "Networking",
+      "Weak Ties",
+      "Employee Referrals"
+    ],
+    "source": "Rajkumar et al. (2022, Science, 20M+ Users) & Burks et al. (2015, QJE / IZA DP 7382, 9 Firms)",
+    "cohort": "LinkedIn randomized network experiments & 9-firm hiring records",
+    "url": "https://gwern.net/doc/sociology/technology/2022-rajkumar.pdf",
+    "questions": [
+      {
+        "label": "Rajkumar et al. (2022, Science) · Causal Test of \"The Strength of Weak Ties\"",
+        "text": "Across 5 years of randomized People You May Know experiments on >20M LinkedIn users (2 billion new ties, 600,000 new jobs), weaker ties causally increased job mobility—with three key nuances: (1) an inverted-U curve (diminishing returns at extreme weakness), (2) moderately weak mutual-connection ties and lowest-interaction ties drove the most moves, and (3) weak ties beat strong ties in digital industries, whereas strong ties won in less digital industries.",
+        "plainQ": "Do distant acquaintances really help people find new jobs better than close friends?",
+        "type": "evidence",
+        "total": 0,
+        "evidence": {
+          "display": "verdict",
+          "tone": "agree",
+          "metric": "LinkedIn RCTs (20M+ Users)",
+          "scoreText": "Weak Ties Win (Inverted-U · Digital Jobs)",
+          "metaRight": "2B new ties · 600k jobs (Science 2022)",
+          "summary": "Weak ties causally boosted job moves with diminishing returns at extremes, winning in digital industries while strong ties won in less digital ones."
+        },
+        "plainSummary": "Mostly yes. Across 20 million LinkedIn users, weaker ties led to more new jobs—especially in digital industries—though close ties helped more in less digital industries."
+      },
+      {
+        "label": "Burks et al. (2015, QJE / IZA 7382) · Why Referred Workers Perform Better",
+        "text": "Analyzing productivity and survey records across 9 large firms in call centers, trucking, and high-tech/IT, referred hires were 10%–30% less likely to quit and delivered higher profits and high-impact output. Four statistical tests show this stems mainly from better job-specific fit—not higher general quality or peer monitoring—and benefits hinge on referrals from high-productivity employees.",
+        "plainQ": "Why do companies keep hiring through employee referrals, and do referred hires really stay longer?",
+        "type": "evidence",
+        "total": 0,
+        "evidence": {
+          "display": "verdict",
+          "tone": "strong-agree",
+          "metric": "9-Firm Referral Audit (QJE)",
+          "scoreText": "10%–30% Lower Quit Rate (Better Fit)",
+          "metaRight": "Call centers · Trucking · High-tech/IT",
+          "summary": "Referred hires quit 10%–30% less often and yield higher profit per worker, driven by job-fit screening and referrals from top performers."
+        },
+        "plainSummary": "Referred hires quit 10% to 30% less often and made more profit per worker. The main reason was better fit for the specific job, especially when top workers made the referral."
+      }
+    ]
+  },
+  {
+    "title": "Causal Returns to Education vs. Ability Selection Bias (Dynamic Structural Model)",
+    "panel": "Higher Education & Labor Economics Audits",
+    "discipline": "Economics",
+    "sourceType": "clearinghouse",
+    "date": "October 1, 2018",
+    "topics": [
+      "Returns to Education",
+      "Ability Bias",
+      "Human Capital"
+    ],
+    "source": "Heckman, Humphries & Veramendi (2018, Journal of Political Economy, PMC6190599, Tables 2–3)",
+    "cohort": "dynamic structural & reduced-form NLSY cohort estimates",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6190599/",
+    "questions": [
+      {
+        "label": "Table 3 · Naive OLS vs. Causal Average Treatment Effect (Wages, Smoking & Health)",
+        "text": "Comparing raw OLS gaps against causal ATE estimates that strip out cognitive and non-cognitive ability bias: High school graduation log wages fall from OLS 0.205 to ATE 0.094 (smoking −0.327 vs. −0.263; health limits work −0.178 vs. −0.108). College enrollment drops from 0.223 to 0.134 (smoking −0.177 vs. −0.139). College graduation drops from 0.210 to 0.114 (PV-wage 0.243 vs. 0.171).",
+        "plainQ": "How much of the higher pay and better health linked to diplomas is actually caused by schooling versus pre-existing ability?",
+        "type": "evidence",
+        "total": 0,
+        "evidence": {
+          "display": "verdict",
+          "tone": "agree",
+          "metric": "OLS vs. Causal ATE (Table 3)",
+          "scoreText": "40%–55% Selection Bias · Real Causal Gain",
+          "metaRight": "PMC6190599 · J. Political Economy",
+          "summary": "Ability bias explains roughly half of raw diploma wage gaps (HS: 0.205→0.094; College: 0.210→0.114), yet real causal wage and health gains remain."
+        },
+        "plainSummary": "Pre-existing skills explain about half of the raw pay gap for diplomas (high school 0.205 down to 0.094; college graduation 0.210 down to 0.114). Real causal gains in pay and lower smoking still remain."
+      },
+      {
+        "label": "Table 2 · Policy-Relevant Treatment Effect of a 1-SD Tuition Drop",
+        "text": "A 1-SD reduction in college tuition generates a Policy-Relevant Treatment Effect (PRTE) of +0.125 log wages (+0.143 for 4-year degrees; +0.114 without), +0.129 present-value log wages, −0.131 smoking (−0.166 for 4-year degrees), and −0.036 health-limiting-work. Graduating college is not financially optimal for every student.",
+        "plainQ": "If college tuition drops significantly, do the extra students who attend see real wage and health gains?",
+        "type": "evidence",
+        "total": 0,
+        "evidence": {
+          "display": "verdict",
+          "tone": "agree",
+          "metric": "1-SD Tuition Cut PRTE (Table 2)",
+          "scoreText": "+0.125 Log Wages · −0.131 Smoking",
+          "metaRight": "4-yr degree: +0.143 wages, −0.166 smoking",
+          "summary": "Lower tuition raises marginal attendees’ log wages by +0.125 (+0.143 for 4-year degrees) and cuts smoking −0.131, though gains vary by person."
+        },
+        "plainSummary": "Yes on average—lowering tuition raised marginal students’ log wages by 0.125 and cut smoking by 0.131. Still, the authors note graduating college is not the right payoff for everyone."
       }
     ]
   }

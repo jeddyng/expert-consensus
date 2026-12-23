@@ -271,6 +271,12 @@ PANEL_COHORTS = {
     'Genetics & Evolutionary Biology Meta-Analyses': 'twin-study & behavioral-genetics meta-analyses (Nature Genetics)',
     'Law & Justice Meta-Analyses': 'eyewitness, jury & legal-psychology meta-analyses',
     'Public Policy & Social Program Meta-Analyses': 'early-childhood, transfer & social-program meta-analyses',
+    'US What Works Clearinghouse (WWC)': 'US Dept. of Education WWC RCT evidence reviews',
+    'J-PAL Policy Insights': 'J-PAL global randomized evaluation syntheses',
+    'Copenhagen Consensus Center': 'Copenhagen Consensus SDG benefit-cost analyses',
+    'Water, Fisheries & Climate Audits': 'multi-study resource, water, fisheries & climate audits',
+    'Comparative Democracy & Governance Audits': 'cross-national democratic-institution empirical audits',
+    'Higher Education & Labor Economics Audits': 'causal admin-data & field-audit labor/education studies',
 }
 
 PANEL_SOURCE_TYPES = {
@@ -456,6 +462,12 @@ PANEL_SOURCE_TYPES = {
     'AI Existential Risk Survey (Field 2025)': 'academic',
     'Global Wind Energy Experts (LBNL / IEA Wind)': 'academic',
     'Carbon Dioxide Removal & Weathering Experts': 'academic',
+    'US What Works Clearinghouse (WWC)': 'clearinghouse',
+    'J-PAL Policy Insights': 'clearinghouse',
+    'Copenhagen Consensus Center': 'clearinghouse',
+    'Water, Fisheries & Climate Audits': 'clearinghouse',
+    'Comparative Democracy & Governance Audits': 'clearinghouse',
+    'Higher Education & Labor Economics Audits': 'clearinghouse',
 }
 
 
@@ -2601,6 +2613,12 @@ const PANEL_LABELS = {
   'Genetics & Evolutionary Biology Meta-Analyses': 'Genetics & Evolutionary Biology Meta-Analyses',
   'Law & Justice Meta-Analyses': 'Law & Justice Meta-Analyses',
   'Public Policy & Social Program Meta-Analyses': 'Public Policy & Social Program Meta-Analyses',
+  'US What Works Clearinghouse (WWC)': 'US What Works Clearinghouse (WWC)',
+  'J-PAL Policy Insights': 'J-PAL Policy Insights (Global RCT Syntheses)',
+  'Copenhagen Consensus Center': 'Copenhagen Consensus Center (Best Things First)',
+  'Water, Fisheries & Climate Audits': 'Water, Fisheries & Climate Audits',
+  'Comparative Democracy & Governance Audits': 'Comparative Democracy & Governance Audits',
+  'Higher Education & Labor Economics Audits': 'Higher Education & Labor Economics Audits',
 };
 
 const PANEL_COHORTS = __PANEL_COHORTS_JSON__;
