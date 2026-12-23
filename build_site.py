@@ -1899,6 +1899,10 @@ a:hover {
   font-weight: 600;
 }
 
+.plain-result {
+  margin-top: 0.28rem;
+}
+
 .jargon-gloss {
   margin-top: 0.3rem;
   font-size: 0.76rem;
@@ -3085,6 +3089,60 @@ const JARGON_DICT = [
   { rx: /\bpurchasing power parity|\bppp\b/i, term: "PPP", def: "Compares currencies by what the same basket of goods costs in each country." },
   { rx: /\boperational validity\b/i, term: "Operational validity (r)", def: "How strongly a hiring test predicts job performance (0 = no link, 1 = perfect link)." },
   { rx: /\bheritability\b/i, term: "Heritability", def: "Share of trait variation within a group linked to genetic differences, not individual destiny." },
+  { rx: /\bmicrofoundations?\b/i, term: "Microfoundations", def: "Building national economic models from how individual households and firms make decisions." },
+  { rx: /\bstabilization polic(?:y|ies)\b/i, term: "Stabilization policy", def: "Government tax, spending, or interest-rate actions used to calm recessions and inflation." },
+  { rx: /\bquantitative easing\b/i, term: "Quantitative easing (QE)", def: "Central banks buying long-term bonds with newly created money to lower borrowing costs." },
+  { rx: /\bfiscal multiplier\b/i, term: "Fiscal multiplier", def: "How much total GDP changes for each $1 change in government spending or taxes." },
+  { rx: /\binflation expectations?\b/i, term: "Inflation expectations", def: "What households and firms think future prices will do, which affects wages and prices today." },
+  { rx: /\bliquidity trap\b/i, term: "Liquidity trap", def: "When interest rates hit near zero and cutting rates further stops boosting spending." },
+  { rx: /\bcomparative advantage\b/i, term: "Comparative advantage", def: "When a country produces a good at a lower trade-off cost than another country." },
+  { rx: /\bdeadweight loss\b/i, term: "Deadweight loss", def: "Value lost to society when a tax, cap, or monopoly stops mutually useful trades." },
+  { rx: /\bexternalit(?:y|ies)\b/i, term: "Externality", def: "A cost or benefit (such as pollution) that falls on bystanders outside a sale." },
+  { rx: /\bmonopson(?:y|ies)\b/i, term: "Monopsony", def: "A market with only one main buyer—often an employer that can push wages down." },
+  { rx: /\bantitrust\b/i, term: "Antitrust", def: "Competition laws that limit monopolies, price-fixing, and harmful mergers." },
+  { rx: /\byield curve\b/i, term: "Yield curve", def: "Chart comparing interest rates on short-term versus long-term government bonds." },
+  { rx: /\bcarbon pricing|carbon tax\b/i, term: "Carbon pricing", def: "Charging a fee or permit price per ton of greenhouse-gas emissions." },
+  { rx: /\bnegative income tax\b/i, term: "Negative income tax", def: "A system that pays cash to low earners and phases out as wages rise." },
+  { rx: /\binflation targeting\b/i, term: "Inflation targeting", def: "A central bank committing to steer inflation toward a public goal, often 2%." },
+  { rx: /\bdebt ceiling\b/i, term: "Debt ceiling", def: "A legal cap on how much money a government may borrow without a new vote." },
+  { rx: /\brent control\b/i, term: "Rent control", def: "Laws that cap how much landlords can charge or raise rent each year." },
+  { rx: /\bminimum wage\b/i, term: "Minimum wage", def: "The lowest hourly pay employers may legally give covered workers." },
+  { rx: /\bmonopol(?:y|ies)\b/i, term: "Monopoly", def: "A single firm dominating a market with little or no competition." },
+  { rx: /\boligopol(?:y|ies)\b/i, term: "Oligopoly", def: "A market controlled by a few large firms whose choices affect each other." },
+  { rx: /\boriginalism\b/i, term: "Originalism", def: "Interpreting a constitution using its public meaning when it was written or adopted." },
+  { rx: /\btextualism\b/i, term: "Textualism", def: "Interpreting laws strictly by the ordinary meaning of their written words." },
+  { rx: /\bstare decisis\b/i, term: "Stare decisis", def: "The rule that courts generally follow past rulings on similar legal questions." },
+  { rx: /\bqualified immunity\b/i, term: "Qualified immunity", def: "A legal shield protecting officials from civil lawsuits unless they broke clearly established law." },
+  { rx: /\bjudicial review\b/i, term: "Judicial review", def: "A court's power to strike down laws or executive actions that violate the constitution." },
+  { rx: /\bchevron deference\b/i, term: "Chevron deference", def: "Former U.S. rule telling courts to accept reasonable agency readings of unclear statutes." },
+  { rx: /\bphysicalism\b/i, term: "Physicalism", def: "The view that everything—including the mind and consciousness—is physical or rests on physical facts." },
+  { rx: /\bcompatibilism\b/i, term: "Compatibilism", def: "The view that free will can exist even if physical laws fully determine our choices." },
+  { rx: /\bconsequentialism\b/i, term: "Consequentialism", def: "Ethical view judging an action as right or wrong purely by its outcomes." },
+  { rx: /\bdeontolog(?:y|ical)\b/i, term: "Deontology", def: "Ethical view judging actions by moral rules and duties, not just consequences." },
+  { rx: /\bmoral realism\b/i, term: "Moral realism", def: "The view that objective moral truths exist independent of personal opinions." },
+  { rx: /\bepistemic\b/i, term: "Epistemic", def: "Relating to knowledge, evidence, or how we tell whether a claim is justified." },
+  { rx: /\bp[- ]values?\b/i, term: "p-value", def: "Probability of seeing a result at least this extreme if no real effect existed (not the chance a claim is true)." },
+  { rx: /\b(?:randomized controlled trials?|\brcts?\b)\b/i, term: "RCT", def: "A trial that assigns people by chance to a treatment or comparison group to test cause and effect." },
+  { rx: /\bconfound(?:ing|ers?)\b/i, term: "Confounding", def: "A hidden third factor affecting both cause and outcome, making a link look real when it is not." },
+  { rx: /\bbayesian\b/i, term: "Bayesian", def: "Updating the probability of a claim by combining prior belief with new evidence." },
+  { rx: /\bregression discontinuity\b/i, term: "Regression discontinuity", def: "A method comparing people just above and just below a strict cutoff rule to isolate causal impact." },
+  { rx: /\bdifference-in-differences|\bdid\b(?=\s+(?:design|study|model|estimate))/i, term: "Difference-in-differences", def: "Comparing before-and-after changes in a treated group against an untreated comparison group." },
+  { rx: /\bsycophanc(?:y|tic)\b/i, term: "Sycophancy", def: "An AI model agreeing with or flattering users even when the user is wrong." },
+  { rx: /\bai alignment\b/i, term: "AI alignment", def: "Making AI systems reliably pursue the goals and values humans actually intend." },
+  { rx: /\bequilibrium climate sensitivity|\becs\b/i, term: "Climate sensitivity (ECS)", def: "Long-term global warming expected after atmospheric CO₂ doubles and stabilizes." },
+  { rx: /\bbiomarkers?\b/i, term: "Biomarker", def: "A measurable body sign (such as a blood protein) used to track health, disease, or aging." },
+  { rx: /\bgermline\b/i, term: "Germline editing", def: "Gene edits made to eggs, sperm, or embryos that pass down to future children." },
+  { rx: /\bsomatic\b/i, term: "Somatic editing", def: "Gene edits made to non-reproductive body cells that do not pass to children." },
+  { rx: /\bdual[- ]class\b/i, term: "Dual-class shares", def: "Stock setup giving founders extra votes per share compared with outside investors." },
+  { rx: /\bfair value\b/i, term: "Fair value accounting", def: "Listing assets at current market value instead of original purchase price." },
+  { rx: /\bifrs\b/i, term: "IFRS", def: "International accounting rules used by public companies across most of the world outside the U.S." },
+  { rx: /\bgaap\b/i, term: "GAAP", def: "The standard U.S. accounting rules companies use in financial reports." },
+  { rx: /\bfiduciar(?:y|ies)\b/i, term: "Fiduciary", def: "Someone legally bound to act in the best financial interest of another person or group." },
+  { rx: /\bshareholder primacy\b/i, term: "Shareholder primacy", def: "The corporate rule that boards should put shareholders' financial returns first." },
+  { rx: /\bpopulism\b/i, term: "Populism", def: "Politics framing society as a clash between 'ordinary people' and a 'corrupt elite.'" },
+  { rx: /\bgerrymandering\b/i, term: "Gerrymandering", def: "Drawing voting-district borders to give one party an unfair seat advantage." },
+  { rx: /\bproportional representation\b/i, term: "Proportional representation", def: "Voting system where parties win seats roughly matching their share of total votes." },
+  { rx: /\bdeterrence\b/i, term: "Deterrence", def: "Preventing an action (like crime or attack) by raising the threat of punishment or retaliation." },
 ];
 
 function getJargonDefs(q, dRef) {
@@ -3129,9 +3187,11 @@ function buildAutoMetaSummary(m) {
 function renderPlainExplainer(q, d, cohort) {
   const who = shortCohortNoun(cohort);
   const whoCap = who.charAt(0).toUpperCase() + who.slice(1);
-  let text = (q && q.plainSummary) ? String(q.plainSummary).trim() : '';
+  const customSummary = (q && q.plainSummary) ? String(q.plainSummary).trim() : '';
+  const plainQ = (q && q.plainQ) ? String(q.plainQ).trim() : '';
+  let verdictText = '';
 
-  if (!text) {
+  if (!customSummary) {
     if (q.consensus) {
       const c = q.consensus;
       const agree = Math.round((c.p_sa || 0) + (c.p_a || 0));
@@ -3140,47 +3200,55 @@ function renderPlainExplainer(q, d, cohort) {
       const sd = Math.round(c.p_sd || 0);
       const u = Math.round(c.p_u || 0);
       if (agree >= 75) {
-        text = `Strong agreement. ${agree}% of ${who} agree (${sa}% strongly), ${disagree}% disagree, and ${u}% are uncertain.`;
+        verdictText = `Strong agreement. ${agree}% of ${who} agree (${sa}% strongly), ${disagree}% disagree, and ${u}% are uncertain.`;
       } else if (disagree >= 75) {
-        text = `Strong disagreement. ${disagree}% of ${who} disagree (${sd}% strongly), ${agree}% agree, and ${u}% are uncertain.`;
+        verdictText = `Strong disagreement. ${disagree}% of ${who} disagree (${sd}% strongly), ${agree}% agree, and ${u}% are uncertain.`;
       } else if (agree >= 55) {
-        text = `Majority agreement, with some dissent. ${agree}% of ${who} agree, ${disagree}% disagree, and ${u}% are uncertain.`;
+        const qualifier = disagree < 5
+          ? (u >= 15 ? 'with notable uncertainty' : 'with little opposition')
+          : 'with some disagreement';
+        verdictText = `Majority agreement, ${qualifier}. ${agree}% of ${who} agree, ${disagree}% disagree, and ${u}% are uncertain.`;
       } else if (disagree >= 55) {
-        text = `Majority disagreement, with some support. ${disagree}% of ${who} disagree, ${agree}% agree, and ${u}% are uncertain.`;
+        const qualifier = agree < 5
+          ? (u >= 15 ? 'with notable uncertainty' : 'with little support')
+          : 'with some support';
+        verdictText = `Majority disagreement, ${qualifier}. ${disagree}% of ${who} disagree, ${agree}% agree, and ${u}% are uncertain.`;
       } else if (u >= 40) {
-        text = `High uncertainty. ${u}% of ${who} are unsure (${agree}% agree, ${disagree}% disagree), so this question stays unsettled.`;
+        verdictText = `High uncertainty. ${u}% of ${who} are unsure (${agree}% agree, ${disagree}% disagree), so this question stays unsettled.`;
       } else {
-        text = `No consensus. ${whoCap} are split: ${agree}% agree, ${disagree}% disagree, and ${u}% are uncertain.`;
+        verdictText = `No consensus. ${whoCap} are split: ${agree}% agree, ${disagree}% disagree, and ${u}% are uncertain.`;
       }
       if (c.w_sa != null && c.w_a != null) {
         const wAgree = Math.round((c.w_sa || 0) + (c.w_a || 0));
         if (Math.abs(wAgree - agree) >= 8) {
-          text += ` Weighting by self-rated confidence moves agreement to ${wAgree}%.`;
+          verdictText += ` Weighting by self-rated confidence moves agreement to ${wAgree}%.`;
         }
       }
     } else if (q.type === 'proviso' && q.proviso) {
       const p = q.proviso;
       const totAg = Math.round((p.p_a || 0) + (p.p_ap || 0));
-      text = `${totAg}% of ${who} agree overall (${Math.round(p.p_a || 0)}% without conditions and ${Math.round(p.p_ap || 0)}% with conditions or caveats). ${Math.round(p.p_d || 0)}% disagree.`;
+      verdictText = `${totAg}% of ${who} agree overall (${Math.round(p.p_a || 0)}% without conditions and ${Math.round(p.p_ap || 0)}% with conditions or caveats). ${Math.round(p.p_d || 0)}% disagree.`;
       if (Array.isArray(q.history) && q.history.length > 1) {
         const first = q.history[0];
         const last = q.history[q.history.length - 1];
-        text += ` Over time, agreement moved from ${first.ag}% (${first.year}) to ${last.ag}% (${last.year}).`;
+        verdictText += ` Over time, agreement moved from ${first.ag}% (${first.year}) to ${last.ag}% (${last.year}).`;
       }
     } else if ((q.type === 'categorical' || (q.options && q.options.length > 0)) && q.options && q.options.length) {
       const pair = getSharePair(q);
-      if (pair) {
-        text = `${pair.pos.pct}% of ${who} chose "${pair.pos.label}", compared with ${pair.neg.pct}% who chose "${pair.neg.label}".`;
+      if (pair && pair.pos && pair.rest) {
+        verdictText = `${pair.pos.pct}% of ${who} chose "${pair.pos.label}", compared with ${pair.rest.pct}% who chose "${pair.rest.label}".`;
       } else {
         const sorted = [...q.options].sort((a, b) => (Number(b.pct) || 0) - (Number(a.pct) || 0));
         const top = sorted[0];
         const second = sorted[1];
-        if (q.multiSelect) {
-          text = `More than one answer was allowed. Top choice: "${top.label}" (${top.pct}%)${second ? `, followed by "${second.label}" (${second.pct}%)` : ''}.`;
-        } else if ((Number(top.pct) || 0) >= 50) {
-          text = `A majority of ${who} (${top.pct}%) chose "${top.label}"${second ? `, ahead of "${second.label}" (${second.pct}%)` : ''}.`;
-        } else {
-          text = `No single choice reached a majority. Most common answer: "${top.label}" (${top.pct}%)${second ? `, followed by "${second.label}" (${second.pct}%)` : ''}.`;
+        if (top) {
+          if (q.multiSelect) {
+            verdictText = `More than one answer was allowed. Top choice: "${top.label}" (${top.pct}%)${second ? `, followed by "${second.label}" (${second.pct}%)` : ''}.`;
+          } else if ((Number(top.pct) || 0) >= 50) {
+            verdictText = `A majority of ${who} (${top.pct}%) chose "${top.label}"${second ? `, ahead of "${second.label}" (${second.pct}%)` : ''}.`;
+          } else {
+            verdictText = `No single choice reached a majority. Most common answer: "${top.label}" (${top.pct}%)${second ? `, followed by "${second.label}" (${second.pct}%)` : ''}.`;
+          }
         }
       }
     } else if (q.type === 'rating' && q.rating) {
@@ -3197,29 +3265,35 @@ function renderPlainExplainer(q, d, cohort) {
         const best = sorted[0];
         const worst = sorted[sorted.length - 1];
         const fmtG = g => meta.isPct ? `${fmtScore(g.mean, max)}%` : `${fmtScore(g.mean, max)}/${fmtScore(max, max)}`;
-        text = `Across ${groupsArr.length} items on a ${fmtTick(min)}–${fmtTick(max)}${unit} scale, "${best.label || best.group}" scores ${isRank ? 'first' : 'highest'} (${fmtG(best)}) and "${worst.label || worst.group}" scores ${isRank ? 'last' : 'lowest'} (${fmtG(worst)}).`;
+        verdictText = `Across ${groupsArr.length} items on a ${fmtTick(min)}–${fmtTick(max)}${unit} scale, "${best.label || best.group}" scores ${isRank ? 'first' : 'highest'} (${fmtG(best)}) and "${worst.label || worst.group}" scores ${isRank ? 'last' : 'lowest'} (${fmtG(worst)}).`;
       } else {
         const meanStr = meta.isPct ? `${fmtScore(r.mean, max)}%` : `${fmtScore(r.mean, max)}/${fmtScore(max, max)}`;
         if (meta.kind === 'unipolar') {
           const pctMax = Math.round(Math.max(0, Math.min(1, (r.mean - min) / (max - min))) * 100);
-          text = `On a ${fmtTick(min)}–${fmtTick(max)}${unit} scale, the average score is ${meanStr} (${pctMax}% of the maximum).`;
+          verdictText = `On a ${fmtTick(min)}–${fmtTick(max)}${unit} scale, the average score is ${meanStr} (${pctMax}% of the maximum).`;
         } else {
           const norm = Math.max(0, Math.min(1, (r.mean - min) / (max - min)));
           const side = norm >= 0.57 ? 'above the midpoint' : (norm <= 0.43 ? 'below the midpoint' : 'near the midpoint');
-          text = `On a ${fmtTick(min)}–${fmtTick(max)}${unit} scale (midpoint ${fmtTick(mid)}), the average score is ${meanStr}, which sits ${side}.`;
+          verdictText = `On a ${fmtTick(min)}–${fmtTick(max)}${unit} scale (midpoint ${fmtTick(mid)}), the average score is ${meanStr}, which sits ${side}.`;
         }
       }
     } else if (q.type === 'open') {
       const qc = getQuoteCount(q);
-      text = qc > 0
+      verdictText = qc > 0
         ? `This question used open answers with no fixed vote choices. Open the ${qc} expert comments below to read the views.`
         : 'This question used open answers with no fixed vote choices.';
     }
   }
 
   const gloss = renderJargonOnly(q, d);
-  if (!text && !gloss) return '';
-  return `<div class="plain-explainer">${text ? `<strong>In plain English:</strong> ${escapeHtml(text)}` : ''}${gloss}</div>`;
+  if (customSummary) {
+    return `<div class="plain-explainer"><strong>In plain English:</strong> ${escapeHtml(customSummary)}${gloss}</div>`;
+  }
+  if (plainQ) {
+    return `<div class="plain-explainer"><div><strong>In plain English:</strong> ${escapeHtml(plainQ)}</div>${verdictText ? `<div class="plain-result"><strong>Result:</strong> ${escapeHtml(verdictText)}</div>` : ''}${gloss}</div>`;
+  }
+  if (!verdictText && !gloss) return '';
+  return `<div class="plain-explainer">${verdictText ? `<strong>In plain English:</strong> ${escapeHtml(verdictText)}` : ''}${gloss}</div>`;
 }
 
 function renderMeta(q, cohort, dRef = null) {
@@ -3240,7 +3314,7 @@ function renderMeta(q, cohort, dRef = null) {
   const unit = m.unit || '';
   const fmtV = v => {
     const n = Number(v);
-    if (m.fmt === 'pct') return `${n > 0 ? '+' : ''}${n.toFixed(1)}%`;
+    if (m.fmt === 'pct') return `${n > 0 && !m.noPlus ? '+' : ''}${n.toFixed(1)}%`;
     if (isLog) return n.toFixed(2);
     return `${n > 0 && !m.noPlus ? '+' : ''}${n.toFixed(2)}${unit}`;
   };
@@ -3275,7 +3349,13 @@ function renderMeta(q, cohort, dRef = null) {
     </div>`;
   }).join('');
 
-  const nullLabel = isLog ? '1.0 (No effect)' : (m.fmt === 'pct' ? '0% (No effect)' : '0 (No effect)');
+  const nullLabel = m.nullLabel
+    ? String(m.nullLabel)
+    : (isLog && Math.abs(nullVal - 1) < 1e-9
+      ? '1.0 (No effect)'
+      : (Math.abs(nullVal) < 1e-9
+        ? (m.fmt === 'pct' ? '0% (No effect)' : '0 (No effect)')
+        : `${fmtV(nullVal)} (Ref)`));
   const chips = [
     m.studies ? `<span class="meta-chip">${escapeHtml(m.studies)}</span>` : '',
     m.design ? `<span class="meta-chip">Design: ${escapeHtml(m.design)}</span>` : '',
@@ -3288,6 +3368,10 @@ function renderMeta(q, cohort, dRef = null) {
   const plainBoxHtml = (plainText || glossHtml)
     ? `<div class="meta-plain-box">${plainText ? `<strong>In plain English:</strong> ${escapeHtml(plainText)}` : ''}${glossHtml}</div>`
     : '';
+
+  const showStartTick = nullX > 20;
+  const showEndTick = nullX < 80;
+  const nullEdgeCls = nullX <= 12 ? ' is-start' : (nullX >= 88 ? ' is-end' : '');
 
   return `<div class="meta-wrap">
     <div class="meta-axis-head">
@@ -3302,9 +3386,9 @@ function renderMeta(q, cohort, dRef = null) {
     <div class="meta-ticks">
       <span></span>
       <div class="meta-ticks-bar">
-        <span class="meta-tick-lbl is-start">${escapeHtml(fmtV(minV))}</span>
-        <span class="meta-tick-lbl is-null-lbl" style="left:${nullX.toFixed(1)}%">${escapeHtml(nullLabel)}</span>
-        <span class="meta-tick-lbl is-end">${escapeHtml(fmtV(maxV))}</span>
+        ${showStartTick ? `<span class="meta-tick-lbl is-start">${escapeHtml(fmtV(minV))}</span>` : ''}
+        <span class="meta-tick-lbl is-null-lbl${nullEdgeCls}" style="left:${nullX.toFixed(1)}%">${escapeHtml(nullLabel)}</span>
+        ${showEndTick ? `<span class="meta-tick-lbl is-end">${escapeHtml(fmtV(maxV))}</span>` : ''}
       </div>
       <span></span>
     </div>
@@ -3427,16 +3511,13 @@ let quotesOnly = false;
 let perPage = 30;
 let showCount = 30;
 let displayOrder = [];
-let globalCollapseMode = 'auto';
+let globalCollapseMode = 'expanded';
 const cardCollapseOverrides = new Map();
 
 function isCardCollapsed(d, highlightSlug, matchCount) {
   if (highlightSlug && d._slug === highlightSlug) return false;
   if (cardCollapseOverrides.has(d._slug)) return cardCollapseOverrides.get(d._slug);
-  if (globalCollapseMode === 'collapsed') return true;
-  if (globalCollapseMode === 'expanded') return false;
-  if (matchCount <= 3) return false;
-  return (d.questions && d.questions.length >= 6);
+  return globalCollapseMode === 'collapsed';
 }
 
 function syncToggleAllBtn() {
@@ -3566,7 +3647,7 @@ function getFiltered() {
         d.cohort || '',
         d.source || '',
         (d.topics || []).join(' '),
-        ...d.questions.map(q => (q.label || '') + ' ' + (q.text || '') + ' ' + (q.plainSummary || '') + ' ' + (q.evidence ? q.evidence.metric + ' ' + q.evidence.summary : '')),
+        ...d.questions.map(q => (q.label || '') + ' ' + (q.text || '') + ' ' + (q.plainQ || '') + ' ' + (q.plainSummary || '') + ' ' + (q.evidence ? q.evidence.metric + ' ' + q.evidence.summary : '')),
         ...d.questions.flatMap(q => (q.options || []).map(o => o.label)),
         ...d.questions.flatMap(q => (q.rating && Array.isArray(q.rating.groups)) ? q.rating.groups.map(g => g.label || g.group || '') : []),
         ...d.questions.map(q => q.meta ? ((q.meta.verdict || '') + ' ' + (q.meta.metric || '') + ' ' + (q.meta.plainSummary || '') + ' ' + (q.meta.rows || []).map(r => r.label).join(' ')) : ''),

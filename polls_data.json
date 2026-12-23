@@ -135444,7 +135444,8 @@
               "dir": "bad",
               "valText": "71% false-positive rate"
             }
-          ]
+          ],
+          "nullLabel": "0.05 (Chance)"
         },
         "quotes": []
       },
@@ -137495,7 +137496,9 @@
               "dir": "neutral",
               "valText": "90.5% [80.6, 95.7]"
             }
-          ]
+          ],
+          "nullLabel": "86.4% (Clinicians)",
+          "noPlus": true
         },
         "quotes": []
       }
@@ -138867,7 +138870,8 @@
               "dir": "neutral",
               "valText": "2.3–4.5°C (robust 66%)"
             }
-          ]
+          ],
+          "nullLabel": "3.0°C (Classic midpoint)"
         },
         "quotes": []
       }
@@ -138920,7 +138924,9 @@
               "dir": "good",
               "valText": "69% (point)"
             }
-          ]
+          ],
+          "nullLabel": "50% (Equal split)",
+          "noPlus": true
         },
         "quotes": []
       }
