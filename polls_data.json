@@ -127001,5 +127001,3356 @@
         "quotes": []
       }
     ]
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2685008/",
+    "title": "How Many Scientists Fabricate and Falsify Research? Meta-Analysis of Misconduct Surveys",
+    "panel": "Biomedical Research Integrity Surveys",
+    "source": "Fanelli (2009, PLOS ONE, 21 Surveys Systematic Review / 18 Meta-Analyzed)",
+    "discipline": "Biology, Neuroscience & Bioethics",
+    "topic": "Research Integrity",
+    "topics": [
+      "Biomedicine",
+      "Misconduct",
+      "Meta-Analysis",
+      "QRPs"
+    ],
+    "date": "May 29, 2009",
+    "cohort": "biomedical researchers & journal corresponding authors",
+    "sourceType": "academic",
+    "questions": [
+      {
+        "label": "Pooled Prevalence · Self-Admitted vs. Colleague-Observed Misconduct & QRPs",
+        "text": "First meta-analysis standardizing 18 scientist/biomedical surveys on behaviors distorting scientific knowledge (fabrication, falsification, data cooking; excluding plagiarism). Self-reports yield lower rates than colleague observations, especially for mail surveys or explicit \"fabrication\" wording.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 18,
+        "options": [
+          {
+            "label": "Observed colleagues committing other QRPs (upper bound)",
+            "pct": 72
+          },
+          {
+            "label": "Self-admitted other questionable research practices (upper bound)",
+            "pct": 33.7
+          },
+          {
+            "label": "Observed colleagues fabricating/falsifying data (k=12; CI 9.91–19.72%)",
+            "pct": 14.1
+          },
+          {
+            "label": "Self-admitted fabricating/falsifying/modifying data (k=7; CI 0.86–4.45%)",
+            "pct": 2
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3202014/",
+    "title": "Honorary and Ghost Authorship in Six Leading High-Impact Biomedical Journals",
+    "panel": "Biomedical Research Integrity Surveys",
+    "source": "Wislar et al. (2011, BMJ, N = 630 Corresponding Authors)",
+    "discipline": "Biology, Neuroscience & Bioethics",
+    "topic": "Research Integrity",
+    "topics": [
+      "Biomedicine",
+      "Authorship",
+      "ICMJE",
+      "Publishing Ethics"
+    ],
+    "date": "October 25, 2011",
+    "cohort": "biomedical researchers & journal corresponding authors",
+    "sourceType": "academic",
+    "questions": [
+      {
+        "label": "ICMJE Non-Compliance · Honorary & Ghost Authorship Prevalence (N = 630/896, 70.3%)",
+        "text": "Cross-sectional survey of corresponding authors in Annals of Internal Medicine, JAMA, Lancet, Nature Medicine, NEJM, and PLoS Medicine. Combined inappropriate authorship declined from 29.2% (1996) to 21.0% (2008, p = 0.004), driven by falling ghost authorship (11.5% -> 7.9%, p = 0.023).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 630,
+        "options": [
+          {
+            "label": "Honorary authorship — Original research articles",
+            "pct": 25
+          },
+          {
+            "label": "Any honorary and/or ghost authorship (CI 18.0–24.3%)",
+            "pct": 21
+          },
+          {
+            "label": "Honorary authorship — Overall (96/545; journal range 12.2–29.3%)",
+            "pct": 17.6
+          },
+          {
+            "label": "Honorary authorship — Review articles",
+            "pct": 15
+          },
+          {
+            "label": "Ghost authorship — Original research articles",
+            "pct": 11.9
+          },
+          {
+            "label": "Honorary authorship — Editorials / opinion",
+            "pct": 11.2
+          },
+          {
+            "label": "Ghost authorship — Overall (49/622; journal range 2.1–11.0%)",
+            "pct": 7.9
+          },
+          {
+            "label": "Ghost authorship — Review articles (editorials: 5.3%)",
+            "pct": 6
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://carolynstein.github.io/files/papers/alphafold.pdf",
+    "title": "AlphaFold2 and Experimental Structural Biology: Complement or Substitute?",
+    "panel": "Structural Biologists & Biochemists",
+    "source": "Hill & Stein (Oct 2026, Northwestern / UC Berkeley, N = 427 PIs & 181,365 PDB Structures)",
+    "discipline": "Biology, Neuroscience & Bioethics",
+    "topic": "Biochemistry & Structural Biology",
+    "topics": [
+      "Biochemistry",
+      "AlphaFold",
+      "Structural Biology",
+      "AI in Science"
+    ],
+    "date": "October 1, 2026",
+    "cohort": "experimental structural biology PIs (N = 427) & metabolomics biochemists",
+    "sourceType": "academic",
+    "questions": [
+      {
+        "label": "Do You Trust AlphaFold2 Enough to Skip Experimental Validation? (N = 427 PIs)",
+        "text": "Active PDB-depositing structural biology PIs surveyed on whether AlphaFold2 predictions eliminate wet-lab structure determination. 71% never or usually do not skip validation, while only 6% trust AlphaFold2 always/mostly.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 427,
+        "options": [
+          {
+            "label": "Never or usually do NOT trust enough to skip validation (29% + 42%)",
+            "pct": 71
+          },
+          {
+            "label": "Neutral / shifted focus to proteins AI predicts poorly (52% pivoted)",
+            "pct": 52
+          },
+          {
+            "label": "Disagree AlphaFold2 caused pivot to hard targets",
+            "pct": 22
+          },
+          {
+            "label": "Trust AlphaFold2 always or most of the time to skip wet-lab",
+            "pct": 6
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Empirical PDB Output · Did AI Replace Experimental Biochemistry?",
+        "text": "How did experimental 3D structure solving change after AlphaFold2 released nearly every known protein prediction in 2021?",
+        "type": "evidence",
+        "total": 427,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "181,365 PDB Structures + N = 427 PIs",
+          "scoreText": "+13% structures/yr (6.8 -> 7.7) · +23–31% dark proteins",
+          "verdict": "Strong Complement, Not Substitute",
+          "tone": "strong-agree",
+          "summary": "AlphaFold templates jumped >60% in novel X-ray molecular replacement, shrinking the MR gap from 35pp to <10pp while shifting basic research onto unsolved proteins.",
+          "metaRight": "Hill & Stein 2026 · N = 427"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5192046/",
+    "title": "Computational & Analytical Workflows in Metabolomics: International Community Survey",
+    "panel": "Structural Biologists & Biochemists",
+    "source": "Weber et al. (2017, Metabolomics, N = 71 Biochemists)",
+    "discipline": "Biology, Neuroscience & Bioethics",
+    "topic": "Biochemistry & Metabolomics",
+    "topics": [
+      "Biochemistry",
+      "Metabolomics",
+      "Open Data",
+      "Bioinformatics"
+    ],
+    "date": "January 11, 2017",
+    "cohort": "experimental structural biology PIs (N = 427) & metabolomics biochemists",
+    "sourceType": "academic",
+    "questions": [
+      {
+        "label": "Platforms, Workflow Bottlenecks & Open-Source Adoption (N = 71)",
+        "text": "59-question community survey of metabolomics researchers (80% academic, 61% combined wet+dry lab). Open repository deposits rose steeply from 7% (2014) to 41% (2016), while 99% (51% yes, 48% possibly) are open to harmonized Galaxy workflows.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 71,
+        "options": [
+          {
+            "label": "Would/possibly adopt harmonized Galaxy workflows (51% + 48%)",
+            "pct": 99
+          },
+          {
+            "label": "Use open-source LC-MS software (XCMS 70%, mzMine 26%)",
+            "pct": 84
+          },
+          {
+            "label": "Analytical platform: LC-MS (GC-MS 30%, NMR 26%, DIMS 16%)",
+            "pct": 83
+          },
+          {
+            "label": "Top bottleneck: Data processing & statistical analysis",
+            "pct": 68
+          },
+          {
+            "label": "Anticipate data access / anonymization limits",
+            "pct": 63
+          },
+          {
+            "label": "Lack dedicated bioinformatics support",
+            "pct": 51
+          },
+          {
+            "label": "Bottleneck: Data curation & annotation",
+            "pct": 45
+          },
+          {
+            "label": "Deposit data in open repositories (up from 7% in 2014)",
+            "pct": 41
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10850029/",
+    "title": "MISEV2023: Global Biophysics & Characterization Consensus for Extracellular Vesicles",
+    "panel": "Biophysics & Bioimaging Consortia (MISEV / ITRUSST)",
+    "source": "Welsh et al. / ISEV (2024, J. Extracellular Vesicles, N = 998–1,000+)",
+    "discipline": "Biology, Neuroscience & Bioethics",
+    "topic": "Biophysics & Cell Biology",
+    "topics": [
+      "Biophysics",
+      "Extracellular Vesicles",
+      "Standards",
+      "Characterization"
+    ],
+    "date": "February 7, 2024",
+    "cohort": "extracellular-vesicle biophysicists (N ≈ 1,000) & ultrasound safety experts",
+    "sourceType": "academic",
+    "questions": [
+      {
+        "label": "Section 1 · Introduction to ISEV & MISEV2023 Scope (N = 998)",
+        "text": "Respondents rated complete agreement, mostly agree, disagree, or no opinion on the overall scope and rigor framework of MISEV2023.",
+        "type": "consensus",
+        "consensus": {
+          "sa": 891,
+          "a": 107,
+          "u": 0,
+          "d": 0,
+          "sd": 0,
+          "no": 0,
+          "p_sa": 89.3,
+          "p_a": 10.7,
+          "p_u": 0,
+          "p_d": 0,
+          "p_sd": 0,
+          "p_no": 0,
+          "total": 998,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Section 2 · EV Nomenclature (Avoiding Loose \"Exosome\" Labels)",
+        "text": "Agreement with retaining lipid-bilayer vesicle definition (including engineered EVs) and favoring operational EV subtypes over unverified biogenesis terms.",
+        "type": "consensus",
+        "consensus": {
+          "sa": 793,
+          "a": 199,
+          "u": 0,
+          "d": 4,
+          "sd": 0,
+          "no": 2,
+          "p_sa": 79.5,
+          "p_a": 19.9,
+          "p_u": 0,
+          "p_d": 0.4,
+          "p_sd": 0,
+          "p_no": 0.2,
+          "total": 998,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Section 5 · EV Biophysical Characterization Standards",
+        "text": "Agreement on minimum reporting for vesicle quantification, protein markers, single-particle biophysics, and imaging.",
+        "type": "consensus",
+        "consensus": {
+          "sa": 722,
+          "a": 269,
+          "u": 0,
+          "d": 3,
+          "sd": 0,
+          "no": 4,
+          "p_sa": 72.3,
+          "p_a": 27,
+          "p_u": 0,
+          "p_d": 0.3,
+          "p_sd": 0,
+          "p_no": 0.4,
+          "total": 998,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Section 7 · EV Release & Cellular Uptake Functional Assays",
+        "text": "Lowest agreement across the 7 MISEV2023 sections (still 93.9% agree; 5.8% no opinion), reflecting greater methodological uncertainty in uptake assays. Other sections: Pre-processing 98.9%, Separation 99.2%, Technique Reporting 98.1%.",
+        "type": "consensus",
+        "consensus": {
+          "sa": 694,
+          "a": 243,
+          "u": 0,
+          "d": 3,
+          "sd": 0,
+          "no": 58,
+          "p_sa": 69.6,
+          "p_a": 24.3,
+          "p_u": 0,
+          "p_d": 0.3,
+          "p_sd": 0,
+          "p_no": 5.8,
+          "total": 998,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12644226/",
+    "title": "ITRUSST Consensus on Biophysical Safety Thresholds for Transcranial Ultrasonic Stimulation",
+    "panel": "Biophysics & Bioimaging Consortia (MISEV / ITRUSST)",
+    "source": "Aubry et al. / ITRUSST (2025, Brain Stimulation)",
+    "discipline": "Biology, Neuroscience & Bioethics",
+    "topic": "Biophysics & Neurostimulation",
+    "topics": [
+      "Biophysics",
+      "Ultrasound",
+      "Safety Standards",
+      "Brain Stimulation"
+    ],
+    "date": "October 1, 2025",
+    "cohort": "extracellular-vesicle biophysicists (N ≈ 1,000) & ultrasound safety experts",
+    "sourceType": "academic",
+    "questions": [
+      {
+        "label": "Mechanical Bioeffects · Non-Significant Cavitation Risk Threshold",
+        "text": "Below what Mechanical Index (MI / MItc) is transcranial ultrasonic stimulation considered biophysically non-significant risk?",
+        "type": "evidence",
+        "total": 1,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "ITRUSST Table 1 · Cavitation Threshold",
+          "scoreText": "MI ≤ 1.9 or MItc ≤ 1.9",
+          "verdict": "Non-Significant Risk Standard",
+          "tone": "strong-agree",
+          "summary": "Establishes non-significant risk floor (not a hard damage cliff); requires selecting MI or transcranial MItc matched to pulse configuration.",
+          "metaRight": "Brain Stimul. 2025"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Thermal Bioeffects · Rise, Dose (CEM43) & TI Exposure Caps",
+        "text": "What thermal thresholds define biophysically safe transcranial ultrasound exposure across brain, skull, and skin?",
+        "type": "evidence",
+        "total": 1,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Table 1 Thermal Dose & Duration Caps",
+          "scoreText": "ΔT ≤ 2°C (≤39°C) · ≤2 CEM43 brain",
+          "verdict": "Tiered Thermal Safety Matrix",
+          "tone": "strong-agree",
+          "summary": "Caps ≤16 CEM43 bone, ≤21 CEM43 skin; TI limits step down from 80 min (1.5<TI≤2.0) to 40 min (2–2.5), 10 min (2.5–3), 160 s (3–4), 40 s (4–5), 10 s (5–6).",
+          "metaRight": "ITRUSST Consensus 2025"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10869216/",
+    "title": "EHRA Physician Survey on Controversial Atrial Fibrillation Management & Ablation",
+    "panel": "European Cardiologists (EHRA / ESC)",
+    "source": "Guerra et al. (2024, Europace, N = 181 Cardiologists / EPs)",
+    "discipline": "Medicine, Health & Nutrition",
+    "topic": "Cardiology & Electrophysiology",
+    "topics": [
+      "Cardiology",
+      "Atrial Fibrillation",
+      "Ablation",
+      "EHRA"
+    ],
+    "date": "February 1, 2024",
+    "cohort": "European cardiologists & electrophysiologists (EHRA, N = 181–184)",
+    "sourceType": "practitioner",
+    "questions": [
+      {
+        "label": "Clinical Practice & First-Line Ablation Preferences (N = 181, 36 Countries)",
+        "text": "European Heart Rhythm Association survey (61% university hospitals, mean 15 ± 9 yrs treating AF). Only 36% have access to all guideline-recommended AF services; lifestyle-modification program access is 42% (OSAS screening 36%, exercise 21%, nurse education 20%, nutritionist 18%).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 181,
+        "options": [
+          {
+            "label": "DOACs as preferred antithrombotic agent",
+            "pct": 97
+          },
+          {
+            "label": "Rhythm control — symptomatic paroxysmal AF",
+            "pct": 97
+          },
+          {
+            "label": "Rhythm control — low-recurrence persistent AF",
+            "pct": 90
+          },
+          {
+            "label": "Rhythm control — asymptomatic paroxysmal AF",
+            "pct": 77
+          },
+          {
+            "label": "Rhythm control — high-recurrence persistent AF (permanent: 20%)",
+            "pct": 72
+          },
+          {
+            "label": "First-line catheter ablation — symptomatic paroxysmal AF",
+            "pct": 69
+          },
+          {
+            "label": "Persistent AF ablation: PVI-only (vs. 32% extra lesions)",
+            "pct": 68
+          },
+          {
+            "label": "First-line ablation — persistent AF w/ atrial disease (regardless sx: 15%)",
+            "pct": 57
+          },
+          {
+            "label": "Regular high-risk AF screening at center",
+            "pct": 57
+          },
+          {
+            "label": "Access to structured lifestyle-modification programs",
+            "pct": 42
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9935001/",
+    "title": "EHRA Physician Survey on Conduction System Pacing (HBP & LBBAP) Across 31 Countries",
+    "panel": "European Cardiologists (EHRA / ESC)",
+    "source": "Kircanski et al. (2023, Europace, N = 184 Cardiologists)",
+    "discipline": "Medicine, Health & Nutrition",
+    "topic": "Cardiology & Electrophysiology",
+    "topics": [
+      "Cardiology",
+      "Pacemakers",
+      "CSP",
+      "LBBAP"
+    ],
+    "date": "February 16, 2023",
+    "cohort": "European cardiologists & electrophysiologists (EHRA, N = 181–184)",
+    "sourceType": "practitioner",
+    "questions": [
+      {
+        "label": "Adoption of Conduction System Pacing & Primary Barriers (N = 184, 31 Countries)",
+        "text": "Respondents averaged 12.3 ± 8 yrs device-implantation experience (69.6% university hospitals; 90.6 ± 8.8% average completion per item). CSP is preferred for bradycardia, while biventricular (BiV) pacing remains preferred for CRT with LBBB.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 184,
+        "options": [
+          {
+            "label": "Cite lack of training as main barrier to CSP adoption",
+            "pct": 75
+          },
+          {
+            "label": "Already implant CSP (46.7% both HBP+LBBAP, 12.0% LBBAP, 4.9% HBP)",
+            "pct": 63.6
+          },
+          {
+            "label": "Doubt CSP clinical usefulness / benefit",
+            "pct": 4.4
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7365446/",
+    "title": "Running Footwear Features & Midsole Hardness: 3-Round Expert Delphi",
+    "panel": "Running & Endurance Science Panels",
+    "source": "Honert, Mohr, Lam & Nigg (2020, PLOS ONE, N = 29 R1 / 24 R3 Experts)",
+    "discipline": "Medicine, Health & Nutrition",
+    "topic": "Running Science",
+    "topics": [
+      "Running",
+      "Biomechanics",
+      "Footwear",
+      "Super Shoes"
+    ],
+    "date": "July 16, 2020",
+    "cohort": "running biomechanics & endurance scientists",
+    "sourceType": "academic",
+    "questions": [
+      {
+        "label": "Table 4 · Consensus on Important Running Shoe Features (N = 29 R1 / 24 R3)",
+        "text": "Academics, industry footwear engineers, clinicians, and coaches voted on 20 shoe design features. Toe spring flipped from rejected in R1 (66%) to 92% consensus in R3 after re-nomination. Rejected features (<75%): heel counter, medial post, midfoot stiffness, upper elasticity (72%), insole (69%), lacing (68%), rocker (59%), heel flares (55%), forefoot flares (45%).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 29,
+        "options": [
+          {
+            "label": "Shoe mass (High-caliber target <175g: 72%)",
+            "pct": 100
+          },
+          {
+            "label": "Upper breathability (High preferred across all levels: 100%)",
+            "pct": 97
+          },
+          {
+            "label": "Forefoot midsole hardness (optimal value: NO consensus)",
+            "pct": 93
+          },
+          {
+            "label": "Rearfoot midsole hardness (optimal value: NO consensus)",
+            "pct": 93
+          },
+          {
+            "label": "Toe spring (Round 3 re-vote; R1 was 66%)",
+            "pct": 92
+          },
+          {
+            "label": "Heel stack height",
+            "pct": 90
+          },
+          {
+            "label": "Midsole thickness",
+            "pct": 86
+          },
+          {
+            "label": "Forefoot bending stiffness (Novice Low 64%, Rec Med 100%, Elite High 84%)",
+            "pct": 83
+          },
+          {
+            "label": "Outsole traction",
+            "pct": 83
+          },
+          {
+            "label": "Heel-to-toe drop & torsional stiffness (tied)",
+            "pct": 79
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table 5 Surprise · Midsole Hardness Non-Consensus",
+        "text": "Do running footwear experts agree on optimal rearfoot/forefoot midsole hardness for novice, recreational, or elite runners?",
+        "type": "evidence",
+        "total": 24,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Optimal Cushioning Softness",
+          "scoreText": "Most common answer: \"I don’t know\"",
+          "verdict": "No Expert Consensus",
+          "tone": "mixed",
+          "summary": "Despite rating midsole hardness 93% important, experts reached zero consensus on optimal values at any runner level—citing unknown feature function (4/10).",
+          "metaRight": "PLOS ONE 2020 · N = 24 R3"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9794057/",
+    "title": "FENDLE Delphi: Determinants of Endurance Running Performance (26 Consensus Factors)",
+    "panel": "Running & Endurance Science Panels",
+    "source": "Konopka et al. (2022, PLOS ONE, N = 27 R1 / 18 R2–3 Experts)",
+    "discipline": "Medicine, Health & Nutrition",
+    "topic": "Running Science",
+    "topics": [
+      "Running",
+      "Endurance",
+      "VO2max",
+      "Exercise Physiology"
+    ],
+    "date": "December 28, 2022",
+    "cohort": "running biomechanics & endurance scientists",
+    "sourceType": "academic",
+    "questions": [
+      {
+        "label": "Top Consensus Determinants of Endurance Performance (Filtered from 120 Candidates)",
+        "text": "3-round Delphi of international endurance scientists & coaches (median 20 yrs experience) narrowing 120 physiological, hormonal, nutritional, and psychological factors down to 26 consensus determinants.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 18,
+        "options": [
+          {
+            "label": "Carbohydrate metabolism, glycolysis capacity & RBC count (tied)",
+            "pct": 100
+          },
+          {
+            "label": "VO2max, iron deficiency, muscle fibre type (1 vs 2a/x), testosterone, motivation & sleep",
+            "pct": 94.4
+          },
+          {
+            "label": "Running economy, lactate threshold, fat metabolism, mitochondria, H+ buffering & overreaching",
+            "pct": 88.9
+          },
+          {
+            "label": "Skeletal muscle healing & stress resistance (tied ~88.8–88.9%)",
+            "pct": 88.8
+          },
+          {
+            "label": "Erythropoietin (EPO)",
+            "pct": 83.3
+          },
+          {
+            "label": "Cortisol, hydration/electrolytes, stress fracture risk & fatigue level",
+            "pct": 77.8
+          },
+          {
+            "label": "Vitamin D deficiency & self-confidence",
+            "pct": 72.2
+          },
+          {
+            "label": "Recovery speed",
+            "pct": 66.7
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11874359/",
+    "title": "AMSSM Runner Health Consortium Modified Delphi: Standardized Endurance Injury Surveillance",
+    "panel": "Running & Endurance Science Panels",
+    "source": "Tenforde et al. (2025, BJSM, N = 28 Sports Medicine & Running Experts)",
+    "discipline": "Medicine, Health & Nutrition",
+    "topic": "Running Science",
+    "topics": [
+      "Running",
+      "Sports Medicine",
+      "Injury Surveillance",
+      "Para Athletes"
+    ],
+    "date": "February 26, 2025",
+    "cohort": "running biomechanics & endurance scientists",
+    "sourceType": "academic",
+    "questions": [
+      {
+        "label": "Consensus Injury Definition & Surveillance Item Retention",
+        "text": "How should prospective running studies define a reportable running-related injury and what risk domains must surveys track?",
+        "type": "evidence",
+        "total": 28,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "3 Rounds (100% R1, 96% R2–3 · ≥80% cutoff)",
+          "scoreText": "117 Retained Items (107 voted + 10 core)",
+          "verdict": "Standardized Injury Definition",
+          "tone": "strong-agree",
+          "summary": "Defines injury as running/Para musculoskeletal pain modifying training ≥7 days or 3 consecutive sessions; spans diet/LEA, shoes, mental health & prior injury.",
+          "metaRight": "BJSM 2025 · N = 28 experts"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Round-by-Round Consensus Item Acceptance (124 Initial Items)",
+        "text": "Items rated on clarity, relevance, and importance (≥80% on all three required for inclusion). Two accepted items were removed for redundancy; 18 failed consensus in R3.",
+        "type": "categorical",
+        "total": 124,
+        "options": [
+          {
+            "label": "Accepted in Round 1 (53 items)",
+            "pct": 42.7
+          },
+          {
+            "label": "Accepted in Round 2 (34 items)",
+            "pct": 27.4
+          },
+          {
+            "label": "Accepted in Round 3 (22 items)",
+            "pct": 17.7
+          },
+          {
+            "label": "Did not achieve consensus in R3 / removed (15 items net)",
+            "pct": 12.1
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12971900/",
+    "title": "Ketogenic Metabolic Therapy for Serious Mental Illness: Modified Delphi Consensus",
+    "panel": "Clinical & Medical Nutrition Delphis",
+    "source": "Ede et al. (2026, Frontiers in Nutrition, N = 47 Clinicians & Researchers)",
+    "discipline": "Medicine, Health & Nutrition",
+    "topic": "Clinical Nutrition & Psychiatry",
+    "topics": [
+      "Nutrition",
+      "Ketogenic Diet",
+      "Mental Illness",
+      "Metabolic Psychiatry"
+    ],
+    "date": "February 24, 2026",
+    "cohort": "clinical nutritionists, physicians & medical educators",
+    "sourceType": "practitioner",
+    "questions": [
+      {
+        "label": "S3 · Ketogenic Therapy Shows Promise in Treating Serious Mental Illness",
+        "text": "4-point Likert consensus rating across 47 clinicians and metabolic-psychiatry researchers (Table 1).",
+        "type": "consensus",
+        "consensus": {
+          "sa": 39,
+          "a": 8,
+          "u": 0,
+          "d": 0,
+          "sd": 0,
+          "no": 0,
+          "p_sa": 83,
+          "p_a": 17,
+          "p_u": 0,
+          "p_d": 0,
+          "p_sd": 0,
+          "p_no": 0,
+          "total": 47,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "S17 · Clinically Relevant Ketosis Starts at Serum BHB ≥ 0.5 mmol/L",
+        "text": "100% agreement on minimum threshold; S18 finds 95.7% (46.8% SA, 48.9% TA) report greatest psychiatric gains around ≥1.0 mmol/L BHB.",
+        "type": "consensus",
+        "consensus": {
+          "sa": 16,
+          "a": 31,
+          "u": 0,
+          "d": 0,
+          "sd": 0,
+          "no": 0,
+          "p_sa": 34,
+          "p_a": 66,
+          "p_u": 0,
+          "p_d": 0,
+          "p_sd": 0,
+          "p_no": 0,
+          "total": 47,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "S7 · May Benefit SMI Patients Even Without Peripheral Metabolic Dysfunction",
+        "text": "Patients without obesity/diabetes may still have brain metabolic dysfunction benefiting from nutritional ketosis.",
+        "type": "consensus",
+        "consensus": {
+          "sa": 18,
+          "a": 24,
+          "u": 0,
+          "d": 5,
+          "sd": 0,
+          "no": 0,
+          "p_sa": 38.3,
+          "p_a": 51.1,
+          "p_u": 0,
+          "p_d": 10.6,
+          "p_sd": 0,
+          "p_no": 0,
+          "total": 47,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "S15 · Offer as Adjunct to First-Line Psychiatric Treatment",
+        "text": "Should clinicians offer ketogenic metabolic therapy alongside standard first-line treatment rather than replacing it?",
+        "type": "consensus",
+        "consensus": {
+          "sa": 15,
+          "a": 30,
+          "u": 0,
+          "d": 2,
+          "sd": 0,
+          "no": 0,
+          "p_sa": 31.9,
+          "p_a": 63.8,
+          "p_u": 0,
+          "p_d": 4.3,
+          "p_sd": 0,
+          "p_no": 0,
+          "total": 47,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "S24 · Regular Serum Lab Panel & BHB Monitoring Required",
+        "text": "CBC, CMP, fasting lipids, insulin, vitamin B12, vitamin D, and carnitine should be regularly monitored (100% agree; 91.5% endorse trained dietitian + prescribing clinician team).",
+        "type": "consensus",
+        "consensus": {
+          "sa": 37,
+          "a": 10,
+          "u": 0,
+          "d": 0,
+          "sd": 0,
+          "no": 0,
+          "p_sa": 78.7,
+          "p_a": 21.3,
+          "p_u": 0,
+          "p_d": 0,
+          "p_sd": 0,
+          "p_no": 0,
+          "total": 47,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11221290/",
+    "title": "Medical Nutrition Competencies & Physician Roles: 3-Round Delphi (AU / NZ / UK)",
+    "panel": "Clinical & Medical Nutrition Delphis",
+    "source": "Lepre et al. (2024, BMJ Nutrition, Prevention & Health, N = 52 R1 / 47 R3)",
+    "discipline": "Medicine, Health & Nutrition",
+    "topic": "Medical Nutrition Education",
+    "topics": [
+      "Nutrition",
+      "Medical Education",
+      "Dietitians",
+      "Delphi"
+    ],
+    "date": "May 17, 2024",
+    "cohort": "clinical nutritionists, physicians & medical educators",
+    "sourceType": "practitioner",
+    "questions": [
+      {
+        "label": "Table 3 · Rank #1 Role of Physicians in Nutrition Care (n = 47 R3 + 27 Users)",
+        "text": "Doctors (35.4%), dietitians (37.5%), and health-professions educators (25.0%) across Australia (63.2%), New Zealand (26.3%), and UK (10.5%) ranked 6 physician nutrition roles (1 = highest priority, 6 = lowest).",
+        "type": "categorical",
+        "total": 47,
+        "options": [
+          {
+            "label": "Coordinate & refer to dietitian — Ranked #1 (mean 1.53/6)",
+            "pct": 65.9
+          },
+          {
+            "label": "Provide person-centred care — Ranked #1 (mean 2.70/6)",
+            "pct": 22.7
+          },
+          {
+            "label": "Assess/brief advice (mean 2.62) & Educate (mean 3.51) — #1 share",
+            "pct": 11.4
+          },
+          {
+            "label": "Doctor as main nutrition provider — Ranked #1 (mean 5.13/6)",
+            "pct": 0
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Rejection of \"Not a Doctor’s Role\" & Best Stage to Teach Nutrition",
+        "text": "Do clinicians treat nutrition as outside medical scope, and when should nutrition be taught?",
+        "type": "evidence",
+        "total": 47,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Table 3 & Table 4 Mean Ranks (1–6)",
+          "scoreText": "72.7% rank \"not a role\" dead last · 77.1% Med School #1",
+          "verdict": "Integrate in Medical School",
+          "tone": "strong-agree",
+          "summary": "Experts overwhelmingly reject excluding nutrition from physician care (mean rank 5.51/6) and rank medical school #1 (mean 1.59/6) over residency/CPD.",
+          "metaRight": "BMJ NPH 2024 · N = 47 R3"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://www.c-span.org/presidentsurvey2021/?page=overall",
+    "title": "C-SPAN 2021 Presidential Historians Survey: Overall Leadership Scores & Category Rankings",
+    "panel": "Presidential Historians (C-SPAN)",
+    "source": "C-SPAN (2021 Presidential Historians Survey, N = 142 Historians & Biographers)",
+    "discipline": "Political Science & IR",
+    "topic": "Presidential History",
+    "topics": [
+      "History",
+      "US Presidency",
+      "Leadership Rankings"
+    ],
+    "date": "June 30, 2021",
+    "cohort": "US presidential historians & biographers (C-SPAN 2021, N = 142)",
+    "sourceType": "academic",
+    "questions": [
+      {
+        "label": "Overall Score (0–1,000) · Top 10 & Bottom 4 US Presidents (2021)",
+        "text": "Composite score across 10 equal-weighted leadership categories (0–100 each; max 1,000) rated by 142 historians, biographers, and presidential scholars (2000–2021 waves). Notable long-run movers: Ulysses S. Grant rose from #33 (2000) to #20 (2021), Dwight Eisenhower #9 to #5, while Andrew Jackson fell #13 to #22.",
+        "type": "rating",
+        "total": 142,
+        "rating": {
+          "scale": "Composite Leadership Score (0–1,000)",
+          "min": 0,
+          "max": 1000,
+          "minLabel": "0 (Lowest)",
+          "maxLabel": "1,000 (Highest)",
+          "midLabel": "500",
+          "mean": 584,
+          "metricLabel": "#1 Lincoln 897 · #2 Washington 851 · #3 FDR 841 · #44 Buchanan 227",
+          "breakdown": [
+            {
+              "group": "#1 Abraham Lincoln (2000: #1)",
+              "mean": 897
+            },
+            {
+              "group": "#2 George Washington (2000: #3)",
+              "mean": 851
+            },
+            {
+              "group": "#3 Franklin D. Roosevelt (2000: #2)",
+              "mean": 841
+            },
+            {
+              "group": "#4 Theodore Roosevelt (2000: #4)",
+              "mean": 785
+            },
+            {
+              "group": "#5 Dwight D. Eisenhower (2000: #9)",
+              "mean": 734
+            },
+            {
+              "group": "#6 Harry S. Truman (2000: #5)",
+              "mean": 713
+            },
+            {
+              "group": "#7 Thomas Jefferson (2000: #7)",
+              "mean": 704
+            },
+            {
+              "group": "#8 John F. Kennedy (2000: #8)",
+              "mean": 699
+            },
+            {
+              "group": "#9 Ronald Reagan (2000: #11)",
+              "mean": 681
+            },
+            {
+              "group": "#10 Barack Obama (2017: #12)",
+              "mean": 664
+            },
+            {
+              "group": "#11 Lyndon B. Johnson",
+              "mean": 654
+            },
+            {
+              "group": "#20 Ulysses S. Grant (2000: #33)",
+              "mean": 590
+            },
+            {
+              "group": "#22 Andrew Jackson (2000: #13)",
+              "mean": 568
+            },
+            {
+              "group": "#41 Donald J. Trump (first entry)",
+              "mean": 312
+            },
+            {
+              "group": "#42 Franklin Pierce",
+              "mean": 312
+            },
+            {
+              "group": "#43 Andrew Johnson",
+              "mean": 230
+            },
+            {
+              "group": "#44 James Buchanan",
+              "mean": 227
+            }
+          ]
+        },
+        "quotes": []
+      },
+      {
+        "label": "Category #1 Leaders (0–100 Scale) · All 10 C-SPAN Leadership Dimensions",
+        "text": "Score of the #1-ranked president on each of the 10 individual leadership dimensions scored by 142 historians (1 = Not Effective to 100 = Very Effective). Abraham Lincoln led 7 of 10 categories; FDR led Public Persuasion and International Relations; George Washington led Relations with Congress.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 142,
+        "options": [
+          {
+            "label": "Performance Within Context of Times — #1 Lincoln (96.5; #2 Washington 95.6)",
+            "pct": 96.5
+          },
+          {
+            "label": "Crisis Leadership — #1 Lincoln (96.4; #2 Washington 91.9)",
+            "pct": 96.4
+          },
+          {
+            "label": "Vision / Setting an Agenda — #1 Lincoln (96.4; #2 Washington 93.1)",
+            "pct": 96.4
+          },
+          {
+            "label": "Moral Authority — #1 Lincoln (95.2; #2 Washington 92.7)",
+            "pct": 95.2
+          },
+          {
+            "label": "Public Persuasion — #1 FDR (94.8; #2 Lincoln 91.5)",
+            "pct": 94.8
+          },
+          {
+            "label": "Pursued Equal Justice for All — #1 Lincoln (90.9; #2 LBJ 86.2)",
+            "pct": 90.9
+          },
+          {
+            "label": "International Relations — #1 FDR (88.0; #2 Washington 85.0)",
+            "pct": 88
+          },
+          {
+            "label": "Administrative Skills — #1 Lincoln (86.7; #2 Washington 84.0)",
+            "pct": 86.7
+          },
+          {
+            "label": "Relations with Congress — #1 Washington (83.5; #2 LBJ 80.7)",
+            "pct": 83.5
+          },
+          {
+            "label": "Economic Management — #1 Lincoln (81.9; #2 Washington 80.5)",
+            "pct": 81.9
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Longitudinal Shift · 2000 vs. 2021 Reputational Movers",
+        "text": "How stable is historian consensus over two decades of presidential ranking waves (2000, 2009, 2017, 2021)?",
+        "type": "evidence",
+        "total": 142,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Top-4 Stable, Civil-Rights Era Re-evaluation",
+          "scoreText": "Grant +13 spots · Jackson −9 spots",
+          "verdict": "Stable Top Tier, Evolving Middle",
+          "tone": "agree",
+          "summary": "Lincoln (#1), Washington (#2), FDR (#3), and TR (#4) stay locked, while Grant (+13), Eisenhower (+4), and Obama (+2 vs 2017) rose and Jackson fell 9 spots.",
+          "metaRight": "C-SPAN 2000–2021 · N = 142"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9636921/",
+    "title": "Observing Many Researchers Using the Same Data and Hypothesis Reveals a Hidden Universe of Uncertainty",
+    "panel": "Sociology & Social Science Many-Analysts",
+    "source": "Breznau et al. (2022, PNAS, 73 Teams / 161 Researchers)",
+    "discipline": "Sociology, Criminology & Anthropology",
+    "topic": "Metascience & Reproducibility",
+    "topics": [
+      "Sociology",
+      "Immigration",
+      "Many-Analysts",
+      "Reproducibility"
+    ],
+    "date": "October 28, 2022",
+    "cohort": "sociology & social science research teams (73 teams, 161 analysts)",
+    "sourceType": "academic",
+    "questions": [
+      {
+        "label": "Subjective Team Conclusions · Does Immigration Reduce Support for Social Policies?",
+        "text": "73 independent research teams (161 researchers: 46% sociology, 25% political science; 83% taught data analysis, 70% published on topic) analyzed identical 31-country ISSP data (1985–2016) testing whether immigration erodes welfare-state support. 16 teams split verdicts across two immigration measures, yielding 89 hypothesis verdicts.",
+        "type": "categorical",
+        "total": 89,
+        "options": [
+          {
+            "label": "Rejected hypothesis (no evidence immigration reduces support)",
+            "pct": 60.7
+          },
+          {
+            "label": "Supported hypothesis (immigration reduces welfare support)",
+            "pct": 25.8
+          },
+          {
+            "label": "Hypothesis could not be reliably tested",
+            "pct": 13.5
+          }
+        ],
+        "quotes": [
+          {
+            "author": "Breznau et al. (2022, PNAS)",
+            "affil": "73 Independent Research Teams",
+            "vote": "Key finding",
+            "text": "More than 95% of the total variance in numerical results remains unexplained even after qualitative coding of all identifiable decisions in each team’s workflow."
+          }
+        ]
+      },
+      {
+        "label": "Variance Decomposition · 1,253 Models Across 71 Teams",
+        "text": "How much of the spread across teams’ statistical estimates is explained by observable modeling choices or researcher prior beliefs?",
+        "type": "evidence",
+        "total": 161,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Unexplained Analytical Variance",
+          "scoreText": "95.2% Total Unexplained",
+          "verdict": "Hidden Universe of Uncertainty",
+          "tone": "mixed",
+          "summary": "Coded model-design choices explain just 2.6% of estimate variance and prior beliefs/expertise <=1.2%; teams produced large negative to large positive effects.",
+          "metaRight": "PNAS 2022 · 1,253 models"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9759337/",
+    "title": "Can Supply Chain Risk Management Practices Mitigate Disruption Impacts? Evidence from Corporate Executives",
+    "panel": "Supply Chain & Operations Executives",
+    "source": "El Baz & Ruel (2021, Int. J. Production Economics, N = 470)",
+    "discipline": "Business, Finance & Accounting",
+    "topic": "Operations & Risk Management",
+    "topics": [
+      "Supply Chain",
+      "Risk Management",
+      "Resilience",
+      "Corporate Operations"
+    ],
+    "date": "March 1, 2021",
+    "cohort": "corporate supply chain executives & directors (N = 470)",
+    "sourceType": "practitioner",
+    "questions": [
+      {
+        "label": "PLS-SEM Effects · SCRM Practices Driving Supply Chain Resilience (R² = 0.285)",
+        "text": "Standardized path coefficients (β) from 470 corporate supply chain practitioners (43.9% SC managers, 26.8% directors, 7.9% VPs, 6.4% ops directors; 39.1% revenue >= €1B) testing which Supply Chain Risk Management (SCRM) practices drive resilience during COVID-19 disruptions. Disruption directly hurt robustness (β = −0.264***) but affected resilience fully through SCRM mediation (indirect −0.094***; direct n.s.).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 470,
+        "options": [
+          {
+            "label": "Risk Mitigation -> Resilience (total effect β = 0.437***; direct 0.190***)",
+            "pct": 43.7
+          },
+          {
+            "label": "Risk Control -> Resilience (direct β = 0.344***; total 0.342***)",
+            "pct": 34.4
+          },
+          {
+            "label": "Risk Identification -> Resilience (total β = 0.342***; direct 0.300***)",
+            "pct": 34.2
+          },
+          {
+            "label": "Risk Assessment -> Resilience (direct β = 0.265***; indirect 0.318***)",
+            "pct": 26.5
+          },
+          {
+            "label": "Risk Identification -> Robustness (total β = 0.319***; direct 0.145**)",
+            "pct": 31.9
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Disruption Mediation · Resilience vs. Robustness",
+        "text": "Does operational disruption directly destroy supply chain resilience, or is the impact mediated by risk management?",
+        "type": "evidence",
+        "total": 470,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Full Mediation (Resilience R² = 0.285)",
+          "scoreText": "Indirect β = −0.094*** (Direct n.s.)",
+          "verdict": "SCRM Fully Mediates Resilience",
+          "tone": "strong-agree",
+          "summary": "Disruptions directly impair robustness (β = −0.264***, R² = 0.200) while resilience losses transmit fully through weakened risk-management practices.",
+          "metaRight": "IJPE 2021 · N = 470 firms"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://www.theiia.org/globalassets/site/content/research/pulse-of-internal-audit/2026-north-american-pulse-of-internal-audit.pdf",
+    "title": "2026 North American Pulse of Internal Audit: Funding, Audit Plans & Independence",
+    "panel": "Internal & Government Auditors (IIA / National Audit)",
+    "source": "Institute of Internal Auditors (2026, N = 373 CAEs)",
+    "discipline": "Business, Finance & Accounting",
+    "topic": "Internal Audit & Governance",
+    "topics": [
+      "Audit",
+      "SOX",
+      "Cybersecurity",
+      "Corporate Governance"
+    ],
+    "date": "March 15, 2026",
+    "cohort": "chief audit executives (IIA, N = 373) & government auditors (N = 326)",
+    "sourceType": "practitioner",
+    "questions": [
+      {
+        "label": "Funding Sufficiency · Internal Audit Capacity (2024 vs. 2025, n = 370)",
+        "text": "Chief Audit Executives (84% US, 13% Canada, 3% Caribbean) evaluating whether internal audit funding is sufficient to execute the audit plan. Mostly/completely sufficient funding dropped 8 points (53% -> 45%) while insufficient funding rose 8 points (22% -> 30%). Strategy-aligned teams fare far better (59% vs. 29% sufficient).",
+        "type": "categorical",
+        "total": 370,
+        "options": [
+          {
+            "label": "Mostly or completely sufficient (down from 53% in 2024)",
+            "pct": 45
+          },
+          {
+            "label": "Moderately sufficient (unchanged YoY)",
+            "pct": 25
+          },
+          {
+            "label": "Not sufficient (up from 22% in 2024)",
+            "pct": 30
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Audit Plan Allocation · Average Share of Hours (n = 371)",
+        "text": "Share of total internal audit plan allocated across 12 risk domains. Publicly traded SOX filers devote 30% to financial reporting/SOX vs. 4% at non-SOX entities, while non-SOX teams devote 22% to operational audits vs. 11% at SOX firms.",
+        "type": "categorical",
+        "total": 371,
+        "options": [
+          {
+            "label": "Operational reviews (11% SOX vs. 22% non-SOX)",
+            "pct": 17
+          },
+          {
+            "label": "Financial reporting & SOX testing (30% SOX vs. 4% non-SOX)",
+            "pct": 16
+          },
+          {
+            "label": "Compliance / regulatory (non-SOX)",
+            "pct": 15
+          },
+          {
+            "label": "Cybersecurity (9%) & IT audits (8%) combined",
+            "pct": 17
+          },
+          {
+            "label": "Other financial & accounting audits",
+            "pct": 7
+          },
+          {
+            "label": "Enterprise risk management (ERM)",
+            "pct": 6
+          },
+          {
+            "label": "Fraud investigation & testing",
+            "pct": 5
+          },
+          {
+            "label": "Third-party, external audit, governance (4% each) & ESG (1%)",
+            "pct": 13
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Non-Audit Duties Held by CAEs (Multi-Select, n = 366)",
+        "text": "86% of Chief Audit Executives hold at least one non-audit management responsibility outside core assurance, raising classic independence watchpoints. Overall, 85% report functionally to the audit committee/board (95% publicly traded vs. 67% public sector).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 366,
+        "options": [
+          {
+            "label": "Any non-audit responsibility outside assurance",
+            "pct": 86
+          },
+          {
+            "label": "Fraud investigation",
+            "pct": 47
+          },
+          {
+            "label": "Ethics / whistleblower hotline",
+            "pct": 36
+          },
+          {
+            "label": "Enterprise risk management (ERM)",
+            "pct": 34
+          },
+          {
+            "label": "SOX program management (80% at public companies)",
+            "pct": 31
+          },
+          {
+            "label": "Compliance function oversight",
+            "pct": 27
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4974212/",
+    "title": "Evaluating Government Audit Quality Across Ranks, Tenure & Age (Stratified National Survey)",
+    "panel": "Internal & Government Auditors (IIA / National Audit)",
+    "source": "Lee et al. (2016, SpringerPlus, N = 326 Government Auditors)",
+    "discipline": "Business, Finance & Accounting",
+    "topic": "Public-Sector Audit",
+    "topics": [
+      "Audit",
+      "Public Sector",
+      "Audit Quality"
+    ],
+    "date": "August 4, 2016",
+    "cohort": "chief audit executives (IIA, N = 373) & government auditors (N = 326)",
+    "sourceType": "practitioner",
+    "questions": [
+      {
+        "label": "Age & Rank Gradient in Perceived Government Audit Quality",
+        "text": "Do senior government auditors rate public-sector audit quality higher than junior auditors across four institutional dimensions?",
+        "type": "evidence",
+        "total": 326,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "5-Point Scale · 96.2% Response Rate",
+          "scoreText": "Mission 3.70->4.17 · Prof. 3.31->4.16",
+          "verdict": "Large Seniority Perception Gap",
+          "tone": "agree",
+          "summary": "Across 48.95% of Taiwan’s national audit workforce (326/339 returned), scores climb sharply with age: Mission 4.58 (AAG), Client 3.29->3.92, Culture 3.58->3.89.",
+          "metaRight": "SpringerPlus 2016 · N = 326"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Sample Composition by Audit Division (N = 326)",
+        "text": "Stratified survey achieving a 96.2% response rate across nearly half of the entire government audit workforce (10 assistant auditor generals, 146 senior auditors, 31 senior inspectors, 118 auditors, 21 inspectors).",
+        "type": "categorical",
+        "total": 326,
+        "options": [
+          {
+            "label": "Local city or county Audit Offices",
+            "pct": 46
+          },
+          {
+            "label": "City Audit Divisions",
+            "pct": 30.1
+          },
+          {
+            "label": "National Audit Office",
+            "pct": 16.9
+          },
+          {
+            "label": "Audit Division on Education & Agriculture",
+            "pct": 7
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://pt.icct.nl/sites/default/files/2023-04/Article%204_13.pdf",
+    "title": "Towards Open and Reproducible Terrorism Studies: Researcher Attitudes vs. Actual Practice",
+    "panel": "Terrorism & Counter-Terrorism Researchers",
+    "source": "Schumann, van der Vegt, Gill & Schuurman (2019, Perspectives on Terrorism, N = 75)",
+    "discipline": "Political Science & IR",
+    "topic": "Terrorism Studies",
+    "topics": [
+      "Terrorism",
+      "Open Science",
+      "Reproducibility"
+    ],
+    "date": "October 1, 2019",
+    "cohort": "terrorism & counter-terrorism scholars (N = 75–118)",
+    "sourceType": "academic",
+    "questions": [
+      {
+        "label": "Table 1 · Share of Terrorism Scholars Who NEVER Engage in Open Science Activities",
+        "text": "Despite very favorable overall attitudes toward open science (M = 88.33/100, SD = 16.30), Table 1 shows steep non-adoption across 75 terrorism researchers. Only 7% strongly agree open science helps hiring/promotion and 13% for grant success.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 75,
+        "options": [
+          {
+            "label": "Never conduct replication studies",
+            "pct": 79
+          },
+          {
+            "label": "Never perform open peer reviews",
+            "pct": 79
+          },
+          {
+            "label": "Never preregister studies or analyses",
+            "pct": 70
+          },
+          {
+            "label": "Never post preprints",
+            "pct": 54
+          },
+          {
+            "label": "Never share analysis code",
+            "pct": 51
+          },
+          {
+            "label": "Never share datasets",
+            "pct": 30
+          },
+          {
+            "label": "Never use open-source software",
+            "pct": 30
+          },
+          {
+            "label": "Never publish open access",
+            "pct": 24
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Perceived Barriers to Open Science (1–5 Scale)",
+        "text": "Mean severity ratings across institutional and practical barriers preventing open research in terrorism studies, alongside sensitive counterterrorism data and misuse concerns.",
+        "type": "rating",
+        "total": 75,
+        "rating": {
+          "scale": "Barrier Severity (1 = Not at all to 5 = Major Barrier)",
+          "min": 1,
+          "max": 5,
+          "minLabel": "1 (Minor)",
+          "maxLabel": "5 (Major)",
+          "midLabel": "3",
+          "mean": 3.04,
+          "metricLabel": "Top barrier: Financial costs (3.31/5)",
+          "breakdown": [
+            {
+              "group": "Financial costs (APC / infrastructure)",
+              "mean": 3.31
+            },
+            {
+              "group": "Lack of professional incentives",
+              "mean": 3.1
+            },
+            {
+              "group": "Lack of field-specific best practices",
+              "mean": 3.1
+            },
+            {
+              "group": "Lack of knowledge / training",
+              "mean": 3.06
+            },
+            {
+              "group": "Time constraints",
+              "mean": 2.64
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://pt.icct.nl/sites/default/files/import/pdf/locating-cyberterrorism-how-terrorism-researchers-use-and-view-the-cyber-lexicon--lee-jarvis-and-stuart-macdonald.pdf",
+    "title": "Locating Cyberterrorism: How Terrorism Researchers Use and Avoid the Cyber Lexicon",
+    "panel": "Terrorism & Counter-Terrorism Researchers",
+    "source": "Jarvis & Macdonald (2014, Perspectives on Terrorism, N = 118 Across 24 Countries)",
+    "discipline": "Political Science & IR",
+    "topic": "Cyberterrorism",
+    "topics": [
+      "Terrorism",
+      "Cybersecurity",
+      "Terminology"
+    ],
+    "date": "April 1, 2014",
+    "cohort": "terrorism & counter-terrorism scholars (N = 75–118)",
+    "sourceType": "academic",
+    "questions": [
+      {
+        "label": "Purposeful Avoidance of Cyberterrorism Terms by Discipline (N = 118)",
+        "text": "Share of terrorism researchers across 24 countries / 6 continents who purposefully avoid one or more of 12 cyberterrorism terms (overall 42%, 50/118). Most avoided terms were \"cyber jihad\" (27 respondents — seen as misleading/stigmatizing), \"pure cyberterrorism\" (24), and \"cyber militarism\" (13).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 118,
+        "options": [
+          {
+            "label": "Independent Researchers / Analysts (4/5)",
+            "pct": 80
+          },
+          {
+            "label": "Engineering / Computer Science / Cyber (10/17)",
+            "pct": 59
+          },
+          {
+            "label": "Overall Terrorism Researcher Sample (50/118)",
+            "pct": 42.4
+          },
+          {
+            "label": "Literature / History Backgrounds (2/9)",
+            "pct": 22.2
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Most Accepted vs. Least Familiar Cyber Terms",
+        "text": "Which terms in the cyber-conflict lexicon enjoy broad expert consensus vs. scholarly skepticism?",
+        "type": "evidence",
+        "total": 118,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "24-Country Lexicon Survey",
+          "scoreText": "Avoided: cyber jihad (27), pure cyberterror (24)",
+          "verdict": "Terminological Fragmentation",
+          "tone": "mixed",
+          "summary": "Cyberwarfare, information warfare, and cybercrime dominate standard use, while <30% are familiar with cyber dissidence, cracktivism, or pure cyberterrorism.",
+          "metaRight": "Persp. Terror. 2014 · N = 118"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4100871/",
+    "title": "Survey of Academic Field Experiences (SAFE): Harassment, Assault & Field-Site Policies",
+    "panel": "Field Anthropologists & Archaeologists (SAFE)",
+    "source": "Clancy, Nelson, Rutherford & Hinde (2014, PLOS ONE, N = 666)",
+    "discipline": "Sociology, Criminology & Anthropology",
+    "topic": "Fieldwork Safety",
+    "topics": [
+      "Anthropology",
+      "Archaeology",
+      "Fieldwork",
+      "Research Culture"
+    ],
+    "date": "July 16, 2014",
+    "cohort": "field anthropologists, archaeologists & field scientists (N = 666)",
+    "sourceType": "academic",
+    "questions": [
+      {
+        "label": "Prevalence of Sexual Harassment, Assault & Policy Gaps at Field Sites",
+        "text": "International survey of 666 field scientists across 30 countries (47.9% anthropologists [n=319], 23.9% archaeologists [n=159] = 71.8% anthropology/archaeology, plus 10.2% biologists, 4.7% zoologists, 4.4% geologists; 58% trainees, 26.9% faculty; 77.5% women).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 666,
+        "options": [
+          {
+            "label": "Observed/heard inappropriate sexual remarks (448/619)",
+            "pct": 72.4
+          },
+          {
+            "label": "Personally experienced sexual harassment (423/658)",
+            "pct": 64
+          },
+          {
+            "label": "Women experiencing sexual harassment (361/512; men 41% [56/138])",
+            "pct": 70.5
+          },
+          {
+            "label": "Personally experienced sexual assault (140/644)",
+            "pct": 21.7
+          },
+          {
+            "label": "Women experiencing sexual assault (131/504; men 6% [8/133])",
+            "pct": 26
+          },
+          {
+            "label": "Ever worked at a field site with a Code of Conduct (251/666)",
+            "pct": 37.7
+          },
+          {
+            "label": "Ever worked at a site with a Sexual Harassment Policy (148/666)",
+            "pct": 22.2
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Power Asymmetry & Trainee Vulnerability (Table 2)",
+        "text": "Who experiences field-site harassment and assault, and who commits it?",
+        "type": "evidence",
+        "total": 666,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "OR = 3.5 Harassment · OR = 5.5 Assault (Women vs Men)",
+          "scoreText": "84–86% of targeted women were trainees",
+          "verdict": "Vertical Hierarchy Drives Abuse",
+          "tone": "disagree",
+          "summary": "Trainees account for 84% of harassed women and 86% of assaulted women; perpetrators against women are mostly superiors (vertical), vs peers for men (p=0.0003).",
+          "metaRight": "PLOS ONE 2014 · 30 countries"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://sr.ithaka.org/publications/ithaka-sr-us-faculty-survey-2021/",
+    "title": "Ithaka S+R US Faculty Survey 2021: Humanities Monographs, Open Access & Research Integrity",
+    "panel": "US Humanities & Academic Faculty (Ithaka S+R)",
+    "source": "Blankstein / Ithaka S+R (2021 US Faculty Survey, N = 7,615; 2,206 Humanities)",
+    "discipline": "Higher Education & Media",
+    "topic": "Humanities & Publishing",
+    "topics": [
+      "Humanities",
+      "Cultural Studies",
+      "Open Access",
+      "Academic Publishing"
+    ],
+    "date": "July 14, 2022",
+    "cohort": "US humanities, social science & STEM faculty (N = 5,200–7,615)",
+    "sourceType": "academic",
+    "questions": [
+      {
+        "label": "Disciplinary Divide · Print Monographs Are Important for Research & Teaching",
+        "text": "Share of faculty agreeing print monographs are important to their scholarly needs (N = 7,615: 29% Humanities [n=2,206], 33% Social Sciences [2,533], 32% Sciences [2,464], 4% Medical [309]; 5.2% response rate, ±1 pp MOE).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 7615,
+        "options": [
+          {
+            "label": "Humanities faculty (vs. growing electronic monograph uptake)",
+            "pct": 73
+          },
+          {
+            "label": "Social Sciences faculty",
+            "pct": 40
+          },
+          {
+            "label": "Natural Sciences faculty",
+            "pct": 27
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Open Access Transition & Research Fraud Protocol Attitudes",
+        "text": "Faculty views on replacing subscription journals with open access (by age cohort), publication formats used often/occasionally, and confidence in anti-fraud protocols.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 7615,
+        "options": [
+          {
+            "label": "Publish in peer-reviewed journals (often/occasionally)",
+            "pct": 90
+          },
+          {
+            "label": "Support replacing subscriptions with open access (ages 22–44)",
+            "pct": 70
+          },
+          {
+            "label": "Support open-access transition (all faculty; 65+: 57%)",
+            "pct": 63
+          },
+          {
+            "label": "Publish scholarly monographs or edited volumes",
+            "pct": 59
+          },
+          {
+            "label": "Deposit peer-reviewed articles in institutional repository",
+            "pct": 30
+          },
+          {
+            "label": "Medical faculty: sufficient anti-fraud protocols exist (~25%)",
+            "pct": 25
+          },
+          {
+            "label": "Faculty should pay open-access fees from personal funds",
+            "pct": 4
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://sr.ithaka.org/publications/us-instructor-survey-2024/",
+    "title": "Ithaka S+R US Instructor Survey 2024: Public Engagement, Curricular Diversity & OER",
+    "panel": "US Humanities & Academic Faculty (Ithaka S+R)",
+    "source": "Love & Blankstein / Ithaka S+R (2024 US Instructor Survey, N ≈ 5,200)",
+    "discipline": "Higher Education & Media",
+    "topic": "Higher Education & Pedagogy",
+    "topics": [
+      "Humanities",
+      "Cultural Studies",
+      "Public Engagement",
+      "OER"
+    ],
+    "date": "August 22, 2024",
+    "cohort": "US humanities, social science & STEM faculty (N = 5,200–7,615)",
+    "sourceType": "academic",
+    "questions": [
+      {
+        "label": "Public Audience Engagement & Grant Fundraising by Broad Discipline",
+        "text": "Share of US higher-education instructors (1,562 Humanities [30%], 2,246 Social Sciences [43%]) engaging audiences beyond academia vs. managing grant fundraising, plus instructional diversity & OER adoption.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 5200,
+        "options": [
+          {
+            "label": "Value institutional support to diversify curricula / address bias",
+            "pct": 63
+          },
+          {
+            "label": "Social Scientists engaging public audiences beyond academia",
+            "pct": 58
+          },
+          {
+            "label": "Scientists managing research grants & fundraising",
+            "pct": 57
+          },
+          {
+            "label": "Humanities scholars engaging public audiences beyond academia",
+            "pct": 52
+          },
+          {
+            "label": "Instructors replacing traditional materials with OERs",
+            "pct": 50
+          },
+          {
+            "label": "Scientists engaging public audiences beyond academia",
+            "pct": 43
+          },
+          {
+            "label": "Social Scientists managing research grants & fundraising",
+            "pct": 41
+          },
+          {
+            "label": "Humanities scholars managing research grants & fundraising",
+            "pct": 34
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://www.nature.com/articles/s41562-025-02325-z",
+    "title": "Global Spatiophylogenetic Audit of 191 Proposed Linguistic Universals (Grambank)",
+    "panel": "Linguistics & Language Science (Grambank / CATALISE)",
+    "source": "Verkerk et al. (2025, Nature Human Behaviour, Grambank)",
+    "discipline": "Psychology & Behavioral Science",
+    "topic": "Linguistics",
+    "topics": [
+      "Linguistics",
+      "Language Universals",
+      "Bayesian Phylogenetics"
+    ],
+    "date": "November 18, 2025",
+    "cohort": "comparative linguists (Grambank) & language-disorder specialists (N = 59)",
+    "sourceType": "academic",
+    "questions": [
+      {
+        "label": "Support Rate Across 191 Universals · Naive vs. Spatiophylogenetic vs. Co-Evolution",
+        "text": "Bayesian audit testing 191 proposed Greenbergian/typological linguistic universals across global languages in Grambank. Controlling for genealogy and geography cuts support in half; demanding diachronic co-evolution (BayesTraits BF > 10) leaves less than one-third standing.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 191,
+        "options": [
+          {
+            "label": "Naive model (ignores genealogy & geography): 174 / 191",
+            "pct": 91.1
+          },
+          {
+            "label": "Spatiophylogenetic model (controls family & space): 89 / 191",
+            "pct": 46.6
+          },
+          {
+            "label": "Both spatiophylogenetic & diachronic co-evolution: 60 / 191",
+            "pct": 31.4
+          },
+          {
+            "label": "Hierarchical universals surviving both tests: 24 / 30",
+            "pct": 80
+          },
+          {
+            "label": "Narrow word-order universals (both tests): 24 / 65",
+            "pct": 36.9
+          },
+          {
+            "label": "Other universals (both tests): 4 / 24",
+            "pct": 16.7
+          },
+          {
+            "label": "Broad word-order universals (both tests): 8 / 72",
+            "pct": 11.1
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5638113/",
+    "title": "CATALISE Phases 1 & 2: Multinational Consensus Replacing SLI with Developmental Language Disorder (DLD)",
+    "panel": "Linguistics & Language Science (Grambank / CATALISE)",
+    "source": "Bishop et al. (2016 PLOS ONE & 2017 JCPP, N = 59 / 57 Specialists)",
+    "discipline": "Psychology & Behavioral Science",
+    "topic": "Language Disorders",
+    "topics": [
+      "Linguistics",
+      "Speech-Language Pathology",
+      "Delphi Consensus"
+    ],
+    "date": "October 1, 2017",
+    "cohort": "comparative linguists (Grambank) & language-disorder specialists (N = 59)",
+    "sourceType": "academic",
+    "consensusShift": true,
+    "questions": [
+      {
+        "label": "CATALISE Phase 1 (2016) & Phase 2 (2017) · Terminology & Diagnostic Shift",
+        "text": "How should clinicians and linguists define and name unexplained developmental language problems in children?",
+        "type": "evidence",
+        "total": 59,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "6 Countries · 10 Disciplines (96.7% R2 retention)",
+          "scoreText": "24/27 criteria >=80% · 19/21 terms >=78%",
+          "verdict": "Replaced SLI with DLD",
+          "tone": "strong-agree",
+          "summary": "Adopted \"Developmental Language Disorder\" (DLD), scrapped verbal-vs-nonverbal IQ discrepancy cutoffs, and allowed co-occurrence with ADHD & environmental risks.",
+          "metaRight": "JCPP 2017 · N = 57–59"
+        },
+        "quotes": [
+          {
+            "author": "Bishop et al. (2017, CATALISE)",
+            "affil": "University of Oxford / 59-Member Panel",
+            "vote": "Consensus",
+            "text": "The term Developmental Language Disorder (DLD) was endorsed when not associated with a known biomedical aetiology, without requiring a mismatch between verbal and nonverbal ability."
+          }
+        ]
+      },
+      {
+        "label": "Share of Delphi Statements Clearing Consensus Threshold",
+        "text": "Percentage of proposed statements reaching supermajority agreement across Phase 1 identification criteria (24/27 at >=80%, all >=72%) and Phase 2 terminology definitions (19/21 at >=78%).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 59,
+        "options": [
+          {
+            "label": "Phase 2 retention from Phase 1 panel (57 / 59)",
+            "pct": 96.7
+          },
+          {
+            "label": "Phase 2 terminology statements >=78% consensus (19 / 21)",
+            "pct": 90.5
+          },
+          {
+            "label": "Phase 1 identification criteria >=80% consensus (24 / 27)",
+            "pct": 88.9
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://centaur.reading.ac.uk/102056/1/Beyond%20the%20Greenium_Named%20Version_Final.pdf",
+    "title": "Beyond the Greenium: Global Survey of Green Bond Issuers on Motives, Barriers & Funding Costs",
+    "panel": "Global Bond Issuers (Green & Sovereign)",
+    "source": "Sangiorgi & Schopohl (2023, British Accounting Review, N = 86 Issuers)",
+    "discipline": "Business, Finance & Accounting",
+    "topic": "Debt Markets & Green Bonds",
+    "topics": [
+      "Bond Issuers",
+      "Green Bonds",
+      "Greenium",
+      "Fixed Income"
+    ],
+    "date": "June 1, 2023",
+    "cohort": "corporate, municipal & sovereign green bond issuers (N = 86)",
+    "sourceType": "practitioner",
+    "questions": [
+      {
+        "label": "Table 4 · Why Issue Green Bonds? (1 = Not Important to 5 = Very Important)",
+        "text": "Global sample of 86 bond issuers representing 29% of cumulative green bond issuance (42% financial corporates, 30% non-financial corporates, 20% SSA/municipal/dev banks, 8% sovereigns; 76% developed markets, 19% emerging). Cheaper pricing (\"greenium\") ranks far behind reputation and signaling.",
+        "type": "rating",
+        "total": 86,
+        "rating": {
+          "scale": "Issuance Motive Importance (1–5 Likert Mean)",
+          "min": 1,
+          "max": 5,
+          "minLabel": "1 (Low)",
+          "maxLabel": "5 (High)",
+          "midLabel": "3",
+          "mean": 2.91,
+          "metricLabel": "Top: Reputation (4.37) & Signal (4.20) vs. Greenium (2.34)",
+          "breakdown": [
+            {
+              "group": "Reputational benefits (n=81)",
+              "mean": 4.37
+            },
+            {
+              "group": "Market signal (n=84)",
+              "mean": 4.2
+            },
+            {
+              "group": "Curb climate change (n=83)",
+              "mean": 3.8
+            },
+            {
+              "group": "Shareholder expectations (n=77)",
+              "mean": 2.86
+            },
+            {
+              "group": "Financial flexibility (n=83)",
+              "mean": 2.7
+            },
+            {
+              "group": "Investor pressure (n=81)",
+              "mean": 2.69
+            },
+            {
+              "group": "Changing business model (n=81)",
+              "mean": 2.52
+            },
+            {
+              "group": "Cheaper pricing / \"greenium\" (n=80)",
+              "mean": 2.34
+            },
+            {
+              "group": "Public policy / regulation (n=81)",
+              "mean": 2.17
+            },
+            {
+              "group": "Increase stock price (n=61)",
+              "mean": 1.44
+            }
+          ]
+        },
+        "quotes": []
+      },
+      {
+        "label": "Table 8 & Table 9 · Actual Funding Cost & Demand vs. Plain Vanilla Bonds",
+        "text": "Reported cost of funding relative to plain vanilla bonds and primary-market investor demand. While 62.4% say extra issuance costs are acceptable for non-pricing benefits (only 3.5% expect cheaper funding to offset them), 41.9% actually received a greenium (60.7% among largest issuers).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 86,
+        "options": [
+          {
+            "label": "Attracted new investors via green bond (84 / 86)",
+            "pct": 97.7
+          },
+          {
+            "label": "Experienced higher investor engagement (78 / 86)",
+            "pct": 90.7
+          },
+          {
+            "label": "Higher investor demand vs. vanilla bonds (0% lower; 25.3% same)",
+            "pct": 69.9
+          },
+          {
+            "label": "Extra costs acceptable for non-pricing benefits",
+            "pct": 62.4
+          },
+          {
+            "label": "Actual funding cost: Same as vanilla bonds",
+            "pct": 47.7
+          },
+          {
+            "label": "Actual funding cost: Less (greenium; 60.7% largest issuers)",
+            "pct": 41.9
+          },
+          {
+            "label": "Actual funding cost: Greater than vanilla bonds",
+            "pct": 7
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table 5 · Pre-Issuance Constraints (1–5 Mean)",
+        "text": "Mean ratings of six barriers that delayed respondents from issuing green bonds earlier (n = 86).",
+        "type": "rating",
+        "total": 86,
+        "rating": {
+          "scale": "Constraint Severity (1–5)",
+          "min": 1,
+          "max": 5,
+          "minLabel": "1 (Low)",
+          "maxLabel": "5 (High)",
+          "midLabel": "3",
+          "mean": 2.5,
+          "metricLabel": "Top barrier: Market not sufficiently evolved (3.79/5)",
+          "breakdown": [
+            {
+              "group": "Market not sufficiently evolved",
+              "mean": 3.79
+            },
+            {
+              "group": "Lack of awareness",
+              "mean": 3.22
+            },
+            {
+              "group": "Investor appetite",
+              "mean": 2.3
+            },
+            {
+              "group": "Lack of suitable projects",
+              "mean": 2.1
+            },
+            {
+              "group": "Lack of stakeholder buy-in",
+              "mean": 2.05
+            },
+            {
+              "group": "Balance-sheet constraints",
+              "mean": 1.52
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://rpc.cfainstitute.org/sites/default/files/-/media/documents/survey/cfa-mifid-II-survey-report.pdf",
+    "title": "MiFID II One Year On: Assessing the Market for Investment Research",
+    "panel": "CFA Institute",
+    "source": "CFA Institute (2019, N = 496 Pros / 449 Firms / 25 Countries)",
+    "discipline": "Business, Finance & Accounting",
+    "topic": "Investment Research",
+    "topics": [
+      "Investment Research",
+      "MiFID II",
+      "Buy-Side",
+      "Sell-Side"
+    ],
+    "date": "February 1, 2019",
+    "cohort": "CFA charterholders & investment professionals (global)",
+    "sourceType": "practitioner",
+    "questions": [
+      {
+        "label": "Post-MiFID II Research Sourcing, Coverage & Quality Shifts",
+        "text": "Survey of 496 European investment professionals (68% buy-side, 20% sell-side) across 449 firms in 25 countries one year after MiFID II research unbundling took effect. Average research budgets fell −6.36% overall (−8.10% EU, −6.78% UK, +1.18% Switzerland), scaling sharply with AUM (−11.14% >€250bn vs. +0.81% <€1bn).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 496,
+        "options": [
+          {
+            "label": "Buy-side sources less research from investment banks",
+            "pct": 57
+          },
+          {
+            "label": "Sell-side reports decreased small/mid-cap coverage",
+            "pct": 53
+          },
+          {
+            "label": "Fewer sell-side analysts (61% UK, 54% EU)",
+            "pct": 51
+          },
+          {
+            "label": "Buy-side reports decreased small/mid-cap coverage",
+            "pct": 47
+          },
+          {
+            "label": "Sell-side says overall & small/mid-cap quality fell",
+            "pct": 44
+          },
+          {
+            "label": "View research marketplace as more competitive (25% less)",
+            "pct": 39
+          },
+          {
+            "label": "Buy-side uses more in-house research",
+            "pct": 34
+          },
+          {
+            "label": "Buy-side sources more from independent research providers",
+            "pct": 17
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://pure.eur.nl/ws/files/46981568/ssrnid_1476762.pdf",
+    "title": "Financial Analysts on Earnings Benchmarks, Management Credibility & Earnings Management",
+    "panel": "Buy-Side & Sell-Side Equity Analysts",
+    "source": "De Jong, Mertens, van der Poel & van Dijk (2014, Rev. Accounting Studies, N = 306)",
+    "discipline": "Business, Finance & Accounting",
+    "topic": "Equity Research & Earnings",
+    "topics": [
+      "Investment Research",
+      "Earnings Benchmarks",
+      "Equity Analysts"
+    ],
+    "date": "June 1, 2014",
+    "cohort": "buy-side & sell-side equity analysts",
+    "sourceType": "practitioner",
+    "questions": [
+      {
+        "label": "Why Firms Meet Benchmarks & Consequences of Missing (N = 306 Analysts)",
+        "text": "Survey of 306 financial analysts (+ 21 in-depth interviews) paired directly with Graham-Harvey-Rajgopal CFO beliefs. Analysts prioritize their own forecast (91.7%) and consensus (92.0% tech vs. 77.0% non-tech).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 306,
+        "options": [
+          {
+            "label": "Top benchmark: analyst’s own earnings forecast",
+            "pct": 91.7
+          },
+          {
+            "label": "Missing creates uncertainty on future prospects (98.0% tech)",
+            "pct": 88.5
+          },
+          {
+            "label": "Meeting builds capital-market credibility",
+            "pct": 88.2
+          },
+          {
+            "label": "Meeting conveys positive growth prospects",
+            "pct": 87.5
+          },
+          {
+            "label": "Meeting strengthens management external reputation",
+            "pct": 82.2
+          },
+          {
+            "label": "Missing signals unknown / hidden problems (~80%)",
+            "pct": 80
+          },
+          {
+            "label": "Meeting maintains or raises stock price",
+            "pct": 77.1
+          },
+          {
+            "label": "Meeting reduces stock-price volatility",
+            "pct": 57.8
+          },
+          {
+            "label": "Missing triggers increased analyst scrutiny",
+            "pct": 54.4
+          },
+          {
+            "label": "Missing suggests lack of earnings-management flexibility",
+            "pct": 42
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8227769/",
+    "title": "Global Zoo Staff Survey on Cognitive Enrichment, Taxonomic Gaps & Barriers (8 Languages)",
+    "panel": "Zoo Keepers & Captive Wildlife Staff",
+    "source": "Hall et al. (2021, Animals, N = 177 Zoo Staff Across 5 Continents)",
+    "discipline": "Biology, Neuroscience & Bioethics",
+    "topic": "Zoo Keeping & Welfare",
+    "topics": [
+      "Zoo Keepers",
+      "Zookeepers",
+      "Cognitive Enrichment",
+      "Animal Welfare"
+    ],
+    "date": "June 14, 2021",
+    "cohort": "zoo keepers, curators & captive primate staff (N = 116–421)",
+    "sourceType": "practitioner",
+    "questions": [
+      {
+        "label": "Table 4 · Taxonomic Disparity in Cognitive Enrichment Provision vs. Unmet Need",
+        "text": "61% direct animal keepers and 19.2% management across 5 continents reported which taxa currently receive cognitive enrichment (CE) and which SHOULD receive it but do not.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 177,
+        "options": [
+          {
+            "label": "Carnivores — currently receive CE",
+            "pct": 76.3
+          },
+          {
+            "label": "Primates — currently receive CE",
+            "pct": 71.2
+          },
+          {
+            "label": "Reptiles — NOT receiving CE but keepers say they should",
+            "pct": 44.6
+          },
+          {
+            "label": "Other birds — NOT receiving CE but should",
+            "pct": 40.1
+          },
+          {
+            "label": "Parrots — NOT receiving CE but should",
+            "pct": 38.4
+          },
+          {
+            "label": "Fish — NOT receiving CE but should (16.9% currently receive)",
+            "pct": 37.9
+          },
+          {
+            "label": "Amphibians — NOT receiving CE but should (16.9% currently receive)",
+            "pct": 35.6
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Table 5 · Implementation Barriers (1 = No Effect to 7 = Significant Effect)",
+        "text": "Mean barrier ratings across zoo staff. Direct keepers rated \"management priority\" far higher as an obstacle (4.3/7) than managers themselves (2.9/7).",
+        "type": "rating",
+        "total": 177,
+        "rating": {
+          "scale": "Barrier Effect on Cognitive Enrichment (1–7 Mean)",
+          "min": 1,
+          "max": 7,
+          "minLabel": "1 (No effect)",
+          "maxLabel": "7 (Major effect)",
+          "midLabel": "4",
+          "mean": 4.82,
+          "metricLabel": "Top barrier: Time constraints (5.4/7) · Keeper–mgmt gap (4.3 vs 2.9)",
+          "breakdown": [
+            {
+              "group": "Time constraints",
+              "mean": 5.4
+            },
+            {
+              "group": "Time to observe animal response",
+              "mean": 5.1
+            },
+            {
+              "group": "Limited funds / budget",
+              "mean": 5
+            },
+            {
+              "group": "Number of animals in care",
+              "mean": 4.8
+            },
+            {
+              "group": "Extra workload for colleagues",
+              "mean": 4.6
+            },
+            {
+              "group": "Management priority (Keepers 4.3 vs. Mgmt 2.9)",
+              "mean": 4
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7278387/",
+    "title": "Zoo Canid Keepers on Brambell’s Five Freedoms: Importance vs. Fulfilment",
+    "panel": "Zoo Keepers & Captive Wildlife Staff",
+    "source": "Riggio, Pirrone, Lunghini, Gazzano & Mariti (2020, Animals, N = 116 Zoo Canid Keepers / 16 Countries)",
+    "discipline": "Biology, Neuroscience & Bioethics",
+    "topic": "Zoo Keeping & Welfare",
+    "topics": [
+      "Zoo Keepers",
+      "Zookeepers",
+      "Canids",
+      "Five Freedoms",
+      "Job Satisfaction"
+    ],
+    "date": "May 18, 2020",
+    "cohort": "zoo keepers, curators & captive primate staff (N = 116–421)",
+    "sourceType": "practitioner",
+    "questions": [
+      {
+        "label": "Physical vs. Psychological Welfare Gap in Captive Canids",
+        "text": "Do zoo canid keepers report that captive facilities fully guarantee Brambell’s Five Freedoms?",
+        "type": "evidence",
+        "total": 116,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "5-Point Scale · 16 Countries (86% active)",
+          "scoreText": "Importance 5/5 vs. Guaranteed 3/5 (p < 0.01)",
+          "verdict": "Psychological Freedoms Lag Physical",
+          "tone": "mixed",
+          "summary": "Median fulfilment POMP is 70/100; physical needs (4.5/5) top psychological (3/5). Female keepers score higher (OR 4.82); links to job satisfaction (ρ=0.241).",
+          "metaRight": "Animals 2020 · N = 116 keepers"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://www.jzar.org/jzar/article/view/634/403",
+    "title": "Professional Primate Keepers and Online Primate Imagery: Awareness vs. Social-Media Sharing",
+    "panel": "Zoo Keepers & Captive Wildlife Staff",
+    "source": "Daniels, Cheyne, Waters & Svensson (2021, JZAR, N = 421 Primate Keepers)",
+    "discipline": "Biology, Neuroscience & Bioethics",
+    "topic": "Zoo Keeping & Conservation",
+    "topics": [
+      "Zoo Keepers",
+      "Zookeepers",
+      "Primates",
+      "Social Media",
+      "Pet Trade"
+    ],
+    "date": "October 31, 2021",
+    "cohort": "zoo keepers, curators & captive primate staff (N = 116–421)",
+    "sourceType": "practitioner",
+    "questions": [
+      {
+        "label": "Primate Photo Sharing Behavior & Awareness of Pet-Trade Studies (N = 421)",
+        "text": "Global survey of primate keepers (54% North America, 41% Europe, 4% Australasia; 71% paid keepers, 16% managers, 11% unpaid). Fewer than half knew of IUCN/research warnings that human–primate selfies fuel the illegal pet trade.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 421,
+        "options": [
+          {
+            "label": "Shared photos of primates WITHOUT humans online",
+            "pct": 82
+          },
+          {
+            "label": "Shared photos with humans for husbandry purposes",
+            "pct": 65
+          },
+          {
+            "label": "Shared posing/selfie photos WITHOUT husbandry purpose",
+            "pct": 56
+          },
+          {
+            "label": "Aware of studies linking online imagery to pet trade (183/421)",
+            "pct": 43
+          },
+          {
+            "label": "Say workplace social-media rules aren’t strict enough (75/421)",
+            "pct": 18
+          },
+          {
+            "label": "Never shared any image of primates in their care (61/421)",
+            "pct": 14
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://www.frontiersin.org/journals/veterinary-science/articles/10.3389/fvets.2025.1549222/pdf",
+    "title": "South African Megafauna Policy Delphi: Lions, Leopards, Elephants & Rhinos",
+    "panel": "Wildlife Biologists & Zoology Policy Panels",
+    "source": "Mercugliano et al. (2025, Front. Vet. Sci., N = 40 Invited/Participating Experts)",
+    "discipline": "Biology, Neuroscience & Bioethics",
+    "topic": "Zoology & Wildlife Policy",
+    "topics": [
+      "Zoology",
+      "Conservation",
+      "Wildlife Law",
+      "Policy Delphi"
+    ],
+    "date": "June 12, 2025",
+    "cohort": "wildlife biologists, ecologists & megafauna policy specialists",
+    "sourceType": "academic",
+    "questions": [
+      {
+        "label": "Round 1 Legislative Proposal Breakdown (523 Conforming Issues)",
+        "text": "34 experts in R1 proposed 523 legislative reforms across hunting, translocation, welfare, and trade (28 rated 363 relevant in R2; 19 confirmed 254 final consensus reforms in R3 across 19 categories: 81 elephant, 70 lion, 59 rhino, 44 leopard).",
+        "type": "categorical",
+        "total": 523,
+        "options": [
+          {
+            "label": "Amend existing legislation (260 issues)",
+            "pct": 49.7
+          },
+          {
+            "label": "Add new legislative provisions (233 issues)",
+            "pct": 44.6
+          },
+          {
+            "label": "Remove existing measures (30 issues)",
+            "pct": 5.7
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "Polarized / Rejected Conservation Proposals",
+        "text": "Which high-profile wildlife management proposals failed to gain specialist consensus in Round 2–3?",
+        "type": "evidence",
+        "total": 40,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "70% Consensus Threshold Across 3 Rounds",
+          "scoreText": "Horn destruction 21.4% · Madikwe threat 23.1%",
+          "verdict": "Amend, Do Not Blanket-Ban",
+          "tone": "mixed",
+          "summary": "Specialists favored amendments (49.7%) & 617 policy additions over destroying rhino-horn stockpiles (21.4%) or framing Madikwe elephants as a rhino threat.",
+          "metaRight": "Front. Vet. Sci. 2025 · 40 experts"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6231071/",
+    "title": "Measuring Ecological Rewilding: Evidence-Based Intervention Effectiveness (0–4 Scale)",
+    "panel": "Wildlife Biologists & Zoology Policy Panels",
+    "source": "Torres et al. (2018, Phil. Trans. R. Soc. B, Conservation Evidence Synthesis)",
+    "discipline": "Biology, Neuroscience & Bioethics",
+    "topic": "Zoology & Rewilding",
+    "topics": [
+      "Zoology",
+      "Rewilding",
+      "Conservation Evidence",
+      "Ecology"
+    ],
+    "date": "October 22, 2018",
+    "cohort": "wildlife biologists, ecologists & megafauna policy specialists",
+    "sourceType": "academic",
+    "questions": [
+      {
+        "label": "Table 1 · Rewilding Intervention Effectiveness Scores (0–4 Scale)",
+        "text": "Restorative interventions scored on the Conservation Evidence 0–4 effectiveness framework (4 = Beneficial, 3 = Likely beneficial, 2 = Trade-off between benefits and harms, 0 = Unknown/no evidence).",
+        "type": "rating",
+        "total": 9,
+        "rating": {
+          "scale": "Conservation Evidence Score (0 = Unknown to 4 = Beneficial)",
+          "min": 0,
+          "max": 4,
+          "minLabel": "0 (Unknown)",
+          "maxLabel": "4 (Beneficial)",
+          "midLabel": "2 (Trade-off)",
+          "mean": 2.67,
+          "metricLabel": "Top (4/4): Stop logging, hunting & extractive fishing",
+          "breakdown": [
+            {
+              "group": "Ceasing/reducing logging (old-growth priority)",
+              "mean": 4
+            },
+            {
+              "group": "Restricting terrestrial hunting",
+              "mean": 4
+            },
+            {
+              "group": "Restricting extractive aquatic fishing",
+              "mean": 4
+            },
+            {
+              "group": "Reducing mining impacts",
+              "mean": 3
+            },
+            {
+              "group": "Leaving deadwood in forests",
+              "mean": 3
+            },
+            {
+              "group": "Eliminating artificial wildlife feeding (trade-off)",
+              "mean": 2
+            },
+            {
+              "group": "Cropland / grassland abandonment (trade-off)",
+              "mean": 2
+            },
+            {
+              "group": "Leaving carrion in the field (trade-off)",
+              "mean": 2
+            },
+            {
+              "group": "Self-sustaining population reinforcement (unknown)",
+              "mean": 0
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://iopscience.iop.org/article/10.1088/1748-9326/11/4/048002/pdf",
+    "title": "Consensus on Consensus: Synthesis of Earth-Scientist & Geoscientist Climate Surveys",
+    "panel": "Earth Scientists & Geologists",
+    "source": "Cook, Oreskes, Doran, Verheggen et al. (2016, Environ. Res. Lett., Synthesis Table 1)",
+    "discipline": "Physics & Natural Sciences",
+    "topic": "Earth Science & Climate",
+    "topics": [
+      "Earth Science",
+      "Geology",
+      "Climate Consensus",
+      "Climatology"
+    ],
+    "date": "April 13, 2016",
+    "cohort": "Earth scientists, climatologists & BGS field geologists",
+    "sourceType": "academic",
+    "questions": [
+      {
+        "label": "Table 1 · Human-Caused Climate Change Consensus Across Expert Earth-Science Surveys",
+        "text": "Side-by-side synthesis comparing overall Earth/geoscience communities against actively publishing climate specialists across 7 major independent surveys.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 3748,
+        "options": [
+          {
+            "label": "Cook et al. (2013) — Self-rated papers (1,381 papers)",
+            "pct": 97.2
+          },
+          {
+            "label": "Cook et al. (2013) — Abstract ratings (4,014 abstracts)",
+            "pct": 97.1
+          },
+          {
+            "label": "Doran & Zimmerman (2009) — Active climatologists (n=77; all 3,146: 82%)",
+            "pct": 97
+          },
+          {
+            "label": "Anderegg et al. (2010) — Top 200 published climate researchers",
+            "pct": 97
+          },
+          {
+            "label": "Carlton et al. (2015) — Climate-focused Big-10 scientists (all 698: 91.9%)",
+            "pct": 96.7
+          },
+          {
+            "label": "Pew / AAAS (2015) — Working PhD Earth scientists (all 3,748: 87%)",
+            "pct": 93
+          },
+          {
+            "label": "Stenhouse et al. (2014) — Climate-publishing AMS (all 1,821: 73%)",
+            "pct": 93
+          },
+          {
+            "label": "Verheggen et al. (2014) — >10 climate papers (all 1,868: 84–86%)",
+            "pct": 90
+          },
+          {
+            "label": "Farnsworth & Lichter (2012) — AMS / AGU members (n=489)",
+            "pct": 84
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://se.copernicus.org/articles/6/727/2015/se-6-727-2015.pdf",
+    "title": "British Geological Survey Expert Elicitation on Uncertainty in Mapped Geological Boundaries",
+    "panel": "Earth Scientists & Geologists",
+    "source": "Lark et al. (2015, Solid Earth, N = 5 BGS Field Geologists)",
+    "discipline": "Physics & Natural Sciences",
+    "topic": "Geology & Spatial Uncertainty",
+    "topics": [
+      "Earth Science",
+      "Geology",
+      "Mapping",
+      "Expert Elicitation"
+    ],
+    "date": "June 17, 2015",
+    "cohort": "Earth scientists, climatologists & BGS field geologists",
+    "sourceType": "academic",
+    "questions": [
+      {
+        "label": "Consensus Rate on Field-Boundary Error Distributions",
+        "text": "Can experienced geological surveyors converge on quantitative positional error models for mapped geological lines?",
+        "type": "evidence",
+        "total": 5,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Structured SHELF-Style Elicitation · 6 Scenarios",
+          "scoreText": "5 of 6 Scenarios Reached Consensus (83.3%)",
+          "verdict": "Viable Except Complex Drift",
+          "tone": "agree",
+          "summary": "Five British Geological Survey geologists agreed on error bounds in 5/6 mapping contexts, failing consensus only on complex superficial deposit boundaries.",
+          "metaRight": "Solid Earth 2015 · BGS trial"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5019282/",
+    "title": "Evidence-Based Practice Familiarity, Training Gaps & Behavior Among Dutch Social Workers",
+    "panel": "Social Workers (Clinical & EBP Surveys)",
+    "source": "van der Zwet et al. (2016, Research on Social Work Practice, N = 341)",
+    "discipline": "Public Policy & Governance",
+    "topic": "Social Work & Evidence-Based Practice",
+    "topics": [
+      "Social Work",
+      "Evidence-Based Practice",
+      "Training"
+    ],
+    "date": "September 1, 2016",
+    "cohort": "practicing clinical & transplant social workers (N = 141–341)",
+    "sourceType": "practitioner",
+    "questions": [
+      {
+        "label": "Self-Reported Familiarity with the Evidence-Based Practice Process (N = 341)",
+        "text": "National sample of Dutch social workers (75.7% female, mean 14.3 yrs practice; 54.5% adult services, 19.4% youth, 12.3% vulnerable groups, 11.1% elderly). 70.4% had NO student EBP coursework and 80.4% had NO continuing EBP education.",
+        "type": "categorical",
+        "total": 341,
+        "options": [
+          {
+            "label": "Very little familiarity with EBP process (n=157)",
+            "pct": 46
+          },
+          {
+            "label": "No familiarity with EBP process (n=139)",
+            "pct": 40.8
+          },
+          {
+            "label": "Quite a bit of familiarity (n=45)",
+            "pct": 13.2
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "EBPPAS Scale Means · Attitudes Outpace Actual EBP Behavior (1–5 Scale)",
+        "text": "Per-item means on the 45-item EBP Process Assessment Scale. Prior student EBP coursework significantly raised actual behavior scores (22.32 vs 17.75, p < 0.001).",
+        "type": "rating",
+        "total": 341,
+        "rating": {
+          "scale": "EBPPAS Per-Item Mean (1 = Low to 5 = High)",
+          "min": 1,
+          "max": 5,
+          "minLabel": "1 (Low)",
+          "maxLabel": "5 (High)",
+          "midLabel": "3",
+          "mean": 2.88,
+          "metricLabel": "Attitude (3.2) vs. Actual Behavior (2.3)",
+          "breakdown": [
+            {
+              "group": "Attitude toward EBP",
+              "mean": 3.2
+            },
+            {
+              "group": "Familiarity with EBP",
+              "mean": 3.1
+            },
+            {
+              "group": "Perceived feasibility",
+              "mean": 3
+            },
+            {
+              "group": "Intentions to use EBP",
+              "mean": 2.8
+            },
+            {
+              "group": "Actual EBP behavior",
+              "mean": 2.3
+            }
+          ]
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13672900/",
+    "title": "US Transplant Social Workers on Psychosocial & Caregiver Assessment Protocols",
+    "panel": "Social Workers (Clinical & EBP Surveys)",
+    "source": "Chen et al. (2026, Progress in Transplantation, N = 141 US TSWs)",
+    "discipline": "Public Policy & Governance",
+    "topic": "Social Work & Healthcare",
+    "topics": [
+      "Social Work",
+      "Transplant Care",
+      "Psychosocial Assessment"
+    ],
+    "date": "October 1, 2026",
+    "cohort": "practicing clinical & transplant social workers (N = 141–341)",
+    "sourceType": "practitioner",
+    "questions": [
+      {
+        "label": "Domains Included in Routine Transplant Psychosocial Assessments (N = 141)",
+        "text": "National US survey of transplant social workers (97.9% MSW, 83.7% highest clinical licensure, mean 17.6 yrs practice). Near-universal alignment on identifying support networks and caregiver availability, but wide divergence on corroborative verification and unique medical needs.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 141,
+        "options": [
+          {
+            "label": "Identify patient’s social support network",
+            "pct": 99.3
+          },
+          {
+            "label": "Evaluate caregiver availability (both top two: 96.5%)",
+            "pct": 97.2
+          },
+          {
+            "label": "Assess post-transplant transportation",
+            "pct": 95
+          },
+          {
+            "label": "Evaluate caregiver ability",
+            "pct": 90.8
+          },
+          {
+            "label": "Assess relationship stability",
+            "pct": 85.8
+          },
+          {
+            "label": "Evaluate caregiver willingness",
+            "pct": 83.7
+          },
+          {
+            "label": "Collect corroborative confirmation of caregiver adequacy (text least freq.)",
+            "pct": 58.2
+          },
+          {
+            "label": "Identify unique post-transplant medical support needs (text least freq.)",
+            "pct": 58.2
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9646517/",
+    "title": "Multinational Delphi Consensus to End the COVID-19 Public Health Threat (112 Countries)",
+    "panel": "Global Public Health Experts (Nature Delphi)",
+    "source": "Lazarus et al. (2022, Nature, N = 386 Experts Across 112 Countries)",
+    "discipline": "Medicine, Health & Nutrition",
+    "topic": "Public Health & Epidemiology",
+    "topics": [
+      "Public Health",
+      "COVID-19",
+      "Airborne Transmission",
+      "Vaccines"
+    ],
+    "date": "November 3, 2022",
+    "cohort": "public health experts across 112 countries (Nature Delphi, N = 386)",
+    "sourceType": "academic",
+    "questions": [
+      {
+        "label": "STMT4.1 · SARS-CoV-2 Is Airborne, Highest Risk Indoors with Poor Ventilation",
+        "text": "Table 2–3 exact 4-point agreement ratings across 386 public health experts in 112 countries (Agree / Somewhat Agree / Somewhat Disagree / Disagree; zero rounded dissent).",
+        "type": "consensus",
+        "consensus": {
+          "sa": 286,
+          "a": 25,
+          "u": 0,
+          "d": 0,
+          "sd": 0,
+          "no": 0,
+          "p_sa": 92,
+          "p_a": 8,
+          "p_u": 0,
+          "p_d": 0,
+          "p_sd": 0,
+          "p_no": 0,
+          "total": 311,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "STMT1.7 · Ending Government Control Measures ≠ End of Public Health Threat",
+        "text": "99% combined agreement (94% agree + 5% somewhat agree). Matches STMT1.4 (99% false info undermines cohesion) & STMT2.6 (99% global supply-chain vulnerability).",
+        "type": "consensus",
+        "consensus": {
+          "sa": 296,
+          "a": 16,
+          "u": 0,
+          "d": 3,
+          "sd": 0,
+          "no": 0,
+          "p_sa": 94,
+          "p_a": 5,
+          "p_u": 0,
+          "p_d": 1,
+          "p_sd": 0,
+          "p_no": 0,
+          "total": 315,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "STMT3.6 · Vaccination Alone Is Insufficient to End the Pandemic Threat",
+        "text": "Also STMT4.2 (96% agree endemicity ≠ lower virulence), STMT4.4 (96% voluntary compliance insufficient), STMT4.6 (96% N95/FFP2 masks important in high-risk settings).",
+        "type": "consensus",
+        "consensus": {
+          "sa": 256,
+          "a": 43,
+          "u": 0,
+          "d": 9,
+          "sd": 3,
+          "no": 0,
+          "p_sa": 83,
+          "p_a": 14,
+          "p_u": 0,
+          "p_d": 3,
+          "p_sd": 1,
+          "p_no": 0,
+          "total": 311,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "STMT3.1 · Severe Harm Allows Governments to Override Vaccine Refusal Autonomy",
+        "text": "Contrasted with STMT3.2 (84% agree individuals retain medical autonomy against provider advice: 59% A, 25% SA, 8% SD, 8% D).",
+        "type": "consensus",
+        "consensus": {
+          "sa": 209,
+          "a": 73,
+          "u": 0,
+          "d": 15,
+          "sd": 12,
+          "no": 0,
+          "p_sa": 68,
+          "p_a": 24,
+          "p_u": 0,
+          "p_d": 5,
+          "p_sd": 4,
+          "p_no": 0,
+          "total": 309,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      },
+      {
+        "label": "STMT1.6 · Blaming Unvaccinated Individuals Shifts Attention from Government Accountability",
+        "text": "One of the lower-consensus (\"Grade B\") items inside the 41-statement Delphi (88% agree vs. 12% disagree).",
+        "type": "consensus",
+        "consensus": {
+          "sa": 175,
+          "a": 95,
+          "u": 0,
+          "d": 25,
+          "sd": 12,
+          "no": 0,
+          "p_sa": 57,
+          "p_a": 31,
+          "p_u": 0,
+          "p_d": 8,
+          "p_sd": 4,
+          "p_no": 0,
+          "total": 307,
+          "maj": "Strong Agree"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5554523/",
+    "title": "Dispelling the Myth: Training in Neuroscience Reduces — But Does Not Eliminate — Neuromyths",
+    "panel": "Educators & Educational Neuroscientists",
+    "source": "Macdonald et al. (2017, Front. Psychol., Public N=3,045 · Educators N=598 · High-Neuro N=234)",
+    "discipline": "Higher Education & Media",
+    "topic": "Educational Studies & Neuromyths",
+    "topics": [
+      "Education",
+      "Neuromyths",
+      "Learning Styles",
+      "Neuroscience"
+    ],
+    "date": "August 10, 2017",
+    "cohort": "educators, neuroscientists & general public controls",
+    "sourceType": "academic",
+    "questions": [
+      {
+        "label": "Table 5 · Educators Endorsing Classic Neuromyths (vs. Public & High-Neuroscience)",
+        "text": "Share of Educators (N=598) answering incorrectly (endorsing the myth), contrasted with General Public (N=3,045) and High-Neuroscience Exposure (N=234). Average myth endorsement fell across expertise: 68% Public -> 56% Educators -> 46% High-Neuroscience.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 598,
+        "options": [
+          {
+            "label": "Preferred learning styles boost learning (Public 93% · High-Neuro 78%)",
+            "pct": 76
+          },
+          {
+            "label": "Sensory-dominated learning styles (Public 88% · High-Neuro 68%)",
+            "pct": 71
+          },
+          {
+            "label": "Dyslexia = seeing letters backwards (Public 76% · High-Neuro 50%)",
+            "pct": 59
+          },
+          {
+            "label": "Classical music boosts reasoning (Public 59% · High-Neuro 43%)",
+            "pct": 55
+          },
+          {
+            "label": "Sugar reduces children’s attention (Public 59% · High-Neuro 39%)",
+            "pct": 50
+          },
+          {
+            "label": "Left-brained vs. right-brained learners (Public 64% · High-Neuro 32%)",
+            "pct": 49
+          },
+          {
+            "label": "Humans use only 10% of their brain (Public 36% · High-Neuro 14%)",
+            "pct": 33
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3475349/",
+    "title": "Neuromyths in Education: Prevalence and Predictors Among UK and Dutch Teachers",
+    "panel": "Educators & Educational Neuroscientists",
+    "source": "Dekker et al. (2012, Frontiers in Psychology, N = 242 Teachers)",
+    "discipline": "Higher Education & Media",
+    "topic": "Educational Studies & Neuromyths",
+    "topics": [
+      "Education",
+      "Neuromyths",
+      "Teachers",
+      "Brain Gym"
+    ],
+    "date": "October 18, 2012",
+    "cohort": "educators, neuroscientists & general public controls",
+    "sourceType": "academic",
+    "questions": [
+      {
+        "label": "Table 1 · Teachers Believing Neuromyths (UK vs. Netherlands, N = 242)",
+        "text": "Overall, teachers believed 49% of 15 classic neuromyths. Paradoxically, greater general brain knowledge positively predicted believing MORE neuromyths (B = 0.240, p = 0.001).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 242,
+        "options": [
+          {
+            "label": "Learning styles (UK 93% · NL 96%) — avg",
+            "pct": 94.5
+          },
+          {
+            "label": "Left-brain / right-brain dominance (UK 91% · NL 86%) — avg",
+            "pct": 88.5
+          },
+          {
+            "label": "Brain Gym coordination exercises (UK 88% · NL 82%) — avg",
+            "pct": 85
+          },
+          {
+            "label": "Omega-3 boosts achievement (UK 69% · NL 54%) — avg",
+            "pct": 61.5
+          },
+          {
+            "label": "Sugar reduces attention (UK 57% · NL 55%) — avg",
+            "pct": 56
+          },
+          {
+            "label": "Use only 10% of brain (UK 48% · NL 46%) — avg",
+            "pct": 47
+          },
+          {
+            "label": "Drinking water prevents brain shrinking (UK 29% · NL 16%) — avg",
+            "pct": 22.5
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://fordhaminstitute.org/sites/default/files/publication/pdfs/teachers-desk-science-reading-progress-report-final-429.pdf",
+    "title": "From the Teacher’s Desk: A Science of Reading Progress Report (US K–3 Teachers)",
+    "panel": "K–3 Literacy Teachers (RAND / Fordham)",
+    "source": "Griffith & Fitzpatrick (April 2026, Fordham Institute / RAND ATP, N = 1,244)",
+    "discipline": "Higher Education & Media",
+    "topic": "Early Literacy & Education Policy",
+    "topics": [
+      "Education",
+      "Science of Reading",
+      "Phonics",
+      "K-3 Teachers"
+    ],
+    "date": "April 29, 2026",
+    "cohort": "nationally representative US K–3 public-school teachers (N = 1,244)",
+    "sourceType": "practitioner",
+    "questions": [
+      {
+        "label": "Instructional Approach, Training & Curriculum Usage (N = 1,244, 41.6% Completion)",
+        "text": "Nationally representative RAND American Teacher Panel survey of US K–3 ELA/ESL public-school teachers. Nearly half rely on structured phonics, yet ~1/3 still use balanced literacy/cueing and 41% in high-poverty schools do not express a clear preference for phonics over cueing (54th vs. 44th percentile SoR knowledge gap).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 1244,
+        "options": [
+          {
+            "label": "Favor phonics over cueing (30% both equally, 2% cueing)",
+            "pct": 68
+          },
+          {
+            "label": "Recent PD emphasized phonics \"a lot\" (SoR overall: 52%)",
+            "pct": 56
+          },
+          {
+            "label": "Take \"structured\" phonics approach (~33% balanced, ~20% eclectic)",
+            "pct": 50
+          },
+          {
+            "label": "High-poverty teachers NOT clearly favoring phonics over cueing",
+            "pct": 41
+          },
+          {
+            "label": "Use i-Ready Reading (42% high-poverty vs. 31% low-poverty)",
+            "pct": 33
+          },
+          {
+            "label": "Answered all 3 reading-comprehension quiz items correctly",
+            "pct": 23
+          },
+          {
+            "label": "Preservice college prep emphasized phonics \"a lot\"",
+            "pct": 23
+          },
+          {
+            "label": "Still use Benchmark Advance (discredited 3-cueing concerns)",
+            "pct": 19
+          },
+          {
+            "label": "Still use Fountas & Pinnell",
+            "pct": 16
+          }
+        ],
+        "quotes": []
+      },
+      {
+        "label": "State Policy Audit · What Actually Raises Teacher Reading-Science Knowledge?",
+        "text": "Across 18 state Science of Reading policies evaluated, which one predicts stronger teacher knowledge?",
+        "type": "evidence",
+        "total": 1244,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "18 State Literacy Policies Audited",
+          "scoreText": "1 of 18 Significant: SoR Licensure Exam",
+          "verdict": "Licensure Tests & In-Service PD Work",
+          "tone": "agree",
+          "summary": "Only requiring a Science of Reading-aligned initial licensure test predicted higher scores; UFLI Foundations is now #1 curriculum (CKLA users also score higher).",
+          "metaRight": "Fordham / RAND 2026 · N = 1,244"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3231885/",
+    "title": "LiST Delphi: Neonatal Resuscitation Effectiveness on Intrapartum & Preterm Mortality",
+    "panel": "Neonatology & Infant Care Consensus Panels",
+    "source": "Lee et al. (2011, BMC Public Health, N = 18 Neonatologists / 5 WHO Regions)",
+    "discipline": "Medicine, Health & Nutrition",
+    "topic": "Neonatology & Infant Care",
+    "topics": [
+      "Infant Care",
+      "Neonatology",
+      "Resuscitation",
+      "Global Health"
+    ],
+    "date": "April 13, 2011",
+    "cohort": "international neonatologists & 10-society pediatric allergy panels",
+    "sourceType": "practitioner",
+    "questions": [
+      {
+        "label": "Table 5 · Estimated Cause-Specific Neonatal Mortality Reduction (Delphi Medians & Meta-Analysis)",
+        "text": "18 international neonatology/pediatric experts estimated mortality cuts beyond baseline newborn care (facility intrapartum figure derives from meta-analysis: RR = 0.70, 95% CI 16–41%).",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 18,
+        "options": [
+          {
+            "label": "Facility basic resuscitation — term intrapartum deaths (meta-analysis)",
+            "pct": 30
+          },
+          {
+            "label": "Community bag-and-mask resuscitation — term intrapartum (IQR 15–25%)",
+            "pct": 20
+          },
+          {
+            "label": "Immediate assessment & stimulation — term intrapartum (IQR 5–15%)",
+            "pct": 10
+          },
+          {
+            "label": "Immediate assessment & stimulation — preterm deaths (IQR 5–10%)",
+            "pct": 10
+          },
+          {
+            "label": "Facility basic resuscitation — preterm deaths (IQR 10–20%)",
+            "pct": 10
+          },
+          {
+            "label": "Community basic resuscitation — preterm deaths (IQR 5–10%)",
+            "pct": 5
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3231884/",
+    "title": "LiST Delphi: Clean Birth & Postnatal Practices Against Neonatal Sepsis and Tetanus",
+    "panel": "Neonatology & Infant Care Consensus Panels",
+    "source": "Blencowe et al. (2011, BMC Public Health, LiST Expert Delphi)",
+    "discipline": "Medicine, Health & Nutrition",
+    "topic": "Neonatology & Infant Care",
+    "topics": [
+      "Infant Care",
+      "Sepsis",
+      "Tetanus",
+      "Clean Birth"
+    ],
+    "date": "April 13, 2011",
+    "cohort": "international neonatologists & 10-society pediatric allergy panels",
+    "sourceType": "practitioner",
+    "questions": [
+      {
+        "label": "Table 6 · Median Mortality Reduction from Clean Birth & Postnatal Care",
+        "text": "Expert Delphi median percentage reductions in cause-specific neonatal sepsis and tetanus mortality across delivery settings.",
+        "type": "categorical",
+        "multiSelect": true,
+        "total": 18,
+        "options": [
+          {
+            "label": "Sepsis cut — Clean postnatal newborn care at home (IQR 25–50%)",
+            "pct": 40
+          },
+          {
+            "label": "Tetanus cut — Clean postnatal care at home (IQR 30–50%)",
+            "pct": 40
+          },
+          {
+            "label": "Tetanus cut — Clean birth in facility",
+            "pct": 38
+          },
+          {
+            "label": "Tetanus cut — Clean birth at home w/ skilled attendant",
+            "pct": 35
+          },
+          {
+            "label": "Tetanus cut — Clean birth at home w/o skilled attendant (IQR 20–30%)",
+            "pct": 30
+          },
+          {
+            "label": "Sepsis cut — Clean birth in facility (IQR 23.75–36.25%)",
+            "pct": 27
+          },
+          {
+            "label": "Sepsis cut — Clean birth at home w/ skilled attendant (IQR 19–30%)",
+            "pct": 23
+          },
+          {
+            "label": "Sepsis cut — Clean birth at home w/o skilled attendant (IQR 10–20%)",
+            "pct": 15
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4522975/",
+    "title": "Ten-Society Pediatric Consensus Reversing Delayed Peanut Avoidance in High-Risk Infants",
+    "panel": "Neonatology & Infant Care Consensus Panels",
+    "source": "Fleischer et al. / AAP, AAAAI, ACAAI, EAACI, WAO & 5 Societies (2015, WAO J.)",
+    "discipline": "Medicine, Health & Nutrition",
+    "topic": "Pediatric Allergy & Infant Nutrition",
+    "topics": [
+      "Infant Care",
+      "Peanut Allergy",
+      "Pediatrics",
+      "Consensus Shift"
+    ],
+    "date": "June 15, 2015",
+    "cohort": "international neonatologists & 10-society pediatric allergy panels",
+    "sourceType": "practitioner",
+    "consensusShift": true,
+    "questions": [
+      {
+        "label": "Consensus Reversal · Pre-2008 Avoidance vs. Early Introduction (4–11 Months)",
+        "text": "Should high-risk infants (severe eczema/egg allergy) avoid peanut until age 3, or introduce it early?",
+        "type": "evidence",
+        "total": 10,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "10 Global Allergy & Pediatric Societies (LEAP RCT)",
+          "scoreText": "11–25% ARR · Up to 80% RRR",
+          "verdict": "Reversed to Early Introduction",
+          "tone": "strong-agree",
+          "summary": "AAP, AAAAI, ACAAI, EAACI, WAO, ASCIA, CSACI, IAACI, JSA & SPD reversed avoidance advice, recommending peanut introduction at 4–11 months in high-risk infants.",
+          "metaRight": "WAO J. 2015 · 10 Societies"
+        },
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7848064/",
+    "title": "UK Multi-Species Animal Welfare Prioritization Delphi Across Eight Domestic & Farm Species",
+    "panel": "Animal Welfare & Veterinary Ethics Panels",
+    "source": "Rioja-Lang et al. (2020, Veterinary Record, 2-Round Delphi + 21-Expert Workshop)",
+    "discipline": "Biology, Neuroscience & Bioethics",
+    "topic": "Animal Care & Welfare",
+    "topics": [
+      "Animal Care",
+      "Animal Welfare",
+      "Veterinary Science",
+      "Delphi"
+    ],
+    "date": "November 2, 2020",
+    "cohort": "animal welfare scientists & veterinary ethics Delphi panels",
+    "sourceType": "academic",
+    "questions": [
+      {
+        "label": "Top #1–#2 Severity × Duration Welfare Priorities by Species Group",
+        "text": "Across 8 species groups (66–118 welfare issues each), what did UK specialists rank as the single highest-priority threats?",
+        "type": "evidence",
+        "total": 21,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "Fleiss’ κ: Rabbits 0.40–0.47 · Cattle 0.16–0.26",
+          "scoreText": "8 Species · 653 Total Issues Ranked",
+          "verdict": "Breeding, Socialization & Housing Lead",
+          "tone": "agree",
+          "summary": "Cats: social env./aging · Dogs: breeding · Rabbits: handling · Horses: delayed euthanasia · Pigs: behaviour · Poultry: breeding · Dairy: nutrition.",
+          "metaRight": "Vet. Rec. 2020 · 21 workshop"
+        },
+        "quotes": []
+      },
+      {
+        "label": "Number of Distinct Welfare Issues Evaluated per Species (Total = 653)",
+        "text": "Initial Round 1 inventory compiled across companion, equine, and livestock panels (note: Sheep/beef #1 = neglect, #2 = lameness).",
+        "type": "categorical",
+        "total": 653,
+        "options": [
+          {
+            "label": "Cats (118 issues; #1 inappropriate home/social env.)",
+            "pct": 18.1
+          },
+          {
+            "label": "Horses (84 issues; #1 delayed euthanasia decisions)",
+            "pct": 12.9
+          },
+          {
+            "label": "Poultry (81 issues; #1 breeding consequences)",
+            "pct": 12.4
+          },
+          {
+            "label": "Pigs (80 issues; #1 unmet behavioural needs / tail-biting)",
+            "pct": 12.3
+          },
+          {
+            "label": "Rabbits (76 issues; #1 lack of socialization/handling)",
+            "pct": 11.6
+          },
+          {
+            "label": "Small ruminants (76 issues; #1 neglect, #2 lameness)",
+            "pct": 11.6
+          },
+          {
+            "label": "Cattle (72 issues; dairy #1 nutrition, beef #1 neglect)",
+            "pct": 11
+          },
+          {
+            "label": "Dogs (66 issues; #1 genetic/breeding, #2 socialization)",
+            "pct": 10.1
+          }
+        ],
+        "quotes": []
+      }
+    ]
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11883819/",
+    "title": "Positive Animal Welfare (PAW): European COST Action Interdisciplinary Consensus Definition",
+    "panel": "Animal Welfare & Veterinary Ethics Panels",
+    "source": "Rault et al. (2025, Biology Letters, 23-Author COST Action Consensus)",
+    "discipline": "Biology, Neuroscience & Bioethics",
+    "topic": "Animal Care & Welfare",
+    "topics": [
+      "Animal Care",
+      "Positive Animal Welfare",
+      "Flourishing",
+      "Consensus Shift"
+    ],
+    "date": "January 15, 2025",
+    "cohort": "animal welfare scientists & veterinary ethics Delphi panels",
+    "sourceType": "academic",
+    "consensusShift": true,
+    "questions": [
+      {
+        "label": "Shift from \"Minimizing Suffering\" to \"Flourishing & Agency\"",
+        "text": "How should animal welfare science define Positive Animal Welfare beyond the absence of disease and pain?",
+        "type": "evidence",
+        "total": 23,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "23-Author Interdisciplinary COST Action",
+          "scoreText": "Flourishing + Positive States + Agency",
+          "verdict": "Beyond Absence of Suffering",
+          "tone": "strong-agree",
+          "summary": "Defines PAW as flourishing via predominantly positive mental states, competence, resilience, and rewarding choices/opportunities to pursue desired goals.",
+          "metaRight": "Biol. Lett. 2025 · 23 authors"
+        },
+        "quotes": [
+          {
+            "author": "Rault et al. (2025, Biology Letters)",
+            "affil": "European COST Action PAW Consortium",
+            "vote": "Consensus",
+            "text": "PAW can be defined as the animal flourishing through the experience of predominantly positive mental states and the development of competence and resilience... having choices and opportunities to actively pursue goals."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5155311/",
+    "title": "Irish Veterinary Ethics Policy Delphi: Food-Chain Enforcement vs. Clinical Discretion",
+    "panel": "Animal Welfare & Veterinary Ethics Panels",
+    "source": "Magalhães-Sant’Ana, More, Morton & Hanlon (2016, The Veterinary Record, N = 40 R2 / 39 R3)",
+    "discipline": "Biology, Neuroscience & Bioethics",
+    "topic": "Veterinary Ethics",
+    "topics": [
+      "Animal Care",
+      "Veterinary Ethics",
+      "Policy Delphi",
+      "Antibiotic Stewardship"
+    ],
+    "date": "December 15, 2016",
+    "cohort": "animal welfare scientists & veterinary ethics Delphi panels",
+    "sourceType": "academic",
+    "questions": [
+      {
+        "label": "Dichotomy Across 20 Vignettes · Hard Enforcement vs. Soft Professional Guidance",
+        "text": "Out of 56 invited Irish veterinarians and vet nurses (N = 40 R2, 39 R3), how should the profession address ethical breaches?",
+        "type": "evidence",
+        "total": 40,
+        "evidence": {
+          "display": "verdict",
+          "barPct": null,
+          "metric": "3 Domains · 20 Ethical Vignettes (V1–V20)",
+          "scoreText": "Food Chain -> Enforcement · Clinic -> Guidelines",
+          "verdict": "Split Regulatory Prescription",
+          "tone": "agree",
+          "summary": "Rules alone are insufficient. Panel backed hard enforcement for meat-inspection, export & TB fraud, vs. guidelines for referrals, surplus foals & antibiotics.",
+          "metaRight": "PMC5155311 · 56 invited / 40 R2"
+        },
+        "quotes": []
+      }
+    ]
   }
 ]
