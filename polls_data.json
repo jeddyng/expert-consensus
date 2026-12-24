@@ -162877,5 +162877,1766 @@
         }
       }
     ]
+  },
+  {
+    "title": "Social Relationships & Mortality Risk (148 Studies, N = 308,849)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20668659/",
+    "source": "Holt-Lunstad, Smith & Layton (July 2010, PLoS Medicine, 7(7): e1000316, PMID 20668659)",
+    "panel": "Clinical & Medical Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "148 prospective studies (N = 308,849 participants)",
+    "sourceType": "meta",
+    "date": "July 27, 2010",
+    "topics": [
+      "Longevity",
+      "Social Relationships",
+      "Mortality",
+      "Public Health"
+    ],
+    "questions": [
+      {
+        "label": "Survival Odds Associated With Stronger Social Ties",
+        "text": "How strongly does the quality and quantity of social relationships predict living longer across prospective mortality studies?",
+        "plainQ": "How strongly do close social ties predict living longer?",
+        "type": "meta",
+        "total": 148,
+        "quotes": [],
+        "meta": {
+          "verdict": "+50% Survival Odds Overall (OR 1.50; Up to 1.91 for Social Integration)",
+          "tone": "strong-agree",
+          "metric": "Odds Ratio of Survival (OR, >1 = Longer Life)",
+          "noPlus": true,
+          "min": 0.8,
+          "max": 2.4,
+          "nullVal": 1,
+          "nullLabel": "OR 1.0 (No effect)",
+          "leftLabel": "Lower survival",
+          "rightLabel": "Higher survival odds →",
+          "studies": "148 studies (N = 308,849)",
+          "design": "Random-effects meta-analysis",
+          "pubBias": "Comparable to major mortality risks",
+          "plainSummary": "Across 148 studies covering 308,849 people, stronger social relationships were linked to a 50% higher likelihood of survival (OR 1.50)—and nearly double the odds (OR 1.91) for multi-dimensional social integration—consistent across age, sex, and baseline health.",
+          "rows": [
+            {
+              "label": "Complex social integration",
+              "est": 1.91,
+              "lo": 1.63,
+              "hi": 2.23,
+              "valText": "OR 1.91 [1.63, 2.23]",
+              "dir": "good"
+            },
+            {
+              "label": "Stronger social relationships (overall)",
+              "est": 1.5,
+              "lo": 1.42,
+              "hi": 1.59,
+              "valText": "OR 1.50 [1.42, 1.59]",
+              "dir": "good"
+            },
+            {
+              "label": "Living with others vs. alone (binary)",
+              "est": 1.19,
+              "lo": 0.99,
+              "hi": 1.44,
+              "valText": "OR 1.19 [0.99, 1.44]",
+              "dir": "null"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Loneliness, Social Isolation & Living Alone as Mortality Risk Factors",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25910392/",
+    "source": "Holt-Lunstad, Smith, Baker, Harris & Stephenson (March 2015, Perspectives on Psychological Science, 10(2): 227–237, PMID 25910392)",
+    "panel": "Clinical & Medical Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "Meta-analytic review of prospective mortality cohorts (1980–2014)",
+    "sourceType": "meta",
+    "date": "March 1, 2015",
+    "topics": [
+      "Longevity",
+      "Loneliness",
+      "Social Isolation",
+      "Mortality"
+    ],
+    "questions": [
+      {
+        "label": "Increased Mortality Odds From Living Alone, Isolation & Loneliness",
+        "text": "After adjusting for baseline health and confounds, how much do living alone, objective social isolation, and subjective loneliness raise early mortality risk?",
+        "plainQ": "Do feeling lonely, being socially isolated, and living alone raise the risk of early death?",
+        "type": "meta",
+        "total": 70,
+        "quotes": [],
+        "meta": {
+          "verdict": "+26% to +32% Higher Mortality Risk (Objective & Subjective Equal)",
+          "tone": "strong-agree",
+          "metric": "Adjusted Mortality Odds Ratio (OR, >1 = Higher Risk)",
+          "noPlus": true,
+          "min": 0.9,
+          "max": 1.5,
+          "nullVal": 1,
+          "nullLabel": "OR 1.0 (No risk)",
+          "leftLabel": "Lower risk",
+          "rightLabel": "Higher mortality risk →",
+          "studies": "Prospective cohorts (1980–2014)",
+          "design": "Weighted random-effects MA",
+          "pubBias": "Stronger risk under age 65",
+          "plainSummary": "Yes—at nearly identical levels. After adjusting for confounds, living alone raised mortality odds by 32% (OR 1.32), objective social isolation by 29% (OR 1.29), and subjective loneliness by 26% (OR 1.26), with even stronger risks among adults under age 65.",
+          "rows": [
+            {
+              "label": "Living alone (+32% mortality risk)",
+              "est": 1.32,
+              "valText": "OR 1.32",
+              "dir": "bad"
+            },
+            {
+              "label": "Social isolation (+29% mortality risk)",
+              "est": 1.29,
+              "valText": "OR 1.29",
+              "dir": "bad"
+            },
+            {
+              "label": "Loneliness (+26% mortality risk)",
+              "est": 1.26,
+              "valText": "OR 1.26",
+              "dir": "bad"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Cardiorespiratory Fitness (VO2 Max / METs), Heart Disease & All-Cause Mortality (33 Studies, N = 102,980)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19454641/",
+    "source": "Kodama, Saito, Tanaka et al. (May 20, 2009, JAMA, 301(19): 2024–2035, PMID 19454641)",
+    "panel": "Clinical & Medical Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "33 cohort studies (102,980 mortality; 84,323 CVD participants)",
+    "sourceType": "meta",
+    "date": "May 20, 2009",
+    "topics": [
+      "Longevity",
+      "Cardiorespiratory Fitness",
+      "Exercise",
+      "Mortality"
+    ],
+    "questions": [
+      {
+        "label": "Mortality & Cardiovascular Risk by Aerobic Fitness (METs)",
+        "text": "How strongly does maximal aerobic capacity (estimated in METs) predict heart disease events and all-cause mortality in healthy adults?",
+        "plainQ": "How much does higher aerobic fitness (VO2 max) cut heart disease and premature death?",
+        "type": "meta",
+        "total": 33,
+        "quotes": [],
+        "meta": {
+          "verdict": "−13% Mortality per +1 MET; Low Fitness Raises Death Risk +70%",
+          "tone": "strong-agree",
+          "metric": "Relative Risk (RR, <1 = Protective, >1 = Higher Risk)",
+          "noPlus": true,
+          "min": 0.7,
+          "max": 2.1,
+          "nullVal": 1,
+          "nullLabel": "RR 1.0 (No effect)",
+          "leftLabel": "← Lower risk",
+          "rightLabel": "Higher risk →",
+          "studies": "33 studies (N = 102,980)",
+          "design": "Random-effects meta-analysis",
+          "pubBias": "Threshold near 7.9 METs",
+          "plainSummary": "Substantially. Across 33 studies (102,980 healthy adults), each 1-MET gain in aerobic capacity (~1 km/h faster jogging pace) cut all-cause mortality by 13% (RR 0.87) and cardiovascular events by 15% (RR 0.85). People with low fitness (<7.9 METs) had 70% higher mortality than high-fitness peers.",
+          "rows": [
+            {
+              "label": "Per +1 MET aerobic capacity — CHD/CVD events",
+              "est": 0.85,
+              "lo": 0.82,
+              "hi": 0.88,
+              "valText": "RR 0.85 [0.82, 0.88]",
+              "dir": "good"
+            },
+            {
+              "label": "Per +1 MET aerobic capacity — all-cause mortality",
+              "est": 0.87,
+              "lo": 0.84,
+              "hi": 0.9,
+              "valText": "RR 0.87 [0.84, 0.90]",
+              "dir": "good"
+            },
+            {
+              "label": "Low (<7.9 METs) vs. intermediate fitness — mortality",
+              "est": 1.4,
+              "lo": 1.32,
+              "hi": 1.48,
+              "valText": "RR 1.40 [1.32, 1.48]",
+              "dir": "bad"
+            },
+            {
+              "label": "Low (<7.9 METs) vs. high fitness (≥10.9) — CHD/CVD",
+              "est": 1.56,
+              "lo": 1.39,
+              "hi": 1.75,
+              "valText": "RR 1.56 [1.39, 1.75]",
+              "dir": "bad"
+            },
+            {
+              "label": "Low (<7.9 METs) vs. high fitness (≥10.9) — mortality",
+              "est": 1.7,
+              "lo": 1.51,
+              "hi": 1.92,
+              "valText": "RR 1.70 [1.51, 1.92]",
+              "dir": "bad"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Muscular Strength (Handgrip & Leg Strength) & All-Cause Mortality (38 Studies, N = 1.91M)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29425700/",
+    "source": "García-Hermoso, Cavero-Redondo, Ramírez-Vélez et al. (Oct 2018, Arch Phys Med Rehabil, 99(10): 2100–2113, PMID 29425700)",
+    "panel": "Clinical & Medical Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "38 cohort studies (1,907,580 adults, 63,087 deaths)",
+    "sourceType": "meta",
+    "date": "October 1, 2018",
+    "topics": [
+      "Longevity",
+      "Grip Strength",
+      "Strength",
+      "Mortality"
+    ],
+    "questions": [
+      {
+        "label": "All-Cause Mortality Hazard Ratio: Higher vs. Lower Strength",
+        "text": "Do higher handgrip and leg-extension strength predict lower all-cause mortality in apparently healthy adults?",
+        "plainQ": "Does stronger grip or leg strength predict living longer in healthy adults?",
+        "type": "meta",
+        "total": 38,
+        "quotes": [],
+        "meta": {
+          "verdict": "Higher Handgrip Strength Cuts Mortality Risk by 31% (HR 0.69)",
+          "tone": "strong-agree",
+          "metric": "All-Cause Mortality Hazard Ratio (HR, <1 = Lower Risk)",
+          "noPlus": true,
+          "min": 0.45,
+          "max": 1.1,
+          "nullVal": 1,
+          "nullLabel": "HR 1.0 (No effect)",
+          "leftLabel": "← Lower mortality",
+          "rightLabel": "Higher mortality",
+          "studies": "38 studies (N = 1.91M, 63k deaths)",
+          "design": "Random-effects meta-analysis",
+          "pubBias": "Holds across age & follow-up",
+          "plainSummary": "Yes. Across 38 cohorts covering 1.91 million healthy adults (63,087 deaths), higher handgrip strength predicted 31% lower all-cause mortality overall (HR 0.69; 40% lower in women, HR 0.60), and higher leg extension strength predicted 14% lower mortality (HR 0.86).",
+          "rows": [
+            {
+              "label": "Higher handgrip strength — women",
+              "est": 0.6,
+              "lo": 0.51,
+              "hi": 0.69,
+              "valText": "HR 0.60 [0.51, 0.69]",
+              "dir": "good"
+            },
+            {
+              "label": "Higher handgrip strength — overall",
+              "est": 0.69,
+              "lo": 0.64,
+              "hi": 0.74,
+              "valText": "HR 0.69 [0.64, 0.74]",
+              "dir": "good"
+            },
+            {
+              "label": "Higher handgrip strength — men",
+              "est": 0.69,
+              "lo": 0.62,
+              "hi": 0.77,
+              "valText": "HR 0.69 [0.62, 0.77]",
+              "dir": "good"
+            },
+            {
+              "label": "Higher knee-extension (leg) strength",
+              "est": 0.86,
+              "lo": 0.8,
+              "hi": 0.93,
+              "valText": "HR 0.86 [0.80, 0.93]",
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Walking (Gait) Speed & Survival in Older Adults (9 Cohorts, N = 34,485)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21205966/",
+    "source": "Studenski, Perera, Patel et al. (Jan 5, 2011, JAMA, 305(1): 50–58, PMID 21205966)",
+    "panel": "Clinical & Medical Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "9 pooled cohorts (34,485 adults age 65+, 17,528 deaths)",
+    "sourceType": "meta",
+    "date": "January 5, 2011",
+    "topics": [
+      "Longevity",
+      "Walking Speed",
+      "Aging",
+      "Mortality"
+    ],
+    "questions": [
+      {
+        "label": "Mortality Risk Reduction per +0.1 m/s Faster Walking Speed",
+        "text": "How accurately does habitual walking speed predict long-term survival in community-dwelling older adults?",
+        "plainQ": "Does walking speed accurately predict how long older adults live?",
+        "type": "meta",
+        "total": 9,
+        "quotes": [],
+        "meta": {
+          "verdict": "−12% Mortality per +0.1 m/s Faster Gait (Matches Full Clinical Models)",
+          "tone": "strong-agree",
+          "metric": "Mortality Hazard Ratio per +0.1 m/s Gait (HR)",
+          "noPlus": true,
+          "min": 0.75,
+          "max": 1.05,
+          "nullVal": 1,
+          "nullLabel": "HR 1.0 (No link)",
+          "leftLabel": "← Longer survival",
+          "rightLabel": "Higher mortality",
+          "studies": "9 cohorts (N = 34,485, 6–21 yr follow-up)",
+          "design": "Individual-data pooled analysis",
+          "pubBias": "As accurate as full chronic-disease panel",
+          "plainSummary": "Remarkably well. Pooling 34,485 adults aged 65+ (17,528 deaths), each 0.1 m/s faster walking speed cut mortality risk by 12% (HR 0.88). Age, sex, and gait speed alone predicted survival as accurately as models combining chronic diseases, smoking, blood pressure, BMI, and hospitalizations.",
+          "rows": [
+            {
+              "label": "Mortality risk per +0.1 m/s faster walking speed",
+              "est": 0.88,
+              "lo": 0.87,
+              "hi": 0.9,
+              "valText": "HR 0.88 [0.87, 0.90]",
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Body-Mass Index (BMI) & All-Cause Mortality Across 4 Continents (239 Cohorts, 10.6M Adults)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27423262/",
+    "source": "Global BMI Mortality Collaboration (Aug 20, 2016, The Lancet, 388(10046): 776–786, PMID 27423262)",
+    "panel": "Clinical & Medical Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "239 prospective cohorts (10.6M total; 3.95M healthy never-smokers)",
+    "sourceType": "meta",
+    "date": "August 20, 2016",
+    "topics": [
+      "Longevity",
+      "BMI",
+      "Obesity",
+      "Mortality"
+    ],
+    "consensusShift": true,
+    "questions": [
+      {
+        "label": "All-Cause Mortality Hazard Ratios Across BMI Ranges (Healthy Never-Smokers)",
+        "text": "Once smokers, pre-existing disease, and early follow-up deaths are excluded, how does BMI relate to all-cause mortality across four continents?",
+        "plainQ": "What BMI range has the lowest mortality risk once smoking and pre-existing illness are removed?",
+        "type": "meta",
+        "total": 239,
+        "quotes": [],
+        "meta": {
+          "verdict": "Lowest Mortality at BMI 20–25; Both Underweight & Overweight Raise Risk",
+          "tone": "strong-agree",
+          "metric": "All-Cause Mortality HR (vs. BMI 22.5–25.0)",
+          "noPlus": true,
+          "min": 0.8,
+          "max": 3,
+          "nullVal": 1,
+          "nullLabel": "HR 1.0 (BMI 22.5–25)",
+          "leftLabel": "Lower risk",
+          "rightLabel": "Higher mortality risk →",
+          "studies": "189 cohorts (3.95M never-smokers)",
+          "design": "Individual-participant meta-analysis",
+          "pubBias": "Excludes smokers & first 5 yrs follow-up",
+          "plainSummary": "Across 3.95 million healthy never-smokers on 4 continents, mortality was lowest at BMI 20.0–25.0. Eliminating smoking and early-illness confounding overturned claims of an 'overweight survival paradox': risk rose cleanly across overweight (HR 1.07–1.20) and obesity Grades 1–3 (HR 1.45 to 2.76), as well as underweight (HR 1.51).",
+          "rows": [
+            {
+              "label": "Underweight (BMI 15.0–18.5)",
+              "est": 1.51,
+              "lo": 1.43,
+              "hi": 1.59,
+              "valText": "HR 1.51 [1.43, 1.59]",
+              "dir": "bad"
+            },
+            {
+              "label": "Low-normal (BMI 18.5–20.0)",
+              "est": 1.13,
+              "lo": 1.09,
+              "hi": 1.17,
+              "valText": "HR 1.13 [1.09, 1.17]",
+              "dir": "bad"
+            },
+            {
+              "label": "Optimal range (BMI 20.0–22.5)",
+              "est": 1,
+              "lo": 0.98,
+              "hi": 1.02,
+              "valText": "HR 1.00 [0.98, 1.02]",
+              "dir": "good"
+            },
+            {
+              "label": "Overweight lower (BMI 25.0–27.5)",
+              "est": 1.07,
+              "lo": 1.07,
+              "hi": 1.08,
+              "valText": "HR 1.07 [1.07, 1.08]",
+              "dir": "bad"
+            },
+            {
+              "label": "Overweight upper (BMI 27.5–30.0)",
+              "est": 1.2,
+              "lo": 1.18,
+              "hi": 1.22,
+              "valText": "HR 1.20 [1.18, 1.22]",
+              "dir": "bad"
+            },
+            {
+              "label": "Obesity Grade 1 (BMI 30.0–35.0)",
+              "est": 1.45,
+              "lo": 1.41,
+              "hi": 1.48,
+              "valText": "HR 1.45 [1.41, 1.48]",
+              "dir": "bad"
+            },
+            {
+              "label": "Obesity Grade 2 (BMI 35.0–40.0)",
+              "est": 1.94,
+              "lo": 1.87,
+              "hi": 2.01,
+              "valText": "HR 1.94 [1.87, 2.01]",
+              "dir": "bad"
+            },
+            {
+              "label": "Obesity Grade 3 (BMI 40.0–60.0)",
+              "est": 2.76,
+              "lo": 2.6,
+              "hi": 2.92,
+              "valText": "HR 2.76 [2.60, 2.92]",
+              "dir": "bad"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Socioeconomic Status vs. Smoking, Diabetes, Inactivity & Obesity: Years of Life Lost (1.75M Adults)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28159391/",
+    "source": "Stringhini, Carmeli, Jokela et al. (March 25, 2017, The Lancet, 389(10075): 1229–1237, PMID 28159391)",
+    "panel": "Clinical & Medical Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "48 prospective cohorts (1,751,479 adults, 310,277 deaths)",
+    "sourceType": "meta",
+    "date": "March 25, 2017",
+    "topics": [
+      "Longevity",
+      "Socioeconomic Status",
+      "Smoking",
+      "Mortality"
+    ],
+    "consensusShift": true,
+    "questions": [
+      {
+        "label": "Years of Life Lost Between Ages 40 and 85 by Risk Factor",
+        "text": "How do years of life lost from low socioeconomic status compare head-to-head against smoking, diabetes, inactivity, hypertension, obesity, and high alcohol intake?",
+        "plainQ": "How many years of life are lost to low socioeconomic status compared with smoking, diabetes, inactivity, high blood pressure, and obesity?",
+        "type": "meta",
+        "total": 48,
+        "quotes": [],
+        "meta": {
+          "verdict": "Low SES Cuts Life Expectancy by 2.1 Years — More Than Hypertension or Obesity",
+          "tone": "strong-agree",
+          "metric": "Years of Life Lost (Ages 40–85)",
+          "noPlus": true,
+          "min": 0,
+          "max": 5.5,
+          "nullVal": 0,
+          "nullLabel": "0 yrs lost",
+          "leftLabel": "No loss",
+          "rightLabel": "More years lost →",
+          "studies": "48 cohorts (N = 1.75M, 7 countries)",
+          "design": "Individual-data multicohort MA",
+          "pubBias": "Low SES HR 1.26 mutually adjusted",
+          "plainSummary": "Across 1.75 million adults in 7 high-income countries, low socioeconomic status cost 2.1 years of life between ages 40 and 85—ranking third in population burden behind smoking (4.8 yrs) and physical inactivity (2.4 yrs), and exceeding hypertension (1.6 yrs), obesity (0.7 yrs), and heavy alcohol intake (0.5 yrs), while diabetes cost 3.9 yrs.",
+          "rows": [
+            {
+              "label": "Current smoking",
+              "est": 4.8,
+              "valText": "4.8 yrs lost",
+              "dir": "bad"
+            },
+            {
+              "label": "Diabetes",
+              "est": 3.9,
+              "valText": "3.9 yrs lost",
+              "dir": "bad"
+            },
+            {
+              "label": "Physical inactivity",
+              "est": 2.4,
+              "valText": "2.4 yrs lost",
+              "dir": "bad"
+            },
+            {
+              "label": "Low socioeconomic status (mutually adjusted HR 1.26)",
+              "est": 2.1,
+              "valText": "2.1 yrs lost",
+              "dir": "bad"
+            },
+            {
+              "label": "Hypertension",
+              "est": 1.6,
+              "valText": "1.6 yrs lost",
+              "dir": "bad"
+            },
+            {
+              "label": "Obesity",
+              "est": 0.7,
+              "valText": "0.7 yrs lost",
+              "dir": "bad"
+            },
+            {
+              "label": "High alcohol intake",
+              "est": 0.5,
+              "valText": "0.5 yrs lost",
+              "dir": "bad"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Optimism, Cardiovascular Events & All-Cause Mortality (15 Studies, N = 229,391)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31560385/",
+    "source": "Rozanski, Bavishi, Kubzansky & Cohen (Sept 4, 2019, JAMA Network Open, 2(9): e1912200, PMID 31560385)",
+    "panel": "Clinical & Medical Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "15 prospective cohorts (N = 229,391, mean 13.8 yr follow-up)",
+    "sourceType": "meta",
+    "date": "September 4, 2019",
+    "topics": [
+      "Longevity",
+      "Optimism",
+      "Cardiovascular Disease",
+      "Mortality"
+    ],
+    "questions": [
+      {
+        "label": "Adjusted Risk of Cardiovascular Events & All-Cause Mortality (Optimism)",
+        "text": "Is a more optimistic mindset prospectively linked to lower risk of cardiovascular events and all-cause mortality after controlling for depression?",
+        "plainQ": "Do more optimistic people have lower risk of heart attacks, strokes, and premature death?",
+        "type": "meta",
+        "total": 15,
+        "quotes": [],
+        "meta": {
+          "verdict": "−35% Cardiovascular Events (RR 0.65) & −14% Mortality (RR 0.86)",
+          "tone": "strong-agree",
+          "metric": "Adjusted Relative Risk (RR, <1 = Lower Risk)",
+          "noPlus": true,
+          "min": 0.4,
+          "max": 1.1,
+          "nullVal": 1,
+          "nullLabel": "RR 1.0 (No effect)",
+          "leftLabel": "← Lower risk",
+          "rightLabel": "Higher risk",
+          "studies": "15 cohorts (N = 229,391)",
+          "design": "Hartung-Knapp random-effects MA",
+          "pubBias": "Persists after adjusting for depression",
+          "plainSummary": "Yes. Across 15 prospective cohorts (229,391 adults followed a mean 13.8 years), optimism predicted 35% lower risk of cardiovascular events (RR 0.65) and 14% lower all-cause mortality (RR 0.86), even after adjusting for depression and other confounders.",
+          "rows": [
+            {
+              "label": "Cardiovascular events (10 studies)",
+              "est": 0.65,
+              "lo": 0.51,
+              "hi": 0.78,
+              "valText": "RR 0.65 [0.51, 0.78]",
+              "dir": "good"
+            },
+            {
+              "label": "All-cause mortality (9 studies)",
+              "est": 0.86,
+              "lo": 0.8,
+              "hi": 0.92,
+              "valText": "RR 0.86 [0.80, 0.92]",
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Purpose in Life, Cardiovascular Events & All-Cause Mortality (10 Studies, N = 136,265)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26630073/",
+    "source": "Cohen, Bavishi & Rozanski (Feb–Mar 2016, Psychosomatic Medicine, 78(2): 122–133, PMID 26630073)",
+    "panel": "Clinical & Medical Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "10 prospective cohorts (N = 136,265 participants)",
+    "sourceType": "meta",
+    "date": "December 2, 2015",
+    "topics": [
+      "Longevity",
+      "Purpose in Life",
+      "Cardiovascular Disease",
+      "Mortality"
+    ],
+    "questions": [
+      {
+        "label": "All-Cause Mortality & Cardiovascular Risk (Higher Purpose in Life)",
+        "text": "Is having a stronger sense of purpose in life associated with lower risk of cardiovascular events and all-cause mortality?",
+        "plainQ": "Is having a strong sense of purpose in life associated with living longer?",
+        "type": "meta",
+        "total": 10,
+        "quotes": [],
+        "meta": {
+          "verdict": "−17% Lower All-Cause Mortality & −17% Lower CVD Events (RR 0.83)",
+          "tone": "strong-agree",
+          "metric": "Adjusted Relative Risk (RR, <1 = Lower Risk)",
+          "noPlus": true,
+          "min": 0.6,
+          "max": 1.1,
+          "nullVal": 1,
+          "nullLabel": "RR 1.0 (No effect)",
+          "leftLabel": "← Lower risk",
+          "rightLabel": "Higher risk",
+          "studies": "10 prospective cohorts (N = 136,265)",
+          "design": "Random-effects meta-analysis",
+          "pubBias": "Consistent across countries & age",
+          "plainSummary": "Yes. Across 10 prospective studies covering 136,265 participants, higher purpose in life was linked to a 17% lower risk of all-cause mortality (RR 0.83) and a 17% lower risk of cardiovascular events (RR 0.83), consistently across countries and age groups.",
+          "rows": [
+            {
+              "label": "All-cause mortality (adjusted)",
+              "est": 0.83,
+              "lo": 0.75,
+              "hi": 0.91,
+              "valText": "RR 0.83 [0.75, 0.91]",
+              "dir": "good"
+            },
+            {
+              "label": "Cardiovascular events (adjusted)",
+              "est": 0.83,
+              "lo": 0.75,
+              "hi": 0.92,
+              "valText": "RR 0.83 [0.75, 0.92]",
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Fruit & Vegetable Intake, Heart Disease, Cancer & All-Cause Mortality (95 Cohorts)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28338764/",
+    "source": "Aune, Giovannucci, Boffetta et al. (June 2017, International Journal of Epidemiology, 46(3): 1029–1056, PMID 28338764)",
+    "panel": "Nutrition & Lifestyle Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "95 prospective cohort studies (142 publications)",
+    "sourceType": "meta",
+    "date": "June 1, 2017",
+    "topics": [
+      "Longevity",
+      "Nutrition",
+      "Fruit & Vegetables",
+      "Mortality"
+    ],
+    "questions": [
+      {
+        "label": "Disease & Mortality Risk per +200 g/day Fruits & Vegetables",
+        "text": "How much does each extra 200 g/day of fruits and vegetables reduce cardiovascular disease, stroke, cancer, and all-cause mortality?",
+        "plainQ": "How much does eating more fruits and vegetables cut heart disease, cancer, and death—and where do gains peak?",
+        "type": "meta",
+        "total": 95,
+        "quotes": [],
+        "meta": {
+          "verdict": "−10% Mortality & −16% Stroke per +200 g/day (Gains up to 800 g/day)",
+          "tone": "strong-agree",
+          "metric": "Relative Risk per +200 g/day Fruit & Veg (RR)",
+          "noPlus": true,
+          "min": 0.7,
+          "max": 1.05,
+          "nullVal": 1,
+          "nullLabel": "RR 1.0 (No effect)",
+          "leftLabel": "← Lower risk",
+          "rightLabel": "Higher risk",
+          "studies": "95 cohorts (142 publications)",
+          "design": "Dose-response meta-analysis",
+          "pubBias": "Risk drops up to 800 g/d (600 g cancer)",
+          "plainSummary": "Across 95 prospective studies, every extra 200 g/day of fruits and vegetables lowered stroke risk by 16% (RR 0.84), all-cause mortality by 10% (RR 0.90), heart disease by 8% (RR 0.92), and cancer by 3% (RR 0.97). Benefits continued up to 800 g/day (~10 servings) for mortality and CVD and 600 g/day for cancer.",
+          "rows": [
+            {
+              "label": "Stroke (per +200 g/day)",
+              "est": 0.84,
+              "lo": 0.76,
+              "hi": 0.92,
+              "valText": "RR 0.84 [0.76, 0.92]",
+              "dir": "good"
+            },
+            {
+              "label": "All-cause mortality (per +200 g/day)",
+              "est": 0.9,
+              "lo": 0.87,
+              "hi": 0.93,
+              "valText": "RR 0.90 [0.87, 0.93]",
+              "dir": "good"
+            },
+            {
+              "label": "Coronary heart disease (per +200 g/day)",
+              "est": 0.92,
+              "lo": 0.9,
+              "hi": 0.94,
+              "valText": "RR 0.92 [0.90, 0.94]",
+              "dir": "good"
+            },
+            {
+              "label": "Cardiovascular disease (per +200 g/day)",
+              "est": 0.92,
+              "lo": 0.9,
+              "hi": 0.95,
+              "valText": "RR 0.92 [0.90, 0.95]",
+              "dir": "good"
+            },
+            {
+              "label": "Total cancer (per +200 g/day)",
+              "est": 0.97,
+              "lo": 0.95,
+              "hi": 0.99,
+              "valText": "RR 0.97 [0.95, 0.99]",
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Toxic Metals (Lead, Arsenic, Cadmium, Copper & Mercury) & Cardiovascular Disease (37 Studies, N = 348,259)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30158148/",
+    "source": "Chowdhury, Ramond, O'Keeffe et al. (Aug 29, 2018, BMJ, 362: k3310, PMID 30158148)",
+    "panel": "Clinical & Medical Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "37 unique studies (348,259 participants, 15,274 CVD events)",
+    "sourceType": "meta",
+    "date": "August 29, 2018",
+    "topics": [
+      "Lead",
+      "Heavy Metals",
+      "Cardiovascular Disease",
+      "Environmental Health"
+    ],
+    "consensusShift": true,
+    "questions": [
+      {
+        "label": "Cardiovascular Risk: Top vs. Bottom Third of Toxic Metal Exposure",
+        "text": "How strongly do baseline levels of lead, arsenic, cadmium, copper, and mercury predict cardiovascular disease, coronary heart disease, and stroke?",
+        "plainQ": "Which environmental toxic metals—like lead, arsenic, cadmium, copper, and mercury—increase heart disease and stroke?",
+        "type": "meta",
+        "total": 37,
+        "quotes": [],
+        "meta": {
+          "verdict": "Lead Raises Heart Disease +85% & Stroke +63%; Mercury Shows No Link",
+          "tone": "strong-agree",
+          "metric": "Relative Risk (Top vs. Bottom Third of Metal Level)",
+          "noPlus": true,
+          "min": 0.75,
+          "max": 4,
+          "nullVal": 1,
+          "nullLabel": "RR 1.0 (No risk)",
+          "leftLabel": "Lower risk",
+          "rightLabel": "Higher CVD risk →",
+          "studies": "37 studies (N = 348,259)",
+          "design": "Random-effects meta-analysis",
+          "pubBias": "Linear dose-response for Pb, As, Cd",
+          "plainSummary": "Across 348,259 people, higher lead levels raised coronary heart disease risk by 85% (RR 1.85), stroke by 63% (RR 1.63), and total cardiovascular disease by 43% (RR 1.43). Arsenic, cadmium, and copper also showed linear cardiovascular risk increases, whereas mercury showed no distinctive cardiovascular link.",
+          "rows": [
+            {
+              "label": "Copper — coronary heart disease",
+              "est": 2.22,
+              "lo": 1.31,
+              "hi": 3.74,
+              "valText": "RR 2.22 [1.31, 3.74]",
+              "dir": "bad"
+            },
+            {
+              "label": "Lead — coronary heart disease",
+              "est": 1.85,
+              "lo": 1.27,
+              "hi": 2.69,
+              "valText": "RR 1.85 [1.27, 2.69]",
+              "dir": "bad"
+            },
+            {
+              "label": "Copper — total cardiovascular disease",
+              "est": 1.81,
+              "lo": 1.05,
+              "hi": 3.11,
+              "valText": "RR 1.81 [1.05, 3.11]",
+              "dir": "bad"
+            },
+            {
+              "label": "Cadmium — stroke",
+              "est": 1.72,
+              "lo": 1.29,
+              "hi": 2.28,
+              "valText": "RR 1.72 [1.29, 2.28]",
+              "dir": "bad"
+            },
+            {
+              "label": "Lead — stroke",
+              "est": 1.63,
+              "lo": 1.14,
+              "hi": 2.34,
+              "valText": "RR 1.63 [1.14, 2.34]",
+              "dir": "bad"
+            },
+            {
+              "label": "Lead — total cardiovascular disease",
+              "est": 1.43,
+              "lo": 1.16,
+              "hi": 1.76,
+              "valText": "RR 1.43 [1.16, 1.76]",
+              "dir": "bad"
+            },
+            {
+              "label": "Cadmium — total cardiovascular disease",
+              "est": 1.33,
+              "lo": 1.09,
+              "hi": 1.64,
+              "valText": "RR 1.33 [1.09, 1.64]",
+              "dir": "bad"
+            },
+            {
+              "label": "Arsenic — total cardiovascular disease",
+              "est": 1.3,
+              "lo": 1.04,
+              "hi": 1.63,
+              "valText": "RR 1.30 [1.04, 1.63]",
+              "dir": "bad"
+            },
+            {
+              "label": "Arsenic — coronary heart disease",
+              "est": 1.23,
+              "lo": 1.04,
+              "hi": 1.45,
+              "valText": "RR 1.23 [1.04, 1.45]",
+              "dir": "bad"
+            },
+            {
+              "label": "Arsenic — stroke (n.s.)",
+              "est": 1.15,
+              "lo": 0.92,
+              "hi": 1.43,
+              "valText": "RR 1.15 [0.92, 1.43] (n.s.)",
+              "dir": "null"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "The Lead–Crime Hypothesis: Meta-Analysis of 542 Estimates (24 Studies)",
+    "url": "https://doi.org/10.1016/j.regsciurbeco.2022.103826",
+    "source": "Higney, Hanley & Moro (Nov 2022, Regional Science and Urban Economics, 97: 103826)",
+    "panel": "Labor, Development & Public Finance Meta-Analyses",
+    "discipline": "Economics",
+    "cohort": "24 studies (542 estimates on environmental lead & crime)",
+    "sourceType": "meta",
+    "date": "November 1, 2022",
+    "topics": [
+      "Lead",
+      "Crime",
+      "Environmental Health",
+      "Publication Bias"
+    ],
+    "consensusShift": true,
+    "questions": [
+      {
+        "label": "Bias-Corrected Effect of Lead Exposure on Crime Rates",
+        "text": "After correcting for publication bias across 542 estimates, how large is the causal effect of environmental lead pollution on violent crime?",
+        "plainQ": "Did phasing out leaded gasoline cause most of the late-20th-century crime drop?",
+        "type": "meta",
+        "total": 24,
+        "quotes": [],
+        "meta": {
+          "verdict": "Real Effect (7%–28% of US Homicide Drop), Overstated by Publication Bias",
+          "tone": "mixed",
+          "metric": "Bias-Corrected Lead → Crime Effect (r_p / Elasticity)",
+          "min": 0,
+          "max": 0.25,
+          "nullVal": 0,
+          "nullLabel": "0 (No effect)",
+          "leftLabel": "No effect",
+          "rightLabel": "Stronger lead→crime link →",
+          "studies": "24 studies (542 estimates)",
+          "design": "Meta-regression (>1M specs)",
+          "pubBias": "Clear publication bias detected",
+          "plainSummary": "Only part of it. Pooling 542 estimates from 24 studies revealed clear publication bias that overstated lead's role. After bias correction, lead pollution still increased crime (elasticity 0.09, explaining roughly 7%–28% of the U.S. homicide decline), but quasi-experimental estimates were tiny (partial r = 0.01), meaning other factors drove most of the crime drop.",
+          "rows": [
+            {
+              "label": "Bias-corrected partial correlation (all designs)",
+              "est": 0.16,
+              "valText": "r_p = +0.16",
+              "dir": "bad"
+            },
+            {
+              "label": "Bias-corrected lead–crime elasticity (7%–28% of US drop)",
+              "est": 0.09,
+              "valText": "ε = +0.09",
+              "dir": "bad"
+            },
+            {
+              "label": "Quasi-experimental designs only (partial correlation)",
+              "est": 0.01,
+              "valText": "r_p = +0.01",
+              "dir": "null"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "WHO Air Quality Meta-Analysis: Long-Term PM2.5 Air Pollution & Mortality (107 Studies)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32703584/",
+    "source": "Chen & Hoek (Oct 2020, Environment International, 143: 105974, PMID 32703584)",
+    "panel": "Clinical & Medical Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "107 studies (104 cohorts; 71 PM2.5 & 42 PM10 studies)",
+    "sourceType": "meta",
+    "date": "October 1, 2020",
+    "topics": [
+      "Air Pollution",
+      "PM2.5",
+      "Longevity",
+      "Mortality"
+    ],
+    "questions": [
+      {
+        "label": "Natural-Cause Mortality Risk per +10 µg/m³ Long-Term PM2.5",
+        "text": "How much does long-term exposure to fine particulate air pollution (PM2.5) increase natural-cause mortality, including at low ambient levels?",
+        "plainQ": "How much does long-term fine particulate air pollution (PM2.5) increase mortality—and is there a safe level?",
+        "type": "meta",
+        "total": 107,
+        "quotes": [],
+        "meta": {
+          "verdict": "+8% Natural-Cause Mortality per +10 µg/m³ PM2.5 (No Safe Threshold)",
+          "tone": "strong-agree",
+          "metric": "Risk Ratio per +10 µg/m³ PM2.5 (RR)",
+          "noPlus": true,
+          "min": 0.95,
+          "max": 1.15,
+          "nullVal": 1,
+          "nullLabel": "RR 1.0 (No risk)",
+          "leftLabel": "Lower risk",
+          "rightLabel": "Higher mortality risk →",
+          "studies": "107 studies (71 PM2.5 cohorts)",
+          "design": "WHO GRADE random-effects MA",
+          "pubBias": "High certainty; persists below 10 µg/m³",
+          "plainSummary": "In the WHO's global review of 107 studies, every +10 µg/m³ increase in long-term PM2.5 raised natural-cause mortality by 8% (RR 1.08, high GRADE certainty), plus heart, stroke, lung-cancer, and respiratory deaths. Mortality links remained just as strong even below 10 µg/m³.",
+          "rows": [
+            {
+              "label": "PM2.5 & natural-cause mortality (per +10 µg/m³)",
+              "est": 1.08,
+              "lo": 1.06,
+              "hi": 1.09,
+              "valText": "RR 1.08 [1.06, 1.09]",
+              "dir": "bad"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "WHO Environmental Noise Review: Road Traffic Noise & Heart Disease",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29470452/",
+    "source": "van Kempen, Casas, Pershagen & Foraster (Feb 22, 2018, Int J Environ Res Public Health, 15(2): 379, PMID 29470452)",
+    "panel": "Clinical & Medical Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "61 cardio-metabolic studies (7 longitudinal road-traffic IHD cohorts)",
+    "sourceType": "meta",
+    "date": "February 22, 2018",
+    "topics": [
+      "Noise Pollution",
+      "Cardiovascular Disease",
+      "Environmental Health",
+      "Longevity"
+    ],
+    "questions": [
+      {
+        "label": "Ischemic Heart Disease Risk per +10 dB Road Traffic Noise",
+        "text": "Does chronic exposure to road traffic noise increase the incidence of ischemic heart disease in longitudinal cohorts?",
+        "plainQ": "Does chronic road traffic noise actually raise heart disease risk?",
+        "type": "meta",
+        "total": 61,
+        "quotes": [],
+        "meta": {
+          "verdict": "+8% Heart Disease Risk per +10 dB Road Traffic Noise (High Certainty)",
+          "tone": "agree",
+          "metric": "Relative Risk per +10 dB Road Traffic Noise (RR)",
+          "noPlus": true,
+          "min": 0.95,
+          "max": 1.2,
+          "nullVal": 1,
+          "nullLabel": "RR 1.0 (No risk)",
+          "leftLabel": "Lower risk",
+          "rightLabel": "Higher IHD risk →",
+          "studies": "7 longitudinal IHD cohorts (61 total)",
+          "design": "WHO GRADE meta-analysis",
+          "pubBias": "High GRADE certainty for road IHD",
+          "plainSummary": "Yes. In the WHO European noise review, pooling 7 longitudinal studies showed every +10 dB increase in road traffic noise raised ischemic heart disease incidence by 8% (RR 1.08, high GRADE certainty). Evidence for stroke, diabetes, and obesity was lower certainty due to fewer longitudinal studies.",
+          "rows": [
+            {
+              "label": "Road traffic noise & ischemic heart disease (per +10 dB)",
+              "est": 1.08,
+              "lo": 1.01,
+              "hi": 1.15,
+              "valText": "RR 1.08 [1.01, 1.15]",
+              "dir": "bad"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Psychological Correlates of Political Conservatism (88 Samples, 12 Countries, N = 22,818)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12784934/",
+    "source": "Jost, Glaser, Kruglanski & Sulloway (May 2003, Psychological Bulletin, 129(3): 339–375, PMID 12784934)",
+    "panel": "Political Science, Media & Sociology Meta-Analyses",
+    "discipline": "Political Science & IR",
+    "cohort": "88 samples across 12 countries (N = 22,818 participants)",
+    "sourceType": "meta",
+    "date": "May 1, 2003",
+    "topics": [
+      "Political Ideology",
+      "Conservatism",
+      "Personality",
+      "Political Psychology"
+    ],
+    "questions": [
+      {
+        "label": "Epistemic, Existential & Personality Correlates of Conservatism (r)",
+        "text": "Which psychological needs, cognitive styles, and threat sensitivities correlate most strongly with political conservatism across 12 countries?",
+        "plainQ": "Which psychological traits and needs correlate most strongly with political conservatism vs. liberalism?",
+        "type": "meta",
+        "total": 88,
+        "quotes": [],
+        "meta": {
+          "verdict": "Threat, Closure & Dogmatism (+0.18 to +0.50); Openness & Uncertainty Tolerance (−0.32 to −0.27)",
+          "tone": "strong-agree",
+          "metric": "Weighted Mean Correlation With Conservatism (r)",
+          "min": -0.4,
+          "max": 0.6,
+          "nullVal": 0,
+          "nullLabel": "0 (No link)",
+          "leftLabel": "← More liberal",
+          "rightLabel": "More conservative →",
+          "studies": "88 samples (12 nations, N = 22,818)",
+          "design": "Weighted meta-analysis",
+          "pubBias": "9 psychological correlates",
+          "plainSummary": "Across 88 samples in 12 countries (N = 22,818), political conservatism correlated positively with death anxiety (+0.50), system instability (+0.47), dogmatism/intolerance of ambiguity (+0.34), need for order and closure (+0.26), and fear of threat (+0.18), and negatively with openness (−0.32), uncertainty tolerance (−0.27), and integrative complexity (−0.20).",
+          "rows": [
+            {
+              "label": "Death anxiety",
+              "est": 0.5,
+              "valText": "r = +0.50",
+              "dir": "good"
+            },
+            {
+              "label": "System instability",
+              "est": 0.47,
+              "valText": "r = +0.47",
+              "dir": "good"
+            },
+            {
+              "label": "Dogmatism / intolerance of ambiguity",
+              "est": 0.34,
+              "valText": "r = +0.34",
+              "dir": "good"
+            },
+            {
+              "label": "Needs for order, structure & closure",
+              "est": 0.26,
+              "valText": "r = +0.26",
+              "dir": "good"
+            },
+            {
+              "label": "Fear of threat & loss",
+              "est": 0.18,
+              "valText": "r = +0.18",
+              "dir": "good"
+            },
+            {
+              "label": "Self-esteem",
+              "est": -0.09,
+              "valText": "r = −0.09",
+              "dir": "bad"
+            },
+            {
+              "label": "Integrative complexity",
+              "est": -0.2,
+              "valText": "r = −0.20",
+              "dir": "bad"
+            },
+            {
+              "label": "Uncertainty tolerance",
+              "est": -0.27,
+              "valText": "r = −0.27",
+              "dir": "bad"
+            },
+            {
+              "label": "Openness to experience",
+              "est": -0.32,
+              "valText": "r = −0.32",
+              "dir": "bad"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Big Five Personality & Political Orientation: Threat-Constraint Meta-Analysis (73 Studies, N = 71,895)",
+    "url": "https://doi.org/10.1016/j.jrp.2012.08.002",
+    "source": "Sibley, Osborne & Duckitt (Dec 2012, Journal of Research in Personality, 46(6): 664–677)",
+    "panel": "Political Science, Media & Sociology Meta-Analyses",
+    "discipline": "Political Science & IR",
+    "cohort": "73 studies (N = 71,895 participants)",
+    "sourceType": "meta",
+    "date": "December 1, 2012",
+    "topics": [
+      "Political Ideology",
+      "Big Five",
+      "Personality",
+      "Political Psychology"
+    ],
+    "consensusShift": true,
+    "questions": [
+      {
+        "label": "Openness, Conscientiousness & Systemic Threat Moderation (r)",
+        "text": "How strongly do Big Five Openness and Conscientiousness predict political orientation—and how does national threat moderate the Openness link?",
+        "plainQ": "How strongly do Big Five personality traits predict being liberal vs. conservative—and does social threat change it?",
+        "type": "meta",
+        "total": 73,
+        "quotes": [],
+        "meta": {
+          "verdict": "Openness (−0.18) & Conscientiousness (+0.10); High Threat Erases Openness Gap",
+          "tone": "agree",
+          "metric": "Correlation With Political Conservatism (r)",
+          "min": -0.5,
+          "max": 0.2,
+          "nullVal": 0,
+          "nullLabel": "0 (No link)",
+          "leftLabel": "← More liberal",
+          "rightLabel": "More conservative →",
+          "studies": "73 studies (N = 71,895)",
+          "design": "Meta-analysis + threat moderation",
+          "pubBias": "Systemic threat moderates Openness",
+          "plainSummary": "Across 71,895 people, higher Openness predicted leaning liberal (r = −0.18) and higher Conscientiousness predicted leaning conservative (r = +0.10). However, context mattered dramatically: when national threat (homicide/unemployment) was low, Openness predicted liberalism strongly (−0.42), whereas under high threat the link almost vanished (−0.07).",
+          "rows": [
+            {
+              "label": "Conscientiousness (overall)",
+              "est": 0.1,
+              "valText": "r = +0.10",
+              "dir": "good"
+            },
+            {
+              "label": "Openness — moderate/high systemic threat",
+              "est": -0.07,
+              "valText": "r = −0.066",
+              "dir": "null"
+            },
+            {
+              "label": "Openness to Experience (overall)",
+              "est": -0.18,
+              "valText": "r = −0.18",
+              "dir": "bad"
+            },
+            {
+              "label": "Openness — low systemic threat",
+              "est": -0.42,
+              "valText": "r = −0.422",
+              "dir": "bad"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "What Drives Public Support for Climate Taxes & Laws? (51 Studies, 33 Countries, N = 119,465)",
+    "url": "https://doi.org/10.1038/s41558-022-01297-6",
+    "source": "Bergquist, Nilsson, Harring & Jagers (March 2022, Nature Climate Change, 12: 235–240)",
+    "panel": "Political Science, Media & Sociology Meta-Analyses",
+    "discipline": "Political Science & IR",
+    "cohort": "89 datasets from 51 studies across 33 countries (N = 119,465)",
+    "sourceType": "meta",
+    "date": "March 1, 2022",
+    "topics": [
+      "Climate Policy",
+      "Public Opinion",
+      "Politics",
+      "Fairness"
+    ],
+    "consensusShift": true,
+    "questions": [
+      {
+        "label": "Strongest Determinants of Public Support for Climate Taxes & Laws (r)",
+        "text": "Which attitudes—fairness, effectiveness, trust, knowledge, or demographics—best predict public support for climate mitigation policies?",
+        "plainQ": "What makes voters support or oppose climate taxes and laws across countries?",
+        "type": "meta",
+        "total": 51,
+        "quotes": [],
+        "meta": {
+          "verdict": "Perceived Fairness (+0.65) & Effectiveness (+0.54) Beat Trust & Demographics",
+          "tone": "strong-agree",
+          "metric": "Correlation With Climate Policy Support (r)",
+          "min": 0,
+          "max": 0.75,
+          "nullVal": 0,
+          "nullLabel": "0 (No link)",
+          "leftLabel": "No link",
+          "rightLabel": "Stronger support →",
+          "studies": "89 datasets · 33 countries (N = 119k)",
+          "design": "Meta-analyses of 15 determinants",
+          "pubBias": "Demographics & knowledge weak/near zero",
+          "plainSummary": "Across 119,465 people in 33 countries, whether people see a climate policy as fair (r = +0.65) and effective (r = +0.54) far outweighed institutional trust (+0.23 overall; +0.43 for implementing agencies), while climate knowledge and demographic traits showed weak or near-zero links.",
+          "rows": [
+            {
+              "label": "Perceived fairness (#1 determinant)",
+              "est": 0.65,
+              "valText": "r = +0.65",
+              "dir": "good"
+            },
+            {
+              "label": "Perceived effectiveness (#2 determinant)",
+              "est": 0.54,
+              "valText": "r = +0.54",
+              "dir": "good"
+            },
+            {
+              "label": "Trust in implementing institutions",
+              "est": 0.43,
+              "valText": "r = +0.43",
+              "dir": "good"
+            },
+            {
+              "label": "Overall trust",
+              "est": 0.23,
+              "valText": "r = +0.23",
+              "dir": "good"
+            },
+            {
+              "label": "General political trust",
+              "est": 0.21,
+              "valText": "r = +0.21",
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Big Five Personality & Life Satisfaction / Subjective Well-Being (462 Studies, N = 334,567)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31944795/",
+    "source": "Anglim, Horwood, Smillie, Marrero & Wood (April 2020, Psychological Bulletin, 146(4): 279–323, PMID 31944795)",
+    "panel": "Psychiatry & Behavioral Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "462 studies (N = 334,567 participants)",
+    "sourceType": "meta",
+    "date": "April 1, 2020",
+    "topics": [
+      "Life Outcomes",
+      "Happiness",
+      "Big Five",
+      "Well-Being"
+    ],
+    "questions": [
+      {
+        "label": "Big Five Personality Correlations With Life Satisfaction (r)",
+        "text": "Across 462 studies and both Big Five and HEXACO frameworks, which personality traits correlate most strongly with subjective well-being?",
+        "plainQ": "Which Big Five personality traits correlate most strongly with life satisfaction and happiness?",
+        "type": "meta",
+        "total": 462,
+        "quotes": [],
+        "meta": {
+          "verdict": "Neuroticism (−0.39 to −0.46), Extraversion (+0.30) & Conscientiousness (+0.30) Lead",
+          "tone": "strong-agree",
+          "metric": "Correlation With Life Satisfaction (r)",
+          "min": -0.55,
+          "max": 0.4,
+          "nullVal": 0,
+          "nullLabel": "0 (No link)",
+          "leftLabel": "← Lower satisfaction",
+          "rightLabel": "Higher satisfaction →",
+          "studies": "462 studies (N = 334,567)",
+          "design": "Hierarchical Big Five & HEXACO MA",
+          "pubBias": "Facets predict ~20% better than domains",
+          "plainSummary": "Across 334,567 people, low Neuroticism (r = −0.39 to −0.46) was the single strongest personality correlate of life satisfaction, followed by higher Extraversion (≈+0.30), Conscientiousness (≈+0.30), Agreeableness (≈+0.20), and Openness (≈+0.10). Narrow personality facets predicted well-being roughly 20% better than broad traits.",
+          "rows": [
+            {
+              "label": "Extraversion",
+              "est": 0.3,
+              "valText": "r ≈ +0.30",
+              "dir": "good"
+            },
+            {
+              "label": "Conscientiousness",
+              "est": 0.3,
+              "valText": "r ≈ +0.30",
+              "dir": "good"
+            },
+            {
+              "label": "Agreeableness",
+              "est": 0.2,
+              "valText": "r ≈ +0.20",
+              "dir": "good"
+            },
+            {
+              "label": "Openness to Experience",
+              "est": 0.1,
+              "valText": "r ≈ +0.10",
+              "dir": "good"
+            },
+            {
+              "label": "Neuroticism (#1 negative predictor)",
+              "est": -0.43,
+              "lo": -0.46,
+              "hi": -0.39,
+              "valText": "r = −0.39 to −0.46",
+              "dir": "bad"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "How Major Life Events Change Happiness: Initial Reaction & Hedonic Adaptation (188 Studies, N = 65,911)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22059843/",
+    "source": "Luhmann, Hofmann, Eid & Lucas (March 2012, J Pers Soc Psychol, 102(3): 592–615, PMID 22059843)",
+    "panel": "Psychiatry & Behavioral Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "188 longitudinal publications (313 samples, N = 65,911)",
+    "sourceType": "meta",
+    "date": "March 1, 2012",
+    "topics": [
+      "Life Outcomes",
+      "Happiness",
+      "Life Events",
+      "Hedonic Adaptation"
+    ],
+    "consensusShift": true,
+    "questions": [
+      {
+        "label": "Initial Subjective Well-Being Shift From 7 Major Life Events (SD Units)",
+        "text": "How much do childbirth, marriage, divorce, retirement, unemployment, reemployment, and bereavement shift well-being right after they occur?",
+        "plainQ": "Which major life events boost or hurt happiness—and do people bounce back?",
+        "type": "meta",
+        "total": 188,
+        "quotes": [],
+        "meta": {
+          "verdict": "Marriage & Childbirth Fade; Bereavement (−0.48) & Unemployment (−0.43) Hit Hardest",
+          "tone": "mixed",
+          "metric": "Initial Well-Being Shift (b0 in SD Units)",
+          "min": -0.8,
+          "max": 1,
+          "nullVal": 0,
+          "nullLabel": "0 (Pre-event baseline)",
+          "leftLabel": "← Drop in well-being",
+          "rightLabel": "Boost in well-being →",
+          "studies": "188 studies (313 samples, N = 65,911)",
+          "design": "Longitudinal meta-analysis",
+          "pubBias": "Stronger on life satisfaction than mood",
+          "plainSummary": "Across 188 longitudinal studies (65,911 people), childbirth (+0.50 SD) and marriage (+0.26 SD) gave immediate life-satisfaction boosts that faded over subsequent months. Bereavement (−0.48 SD) and unemployment (−0.43 SD) caused the sharpest, most persistent drops, while effects were consistently larger for life satisfaction than for day-to-day mood.",
+          "rows": [
+            {
+              "label": "Childbirth (initial life satisfaction; adapts down −0.19)",
+              "est": 0.5,
+              "lo": 0.17,
+              "hi": 0.84,
+              "valText": "d = +0.50 [+0.17, +0.84]",
+              "dir": "good"
+            },
+            {
+              "label": "Marriage (initial life satisfaction; adapts down −0.11)",
+              "est": 0.26,
+              "lo": 0.17,
+              "hi": 0.35,
+              "valText": "d = +0.26 [+0.17, +0.35]",
+              "dir": "good"
+            },
+            {
+              "label": "Divorce (initial overall SWB vs. ~1 yr prior)",
+              "est": -0.07,
+              "lo": -0.13,
+              "hi": -0.01,
+              "valText": "d = −0.07 [−0.13, −0.01]",
+              "dir": "bad"
+            },
+            {
+              "label": "Reemployment (initial CWB; climbs +0.09 over time)",
+              "est": -0.21,
+              "lo": -0.22,
+              "hi": -0.19,
+              "valText": "d = −0.21 [−0.22, −0.19]",
+              "dir": "bad"
+            },
+            {
+              "label": "Retirement (initial CWB; mood neutral)",
+              "est": -0.29,
+              "lo": -0.54,
+              "hi": -0.04,
+              "valText": "d = −0.29 [−0.54, −0.04]",
+              "dir": "bad"
+            },
+            {
+              "label": "Unemployment (initial CWB; slow recovery)",
+              "est": -0.43,
+              "lo": -0.48,
+              "hi": -0.38,
+              "valText": "d = −0.43 [−0.48, −0.38]",
+              "dir": "bad"
+            },
+            {
+              "label": "Bereavement (initial CWB; steepest drop)",
+              "est": -0.48,
+              "lo": -0.68,
+              "hi": -0.27,
+              "valText": "d = −0.48 [−0.68, −0.27]",
+              "dir": "bad"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "How Happiness Changes Across the Human Lifespan: Age 9 to 96 (443 Samples, N = 460,902)",
+    "url": "https://doi.org/10.1037/bul0000401",
+    "source": "Buecker, Luhmann, Haehner, Bühler, Dapp, Luciano & Orth (July 2023, Psychological Bulletin, 149(7–8): 418–446)",
+    "panel": "Psychiatry & Behavioral Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "443 longitudinal samples (N = 460,902 participants)",
+    "sourceType": "meta",
+    "date": "July 1, 2023",
+    "topics": [
+      "Life Outcomes",
+      "Happiness",
+      "Aging",
+      "Well-Being"
+    ],
+    "consensusShift": true,
+    "questions": [
+      {
+        "label": "Cumulative Longitudinal Change in Life Satisfaction & Affect (Ages 9–96)",
+        "text": "How do life satisfaction, positive affect, and negative affect actually evolve across the human lifespan in longitudinal data?",
+        "plainQ": "Does happiness really follow a U-shape with a midlife slump, or how does well-being change from age 9 to 96?",
+        "type": "meta",
+        "total": 443,
+        "quotes": [],
+        "meta": {
+          "verdict": "No Simple Midlife Dip: Life Satisfaction Rises Age 16→70 (+0.16), Drops Late (−0.24)",
+          "tone": "mixed",
+          "metric": "Cumulative Longitudinal Change (d in SD Units)",
+          "min": -2,
+          "max": 0.8,
+          "nullVal": 0,
+          "nullLabel": "0 (No change)",
+          "leftLabel": "← Declines with age",
+          "rightLabel": "Increases with age →",
+          "studies": "443 longitudinal samples (N = 460,902)",
+          "design": "Lifespan longitudinal meta-analysis",
+          "pubBias": "Consistent across countries & cohorts",
+          "plainSummary": "Across 460,902 people tracked longitudinally, there was no simple midlife U-curve. Life satisfaction dipped during adolescence (age 9→16, d = −0.56), rose steadily until age 70 (+0.16), and fell in late old age (70→96, −0.24). Negative emotions dropped sharply from age 22 to 60 (−0.92) before rising again after 60 (+0.58), while positive emotions gradually declined across the lifespan.",
+          "rows": [
+            {
+              "label": "Negative affect: age 60 → 87 (rises late in life)",
+              "est": 0.58,
+              "valText": "d = +0.58",
+              "dir": "bad"
+            },
+            {
+              "label": "Life satisfaction: age 16 → 70 (gradual rise)",
+              "est": 0.16,
+              "valText": "d = +0.16",
+              "dir": "good"
+            },
+            {
+              "label": "Life satisfaction: age 70 → 96 (late-life drop)",
+              "est": -0.24,
+              "valText": "d = −0.24",
+              "dir": "bad"
+            },
+            {
+              "label": "Life satisfaction: age 9 → 16 (adolescent dip)",
+              "est": -0.56,
+              "valText": "d = −0.56",
+              "dir": "bad"
+            },
+            {
+              "label": "Negative affect: age 22 → 60 (drops across adulthood)",
+              "est": -0.92,
+              "valText": "d = −0.92",
+              "dir": "good"
+            },
+            {
+              "label": "Positive affect: age 9 → 94 (lifespan decline)",
+              "est": -1.71,
+              "valText": "d = −1.71",
+              "dir": "bad"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "A Century of Research on Conscientiousness at Work (92 Meta-Analyses, N > 1.1M)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31666330/",
+    "source": "Wilmot & Ones (Nov 12, 2019, PNAS, 116(46): 23004–23010, PMID 31666330)",
+    "panel": "Management, Work & Finance Meta-Analyses",
+    "discipline": "Business, Finance & Accounting",
+    "cohort": "92 meta-analyses (>2,500 studies, N > 1,100,000 workers)",
+    "sourceType": "meta",
+    "date": "November 12, 2019",
+    "topics": [
+      "Life Outcomes",
+      "Conscientiousness",
+      "Career Success",
+      "Work Performance"
+    ],
+    "questions": [
+      {
+        "label": "Second-Order Effect Size of Conscientiousness Across 175 Work Variables",
+        "text": "Across more than a century of organizational research, how consistently and strongly does conscientiousness predict desirable workplace outcomes?",
+        "plainQ": "How consistently does conscientiousness predict better career and workplace outcomes?",
+        "type": "meta",
+        "total": 92,
+        "quotes": [],
+        "meta": {
+          "verdict": "Desirable Effect on 98% of 175 Work Outcomes (Grand Mean ρ = +0.20)",
+          "tone": "strong-agree",
+          "metric": "Second-Order Grand Mean Correlation (ρ)",
+          "min": 0,
+          "max": 0.4,
+          "nullVal": 0,
+          "nullLabel": "0 (No link)",
+          "leftLabel": "No link",
+          "rightLabel": "Better work outcomes →",
+          "studies": "92 meta-analyses (N > 1.1M)",
+          "design": "Second-order meta-analysis",
+          "pubBias": "Stronger in low/medium complexity jobs",
+          "plainSummary": "Almost universally. Across 92 meta-analyses covering over 1.1 million workers and 175 occupational variables, conscientiousness showed favorable effects on 98% of outcomes with a grand mean correlation of ρ = 0.20 (SD 0.13)—making it the strongest non-cognitive predictor of work performance, though its edge shrinks somewhat in the highest-complexity jobs.",
+          "rows": [
+            {
+              "label": "Conscientiousness across 175 work variables (98% favorable)",
+              "est": 0.2,
+              "valText": "ρ = +0.20 (SD 0.13)",
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Does Higher Pay Make You Happier at Work? Pay Level vs. Job & Pay Satisfaction (92 Samples)",
+    "url": "https://doi.org/10.1016/j.jvb.2010.04.002",
+    "source": "Judge, Piccolo, Podsakoff, Shaw & Rich (Oct 2010, Journal of Vocational Behavior, 77(2): 157–167)",
+    "panel": "Management, Work & Finance Meta-Analyses",
+    "discipline": "Business, Finance & Accounting",
+    "cohort": "92 independent samples (115 correlations)",
+    "sourceType": "meta",
+    "date": "April 14, 2010",
+    "topics": [
+      "Life Outcomes",
+      "Income",
+      "Job Satisfaction",
+      "Work"
+    ],
+    "consensusShift": true,
+    "questions": [
+      {
+        "label": "Population Correlations Between Pay Level and Work Satisfaction",
+        "text": "How strongly does earning a higher salary correlate with overall job satisfaction and satisfaction with pay?",
+        "plainQ": "How strongly does earning a higher salary correlate with being satisfied with your job?",
+        "type": "meta",
+        "total": 92,
+        "quotes": [],
+        "meta": {
+          "verdict": "Marginal Link Only: ρ = +0.15 Job Satisfaction (+0.23 Pay Satisfaction)",
+          "tone": "mixed",
+          "metric": "Population Correlation With Pay Level (ρ)",
+          "min": 0,
+          "max": 0.4,
+          "nullVal": 0,
+          "nullLabel": "0 (No link)",
+          "leftLabel": "No link",
+          "rightLabel": "Higher satisfaction →",
+          "studies": "92 samples (115 correlations)",
+          "design": "Psychometric meta-analysis",
+          "pubBias": "Holds across nations & job tiers",
+          "plainSummary": "Only weakly. Across 92 independent samples (115 correlations), higher pay correlated just ρ = 0.15 with overall job satisfaction and ρ = 0.23 with pay satisfaction—meaning workers earning far more are only slightly happier with their jobs than lower-paid peers.",
+          "rows": [
+            {
+              "label": "Pay level vs. pay satisfaction",
+              "est": 0.23,
+              "valText": "ρ = +0.23",
+              "dir": "good"
+            },
+            {
+              "label": "Pay level vs. overall job satisfaction",
+              "est": 0.15,
+              "valText": "ρ = +0.15",
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Big Five Personality & Intimate Relationship Satisfaction",
+    "url": "https://doi.org/10.1016/j.jrp.2009.09.004",
+    "source": "Malouff, Thorsteinsson, Schutte, Bhullar & Rooke (Feb 2010, Journal of Research in Personality, 44(1): 124–127)",
+    "panel": "Psychiatry & Behavioral Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "Meta-analysis of Five-Factor personality & intimate partner satisfaction",
+    "sourceType": "meta",
+    "date": "October 9, 2009",
+    "topics": [
+      "Life Outcomes",
+      "Relationships",
+      "Big Five",
+      "Marriage"
+    ],
+    "questions": [
+      {
+        "label": "Big Five Personality Traits vs. Intimate Relationship Satisfaction (r)",
+        "text": "Which Big Five personality traits most strongly predict how satisfied partners feel in romantic relationships?",
+        "plainQ": "Which Big Five personality traits predict happier romantic relationships?",
+        "type": "meta",
+        "total": 19,
+        "quotes": [],
+        "meta": {
+          "verdict": "Low Neuroticism (−0.22), High Agreeableness & Extraversion (+0.19) Predict Happier Couples",
+          "tone": "agree",
+          "metric": "Correlation With Relationship Satisfaction (r)",
+          "min": -0.3,
+          "max": 0.3,
+          "nullVal": 0,
+          "nullLabel": "0 (No link)",
+          "leftLabel": "← Lower satisfaction",
+          "rightLabel": "Higher satisfaction →",
+          "studies": "Intimate-partner meta-analysis",
+          "design": "Weighted random-effects MA",
+          "pubBias": "Openness uncorrelated (null)",
+          "plainSummary": "Lower Neuroticism (r = −0.22) was the strongest personality predictor of relationship satisfaction, alongside higher Agreeableness (+0.18 to +0.21), Extraversion (+0.17 to +0.21), and Conscientiousness (+0.12). Openness to Experience showed no significant link.",
+          "rows": [
+            {
+              "label": "Agreeableness",
+              "est": 0.19,
+              "lo": 0.18,
+              "hi": 0.21,
+              "valText": "r = +0.18 to +0.21",
+              "dir": "good"
+            },
+            {
+              "label": "Extraversion",
+              "est": 0.19,
+              "lo": 0.17,
+              "hi": 0.21,
+              "valText": "r = +0.17 to +0.21",
+              "dir": "good"
+            },
+            {
+              "label": "Conscientiousness",
+              "est": 0.12,
+              "valText": "r = +0.12",
+              "dir": "good"
+            },
+            {
+              "label": "Openness to Experience",
+              "est": 0,
+              "valText": "Null (n.s.)",
+              "dir": "null"
+            },
+            {
+              "label": "Neuroticism (#1 negative predictor)",
+              "est": -0.22,
+              "valText": "r = −0.22",
+              "dir": "bad"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Childhood Self-Regulation as a Predictor of Adult Life Outcomes (150 Studies, N = 215,212)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31904248/",
+    "source": "Robson, Allen & Howard (April 2020, Psychological Bulletin, 146(4): 324–354, PMID 31904248)",
+    "panel": "Parenting & Child Development Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "150 studies (55 meta-analyses, 745 ESs, N = 215,212)",
+    "sourceType": "meta",
+    "date": "April 1, 2020",
+    "topics": [
+      "Life Outcomes",
+      "Self-Regulation",
+      "Childhood",
+      "Health & Crime"
+    ],
+    "questions": [
+      {
+        "label": "Longitudinal Effect Magnitude of Childhood Self-Regulation (Age 4 → Age 38)",
+        "text": "How strongly does self-regulation measured in preschool or early school predict academic achievement, mental and physical health, employment, substance use, and crime decades later?",
+        "plainQ": "Does childhood self-control predict adult employment, health, obesity, substance use, and crime decades later?",
+        "type": "meta",
+        "total": 150,
+        "quotes": [],
+        "meta": {
+          "verdict": "Consistent |r| = 0.15–0.30 Across 25 Outcomes From Age 4 to Age 38",
+          "tone": "strong-agree",
+          "metric": "Typical Longitudinal Effect Magnitude (|r|)",
+          "noPlus": true,
+          "min": 0,
+          "max": 0.4,
+          "nullVal": 0,
+          "nullLabel": "0 (No link)",
+          "leftLabel": "No link",
+          "rightLabel": "Stronger prediction →",
+          "studies": "150 studies (55 MAs, N = 215,212)",
+          "design": "Inverse-variance random-effects MA",
+          "pubBias": "Task & teacher ratings beat parent reports",
+          "plainSummary": "Yes. Across 150 studies (215,212 people, 55 meta-analyses), stronger self-regulation in preschool (~age 4) and early school (~age 8) reliably predicted higher math/literacy achievement and—by adulthood (~age 38)—lower unemployment, aggressive/criminal behavior, depression/anxiety, obesity, smoking, substance abuse, and physical illness (typical |r| = 0.15–0.30).",
+          "rows": [
+            {
+              "label": "Childhood self-regulation → 25 school, health, work & crime outcomes (age 4→38)",
+              "est": 0.225,
+              "lo": 0.15,
+              "hi": 0.3,
+              "valText": "|r| = 0.15 to 0.30",
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
   }
 ]
