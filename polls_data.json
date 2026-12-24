@@ -167506,5 +167506,745 @@
         }
       }
     ]
+  },
+  {
+    "title": "Judicial Appraisals of Actuarial Risk Assessment in Criminal Sentencing (Virginia Circuit Judges, N = 85)",
+    "url": "https://scholarship.law.duke.edu/faculty_scholarship/3830/",
+    "date": "April 1, 2018",
+    "panel": "State Sentencing Judges (Virginia NVRA)",
+    "discipline": "Law & Legal Theory",
+    "source": "Monahan, Metz & Garrett (2018, UVA / Duke Law; N = 85 of 161 Virginia Circuit Judges, 52.8% RR)",
+    "sourceType": "practitioner",
+    "cohort": "Virginia Circuit Court felony sentencing judges (Monahan, Metz & Garrett 2018, N = 85)",
+    "topics": [
+      "Criminal Sentencing",
+      "Risk Assessment",
+      "Law"
+    ],
+    "questions": [
+      {
+        "label": "Table 1 (Q1) · Should Recidivism Risk Assessment Play a Role in Sentencing?",
+        "text": "Population mail survey of all 161 Virginia Circuit Court felony judges (N = 85 responses, 52.8% RR; Nov 2017–Jan 2018) in the leading state mandating Nonviolent Risk Assessment (NVRA) for drug and property offenders. Should sentencing consider recidivism risk alongside crime seriousness and blameworthiness?",
+        "plainQ": "Do state felony sentencing judges think recidivism risk should factor into sentencing alongside blameworthiness?",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 85,
+        "options": [
+          {
+            "label": "Yes — consider both offense seriousness/blameworthiness AND recidivism risk",
+            "count": 67,
+            "pct": 78.0
+          },
+          {
+            "label": "No — base sentencing solely on seriousness & blameworthiness (risk plays no role)",
+            "count": 10,
+            "pct": 11.8
+          },
+          {
+            "label": "Other",
+            "count": 8,
+            "pct": 9.4
+          }
+        ]
+      },
+      {
+        "label": "Table 1 (Q3) · How Often Judges Consider Actuarial Risk Assessment Worksheets",
+        "text": "How often do Virginia Circuit Court judges consider the results of the Nonviolent Risk Assessment (NVRA) worksheet before sentencing an eligible drug or property offender?",
+        "plainQ": "How often do felony judges actually consult actuarial risk-assessment scores before sentencing?",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 84,
+        "options": [
+          {
+            "label": "Always or almost always (90–100% of cases)",
+            "count": 39,
+            "pct": 46.4
+          },
+          {
+            "label": "Usually (50–89% of cases)",
+            "count": 24,
+            "pct": 28.6
+          },
+          {
+            "label": "Sometimes (10–50% of cases)",
+            "count": 8,
+            "pct": 9.5
+          },
+          {
+            "label": "Rarely (1–10% of cases)",
+            "count": 8,
+            "pct": 9.5
+          },
+          {
+            "label": "Never (0% of cases)",
+            "count": 5,
+            "pct": 6.0
+          }
+        ]
+      },
+      {
+        "label": "Table 1 (Q4) · Relying on Actuarial Risk Scores vs. Judicial Experience",
+        "text": "When determining the risk that a drug or property offender will reoffend, do judges rely primarily on the actuarial NVRA worksheet, their own judicial experience, or both equally?",
+        "plainQ": "When estimating reoffending risk, do judges trust statistical risk tools or their own experience more?",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 83,
+        "options": [
+          {
+            "label": "Rely equally on NVRA worksheet and judicial experience",
+            "count": 45,
+            "pct": 53.6
+          },
+          {
+            "label": "Rely primarily on judicial experience",
+            "count": 32,
+            "pct": 38.1
+          },
+          {
+            "label": "Rely primarily on NVRA worksheet",
+            "count": 4,
+            "pct": 4.8
+          },
+          {
+            "label": "Do not rely on either (risk should play no role)",
+            "count": 2,
+            "pct": 2.4
+          }
+        ]
+      },
+      {
+        "label": "Table 2 (Q5) · Adequacy of Local Alternatives to Incarceration",
+        "text": "How do sentencing judges rate the current availability of community-based alternatives to prison (such as outpatient drug or mental health programs) within their own judicial circuit?",
+        "plainQ": "Do trial judges think their communities have enough drug and mental-health treatment alternatives to prison?",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 84,
+        "options": [
+          {
+            "label": "Less than adequate",
+            "count": 59,
+            "pct": 70.2
+          },
+          {
+            "label": "Adequate",
+            "count": 13,
+            "pct": 15.5
+          },
+          {
+            "label": "Excellent",
+            "count": 8,
+            "pct": 9.5
+          },
+          {
+            "label": "Virtually non-existent",
+            "count": 4,
+            "pct": 4.8
+          }
+        ]
+      },
+      {
+        "label": "Table 2 (Q6) · Would Expanding Community Alternatives Change Sentencing Practices?",
+        "text": "If realistic community-based alternative interventions became more available in their judicial circuit, would judges sentence eligible drug and property offenders to alternatives more often?",
+        "plainQ": "Would judges divert more nonviolent offenders out of prison if more local treatment programs existed?",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 84,
+        "options": [
+          {
+            "label": "Yes — would sentence offenders to alternatives more often",
+            "count": 64,
+            "pct": 76.2
+          },
+          {
+            "label": "Do not know",
+            "count": 19,
+            "pct": 22.2
+          },
+          {
+            "label": "No — would not change sentencing practices",
+            "count": 1,
+            "pct": 1.2
+          }
+        ]
+      },
+      {
+        "label": "Table 3 (Q7) · Would Requiring Written Reasons Increase Low-Risk Diversion?",
+        "text": "If judges were required to provide a written reason whenever they declined to impose an alternative sentence on an eligible 'low-risk' offender, would that increase the likelihood of alternative sentences?",
+        "plainQ": "Do judges think requiring a written explanation to incarcerate low-risk offenders would boost diversion?",
+        "consensus": {
+          "total": 78,
+          "sa": 15,
+          "a": 32,
+          "u": 0,
+          "d": 23,
+          "sd": 8,
+          "no": 0,
+          "dna": 0,
+          "p_sa": 19.2,
+          "p_a": 41.0,
+          "p_u": 0,
+          "p_d": 29.5,
+          "p_sd": 10.3,
+          "p_no": 0,
+          "p_dna": 0
+        }
+      },
+      {
+        "label": "Table 3 (Q8) · Do Judges Favor Requiring Written Reasons for Declining Low-Risk Diversion?",
+        "text": "Despite 60.2% agreeing that requiring a written explanation would increase alternative sentences (Q7), do Virginia Circuit Court judges favor or oppose adopting such a written-reason requirement?",
+        "plainQ": "Do felony judges support requiring written explanations when declining community diversion for low-risk offenders?",
+        "consensus": {
+          "total": 80,
+          "sa": 11,
+          "a": 17,
+          "u": 0,
+          "d": 32,
+          "sd": 20,
+          "no": 0,
+          "dna": 0,
+          "p_sa": 13.8,
+          "p_a": 21.3,
+          "p_u": 0,
+          "p_d": 40.0,
+          "p_sd": 25.0,
+          "p_no": 0,
+          "p_dna": 0
+        }
+      }
+    ]
+  },
+  {
+    "title": "Quality of Government Expert Survey 2020 (Wave III): Global Bureaucratic Merit, Impartiality & Political Interference",
+    "url": "https://gupea.ub.gu.se/items/8c91eaa3-095a-462f-b6c7-ed58f35d46a2",
+    "date": "March 15, 2021",
+    "panel": "Quality of Government (QoG) Expert Survey",
+    "discipline": "Public Policy & Governance",
+    "source": "University of Gothenburg QoG Institute (Nistotskaya et al. 2021, WP 2021:2; N = 822 / 996 Experts)",
+    "sourceType": "academic",
+    "cohort": "country bureaucracy & public-administration experts across 115+ nations (QoG Wave III, N = 822 / 996)",
+    "consensusShift": true,
+    "topics": [
+      "Public Administration",
+      "Governance & Corruption",
+      "Comparative Politics"
+    ],
+    "questions": [
+      {
+        "label": "Table F.4 · Bureaucratic Professionalism Index (Top, Major & Bottom Countries)",
+        "text": "Principal Component Analysis (PCA) index combining anchoring-vignette IRT estimates of Meritocratic Recruitment, Patronage (reversed), and Security of Tenure across 80 countries (996 experts answered Part 1; 822 completed anchoring vignettes; 528–562 passed strict vignette consistency checks). Higher scores indicate more Weberian professional bureaucracies.",
+        "plainQ": "Which countries have the most and least meritocratic, professional central-government bureaucracies?",
+        "plainSummary": "Norway (+4.42), Singapore (+2.99), Hong Kong (+2.97), New Zealand (+2.80), and Canada (+2.69) lead global bureaucratic professionalism, while Venezuela (−4.30), Eritrea (−2.93), Poland (−2.36), Hungary (−2.11), and Mexico (−2.05) rank lowest. The USA scores +0.74 and China −0.15.",
+        "type": "rating",
+        "total": 822,
+        "rating": {
+          "min": -4.5,
+          "max": 4.5,
+          "mid": 0,
+          "mean": 0.0,
+          "bipolar": true,
+          "compactGroups": true,
+          "minLabel": "−4.5 Patrimonial",
+          "midLabel": "0 Avg",
+          "maxLabel": "+4.5 Weberian Merit",
+          "badgeLabel": "Top: Norway (+4.42) · Bottom: Venezuela (−4.30)",
+          "footerLabel": "PCA Professionalism Index (Merit, Patronage, Tenure) across 30 selected nations from 80 scored (QoG 2020)",
+          "groups": [
+            {
+              "label": "Norway (#1)",
+              "mean": 4.42
+            },
+            {
+              "label": "Singapore (#2)",
+              "mean": 2.99
+            },
+            {
+              "label": "Hong Kong (#3)",
+              "mean": 2.97
+            },
+            {
+              "label": "New Zealand (#4)",
+              "mean": 2.8
+            },
+            {
+              "label": "Canada (#5)",
+              "mean": 2.69
+            },
+            {
+              "label": "South Korea (#6)",
+              "mean": 2.4
+            },
+            {
+              "label": "Netherlands (#7)",
+              "mean": 2.37
+            },
+            {
+              "label": "United Kingdom (#8)",
+              "mean": 2.17
+            },
+            {
+              "label": "Sweden (#9)",
+              "mean": 2.16
+            },
+            {
+              "label": "France (#10)",
+              "mean": 2.14
+            },
+            {
+              "label": "Ireland",
+              "mean": 2.08
+            },
+            {
+              "label": "Switzerland",
+              "mean": 1.91
+            },
+            {
+              "label": "Australia",
+              "mean": 1.9
+            },
+            {
+              "label": "Japan",
+              "mean": 1.81
+            },
+            {
+              "label": "Taiwan",
+              "mean": 1.75
+            },
+            {
+              "label": "Denmark",
+              "mean": 1.64
+            },
+            {
+              "label": "Germany",
+              "mean": 1.59
+            },
+            {
+              "label": "India",
+              "mean": 1.11
+            },
+            {
+              "label": "United States",
+              "mean": 0.74
+            },
+            {
+              "label": "Italy",
+              "mean": 0.69
+            },
+            {
+              "label": "Spain",
+              "mean": 0.57
+            },
+            {
+              "label": "Brazil",
+              "mean": 0.54
+            },
+            {
+              "label": "China",
+              "mean": -0.15
+            },
+            {
+              "label": "South Africa",
+              "mean": -0.9
+            },
+            {
+              "label": "Russia",
+              "mean": -1.21
+            },
+            {
+              "label": "Turkey",
+              "mean": -1.79
+            },
+            {
+              "label": "Ukraine",
+              "mean": -1.83
+            },
+            {
+              "label": "Iraq",
+              "mean": -2.04
+            },
+            {
+              "label": "Mexico",
+              "mean": -2.05
+            },
+            {
+              "label": "Hungary",
+              "mean": -2.11
+            },
+            {
+              "label": "Poland",
+              "mean": -2.36
+            },
+            {
+              "label": "Eritrea",
+              "mean": -2.93
+            },
+            {
+              "label": "Venezuela (Bottom)",
+              "mean": -4.3
+            }
+          ]
+        }
+      },
+      {
+        "label": "Table F.4 · Bureaucratic Impartiality Across Nations (IRT β Estimates, 84 Countries)",
+        "text": "Anchoring-vignette IRT point estimates (N = 528 vignette-consistent experts across 84 countries) measuring how impartially central-government bureaucrats implement laws and regulations without favoritism or extra-legal considerations. From 2015 to 2020, Bosnia-Herzegovina and Estonia rose >2 SD in rank while China, Jordan, Malta, and Turkey fell >2 SD.",
+        "plainQ": "In which countries do civil servants implement laws most and least impartially?",
+        "plainSummary": "Finland (+1.63), Iceland (+1.44), Estonia (+1.43), Canada (+1.37), Germany (+1.37), and the UK (+1.36) lead global bureaucratic impartiality, ahead of the USA (+0.62) and Poland (+0.41). Venezuela (−1.33), Turkey (−1.10), Kyrgyzstan (−0.88), Uzbekistan (−0.83), and Iraq (−0.82) score lowest.",
+        "type": "rating",
+        "total": 528,
+        "rating": {
+          "min": -1.5,
+          "max": 2.0,
+          "mid": 0,
+          "mean": 0.25,
+          "bipolar": true,
+          "compactGroups": true,
+          "minLabel": "−1.5 Partial / Biased",
+          "midLabel": "0 Avg",
+          "maxLabel": "+2.0 Impartial",
+          "badgeLabel": "Top: Finland (+1.63) · Bottom: Venezuela (−1.33)",
+          "footerLabel": "IRT β Impartiality scores across 28 selected nations from 84 scored (QoG 2020)",
+          "groups": [
+            {
+              "label": "Finland (#1)",
+              "mean": 1.63
+            },
+            {
+              "label": "Iceland (#2)",
+              "mean": 1.44
+            },
+            {
+              "label": "Estonia (#3 · +>2 SD vs 2015)",
+              "mean": 1.43
+            },
+            {
+              "label": "Canada",
+              "mean": 1.37
+            },
+            {
+              "label": "Germany",
+              "mean": 1.37
+            },
+            {
+              "label": "United Kingdom",
+              "mean": 1.36
+            },
+            {
+              "label": "New Zealand",
+              "mean": 1.28
+            },
+            {
+              "label": "Sweden",
+              "mean": 1.28
+            },
+            {
+              "label": "Switzerland",
+              "mean": 1.25
+            },
+            {
+              "label": "Netherlands",
+              "mean": 1.22
+            },
+            {
+              "label": "Australia",
+              "mean": 1.11
+            },
+            {
+              "label": "France",
+              "mean": 1.09
+            },
+            {
+              "label": "Japan",
+              "mean": 1.07
+            },
+            {
+              "label": "Denmark",
+              "mean": 1.03
+            },
+            {
+              "label": "Singapore",
+              "mean": 0.92
+            },
+            {
+              "label": "South Korea",
+              "mean": 0.75
+            },
+            {
+              "label": "United States",
+              "mean": 0.62
+            },
+            {
+              "label": "Poland",
+              "mean": 0.41
+            },
+            {
+              "label": "Brazil",
+              "mean": 0.08
+            },
+            {
+              "label": "Hungary",
+              "mean": -0.08
+            },
+            {
+              "label": "Mexico",
+              "mean": -0.23
+            },
+            {
+              "label": "Russia",
+              "mean": -0.26
+            },
+            {
+              "label": "India",
+              "mean": -0.36
+            },
+            {
+              "label": "China (−>2 SD vs 2015)",
+              "mean": -0.58
+            },
+            {
+              "label": "Ukraine",
+              "mean": -0.6
+            },
+            {
+              "label": "Iraq",
+              "mean": -0.82
+            },
+            {
+              "label": "Uzbekistan",
+              "mean": -0.83
+            },
+            {
+              "label": "Turkey (−>2 SD vs 2015)",
+              "mean": -1.1
+            },
+            {
+              "label": "Venezuela (Bottom)",
+              "mean": -1.33
+            }
+          ]
+        }
+      },
+      {
+        "label": "Table F.4 · Political Interference in Day-to-Day Bureaucratic Decisions (IRT β, 83 Countries)",
+        "text": "Anchoring-vignette IRT point estimates (N = 546 experts across 83 countries) measuring how frequently individual politicians or their staff interfere in operational bureaucratic decisions. Negative scores mean civil servants are insulated; positive scores indicate heavy political meddling.",
+        "plainQ": "Where do politicians interfere most—and least—in day-to-day government agency decisions?",
+        "plainSummary": "Hong Kong (−1.93), Norway (−1.75), New Zealand (−1.46), Sweden (−1.41), and Germany (−1.39) show the lowest day-to-day political interference, while Venezuela (+1.62), Uzbekistan (+1.47), Eritrea (+1.15), Iraq (+1.10), Pakistan (+1.04), and China (+0.88) show the highest.",
+        "type": "rating",
+        "total": 546,
+        "rating": {
+          "min": -2.0,
+          "max": 2.0,
+          "mid": 0,
+          "mean": -0.08,
+          "bipolar": true,
+          "compactGroups": true,
+          "minLabel": "−2.0 Insulated",
+          "midLabel": "0 Avg",
+          "maxLabel": "+2.0 Heavy Meddling",
+          "badgeLabel": "Lowest: Hong Kong (−1.93) · Highest: Venezuela (+1.62)",
+          "footerLabel": "IRT β Political Interference scores across 28 selected nations from 83 scored (QoG 2020)",
+          "groups": [
+            {
+              "label": "Venezuela (Most Interference)",
+              "mean": 1.62
+            },
+            {
+              "label": "Uzbekistan",
+              "mean": 1.47
+            },
+            {
+              "label": "Eritrea",
+              "mean": 1.15
+            },
+            {
+              "label": "Iraq",
+              "mean": 1.1
+            },
+            {
+              "label": "Pakistan",
+              "mean": 1.04
+            },
+            {
+              "label": "China",
+              "mean": 0.88
+            },
+            {
+              "label": "Albania",
+              "mean": 0.81
+            },
+            {
+              "label": "Ecuador",
+              "mean": 0.8
+            },
+            {
+              "label": "Belarus",
+              "mean": 0.79
+            },
+            {
+              "label": "Turkey",
+              "mean": 0.67
+            },
+            {
+              "label": "Mexico",
+              "mean": 0.55
+            },
+            {
+              "label": "Ukraine",
+              "mean": 0.55
+            },
+            {
+              "label": "India",
+              "mean": 0.42
+            },
+            {
+              "label": "Poland",
+              "mean": 0.32
+            },
+            {
+              "label": "Hungary",
+              "mean": 0.23
+            },
+            {
+              "label": "Russia",
+              "mean": 0.17
+            },
+            {
+              "label": "United States",
+              "mean": -0.51
+            },
+            {
+              "label": "Canada",
+              "mean": -0.57
+            },
+            {
+              "label": "United Kingdom",
+              "mean": -0.64
+            },
+            {
+              "label": "South Korea",
+              "mean": -0.72
+            },
+            {
+              "label": "France",
+              "mean": -0.75
+            },
+            {
+              "label": "Australia",
+              "mean": -0.82
+            },
+            {
+              "label": "Denmark",
+              "mean": -0.94
+            },
+            {
+              "label": "Japan",
+              "mean": -1.06
+            },
+            {
+              "label": "Switzerland",
+              "mean": -1.18
+            },
+            {
+              "label": "Singapore",
+              "mean": -1.23
+            },
+            {
+              "label": "Netherlands",
+              "mean": -1.33
+            },
+            {
+              "label": "Germany",
+              "mean": -1.39
+            },
+            {
+              "label": "Sweden",
+              "mean": -1.41
+            },
+            {
+              "label": "New Zealand",
+              "mean": -1.46
+            },
+            {
+              "label": "Norway",
+              "mean": -1.75
+            },
+            {
+              "label": "Hong Kong (Least Interference)",
+              "mean": -1.93
+            }
+          ]
+        }
+      },
+      {
+        "label": "Section 8 · Core Bureaucratic Structure & Governance Correlations (Pearson r)",
+        "text": "Cross-national validation across 76–90 countries testing Weberian theory: meritocratic recruitment and impartiality strongly co-move with lower corruption (+0.74 WB Control of Corruption per unit Merit controlling for GDP & democracy, t = 8.86) and higher regulatory quality (+0.57, t = 8.16), while bureaucratic 'closedness' (entry-level only, exams, special civil-service laws) is orthogonal to professionalism (r = −0.08).",
+        "plainQ": "Does a closed career civil service guarantee meritocracy, and how tightly do merit and impartiality track corruption?",
+        "plainSummary": "Meritocratic hiring correlates r = −0.88 with patronage and +0.73 with tenure security, and political interference correlates r = −0.82 with impartiality—yet bureaucratic 'closedness' is uncorrelated with professionalism (r = −0.08): open systems (New Zealand, Switzerland) and closed systems (Japan, South Korea) both achieve top meritocracy.",
+        "type": "rating",
+        "total": 822,
+        "rating": {
+          "min": -1.0,
+          "max": 1.0,
+          "mid": 0,
+          "mean": 0.06,
+          "bipolar": true,
+          "compactGroups": true,
+          "minLabel": "−1.0 Inverse",
+          "midLabel": "0 Uncorrelated",
+          "maxLabel": "+1.0 Positive",
+          "badgeLabel": "Merit–Patronage −0.88 · Closedness–Prof −0.08",
+          "footerLabel": "Cross-national Pearson r correlations across 76–90 countries (QoG Wave III Section 8)",
+          "groups": [
+            {
+              "label": "Impartiality vs. V-Dem Impartiality (N=83)",
+              "mean": 0.83
+            },
+            {
+              "label": "Impartiality vs. ICRG Bureaucratic Quality (N=76)",
+              "mean": 0.81
+            },
+            {
+              "label": "Merit vs. V-Dem Meritocratic Recruitment (N=85)",
+              "mean": 0.8
+            },
+            {
+              "label": "Merit vs. ICRG Bureaucratic Quality (N=76)",
+              "mean": 0.74
+            },
+            {
+              "label": "Merit vs. Security of Tenure (N=82)",
+              "mean": 0.73
+            },
+            {
+              "label": "Closedness vs. Security of Tenure (N=90, orthogonal)",
+              "mean": 0.09
+            },
+            {
+              "label": "Closedness vs. Professionalism Index (N=80, orthogonal)",
+              "mean": -0.08
+            },
+            {
+              "label": "Closedness vs. Merit (N=85, orthogonal)",
+              "mean": -0.17
+            },
+            {
+              "label": "Patronage vs. ICRG Bureaucratic Quality (N=76)",
+              "mean": -0.68
+            },
+            {
+              "label": "Patronage vs. Security of Tenure (N=82)",
+              "mean": -0.72
+            },
+            {
+              "label": "Political Interference vs. Impartiality (N=77)",
+              "mean": -0.82
+            },
+            {
+              "label": "Merit vs. Patronage (N=82)",
+              "mean": -0.88
+            }
+          ]
+        }
+      }
+    ]
   }
 ]

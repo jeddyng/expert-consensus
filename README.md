@@ -14,7 +14,7 @@ A lot of the best expert consensus surveys and empirical policy clearinghouses a
 
 ## Archive Coverage
 
-Currently consolidates **1,613 entries** (**369 entries in the `Meta-analyses` filter**), **4,646 propositions, effect sizes & causal policy evaluations**, and **3,754 expert quotes** across **14 disciplines** and **277 unique panels** (experts, practitioners, elected officials, landmark meta-analyses, and empirical audits only; short-term calendar forecasts and standalone lay/public samples excluded—general public data appears only when contrasted directly with experts or elected officials):
+Currently consolidates **1,615 entries** (**369 entries in the `Meta-analyses` filter**), **4,657 propositions, effect sizes & causal policy evaluations**, and **3,754 expert quotes** across **14 disciplines** and **279 unique panels** (experts, practitioners, elected officials, landmark meta-analyses, and empirical audits only; short-term calendar forecasts and standalone lay/public samples excluded—general public data appears only when contrasted directly with experts or elected officials):
 
 ### 1. Economics (41 Panels)
 - **US, Europe, and Finance** — [Kent A. Clark Center Forum (IGM)](https://kentclarkcenter.org/) *(timeless policy & causal claims; short-term calendar forecasts excluded)*
@@ -93,7 +93,8 @@ Currently consolidates **1,613 entries** (**369 entries in the `Meta-analyses` f
 - **UK Members of Parliament (Ipsos)** — [UK MPs vs. British Public on Housing Crisis (2025, N>100 MPs vs. 1,070 public)](https://www.ipsos.com/en-uk/britains-housing-crisis-where-mps-and-public-agreeand-disagree) & [US–UK Special Relationship (Sep 2025, N=138 MPs vs. 1,096 public)](https://www.ipsos.com/en-uk/mps-have-more-confidence-us-uk-special-relationship-british-public-according-ipsos-poll)
 - **U.S. State Legislators & Congressional Staff** — [Broockman & Skovron (N=1,907 state legislative candidates vs. MRP district estimates)](https://www.legbranch.org/wp-content/uploads/2015/11/08_MillerStokes_BroockmanSkovron.pdf) & [Furnas et al. (2023, *PRQ*, N=436 DC Congressional staffers)](https://columbia.edu/~ah3467/files/more-than-mere-access.pdf)
 
-### 4. Public Policy & Governance (11 Panels)
+### 4. Public Policy & Governance (12 Panels)
+- **Quality of Government (QoG) Expert Survey** — [QoG Expert Survey 2020 Wave III (Nistotskaya et al. 2021, University of Gothenburg, N=822 / 996 country bureaucracy experts)](https://gupea.ub.gu.se/items/8c91eaa3-095a-462f-b6c7-ed58f35d46a2) *(anchoring-vignette IRT estimates across 83–90 nations on merit, patronage, tenure, impartiality, political interference & closedness)*
 - **Menino Survey of Mayors (Boston University)** — [2025 Menino Survey of Mayors: Unlocking Housing Supply (Einstein, Glick & Palmer 2026, N=115 sitting U.S. mayors)](https://www.surveyofmayors.com/files/2026/03/2025-Menino-Survey-of-Mayors_Final-Report.pdf) *(2021→2025 shift on market-rate supply, 11 cost drivers, zoning & homelessness reforms)*
 - **Public Policy & Social Program Meta-Analyses (`Meta-Analysis`)** — [Gaffney, Ttofi & Farrington (2021, *Campbell*, `PMC8356322`, 100 school anti-bullying evaluations)](https://europepmc.org/article/PMC/PMC8356322), early-childhood education, cash transfers & guaranteed basic income reviews
 - **CivicPulse Local Policymakers** — [U.S. Local Policymakers on AI Governance (`PMC12500108`, N=1,028), Scientific Evidence & Cost-Effectiveness (`PMC10957535`, N=316), and Refugee Resettlement & Public Health Counsel (`PMC7749355`, N=534)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12500108/)
@@ -106,7 +107,8 @@ Currently consolidates **1,613 entries** (**369 entries in the `Meta-analyses` f
 - **NBER SNAP Nutrition Experts** — Economics & public health researchers on excluding sugar-sweetened beverages from SNAP
 - **Urban Planning & Walkability Expert Delphis** — [15-Minute City Framework (Mahmoudpour et al., 2026)](https://doi.org/10.1080/17535069.2026.2714273) & [Neighborhood Walkability (`PMC11652456`)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11652456/)
 
-### 5. Law & Legal Theory (12 Panels)
+### 5. Law & Legal Theory (13 Panels)
+- **State Sentencing Judges (Virginia NVRA)** — [Monahan, Metz & Garrett (2018, UVA / Duke Law, N=85 of 161 Virginia Circuit Court felony judges)](https://scholarship.law.duke.edu/faculty_scholarship/3830/) *(actuarial recidivism risk assessment, community alternatives to prison & written-reason departure mandates)*
 - **Federal Judges (FJC Civil Trials & Rule 11)** — [Johnson, Krafka & Cecil (2000, FJC, N=303 U.S. district judges & N=302 attorneys on post-*Daubert* expert testimony, 1991→1998)](https://www.fjc.gov/sites/default/files/2012/ExpTesti.pdf) & [Rauma & Willging (2005, FJC, N=278 judges on Rule 11 sanctions & safe harbor, 1995→2005)](https://www.fjc.gov/sites/default/files/2012/Rule1105.pdf)
 - **Law & Justice Meta-Analyses (`Meta-Analysis`)** — [Wilson, Feder & Olaghere (2021, *Campbell*, `PMC8356297`, 11 studies / N=4,824 on court-mandated domestic violence batterer programs)](https://europepmc.org/article/PMC/PMC8356297) & mock juror racial bias meta-analysis
 - **Supreme Court Judges (Transnational & Bioethics)** — [Selita et al. (2023, N=73 Romanian Supreme Court judges vs. 94 lawyers & 116 non-lawyers)](https://www.tandfonline.com/doi/full/10.1080/14636778.2023.2197583) & [Flanagan & Ahern (2012, 10 Common-Law Supreme Courts incl. NZ Supreme Court)](https://mural.maynoothuniversity.ie/id/eprint/8914/1/BF-Judicial-2012.pdf)

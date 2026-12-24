@@ -293,6 +293,8 @@ PANEL_COHORTS = {
     'US Health Economists (Morrisey & Cawley)': 'US academic health economists (iHEA / AcademyHealth)',
     'Menino Survey of Mayors (Boston University)': 'sitting U.S. mayors of cities over 75,000 (Boston University, N = 115)',
     'Federal Judges (FJC Civil Trials & Rule 11)': 'active & senior U.S. district judges (FJC, N = 278–303)',
+    'State Sentencing Judges (Virginia NVRA)': 'Virginia Circuit Court felony sentencing judges (Monahan, Metz & Garrett 2018, N = 85)',
+    'Quality of Government (QoG) Expert Survey': 'country bureaucracy & public-administration experts across 115+ nations (QoG Wave III, N = 822 / 996)',
 }
 
 PANEL_SOURCE_TYPES = {
@@ -500,6 +502,8 @@ PANEL_SOURCE_TYPES = {
     'US Health Economists (Morrisey & Cawley)': 'academic',
     'Menino Survey of Mayors (Boston University)': 'practitioner',
     'Federal Judges (FJC Civil Trials & Rule 11)': 'practitioner',
+    'State Sentencing Judges (Virginia NVRA)': 'practitioner',
+    'Quality of Government (QoG) Expert Survey': 'academic',
 }
 
 
@@ -2673,6 +2677,8 @@ const PANEL_LABELS = {
   'US Health Economists (Morrisey & Cawley)': 'US Health Economists (Morrisey & Cawley 2008)',
   'Menino Survey of Mayors (Boston University)': 'Menino Survey of Mayors (Boston University 2025)',
   'Federal Judges (FJC Civil Trials & Rule 11)': 'Federal Judges (FJC Civil Trials & Rule 11)',
+  'State Sentencing Judges (Virginia NVRA)': 'State Sentencing Judges (Virginia NVRA 2018)',
+  'Quality of Government (QoG) Expert Survey': 'Quality of Government (QoG) Expert Survey 2020',
 };
 
 const PANEL_COHORTS = __PANEL_COHORTS_JSON__;
