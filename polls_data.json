@@ -158246,5 +158246,2913 @@
         }
       }
     ]
+  },
+  {
+    "title": "Parenting Dimensions & Styles on Externalizing Problems (1,435 Studies)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28459276/",
+    "source": "Pinquart (May 2017, Developmental Psychology, PMID 28459276)",
+    "panel": "Parenting & Child Development Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "1,435 studies of children and adolescents",
+    "sourceType": "meta",
+    "date": "May 1, 2017",
+    "topics": [
+      "Parenting Styles",
+      "Authoritative Parenting",
+      "Child Behavior",
+      "Meta-Analysis"
+    ],
+    "questions": [
+      {
+        "label": "1,435 Studies · Concurrent & Longitudinal Links to Disruptive Behavior",
+        "text": "Which parenting styles and dimensions relate to lower versus higher externalizing problems (aggression, rule-breaking) in children and teens?",
+        "plainQ": "Which parenting styles link to fewer behavior problems in kids?",
+        "type": "evidence",
+        "total": 1435,
+        "quotes": [],
+        "evidence": {
+          "display": "verdict",
+          "metric": "1,435 studies · Concurrent & longitudinal meta-analysis",
+          "scoreText": "Authoritative & Warmth Help · Harsh Control Hurts Most",
+          "verdict": "Bidirectional Links Across Childhood",
+          "tone": "strong-agree",
+          "metaRight": "Pinquart 2017 (Dev. Psychol.)",
+          "summary": "Warmth, behavioral control, autonomy granting, and authoritative parenting linked to fewer behavior problems. Harsh and psychological control showed the strongest harmful links."
+        },
+        "plainSummary": "Across 1,435 studies, warmth, clear behavioral limits, autonomy granting, and authoritative parenting predicted fewer behavior problems over time. Authoritarian, permissive, neglectful, harsh, and psychologically controlling parenting linked to more problems—and child behavior also shaped parenting back."
+      }
+    ]
+  },
+  {
+    "title": "Do Parenting Styles Work Differently Across Cultures? (428 Studies)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28394165/",
+    "source": "Pinquart & Kauser (January 2018, Cultural Diversity & Ethnic Minority Psychology, PMID 28394165)",
+    "panel": "Parenting & Child Development Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "428 cross-cultural studies across global regions",
+    "sourceType": "meta",
+    "date": "January 1, 2018",
+    "topics": [
+      "Parenting Styles",
+      "Culture",
+      "Academic Achievement",
+      "Meta-Analysis"
+    ],
+    "questions": [
+      {
+        "label": "428 Studies · Cross-Cultural Consistency of Authoritative vs. Authoritarian Parenting",
+        "text": "Do links between parenting styles and child behavior or school grades vary across ethnic groups, world regions, and individualism?",
+        "plainQ": "Is authoritative parenting still the best style across different cultures?",
+        "type": "evidence",
+        "total": 428,
+        "quotes": [],
+        "evidence": {
+          "display": "verdict",
+          "metric": "428 studies · Ethnic groups, world regions & collectivism",
+          "scoreText": "Similar Globally: Authoritative Wins in Every Region",
+          "verdict": "More Cultural Similarities Than Differences",
+          "tone": "agree",
+          "metaRight": "Pinquart & Kauser 2018",
+          "summary": "Authoritative parenting linked to at least one positive outcome and authoritarian to at least one negative outcome in every global region, with modest ethnic variation."
+        },
+        "plainSummary": "Across 428 studies worldwide, authoritative parenting (warmth plus firm limits) linked to positive child outcomes in every region, while authoritarian parenting linked to negative outcomes in every region. Minor differences appeared—for example, weaker grade links for Asian minorities and less negative Hispanic grade links."
+      }
+    ]
+  },
+  {
+    "title": "Autonomy-Supportive vs. Psychologically Controlling Parenting Across Cultures (238 Studies, N = 126,423)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39052356/",
+    "source": "Bradshaw, Duineveld, Conigrave, Steward, Ferber & Joussemet (September 2025, American Psychologist, PMID 39052356)",
+    "panel": "Parenting & Child Development Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "238 studies (1,040 ESs, N = 126,423)",
+    "sourceType": "meta",
+    "date": "September 1, 2025",
+    "topics": [
+      "Autonomy Support",
+      "Psychological Control",
+      "Parenting",
+      "Well-Being"
+    ],
+    "questions": [
+      {
+        "label": "Dual-Process Correlation (r) With Child Well-Being vs. Ill-Being",
+        "text": "Do parental autonomy support and psychological control predict distinct child outcomes across cultures, ages, and sexes?",
+        "plainQ": "Do autonomy support and controlling parenting have separate universal effects?",
+        "type": "meta",
+        "total": 238,
+        "quotes": [],
+        "meta": {
+          "verdict": "Universal Across All Cultures, Ages & Sexes",
+          "tone": "strong-agree",
+          "metric": "Correlation (r, 95% CI)",
+          "min": 0,
+          "max": 0.4,
+          "nullVal": 0,
+          "nullLabel": "0 (No link)",
+          "leftLabel": "Zero link",
+          "rightLabel": "Stronger link →",
+          "studies": "238 studies (N = 126,423)",
+          "design": "One-stage MASEM",
+          "pubBias": "Tested across individualism levels",
+          "plainSummary": "Autonomy support (offering choices, validating perspective) linked strongly to higher well-being (r = 0.30; 0.26 controlling for control). Psychological control (guilt-tripping, love withdrawal) linked distinctly to ill-being (r = 0.26; 0.20 controlling for support) in every tested culture.",
+          "rows": [
+            {
+              "label": "Autonomy support → well-being (univariate)",
+              "est": 0.3,
+              "lo": 0.26,
+              "hi": 0.33,
+              "dir": "good"
+            },
+            {
+              "label": "Autonomy support → well-being (controlled)",
+              "est": 0.26,
+              "lo": 0.2,
+              "hi": 0.31,
+              "dir": "good"
+            },
+            {
+              "label": "Psych. control → ill-being (univariate)",
+              "est": 0.26,
+              "lo": 0.23,
+              "hi": 0.28,
+              "dir": "bad"
+            },
+            {
+              "label": "Psych. control → ill-being (controlled)",
+              "est": 0.2,
+              "lo": 0.17,
+              "hi": 0.23,
+              "dir": "bad"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Key Parenting Program Techniques for Disruptive Child Behavior (154 RCTs)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30738545/",
+    "source": "Leijten, Gardner, Melendez-Torres, van Aar, Hutchings & Schulz (February 2019, JAACAP, PMID 30738545)",
+    "panel": "Parenting & Child Development Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "154 RCTs (398 ESs) + 42 follow-up trials",
+    "sourceType": "meta",
+    "date": "February 1, 2019",
+    "topics": [
+      "Parent Training",
+      "Positive Reinforcement",
+      "Praise",
+      "Disruptive Behavior"
+    ],
+    "questions": [
+      {
+        "label": "Disruptive Behavior Reduction by Prevention/Treatment Level (Cohen's d)",
+        "text": "How effective are parenting programs across universal, selective, indicated, and treatment tiers—and which of 26 techniques drive larger gains?",
+        "plainQ": "Which specific parenting techniques cut disruptive child behavior best?",
+        "type": "meta",
+        "total": 154,
+        "quotes": [],
+        "meta": {
+          "verdict": "Praise, Positive Reinforcement & Logical Consequences Win",
+          "tone": "strong-agree",
+          "metric": "Cohen's d (Negative = Less Disruptive)",
+          "min": -0.85,
+          "max": 0.1,
+          "nullVal": 0,
+          "nullLabel": "0 (No drop)",
+          "leftLabel": "← Fewer behavior problems",
+          "rightLabel": "More →",
+          "studies": "154 RCTs (398 ESs)",
+          "design": "Component meta-analysis",
+          "pubBias": "42 follow-up trials: no single winner",
+          "plainSummary": "Effects grew steadily with need: universal d = −0.21, selective −0.27, indicated −0.55, and clinical treatment −0.69. Only 3 of 26 techniques boosted immediate effects: positive reinforcement, praise, and natural/logical consequences. No single technique predicted longer-term gains.",
+          "rows": [
+            {
+              "label": "Treatment tier (clinical)",
+              "est": -0.69,
+              "valText": "d = −0.69",
+              "dir": "good"
+            },
+            {
+              "label": "Indicated prevention",
+              "est": -0.55,
+              "valText": "d = −0.55",
+              "dir": "good"
+            },
+            {
+              "label": "Selective prevention",
+              "est": -0.27,
+              "valText": "d = −0.27",
+              "dir": "good"
+            },
+            {
+              "label": "Universal prevention",
+              "est": -0.21,
+              "valText": "d = −0.21",
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Most Effective Parenting Program Content Clusters (197 RCTs, NMA)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34240409/",
+    "source": "Leijten, Melendez-Torres & Gardner (February 2022, JCPP, PMID 34240409)",
+    "panel": "Parenting & Child Development Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "197 randomized controlled trials",
+    "sourceType": "meta",
+    "consensusShift": true,
+    "date": "February 1, 2022",
+    "topics": [
+      "Parent Training",
+      "Behavior Management",
+      "Network Meta-Analysis"
+    ],
+    "questions": [
+      {
+        "label": "197 RCTs · Focused vs. Maximal-Component Parenting Programs",
+        "text": "Do packed programs teaching every parenting skill beat simpler, focused behavior-management programs?",
+        "plainQ": "Do parenting programs that teach everything beat simpler focused ones?",
+        "type": "evidence",
+        "total": 197,
+        "quotes": [],
+        "evidence": {
+          "display": "verdict",
+          "metric": "197 RCTs · Latent-class network meta-analysis",
+          "scoreText": "Focused Behavior Management Ranks #1",
+          "verdict": "Simpler Content Beats Bloated Programs",
+          "tone": "agree",
+          "metaRight": "Leijten et al. 2022 (JCPP)",
+          "summary": "Focused behavior management ranked #1 in treatment, and behavior + parent self-management ranked #1 in prevention—beating maximal-component programs."
+        },
+        "plainSummary": "Across 197 RCTs grouped into 5 content clusters, programs packed with every possible skill did NOT win. Focused behavior management ranked most effective overall and in treatment, while adding parental self-management ranked #1 for prevention."
+      }
+    ]
+  },
+  {
+    "title": "Active Ingredients of Parent Training Programs for Ages 0–7 (77 Evaluations)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18205039/",
+    "source": "Kaminski, Valle, Filene & Boyle (May 2008, J. Abnormal Child Psychology, PMID 18205039)",
+    "panel": "Parenting & Child Development Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "77 published parent-training evaluations (ages 0–7)",
+    "sourceType": "meta",
+    "date": "May 1, 2008",
+    "topics": [
+      "Parent Training",
+      "Time-Out",
+      "Emotional Communication",
+      "CDC"
+    ],
+    "questions": [
+      {
+        "label": "77 Evaluations · What Makes Parent Training Actually Work?",
+        "text": "Which skills and teaching methods predict larger improvements in child behavior and parenting practices for children aged 0 to 7?",
+        "plainQ": "Which parenting-class skills actually produce the biggest child-behavior gains?",
+        "type": "evidence",
+        "total": 77,
+        "quotes": [],
+        "evidence": {
+          "display": "verdict",
+          "metric": "77 evaluations · Children aged 0–7 (CDC review)",
+          "scoreText": "Live Practice, Time-Out, Warmth & Consistency Win",
+          "verdict": "5 High-Impact Ingredients Identified",
+          "tone": "strong-agree",
+          "metaRight": "Kaminski et al. 2008",
+          "summary": "Positive interactions, emotional communication, time-out, consistency, and practicing live with your child drove larger effects. Extra problem-solving or academic add-ons diluted gains."
+        },
+        "plainSummary": "After controlling for study design, larger gains came from positive parent-child interactions, emotional communication, using time-out, consistent responses, and practicing skills live with the child. Teaching general problem-solving, cognitive/academic drills, or bundling extra services predicted smaller effects."
+      }
+    ]
+  },
+  {
+    "title": "Parenting Interventions in the First 3 Years of Life: Global Review (102 RCTs)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33970913/",
+    "source": "Jeong, Franchett, Ramos de Oliveira, Rehmani & Yousafzai (May 2021, PLOS Medicine, PMID 33970913)",
+    "panel": "Parenting & Child Development Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "102 unique RCTs (111 articles, ages 0–3)",
+    "sourceType": "meta",
+    "date": "May 1, 2021",
+    "topics": [
+      "Early Childhood",
+      "Responsive Caregiving",
+      "Parenting",
+      "Global Health"
+    ],
+    "questions": [
+      {
+        "label": "Early Child & Parenting Gains (SMD, 95% CI)",
+        "text": "How strongly do early-life parenting programs (ages 0–3) boost cognition, language, attachment, behavior, and caregiving practices?",
+        "plainQ": "How much do parenting programs for ages 0–3 help child development?",
+        "type": "meta",
+        "total": 102,
+        "quotes": [],
+        "meta": {
+          "verdict": "Broad Gains Across Cognition, Language & Attachment",
+          "tone": "strong-agree",
+          "metric": "SMD (95% CI)",
+          "min": -0.25,
+          "max": 0.85,
+          "nullVal": 0,
+          "nullLabel": "0 (No effect)",
+          "leftLabel": "← Lower score / fewer problems",
+          "rightLabel": "Higher score →",
+          "studies": "102 RCTs (global)",
+          "design": "RVE random-effects MA",
+          "pubBias": "Larger gains in LMICs & responsive care",
+          "plainSummary": "Programs in the first 3 years lifted parenting knowledge (SMD 0.56), parent-child interaction (0.39), cognition (0.32), attachment (0.29), language (0.28), motor (0.24), and socioemotional skills (0.19), while cutting behavior problems (−0.13). Responsive caregiving boosted gains most; parental depression did not change significantly (−0.07).",
+          "rows": [
+            {
+              "label": "Parenting knowledge",
+              "est": 0.56,
+              "lo": 0.33,
+              "hi": 0.79,
+              "dir": "good"
+            },
+            {
+              "label": "Parent-child interactions",
+              "est": 0.39,
+              "lo": 0.24,
+              "hi": 0.53,
+              "dir": "good"
+            },
+            {
+              "label": "Parenting practices",
+              "est": 0.33,
+              "lo": 0.22,
+              "hi": 0.44,
+              "dir": "good"
+            },
+            {
+              "label": "Child cognitive development",
+              "est": 0.32,
+              "lo": 0.23,
+              "hi": 0.4,
+              "dir": "good"
+            },
+            {
+              "label": "Child attachment",
+              "est": 0.29,
+              "lo": 0.18,
+              "hi": 0.4,
+              "dir": "good"
+            },
+            {
+              "label": "Child language",
+              "est": 0.28,
+              "lo": 0.18,
+              "hi": 0.37,
+              "dir": "good"
+            },
+            {
+              "label": "Child motor development",
+              "est": 0.24,
+              "lo": 0.15,
+              "hi": 0.32,
+              "dir": "good"
+            },
+            {
+              "label": "Child socioemotional",
+              "est": 0.19,
+              "lo": 0.1,
+              "hi": 0.28,
+              "dir": "good"
+            },
+            {
+              "label": "Parental depression (n.s.)",
+              "est": -0.07,
+              "lo": -0.16,
+              "hi": 0.02,
+              "dir": "null"
+            },
+            {
+              "label": "Child behavior problems (lower = good)",
+              "est": -0.13,
+              "lo": -0.18,
+              "hi": -0.08,
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Maternal & Paternal Sensitivity and Child Attachment Security (174 Studies, N = 22,914)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38709619/",
+    "source": "Madigan, Deneault, Duschinsky, Bakermans-Kranenburg, Schuengel & van IJzendoorn (July 2024, Psychological Bulletin, PMID 38709619)",
+    "panel": "Parenting & Child Development Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "174 studies (230 ESs, N = 22,914 dyads)",
+    "sourceType": "meta",
+    "date": "July 1, 2024",
+    "topics": [
+      "Attachment",
+      "Parental Sensitivity",
+      "Fathers",
+      "Child Development"
+    ],
+    "questions": [
+      {
+        "label": "Caregiver Sensitivity Correlation (r) With Secure & Insecure Attachment",
+        "text": "How strongly does responsive, sensitive caregiving by mothers and fathers predict secure versus insecure child attachment?",
+        "plainQ": "Does sensitive responding by mothers AND fathers build secure attachment?",
+        "type": "meta",
+        "total": 174,
+        "quotes": [],
+        "meta": {
+          "verdict": "Both Mothers (r = 0.26) & Fathers (r = 0.21) Matter Equally",
+          "tone": "strong-agree",
+          "metric": "Correlation (r, 95% CI)",
+          "min": -0.4,
+          "max": 0.35,
+          "nullVal": 0,
+          "nullLabel": "0 (No link)",
+          "leftLabel": "← Less insecure attachment",
+          "rightLabel": "More secure attachment →",
+          "studies": "174 studies (N = 22,914)",
+          "design": "Random-effects meta-analysis",
+          "pubBias": "Maternal k=159, Paternal k=22",
+          "plainSummary": "Noticing and responding promptly to child signals linked to secure attachment across 22,914 dyads (overall r = 0.25). Maternal (0.26) and paternal (0.21) sensitivity were statistically equivalent. Sensitivity also lowered avoidant (−0.24), disorganized (−0.19), and resistant (−0.12) attachment.",
+          "rows": [
+            {
+              "label": "Maternal sensitivity → secure (k=159)",
+              "est": 0.26,
+              "lo": 0.22,
+              "hi": 0.29,
+              "dir": "good"
+            },
+            {
+              "label": "All dyads → secure (k=174)",
+              "est": 0.25,
+              "lo": 0.22,
+              "hi": 0.28,
+              "dir": "good"
+            },
+            {
+              "label": "Paternal sensitivity → secure (k=22)",
+              "est": 0.21,
+              "lo": 0.14,
+              "hi": 0.27,
+              "dir": "good"
+            },
+            {
+              "label": "Maternal sensitivity → resistant (k=43)",
+              "est": -0.12,
+              "lo": -0.19,
+              "hi": -0.06,
+              "dir": "good"
+            },
+            {
+              "label": "Maternal sensitivity → disorganized (k=24)",
+              "est": -0.19,
+              "lo": -0.27,
+              "hi": -0.11,
+              "dir": "good"
+            },
+            {
+              "label": "Maternal sensitivity → avoidant (k=43)",
+              "est": -0.24,
+              "lo": -0.34,
+              "hi": -0.13,
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "“Less Is More”: Sensitivity & Attachment Interventions in Early Childhood (70 Studies)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12696839/",
+    "source": "Bakermans-Kranenburg, van IJzendoorn & Juffer (March 2003, Psychological Bulletin, PMID 12696839)",
+    "panel": "Parenting & Child Development Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "70 studies (88 effects; N = 7,636 sensitivity, N = 1,503 attachment)",
+    "sourceType": "meta",
+    "consensusShift": true,
+    "date": "March 1, 2003",
+    "topics": [
+      "Attachment",
+      "Parental Sensitivity",
+      "Early Intervention"
+    ],
+    "questions": [
+      {
+        "label": "Randomized Intervention Effect Sizes (Cohen's d)",
+        "text": "Do long, broad attachment therapies beat short, behavior-focused sensitivity interventions?",
+        "plainQ": "Do shorter focused parenting interventions build attachment better than long ones?",
+        "type": "meta",
+        "total": 70,
+        "quotes": [],
+        "meta": {
+          "verdict": "Moderate, Focused Programs Beat Long Broad Ones",
+          "tone": "agree",
+          "metric": "Cohen's d (point estimates)",
+          "min": 0,
+          "max": 0.45,
+          "nullVal": 0,
+          "nullLabel": "0 (No gain)",
+          "leftLabel": "No effect",
+          "rightLabel": "Better outcome →",
+          "studies": "70 studies (88 effects)",
+          "design": "Randomized trials meta-analysis",
+          "pubBias": "Causal sensitivity → attachment link",
+          "plainSummary": "Short-to-moderate programs with a sharp behavioral focus beat longer, unfocused interventions. Randomized programs improved caregiver sensitivity (d = 0.33) and infant attachment security (d = 0.20), and bigger sensitivity gains predicted bigger attachment gains.",
+          "rows": [
+            {
+              "label": "Parental sensitivity (N=7,636)",
+              "est": 0.33,
+              "valText": "d = 0.33",
+              "dir": "good"
+            },
+            {
+              "label": "Infant attachment security (N=1,503)",
+              "est": 0.2,
+              "valText": "d = 0.20",
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Attachment Security to Parents & Self-Esteem (202 Studies, N = 81,485)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35344463/",
+    "source": "Pinquart (October 2023, Psychological Reports, PMID 35344463)",
+    "panel": "Parenting & Child Development Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "202 studies (N = 81,485 participants)",
+    "sourceType": "meta",
+    "date": "October 1, 2023",
+    "topics": [
+      "Attachment",
+      "Self-Esteem",
+      "Parenting",
+      "Meta-Analysis"
+    ],
+    "questions": [
+      {
+        "label": "Concurrent & Cross-Lagged Correlations With Self-Esteem (r, 95% CI)",
+        "text": "How strongly does secure attachment to mothers, fathers, and both parents predict self-esteem concurrently and over time?",
+        "plainQ": "How strongly does secure attachment to parents predict a child’s self-esteem?",
+        "type": "meta",
+        "total": 202,
+        "quotes": [],
+        "meta": {
+          "verdict": "Moderate Link (r = 0.34); Both Parents Equal",
+          "tone": "strong-agree",
+          "metric": "Correlation (r, 95% CI)",
+          "min": 0,
+          "max": 0.45,
+          "nullVal": 0,
+          "nullLabel": "0 (No link)",
+          "leftLabel": "Zero link",
+          "rightLabel": "Higher self-esteem →",
+          "studies": "202 studies (N = 81,485)",
+          "design": "Multilevel meta-analysis",
+          "pubBias": "Mean age 16.5 yrs; mostly verbal",
+          "plainSummary": "Secure attachment correlated moderately with self-esteem (r = 0.34), equally for mothers (0.33) and fathers (0.32), and stronger for parents combined (0.37). Earlier security predicted later self-esteem growth (0.19) more strongly than the reverse (0.08).",
+          "rows": [
+            {
+              "label": "Parents combined (concurrent)",
+              "est": 0.37,
+              "lo": 0.35,
+              "hi": 0.4,
+              "dir": "good"
+            },
+            {
+              "label": "Overall attachment (concurrent)",
+              "est": 0.34,
+              "lo": 0.33,
+              "hi": 0.36,
+              "dir": "good"
+            },
+            {
+              "label": "Mother attachment (concurrent)",
+              "est": 0.33,
+              "lo": 0.31,
+              "hi": 0.35,
+              "dir": "good"
+            },
+            {
+              "label": "Father attachment (concurrent)",
+              "est": 0.32,
+              "lo": 0.3,
+              "hi": 0.34,
+              "dir": "good"
+            },
+            {
+              "label": "Security → later self-esteem",
+              "est": 0.19,
+              "lo": 0.09,
+              "hi": 0.28,
+              "dir": "good"
+            },
+            {
+              "label": "Self-esteem → later security",
+              "est": 0.08,
+              "lo": 0.02,
+              "hi": 0.14,
+              "dir": "neutral"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Emotion Coaching / Socialization Parenting Programs (15 RCTs, Ages 1.5–6)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36706555/",
+    "source": "England-Mason, Andrews, Atkinson & Gonzalez (March 2023, Clinical Psychology Review, PMID 36706555)",
+    "panel": "Parenting & Child Development Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "15 RCTs (26 studies, children 18 mo–6 yrs)",
+    "sourceType": "meta",
+    "date": "March 1, 2023",
+    "topics": [
+      "Emotion Coaching",
+      "Emotional Competence",
+      "Parenting",
+      "RCTs"
+    ],
+    "questions": [
+      {
+        "label": "Parenting & Child Outcomes (Hedges' g, Point Estimates)",
+        "text": "Do emotion-coaching parenting interventions improve parents’ emotion skills and young children’s emotional competence and behavior?",
+        "plainQ": "Does teaching parents emotion coaching help young kids handle feelings?",
+        "type": "meta",
+        "total": 15,
+        "quotes": [],
+        "meta": {
+          "verdict": "Moderate-to-Large Gains Across Parent & Child Metrics",
+          "tone": "strong-agree",
+          "metric": "Hedges' g (point estimates)",
+          "min": 0,
+          "max": 0.85,
+          "nullVal": 0,
+          "nullLabel": "0 (No gain)",
+          "leftLabel": "No effect",
+          "rightLabel": "Better outcome →",
+          "studies": "15 RCTs (26 studies)",
+          "design": "Random-effects MA of RCTs",
+          "pubBias": "Held after pub-bias checks",
+          "plainSummary": "Emotion-coaching interventions lifted positive parenting (g = 0.74), emotion-socialization practices (0.50), child emotional competence (0.44), child behavioral adjustment (0.34), parent well-being (0.28), and cut negative parenting (0.25).",
+          "rows": [
+            {
+              "label": "Positive parenting behaviors",
+              "est": 0.74,
+              "valText": "g = 0.74",
+              "dir": "good"
+            },
+            {
+              "label": "Emotion socialization practices",
+              "est": 0.5,
+              "valText": "g = 0.50",
+              "dir": "good"
+            },
+            {
+              "label": "Child emotional competence",
+              "est": 0.44,
+              "valText": "g = 0.44",
+              "dir": "good"
+            },
+            {
+              "label": "Child behavioral adjustment",
+              "est": 0.34,
+              "valText": "g = 0.34",
+              "dir": "good"
+            },
+            {
+              "label": "Parent psychological well-being",
+              "est": 0.28,
+              "valText": "g = 0.28",
+              "dir": "good"
+            },
+            {
+              "label": "Negative parenting reduction",
+              "est": 0.25,
+              "valText": "g = 0.25",
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Father Involvement & Children’s Social Behavior (37 Studies, 249 ESs)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42651602/",
+    "source": "Li & Hao (August 2026, Behavioral Sciences, PMID 42651602)",
+    "panel": "Parenting & Child Development Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "37 studies (249 effect sizes)",
+    "sourceType": "meta",
+    "date": "August 19, 2026",
+    "topics": [
+      "Father Involvement",
+      "Social Behavior",
+      "Parenting",
+      "Meta-Analysis"
+    ],
+    "questions": [
+      {
+        "label": "Correlation With Positive vs. Negative Child Social Behavior (r)",
+        "text": "How strongly does active father involvement relate to children’s prosocial versus negative social behaviors?",
+        "plainQ": "How strongly does involved fathering shape kids’ social behavior?",
+        "type": "meta",
+        "total": 37,
+        "quotes": [],
+        "meta": {
+          "verdict": "Helps Both Boys & Girls Equally (r = +0.20)",
+          "tone": "agree",
+          "metric": "Correlation (r, point estimates)",
+          "min": -0.15,
+          "max": 0.28,
+          "nullVal": 0,
+          "nullLabel": "0 (No link)",
+          "leftLabel": "← Fewer negative behaviors",
+          "rightLabel": "More positive behaviors →",
+          "studies": "37 studies (249 ESs)",
+          "design": "3-level meta-analysis",
+          "pubBias": "No child-gender difference",
+          "plainSummary": "Active father involvement correlated moderately with positive child social behavior (r = +0.203) and weakly with lower negative behavior (−0.087). Effects did not differ between sons and daughters.",
+          "rows": [
+            {
+              "label": "Positive social behavior",
+              "est": 0.203,
+              "valText": "r = +0.203",
+              "dir": "good"
+            },
+            {
+              "label": "Negative social behavior",
+              "est": -0.087,
+              "valText": "r = −0.087",
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Nonresident Fathering & Child Well-Being (52 Studies)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23978321/",
+    "source": "Adamsons & Johnson (August 2013, J. Family Psychology, PMID 23978321)",
+    "panel": "Parenting & Child Development Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "52 studies of nonresident father involvement",
+    "sourceType": "meta",
+    "consensusShift": true,
+    "date": "August 1, 2013",
+    "topics": [
+      "Nonresident Fathers",
+      "Divorce",
+      "Child Well-Being",
+      "Parenting"
+    ],
+    "questions": [
+      {
+        "label": "52 Studies · Quality of Involvement vs. Raw Contact & Money",
+        "text": "For fathers living apart from their children, does raw contact frequency or child support predict child well-being as much as relationship quality?",
+        "plainQ": "For dads living separately, does visiting often matter more than relationship quality?",
+        "type": "evidence",
+        "total": 52,
+        "quotes": [],
+        "evidence": {
+          "display": "verdict",
+          "metric": "52 studies · Social, emotional, academic & behavior outcomes",
+          "scoreText": "Relationship Quality & Activities Beat Contact Time",
+          "verdict": "Contact Hours & Money Alone Were Not Linked",
+          "tone": "agree",
+          "metaRight": "Adamsons & Johnson 2013",
+          "summary": "Positive father-child relationships and shared activities linked to better social, emotional, and academic outcomes. Contact hours and financial provision alone did not."
+        },
+        "plainSummary": "Echoing Amato & Gilbreth (1999), simply counting visits or dollars sent did not significantly predict child well-being. What mattered was positive relationship quality, doing child-related activities together, and multiple forms of active involvement."
+      }
+    ]
+  },
+  {
+    "title": "General Parenting Styles & Offspring Substance Use (184 Studies)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39397326/",
+    "source": "Pinquart & Lauk (January 2025, Drug and Alcohol Review, PMID 39397326)",
+    "panel": "Parenting & Child Development Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "184 studies (multilevel meta-analysis)",
+    "sourceType": "meta",
+    "date": "January 1, 2025",
+    "topics": [
+      "Parenting Styles",
+      "Substance Use",
+      "Alcohol",
+      "Adolescence"
+    ],
+    "questions": [
+      {
+        "label": "Correlation With Youth Substance Use (r, 95% CI)",
+        "text": "How strongly do general authoritative, authoritarian, permissive, and neglectful parenting styles predict youth alcohol, nicotine, and drug use?",
+        "plainQ": "Do general parenting styles strongly prevent teen drinking and drug use?",
+        "type": "meta",
+        "total": 184,
+        "quotes": [],
+        "meta": {
+          "verdict": "Very Small Effects (Authoritative r = −0.12)",
+          "tone": "mixed",
+          "metric": "Correlation (r, 95% CI)",
+          "min": -0.18,
+          "max": 0.18,
+          "nullVal": 0,
+          "nullLabel": "0 (No link)",
+          "leftLabel": "← Lower use",
+          "rightLabel": "Higher use →",
+          "studies": "184 studies",
+          "design": "Multilevel meta-analysis",
+          "pubBias": "Longitudinal effect tiny (−0.06)",
+          "plainSummary": "General parenting styles had only small links to teen substance use: authoritative was slightly protective (r = −0.12 concurrent, −0.06 over time), while neglectful (+0.10), permissive (+0.04), and authoritarian (+0.03) linked to slightly higher use.",
+          "rows": [
+            {
+              "label": "Authoritative (concurrent)",
+              "est": -0.12,
+              "lo": -0.14,
+              "hi": -0.1,
+              "dir": "good"
+            },
+            {
+              "label": "Authoritative (longitudinal)",
+              "est": -0.06,
+              "lo": -0.12,
+              "hi": 0,
+              "dir": "null"
+            },
+            {
+              "label": "Authoritarian (concurrent)",
+              "est": 0.03,
+              "lo": 0,
+              "hi": 0.05,
+              "dir": "null"
+            },
+            {
+              "label": "Permissive (concurrent)",
+              "est": 0.04,
+              "lo": 0.01,
+              "hi": 0.07,
+              "dir": "bad"
+            },
+            {
+              "label": "Neglectful (concurrent)",
+              "est": 0.1,
+              "lo": 0.08,
+              "hi": 0.13,
+              "dir": "bad"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Substance-Specific Parenting & Youth Substance Use (770 Studies)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41940765/",
+    "source": "Pinquart & Dzhuvanova (July 2026, J. Studies on Alcohol & Drugs, PMID 41940765)",
+    "panel": "Parenting & Child Development Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "770 studies (hierarchical random-effects MA)",
+    "sourceType": "meta",
+    "date": "July 1, 2026",
+    "topics": [
+      "Substance Use",
+      "Alcohol",
+      "Parenting Rules",
+      "Adolescence"
+    ],
+    "questions": [
+      {
+        "label": "Correlation With Offspring Substance Use (r, 95% CI)",
+        "text": "How do parents’ own drinking, permissive attitudes, providing alcohol, and clear rules predict youth substance use?",
+        "plainQ": "Does letting teens drink at home or modeling use backfire?",
+        "type": "meta",
+        "total": 770,
+        "quotes": [],
+        "meta": {
+          "verdict": "Permissive Attitudes & Provision Raise Risk; Rules Lower It",
+          "tone": "strong-agree",
+          "metric": "Correlation (r, 95% CI)",
+          "min": -0.24,
+          "max": 0.28,
+          "nullVal": 0,
+          "nullLabel": "0 (No link)",
+          "leftLabel": "← Lower youth use",
+          "rightLabel": "Higher youth use →",
+          "studies": "770 studies",
+          "design": "Hierarchical random-effects MA",
+          "pubBias": "Stronger than general styles",
+          "plainSummary": "Substance-specific rules mattered more than general style. Permissive parent attitudes (r = +0.222), parent drinking (+0.157), and giving substances to kids (+0.140) all predicted higher youth use. Clear substance-specific control predicted lower use (−0.165).",
+          "rows": [
+            {
+              "label": "Substance-specific control / rules",
+              "est": -0.165,
+              "lo": -0.194,
+              "hi": -0.135,
+              "dir": "good"
+            },
+            {
+              "label": "Parental provision of substances",
+              "est": 0.14,
+              "lo": 0.083,
+              "hi": 0.196,
+              "dir": "bad"
+            },
+            {
+              "label": "Parental own consumption",
+              "est": 0.157,
+              "lo": 0.149,
+              "hi": 0.165,
+              "dir": "bad"
+            },
+            {
+              "label": "Permissive parental attitudes",
+              "est": 0.222,
+              "lo": 0.203,
+              "hi": 0.24,
+              "dir": "bad"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Parent–Child Relationships & Gaming Addiction (69 Studies, N = 118,569)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41042461/",
+    "source": "You, Wang, Hu & He (November 2025, J. Youth & Adolescence, PMID 41042461)",
+    "panel": "Parenting & Child Development Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "69 studies (82 ESs, N = 118,569, 14 countries)",
+    "sourceType": "meta",
+    "date": "November 1, 2025",
+    "topics": [
+      "Gaming Addiction",
+      "Parent-Child Relationship",
+      "Adolescence",
+      "Screens"
+    ],
+    "questions": [
+      {
+        "label": "Correlation Between Relationship Quality & Gaming Addiction (r)",
+        "text": "Does a stronger parent-child relationship protect against problematic gaming across ages and countries?",
+        "plainQ": "Does a closer parent-child bond lower teen gaming addiction risk?",
+        "type": "meta",
+        "total": 69,
+        "quotes": [],
+        "meta": {
+          "verdict": "Small Protective Link (Strongest in Junior High)",
+          "tone": "agree",
+          "metric": "Correlation (r)",
+          "min": -0.32,
+          "max": 0.05,
+          "nullVal": 0,
+          "nullLabel": "0 (No link)",
+          "leftLabel": "← Lower gaming addiction",
+          "rightLabel": "Higher →",
+          "studies": "69 studies (N = 118,569)",
+          "design": "Random-effects meta-analysis",
+          "pubBias": "No pub bias; primary school n.s.",
+          "plainSummary": "Better parent-child relationships linked to less gaming addiction (r = −0.177, CI −0.240 to −0.111). Protection peaked in junior high (−0.220), shrank by university (−0.129), and was nonsignificant in primary school. Strongest in South Korea (−0.249), smallest in Singapore (−0.149).",
+          "rows": [
+            {
+              "label": "South Korea subgroup",
+              "est": -0.249,
+              "valText": "r = −0.249",
+              "dir": "good"
+            },
+            {
+              "label": "Junior high students",
+              "est": -0.22,
+              "valText": "r = −0.220",
+              "dir": "good"
+            },
+            {
+              "label": "Overall (69 studies)",
+              "est": -0.177,
+              "lo": -0.24,
+              "hi": -0.111,
+              "dir": "good"
+            },
+            {
+              "label": "Singapore subgroup",
+              "est": -0.149,
+              "valText": "r = −0.149",
+              "dir": "good"
+            },
+            {
+              "label": "University students",
+              "est": -0.129,
+              "valText": "r = −0.129",
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Parental Digital Safety Interventions & Screen Time (11 Studies, 8 MA)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41072004/",
+    "source": "Zgambo, Anyango, Arabiat, Ngune, Mörelius & Zhang (October 2025, JMIR Pediatrics & Parenting, PMID 41072004)",
+    "panel": "Parenting & Child Development Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "11 studies (8 meta-analyzed; 5 RCTs)",
+    "sourceType": "meta",
+    "date": "October 10, 2025",
+    "topics": [
+      "Screen Time",
+      "Digital Safety",
+      "Parenting Interventions"
+    ],
+    "questions": [
+      {
+        "label": "Reduction in Children's Screen Time in RCTs (Hedges' g)",
+        "text": "Do parent-focused digital-safety programs actually lower children’s and parents’ own screen time?",
+        "plainQ": "Do digital-safety programs for parents cut kids’ screen time?",
+        "type": "meta",
+        "total": 5,
+        "quotes": [],
+        "meta": {
+          "verdict": "Cuts Both Kids’ (g = −0.47) & Parents’ Screen Time",
+          "tone": "agree",
+          "metric": "Hedges' g (95% CI)",
+          "min": -1,
+          "max": 0.1,
+          "nullVal": 0,
+          "nullLabel": "0 (No drop)",
+          "leftLabel": "← Less screen time",
+          "rightLabel": "More →",
+          "studies": "5 RCTs (I² = 88%)",
+          "design": "JBI / PRISMA meta-analysis",
+          "pubBias": "High heterogeneity across trials",
+          "plainSummary": "Across 5 RCTs, parent digital-safety programs significantly reduced children’s screen time (Hedges’ g = −0.47, CI −0.85 to −0.08, p < 0.001). Parents’ own screen time fell too (p = 0.001), alongside higher digital-safety skills.",
+          "rows": [
+            {
+              "label": "Children's screen time (5 RCTs)",
+              "est": -0.47,
+              "lo": -0.85,
+              "hi": -0.08,
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Parental Divorce & Children’s Psychosocial Adjustment (99 Studies, N = 969,728)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43165994/",
+    "source": "Swartz, van Dijk, van der Valk, Sun, Schuiringa & Swartz (December 2026, Family Process, PMID 43165994)",
+    "panel": "Parenting & Child Development Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "99 articles (340 ESs, N = 969,728 participants)",
+    "sourceType": "meta",
+    "date": "December 1, 2026",
+    "topics": [
+      "Divorce",
+      "Child Adjustment",
+      "Self-Concept",
+      "Parenting"
+    ],
+    "questions": [
+      {
+        "label": "Divorced vs. Married Families Gap (Cohen's d, Point Estimates)",
+        "text": "How large are the psychosocial, behavioral, and academic gaps between children of divorced versus continuously married parents in post-2000 studies?",
+        "plainQ": "How much do outcomes differ for children of divorced vs. married parents?",
+        "type": "meta",
+        "total": 99,
+        "quotes": [],
+        "meta": {
+          "verdict": "Small-to-Moderate Gap Across All Outcomes (d = −0.30)",
+          "tone": "disagree",
+          "metric": "Cohen's d (Negative = Lower Score)",
+          "min": -0.5,
+          "max": 0.05,
+          "nullVal": 0,
+          "nullLabel": "0 (No gap)",
+          "leftLabel": "← Lower in divorced families",
+          "rightLabel": "Equal →",
+          "studies": "99 articles (N = 969,728, 2000–2023)",
+          "design": "Multilevel random-effects MA",
+          "pubBias": "Conflict mediates post-divorce harm",
+          "plainSummary": "Across nearly 1 million people, children of divorced parents scored moderately lower on overall functioning (d = −0.30), self-concept (−0.39), internalizing (−0.31), externalizing (−0.28), grades (−0.28), and social ties (−0.26). Companion mediation research (van Dijk 2020) shows interparental conflict, hostility, and role reversal drive much of the harm.",
+          "rows": [
+            {
+              "label": "Self-concept",
+              "est": -0.39,
+              "valText": "d = −0.39",
+              "dir": "bad"
+            },
+            {
+              "label": "Internalizing behavior",
+              "est": -0.31,
+              "valText": "d = −0.31",
+              "dir": "bad"
+            },
+            {
+              "label": "Overall psychosocial functioning",
+              "est": -0.3,
+              "valText": "d = −0.30",
+              "dir": "bad"
+            },
+            {
+              "label": "Externalizing behavior",
+              "est": -0.28,
+              "valText": "d = −0.28",
+              "dir": "bad"
+            },
+            {
+              "label": "Academic achievement",
+              "est": -0.28,
+              "valText": "d = −0.28",
+              "dir": "bad"
+            },
+            {
+              "label": "Social relations",
+              "est": -0.26,
+              "valText": "d = −0.26",
+              "dir": "bad"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Gender-Differentiated Parenting of Boys vs. Girls (126 Studies, 15,034 Families)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27416099/",
+    "source": "Endendijk, Groeneveld, Bakermans-Kranenburg & Mesman (2016, PLOS ONE, PMID 27416099)",
+    "panel": "Parenting & Child Development Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "126 observational studies (15,034 families)",
+    "sourceType": "meta",
+    "consensusShift": true,
+    "date": "July 14, 2016",
+    "topics": [
+      "Gender Differences",
+      "Parenting",
+      "Autonomy Support",
+      "Control"
+    ],
+    "questions": [
+      {
+        "label": "Observed Difference in Control & Autonomy Support (Cohen's d)",
+        "text": "Do mothers and fathers actually parent boys and girls differently in observed control and autonomy support?",
+        "plainQ": "Do parents actually treat boys and girls very differently in control and freedom?",
+        "type": "meta",
+        "total": 126,
+        "quotes": [],
+        "meta": {
+          "verdict": "Minimal Overall Differences (d = 0.03–0.08)",
+          "tone": "disagree",
+          "metric": "Cohen's d (+ = More Toward Boys)",
+          "min": -0.15,
+          "max": 0.25,
+          "nullVal": 0,
+          "nullLabel": "0 (Identical)",
+          "leftLabel": "← More toward girls",
+          "rightLabel": "More toward boys →",
+          "studies": "126 observational studies",
+          "design": "Meta-analysis (ages 0–18)",
+          "pubBias": "Reversed slightly post-1990",
+          "plainSummary": "Across 15,034 families, observed differences were tiny. Parents were barely more controlling with boys (d = 0.08) and showed zero overall difference in autonomy support (0.03). In 1970s–80s studies boys got more autonomy support; since 1990 girls received slightly more.",
+          "rows": [
+            {
+              "label": "Parental control (boys > girls)",
+              "est": 0.08,
+              "valText": "d = 0.08 (negligible)",
+              "dir": "null"
+            },
+            {
+              "label": "Autonomy support (overall)",
+              "est": 0.03,
+              "valText": "d = 0.03 (none)",
+              "dir": "null"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Shared Picture-Book Reading Interventions & Child Language (19 RCTs, N = 2,594)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30737957/",
+    "source": "Dowdall, Melendez-Torres, Murray, Gardner, Hartford & Cooper (March 2020, Child Development, PMID 30737957)",
+    "panel": "Education & Learning Meta-Analyses",
+    "discipline": "Higher Education & Media",
+    "cohort": "19 RCTs (N = 2,594 children, ages 1–6)",
+    "sourceType": "meta",
+    "date": "March 1, 2020",
+    "topics": [
+      "Shared Reading",
+      "Language Development",
+      "Early Childhood",
+      "Parenting"
+    ],
+    "questions": [
+      {
+        "label": "Language & Caregiver Skill Gains (Cohen's d, Point Estimates)",
+        "text": "Does training parents in interactive picture-book reading boost young children’s expressive and receptive language?",
+        "plainQ": "Does interactive picture-book reading boost toddlers’ speaking and understanding?",
+        "type": "meta",
+        "total": 19,
+        "quotes": [],
+        "meta": {
+          "verdict": "Clear Language Gains Across All Education Levels",
+          "tone": "strong-agree",
+          "metric": "Cohen's d (point estimates)",
+          "min": 0,
+          "max": 1.15,
+          "nullVal": 0,
+          "nullLabel": "0 (No gain)",
+          "leftLabel": "No effect",
+          "rightLabel": "Better outcome →",
+          "studies": "19 RCTs (N = 2,594, ages 1–6)",
+          "design": "RVE meta-analysis",
+          "pubBias": "Higher dose = bigger gains",
+          "plainSummary": "Training parents to read picture books interactively produced a large gain in caregiver skill (d = 1.01), moderate gain in expressive speaking (0.41), and small gain in receptive understanding (0.26). Benefits worked regardless of parent education level; higher dosage helped most.",
+          "rows": [
+            {
+              "label": "Caregiver book-sharing competence",
+              "est": 1.01,
+              "valText": "d = 1.01",
+              "dir": "good"
+            },
+            {
+              "label": "Child expressive language",
+              "est": 0.41,
+              "valText": "d = 0.41",
+              "dir": "good"
+            },
+            {
+              "label": "Child receptive language",
+              "est": 0.26,
+              "valText": "d = 0.26",
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Parental School Involvement vs. the Homework-Help Paradox (448 Studies, N = 480,830)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31305088/",
+    "source": "Barger, Kim, Kuncel & Pomerantz (September 2019, Psychological Bulletin, PMID 31305088)",
+    "panel": "Education & Learning Meta-Analyses",
+    "discipline": "Higher Education & Media",
+    "cohort": "448 independent studies (N = 480,830 families)",
+    "sourceType": "meta",
+    "consensusShift": true,
+    "date": "September 1, 2019",
+    "topics": [
+      "Parental Involvement",
+      "Homework",
+      "Academic Achievement",
+      "Parenting"
+    ],
+    "questions": [
+      {
+        "label": "Correlation (r) of Involvement Types With Student Adjustment",
+        "text": "Which forms of parent school involvement help children succeed—and why does homework assistance link negatively to grades?",
+        "plainQ": "Does helping directly with homework raise kids’ grades?",
+        "type": "meta",
+        "total": 448,
+        "quotes": [],
+        "meta": {
+          "verdict": "School Engagement Helps; Direct Homework Help = −0.15",
+          "tone": "mixed",
+          "metric": "Correlation (r, point estimates)",
+          "min": -0.22,
+          "max": 0.28,
+          "nullVal": 0,
+          "nullLabel": "0 (No link)",
+          "leftLabel": "← Negative link",
+          "rightLabel": "Positive link →",
+          "studies": "448 studies (N = 480,830)",
+          "design": "Meta-analysis (stable across SES)",
+          "pubBias": "Struggling kids get more help",
+          "plainSummary": "Attending school events and discussing school linked positively to academic (r = 0.13–0.23), emotional (0.17), and social adjustment (0.12), plus lower delinquency (−0.15). The lone exception was direct homework help, which linked negatively to grades (−0.15), partly because struggling students attract more help.",
+          "rows": [
+            {
+              "label": "General involvement → academic",
+              "est": 0.18,
+              "valText": "r = 0.13 to 0.23",
+              "dir": "good"
+            },
+            {
+              "label": "General involvement → emotional",
+              "est": 0.17,
+              "valText": "r = +0.17",
+              "dir": "good"
+            },
+            {
+              "label": "General involvement → social",
+              "est": 0.12,
+              "valText": "r = +0.12",
+              "dir": "good"
+            },
+            {
+              "label": "Homework help → engagement",
+              "est": 0.07,
+              "valText": "r = +0.07",
+              "dir": "neutral"
+            },
+            {
+              "label": "Homework help → motivation",
+              "est": 0.05,
+              "valText": "r = +0.05",
+              "dir": "neutral"
+            },
+            {
+              "label": "Involvement → delinquency (lower = good)",
+              "est": -0.15,
+              "valText": "r = −0.15",
+              "dir": "good"
+            },
+            {
+              "label": "Homework assistance → achievement",
+              "est": -0.15,
+              "valText": "r = −0.15",
+              "dir": "bad"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Supportive vs. Intrusive Parental Homework Help in Math (20 Studies, N = 16,338)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37519352/",
+    "source": "Jiang, Shi, Zheng & Mao (2023, Frontiers in Psychology, PMID 37519352)",
+    "panel": "Education & Learning Meta-Analyses",
+    "discipline": "Higher Education & Media",
+    "cohort": "20 studies (41 ESs, N = 16,338 students)",
+    "sourceType": "meta",
+    "date": "August 1, 2023",
+    "topics": [
+      "Homework",
+      "Mathematics",
+      "Autonomy Support",
+      "Parenting"
+    ],
+    "questions": [
+      {
+        "label": "Correlation With Math Achievement: Supportive vs. Intrusive Help (r)",
+        "text": "How do autonomy-supportive versus intrusive, controlling homework styles affect students’ math scores?",
+        "plainQ": "Should parents guide math homework gently or take over tightly?",
+        "type": "meta",
+        "total": 20,
+        "quotes": [],
+        "meta": {
+          "verdict": "Supportive Helps (+0.08); Intrusive Backfires (−0.15)",
+          "tone": "agree",
+          "metric": "Correlation (r, 95% CI)",
+          "min": -0.26,
+          "max": 0.16,
+          "nullVal": 0,
+          "nullLabel": "0 (No link)",
+          "leftLabel": "← Lower math scores",
+          "rightLabel": "Higher math scores →",
+          "studies": "20 studies (N = 16,338)",
+          "design": "Random-effects meta-analysis",
+          "pubBias": "Intrusive harm peaks in high school",
+          "plainSummary": "HOW you help matters. Supportive homework help (autonomy support first, then structure) linked positively to math scores (r = +0.076). Intrusive, controlling help linked negatively (−0.153)—and got worse from primary school through high school.",
+          "rows": [
+            {
+              "label": "Supportive homework help",
+              "est": 0.076,
+              "lo": 0.037,
+              "hi": 0.114,
+              "dir": "good"
+            },
+            {
+              "label": "Intrusive / controlling help",
+              "est": -0.153,
+              "lo": -0.226,
+              "hi": -0.079,
+              "dir": "bad"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Parental Homework Involvement Dimensions & Grades (28 Studies, N = 378,222)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38227295/",
+    "source": "Xu, Guo, Feng, Ma, Zhang & Núñez (January 2024, Psicothema, PMID 38227295)",
+    "panel": "Education & Learning Meta-Analyses",
+    "discipline": "Higher Education & Media",
+    "cohort": "28 studies (32 samples, 252 ESs, N = 378,222)",
+    "sourceType": "meta",
+    "date": "January 1, 2024",
+    "topics": [
+      "Homework",
+      "Autonomy Support",
+      "Academic Achievement",
+      "Parenting"
+    ],
+    "questions": [
+      {
+        "label": "378,222 Students · Which Homework Dimension Actually Helps?",
+        "text": "Across autonomy support, content help, parental control, and frequency, which homework behaviors raise student achievement?",
+        "plainQ": "Out of all ways parents help with homework, which one actually works?",
+        "type": "evidence",
+        "total": 28,
+        "quotes": [],
+        "evidence": {
+          "display": "verdict",
+          "metric": "28 studies · 252 ESs · N = 378,222 (overall r = −0.064)",
+          "scoreText": "ONLY Autonomy Support Helps Positively",
+          "verdict": "Control, Content Help & Frequency Fail",
+          "tone": "agree",
+          "metaRight": "Xu et al. 2024 (Psicothema)",
+          "summary": "Overall homework involvement linked slightly negatively to grades (r = −0.064, p < 0.001). Autonomy support was the only dimension tied to higher achievement."
+        },
+        "plainSummary": "Across 378,222 students, overall homework involvement had a weak negative tie to grades (r = −0.064, p < 0.001). Breaking it down showed autonomy support (helping kids organize and think independently) was the only positive dimension—content help, control, and frequency were null or negative."
+      }
+    ]
+  },
+  {
+    "title": "Behavioral Sleep Interventions for Pediatric Insomnia (16 Controlled Trials, N = 2,560)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24947271/",
+    "source": "Meltzer & Mindell (September 2014, J. Pediatric Psychology, PMID 24947271)",
+    "panel": "Clinical & Medical Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "16 controlled trials + 12 within-subject studies (N = 2,560)",
+    "sourceType": "meta",
+    "date": "September 1, 2014",
+    "topics": [
+      "Sleep Training",
+      "Pediatric Insomnia",
+      "Infant Sleep",
+      "Parenting"
+    ],
+    "questions": [
+      {
+        "label": "16 Controlled Trials · Behavioral Sleep Training Outcomes",
+        "text": "Do behavioral bedtime/sleep interventions improve sleep onset, night wakings, and sleep efficiency in young children?",
+        "plainQ": "Does behavioral sleep training actually help young children sleep better?",
+        "type": "evidence",
+        "total": 16,
+        "quotes": [],
+        "evidence": {
+          "display": "verdict",
+          "metric": "16 controlled trials + 12 within-subject (N = 2,560)",
+          "scoreText": "Small-to-Large Gains (Moderate GRADE)",
+          "verdict": "Works in Typical Young Children",
+          "tone": "strong-agree",
+          "metaRight": "Meltzer & Mindell 2014",
+          "summary": "Behavioral sleep interventions improved sleep-onset latency, night wakings, waking duration, and sleep efficiency in typical young children. Two special-needs trials were null."
+        },
+        "plainSummary": "Across 16 controlled trials (plus 12 within-subject studies), behavioral sleep interventions improved falling asleep, fewer night wakings, shorter wakings, and sleep efficiency in typical young children (moderate-level evidence). Evidence remains limited for teens and children with special needs."
+      }
+    ]
+  },
+  {
+    "title": "Daily Infant Moisturizers (Emollients) to Prevent Eczema: Cochrane Review (33 RCTs, N = 25,827)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36373988/",
+    "source": "Kelleher et al. (November 2022, Cochrane Database of Systematic Reviews, PMID 36373988)",
+    "panel": "Clinical & Medical Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "33 RCTs (11 meta-analyzed, N = 25,827 infants)",
+    "sourceType": "meta",
+    "consensusShift": true,
+    "date": "November 14, 2022",
+    "topics": [
+      "Infant Care",
+      "Eczema",
+      "Emollients",
+      "Food Allergy",
+      "Cochrane"
+    ],
+    "questions": [
+      {
+        "label": "Eczema Prevention & Adverse Outcomes (RR / HR, Log Scale)",
+        "text": "Does applying daily moisturizers (emollients) to healthy newborns in the first year prevent eczema or food allergies?",
+        "plainQ": "Does putting daily lotion on healthy babies stop eczema later?",
+        "type": "meta",
+        "total": 11,
+        "quotes": [],
+        "meta": {
+          "verdict": "Does Not Prevent Eczema; Raises Skin Infection Risk (+33%)",
+          "tone": "disagree",
+          "metric": "Risk / Hazard Ratio (log scale)",
+          "logScale": true,
+          "min": 0.55,
+          "max": 7,
+          "nullVal": 1,
+          "nullLabel": "1.0 (No effect)",
+          "leftLabel": "← Lower risk",
+          "rightLabel": "Higher risk →",
+          "studies": "11 MA RCTs (33 total, N=25,827)",
+          "design": "Cochrane IPD meta-analysis",
+          "pubBias": "Moderate certainty: no eczema drop",
+          "plainSummary": "Despite popular hope, daily emollients on healthy newborns did NOT prevent eczema by ages 1–3 (RR 1.03, moderate certainty). Worse, they raised skin-infection risk (RR 1.33, +17 per 1,000 babies) and possibly IgE food allergy (RR 2.53, 1 trial, low certainty).",
+          "rows": [
+            {
+              "label": "Time to eczema onset (HR, 9 trials)",
+              "est": 0.86,
+              "lo": 0.65,
+              "hi": 1.14,
+              "dir": "null"
+            },
+            {
+              "label": "Eczema incidence ages 1–3 (RR, 7 trials)",
+              "est": 1.03,
+              "lo": 0.81,
+              "hi": 1.31,
+              "dir": "null"
+            },
+            {
+              "label": "Allergic sensitization (RR, 3 trials)",
+              "est": 1.05,
+              "lo": 0.64,
+              "hi": 1.71,
+              "dir": "null"
+            },
+            {
+              "label": "Skin infection (RR, 6 trials)",
+              "est": 1.33,
+              "lo": 1.01,
+              "hi": 1.75,
+              "dir": "bad"
+            },
+            {
+              "label": "IgE food allergy (RR, 1 trial, low cert.)",
+              "est": 2.53,
+              "lo": 0.99,
+              "hi": 6.49,
+              "dir": "null"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "6 Quality Components of Healthy Family Meals (50 Studies, N = 49,137)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31556657/",
+    "source": "Dallacker, Hertwig & Mata (December 2019, Health Psychology, PMID 31556657)",
+    "panel": "Nutrition & Lifestyle Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "50 studies (61 ESs, N = 49,137 participants)",
+    "sourceType": "meta",
+    "date": "December 1, 2019",
+    "topics": [
+      "Family Meals",
+      "Child Nutrition",
+      "Parenting",
+      "BMI"
+    ],
+    "questions": [
+      {
+        "label": "Association With Better Child Nutritional Health (r, Point Estimates)",
+        "text": "Which mealtime habits—beyond just eating together often—link to healthier diets and BMI in children?",
+        "plainQ": "What specific family-meal habits link to healthier eating in kids?",
+        "type": "meta",
+        "total": 50,
+        "quotes": [],
+        "meta": {
+          "verdict": "Longer Meals, Positive Mood & TV Off All Help",
+          "tone": "agree",
+          "metric": "Correlation (r, point estimates)",
+          "min": 0,
+          "max": 0.25,
+          "nullVal": 0,
+          "nullLabel": "0 (No link)",
+          "leftLabel": "Zero link",
+          "rightLabel": "Healthier diet / BMI →",
+          "studies": "50 studies (N = 49,137)",
+          "design": "Random-effects meta-analysis",
+          "pubBias": "Unmoderated by age or SES",
+          "plainSummary": "HOW families eat matters alongside frequency. Longer meal times (r = 0.20), positive atmosphere (0.13), parents modeling healthy eating (0.12), food quality (0.12), turning the TV off (0.09), and involving kids in cooking (0.08) all linked to healthier outcomes across ages and income levels.",
+          "rows": [
+            {
+              "label": "Longer meal duration",
+              "est": 0.2,
+              "valText": "r = 0.20",
+              "dir": "good"
+            },
+            {
+              "label": "Positive atmosphere",
+              "est": 0.13,
+              "valText": "r = 0.13",
+              "dir": "good"
+            },
+            {
+              "label": "Parental healthy-eating modeling",
+              "est": 0.12,
+              "valText": "r = 0.12",
+              "dir": "good"
+            },
+            {
+              "label": "Higher food quality",
+              "est": 0.12,
+              "valText": "r = 0.12",
+              "dir": "good"
+            },
+            {
+              "label": "Turning TV off during meals",
+              "est": 0.09,
+              "valText": "r = 0.09",
+              "dir": "good"
+            },
+            {
+              "label": "Child involvement in meal prep",
+              "est": 0.08,
+              "valText": "r = 0.08",
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Sharing 3+ Family Meals per Week & Child/Teen Health (17 Studies, N = 182,836)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21536618/",
+    "source": "Hammons & Fiese (June 2011, Pediatrics, PMID 21536618)",
+    "panel": "Nutrition & Lifestyle Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "17 studies (N = 182,836 children & teens, ages 2.8–17.3)",
+    "sourceType": "meta",
+    "date": "June 1, 2011",
+    "topics": [
+      "Family Meals",
+      "Obesity",
+      "Disordered Eating",
+      "Pediatrics"
+    ],
+    "questions": [
+      {
+        "label": "Odds Change for ≥3 vs. <3 Shared Family Meals per Week (%)",
+        "text": "How strongly does eating 3 or more family meals a week link to healthy food intake, weight, and disordered eating in kids and teens?",
+        "plainQ": "How much healthier are kids who eat 3+ family meals a week?",
+        "type": "meta",
+        "total": 17,
+        "quotes": [],
+        "meta": {
+          "verdict": "−35% Disordered Eating · +24% Healthy Food Odds",
+          "tone": "strong-agree",
+          "metric": "Change in Odds (%)",
+          "fmt": "pct",
+          "min": -45,
+          "max": 35,
+          "nullVal": 0,
+          "nullLabel": "0% (No diff)",
+          "leftLabel": "← Lower odds",
+          "rightLabel": "Higher odds →",
+          "studies": "17 studies (N = 182,836)",
+          "design": "Random-effects pooled ORs",
+          "pubBias": "Observational (causal test needed)",
+          "plainSummary": "Children and teens sharing 3+ family meals weekly showed 24% higher odds of eating healthy foods, 12% lower odds of overweight, 20% lower odds of unhealthy foods, and 35% lower odds of disordered eating.",
+          "rows": [
+            {
+              "label": "Healthy food intake (higher = good)",
+              "est": 24,
+              "valText": "+24% odds",
+              "dir": "good"
+            },
+            {
+              "label": "Overweight (lower = good)",
+              "est": -12,
+              "valText": "−12% odds",
+              "dir": "good"
+            },
+            {
+              "label": "Unhealthy food intake (lower = good)",
+              "est": -20,
+              "valText": "−20% odds",
+              "dir": "good"
+            },
+            {
+              "label": "Disordered eating (lower = good)",
+              "est": -35,
+              "valText": "−35% odds",
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "How Much Does Education Improve Intelligence (IQ)? (42 Datasets, N > 600,000)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29911926/",
+    "source": "Ritchie & Tucker-Drob (August 2018, Psychological Science, PMID 29911926)",
+    "panel": "Intelligence & Cognitive Ability Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "42 datasets (142 ESs, N > 600,000 participants)",
+    "sourceType": "meta",
+    "date": "August 1, 2018",
+    "topics": [
+      "IQ",
+      "Education",
+      "Intelligence",
+      "Causal Inference"
+    ],
+    "questions": [
+      {
+        "label": "IQ Point Gain per Additional Year of Education (3 Quasi-Experimental Designs)",
+        "text": "How many IQ points does one extra year of schooling causally add—and do the gains last into later life?",
+        "plainQ": "How many IQ points does an extra year of school actually add?",
+        "type": "meta",
+        "total": 42,
+        "quotes": [],
+        "meta": {
+          "verdict": "+1 to +5 IQ Points per Year (Durable Across Lifespan)",
+          "tone": "strong-agree",
+          "metric": "IQ Points per +1 Year School",
+          "noPlus": true,
+          "min": 0,
+          "max": 6,
+          "nullVal": 0,
+          "nullLabel": "0 IQ pts",
+          "leftLabel": "No effect",
+          "rightLabel": "Higher IQ →",
+          "studies": "42 datasets (142 ESs, N>600k)",
+          "design": "IV, RDD & prior-IQ controlled",
+          "pubBias": "Consistent across all 3 designs",
+          "plainSummary": "Across over 600,000 people using three natural-experiment designs (compulsory-schooling laws, birth-cutoff discontinuities, and prior-IQ controls), each extra year of schooling raised IQ by roughly 1 to 5 points. Gains persisted across the lifespan and across broad cognitive domains.",
+          "rows": [
+            {
+              "label": "Causal range per +1 year (all 3 designs)",
+              "est": 3,
+              "lo": 1,
+              "hi": 5,
+              "valText": "+1 to +5 IQ pts",
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "One Century of Global IQ Gains: The Flynn Effect 1909–2013 (271 Samples, N ≈ 4M)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25987509/",
+    "source": "Pietschnig & Voracek (May 2015, Perspectives on Psychological Science, PMID 25987509)",
+    "panel": "Intelligence & Cognitive Ability Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "271 independent samples (N ≈ 4,000,000, 31 countries)",
+    "sourceType": "meta",
+    "date": "May 1, 2015",
+    "topics": [
+      "IQ",
+      "Flynn Effect",
+      "Intelligence",
+      "Fluid Intelligence"
+    ],
+    "questions": [
+      {
+        "label": "Annual Global IQ Point Gain by Cognitive Domain (1909–2013)",
+        "text": "How fast did IQ test scores rise worldwide over a century across fluid, spatial, full-scale, and crystallized intelligence?",
+        "plainQ": "How fast did global IQ scores climb over the last century?",
+        "type": "meta",
+        "total": 271,
+        "quotes": [],
+        "meta": {
+          "verdict": "+0.21 to +0.41 IQ pts/Year (Slowing Recently)",
+          "tone": "strong-agree",
+          "metric": "IQ Points Gained per Year",
+          "min": 0,
+          "max": 0.5,
+          "nullVal": 0,
+          "nullLabel": "0 (Flat)",
+          "leftLabel": "Flat",
+          "rightLabel": "Faster rise →",
+          "studies": "271 samples (N ≈ 4M, 31 nations)",
+          "design": "Formal meta-analysis (1909–2013)",
+          "pubBias": "Stronger in adults; slowed recently",
+          "plainSummary": "Over a century across 31 countries, IQ rose fastest in fluid reasoning (+0.41 pts/yr), then spatial (+0.30), full-scale (+0.28), and crystallized knowledge (+0.21). Gains were larger for adults than children and have slowed in recent decades.",
+          "rows": [
+            {
+              "label": "Fluid IQ",
+              "est": 0.41,
+              "valText": "+0.41 pts/yr",
+              "dir": "good"
+            },
+            {
+              "label": "Spatial IQ",
+              "est": 0.3,
+              "valText": "+0.30 pts/yr",
+              "dir": "good"
+            },
+            {
+              "label": "Full-scale IQ",
+              "est": 0.28,
+              "valText": "+0.28 pts/yr",
+              "dir": "good"
+            },
+            {
+              "label": "Crystallized IQ",
+              "est": 0.21,
+              "valText": "+0.21 pts/yr",
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "The Flynn Effect on Standardized IQ Tests (285 Studies, N = 14,031)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24979188/",
+    "source": "Trahan, Stuebing, Fletcher & Hiscock (September 2014, Psychological Bulletin, PMID 24979188)",
+    "panel": "Intelligence & Cognitive Ability Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "285 test-comparison studies (N = 14,031, since 1951)",
+    "sourceType": "meta",
+    "date": "September 1, 2014",
+    "topics": [
+      "IQ",
+      "Flynn Effect",
+      "Wechsler",
+      "Stanford-Binet"
+    ],
+    "questions": [
+      {
+        "label": "IQ Points Gained per Decade (95% CI)",
+        "text": "How precisely did test scores increase per decade when the same people took older versus newer normed IQ tests?",
+        "plainQ": "How many IQ points per decade did scores rise on modern tests?",
+        "type": "meta",
+        "total": 285,
+        "quotes": [],
+        "meta": {
+          "verdict": "+2.31 pts/Decade Overall · +2.93 Modern Tests",
+          "tone": "strong-agree",
+          "metric": "IQ Points per Decade",
+          "noPlus": true,
+          "min": 0,
+          "max": 4,
+          "nullVal": 0,
+          "nullLabel": "0 (Flat)",
+          "leftLabel": "Flat",
+          "rightLabel": "Higher gain →",
+          "studies": "285 studies (N = 14,031)",
+          "design": "Dual-norm comparison MA",
+          "pubBias": "53 modern comparisons (post-1972)",
+          "plainSummary": "Across 285 studies since 1951, IQ scores rose 2.31 points per decade (95% CI 1.99 to 2.64). Restricting to 53 modern post-1972 Stanford-Binet and Wechsler comparisons put the gain right near the classic rule of thumb: 2.93 points per decade.",
+          "rows": [
+            {
+              "label": "All studies since 1951 (k=285)",
+              "est": 2.31,
+              "lo": 1.99,
+              "hi": 2.64,
+              "dir": "good"
+            },
+            {
+              "label": "Modern tests post-1972 (k=53)",
+              "est": 2.93,
+              "lo": 2.3,
+              "hi": 3.5,
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Why IQ Heritability Rises With Age: Twin & Adoption Meta-Analysis (11,500 Pairs)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23818655/",
+    "source": "Briley & Tucker-Drob (September 2013, Psychological Science, PMID 23818655)",
+    "panel": "Intelligence & Cognitive Ability Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "16 articles (11 unique samples, 11,500 twin/sibling pairs)",
+    "sourceType": "meta",
+    "date": "September 1, 2013",
+    "topics": [
+      "IQ",
+      "Heritability",
+      "Genetics",
+      "Development"
+    ],
+    "questions": [
+      {
+        "label": "11,500 Pairs · Genetic Innovation vs. Amplification (Ages 6 mo–18 yrs)",
+        "text": "Why do genes explain a larger share of IQ differences in adolescence than in infancy?",
+        "plainQ": "Why do genes matter more for IQ differences as kids grow older?",
+        "type": "evidence",
+        "total": 16,
+        "quotes": [],
+        "evidence": {
+          "display": "verdict",
+          "metric": "16 articles · 11 samples · 11,500 twin/sibling pairs",
+          "scoreText": "New Genes Early → Amplification After Age 8",
+          "verdict": "Rising IQ Heritability Driven by Amplification",
+          "tone": "agree",
+          "metaRight": "Briley & Tucker-Drob 2013",
+          "summary": "In early childhood, new genetic influences turn on. After age 8, innovation fades and amplification of existing genetic differences explains rising IQ heritability."
+        },
+        "plainSummary": "Tracking 11,500 twin and sibling pairs from 6 months to age 18 showed two phases: early childhood brings new genetic factors online, but after age 8 innovation fades and rising heritability comes from amplifying existing genetic tendencies over time."
+      }
+    ]
+  },
+  {
+    "title": "Gene × Socioeconomic Status Interaction on IQ: U.S. vs. Europe/Australia",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26671911/",
+    "source": "Tucker-Drob & Bates (February 2016, Psychological Science, PMID 26671911)",
+    "panel": "Intelligence & Cognitive Ability Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "cross-national Gene × SES meta-analysis studies (U.S. vs. Europe/Australia)",
+    "sourceType": "meta",
+    "consensusShift": true,
+    "date": "February 1, 2016",
+    "topics": [
+      "IQ",
+      "Genetics",
+      "SES",
+      "Scarr-Rowe Effect",
+      "Inequality"
+    ],
+    "questions": [
+      {
+        "label": "Scarr-Rowe Effect · Cross-National Stratification",
+        "text": "Does childhood poverty suppress the genetic expression of intelligence (Gene × SES interaction) everywhere, or mainly in the U.S.?",
+        "plainQ": "Does growing up poor suppress genetic IQ potential differently across countries?",
+        "type": "evidence",
+        "total": 2,
+        "quotes": [],
+        "evidence": {
+          "display": "verdict",
+          "metric": "Cross-national meta-analysis (U.S. vs. W. Europe & Australia)",
+          "scoreText": "Moderate in U.S. · Zero/Reversed in Europe & Australia",
+          "verdict": "Social Safety Nets Erase the Scarr-Rowe Gap",
+          "tone": "agree",
+          "metaRight": "Tucker-Drob & Bates 2016",
+          "summary": "U.S. studies showed moderate Gene × SES suppression of IQ in low-SES kids. In Western Europe and Australia, the interaction was zero or reversed."
+        },
+        "plainSummary": "In U.S. samples, genes explained more IQ variance in richer homes and less in poorer homes (a moderate Gene × SES effect). In Western Europe and Australia—with more uniform healthcare and schooling—that gap was zero or reversed."
+      }
+    ]
+  },
+  {
+    "title": "Adoption & Children’s IQ Development (62 Studies, N = 17,767 Adopted Children)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15740423/",
+    "source": "van IJzendoorn, Juffer & Poelhuis (March 2005, Psychological Bulletin, PMID 15740423)",
+    "panel": "Intelligence & Cognitive Ability Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "62 studies (N = 17,767 adopted children)",
+    "sourceType": "meta",
+    "date": "March 1, 2005",
+    "topics": [
+      "IQ",
+      "Adoption",
+      "Environment",
+      "Child Development"
+    ],
+    "questions": [
+      {
+        "label": "62 Studies · Adopted Children vs. Birth-Family Peers & Adoptive Peers",
+        "text": "How do adopted children’s IQ and school performance compare with peers left behind in institutions/birth families and with non-adopted adoptive peers?",
+        "plainQ": "Does adoption raise a child’s IQ compared with staying behind?",
+        "type": "evidence",
+        "total": 62,
+        "quotes": [],
+        "evidence": {
+          "display": "verdict",
+          "metric": "62 studies · N = 17,767 adopted children",
+          "scoreText": "Higher Than Left-Behind · Matches Adoptive Peers on IQ",
+          "verdict": "Large Environmental Catch-Up in IQ",
+          "tone": "strong-agree",
+          "metaRight": "van IJzendoorn et al. 2005",
+          "summary": "Adopted children beat left-behind siblings/peers on IQ and school tests, and matched non-adopted adoptive peers on IQ—though language and school scores lagged slightly."
+        },
+        "plainSummary": "Across 17,767 adopted children, moving to adoptive families yielded clear gains in both IQ and schooling over siblings or peers who stayed behind. Adopted kids matched non-adopted classmates on IQ, though school performance, language, and learning problems lagged behind."
+      }
+    ]
+  },
+  {
+    "title": "How to Raise a Young Child’s IQ: 4 RCT Meta-Analyses (Birth–Kindergarten)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26172250/",
+    "source": "Protzko, Aronson & Blair (January 2013, Perspectives on Psychological Science, PMID 26172250)",
+    "panel": "Intelligence & Cognitive Ability Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "4 RCT meta-analyses (Database of Raising Intelligence)",
+    "sourceType": "meta",
+    "date": "January 1, 2013",
+    "topics": [
+      "IQ",
+      "Early Childhood",
+      "Preschool",
+      "Interactive Reading",
+      "RCTs"
+    ],
+    "questions": [
+      {
+        "label": "4 RCT Meta-Analyses · What Actually Raised Early-Childhood IQ?",
+        "text": "Across randomized controlled trials from birth to kindergarten, which early interventions measurably raised children’s IQ?",
+        "plainQ": "Which proven early interventions raise a young child’s IQ in RCTs?",
+        "type": "evidence",
+        "total": 4,
+        "quotes": [],
+        "evidence": {
+          "display": "verdict",
+          "metric": "4 RCT meta-analyses (birth to kindergarten)",
+          "scoreText": "All 4 Worked: LCPUFA, Early Ed, Interactive Reading & Preschool",
+          "verdict": "4 Evidence-Backed Levers for Early IQ",
+          "tone": "strong-agree",
+          "metaRight": "Protzko et al. 2013",
+          "summary": "Four RCT syntheses all significantly raised young children’s IQ: infant omega-3/LCPUFA supplements, early educational programs, interactive reading, and preschool."
+        },
+        "plainSummary": "Reviewing randomized trials from birth to kindergarten yielded four significant meta-analyses: giving infants long-chain polyunsaturated fatty acids, enrolling children in early educational programs, reading interactively with kids, and attending preschool all raised early IQ."
+      }
+    ]
+  },
+  {
+    "title": "Youth IQ & All-Cause Mortality: 16 Cohorts (N = 1,107,022, 22,453 Deaths)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21037248/",
+    "source": "Calvin, Deary, Fenton, Roberts, Der & Leckenby (June 2011, Int. J. Epidemiology, PMID 21037248)",
+    "panel": "Intelligence & Cognitive Ability Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "16 prospective cohorts (N = 1,107,022; 22,453 deaths)",
+    "sourceType": "meta",
+    "date": "June 1, 2011",
+    "topics": [
+      "IQ",
+      "Mortality",
+      "Longevity",
+      "Cognitive Epidemiology"
+    ],
+    "questions": [
+      {
+        "label": "Change in All-Cause Death Risk per +1 SD Youth IQ (%, 95% CI)",
+        "text": "How strongly does higher cognitive test score in childhood or youth predict lower adult mortality over 17–69 years of follow-up?",
+        "plainQ": "Does higher IQ in youth predict living longer?",
+        "type": "meta",
+        "total": 16,
+        "quotes": [],
+        "meta": {
+          "verdict": "−24% Lower Death Risk per +1 SD Youth IQ",
+          "tone": "strong-agree",
+          "metric": "Mortality Risk Change (%)",
+          "fmt": "pct",
+          "min": -32,
+          "max": 5,
+          "nullVal": 0,
+          "nullLabel": "0% (No diff)",
+          "leftLabel": "← Lower death risk",
+          "rightLabel": "Higher →",
+          "studies": "16 cohorts (N = 1,107,022)",
+          "design": "Fixed-effects MA (17–69 yr follow-up)",
+          "pubBias": "Egger p = 0.81 (no bias)",
+          "plainSummary": "Each +1 SD higher IQ score in youth linked to 24% lower risk of death over 17 to 69 years (CI −25% to −23%), identically for men and women. Childhood SES barely changed it; controlling for adult SES cut it 34% and education cut it 54%.",
+          "rows": [
+            {
+              "label": "All-cause mortality per +1 SD youth IQ",
+              "est": -24,
+              "lo": -25,
+              "hi": -23,
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Music Training Does Not Raise Children’s IQ or Grades (54 Studies, N = 6,984)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32728850/",
+    "source": "Sala & Gobet (November 2020, Memory & Cognition, PMID 32728850)",
+    "panel": "Intelligence & Cognitive Ability Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "54 studies (254 ESs, N = 6,984 children)",
+    "sourceType": "meta",
+    "consensusShift": true,
+    "date": "November 1, 2020",
+    "topics": [
+      "IQ",
+      "Music Training",
+      "Far Transfer",
+      "Cognitive Training"
+    ],
+    "questions": [
+      {
+        "label": "Active-Control Randomized Trials vs. Weak Non-Random Studies (ES)",
+        "text": "Does learning music boost children’s general intelligence, reading, or math once studies use randomization and active controls?",
+        "plainQ": "Do music lessons actually raise children’s IQ or school grades?",
+        "type": "meta",
+        "total": 54,
+        "quotes": [],
+        "meta": {
+          "verdict": "Zero Effect in Rigorous Trials (d ≈ 0.00)",
+          "tone": "disagree",
+          "metric": "Effect Size (ES, point estimates)",
+          "min": -0.05,
+          "max": 0.3,
+          "nullVal": 0,
+          "nullLabel": "0 (No transfer)",
+          "leftLabel": "No effect",
+          "rightLabel": "Higher IQ / grades →",
+          "studies": "54 studies (254 ESs, N = 6,984)",
+          "design": "Multilevel & Bayesian MA",
+          "pubBias": "τ² ≈ 0 in active-control RCTs",
+          "plainSummary": "Music training did NOT raise kids’ IQ, verbal skills, math, or literacy. When studies used random assignment and active controls, the pooled effect was literally zero (≈ 0.00). Small apparent gains (≈ 0.20) only showed up in weak non-randomized studies with passive controls.",
+          "rows": [
+            {
+              "label": "Randomized + active control trials",
+              "est": 0,
+              "valText": "ES ≈ 0.00 (null)",
+              "dir": "null"
+            },
+            {
+              "label": "Non-random + passive control studies",
+              "est": 0.2,
+              "valText": "ES ≈ 0.20 (biased)",
+              "dir": "neutral"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Does Far Transfer Exist? Chess, Music & Working Memory Training (3 Meta-Analyses)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29276344/",
+    "source": "Sala & Gobet (December 2017, Current Directions in Psychological Science, PMID 29276344)",
+    "panel": "Intelligence & Cognitive Ability Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "3 meta-analyses (chess, music & working memory training)",
+    "sourceType": "meta",
+    "consensusShift": true,
+    "date": "December 1, 2017",
+    "topics": [
+      "IQ",
+      "Chess",
+      "Music Training",
+      "Far Transfer",
+      "Brain Training"
+    ],
+    "questions": [
+      {
+        "label": "3 Meta-Analyses · Does Training One Skill Raise General Intelligence?",
+        "text": "Do chess lessons, music classes, or working-memory apps produce far transfer to general IQ and academic grades?",
+        "plainQ": "Do chess, music, or brain-training apps actually make kids smarter overall?",
+        "type": "evidence",
+        "total": 3,
+        "quotes": [],
+        "evidence": {
+          "display": "verdict",
+          "metric": "3 meta-analyses · Chess, music & working memory training",
+          "scoreText": "Far Transfer to IQ Rarely Occurs",
+          "verdict": "Apparent Gains Vanish With Active Controls",
+          "tone": "disagree",
+          "metaRight": "Sala & Gobet 2017",
+          "summary": "Across chess, music, and working-memory training, effect sizes shrank sharply as study quality rose (active controls). Far transfer to general intelligence rarely occurs."
+        },
+        "plainSummary": "Stronger players and musicians already tend to be smarter. Across three meta-analyses testing causal training effects of chess, music, and working memory, apparent boosts vanished whenever studies used active control groups—far transfer to general IQ rarely occurs."
+      }
+    ]
+  },
+  {
+    "title": "Birth Order, IQ & Big Five Personality Across 3 National Panels (N = 20,186)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26483461/",
+    "source": "Rohrer, Egloff & Schmukle (November 2015, PNAS, PMID 26483461)",
+    "panel": "Intelligence & Cognitive Ability Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "3 national panels (US, UK, Germany; N = 20,186)",
+    "sourceType": "meta",
+    "consensusShift": true,
+    "date": "November 17, 2015",
+    "topics": [
+      "IQ",
+      "Birth Order",
+      "Personality",
+      "Big Five"
+    ],
+    "questions": [
+      {
+        "label": "20,186 People · Firstborns vs. Later-Borns on IQ & Personality",
+        "text": "Does being firstborn or youngest affect intelligence or Big Five personality traits in large within-family and between-family national panels?",
+        "plainQ": "Do firstborns really score higher on IQ and have different personalities?",
+        "type": "evidence",
+        "total": 20186,
+        "quotes": [],
+        "evidence": {
+          "display": "verdict",
+          "metric": "3 national panels · U.S., U.K. & Germany (N = 20,186)",
+          "scoreText": "Slight IQ Drop (−0.10 SD Self-Rated) · ZERO Personality Effect",
+          "verdict": "IQ Confirmed; Personality Myth Refuted",
+          "tone": "mixed",
+          "metaRight": "Rohrer et al. 2015 (PNAS)",
+          "summary": "Confirmed a slight IQ dip from firstborns to later-borns (and −0.10 SD self-rated intellect). Found zero lasting birth-order effect on any Big Five personality trait."
+        },
+        "plainSummary": "Comparing siblings inside the same families across the U.S., U.K., and Germany confirmed a slight dip in measured IQ (and −0.10 SD self-reported intellect) from firstborns to later-borns—but zero lasting effect on extraversion, neuroticism, agreeableness, conscientiousness, or imagination."
+      }
+    ]
+  },
+  {
+    "title": "Intelligence (IQ) & Religiosity: Meta-Analysis of 63 Studies",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23921675/",
+    "source": "Zuckerman, Silberman & Hall (November 2013, Personality & Social Psychology Review, PMID 23921675)",
+    "panel": "Intelligence & Cognitive Ability Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "63 studies of intelligence and religiosity",
+    "sourceType": "meta",
+    "date": "November 1, 2013",
+    "topics": [
+      "IQ",
+      "Religiosity",
+      "Analytic Thinking",
+      "Meta-Analysis"
+    ],
+    "questions": [
+      {
+        "label": "Correlation Between Intelligence & Strength of Religious Belief (r)",
+        "text": "Across 63 studies, how strongly does intelligence correlate with religious beliefs and behaviors?",
+        "plainQ": "How strongly does IQ correlate with lower religious belief?",
+        "type": "meta",
+        "total": 63,
+        "quotes": [],
+        "meta": {
+          "verdict": "Small-to-Moderate Negative Link (Mean r = −0.24)",
+          "tone": "mixed",
+          "metric": "Correlation (r)",
+          "min": -0.32,
+          "max": 0.05,
+          "nullVal": 0,
+          "nullLabel": "0 (No link)",
+          "leftLabel": "← Lower religious belief",
+          "rightLabel": "Higher →",
+          "studies": "63 studies",
+          "design": "Random-effects meta-analysis",
+          "pubBias": "Stronger for beliefs than behavior",
+          "plainSummary": "Across 63 studies, intelligence correlated negatively with religiosity—strongest for beliefs over practices, and in college/adult samples over children (weighted/unweighted range r = −0.25 to −0.20, mean −0.24).",
+          "rows": [
+            {
+              "label": "Adults & college students (beliefs)",
+              "est": -0.24,
+              "lo": -0.25,
+              "hi": -0.2,
+              "dir": "neutral"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Intelligence (IQ) & Creativity / Divergent Thinking (112 Studies, N = 34,610)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33923940/",
+    "source": "Gerwig, Miroshnik, Forthmann, Benedek, Karwowski & Holling (April 2021, Journal of Intelligence, PMID 33923940)",
+    "panel": "Intelligence & Cognitive Ability Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "112 studies (849 correlations, N = 34,610)",
+    "sourceType": "meta",
+    "date": "April 20, 2021",
+    "topics": [
+      "IQ",
+      "Creativity",
+      "Divergent Thinking",
+      "Originality"
+    ],
+    "questions": [
+      {
+        "label": "Correlation Between Intelligence & Divergent Thinking (r, Point Estimates)",
+        "text": "How strongly does intelligence correlate with divergent-thinking creativity, and does it depend on the test instructions?",
+        "plainQ": "Are higher-IQ people also more creative on divergent-thinking tests?",
+        "type": "meta",
+        "total": 112,
+        "quotes": [],
+        "meta": {
+          "verdict": "Consistent Positive Link (r = 0.25; up to 0.37)",
+          "tone": "agree",
+          "metric": "Correlation (r)",
+          "min": 0,
+          "max": 0.45,
+          "nullVal": 0,
+          "nullLabel": "0 (No link)",
+          "leftLabel": "Zero link",
+          "rightLabel": "More creative →",
+          "studies": "112 studies (849 ESs, N = 34,610)",
+          "design": "3-level meta-analysis",
+          "pubBias": "Same across g, fluid & crystallized IQ",
+          "plainSummary": "Intelligence correlated positively with divergent thinking (r = 0.25 overall)—rising to r = 0.31–0.37 when participants got explicit \"be creative\" prompts and originality scoring. Fluid, crystallized, and general IQ showed equal links.",
+          "rows": [
+            {
+              "label": "Test-like + \"be creative\" originality",
+              "est": 0.34,
+              "valText": "r = 0.31 to 0.37",
+              "dir": "good"
+            },
+            {
+              "label": "Overall (112 studies, 849 ESs)",
+              "est": 0.25,
+              "valText": "r = 0.25",
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "The Gender Similarities Hypothesis (Review of 46 Meta-Analyses)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16173891/",
+    "source": "Hyde (September 2005, American Psychologist, PMID 16173891)",
+    "panel": "Intelligence & Cognitive Ability Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "46 psychological & cognitive meta-analyses",
+    "sourceType": "meta",
+    "consensusShift": true,
+    "date": "September 1, 2005",
+    "topics": [
+      "IQ",
+      "Sex Differences",
+      "Cognition",
+      "Psychology"
+    ],
+    "questions": [
+      {
+        "label": "46 Meta-Analyses · Males vs. Females Across Cognitive & Psychological Traits",
+        "text": "Are men and women vastly different psychologically and cognitively, or similar on most measured traits?",
+        "plainQ": "Are men and women actually very different in cognitive and psychological tests?",
+        "type": "evidence",
+        "total": 46,
+        "quotes": [],
+        "evidence": {
+          "display": "verdict",
+          "metric": "46 meta-analyses across psychological & cognitive traits",
+          "scoreText": "Similar on Most Traits (Context-Dependent Gaps)",
+          "verdict": "Differences Model Overstated",
+          "tone": "agree",
+          "metaRight": "Hyde 2005 (Am. Psychol.)",
+          "summary": "Across 46 meta-analyses, males and females were similar on most cognitive and psychological variables. Specific gaps (e.g., spatial tests) shifted sharply by age and context."
+        },
+        "plainSummary": "Synthesizing 46 meta-analyses contradicted the popular idea that men and women are psychologically worlds apart. Most cognitive and psychological gaps are small or close to zero, with notable exceptions varying by age and test framing."
+      }
+    ]
+  },
+  {
+    "title": "Breastfeeding & Intelligence (IQ): Meta-Analysis of 17 Studies",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26211556/",
+    "source": "Horta, Loret de Mola & Victora (December 2015, Acta Paediatrica, PMID 26211556)",
+    "panel": "Nutrition & Lifestyle Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "17 studies (18 estimates, home-stimulation adjusted)",
+    "sourceType": "meta",
+    "date": "December 1, 2015",
+    "topics": [
+      "IQ",
+      "Breastfeeding",
+      "Pediatrics",
+      "Cognition"
+    ],
+    "questions": [
+      {
+        "label": "IQ Point Difference: Breastfed vs. Non-Breastfed (95% CI)",
+        "text": "How many IQ points higher do breastfed children score after controlling for home stimulation and maternal IQ?",
+        "plainQ": "Does breastfeeding raise child IQ after controlling for maternal IQ?",
+        "type": "meta",
+        "total": 17,
+        "quotes": [],
+        "meta": {
+          "verdict": "+3.44 IQ pts Overall · +2.62 Adjusted for Maternal IQ",
+          "tone": "agree",
+          "metric": "IQ Point Difference",
+          "noPlus": true,
+          "min": 0,
+          "max": 5.5,
+          "nullVal": 0,
+          "nullLabel": "0 IQ pts",
+          "leftLabel": "No diff",
+          "rightLabel": "Higher IQ →",
+          "studies": "17 studies (18 estimates)",
+          "design": "Random-effects MA (no pub bias)",
+          "pubBias": "Backed by cluster RCT evidence",
+          "plainSummary": "Breastfed individuals scored +3.44 IQ points higher overall (CI 2.30 to 4.58) in studies controlling for home stimulation, and +2.62 IQ points higher (CI 1.25 to 3.98) even after adjusting for maternal IQ. Zero publication bias detected.",
+          "rows": [
+            {
+              "label": "All home-adjusted studies (k=17)",
+              "est": 3.44,
+              "lo": 2.3,
+              "hi": 4.58,
+              "dir": "good"
+            },
+            {
+              "label": "Controlled for maternal IQ",
+              "est": 2.62,
+              "lo": 1.25,
+              "hi": 3.98,
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Low-Level Lead Exposure & Children’s IQ (7 International Cohorts, N = 1,333)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16002379/",
+    "source": "Lanphear, Hornung, Khoury et al. (July 2005, Environmental Health Perspectives, PMID 16002379)",
+    "panel": "Clinical & Medical Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "7 prospective cohort studies (N = 1,333 children)",
+    "sourceType": "meta",
+    "date": "July 1, 2005",
+    "topics": [
+      "IQ",
+      "Lead Exposure",
+      "Neurotoxin",
+      "Environmental Health"
+    ],
+    "questions": [
+      {
+        "label": "Full-Scale IQ Point Loss by Blood Lead Step (95% CI)",
+        "text": "How many IQ points do children lose as blood lead rises—and is there a safe threshold below 10 µg/dL?",
+        "plainQ": "How many IQ points does low-level lead exposure cost children?",
+        "type": "meta",
+        "total": 7,
+        "quotes": [],
+        "meta": {
+          "verdict": "Steepest Damage Below 10 µg/dL (−3.9 IQ pts)",
+          "tone": "disagree",
+          "metric": "IQ Point Loss (95% CI)",
+          "noPlus": true,
+          "min": -10.5,
+          "max": 0.5,
+          "nullVal": 0,
+          "nullLabel": "0 (No loss)",
+          "leftLabel": "← Larger IQ loss",
+          "rightLabel": "No loss",
+          "studies": "7 cohorts (N = 1,333, ages 5–10)",
+          "design": "International pooled log-linear MA",
+          "pubBias": "No safe floor below 7.5 µg/dL",
+          "plainSummary": "Blood lead from 2.4 to 30 µg/dL cost 6.9 IQ points—and more than half of that drop (−3.9 IQ pts) happened early between 2.4 and 10 µg/dL. Per-unit IQ loss was actually steeper below 7.5 µg/dL than above it (p = 0.015).",
+          "rows": [
+            {
+              "label": "2.4 → 30 µg/dL (total step)",
+              "est": -6.9,
+              "lo": -9.4,
+              "hi": -4.2,
+              "dir": "bad"
+            },
+            {
+              "label": "2.4 → 10 µg/dL (low-level)",
+              "est": -3.9,
+              "lo": -5.3,
+              "hi": -2.4,
+              "dir": "bad"
+            },
+            {
+              "label": "10 → 20 µg/dL",
+              "est": -1.9,
+              "lo": -2.6,
+              "hi": -1.2,
+              "dir": "bad"
+            },
+            {
+              "label": "20 → 30 µg/dL",
+              "est": -1.1,
+              "lo": -1.5,
+              "hi": -0.7,
+              "dir": "bad"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Fluoride Exposure & Children’s IQ: JAMA Pediatrics Meta-Analysis (74 Studies)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39761023/",
+    "source": "Taylor, Eftim, Sibrizzi, Blain, Magnuson & Hartman (March 2025, JAMA Pediatrics, PMID 39761023)",
+    "panel": "Clinical & Medical Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "74 studies (59 group-level MA, N = 20,932; 22 low risk of bias)",
+    "sourceType": "meta",
+    "date": "March 1, 2025",
+    "topics": [
+      "IQ",
+      "Fluoride",
+      "Water Fluoridation",
+      "Environmental Health"
+    ],
+    "questions": [
+      {
+        "label": "Group-Level & Dose-Response Fluoride–IQ Associations (SMD, 95% CI)",
+        "text": "How do drinking-water and urinary fluoride levels associate with children’s IQ scores across 74 epidemiological studies?",
+        "plainQ": "Is higher fluoride exposure linked to lower IQ in children?",
+        "type": "meta",
+        "total": 59,
+        "quotes": [],
+        "meta": {
+          "verdict": "Consistent Inverse Link; Water <1.5 mg/L Uncertain",
+          "tone": "mixed",
+          "metric": "SMD (Negative = Lower IQ)",
+          "min": -0.65,
+          "max": 0.05,
+          "nullVal": 0,
+          "nullLabel": "0 (No link)",
+          "leftLabel": "← Lower IQ",
+          "rightLabel": "No link",
+          "studies": "74 studies (52 high, 22 low RoB)",
+          "design": "NTP/OHAT random-effects MA",
+          "pubBias": "Water <1.5 mg/L null across all studies",
+          "plainSummary": "Across 59 group-level studies (20,932 kids, mostly China/India), higher fluoride linked to lower IQ (SMD −0.45). Water (31 studies) and urine (20 studies) both gave −0.15 dose-response links. At water levels <1.5 mg/L, the overall link turned null, though low-RoB subsets stayed inverse.",
+          "rows": [
+            {
+              "label": "59 group-level studies (N=20,932)",
+              "est": -0.45,
+              "lo": -0.57,
+              "hi": -0.33,
+              "dir": "bad"
+            },
+            {
+              "label": "31 water dose-response studies",
+              "est": -0.15,
+              "lo": -0.2,
+              "hi": -0.11,
+              "dir": "bad"
+            },
+            {
+              "label": "20 urinary dose-response studies",
+              "est": -0.15,
+              "lo": -0.23,
+              "hi": -0.07,
+              "dir": "bad"
+            }
+          ]
+        }
+      },
+      {
+        "label": "IQ Point Change per +1 mg/L Individual Urinary Fluoride (13 Studies)",
+        "text": "In individual-level cohort studies, how many IQ points lower correspond to each +1 mg/L rise in urinary fluoride?",
+        "plainQ": "How many IQ points drop per 1 mg/L increase in urinary fluoride?",
+        "type": "meta",
+        "total": 13,
+        "quotes": [],
+        "meta": {
+          "verdict": "−1.63 IQ pts All · −1.14 Low Risk of Bias",
+          "tone": "disagree",
+          "metric": "IQ Points per +1 mg/L Urine F",
+          "noPlus": true,
+          "min": -2.6,
+          "max": 0.2,
+          "nullVal": 0,
+          "nullLabel": "0 (No drop)",
+          "leftLabel": "← Lower IQ",
+          "rightLabel": "No drop",
+          "studies": "13 individual-level studies",
+          "design": "Regression coefficient pooling",
+          "pubBias": "Observational; confounding possible",
+          "plainSummary": "Across 13 individual-level studies, each +1 mg/L increase in urinary fluoride linked to −1.63 IQ points (CI −2.33 to −0.93). Restricting to low-risk-of-bias studies kept the drop at −1.14 IQ points (CI −1.68 to −0.61).",
+          "rows": [
+            {
+              "label": "All individual-level studies (k=13)",
+              "est": -1.63,
+              "lo": -2.33,
+              "hi": -0.93,
+              "dir": "bad"
+            },
+            {
+              "label": "Low risk-of-bias studies only",
+              "est": -1.14,
+              "lo": -1.68,
+              "hi": -0.61,
+              "dir": "bad"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Severe Iodine Deficiency & Children’s IQ (37 Studies, N = 12,291)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15734706/",
+    "source": "Qian, Wang, Watkins, Gebski, Yan & Li (2005, Asia Pac. J. Clin. Nutr., PMID 15734706)",
+    "panel": "Nutrition & Lifestyle Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "37 studies (N = 12,291 children under 16)",
+    "sourceType": "meta",
+    "date": "January 1, 2005",
+    "topics": [
+      "IQ",
+      "Iodine",
+      "Child Nutrition",
+      "Pregnancy"
+    ],
+    "questions": [
+      {
+        "label": "IQ Point Advantage of Iodine Sufficiency / Supplementation",
+        "text": "How many IQ points are lost from severe iodine deficiency—and how many are recovered by supplementing during pregnancy?",
+        "plainQ": "How many IQ points does severe iodine deficiency cost children?",
+        "type": "meta",
+        "total": 37,
+        "quotes": [],
+        "meta": {
+          "verdict": "12.45 IQ pts Lost; +8.7 Recovered via Pregnancy Iodine",
+          "tone": "strong-agree",
+          "metric": "IQ Point Advantage (Point Est.)",
+          "noPlus": true,
+          "min": 0,
+          "max": 15,
+          "nullVal": 0,
+          "nullLabel": "0 IQ pts",
+          "leftLabel": "No diff",
+          "rightLabel": "Higher IQ →",
+          "studies": "37 studies (N = 12,291)",
+          "design": "Random-effects MA (China)",
+          "pubBias": "Binet & Raven IQ scales",
+          "plainSummary": "Children in iodine-sufficient areas scored 12.45 IQ points higher than children in severely deficient areas without supplementation. Providing iodine during pregnancy recovered 8.7 IQ points, narrowing the gap to 4.8 points vs. naturally sufficient towns.",
+          "rows": [
+            {
+              "label": "Sufficient vs. unsupplemented deficient",
+              "est": 12.45,
+              "valText": "+12.45 IQ pts",
+              "dir": "good"
+            },
+            {
+              "label": "Sufficient vs. inadequate supplement",
+              "est": 12.3,
+              "valText": "+12.30 IQ pts",
+              "dir": "good"
+            },
+            {
+              "label": "Pregnancy supplement vs. persistent ID",
+              "est": 8.7,
+              "valText": "+8.70 IQ pts",
+              "dir": "good"
+            },
+            {
+              "label": "Sufficient vs. pregnancy+postnatal",
+              "est": 4.8,
+              "valText": "+4.80 IQ pts",
+              "dir": "neutral"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Iodine & Mental Development in Children Under 5 (23 Studies)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23609774/",
+    "source": "Bougma, Aboud, Harding & Marquis (April 2013, Nutrients, PMID 23609774)",
+    "panel": "Nutrition & Lifestyle Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "23 studies (2 RCTs, 8 non-RCTs, 13 cohorts; ages ≤5 yrs)",
+    "sourceType": "meta",
+    "date": "April 22, 2013",
+    "topics": [
+      "IQ",
+      "Iodine",
+      "Early Childhood",
+      "Nutrition"
+    ],
+    "questions": [
+      {
+        "label": "Effect Size by Study Design (0.46–0.68 ≈ 6.9–10.2 IQ Points)",
+        "text": "How large is the mental-development drop from iodine deficiency in children aged 5 and under across RCTs and cohorts?",
+        "plainQ": "How much does iodine deficiency lower brain scores in kids under 5?",
+        "type": "meta",
+        "total": 23,
+        "quotes": [],
+        "meta": {
+          "verdict": "6.9 to 10.2 IQ Points Lower Across All 4 Designs",
+          "tone": "strong-agree",
+          "metric": "Effect Size (ES; 0.68 ≈ 10.2 IQ pts)",
+          "min": 0,
+          "max": 0.85,
+          "nullVal": 0,
+          "nullLabel": "0 (No diff)",
+          "leftLabel": "No diff",
+          "rightLabel": "Higher with iodine →",
+          "studies": "23 studies (ages ≤5 yrs)",
+          "design": "4 study designs synthesized",
+          "pubBias": "Weak primary designs noted",
+          "plainSummary": "Every study design showed large iodine gains: maternal RCTs averaged ES 0.68 (~10.2 IQ pts), infant cohorts 0.54, maternal cohorts 0.52, and non-RCTs 0.46 (~6.9 IQ pts)—confirming young children’s brains strongly depend on iodine.",
+          "rows": [
+            {
+              "label": "Maternal RCTs (k=2)",
+              "est": 0.68,
+              "valText": "ES = 0.68 (~10.2 IQ)",
+              "dir": "good"
+            },
+            {
+              "label": "Infant-status cohorts (k=4)",
+              "est": 0.54,
+              "valText": "ES = 0.54",
+              "dir": "good"
+            },
+            {
+              "label": "Maternal-status cohorts (k=9)",
+              "est": 0.52,
+              "valText": "ES = 0.52",
+              "dir": "good"
+            },
+            {
+              "label": "Non-RCT trials (k=8)",
+              "est": 0.46,
+              "valText": "ES = 0.46 (~6.9 IQ)",
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Mild-to-Moderate Maternal Iodine & Child IQ (3 European Cohorts, N = 6,180 Pairs)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30920622/",
+    "source": "Levie, Korevaar, Bath et al. (December 2019, JCEM, PMID 30920622)",
+    "panel": "Clinical & Medical Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "3 prospective birth cohorts IPD (N = 6,180 mother-child pairs)",
+    "sourceType": "meta",
+    "date": "December 1, 2019",
+    "topics": [
+      "IQ",
+      "Iodine",
+      "Pregnancy",
+      "Cohort IPD"
+    ],
+    "questions": [
+      {
+        "label": "Child IQ Change for Maternal UI/Creat <150 µg/g (95% CI)",
+        "text": "In mild-to-moderately deficient European populations, does low maternal urinary iodine lower child verbal or nonverbal IQ?",
+        "plainQ": "Does mild iodine shortfall in pregnancy lower a child’s IQ?",
+        "type": "meta",
+        "total": 3,
+        "quotes": [],
+        "meta": {
+          "verdict": "Small Nonsignificant Overall Drop; First Trimester Vulnerable",
+          "tone": "mixed",
+          "metric": "IQ Point Difference (95% CI)",
+          "noPlus": true,
+          "min": -2,
+          "max": 0.8,
+          "nullVal": 0,
+          "nullLabel": "0 (No diff)",
+          "leftLabel": "← Lower IQ",
+          "rightLabel": "Higher →",
+          "studies": "3 IPD cohorts (N = 6,180 pairs)",
+          "design": "Individual-participant MA",
+          "pubBias": "Verbal IQ dip ≤14 wks gestation",
+          "plainSummary": "Unlike severe deficiency, overall mild-to-moderate shortfall (<150 µg/g) did NOT significantly lower child nonverbal (−0.6 IQ, p = 0.246) or verbal IQ (−0.6 IQ, p = 0.082). However, lower iodine up to week 14 of pregnancy did link curvilinearly to lower verbal IQ.",
+          "rows": [
+            {
+              "label": "Nonverbal IQ (p = 0.246, n.s.)",
+              "est": -0.6,
+              "lo": -1.7,
+              "hi": 0.4,
+              "dir": "null"
+            },
+            {
+              "label": "Verbal IQ (p = 0.082, n.s.)",
+              "est": -0.6,
+              "lo": -1.3,
+              "hi": 0.1,
+              "dir": "null"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Daily Iron Supplementation & Primary-School IQ (32 RCTs, N = 7,089)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24130243/",
+    "source": "Low, Farrell, Biggs & Pasricha (November 2013, CMAJ, PMID 24130243)",
+    "panel": "Clinical & Medical Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "32 RCTs (N = 7,089 primary-school children, ages 5–12)",
+    "sourceType": "meta",
+    "date": "November 19, 2013",
+    "topics": [
+      "IQ",
+      "Iron",
+      "Anemia",
+      "Child Cognition",
+      "RCTs"
+    ],
+    "questions": [
+      {
+        "label": "IQ Point Gain Among Anemic Children (Mean Diff, 95% CI)",
+        "text": "Does daily iron supplementation raise IQ in anemic primary-school-aged children?",
+        "plainQ": "How many IQ points do iron supplements restore in anemic schoolkids?",
+        "type": "meta",
+        "total": 32,
+        "quotes": [],
+        "meta": {
+          "verdict": "+4.55 IQ pts in Anemic Kids (Global Cognition SMD 0.50)",
+          "tone": "strong-agree",
+          "metric": "IQ Point Gain (95% CI)",
+          "noPlus": true,
+          "min": -0.5,
+          "max": 9.5,
+          "nullVal": 0,
+          "nullLabel": "0 IQ pts",
+          "leftLabel": "No gain",
+          "rightLabel": "Higher IQ →",
+          "studies": "32 RCTs (N = 7,089, 31 LMIC)",
+          "design": "Random-effects MA of RCTs",
+          "pubBias": "−50% anemia; −79% iron deficiency",
+          "plainSummary": "Across 32 RCTs (mostly in low- and middle-income countries), daily iron cut anemia by 50%, raised overall global cognition (SMD 0.50, CI 0.11 to 0.90), and lifted IQ in anemic children by +4.55 points (CI 0.16 to 8.94, p = 0.04).",
+          "rows": [
+            {
+              "label": "IQ gain in anemic children (p = 0.04)",
+              "est": 4.55,
+              "lo": 0.16,
+              "hi": 8.94,
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Iron Supplementation on Intelligence, Attention & Memory (13 RCTs, Ages 6–12)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37368919/",
+    "source": "Gutema, Sorrie, Megersa, Yesera, Yeshitila & Pauwels (2023, PLOS ONE, PMID 37368919)",
+    "panel": "Nutrition & Lifestyle Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "13 RCTs of school-age children (ages 6–12)",
+    "sourceType": "meta",
+    "date": "June 26, 2023",
+    "topics": [
+      "IQ",
+      "Iron",
+      "Attention",
+      "Memory",
+      "School Achievement"
+    ],
+    "questions": [
+      {
+        "label": "Cognitive & Academic Gains From Iron (SMD, 95% CI)",
+        "text": "Does iron supplementation improve intelligence, attention, memory, and school achievement in ages 6–12?",
+        "plainQ": "Do iron pills boost kids’ intelligence, focus, memory, and test grades?",
+        "type": "meta",
+        "total": 13,
+        "quotes": [],
+        "meta": {
+          "verdict": "Big IQ/Focus/Memory Gains; School Grades Unchanged",
+          "tone": "agree",
+          "metric": "SMD (95% CI)",
+          "min": -0.25,
+          "max": 1.3,
+          "nullVal": 0,
+          "nullLabel": "0 (No gain)",
+          "leftLabel": "← Worse",
+          "rightLabel": "Better →",
+          "studies": "13 RCTs (ages 6–12)",
+          "design": "Random-effects MA of RCTs",
+          "pubBias": "Anemic kids gained most (0.79)",
+          "plainSummary": "Iron supplementation clearly raised intelligence (SMD 0.46; 0.79 in anemic kids), attention (0.44), and memory (0.44; 0.47 anemic). However, it did NOT measurably change school achievement (0.06, CI −0.15 to 0.26, p = 0.56).",
+          "rows": [
+            {
+              "label": "Intelligence (anemic subgroup)",
+              "est": 0.79,
+              "lo": 0.41,
+              "hi": 1.16,
+              "dir": "good"
+            },
+            {
+              "label": "Intelligence (overall)",
+              "est": 0.46,
+              "lo": 0.19,
+              "hi": 0.73,
+              "dir": "good"
+            },
+            {
+              "label": "Attention & concentration",
+              "est": 0.44,
+              "lo": 0.07,
+              "hi": 0.81,
+              "dir": "good"
+            },
+            {
+              "label": "Memory (overall)",
+              "est": 0.44,
+              "lo": 0.21,
+              "hi": 0.67,
+              "dir": "good"
+            },
+            {
+              "label": "School achievement (n.s.)",
+              "est": 0.06,
+              "lo": -0.15,
+              "hi": 0.26,
+              "dir": "null"
+            }
+          ]
+        }
+      }
+    ]
   }
 ]
