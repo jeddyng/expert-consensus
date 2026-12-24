@@ -291,6 +291,8 @@ PANEL_COHORTS = {
     'European Toxicologists vs. Public (ETH Zurich)': 'European risk assessors (N = 131) vs. public (N = 965–5,631)',
     'Planetary Science Taxonomy Audit (Metzger et al.)': 'planetary-science taxonomy & bibliometric audit',
     'US Health Economists (Morrisey & Cawley)': 'US academic health economists (iHEA / AcademyHealth)',
+    'Menino Survey of Mayors (Boston University)': 'sitting U.S. mayors of cities over 75,000 (Boston University, N = 115)',
+    'Federal Judges (FJC Civil Trials & Rule 11)': 'active & senior U.S. district judges (FJC, N = 278–303)',
 }
 
 PANEL_SOURCE_TYPES = {
@@ -496,6 +498,8 @@ PANEL_SOURCE_TYPES = {
     'European Toxicologists vs. Public (ETH Zurich)': 'academic',
     'Planetary Science Taxonomy Audit (Metzger et al.)': 'clearinghouse',
     'US Health Economists (Morrisey & Cawley)': 'academic',
+    'Menino Survey of Mayors (Boston University)': 'practitioner',
+    'Federal Judges (FJC Civil Trials & Rule 11)': 'practitioner',
 }
 
 
@@ -2667,6 +2671,8 @@ const PANEL_LABELS = {
   'European Toxicologists vs. Public (ETH Zurich)': 'European Toxicologists vs. Public (ETH Zurich)',
   'Planetary Science Taxonomy Audit (Metzger et al.)': 'Planetary Science Taxonomy Audit (Metzger et al.)',
   'US Health Economists (Morrisey & Cawley)': 'US Health Economists (Morrisey & Cawley 2008)',
+  'Menino Survey of Mayors (Boston University)': 'Menino Survey of Mayors (Boston University 2025)',
+  'Federal Judges (FJC Civil Trials & Rule 11)': 'Federal Judges (FJC Civil Trials & Rule 11)',
 };
 
 const PANEL_COHORTS = __PANEL_COHORTS_JSON__;

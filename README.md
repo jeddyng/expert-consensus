@@ -14,7 +14,7 @@ A lot of the best expert consensus surveys and empirical policy clearinghouses a
 
 ## Archive Coverage
 
-Currently consolidates **1,327 entries** (**130 entries in the `Meta-analyses` filter**, incl. 128 dedicated `Meta-Analysis` studies & 2 cliometric forest-plot audits), **4,275 propositions, effect sizes & causal policy evaluations**, and **3,754 expert quotes** across **14 disciplines** and **249 unique panels** (experts, practitioners, elected officials, landmark meta-analyses, and empirical audits only; short-term calendar forecasts and standalone lay/public samples excluded—general public data appears only when contrasted directly with experts or elected officials):
+Currently consolidates **1,613 entries** (**369 entries in the `Meta-analyses` filter**), **4,646 propositions, effect sizes & causal policy evaluations**, and **3,754 expert quotes** across **14 disciplines** and **277 unique panels** (experts, practitioners, elected officials, landmark meta-analyses, and empirical audits only; short-term calendar forecasts and standalone lay/public samples excluded—general public data appears only when contrasted directly with experts or elected officials):
 
 ### 1. Economics (41 Panels)
 - **US, Europe, and Finance** — [Kent A. Clark Center Forum (IGM)](https://kentclarkcenter.org/) *(timeless policy & causal claims; short-term calendar forecasts excluded)*
@@ -93,7 +93,9 @@ Currently consolidates **1,327 entries** (**130 entries in the `Meta-analyses` f
 - **UK Members of Parliament (Ipsos)** — [UK MPs vs. British Public on Housing Crisis (2025, N>100 MPs vs. 1,070 public)](https://www.ipsos.com/en-uk/britains-housing-crisis-where-mps-and-public-agreeand-disagree) & [US–UK Special Relationship (Sep 2025, N=138 MPs vs. 1,096 public)](https://www.ipsos.com/en-uk/mps-have-more-confidence-us-uk-special-relationship-british-public-according-ipsos-poll)
 - **U.S. State Legislators & Congressional Staff** — [Broockman & Skovron (N=1,907 state legislative candidates vs. MRP district estimates)](https://www.legbranch.org/wp-content/uploads/2015/11/08_MillerStokes_BroockmanSkovron.pdf) & [Furnas et al. (2023, *PRQ*, N=436 DC Congressional staffers)](https://columbia.edu/~ah3467/files/more-than-mere-access.pdf)
 
-### 4. Public Policy & Governance (9 Panels)
+### 4. Public Policy & Governance (11 Panels)
+- **Menino Survey of Mayors (Boston University)** — [2025 Menino Survey of Mayors: Unlocking Housing Supply (Einstein, Glick & Palmer 2026, N=115 sitting U.S. mayors)](https://www.surveyofmayors.com/files/2026/03/2025-Menino-Survey-of-Mayors_Final-Report.pdf) *(2021→2025 shift on market-rate supply, 11 cost drivers, zoning & homelessness reforms)*
+- **Public Policy & Social Program Meta-Analyses (`Meta-Analysis`)** — [Gaffney, Ttofi & Farrington (2021, *Campbell*, `PMC8356322`, 100 school anti-bullying evaluations)](https://europepmc.org/article/PMC/PMC8356322), early-childhood education, cash transfers & guaranteed basic income reviews
 - **CivicPulse Local Policymakers** — [U.S. Local Policymakers on AI Governance (`PMC12500108`, N=1,028), Scientific Evidence & Cost-Effectiveness (`PMC10957535`, N=316), and Refugee Resettlement & Public Health Counsel (`PMC7749355`, N=534)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12500108/)
 - **Human Rights Measurement Initiative (HRMI)** — [Clay et al. (2022, *J. Human Rights*, HRMI 2021 Practitioner Survey across 39 countries)](https://www.meridithlavelle.com/uploads/1/3/1/9/131995626/the_effect_of_the_covid_19_pandemic_on_human_rights_practices_findings_from_the_human_rights_measurement_initiative_s_2021_practitioner_survey.pdf)
 - **Policy Impacts Library (Empirical Clearinghouse)** — [Hendren & Sprung-Keyser MVPF Library](https://policyimpacts.org/policy-impacts-library/)
@@ -104,7 +106,9 @@ Currently consolidates **1,327 entries** (**130 entries in the `Meta-analyses` f
 - **NBER SNAP Nutrition Experts** — Economics & public health researchers on excluding sugar-sweetened beverages from SNAP
 - **Urban Planning & Walkability Expert Delphis** — [15-Minute City Framework (Mahmoudpour et al., 2026)](https://doi.org/10.1080/17535069.2026.2714273) & [Neighborhood Walkability (`PMC11652456`)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11652456/)
 
-### 5. Law & Legal Theory (10 Panels)
+### 5. Law & Legal Theory (12 Panels)
+- **Federal Judges (FJC Civil Trials & Rule 11)** — [Johnson, Krafka & Cecil (2000, FJC, N=303 U.S. district judges & N=302 attorneys on post-*Daubert* expert testimony, 1991→1998)](https://www.fjc.gov/sites/default/files/2012/ExpTesti.pdf) & [Rauma & Willging (2005, FJC, N=278 judges on Rule 11 sanctions & safe harbor, 1995→2005)](https://www.fjc.gov/sites/default/files/2012/Rule1105.pdf)
+- **Law & Justice Meta-Analyses (`Meta-Analysis`)** — [Wilson, Feder & Olaghere (2021, *Campbell*, `PMC8356297`, 11 studies / N=4,824 on court-mandated domestic violence batterer programs)](https://europepmc.org/article/PMC/PMC8356297) & mock juror racial bias meta-analysis
 - **Supreme Court Judges (Transnational & Bioethics)** — [Selita et al. (2023, N=73 Romanian Supreme Court judges vs. 94 lawyers & 116 non-lawyers)](https://www.tandfonline.com/doi/full/10.1080/14636778.2023.2197583) & [Flanagan & Ahern (2012, 10 Common-Law Supreme Courts incl. NZ Supreme Court)](https://mural.maynoothuniversity.ie/id/eprint/8914/1/BF-Judicial-2012.pdf)
 - **Arab Center for Rule of Law & Integrity (ACRLI)** — [Egypt Judiciary Survey (N=80 judges vs. N=120 lawyers across 65 items)](https://www.arabruleoflaw.org/Files/PDF/Judiciary/English/P2/Egypt_ExpertsSurveyReport_P2_En.pdf)
 - **US Law Professors** — [Martinez & Tobia (2023, *Georgetown Law Journal*, N=512)](https://www.law.georgetown.edu/georgetown-law-journal/in-print/volume-112/volume-112-issue-1-october-2023/what-do-law-professors-believe-about-the-law/)
@@ -137,8 +141,8 @@ Currently consolidates **1,327 entries** (**130 entries in the `Meta-analyses` f
 - **Particle & Cosmology Vacuum Panel** — [Stone, Saleh, Wright & Riedel (Oct 2025, arXiv:2510.16043, N=20 vacuum-decay specialists)](https://arxiv.org/abs/2510.16043) *(electroweak vacuum metastability & artificial vacuum decay probability estimates)*
 - **C-SCOPE Scientific Consensus Pilot** — [Vickers et al. (Dec 2024, *PLOS ONE*, `PMC11623554`, N=6,807 across 30 institutions / 12 countries)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11623554/) *(baseline cross-disciplinary calibration item, 33.9% response rate)*
 
-### 8. Sociology, Criminology & Anthropology (11 Panels)
-- **Criminology & Policing Meta-Analyses (Campbell, `Meta-Analysis`)** — [Lum et al. (2020, *Campbell*, `PMC8356344`, 30 body-worn camera studies)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8356344/) & [Braga et al. (2019, *Campbell*, `PMC8356500`, 65 hot-spots policing studies)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8356500/)
+### 8. Sociology, Criminology & Anthropology (12 Panels)
+- **Criminology & Policing Meta-Analyses (Campbell, `Meta-Analysis`)** — [Wolfowicz et al. (2021, *Campbell*, `PMC10121227`, 127 radicalization studies / 101 factors)](https://europepmc.org/article/PMC/PMC10121227), [Kettrey, Marx & Tanner-Smith (2019, *Campbell*, `PMC8356505`, 27 campus sexual assault bystander studies / 21 RCTs)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8356505/), [Lum et al. (2020, *Campbell*, `PMC8356344`, 30 body-worn camera studies)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8356344/), & [Braga et al. (2019, *Campbell*, `PMC8356500`, 65 hot-spots policing studies)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8356500/)
 - **Sociology & Social Science Many-Analysts** — [Breznau et al. (2022, *PNAS*, `PMC9636921`, 73 teams / 161 analysts / 1,253 models)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9636921/)
 - **Leading Criminologists** — [Radelet & Lacock (2009, *JCLC*, N=79 ASC Fellows vs. 1996 N=67)](https://scholarlycommons.law.northwestern.edu/jclc/vol99/iss2/4/)
 - **Cross-Cultural Values & Morality Audits (60-Society eHRAF)** — [Curry, Mullins & Whitehouse (2019, *Current Anthropology*, 961/962 positive)](https://ora.ox.ac.uk/objects/uuid:8dd8d82d-3829-4857-bcf4-eebf196d11be/files/r3r074t925)

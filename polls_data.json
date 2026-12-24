@@ -166245,5 +166245,1266 @@
         }
       }
     ]
+  },
+  {
+    "title": "2025 Menino Survey of Mayors: Unlocking Housing Supply & Local Politics",
+    "url": "https://www.surveyofmayors.com/files/2026/03/2025-Menino-Survey-of-Mayors_Final-Report.pdf",
+    "date": "March 31, 2026",
+    "panel": "Menino Survey of Mayors (Boston University)",
+    "discipline": "Public Policy & Governance",
+    "source": "Boston University Initiative on Cities (Einstein, Glick & Palmer 2026; N = 115 Mayors)",
+    "sourceType": "practitioner",
+    "cohort": "sitting U.S. mayors of cities over 75,000 (Boston University, N = 115)",
+    "consensusShift": true,
+    "topics": [
+      "Housing & Zoning",
+      "Local Government",
+      "Public Policy"
+    ],
+    "questions": [
+      {
+        "label": "Table 2 · Perceived 'Major Causes' of Rising Housing Costs (% of Mayors)",
+        "text": "What share of sitting U.S. mayors (cities >75,000, N = 115, surveyed June–Sept 2025) identify each factor as a 'major cause' of rising local housing costs? Partisan gaps are largest on undersupply (86% Dem vs. 30% Rep), wages (60% vs. 15%), and zoning/permitting rules (41% vs. 5%).",
+        "plainQ": "What do U.S. mayors blame most for rising housing costs in their cities?",
+        "type": "rating",
+        "total": 115,
+        "rating": {
+          "min": 0,
+          "max": 100,
+          "mean": 32.9,
+          "unit": "%",
+          "unipolar": true,
+          "compactGroups": true,
+          "minLabel": "0%",
+          "maxLabel": "100% (Major cause)",
+          "badgeLabel": "Top Cause: Scarce Supply (80%)",
+          "footerLabel": "11 candidate causes rated 'major cause' (BU 2025 Menino Survey, N = 115 mayors)",
+          "groups": [
+            {
+              "label": "Competition for scarce housing (85% D / 60% R)",
+              "mean": 80
+            },
+            {
+              "label": "Not enough housing being built (86% D / 30% R)",
+              "mean": 74
+            },
+            {
+              "label": "Wages not keeping up (60% D / 15% R)",
+              "mean": 50
+            },
+            {
+              "label": "Landlords raising rents for profit (44% D / 35% R)",
+              "mean": 39
+            },
+            {
+              "label": "Zoning & permitting regulations (41% D / 5% R)",
+              "mean": 31
+            },
+            {
+              "label": "Too many job movers (22% D / 30% R)",
+              "mean": 25
+            },
+            {
+              "label": "Wealthy newcomers pricing out residents (25% D / 20% R)",
+              "mean": 23
+            },
+            {
+              "label": "Corporations & foreign investors (20% D / 25% R)",
+              "mean": 21
+            },
+            {
+              "label": "Building codes (13% D / 10% R)",
+              "mean": 14
+            },
+            {
+              "label": "Environmental regulations (10% D / 10% R)",
+              "mean": 12
+            },
+            {
+              "label": "Too many immigrants (3% D / 5% R)",
+              "mean": 3
+            }
+          ]
+        }
+      },
+      {
+        "label": "Table 3 & Policy Reforms · Mayoral Support for Housing Supply & Homelessness Policies",
+        "text": "What share of U.S. mayors support key local and state housing reforms (strongly/somewhat support) or agree improved homeless outreach teams reduce homelessness?",
+        "plainQ": "Which housing supply and zoning reforms do U.S. mayors actually support?",
+        "type": "rating",
+        "total": 115,
+        "rating": {
+          "min": 0,
+          "max": 100,
+          "mean": 67.0,
+          "unit": "%",
+          "unipolar": true,
+          "compactGroups": true,
+          "minLabel": "0%",
+          "maxLabel": "100% Support",
+          "badgeLabel": "Transit Apts 82% · By-Right 70%",
+          "footerLabel": "Support across 6 housing & homelessness reforms (2025 Menino Survey, N = 115)",
+          "groups": [
+            {
+              "label": "Improved homeless outreach teams reduce homelessness",
+              "mean": 94
+            },
+            {
+              "label": "Apartments near transit & job centers (91% D / 63% R)",
+              "mean": 82
+            },
+            {
+              "label": "By-right staff permit approval (71% D / 70% R)",
+              "mean": 70
+            },
+            {
+              "label": "Commercial-to-housing conversion (80% D / 25% R)",
+              "mean": 68
+            },
+            {
+              "label": "Duplexes/fourplexes/townhomes anywhere (61% D / 16% R)",
+              "mean": 48
+            },
+            {
+              "label": "Statewide building-code standardization (52% oppose)",
+              "mean": 40
+            }
+          ]
+        }
+      },
+      {
+        "label": "Local Supply Shortages & 2021→2025 Shift on Market-Rate Housing",
+        "text": "Agreement that building new market-rate housing lowers prices climbed from ~60% in 2021 (<30% strongly agree) to 75% in 2025 (>50% strongly agree). How do mayors assess local supply shortages and development barriers?",
+        "plainQ": "Do mayors now believe building market-rate housing lowers prices, and where are the biggest shortages?",
+        "type": "rating",
+        "total": 115,
+        "rating": {
+          "min": 0,
+          "max": 100,
+          "mean": 60.0,
+          "unit": "%",
+          "unipolar": true,
+          "compactGroups": true,
+          "minLabel": "0%",
+          "maxLabel": "100% Agree",
+          "badgeLabel": "Market-Rate Supply Helps: 75% (+15 pp)",
+          "footerLabel": "Local market perceptions & 2021→2025 supply-belief shift (N = 115 mayors)",
+          "groups": [
+            {
+              "label": "City has too little multifamily housing",
+              "mean": 80
+            },
+            {
+              "label": "New market-rate housing lowers prices (2025; ~60% in 2021)",
+              "mean": 75
+            },
+            {
+              "label": "City has too little rental housing (69% D / 30% R)",
+              "mean": 61
+            },
+            {
+              "label": "City has too little single-family housing",
+              "mean": 58
+            },
+            {
+              "label": "Public meetings make building housing harder",
+              "mean": 44
+            },
+            {
+              "label": "Building multifamily housing is currently too hard",
+              "mean": 42
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "School-Based Anti-Bullying Programs: Campbell Meta-Analysis of 100 Evaluations",
+    "url": "https://europepmc.org/article/PMC/PMC8356322",
+    "date": "April 5, 2021",
+    "panel": "Public Policy & Social Program Meta-Analyses",
+    "discipline": "Public Policy & Governance",
+    "source": "Gaffney, Ttofi & Farrington (2021, Campbell Systematic Reviews, 100 Evaluations / 103 Effects)",
+    "sourceType": "meta",
+    "cohort": "100 experimental & quasi-experimental school evaluations (45 RCTs, 44 BA/EC, 14 age cohorts)",
+    "topics": [
+      "Meta-Analysis",
+      "Education",
+      "Youth Violence"
+    ],
+    "questions": [
+      {
+        "label": "Overall Effectiveness & Publication-Type Audit (Random-Effects Odds Ratios)",
+        "text": "Cluster-corrected Campbell systematic review of 100 school-based anti-bullying evaluations (103 independent effect sizes: 45 RCTs, 44 before-after quasi-experiments, 14 age cohorts). OR > 1.0 indicates a reduction in bullying relative to controls.",
+        "type": "meta",
+        "total": 100,
+        "meta": {
+          "metric": "Odds Ratio (OR > 1 favors program)",
+          "verdict": "Perpetration −18–19% · Victimization −15–16%",
+          "tone": "agree",
+          "logScale": true,
+          "nullVal": 1,
+          "min": 0.8,
+          "max": 1.6,
+          "leftLabel": "← Worse / Null (OR ≤ 1)",
+          "rightLabel": "Less Bullying (OR > 1) →",
+          "studies": "100 evaluations (103 effect sizes)",
+          "design": "45 RCTs, 44 BA/EC, 14 age cohorts",
+          "pubBias": "Published articles > dissertations",
+          "heterogeneity": "High (I² = 73.7%–77.5%)",
+          "plainSummary": "Across 100 evaluations, school anti-bullying programs cut bullying perpetration by ~18–19% (OR = 1.31) and victimization by ~15–16% (OR = 1.24). However, unpublished dissertations show null effects (OR = 1.04–1.07), while peer-reviewed journal articles drive the overall gains.",
+          "rows": [
+            {
+              "label": "Bullying perpetration — all studies (RE)",
+              "est": 1.31,
+              "lo": 1.24,
+              "hi": 1.38,
+              "dir": "good"
+            },
+            {
+              "label": "Bullying victimization — all studies (RE)",
+              "est": 1.24,
+              "lo": 1.19,
+              "hi": 1.31,
+              "dir": "good"
+            },
+            {
+              "label": "Perpetration — journal articles (k=67)",
+              "est": 1.23,
+              "lo": 1.15,
+              "hi": 1.32,
+              "dir": "good"
+            },
+            {
+              "label": "Victimization — journal articles (k=72)",
+              "est": 1.21,
+              "lo": 1.14,
+              "hi": 1.29,
+              "dir": "good"
+            },
+            {
+              "label": "Victimization — dissertations (k=12)",
+              "est": 1.07,
+              "lo": 0.93,
+              "hi": 1.28,
+              "dir": "null"
+            },
+            {
+              "label": "Perpetration — dissertations (k=12)",
+              "est": 1.04,
+              "lo": 0.87,
+              "hi": 1.24,
+              "dir": "null"
+            }
+          ]
+        }
+      },
+      {
+        "label": "Table 11 · Cross-National Effectiveness on Bullying Perpetration (Random-Effects OR)",
+        "text": "Do anti-bullying programs work equally well across countries? Random-effects pooled Odds Ratios for school bullying perpetration across countries with multiple evaluations (OR > 1 favors intervention).",
+        "type": "meta",
+        "total": 79,
+        "meta": {
+          "metric": "Random-Effects OR (95% CI)",
+          "verdict": "Strong in Norway/Italy/US · Null in UK/Canada/NL",
+          "tone": "mixed",
+          "logScale": true,
+          "nullVal": 1,
+          "min": 0.55,
+          "max": 2.8,
+          "leftLabel": "← Worse / Null",
+          "rightLabel": "Larger Bullying Drop →",
+          "studies": "79 effect sizes across 12 countries",
+          "design": "Location moderator meta-analysis",
+          "pubBias": "High cross-country variation",
+          "heterogeneity": "Significant by country",
+          "plainSummary": "Program impacts vary sharply by country: Spain (OR = 1.79), Norway (1.66), Italy (1.37), and the United States (1.29) achieved clear reductions in bullying perpetration, whereas evaluations in Germany (1.06), the UK (1.03), Canada (0.92), and the Netherlands (0.89) averaged near zero.",
+          "rows": [
+            {
+              "label": "Spain (k=3)",
+              "est": 1.79,
+              "lo": 1.22,
+              "hi": 2.62,
+              "dir": "good"
+            },
+            {
+              "label": "Norway (k=8)",
+              "est": 1.66,
+              "lo": 1.44,
+              "hi": 1.92,
+              "dir": "good"
+            },
+            {
+              "label": "Italy (k=11)",
+              "est": 1.37,
+              "lo": 1.14,
+              "hi": 1.64,
+              "dir": "good"
+            },
+            {
+              "label": "United States (k=26)",
+              "est": 1.29,
+              "lo": 1.17,
+              "hi": 1.43,
+              "dir": "good"
+            },
+            {
+              "label": "Finland (k=6)",
+              "est": 1.16,
+              "lo": 0.99,
+              "hi": 1.35,
+              "dir": "null"
+            },
+            {
+              "label": "Germany (k=5)",
+              "est": 1.06,
+              "lo": 0.8,
+              "hi": 1.42,
+              "dir": "null"
+            },
+            {
+              "label": "United Kingdom (k=4)",
+              "est": 1.03,
+              "lo": 0.81,
+              "hi": 1.31,
+              "dir": "null"
+            },
+            {
+              "label": "Canada (k=6)",
+              "est": 0.92,
+              "lo": 0.68,
+              "hi": 1.24,
+              "dir": "null"
+            },
+            {
+              "label": "Netherlands (k=3)",
+              "est": 0.89,
+              "lo": 0.61,
+              "hi": 1.31,
+              "dir": "null"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Expert Testimony in Federal Civil Trials Post-Daubert: Judges (N = 303) & Attorneys (N = 302)",
+    "url": "https://www.fjc.gov/sites/default/files/2012/ExpTesti.pdf",
+    "date": "November 1, 2000",
+    "panel": "Federal Judges (FJC Civil Trials & Rule 11)",
+    "discipline": "Law & Legal Theory",
+    "source": "Federal Judicial Center (Johnson, Krafka & Cecil 2000; 1998–99 Surveys vs. 1991 Baseline)",
+    "sourceType": "practitioner",
+    "cohort": "active U.S. district judges (N = 303, 51% RR) & lead civil trial attorneys (N = 302, 66% RR)",
+    "consensusShift": true,
+    "topics": [
+      "Evidence & Procedure",
+      "Expert Testimony",
+      "Law"
+    ],
+    "questions": [
+      {
+        "label": "Table 2 · Frequency of 12 Problems With Expert Testimony (1–5 Scale)",
+        "text": "Active U.S. district judges (N = 303) and matched lead civil trial attorneys (N = 302) rated how frequently 12 problems occur with expert witnesses (1 = Very Infrequent to 5 = Very Frequent). Both judges and attorneys ranked hired-gun advocacy #1 (3.69 vs. 3.72) and excessive expense #2 (3.05 vs. 3.40).",
+        "plainQ": "What are the most frequent problems with expert witnesses in federal civil trials?",
+        "type": "rating",
+        "total": 303,
+        "rating": {
+          "min": 1,
+          "max": 5,
+          "mean": 2.57,
+          "unipolar": true,
+          "compactGroups": true,
+          "minLabel": "1 (Very infrequent)",
+          "maxLabel": "5 (Very frequent)",
+          "badgeLabel": "#1 Advocacy (3.69) · #2 Expense (3.05)",
+          "footerLabel": "Judge means (1–5 scale) with matched trial attorney means in parentheses (FJC 2000)",
+          "groups": [
+            {
+              "label": "Abandon objectivity & become advocates (Atty: 3.72)",
+              "mean": 3.69
+            },
+            {
+              "label": "Excessive expense of experts (Atty: 3.40)",
+              "mean": 3.05
+            },
+            {
+              "label": "Questionable validity or reliability (Atty: 3.05)",
+              "mean": 2.86
+            },
+            {
+              "label": "Expert conflict defying reasoned assessment (Atty: 3.13)",
+              "mean": 2.76
+            },
+            {
+              "label": "Disparity in expert competence (Atty: 3.02)",
+              "mean": 2.67
+            },
+            {
+              "label": "Testimony not comprehensible (Atty: 2.66)",
+              "mean": 2.49
+            },
+            {
+              "label": "Comprehensible but unhelpful (Atty: 2.63)",
+              "mean": 2.43
+            },
+            {
+              "label": "Failure to provide discoverable info (Atty: 2.62)",
+              "mean": 2.43
+            },
+            {
+              "label": "Attorneys unable to cross-examine (Atty: 2.05)",
+              "mean": 2.32
+            },
+            {
+              "label": "Indigent party unable to retain expert (Atty: 2.13)",
+              "mean": 2.1
+            },
+            {
+              "label": "Trial delays from unavailability (Atty: 1.76)",
+              "mean": 2.03
+            },
+            {
+              "label": "Experts poorly prepared (Atty: 2.29)",
+              "mean": 1.98
+            }
+          ]
+        }
+      },
+      {
+        "label": "Post-Daubert Gatekeeping Shift (1991 Baseline vs. 1998–1999)",
+        "text": "Following the Supreme Court's 1993 Daubert decision, the share of U.S. district judges admitting all proffered expert testimony without limitation fell from 75% (1991) to 59% (1998). Attorneys with pre-Daubert experience corroborated tighter screening.",
+        "plainQ": "Did the Supreme Court's Daubert ruling make federal judges stricter gatekeepers of expert testimony?",
+        "type": "rating",
+        "total": 303,
+        "rating": {
+          "min": 0,
+          "max": 100,
+          "mean": 53.3,
+          "unit": "%",
+          "unipolar": true,
+          "compactGroups": true,
+          "minLabel": "0%",
+          "maxLabel": "100%",
+          "badgeLabel": "Full Admission Fell 75% → 59%",
+          "footerLabel": "1991 vs. 1998 judge admission rates & post-Daubert attorney shifts (FJC 2000)",
+          "groups": [
+            {
+              "label": "Judges admitting all experts w/o limit — 1991 (Pre-Daubert)",
+              "mean": 75
+            },
+            {
+              "label": "Judges admitting all experts w/o limit — 1998 (Post-Daubert)",
+              "mean": 59
+            },
+            {
+              "label": "Attorneys: judges less likely to admit some expert evidence",
+              "mean": 65
+            },
+            {
+              "label": "Attorneys: more pretrial admissibility hearings held",
+              "mean": 60
+            },
+            {
+              "label": "Attorneys: filing more motions in limine",
+              "mean": 32
+            },
+            {
+              "label": "Attorneys: scrutinizing expert credentials more closely",
+              "mean": 29
+            }
+          ]
+        }
+      },
+      {
+        "label": "Reasons Federal Judges Excluded Expert Testimony (% Citing Each Ground)",
+        "text": "Among federal district judges who excluded or limited expert testimony in their most recent civil trial, what evidentiary grounds were cited most often (multiple reasons allowed)?",
+        "plainQ": "What legal reasons do federal judges cite most often when excluding an expert witness?",
+        "type": "rating",
+        "total": 303,
+        "rating": {
+          "min": 0,
+          "max": 100,
+          "mean": 31.7,
+          "unit": "%",
+          "unipolar": true,
+          "compactGroups": true,
+          "minLabel": "0%",
+          "maxLabel": "100% of excluding judges",
+          "badgeLabel": "Top Grounds: Relevance 47% · Qualifications 42%",
+          "footerLabel": "Exclusion grounds cited by federal judges (multi-select, FJC 2000)",
+          "groups": [
+            {
+              "label": "Testimony not relevant",
+              "mean": 47
+            },
+            {
+              "label": "Witness not qualified",
+              "mean": 42
+            },
+            {
+              "label": "Would not assist the trier of fact",
+              "mean": 40
+            },
+            {
+              "label": "Facts or data not reliable",
+              "mean": 22
+            },
+            {
+              "label": "Prejudicial effect outweighs probative value",
+              "mean": 21
+            },
+            {
+              "label": "Underlying principles & methods not reliable",
+              "mean": 18
+            }
+          ]
+        }
+      },
+      {
+        "label": "Table 1 · Specialties of 1,203 Testifying Experts in 297 Federal Civil Trials",
+        "text": "Which professional domains actually testify most often in federal civil trials? Economists were the single most frequent individual specialty (10.9%, n = 131), inside Business/Law/Financial.",
+        "plainQ": "Which fields supply the most expert witnesses in federal civil trials?",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 1203,
+        "options": [
+          {
+            "label": "Medical & mental health",
+            "count": 520,
+            "pct": 43.2
+          },
+          {
+            "label": "Engineering, process & safety",
+            "count": 290,
+            "pct": 24.1
+          },
+          {
+            "label": "Business, law & financial (economists #1 at 10.9%)",
+            "count": 266,
+            "pct": 22.1
+          },
+          {
+            "label": "Scientific specialties",
+            "count": 88,
+            "pct": 7.3
+          },
+          {
+            "label": "Other specialties",
+            "count": 39,
+            "pct": 3.2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Federal Civil Sanctions & Groundless Litigation (Rule 11): U.S. District Judges (1995→2005)",
+    "url": "https://www.fjc.gov/sites/default/files/2012/Rule1105.pdf",
+    "date": "February 1, 2005",
+    "panel": "Federal Judges (FJC Civil Trials & Rule 11)",
+    "discipline": "Law & Legal Theory",
+    "source": "Federal Judicial Center (Rauma & Willging 2005; N = 278 District Judges vs. 1995 Baseline)",
+    "sourceType": "practitioner",
+    "cohort": "active & senior U.S. district judges (N = 278; 70% response rate)",
+    "consensusShift": true,
+    "topics": [
+      "Evidence & Procedure",
+      "Tort & Civil Litigation",
+      "Law"
+    ],
+    "questions": [
+      {
+        "label": "Table 1 · How Large a Problem Is Groundless Civil Litigation? (1995→2005 Drop)",
+        "text": "How serious a problem is groundless civil litigation filed by counsel-represented plaintiffs? Judges calling it a moderate-to-very-large problem fell from 40% in 1995 to 15% in 2005, while 85% rated it small, very small, or no problem.",
+        "plainQ": "Do federal trial judges think frivolous lawsuits by represented plaintiffs are a major problem?",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 276,
+        "options": [
+          {
+            "label": "Very small problem",
+            "count": 105,
+            "pct": 38
+          },
+          {
+            "label": "Small problem",
+            "count": 88,
+            "pct": 32
+          },
+          {
+            "label": "No problem",
+            "count": 41,
+            "pct": 15
+          },
+          {
+            "label": "Moderate problem",
+            "count": 33,
+            "pct": 12
+          },
+          {
+            "label": "Large problem",
+            "count": 6,
+            "pct": 2
+          },
+          {
+            "label": "Very large problem",
+            "count": 3,
+            "pct": 1
+          }
+        ]
+      },
+      {
+        "label": "Table 3 · Support for the Rule 11 'Safe Harbor' Provision (1995→2005)",
+        "text": "Do U.S. district judges support the 1993 Rule 11 'safe harbor' allowing parties 21 days to withdraw a challenged filing before sanctions are sought? Support rose from 70% (32% strong) in 1995 to 86% (60% strong) in 2005.",
+        "plainQ": "Do federal judges support giving lawyers a 21-day 'safe harbor' to withdraw questionable filings before sanctions?",
+        "consensus": {
+          "total": 277,
+          "sa": 166,
+          "a": 72,
+          "u": 11,
+          "d": 16,
+          "sd": 10,
+          "no": 2,
+          "dna": 0,
+          "p_sa": 60,
+          "p_a": 26,
+          "p_u": 4,
+          "p_d": 6,
+          "p_sd": 4,
+          "p_no": 1,
+          "p_dna": 0
+        }
+      },
+      {
+        "label": "Table 5 · Should Sanctions Be Mandatory for Every Rule 11 Violation?",
+        "text": "Should judges be required to impose a sanction whenever they find a Rule 11 violation, or retain discretion? Support for mandatory sanctions fell from 22% in 1995 to 9% in 2005 (13% pre-1992 appointees vs. 5% post-1992).",
+        "plainQ": "Should sanctions be mandatory every time a lawyer violates federal Rule 11?",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 277,
+        "options": [
+          {
+            "label": "No — retain judicial discretion (86% pre-92 / 95% post-92)",
+            "count": 252,
+            "pct": 91
+          },
+          {
+            "label": "Yes — mandatory sanctions (13% pre-92 / 5% post-92)",
+            "count": 25,
+            "pct": 9
+          }
+        ]
+      },
+      {
+        "label": "Table 6 · Should Attorney Fee Awards Be Mandatory When Sanctioned?",
+        "text": "When a judge imposes a Rule 11 sanction, should an award of opposing attorney fees be mandatory rather than discretionary?",
+        "plainQ": "Should judges be forced to award opposing legal fees whenever they sanction a lawyer under Rule 11?",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 277,
+        "options": [
+          {
+            "label": "No — keep fee awards discretionary",
+            "count": 233,
+            "pct": 84
+          },
+          {
+            "label": "Yes — mandatory fee award",
+            "count": 41,
+            "pct": 15
+          },
+          {
+            "label": "Can't say",
+            "count": 3,
+            "pct": 1
+          }
+        ]
+      },
+      {
+        "label": "Table 12 · Should Rule 11 Be Modified? (1995→2005)",
+        "text": "Overall, how should Federal Rule 11 be modified? Judges saying the post-1993 rule is 'just right as it stands' climbed from 52% in 1995 to 81% in 2005.",
+        "plainQ": "Do federal judges think Rule 11 needs to be toughened against frivolous lawsuits?",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 270,
+        "options": [
+          {
+            "label": "Just right as it stands",
+            "count": 219,
+            "pct": 81
+          },
+          {
+            "label": "Modify to deter groundless filings",
+            "count": 35,
+            "pct": 13
+          },
+          {
+            "label": "Can't say",
+            "count": 8,
+            "pct": 3
+          },
+          {
+            "label": "Reduce risk of deterring meritorious filings",
+            "count": 4,
+            "pct": 1
+          },
+          {
+            "label": "Rule 11 is not needed",
+            "count": 4,
+            "pct": 1
+          }
+        ]
+      },
+      {
+        "label": "Table 13 · Preferred Rule 11 Regime: Current Rule vs. Lawsuit Abuse Reduction Act",
+        "text": "Asked to choose directly among the current post-1993 discretionary Rule 11, the pre-1993 mandatory rule, and Congress's proposed Lawsuit Abuse Reduction Act (H.R. 4571), which regime do federal trial judges prefer?",
+        "plainQ": "Do federal judges prefer current discretionary Rule 11 over Congress's proposed mandatory-sanctions bill?",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 271,
+        "options": [
+          {
+            "label": "Current post-1993 discretionary Rule 11",
+            "count": 236,
+            "pct": 87
+          },
+          {
+            "label": "Pre-1993 mandatory Rule 11",
+            "count": 13,
+            "pct": 5
+          },
+          {
+            "label": "Proposed Lawsuit Abuse Reduction Act (H.R. 4571)",
+            "count": 11,
+            "pct": 4
+          },
+          {
+            "label": "Can't say",
+            "count": 11,
+            "pct": 4
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Court-Mandated Domestic Violence Batterer Programs: Updated Campbell Meta-Analysis",
+    "url": "https://europepmc.org/article/PMC/PMC8356297",
+    "date": "March 14, 2021",
+    "panel": "Law & Justice Meta-Analyses",
+    "discipline": "Law & Legal Theory",
+    "source": "Wilson, Feder & Olaghere (2021, Campbell Systematic Reviews, 11 Studies / N = 4,824)",
+    "sourceType": "meta",
+    "cohort": "11 experimental & quasi-experimental evaluations (4 RCTs, 8 QE contrasts; N = 4,824)",
+    "topics": [
+      "Meta-Analysis",
+      "Criminal Justice",
+      "Domestic Violence"
+    ],
+    "questions": [
+      {
+        "label": "Table 3 · Effects of Court-Mandated Batterer Programs on Repeat Domestic Violence (OR)",
+        "text": "Random-effects Campbell systematic review of 11 evaluations (N = 4,824 men convicted of domestic violence; US, Canada & Australia). Odds ratios below 1.0 favor court-mandated batterer intervention programs (BIPs) over no-treatment controls.",
+        "type": "meta",
+        "total": 4824,
+        "meta": {
+          "metric": "Odds Ratio (OR < 1 favors program)",
+          "verdict": "No Significant Benefit Across All Designs",
+          "tone": "disagree",
+          "logScale": true,
+          "nullVal": 1,
+          "min": 0.2,
+          "max": 2.0,
+          "leftLabel": "← Fewer Re-Assaults (OR < 1)",
+          "rightLabel": "More Re-Assaults (OR > 1) →",
+          "studies": "11 studies (14 contrasts · N = 4,824)",
+          "design": "4 RCTs & 8 quasi-experimental",
+          "pubBias": "Official vs. victim reports audited",
+          "heterogeneity": "RCT I² = 0% · QE I² = 68%",
+          "plainSummary": "None of the pooled analyses show a statistically significant reduction in repeat intimate-partner violence. In randomized trials, official arrest records yielded a non-significant OR of 0.79 (0.49–1.28), while victim-reported re-assault showed literally zero benefit (OR = 0.99, 0.74–1.32).",
+          "rows": [
+            {
+              "label": "Official records — Quasi-experimental (k=7)",
+              "est": 0.54,
+              "lo": 0.24,
+              "hi": 1.22,
+              "dir": "null"
+            },
+            {
+              "label": "Official records — Combined RCT + QE (k=14)",
+              "est": 0.67,
+              "lo": 0.43,
+              "hi": 1.05,
+              "dir": "null"
+            },
+            {
+              "label": "All effect sizes pooled — RVE (k=140)",
+              "est": 0.74,
+              "lo": 0.47,
+              "hi": 1.16,
+              "dir": "null"
+            },
+            {
+              "label": "Official records — Randomized trials (k=7)",
+              "est": 0.79,
+              "lo": 0.49,
+              "hi": 1.28,
+              "dir": "null"
+            },
+            {
+              "label": "Victim reports — Randomized trials (k=7)",
+              "est": 0.99,
+              "lo": 0.74,
+              "hi": 1.32,
+              "dir": "null"
+            },
+            {
+              "label": "Victim reports — Combined RCT + QE (k=8)",
+              "est": 1.02,
+              "lo": 0.77,
+              "hi": 1.35,
+              "dir": "null"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Risk & Protective Factors for Cognitive & Behavioral Radicalization: Campbell Review (127 Studies)",
+    "url": "https://europepmc.org/article/PMC/PMC10121227",
+    "date": "July 20, 2021",
+    "panel": "Criminology & Policing Meta-Analyses (Campbell)",
+    "discipline": "Sociology, Criminology & Anthropology",
+    "source": "Wolfowicz, Litmanovitz, Weisburd & Hasisi (2021, Campbell Systematic Reviews, 127 Studies)",
+    "sourceType": "meta",
+    "cohort": "127 studies (>1,300 effect sizes across 101 factors in democratic countries)",
+    "topics": [
+      "Meta-Analysis",
+      "Criminology",
+      "Extremism & Terrorism"
+    ],
+    "questions": [
+      {
+        "label": "Table 7 · Behavioral Radicalization (Violent Extremism): Risk vs. Protective Factors (r)",
+        "text": "Random-effects meta-analysis across 127 studies in democratic countries examining 101 individual-level risk and protective correlates. For radical behaviors (violent extremism/terrorism), traditional criminogenic variables dwarf demographic background factors.",
+        "type": "meta",
+        "total": 127,
+        "meta": {
+          "metric": "Pooled Correlation r (95% CI)",
+          "verdict": "Criminogenic Factors Strongest · Demographics Near Zero",
+          "tone": "strong-agree",
+          "nullVal": 0,
+          "min": -0.35,
+          "max": 0.75,
+          "leftLabel": "← Protective (Lower Risk)",
+          "rightLabel": "Risk Factor (Higher Extremism) →",
+          "studies": "127 studies (>1,300 effect sizes)",
+          "design": "Random-effects meta-analysis",
+          "pubBias": "Leave-one-out & region moderators",
+          "heterogeneity": "High across studies (I² varies)",
+          "plainSummary": "Prior incarcerations (r = 0.63), male gender (0.39), job loss (0.37), criminal history (0.35), online radical contact (0.31), radical attitudes (0.30), deviant peers (0.30), and low self-control (0.28) strongly predict violent extremism—while being raised religious (0.01), immigrant status (0.05), and education (−0.04) are statistically null.",
+          "rows": [
+            {
+              "label": "Prior incarcerations (k=2, N=7,110)",
+              "est": 0.63,
+              "lo": 0.57,
+              "hi": 0.67,
+              "dir": "bad"
+            },
+            {
+              "label": "Male gender (k=7, N=13,641)",
+              "est": 0.39,
+              "lo": 0.1,
+              "hi": 0.61,
+              "dir": "bad"
+            },
+            {
+              "label": "Job loss (k=2, N=8,516)",
+              "est": 0.37,
+              "lo": 0.29,
+              "hi": 0.45,
+              "dir": "bad"
+            },
+            {
+              "label": "Criminal history (k=4, N=9,346)",
+              "est": 0.35,
+              "lo": 0.1,
+              "hi": 0.56,
+              "dir": "bad"
+            },
+            {
+              "label": "Online radical contact (k=2, N=5,258)",
+              "est": 0.31,
+              "lo": 0.26,
+              "hi": 0.35,
+              "dir": "bad"
+            },
+            {
+              "label": "Radical attitudes (k=11, N=25,576)",
+              "est": 0.3,
+              "lo": 0.19,
+              "hi": 0.41,
+              "dir": "bad"
+            },
+            {
+              "label": "Deviant peers (k=4, N=9,627)",
+              "est": 0.3,
+              "lo": 0.13,
+              "hi": 0.46,
+              "dir": "bad"
+            },
+            {
+              "label": "Low self-control (k=3, N=9,525)",
+              "est": 0.28,
+              "lo": 0.15,
+              "hi": 0.39,
+              "dir": "bad"
+            },
+            {
+              "label": "Unemployment (k=7, N=54,620)",
+              "est": 0.19,
+              "lo": 0.06,
+              "hi": 0.31,
+              "dir": "bad"
+            },
+            {
+              "label": "Immigrant status (k=5, N=13,290)",
+              "est": 0.05,
+              "lo": -0.07,
+              "hi": 0.17,
+              "dir": "null"
+            },
+            {
+              "label": "Raised religious (k=2, N=2,387)",
+              "est": 0.01,
+              "lo": -0.04,
+              "hi": 0.05,
+              "dir": "null"
+            },
+            {
+              "label": "Education (k=13, N=66,247)",
+              "est": -0.04,
+              "lo": -0.12,
+              "hi": 0.04,
+              "dir": "null"
+            },
+            {
+              "label": "School bonding (k=4, N=13,069)",
+              "est": -0.11,
+              "lo": -0.12,
+              "hi": -0.09,
+              "dir": "good"
+            },
+            {
+              "label": "Law legitimacy (k=2, N=7,313)",
+              "est": -0.17,
+              "lo": -0.2,
+              "hi": -0.13,
+              "dir": "good"
+            },
+            {
+              "label": "Law abidance (k=3, N=8,618)",
+              "est": -0.22,
+              "lo": -0.26,
+              "hi": -0.18,
+              "dir": "good"
+            }
+          ]
+        }
+      },
+      {
+        "label": "Table 5 · Cognitive Radicalization (Radical Attitudes): Risk vs. Protective Factors (r)",
+        "text": "Which traits, beliefs, and demographics correlate with endorsing violence for a political or ideological cause across democratic countries?",
+        "type": "meta",
+        "total": 127,
+        "meta": {
+          "metric": "Pooled Correlation r (95% CI)",
+          "verdict": "Law Abidance (−0.55) & Moral Neutralizations (+0.32)",
+          "tone": "strong-agree",
+          "nullVal": 0,
+          "min": -0.7,
+          "max": 0.6,
+          "leftLabel": "← Protective (Lower Support)",
+          "rightLabel": "Risk Factor (Radical Attitudes) →",
+          "studies": "101 factors across democratic samples",
+          "design": "Random-effects meta-analysis",
+          "pubBias": "Region & ideology moderators tested",
+          "heterogeneity": "High across attitudinal studies",
+          "plainSummary": "Law abidance (r = −0.55) is the single strongest buffer against radical attitudes, alongside life satisfaction (−0.19) and institutional trust (−0.17). Top risk factors include machoism (0.42), political extremism (0.37), in-group superiority (0.34), moral neutralizations (0.32), and thrill-seeking (0.31), while depression (0.00), immigrant status (0.01), and religiosity (0.05) show no meaningful link.",
+          "rows": [
+            {
+              "label": "Machoism (k=4, N=14,871)",
+              "est": 0.42,
+              "lo": 0.34,
+              "hi": 0.49,
+              "dir": "bad"
+            },
+            {
+              "label": "Political extremism (k=6, N=38,745)",
+              "est": 0.37,
+              "lo": 0.22,
+              "hi": 0.51,
+              "dir": "bad"
+            },
+            {
+              "label": "In-group superiority (k=13, N=14,015)",
+              "est": 0.34,
+              "lo": 0.25,
+              "hi": 0.42,
+              "dir": "bad"
+            },
+            {
+              "label": "Moral neutralizations (k=15, N=52,498)",
+              "est": 0.32,
+              "lo": 0.23,
+              "hi": 0.4,
+              "dir": "bad"
+            },
+            {
+              "label": "Thrill-seeking (k=17, N=37,733)",
+              "est": 0.31,
+              "lo": 0.24,
+              "hi": 0.37,
+              "dir": "bad"
+            },
+            {
+              "label": "Criminal history (k=4, N=4,976)",
+              "est": 0.29,
+              "lo": 0.18,
+              "hi": 0.4,
+              "dir": "bad"
+            },
+            {
+              "label": "Low self-control (k=8, N=19,489)",
+              "est": 0.25,
+              "lo": 0.2,
+              "hi": 0.29,
+              "dir": "bad"
+            },
+            {
+              "label": "Authoritarianism (k=21, N=37,313)",
+              "est": 0.25,
+              "lo": 0.15,
+              "hi": 0.35,
+              "dir": "bad"
+            },
+            {
+              "label": "Religiosity (k=19, N=30,978)",
+              "est": 0.05,
+              "lo": -0.02,
+              "hi": 0.11,
+              "dir": "null"
+            },
+            {
+              "label": "Immigrant status (k=23, N=63,157)",
+              "est": 0.01,
+              "lo": -0.02,
+              "hi": 0.04,
+              "dir": "null"
+            },
+            {
+              "label": "Depression (k=10, N=9,027)",
+              "est": 0.0,
+              "lo": -0.07,
+              "hi": 0.07,
+              "dir": "null"
+            },
+            {
+              "label": "Socioeconomic status (k=27, N=110,617)",
+              "est": -0.04,
+              "lo": -0.06,
+              "hi": -0.01,
+              "dir": "good"
+            },
+            {
+              "label": "Institutional trust (k=11, N=47,485)",
+              "est": -0.17,
+              "lo": -0.27,
+              "hi": -0.07,
+              "dir": "good"
+            },
+            {
+              "label": "Life satisfaction (k=3, N=2,638)",
+              "est": -0.19,
+              "lo": -0.22,
+              "hi": -0.15,
+              "dir": "good"
+            },
+            {
+              "label": "Law abidance (k=3, N=8,606)",
+              "est": -0.55,
+              "lo": -0.64,
+              "hi": -0.45,
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Campus & Youth Bystander Programs for Sexual Assault Prevention: Campbell Review (27 Studies)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8356505/",
+    "date": "June 1, 2019",
+    "panel": "Criminology & Policing Meta-Analyses (Campbell)",
+    "discipline": "Sociology, Criminology & Anthropology",
+    "source": "Kettrey, Marx & Tanner-Smith (2019, Campbell Systematic Reviews, 27 Studies / 21 RCTs)",
+    "sourceType": "meta",
+    "cohort": "27 evaluations (21 RCTs & 6 quasi-experimental studies; US, Canada & India)",
+    "topics": [
+      "Meta-Analysis",
+      "Criminology",
+      "Higher Education"
+    ],
+    "questions": [
+      {
+        "label": "Sections 9.3.11–9.3.12 · Bystander Intervention vs. Sexual Assault Perpetration (Hedges' g)",
+        "text": "Random-effects Campbell systematic review of 27 controlled evaluations (21 RCTs, 6 quasi-experiments) of adolescent and college bystander sexual assault prevention programs. Positive Hedges' g favors the program.",
+        "type": "meta",
+        "total": 27,
+        "meta": {
+          "metric": "Hedges' g (95% CI; >0 favors program)",
+          "verdict": "Intervention +0.27 (1–4 mo) · Perpetration Null",
+          "tone": "mixed",
+          "nullVal": 0,
+          "min": -0.8,
+          "max": 1.4,
+          "leftLabel": "← Worse / Null",
+          "rightLabel": "Beneficial Effect (g > 0) →",
+          "studies": "27 studies (21 RCTs, 6 QE)",
+          "design": "Random-effects meta-analysis",
+          "pubBias": "Egger p = 0.56; trim-and-fill g = 0.28",
+          "heterogeneity": "Low on intervention (I² = 0–2.2%)",
+          "plainSummary": "Bystander programs reliably boost actual bystander intervention 1–4 months later (g = 0.27 overall; g = 0.23 in RCTs), though the behavioral gain fades to non-significance at 6–12 months (g = 0.12). Crucially, there is no statistically significant reduction in sexual assault perpetration at either 3–4 months (g = 0.33) or 6–12 months (g = 0.10).",
+          "rows": [
+            {
+              "label": "Bystander intervention, 1–4 mo — all studies (k=11)",
+              "est": 0.27,
+              "lo": 0.19,
+              "hi": 0.36,
+              "dir": "good"
+            },
+            {
+              "label": "Bystander intervention, 1–4 mo — RCTs only (k=9)",
+              "est": 0.23,
+              "lo": 0.13,
+              "hi": 0.33,
+              "dir": "good"
+            },
+            {
+              "label": "Bystander intervention, 6–12 mo — all studies (k=4)",
+              "est": 0.12,
+              "lo": -0.08,
+              "hi": 0.32,
+              "dir": "null"
+            },
+            {
+              "label": "Sexual assault perpetration, 3–4 mo (k=2)",
+              "est": 0.33,
+              "lo": -0.7,
+              "hi": 1.36,
+              "dir": "null"
+            },
+            {
+              "label": "Sexual assault perpetration, 6–12 mo — all (k=4)",
+              "est": 0.1,
+              "lo": -0.1,
+              "hi": 0.3,
+              "dir": "null"
+            },
+            {
+              "label": "Sexual assault perpetration, 6–12 mo — RCTs (k=3)",
+              "est": 0.1,
+              "lo": -0.12,
+              "hi": 0.32,
+              "dir": "null"
+            }
+          ]
+        }
+      },
+      {
+        "label": "Sections 9.3.2–9.3.10 · Knowledge, Efficacy & Attitude Effects (1–4 Months, Hedges' g)",
+        "text": "How strongly do bystander programs shift intermediate psychological mechanisms—efficacy, intentions, rape myth acceptance, responsibility, gender attitudes, and noticing warning signs?",
+        "type": "meta",
+        "total": 27,
+        "meta": {
+          "metric": "Hedges' g (95% CI; >0 favors program)",
+          "verdict": "Strongest on Efficacy (+0.50) & Rape Myths (+0.36)",
+          "tone": "agree",
+          "nullVal": 0,
+          "min": -0.4,
+          "max": 0.8,
+          "leftLabel": "← Worse / Null",
+          "rightLabel": "Beneficial Effect (g > 0) →",
+          "studies": "27 controlled evaluations (21 RCTs)",
+          "design": "Random-effects meta-analysis",
+          "pubBias": "Sensitivity analyses reported",
+          "heterogeneity": "Varies by attitude construct",
+          "plainSummary": "Bystander programs produce moderate, sustained improvements in bystander efficacy (g = 0.50), intentions to intervene (0.41), identifying intervention situations (0.39), and rejecting rape myths (0.36 at 1–4 mo; 0.38 in 6–7 mo RCTs), but show no significant effect on broader gender attitudes (0.20) or noticing warning signs (0.04).",
+          "rows": [
+            {
+              "label": "Bystander efficacy, 1–4 mo (k=9)",
+              "est": 0.5,
+              "lo": 0.31,
+              "hi": 0.68,
+              "dir": "good"
+            },
+            {
+              "label": "Bystander intentions, 1–4 mo (k=6)",
+              "est": 0.41,
+              "lo": 0.15,
+              "hi": 0.68,
+              "dir": "good"
+            },
+            {
+              "label": "Identifying appropriate situations, 1–4 mo (k=3)",
+              "est": 0.39,
+              "lo": 0.23,
+              "hi": 0.55,
+              "dir": "good"
+            },
+            {
+              "label": "Rape myth rejection, 6–7 mo RCTs (k=4)",
+              "est": 0.38,
+              "lo": 0.17,
+              "hi": 0.58,
+              "dir": "good"
+            },
+            {
+              "label": "Rape myth rejection, 1–4 mo (k=6)",
+              "est": 0.36,
+              "lo": 0.14,
+              "hi": 0.59,
+              "dir": "good"
+            },
+            {
+              "label": "Taking responsibility to act, 1–4 mo (k=3)",
+              "est": 0.32,
+              "lo": 0.04,
+              "hi": 0.61,
+              "dir": "good"
+            },
+            {
+              "label": "Gender attitudes, 2–4 mo (k=3)",
+              "est": 0.2,
+              "lo": -0.35,
+              "hi": 0.75,
+              "dir": "null"
+            },
+            {
+              "label": "Noticing warning signs, 1–4 mo (k=3)",
+              "est": 0.04,
+              "lo": -0.1,
+              "hi": 0.19,
+              "dir": "null"
+            }
+          ]
+        }
+      }
+    ]
   }
 ]
