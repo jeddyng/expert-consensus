@@ -161154,5 +161154,328 @@
         }
       }
     ]
+  },
+  {
+    "title": "Business Leaders on Hiring Recent College Graduates Who Participated in Campus Protests",
+    "url": "https://www.intelligent.com/due-to-pro-palestine-protests-3-in-10-business-leaders-are-more-concerned-about-hiring-recent-college-graduates/",
+    "panel": "U.S. Business Leaders & Hiring Managers (Intelligent / CFO)",
+    "discipline": "Business, Finance & Accounting",
+    "sourceType": "practitioner",
+    "date": "May 16, 2024",
+    "source": "Intelligent.com (May 16, 2024, Pollfish survey of 1,268 U.S. business leaders; 808 full-survey completions; reported by CFO.com)",
+    "cohort": "1,268 U.S. business leaders (age 35+, $75k+, exec/HR roles; 808 full survey)",
+    "topics": [
+      "Hiring",
+      "Campus Protests",
+      "Political Signaling",
+      "Workplace Culture"
+    ],
+    "consensusShift": true,
+    "questions": [
+      {
+        "label": "Hiring Stance on Campus-Protest Participants (Among Concerned Leaders, n = 808)",
+        "text": "Among U.S. business leaders with concerns about hiring recent college graduates (64% of 1,268 surveyed; n = 808), how does a candidate's participation in pro-Palestine campus protests affect hiring likelihood?",
+        "type": "categorical",
+        "total": 808,
+        "quotes": [],
+        "options": [
+          {
+            "label": "Neutral",
+            "pct": 57
+          },
+          {
+            "label": "Reluctant / less likely to hire",
+            "pct": 22
+          },
+          {
+            "label": "Prefer / more likely to hire",
+            "pct": 21
+          }
+        ],
+        "plainQ": "When U.S. business leaders evaluate recent graduates who joined campus protests, are they less likely or more likely to hire them?",
+        "plainSummary": "Most concerned U.S. business leaders stay neutral (57%), while the rest split almost evenly: 22% are reluctant to hire recent graduates who joined pro-Palestine campus protests and 21% prefer hiring them. Across all 1,268 leaders screened, 64% had general concerns about hiring recent grads and 30% said campus protests raised their concern."
+      },
+      {
+        "label": "Why Reluctant Employers Avoid Hiring Protesters: Workplace Conflict vs. Ideology",
+        "text": "Among business leaders who say they are reluctant to hire recent graduates who participated in campus protests (22% subgroup), which concerns drive that reluctance? Operational and workplace-conflict concerns far outweigh ideological disagreement.",
+        "type": "categorical",
+        "multiSelect": true,
+        "batteryLabel": "Reasons reluctant employers hesitate (22% subgroup; select all)",
+        "total": 808,
+        "quotes": [],
+        "options": [
+          {
+            "label": "May exhibit confrontational behavior",
+            "pct": 63
+          },
+          {
+            "label": "Too political",
+            "pct": 59
+          },
+          {
+            "label": "Could make coworkers uncomfortable",
+            "pct": 55
+          },
+          {
+            "label": "Perceived as a corporate liability",
+            "pct": 45
+          },
+          {
+            "label": "Perceived as dangerous",
+            "pct": 40
+          },
+          {
+            "label": "Lacking adequate education",
+            "pct": 24
+          },
+          {
+            "label": "Hold conflicting political ideologies",
+            "pct": 23
+          }
+        ],
+        "plainQ": "Why are reluctant employers hesitant to hire campus protesters—is it mainly political disagreement or workplace-conflict risk?",
+        "plainSummary": "It is mostly about conflict, not ideology. Among employers reluctant to hire protesters, 63% fear confrontational behavior, 59% call them too political, 55% worry they will make coworkers uncomfortable, and 45% see them as a liability—while only 23% cite disagreeing with the candidate's political views."
+      },
+      {
+        "label": "Why Favorable Employers Prefer Hiring Protesters (21% Pro-Hiring Subgroup)",
+        "text": "Among business leaders who say they prefer hiring recent graduates who actively engage in campus protests (21% subgroup), what traits or alignment attract them?",
+        "type": "categorical",
+        "multiSelect": true,
+        "batteryLabel": "Reasons favorable employers prefer protesters (21% subgroup; select all)",
+        "total": 808,
+        "quotes": [],
+        "options": [
+          {
+            "label": "Outspokenness",
+            "pct": 73
+          },
+          {
+            "label": "Strong values",
+            "pct": 72
+          },
+          {
+            "label": "Aligned political beliefs",
+            "pct": 65
+          },
+          {
+            "label": "Dedication to a cause",
+            "pct": 61
+          }
+        ],
+        "plainQ": "Why do the 21% of employers who favor hiring campus protesters want to hire them?",
+        "plainSummary": "Unlike reluctant employers (only 23% of whom cited ideology), employers who prefer hiring campus protesters openly value both personality and shared politics: 73% cite outspokenness, 72% strong values, 65% aligned political beliefs, and 61% dedication to a cause."
+      },
+      {
+        "label": "Broader Context: General Concerns About Hiring Gen Z Graduates",
+        "text": "Across all 1,268 U.S. business leaders screened (and within the 64% concerned subset), how do campus-protest worries compare against everyday concerns about work ethic, pay expectations, entitlement, and pandemic schooling?",
+        "type": "categorical",
+        "multiSelect": true,
+        "batteryLabel": "Broader hiring concerns (N = 1,268 screened / 64% concerned subset)",
+        "total": 1268,
+        "quotes": [],
+        "options": [
+          {
+            "label": "Lack strong work ethic (among concerned 64%)",
+            "pct": 65
+          },
+          {
+            "label": "Have general concerns hiring recent grads (all 1,268)",
+            "pct": 64
+          },
+          {
+            "label": "Too-high salary expectations (among concerned 64%)",
+            "pct": 57
+          },
+          {
+            "label": "Grew more concerned in past 5 years (all 1,268)",
+            "pct": 51
+          },
+          {
+            "label": "Entitled (among concerned 64%)",
+            "pct": 50
+          },
+          {
+            "label": "More concerned due to COVID-19 education impact (all 1,268)",
+            "pct": 32
+          },
+          {
+            "label": "More concerned due to recent campus protests (all 1,268)",
+            "pct": 30
+          }
+        ],
+        "plainQ": "How big is the campus-protest concern compared with employers' everyday worries about hiring recent college graduates?",
+        "plainSummary": "Campus protests sit inside broader skepticism toward new graduates. Nearly two-thirds (64%) of business leaders hold general concerns—citing weak work ethic (65%), high salary expectations (57%), and entitlement (50%)—while 32% point to pandemic schooling effects and 30% to campus protests."
+      }
+    ]
+  },
+  {
+    "title": "Political Discrimination in Hiring: Evidence from a Large Swedish Field Experiment (11,461 Applications)",
+    "url": "https://doi.org/10.1111/pops.70133",
+    "panel": "Higher Education & Labor Economics Audits",
+    "discipline": "Economics",
+    "sourceType": "clearinghouse",
+    "date": "April 23, 2026",
+    "source": "Sinclair & Granberg (2026, Political Psychology, 47(3): e70133; Ratio Institute; 11,461 fictitious Swedish job applications)",
+    "cohort": "11,461 fictitious Swedish job applications (post-2022 general election audit)",
+    "topics": [
+      "Hiring",
+      "Political Signaling",
+      "Discrimination",
+      "Field Experiments"
+    ],
+    "consensusShift": true,
+    "questions": [
+      {
+        "label": "Overall & Bi-Bloc Callback Penalty for Signaling Political Affiliation",
+        "text": "Following Sweden's 2022 general election, researchers submitted 11,461 fictitious job applications that randomly signaled political affiliation and linked results to local voting and administrative data. Listing political affiliation reduced positive employer callback probability by about 2 percentage points across both the left and right political blocs, though the right-bloc penalty was driven mainly by affiliation with the populist Sweden Democrats.",
+        "plainQ": "Does listing a political affiliation on a job application hurt callback rates—and does it hurt both left- and right-wing applicants?",
+        "plainSummary": "Yes—political signaling hurts both sides. Across 11,461 real Swedish job applications, listing a political affiliation cut positive employer callbacks by about 2 percentage points across both left and right blocs, with right-bloc penalties driven largely by the populist Sweden Democrats.",
+        "type": "evidence",
+        "total": 11461,
+        "quotes": [],
+        "evidence": {
+          "display": "verdict",
+          "tone": "disagree",
+          "metric": "Callback Probability Change",
+          "scoreText": "≈ −2 pp Across Left & Right Blocs",
+          "metaRight": "11,461 applications · Sweden",
+          "summary": "Listing political affiliation cut positive employer callbacks by ~2 pp across both left and right blocs (driven on the right by the populist Sweden Democrats)."
+        }
+      },
+      {
+        "label": "Urban vs. Rural Divide & Applicant Background Heterogeneity",
+        "text": "Linking the 11,461 applications to municipal voting patterns showed political hiring penalties were concentrated in urban labor markets with no evidence of political penalties in rural municipalities. Effects also varied by applicant demographic background: Arab male applicants experienced a positive effect from disclosing political affiliation, whereas other groups faced callback penalties.",
+        "plainQ": "Does political discrimination in hiring happen everywhere equally, or does it depend on location and applicant background?",
+        "plainSummary": "Location and background change the result sharply. Political hiring penalties clustered in urban labor markets and tracked local voting patterns, while rural areas showed no penalty. Arab male applicants actually saw a positive callback effect from disclosing political activity, whereas other groups were penalized.",
+        "type": "evidence",
+        "total": 11461,
+        "quotes": [],
+        "evidence": {
+          "display": "verdict",
+          "tone": "mixed",
+          "metric": "Geographic & Subgroup Pattern",
+          "scoreText": "Urban Penalty · Zero Rural Penalty · Arab Men +",
+          "metaRight": "Linked to local voting data",
+          "summary": "Political hiring penalties concentrated in urban labor markets with no penalty in rural municipalities; Arab men saw a positive effect while other groups lost callbacks."
+        }
+      }
+    ]
+  },
+  {
+    "title": "Does Politics Influence Hiring? Evidence from a U.S. Randomized Résumé Experiment (1,200 Applications)",
+    "url": "https://doi.org/10.1007/s11109-014-9286-0",
+    "panel": "Higher Education & Labor Economics Audits",
+    "discipline": "Economics",
+    "sourceType": "clearinghouse",
+    "date": "September 9, 2014",
+    "source": "Gift & Gift (2015, Political Behavior, 37: 653–675; 1,200 U.S. résumés sent in Alameda County, CA & Collin County, TX)",
+    "cohort": "1,200 fictitious entry-level U.S. job applications (CA & TX counties)",
+    "topics": [
+      "Hiring",
+      "Political Signaling",
+      "Discrimination",
+      "Field Experiments"
+    ],
+    "questions": [
+      {
+        "label": "Asymmetric Risk: Minority Partisans Penalized, Majority Partisans Gain No Reliable Boost",
+        "text": "Researchers sent 1,200 otherwise identical entry-level résumés with Democratic (Obama campaign), Republican (Romney campaign), or neutral non-partisan cues to real job ads in heavily Democratic Alameda County (CA) and heavily Republican Collin County (TX). Signaling the local minority party significantly cut callbacks relative to neutral résumés, whereas signaling the local majority party yielded no statistically significant boost over neutral candidates.",
+        "plainQ": "In the United States, does putting partisan campaign experience on a résumé help you in a friendly county—or mostly hurt you in an unfriendly one?",
+        "plainSummary": "It brings downside risk without reliable upside. Across 1,200 real U.S. job applications, signaling the local minority party cut callbacks compared with a neutral résumé, while signaling the local majority party gave no statistically significant advantage over neutral candidates.",
+        "type": "evidence",
+        "total": 1200,
+        "quotes": [],
+        "evidence": {
+          "display": "verdict",
+          "tone": "disagree",
+          "metric": "Partisan Cue vs. Neutral Résumé",
+          "scoreText": "Minority Cue Penalized · Majority Cue Null",
+          "metaRight": "1,200 resumes · CA & TX",
+          "summary": "Signaling the local minority party significantly cut callbacks vs. a neutral résumé, while signaling the local majority party gave no statistically significant boost."
+        }
+      },
+      {
+        "label": "Within-County Callback Edge: Local-Majority vs. Local-Minority Partisan Résumé (pp)",
+        "text": "Callback advantage (in percentage points) of résumés signaling the county's dominant political party over résumés signaling the opposing party in heavily Republican Collin County (TX) and heavily Democratic Alameda County (CA).",
+        "plainQ": "How big was the callback gap between Democratic and Republican résumés inside heavily liberal and heavily conservative U.S. counties?",
+        "plainSummary": "In heavily Republican Collin County, Texas, Republican-branded résumés led Democratic ones by 5.6 percentage points. In heavily Democratic Alameda County, California, Democratic-branded résumés led Republican ones by 2.4 percentage points—showing partisan cues penalize out-partisans on both sides.",
+        "type": "rating",
+        "total": 1200,
+        "quotes": [],
+        "rating": {
+          "mean": 4,
+          "min": 0,
+          "max": 8,
+          "unipolar": true,
+          "unit": " pp",
+          "minLabel": "0 pp",
+          "maxLabel": "8 pp edge",
+          "footerLabel": "Within-county majority-party over minority-party callback advantage (pp)",
+          "groups": [
+            {
+              "label": "Collin County, TX (Republican vs. Democratic résumé)",
+              "mean": 5.6
+            },
+            {
+              "label": "Alameda County, CA (Democratic vs. Republican résumé)",
+              "mean": 2.4
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Politics at Work: Copartisan Hiring, Employer Surveys & Incentivized Résumé Audits (AER 2025)",
+    "url": "https://doi.org/10.1257/aer.20240151",
+    "panel": "Higher Education & Labor Economics Audits",
+    "discipline": "Economics",
+    "sourceType": "clearinghouse",
+    "date": "September 30, 2025",
+    "source": "Colonnelli, Pinho Neto & Teso (2025, American Economic Review, 115(10): 3367–3414; Brazil 2002–2019 private-sector microdata, employer survey & IRR experiment)",
+    "cohort": "Brazilian private-sector employers & workers (2002–2019 microdata + survey + IRR)",
+    "topics": [
+      "Hiring",
+      "Political Signaling",
+      "Discrimination",
+      "Firm Performance"
+    ],
+    "consensusShift": true,
+    "questions": [
+      {
+        "label": "Copartisan Assortative Matching & Explicit Employer Political Screening",
+        "text": "Linking administrative records of business owners and private-sector workers across Brazil (2002–2019) with representative surveys and an incentivized résumé-rating experiment: copartisan owner–worker matches are roughly 1.5× more likely than chance—exceeding gender and racial sorting—while 29% of surveyed business owners explicitly admit taking applicants' political views into account when hiring.",
+        "plainQ": "Do private-sector business owners actually sort workers by political party—and admit weighing politics when hiring?",
+        "plainSummary": "Yes. Across Brazil's formal private sector (2002–2019), owners and workers from the same political party are about 1.5 times more likely to match than random pairing predicts—stronger sorting than by race or gender. In accompanying surveys, 29% of business owners openly admit weighing candidates' politics when hiring, and an incentivized résumé experiment confirmed direct copartisan favoritism.",
+        "type": "evidence",
+        "total": 1,
+        "quotes": [],
+        "evidence": {
+          "display": "verdict",
+          "tone": "strong-agree",
+          "metric": "Copartisan Matching & Employer Admission",
+          "scoreText": "1.5× Random Matching · 29% Weigh Politics",
+          "metaRight": "AER 2025 · Brazil microdata + IRR",
+          "summary": "Copartisan owner–worker pairs are 1.5× more likely than chance—exceeding race and gender sorting—and 29% of business owners admit factoring politics into hiring."
+        }
+      },
+      {
+        "label": "Within-Firm Consequences: Pay, Promotions & Slower Firm Growth",
+        "text": "Multiple tests (event studies, within-firm wage and promotion analyses, and firm-growth comparisons) show that political discrimination—not political quid pro quo with politicians—drives the pattern: copartisan workers earn higher wages and win faster promotions despite being less qualified on average, while firms with stronger political assortative matching grow more slowly than comparable firms.",
+        "plainQ": "Does hiring political allies help companies perform better, or does it hurt firm growth?",
+        "plainSummary": "It hurts firms while rewarding insiders. Copartisan employees get higher pay and faster promotions even when they are less qualified than other workers, and firms with heavier political sorting grow more slowly than comparable peers—showing direct taste-based discrimination rather than profitable political patronage.",
+        "type": "evidence",
+        "total": 1,
+        "quotes": [],
+        "evidence": {
+          "display": "verdict",
+          "tone": "disagree",
+          "metric": "Career Premium vs. Firm Growth",
+          "scoreText": "Higher Pay & Promotions · Slower Firm Growth",
+          "metaRight": "Discrimination > quid pro quo",
+          "summary": "Copartisan workers earn higher wages and faster promotions despite lower qualifications, and firms with stronger political sorting grow slower than comparable peers."
+        }
+      }
+    ]
   }
 ]
