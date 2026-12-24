@@ -161477,5 +161477,1405 @@
         }
       }
     ]
+  },
+  {
+    "title": "Intelligence & Socioeconomic Success: Education, Occupation & Income (Longitudinal Meta-Analysis)",
+    "url": "https://doi.org/10.1016/j.intell.2006.09.004",
+    "source": "Strenze (2007, Intelligence, 35(5): 401–426; longitudinal meta-analysis)",
+    "panel": "Intelligence & Cognitive Ability Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "Longitudinal meta-analysis of youth IQ vs. adult socioeconomic outcomes",
+    "sourceType": "meta",
+    "date": "November 4, 2006",
+    "topics": [
+      "IQ",
+      "Income",
+      "Education",
+      "Socioeconomic Status"
+    ],
+    "questions": [
+      {
+        "label": "Youth IQ Correlations With Adult Education, Occupation & Income",
+        "text": "How strongly does childhood or teenage intelligence predict adult educational attainment, occupational status, and personal income in longitudinal cohorts?",
+        "plainQ": "How strongly does childhood or teenage IQ predict adult education, job status, and income?",
+        "type": "meta",
+        "total": 85,
+        "quotes": [],
+        "meta": {
+          "verdict": "Strong for Education (0.56), Modest for Income (0.20)",
+          "tone": "strong-agree",
+          "metric": "Corrected Correlation (ρ)",
+          "min": 0,
+          "max": 0.7,
+          "nullVal": 0,
+          "nullLabel": "0 (No link)",
+          "leftLabel": "No link",
+          "rightLabel": "Stronger correlation →",
+          "studies": "Longitudinal cohorts (youth IQ)",
+          "design": "Psychometric meta-analysis (ρ)",
+          "pubBias": "Comparable to parental SES & grades",
+          "plainSummary": "Youth IQ strongly predicts years of schooling (ρ = 0.56) and moderately predicts job status (ρ = 0.43), but links only modestly to personal income (ρ = 0.20). Overall, IQ was comparable to—not overwhelmingly stronger than—parental socioeconomic status (≈0.55 education, ≈0.45 occupation, ≈0.20–0.23 income) and school grades.",
+          "rows": [
+            {
+              "label": "Educational attainment",
+              "est": 0.56,
+              "valText": "ρ = +0.56",
+              "dir": "good"
+            },
+            {
+              "label": "Occupational status",
+              "est": 0.43,
+              "valText": "ρ = +0.43",
+              "dir": "good"
+            },
+            {
+              "label": "Personal income",
+              "est": 0.2,
+              "valText": "ρ = +0.20",
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Intelligence & School Grades Across Subjects (240 Samples, N = 105,185)",
+    "url": "https://doi.org/10.1016/j.intell.2015.09.002",
+    "source": "Roth, Becker, Romeyke, Schäfer, Domnick & Spinath (2015, Intelligence, 53: 118–137)",
+    "panel": "Intelligence & Cognitive Ability Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "240 independent samples (N = 105,185 students)",
+    "sourceType": "meta",
+    "date": "October 30, 2015",
+    "topics": [
+      "IQ",
+      "School Grades",
+      "Academic Achievement",
+      "Intelligence"
+    ],
+    "questions": [
+      {
+        "label": "IQ Correlations With School Grades by Subject Domain",
+        "text": "Across 240 independent samples, how strongly does standardized intelligence correlate with school grades overall and across specific school subjects?",
+        "plainQ": "How strongly does IQ correlate with school grades—and which subjects depend most on IQ?",
+        "type": "meta",
+        "total": 240,
+        "quotes": [],
+        "meta": {
+          "verdict": "ρ = +0.54 Overall (Highest in Math/Science, Lowest in Sports)",
+          "tone": "strong-agree",
+          "metric": "Correlation With School Grades (ρ / r)",
+          "min": 0,
+          "max": 0.65,
+          "nullVal": 0,
+          "nullLabel": "0 (No link)",
+          "leftLabel": "No link",
+          "rightLabel": "Higher grades →",
+          "studies": "240 samples (N = 105,185)",
+          "design": "Psychometric meta-analysis",
+          "pubBias": "Corrected for reliability & range",
+          "plainSummary": "Across 105,185 students, IQ shows a strong overall correlation with school grades (r = 0.44 observed; ρ = 0.54 corrected). The link is strongest in mathematics and science (0.49), solid in languages (0.44) and social sciences (0.43), smaller in arts and music (0.31), and tiny in sports (0.09).",
+          "rows": [
+            {
+              "label": "Overall school grades (corrected ρ)",
+              "est": 0.54,
+              "valText": "ρ = +0.54",
+              "dir": "good"
+            },
+            {
+              "label": "Mathematics & Science (ρ)",
+              "est": 0.49,
+              "valText": "ρ = +0.49",
+              "dir": "good"
+            },
+            {
+              "label": "Overall school grades (observed r)",
+              "est": 0.44,
+              "valText": "r = +0.44",
+              "dir": "good"
+            },
+            {
+              "label": "Languages (ρ)",
+              "est": 0.44,
+              "valText": "ρ = +0.44",
+              "dir": "good"
+            },
+            {
+              "label": "Social sciences (ρ)",
+              "est": 0.43,
+              "valText": "ρ = +0.43",
+              "dir": "good"
+            },
+            {
+              "label": "Fine arts & Music (ρ)",
+              "est": 0.31,
+              "valText": "ρ = +0.31",
+              "dir": "good"
+            },
+            {
+              "label": "Sports (ρ)",
+              "est": 0.09,
+              "valText": "ρ = +0.09",
+              "dir": "null"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Intelligence & Leadership Effectiveness and Emergence (151 Samples, 96 Sources)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15161411/",
+    "source": "Judge, Colbert & Ilies (June 2004, Journal of Applied Psychology, PMID 15161411)",
+    "panel": "Intelligence & Cognitive Ability Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "151 independent samples from 96 sources",
+    "sourceType": "meta",
+    "date": "June 1, 2004",
+    "topics": [
+      "IQ",
+      "Leadership",
+      "Management",
+      "Intelligence"
+    ],
+    "consensusShift": true,
+    "questions": [
+      {
+        "label": "IQ & Leadership Emergence / Effectiveness Correlations",
+        "text": "Across 151 independent samples from 96 sources, how strongly does intelligence correlate with emerging as a leader and leading effectively?",
+        "plainQ": "How strongly does intelligence predict who becomes an effective leader?",
+        "type": "meta",
+        "total": 151,
+        "quotes": [],
+        "meta": {
+          "verdict": "Modest Link: ρ = +0.27 Corrected (+0.21 Uncorrected)",
+          "tone": "agree",
+          "metric": "Correlation With Leadership (r / ρ)",
+          "min": 0,
+          "max": 0.4,
+          "nullVal": 0,
+          "nullLabel": "0 (No link)",
+          "leftLabel": "No link",
+          "rightLabel": "Stronger leadership →",
+          "studies": "151 samples (96 sources)",
+          "design": "Psychometric meta-analysis",
+          "pubBias": "Weaker than classic estimates",
+          "plainSummary": "Smarter people are somewhat more likely to emerge as and succeed as leaders (r = 0.21 uncorrected; ρ = 0.27 corrected), but the link is notably weaker than older reviews claimed. Looking smart (perceived intelligence) predicted leadership more strongly than paper-and-pencil IQ scores, and leader stress weakened the link.",
+          "rows": [
+            {
+              "label": "Leadership (corrected for range restriction)",
+              "est": 0.27,
+              "valText": "ρ = +0.27",
+              "dir": "good"
+            },
+            {
+              "label": "Leadership (uncorrected for range restriction)",
+              "est": 0.21,
+              "valText": "r = +0.21",
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Are Smarter People Happier? IQ, Life Satisfaction & Job Satisfaction",
+    "url": "https://doi.org/10.1016/j.jvb.2017.01.003",
+    "source": "Gonzalez-Mulé, Carter & Mount (2017, Journal of Vocational Behavior, 99: 15–29)",
+    "panel": "Intelligence & Cognitive Ability Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "Meta-analyses of general mental ability, job satisfaction & life satisfaction",
+    "sourceType": "meta",
+    "date": "February 1, 2017",
+    "topics": [
+      "IQ",
+      "Happiness",
+      "Life Satisfaction",
+      "Job Satisfaction"
+    ],
+    "consensusShift": true,
+    "questions": [
+      {
+        "label": "General Mental Ability vs. Life Satisfaction & Job Satisfaction",
+        "text": "Are people with higher general mental ability (IQ) more satisfied with their lives and jobs, or is the link near zero or negative?",
+        "plainQ": "Are higher-IQ people happier with their lives and jobs—or is ignorance bliss?",
+        "type": "meta",
+        "total": 100,
+        "quotes": [],
+        "meta": {
+          "verdict": "Very Weak Positive Link (+0.11 Life, +0.05 Job)",
+          "tone": "mixed",
+          "metric": "Corrected Correlation (ρ)",
+          "min": -0.1,
+          "max": 0.25,
+          "nullVal": 0,
+          "nullLabel": "0 (No link)",
+          "leftLabel": "Less satisfied",
+          "rightLabel": "More satisfied →",
+          "studies": "Meta-analyses + path model",
+          "design": "Psychometric meta-analysis",
+          "pubBias": "Direct job-sat link flips negative",
+          "plainSummary": "Neither extreme holds: higher IQ shows only a very weak positive link with life satisfaction (ρ = 0.11) and job satisfaction (ρ = 0.05), refuting 'ignorance is bliss.' Path analysis showed gains come indirectly through higher pay and more complex jobs—holding job complexity and pay constant, smarter workers actually report slightly lower job satisfaction.",
+          "rows": [
+            {
+              "label": "Life satisfaction (overall ρ)",
+              "est": 0.11,
+              "valText": "ρ = +0.11",
+              "dir": "good"
+            },
+            {
+              "label": "Job satisfaction (overall ρ)",
+              "est": 0.05,
+              "valText": "ρ = +0.05",
+              "dir": "null"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Cognitive Ability & Chess Skill: Youth vs. Adults and Novices vs. Ranked Players",
+    "url": "https://doi.org/10.1016/j.intell.2016.08.002",
+    "source": "Burgoyne, Sala, Gobet, Macnamara, Campitelli & Hambrick (2016, Intelligence, 59: 72–83)",
+    "panel": "Intelligence & Cognitive Ability Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "Comprehensive meta-analysis of chess skill & cognitive abilities",
+    "sourceType": "meta",
+    "date": "August 23, 2016",
+    "topics": [
+      "IQ",
+      "Chess",
+      "Expertise",
+      "Fluid Intelligence"
+    ],
+    "questions": [
+      {
+        "label": "Chess Skill Correlations Across Cognitive Domains, Age & Skill Level",
+        "text": "How strongly does cognitive ability correlate with chess skill across fluid reasoning, memory, processing speed, and knowledge—and how does age or rank change the link?",
+        "plainQ": "How strongly does IQ predict chess skill—and does it matter more for beginners or experienced adults?",
+        "type": "meta",
+        "total": 19,
+        "quotes": [],
+        "meta": {
+          "verdict": "r = +0.24 Overall (+0.32 in Youth/Novices, +0.11 in Adults)",
+          "tone": "agree",
+          "metric": "Correlation With Chess Skill (r)",
+          "min": 0,
+          "max": 0.45,
+          "nullVal": 0,
+          "nullLabel": "0 (No link)",
+          "leftLabel": "No link",
+          "rightLabel": "Stronger chess skill →",
+          "studies": "Meta-analysis across 4 CHC domains",
+          "design": "Random-effects meta-analysis",
+          "pubBias": "Drops sharply in ranked/adult players",
+          "plainSummary": "Cognitive ability correlates moderately with chess skill overall (r = 0.24), across fluid reasoning (0.24), memory (0.25), processing speed (0.24), and verbal knowledge (0.22). However, fluid IQ matters much more for kids and beginners (r = 0.32) than for ranked players (0.14) or adults (0.11), where domain study dominates.",
+          "rows": [
+            {
+              "label": "Youth samples (fluid reasoning Gf)",
+              "est": 0.32,
+              "valText": "r = +0.32",
+              "dir": "good"
+            },
+            {
+              "label": "Unranked / novice players (Gf)",
+              "est": 0.32,
+              "valText": "r = +0.32",
+              "dir": "good"
+            },
+            {
+              "label": "Short-term memory (Gsm)",
+              "est": 0.25,
+              "valText": "r = +0.25",
+              "dir": "good"
+            },
+            {
+              "label": "Overall cognitive ability (all domains)",
+              "est": 0.24,
+              "valText": "r = +0.24",
+              "dir": "good"
+            },
+            {
+              "label": "Fluid reasoning (Gf) & processing speed (Gs)",
+              "est": 0.24,
+              "valText": "r = +0.24",
+              "dir": "good"
+            },
+            {
+              "label": "Comprehension-knowledge (Gc)",
+              "est": 0.22,
+              "valText": "r = +0.22",
+              "dir": "good"
+            },
+            {
+              "label": "Ranked players (Gf)",
+              "est": 0.14,
+              "valText": "r = +0.14",
+              "dir": "good"
+            },
+            {
+              "label": "Adult samples (Gf)",
+              "est": 0.11,
+              "valText": "r = +0.11",
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Personality & Cognitive Ability: 60,690 Correlations Across Millions of People (PNAS)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37252971/",
+    "source": "Stanek & Ones (June 6, 2023, PNAS, 120(23): e2212794120, PMID 37252971)",
+    "panel": "Intelligence & Cognitive Ability Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "3,543 meta-analyses (60,690 correlations across millions in 50+ countries)",
+    "sourceType": "meta",
+    "date": "June 6, 2023",
+    "topics": [
+      "IQ",
+      "Personality",
+      "Big Five",
+      "Intelligence"
+    ],
+    "consensusShift": true,
+    "questions": [
+      {
+        "label": "Big Five Personality Factors vs. General Mental Ability (GMA)",
+        "text": "Across 3,543 meta-analyses covering millions of individuals in 50+ countries, how do the five broad Big Five personality factors correlate with general mental ability?",
+        "plainQ": "At the broad Big Five level, which personality traits correlate with general intelligence?",
+        "type": "meta",
+        "total": 3543,
+        "quotes": [],
+        "meta": {
+          "verdict": "Openness (+0.26) Leads Broad Factors; Other Big Five Near Zero",
+          "tone": "mixed",
+          "metric": "Correlation With General Mental Ability (r)",
+          "min": -0.2,
+          "max": 0.35,
+          "nullVal": 0,
+          "nullLabel": "0 (No link)",
+          "leftLabel": "Lower GMA",
+          "rightLabel": "Higher GMA →",
+          "studies": "60,690 relations (millions, 50+ nations)",
+          "design": "3,543 hierarchical meta-analyses",
+          "pubBias": "Broad factors mask large facet links",
+          "plainSummary": "Across millions of people in over 50 countries, Openness (+0.26) is the only broad Big Five trait with a clear positive link to general mental ability, while Neuroticism is slightly negative (−0.08). Conscientiousness (+0.01), Agreeableness (−0.01), and Extraversion (−0.02) sit near zero overall—because opposite sub-facets cancel out.",
+          "rows": [
+            {
+              "label": "Openness to Experience",
+              "est": 0.26,
+              "valText": "r = +0.26",
+              "dir": "good"
+            },
+            {
+              "label": "Conscientiousness",
+              "est": 0.01,
+              "valText": "r = +0.01",
+              "dir": "null"
+            },
+            {
+              "label": "Agreeableness",
+              "est": -0.01,
+              "valText": "r = −0.01",
+              "dir": "null"
+            },
+            {
+              "label": "Extraversion",
+              "est": -0.02,
+              "valText": "r = −0.02",
+              "dir": "null"
+            },
+            {
+              "label": "Neuroticism",
+              "est": -0.08,
+              "valText": "r = −0.08",
+              "dir": "bad"
+            }
+          ]
+        }
+      },
+      {
+        "label": "Strongest Personality Aspects, Facets & Compound Traits vs. GMA (Table 1)",
+        "text": "Below the broad Big Five factors, which specific personality aspects, facets, and compound traits show the largest positive and negative correlations with general mental ability?",
+        "plainQ": "When you zoom in past the broad Big Five, which specific personality traits link most strongly to IQ?",
+        "type": "meta",
+        "total": 3543,
+        "quotes": [],
+        "meta": {
+          "verdict": "Facets Span +0.40 (Ideas) to −0.29 (Uneven-Tempered)",
+          "tone": "strong-agree",
+          "metric": "Facet Correlation With GMA (r, Table 1)",
+          "min": -0.35,
+          "max": 0.45,
+          "nullVal": 0,
+          "nullLabel": "0 (No link)",
+          "leftLabel": "Negative link",
+          "rightLabel": "Positive link →",
+          "studies": "79 personality × 97 ability constructs",
+          "design": "PNAS 2023 Table 1 (GMA column)",
+          "pubBias": "347 non-Openness links ≥ 0.20",
+          "plainSummary": "Zooming into specific facets overturns the claim that only Openness links to IQ. Ideas (+0.40), Achievement via Independence (+0.37), Industriousness (+0.32), Compassion (+0.26), Self-Esteem (+0.25), and Activity (+0.23) correlate positively with GMA, while Uneven-Tempered (−0.29), Test Anxiety (−0.20), Depression (−0.18), and Suspiciousness (−0.17) correlate negatively. Narcissism (+0.03) and Machiavellianism (+0.01) are near zero.",
+          "rows": [
+            {
+              "label": "Openness to Ideas",
+              "est": 0.4,
+              "valText": "r = +0.40",
+              "dir": "good"
+            },
+            {
+              "label": "Achievement via Independence",
+              "est": 0.37,
+              "valText": "r = +0.37",
+              "dir": "good"
+            },
+            {
+              "label": "Industriousness (Conscientiousness aspect)",
+              "est": 0.32,
+              "valText": "r = +0.32",
+              "dir": "good"
+            },
+            {
+              "label": "Need for Cognition",
+              "est": 0.28,
+              "valText": "r = +0.28",
+              "dir": "good"
+            },
+            {
+              "label": "Compassion (Agreeableness aspect)",
+              "est": 0.26,
+              "valText": "r = +0.26",
+              "dir": "good"
+            },
+            {
+              "label": "Intellect (Openness aspect)",
+              "est": 0.26,
+              "valText": "r = +0.26",
+              "dir": "good"
+            },
+            {
+              "label": "Self-Esteem",
+              "est": 0.25,
+              "valText": "r = +0.25",
+              "dir": "good"
+            },
+            {
+              "label": "Internal Locus of Control",
+              "est": 0.23,
+              "valText": "r = +0.23",
+              "dir": "good"
+            },
+            {
+              "label": "Activity (Extraversion facet)",
+              "est": 0.23,
+              "valText": "r = +0.23",
+              "dir": "good"
+            },
+            {
+              "label": "Narcissism",
+              "est": 0.03,
+              "valText": "r = +0.03",
+              "dir": "null"
+            },
+            {
+              "label": "Machiavellianism",
+              "est": 0.01,
+              "valText": "r = +0.01",
+              "dir": "null"
+            },
+            {
+              "label": "Withdrawal (Neuroticism aspect)",
+              "est": -0.15,
+              "valText": "r = −0.15",
+              "dir": "bad"
+            },
+            {
+              "label": "Suspiciousness",
+              "est": -0.17,
+              "valText": "r = −0.17",
+              "dir": "bad"
+            },
+            {
+              "label": "Depression facet",
+              "est": -0.18,
+              "valText": "r = −0.18",
+              "dir": "bad"
+            },
+            {
+              "label": "Test Anxiety",
+              "est": -0.2,
+              "valText": "r = −0.20",
+              "dir": "bad"
+            },
+            {
+              "label": "Uneven-Tempered",
+              "est": -0.29,
+              "valText": "r = −0.29",
+              "dir": "bad"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Big Five & HEXACO Personality Correlations With Intelligence (272 Samples, N = 162,636)",
+    "url": "https://doi.org/10.1037/bul0000373",
+    "source": "Anglim, Dunlop, Wee, Horwood, Wood & Marty (May 2022, Psychological Bulletin, 148(5–6): 301–336)",
+    "panel": "Intelligence & Cognitive Ability Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "272 samples (N = 162,636) + 4 validation datasets (N = 26,813)",
+    "sourceType": "meta",
+    "date": "May 1, 2022",
+    "topics": [
+      "IQ",
+      "Personality",
+      "Big Five",
+      "HEXACO"
+    ],
+    "questions": [
+      {
+        "label": "Strongest Broad Big Five Correlates of Intelligence",
+        "text": "Across 272 samples spanning Big Five and HEXACO hierarchical personality models, which broad traits show the largest correlations with intelligence?",
+        "plainQ": "Across Big Five and HEXACO personality tests, which broad traits consistently correlate with intelligence?",
+        "type": "meta",
+        "total": 272,
+        "quotes": [],
+        "meta": {
+          "verdict": "Openness (+0.20) & Neuroticism (−0.09) Lead Big Five Domains",
+          "tone": "agree",
+          "metric": "Corrected Correlation (ρ)",
+          "min": -0.2,
+          "max": 0.3,
+          "nullVal": 0,
+          "nullLabel": "0 (No link)",
+          "leftLabel": "Lower IQ",
+          "rightLabel": "Higher IQ →",
+          "studies": "272 samples (N = 162,636)",
+          "design": "Hierarchical meta-analysis",
+          "pubBias": "Openness stronger for crystallized IQ",
+          "plainSummary": "Across 162,636 people, Openness to Experience (ρ = +0.20) and Neuroticism (ρ = −0.09) were the two strongest Big Five correlates of intelligence. Openness linked more strongly to crystallized knowledge than fluid reasoning, while narrow traits like orderliness and sociability showed small negative links hidden inside neutral broad domains.",
+          "rows": [
+            {
+              "label": "Openness to Experience (stronger for Gc than Gf)",
+              "est": 0.2,
+              "valText": "ρ = +0.20",
+              "dir": "good"
+            },
+            {
+              "label": "Neuroticism (stronger negative link in older adults)",
+              "est": -0.09,
+              "valText": "ρ = −0.09",
+              "dir": "bad"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "How Smart Do You Think You Are? Self-Estimated vs. Measured IQ (41 Studies, 154 ESs)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22181852/",
+    "source": "Freund & Kasten (March 2012, Psychological Bulletin, 138(2): 296–321, PMID 22181852)",
+    "panel": "Intelligence & Cognitive Ability Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "41 studies (154 effect sizes on self-estimated vs. measured IQ)",
+    "sourceType": "meta",
+    "date": "March 1, 2012",
+    "topics": [
+      "IQ",
+      "Self-Awareness",
+      "Metacognition",
+      "Intelligence"
+    ],
+    "questions": [
+      {
+        "label": "Validity of Self-Estimated Cognitive Ability vs. Objective Tests",
+        "text": "How closely do people’s self-estimates of their own intelligence match their scores on standardized cognitive ability tests?",
+        "plainQ": "How accurately can people judge their own intelligence?",
+        "type": "meta",
+        "total": 41,
+        "quotes": [],
+        "meta": {
+          "verdict": "Moderate Accuracy Only (r = +0.33 Overall)",
+          "tone": "agree",
+          "metric": "Self-Estimate vs. Test Score (r)",
+          "min": 0,
+          "max": 0.6,
+          "nullVal": 0,
+          "nullLabel": "0 (No insight)",
+          "leftLabel": "No accuracy",
+          "rightLabel": "Higher accuracy →",
+          "studies": "41 studies (154 effect sizes)",
+          "design": "Multilevel random-effects MA",
+          "pubBias": "Better on math & relative scales",
+          "plainSummary": "People have only moderate insight into their own intelligence (r = 0.33 across 41 studies and 154 effect sizes). Self-ratings are more accurate for math/numerical skill and when people compare themselves against a clear peer group, and much less accurate for unfamiliar abilities like reasoning speed.",
+          "rows": [
+            {
+              "label": "Self-estimated vs. psychometrically measured cognitive ability",
+              "est": 0.33,
+              "valText": "r = +0.33",
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "The Dark Triad–Intelligence Connection: Testing the “Evil Genius” Myth (48 Samples)",
+    "url": "https://doi.org/10.1016/j.jrp.2013.08.001",
+    "source": "O'Boyle, Forsyth, Banks & Story (2013, Journal of Research in Personality, 47(6): 789–794)",
+    "panel": "Intelligence & Cognitive Ability Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "48 independent samples (Dark Triad traits vs. GMA)",
+    "sourceType": "meta",
+    "date": "August 9, 2013",
+    "topics": [
+      "IQ",
+      "Dark Triad",
+      "Personality",
+      "Intelligence"
+    ],
+    "consensusShift": true,
+    "questions": [
+      {
+        "label": "Machiavellianism, Narcissism & Psychopathy vs. General Mental Ability",
+        "text": "Do Dark Triad traits correlate positively with intelligence (the “evil genius” hypothesis) or negatively (the “compensatory” hypothesis)?",
+        "plainQ": "Are manipulative, narcissistic, or psychopathic people smarter—or less smart—than average?",
+        "type": "meta",
+        "total": 48,
+        "quotes": [],
+        "meta": {
+          "verdict": "Null Overall (r ≈ 0.00 — Neither 'Evil Genius' Nor Deficit)",
+          "tone": "mixed",
+          "metric": "Correlation With General Mental Ability (r)",
+          "min": -0.3,
+          "max": 0.3,
+          "nullVal": 0,
+          "nullLabel": "0 (No link)",
+          "leftLabel": "Lower GMA",
+          "rightLabel": "Higher GMA →",
+          "studies": "48 independent samples",
+          "design": "Meta-analytic review",
+          "pubBias": "Refutes both folk theories",
+          "plainSummary": "Neither. Across 48 independent samples, general intelligence showed no consistent link (r ≈ 0) with Machiavellianism, narcissism, or psychopathy. The data debunk both the 'evil genius' stereotype and the idea that dark traits compensate for low intelligence.",
+          "rows": [
+            {
+              "label": "Dark Triad (Machiavellianism, Narcissism, Psychopathy) vs. GMA",
+              "est": 0,
+              "valText": "r ≈ 0.00 (null)",
+              "dir": "null"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Delay Discounting (Patience vs. Impulsivity) & Intelligence (24 Studies, 26 ESs)",
+    "url": "https://doi.org/10.1016/j.intell.2007.09.004",
+    "source": "Shamosh & Gray (2008, Intelligence, 36(4): 289–305)",
+    "panel": "Intelligence & Cognitive Ability Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "24 independent studies (26 effect sizes)",
+    "sourceType": "meta",
+    "date": "December 1, 2007",
+    "topics": [
+      "IQ",
+      "Patience",
+      "Delay Discounting",
+      "Self-Control"
+    ],
+    "questions": [
+      {
+        "label": "IQ & Preference for Larger Delayed Rewards Over Immediate Rewards",
+        "text": "Across 24 independent studies, do people with higher intelligence discount future rewards less steeply (show greater patience)?",
+        "plainQ": "Are higher-IQ people more willing to wait for larger future rewards instead of taking smaller rewards now?",
+        "type": "meta",
+        "total": 24,
+        "quotes": [],
+        "meta": {
+          "verdict": "Higher IQ Predicts Lower Impulsivity / More Patience (r = −0.23)",
+          "tone": "strong-agree",
+          "metric": "Correlation With Delay Discounting (r)",
+          "min": -0.4,
+          "max": 0.1,
+          "nullVal": 0,
+          "nullLabel": "0 (No link)",
+          "leftLabel": "← More patient (lower discounting)",
+          "rightLabel": "More impulsive",
+          "studies": "24 studies (26 effect sizes)",
+          "design": "Weighted random-effects MA",
+          "pubBias": "Consistent across tasks",
+          "plainSummary": "Yes—modestly. Across 24 studies, higher intelligence correlated with lower delay discounting (r = −0.23), meaning higher-IQ participants were less impulsive and more willing to wait for larger future rewards.",
+          "rows": [
+            {
+              "label": "Delay discounting rate (devaluing future rewards)",
+              "est": -0.23,
+              "valText": "r = −0.23",
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Cognitive Ability & Risk Aversion: Gains vs. Mixed & Loss Domains (N > 90,000)",
+    "url": "https://doi.org/10.1017/s1930297500004307",
+    "source": "Lilleholt (May 2019, Judgment and Decision Making, 14(3): 234–279)",
+    "panel": "Intelligence & Cognitive Ability Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "97 gains studies (N = 90,723), 41 mixed (N = 50,936), 12 losses (N = 4,544)",
+    "sourceType": "meta",
+    "date": "May 1, 2019",
+    "topics": [
+      "IQ",
+      "Risk Aversion",
+      "Decision Making",
+      "Behavioral Economics"
+    ],
+    "consensusShift": true,
+    "questions": [
+      {
+        "label": "Risk Aversion Correlations by Decision Domain (Gains, Mixed, Losses)",
+        "text": "Are people with higher cognitive ability less risk averse across gain-only, mixed gain/loss, and loss-only gambles?",
+        "plainQ": "Are smarter people generally more willing to take financial risks?",
+        "type": "meta",
+        "total": 97,
+        "quotes": [],
+        "meta": {
+          "verdict": "Weak Link Only in Gains (ρ = −0.07); Null in Mixed & Losses",
+          "tone": "mixed",
+          "metric": "Correlation With Risk Aversion (ρ)",
+          "min": -0.2,
+          "max": 0.1,
+          "nullVal": 0,
+          "nullLabel": "0 (No link)",
+          "leftLabel": "← Less risk averse",
+          "rightLabel": "More risk averse",
+          "studies": "97 gains · 41 mixed · 12 losses",
+          "design": "Random-effects meta-analysis",
+          "pubBias": "Domain-specific; no sex difference",
+          "plainSummary": "Barely, and only in one narrow situation. Across more than 90,000 participants, higher cognitive ability predicted slightly lower risk aversion when choices involved gains only (ρ = −0.07), but showed zero link when choices involved losses or mixed gains and losses.",
+          "rows": [
+            {
+              "label": "Domain of gains (97 studies, N = 90,723)",
+              "est": -0.07,
+              "lo": -0.1,
+              "hi": -0.05,
+              "valText": "ρ = −0.07 [−0.10, −0.05]",
+              "dir": "good"
+            },
+            {
+              "label": "Mixed domain: gains & losses (41 studies, N = 50,936)",
+              "est": 0,
+              "valText": "Null (n.s.)",
+              "dir": "null"
+            },
+            {
+              "label": "Domain of losses (12 studies, N = 4,544)",
+              "est": 0,
+              "valText": "Null (n.s.)",
+              "dir": "null"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Cognitive Ability, Right-Wing Ideological Attitudes & Prejudice (67 Studies, N = 84,017)",
+    "url": "https://doi.org/10.1002/per.2027",
+    "source": "Onraet, Van Hiel, Dhont, Hodson, Schittekatte & De Pauw (Nov 2015, European Journal of Personality, 29(6): 599–621)",
+    "panel": "Intelligence & Cognitive Ability Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "67 ideology studies (N = 84,017) & 23 prejudice studies (N = 27,011)",
+    "sourceType": "meta",
+    "date": "November 1, 2015",
+    "topics": [
+      "IQ",
+      "Political Ideology",
+      "Authoritarianism",
+      "Prejudice"
+    ],
+    "questions": [
+      {
+        "label": "Cognitive Ability vs. Right-Wing Social Attitudes & Prejudice",
+        "text": "How strongly does cognitive ability correlate with right-wing social/authoritarian ideological attitudes and prejudice across meta-analyzed studies?",
+        "plainQ": "How does cognitive ability correlate with right-wing social/authoritarian attitudes and prejudice?",
+        "type": "meta",
+        "total": 67,
+        "quotes": [],
+        "meta": {
+          "verdict": "Negative Link With Authoritarian Ideology (−0.20) & Prejudice (−0.19)",
+          "tone": "agree",
+          "metric": "Correlation With Cognitive Ability (r)",
+          "min": -0.35,
+          "max": 0.1,
+          "nullVal": 0,
+          "nullLabel": "0 (No link)",
+          "leftLabel": "← Lower score with higher IQ",
+          "rightLabel": "Higher score",
+          "studies": "67 ideology · 23 prejudice studies",
+          "design": "Meta-analytic review",
+          "pubBias": "Strongest for authoritarianism & ethnocentrism",
+          "plainSummary": "Across 67 studies (N = 84,017), higher cognitive ability correlated negatively with right-wing social and authoritarian attitudes (r = −0.20) and with prejudice across 23 studies (r = −0.19, N = 27,011). Effects were strongest specifically for authoritarianism and ethnocentrism (contrast with economic conservatism in Jedinger & Burger 2022).",
+          "rows": [
+            {
+              "label": "Right-wing social / authoritarian attitudes (67 studies, N = 84,017)",
+              "est": -0.2,
+              "lo": -0.23,
+              "hi": -0.17,
+              "valText": "r = −0.20 [−0.23, −0.17]",
+              "dir": "bad"
+            },
+            {
+              "label": "Prejudice / ethnocentrism (23 studies, N = 27,011)",
+              "est": -0.19,
+              "lo": -0.23,
+              "hi": -0.16,
+              "valText": "r = −0.19 [−0.23, −0.16]",
+              "dir": "bad"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Do Smarter People Have More Conservative Economic Attitudes? (20 Studies, N = 46,426)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34549641/",
+    "source": "Jedinger & Burger (Nov 2022, Personality & Social Psychology Bulletin, PMID 34549641)",
+    "panel": "Intelligence & Cognitive Ability Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "20 studies (N = 46,426) + representative survey test (N = 3,375)",
+    "sourceType": "meta",
+    "date": "November 1, 2022",
+    "topics": [
+      "IQ",
+      "Political Ideology",
+      "Economic Conservatism",
+      "Intelligence"
+    ],
+    "consensusShift": true,
+    "questions": [
+      {
+        "label": "Objective Cognitive Ability vs. Economic Conservatism",
+        "text": "Does higher objective cognitive ability predict more liberal or more conservative attitudes on economic policy?",
+        "plainQ": "Unlike social conservatism, do higher-IQ people lean more conservative on economic issues?",
+        "type": "meta",
+        "total": 20,
+        "quotes": [],
+        "meta": {
+          "verdict": "Small Positive Link With Economic Conservatism (r = +0.07)",
+          "tone": "mixed",
+          "metric": "Correlation With Economic Conservatism (r)",
+          "min": -0.1,
+          "max": 0.2,
+          "nullVal": 0,
+          "nullLabel": "0 (No link)",
+          "leftLabel": "More left-leaning",
+          "rightLabel": "More economically conservative →",
+          "studies": "20 studies (N = 46,426)",
+          "design": "Meta-analysis + mediation survey",
+          "pubBias": "High heterogeneity (competing pathways)",
+          "plainSummary": "Slightly yes—the opposite direction from authoritarian social attitudes. Across 20 studies (N = 46,426), higher cognitive ability had a small positive link with economic conservatism (r = +0.07, 95% CI [0.02, 0.12]), though results varied widely because higher income pulls smarter people right while lower need for certainty pulls them left.",
+          "rows": [
+            {
+              "label": "Economic conservatism vs. cognitive ability (k = 20, N = 46,426)",
+              "est": 0.07,
+              "lo": 0.02,
+              "hi": 0.12,
+              "valText": "r = +0.07 [+0.02, +0.12]",
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Working Memory & General Intelligence (g): Same or Different Constructs? (86 Samples)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15631550/",
+    "source": "Ackerman, Beier & Boyle (Jan 2005, Psychological Bulletin, 131(1): 30–60, PMID 15631550)",
+    "panel": "Intelligence & Cognitive Ability Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "86 independent samples relating working memory to g",
+    "sourceType": "meta",
+    "date": "January 1, 2005",
+    "topics": [
+      "IQ",
+      "Working Memory",
+      "General Intelligence",
+      "Psychometrics"
+    ],
+    "consensusShift": true,
+    "questions": [
+      {
+        "label": "True-Score Correlation Between Working Memory & General Intelligence (g)",
+        "text": "Are working memory capacity and general intelligence (g) identical constructs, or distinct constructs with moderate overlap?",
+        "plainQ": "Are working memory and general intelligence (IQ) basically the same thing?",
+        "type": "meta",
+        "total": 86,
+        "quotes": [],
+        "meta": {
+          "verdict": "Related But Distinct: True-Score ρ = +0.48 (Not Identical to g)",
+          "tone": "mixed",
+          "metric": "True-Score Correlation With g (ρ)",
+          "min": 0,
+          "max": 1,
+          "nullVal": 0,
+          "nullLabel": "0 (Unrelated)",
+          "leftLabel": "Unrelated",
+          "rightLabel": "Identical (1.0) →",
+          "studies": "86 independent samples",
+          "design": "Psychometric meta-analysis",
+          "pubBias": "Refutes WM = g identity claim",
+          "plainSummary": "No. Although working memory correlates strongly with general intelligence across 86 samples (true-score ρ = 0.479), that leaves over three-quarters of the variance unshared—refuting claims that working memory and g are identical constructs.",
+          "rows": [
+            {
+              "label": "Working memory vs. general intelligence (true-score ρ)",
+              "est": 0.48,
+              "valText": "ρ = +0.48 (0.479)",
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Emotion Recognition Ability & Intelligence (133 Samples, 471 Effect Sizes)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31221021/",
+    "source": "Schlegel, Palese, Schmid Mast, Rammsayer, Hall & Murphy (March 2020, Cognition & Emotion, 34(2): 329–351, PMID 31221021)",
+    "panel": "Intelligence & Cognitive Ability Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "133 independent samples (471 effect sizes)",
+    "sourceType": "meta",
+    "date": "March 1, 2020",
+    "topics": [
+      "IQ",
+      "Emotion Recognition",
+      "Social Cognition",
+      "Intelligence"
+    ],
+    "questions": [
+      {
+        "label": "Nonverbal Emotion Recognition Accuracy vs. Intelligence",
+        "text": "How strongly does intelligence correlate with the ability to accurately read others’ emotions from facial, vocal, and bodily cues?",
+        "plainQ": "Are people with higher IQ better at reading other people's emotions from facial, vocal, and body cues?",
+        "type": "meta",
+        "total": 133,
+        "quotes": [],
+        "meta": {
+          "verdict": "Modest Positive Link (r = +0.19 Across Intelligence Domains)",
+          "tone": "agree",
+          "metric": "Correlation With Emotion Recognition (r)",
+          "min": 0,
+          "max": 0.4,
+          "nullVal": 0,
+          "nullLabel": "0 (No link)",
+          "leftLabel": "No link",
+          "rightLabel": "Better emotion reading →",
+          "studies": "133 samples (471 effect sizes)",
+          "design": "Nested random-effects MA",
+          "pubBias": "Stronger with multimodal cues & age",
+          "plainSummary": "Moderately yes. Across 133 samples and 471 effect sizes, intelligence correlated positively with emotion recognition ability (r = 0.19) across fluid, crystallized, spatial, memory, and speed tests—though SAT-style academic achievement scores were unrelated.",
+          "rows": [
+            {
+              "label": "Emotion recognition ability vs. intelligence (overall)",
+              "est": 0.19,
+              "valText": "r = +0.19",
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Emotional Intelligence vs. IQ & Conscientiousness in Predicting Academic Performance (158 Studies, N = 42,529)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31829667/",
+    "source": "MacCann, Jiang, Brown, Double, Bucich & Minbashian (Feb 2020, Psychological Bulletin, 146(2): 150–186, PMID 31829667)",
+    "panel": "Intelligence & Cognitive Ability Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "158 citations (1,246 effect sizes, N = 42,529 students)",
+    "sourceType": "meta",
+    "date": "February 1, 2020",
+    "topics": [
+      "IQ",
+      "Emotional Intelligence",
+      "Academic Achievement",
+      "Personality"
+    ],
+    "questions": [
+      {
+        "label": "Academic Performance Correlations by Emotional Intelligence Measure Type",
+        "text": "How well do different types of emotional intelligence predict academic performance—and do they add value beyond IQ and Big Five personality?",
+        "plainQ": "Does emotional intelligence still predict school grades after controlling for IQ and Big Five personality?",
+        "type": "meta",
+        "total": 158,
+        "quotes": [],
+        "meta": {
+          "verdict": "EI Predicts Grades (ρ = +0.20); Ranks #3 Behind IQ & Conscientiousness",
+          "tone": "agree",
+          "metric": "Correlation With Academic Performance (ρ)",
+          "min": 0,
+          "max": 0.4,
+          "nullVal": 0,
+          "nullLabel": "0 (No link)",
+          "leftLabel": "No link",
+          "rightLabel": "Higher grades →",
+          "studies": "158 citations (N = 42,529)",
+          "design": "Robust variance estimation MA",
+          "pubBias": "Adds 0.7%–2.3% variance beyond IQ & Big Five",
+          "plainSummary": "Yes, modestly. Across 42,529 students, emotional intelligence predicted academic performance (ρ = 0.20 overall; 0.24 for ability tests vs. 0.12 for self-ratings) and ranked third overall behind intelligence and conscientiousness, adding 0.7% to 2.3% incremental variance (up to 3.9% for emotion understanding) beyond IQ and personality.",
+          "rows": [
+            {
+              "label": "Ability emotional intelligence (k = 50)",
+              "est": 0.24,
+              "valText": "ρ = +0.24",
+              "dir": "good"
+            },
+            {
+              "label": "Overall emotional intelligence (N = 42,529)",
+              "est": 0.2,
+              "valText": "ρ = +0.20",
+              "dir": "good"
+            },
+            {
+              "label": "Mixed emotional intelligence (k = 90)",
+              "est": 0.19,
+              "valText": "ρ = +0.19",
+              "dir": "good"
+            },
+            {
+              "label": "Self-rated emotional intelligence (k = 33)",
+              "est": 0.12,
+              "valText": "ρ = +0.12",
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Intelligence, Psychopathy, Antisocial Personality Disorder & Conduct Problems",
+    "url": "https://doi.org/10.1002/per.2207",
+    "source": "De Ribera, Kavish, Katz & Boutwell (Sept 2019, European Journal of Personality, 33(5): 529–564)",
+    "panel": "Intelligence & Cognitive Ability Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "Meta-analytic review of intelligence, psychopathy, ASPD & conduct problems",
+    "sourceType": "meta",
+    "date": "September 1, 2019",
+    "topics": [
+      "IQ",
+      "Psychopathy",
+      "Antisocial Behavior",
+      "Criminology"
+    ],
+    "questions": [
+      {
+        "label": "Intelligence Correlations With Psychopathy, ASPD, Conduct Disorder & ODD",
+        "text": "How does intelligence correlate with global psychopathy compared with antisocial personality disorder, conduct disorder, and oppositional defiant disorder?",
+        "plainQ": "How does intelligence correlate with psychopathy, antisocial personality disorder, and conduct problems?",
+        "type": "meta",
+        "total": 100,
+        "quotes": [],
+        "meta": {
+          "verdict": "Small Negative Links With Psychopathy (−0.07), ASPD & Conduct (−0.13)",
+          "tone": "agree",
+          "metric": "Correlation With Intelligence (r)",
+          "min": -0.25,
+          "max": 0.15,
+          "nullVal": 0,
+          "nullLabel": "0 (No link)",
+          "leftLabel": "← Lower IQ",
+          "rightLabel": "Higher IQ →",
+          "studies": "Meta-analysis across 4 clinical constructs",
+          "design": "Random-effects meta-analysis",
+          "pubBias": "Interpersonal vs. affective facets split",
+          "plainSummary": "Higher intelligence had a tiny negative link with total psychopathy (r = −0.07)—masking opposing interpersonal (positive) and affective (negative) facets—and small negative links with antisocial personality disorder (−0.13) and conduct disorder (−0.13), while correlating slightly positively with oppositional defiant disorder (+0.06).",
+          "rows": [
+            {
+              "label": "Oppositional defiant disorder (ODD)",
+              "est": 0.06,
+              "valText": "r = +0.06",
+              "dir": "good"
+            },
+            {
+              "label": "Total psychopathy",
+              "est": -0.07,
+              "valText": "r = −0.07",
+              "dir": "bad"
+            },
+            {
+              "label": "Antisocial personality disorder (ASPD)",
+              "est": -0.13,
+              "valText": "r = −0.13",
+              "dir": "bad"
+            },
+            {
+              "label": "Conduct disorder",
+              "est": -0.13,
+              "valText": "r = −0.13",
+              "dir": "bad"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Intelligence as a Protective Factor Against Offending: Prospective Longitudinal Meta-Analysis",
+    "url": "https://doi.org/10.1016/j.jcrimjus.2016.02.003",
+    "source": "Ttofi, Farrington, Piquero, Lösel, DeLisi & Murray (2016, Journal of Criminal Justice, 45: 4–18)",
+    "panel": "Intelligence & Cognitive Ability Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "cohort": "Prospective longitudinal studies of intelligence & criminal offending",
+    "sourceType": "meta",
+    "date": "February 19, 2016",
+    "topics": [
+      "IQ",
+      "Crime",
+      "Offending",
+      "Criminology"
+    ],
+    "questions": [
+      {
+        "label": "Protective Effect of Higher IQ Against Offending (High-Risk vs. Low-Risk Youth)",
+        "text": "Does higher intelligence buffer young people against future criminal offending—and does the protective effect differ between high-risk and low-risk youth?",
+        "plainQ": "Does higher intelligence protect young people against future criminal offending?",
+        "type": "meta",
+        "total": 15,
+        "quotes": [],
+        "meta": {
+          "verdict": "Protective in High-Risk Youth (OR = 2.32); Non-Significant in Low-Risk (OR = 1.33)",
+          "tone": "agree",
+          "metric": "Protective Odds Ratio (OR, >1 = Less Offending)",
+          "noPlus": true,
+          "min": 0.5,
+          "max": 4,
+          "nullVal": 1,
+          "nullLabel": "OR 1.0 (No effect)",
+          "leftLabel": "Higher risk",
+          "rightLabel": "Protective against offending →",
+          "studies": "Prospective longitudinal cohorts",
+          "design": "Random-effects & meta-regression",
+          "pubBias": "High- vs. low-risk gap p = 0.004",
+          "plainSummary": "Yes—specifically among youth facing high baseline social or family risk. In prospective longitudinal studies, higher intelligence significantly protected high-risk youth against offending (OR = 2.32, p = 0.0001), whereas the protective effect in low-risk youth was smaller and not statistically significant (OR = 1.33, p = 0.18).",
+          "rows": [
+            {
+              "label": "High-risk youth (higher IQ protective effect)",
+              "est": 2.32,
+              "lo": 1.49,
+              "hi": 3.63,
+              "valText": "OR 2.32 [1.49, 3.63]",
+              "dir": "good"
+            },
+            {
+              "label": "Low-risk youth (higher IQ protective effect)",
+              "est": 1.33,
+              "lo": 0.88,
+              "hi": 2.01,
+              "valText": "OR 1.33 [0.88, 2.01] (n.s.)",
+              "dir": "null"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Premorbid IQ & Schizophrenia Risk (12 Population Cohorts, 4,396 Cases / >745,000 Controls)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21764562/",
+    "source": "Khandaker, Barnett, White & Jones (Nov 2011, Schizophrenia Research, 132(2–3): 220–227, PMID 21764562)",
+    "panel": "Clinical & Medical Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "12 population-based cohorts (4,396 cases, >745,000 controls)",
+    "sourceType": "meta",
+    "date": "November 1, 2011",
+    "topics": [
+      "IQ",
+      "Schizophrenia",
+      "Psychiatry",
+      "Neurodevelopment"
+    ],
+    "questions": [
+      {
+        "label": "Premorbid IQ Deficit Before Schizophrenia Onset",
+        "text": "Do people who later develop schizophrenia already score lower on standardized IQ tests before illness onset across population-based cohorts?",
+        "plainQ": "Does lower IQ measured before illness onset predict later schizophrenia risk?",
+        "type": "meta",
+        "total": 12,
+        "quotes": [],
+        "meta": {
+          "verdict": "Dose-Response Deficit (d = −0.43; +3.7% Risk per −1 IQ pt)",
+          "tone": "strong-agree",
+          "metric": "Premorbid IQ Effect Size (SMD / d)",
+          "min": -0.8,
+          "max": 0.2,
+          "nullVal": 0,
+          "nullLabel": "0 (No gap)",
+          "leftLabel": "← Lower premorbid IQ",
+          "rightLabel": "Higher IQ",
+          "studies": "12 cohorts (4,396 cases / >745k controls)",
+          "design": "Population cohort meta-analysis",
+          "pubBias": "Equal across verbal & nonverbal IQ",
+          "plainSummary": "Yes, in a linear dose-response pattern across over 745,000 people. Future schizophrenia cases scored 0.43 standard deviations lower on premorbid IQ tests, with risk rising 3.7% for every 1-point drop in IQ and larger deficits linked to earlier illness onset.",
+          "rows": [
+            {
+              "label": "Premorbid IQ before schizophrenia onset (vs. controls)",
+              "est": -0.43,
+              "valText": "d = −0.43 (+3.7% risk/IQ pt)",
+              "dir": "bad"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Premorbid vs. Post-Onset IQ in Schizophrenia vs. Bipolar Disorder",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25065268/",
+    "source": "Trotta, Murray & MacCabe (Jan 2015, Psychological Medicine, 45(2): 381–394, PMID 25065268)",
+    "panel": "Clinical & Medical Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "Systematic review & meta-analysis of matched SZ & BD cognitive studies",
+    "sourceType": "meta",
+    "date": "January 1, 2015",
+    "topics": [
+      "IQ",
+      "Schizophrenia",
+      "Bipolar Disorder",
+      "Psychiatry"
+    ],
+    "consensusShift": true,
+    "questions": [
+      {
+        "label": "Global Cognitive Functioning Before & After Illness Onset (SZ vs. BD)",
+        "text": "How do premorbid and post-onset IQ scores compare between schizophrenia and bipolar disorder when measured using matched methods against healthy controls?",
+        "plainQ": "Do schizophrenia and bipolar disorder differ in IQ before illness starts versus after onset?",
+        "type": "meta",
+        "total": 30,
+        "quotes": [],
+        "meta": {
+          "verdict": "Schizophrenia Shows Premorbid Deficit (−0.60); Prospective Bipolar Is Null (−0.03)",
+          "tone": "mixed",
+          "metric": "Standardized Mean Difference vs. Controls (SMD)",
+          "min": -1.7,
+          "max": 0.3,
+          "nullVal": 0,
+          "nullLabel": "0 (Normal)",
+          "leftLabel": "← Larger cognitive deficit",
+          "rightLabel": "Higher IQ",
+          "studies": "Head-to-head SZ vs. BD studies",
+          "design": "Systematic review & meta-analysis",
+          "pubBias": "Both decline after illness onset",
+          "plainSummary": "Yes. People who later develop schizophrenia show a clear premorbid IQ deficit (SMD −0.60), whereas people who later develop bipolar disorder show no deficit in prospective tests (−0.03, p = 0.74). After illness begins, both groups experience cognitive decline, with impairment remaining much larger in schizophrenia (−1.37) than in bipolar disorder (−0.62).",
+          "rows": [
+            {
+              "label": "Bipolar disorder — premorbid IQ (prospective)",
+              "est": -0.029,
+              "lo": -0.199,
+              "hi": 0.142,
+              "valText": "SMD −0.03 [−0.20, +0.14] (n.s.)",
+              "dir": "null"
+            },
+            {
+              "label": "Bipolar disorder — premorbid IQ (retrospective)",
+              "est": -0.147,
+              "lo": -0.238,
+              "hi": -0.056,
+              "valText": "SMD −0.15 [−0.24, −0.06]",
+              "dir": "bad"
+            },
+            {
+              "label": "Schizophrenia — premorbid IQ",
+              "est": -0.597,
+              "lo": -0.707,
+              "hi": -0.487,
+              "valText": "SMD −0.60 [−0.71, −0.49]",
+              "dir": "bad"
+            },
+            {
+              "label": "Bipolar disorder — post-onset cognition",
+              "est": -0.623,
+              "lo": -0.717,
+              "hi": -0.529,
+              "valText": "SMD −0.62 [−0.72, −0.53]",
+              "dir": "bad"
+            },
+            {
+              "label": "Schizophrenia — post-onset cognition",
+              "est": -1.369,
+              "lo": -1.578,
+              "hi": -1.16,
+              "valText": "SMD −1.37 [−1.58, −1.16]",
+              "dir": "bad"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Cognitive Function & Subsequent Depression: Confounded by Baseline Symptoms (34 Samples, N = 121,749)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27624847/",
+    "source": "Scult, Paulli, Mazure, Moffitt, Hariri & Strauman (Jan 2017, Psychological Medicine, 47(1): 1–11, PMID 27624847)",
+    "panel": "Clinical & Medical Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "cohort": "29 publications (34 unique longitudinal samples, N = 121,749)",
+    "sourceType": "meta",
+    "date": "January 1, 2017",
+    "topics": [
+      "IQ",
+      "Depression",
+      "Mental Health",
+      "Psychiatry"
+    ],
+    "consensusShift": true,
+    "questions": [
+      {
+        "label": "Baseline Cognitive Function vs. Subsequent Depression Diagnosis or Symptoms",
+        "text": "Does lower baseline cognitive ability longitudinally predict later major depression once concurrent baseline depression symptoms are controlled?",
+        "plainQ": "Does lower cognitive ability cause later depression, or are early depression symptoms dragging down test scores?",
+        "type": "meta",
+        "total": 34,
+        "quotes": [],
+        "meta": {
+          "verdict": "Small Raw Link (r = −0.088), Driven by Concurrent Baseline Symptoms",
+          "tone": "mixed",
+          "metric": "Baseline Cognition vs. Later Depression (r)",
+          "min": -0.2,
+          "max": 0.05,
+          "nullVal": 0,
+          "nullLabel": "0 (No link)",
+          "leftLabel": "← Lower depression risk",
+          "rightLabel": "Higher risk",
+          "studies": "34 samples (N = 121,749)",
+          "design": "Longitudinal meta-analysis",
+          "pubBias": "Confounded by baseline mood symptoms",
+          "plainSummary": "Mostly the latter. Across 121,749 people, higher baseline cognitive scores showed a small raw link with lower later depression (r = −0.088), but sensitivity checks showed the association is driven by mild depression symptoms already present during cognitive testing—not a true premorbid IQ risk factor.",
+          "rows": [
+            {
+              "label": "Higher baseline cognitive function vs. subsequent depression",
+              "est": -0.088,
+              "lo": -0.121,
+              "hi": -0.054,
+              "valText": "r = −0.088 [−0.121, −0.054]",
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
   }
 ]
