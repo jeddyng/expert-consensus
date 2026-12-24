@@ -1039,6 +1039,8 @@ a:hover {
   border-radius: 10px;
   padding: 1.3rem 1.55rem;
   box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+  content-visibility: auto;
+  contain-intrinsic-size: auto 280px;
   transition: border-color 160ms var(--ease), box-shadow 160ms var(--ease), background-color 160ms var(--ease);
 }
 
@@ -1055,6 +1057,7 @@ a:hover {
 .poll-row.is-collapsed {
   padding-top: 1.05rem;
   padding-bottom: 1.05rem;
+  contain-intrinsic-size: auto 104px;
 }
 
 .poll-row.is-collapsed .poll-body {
@@ -3595,6 +3598,82 @@ let showCount = 30;
 let displayOrder = [];
 let globalCollapseMode = 'expanded';
 const cardCollapseOverrides = new Map();
+const DATA_BY_SLUG = new Map();
+let autoCollapsedForAll = false;
+let renderGen = 0;
+let searchDebounceTimer = null;
+let lazyBodyObserver = null;
+
+function rebuildDataIndex() {
+  DATA_BY_SLUG.clear();
+  for (let i = 0; i < DATA.length; i++) {
+    const d = DATA[i];
+    if (d && d._slug) DATA_BY_SLUG.set(d._slug, d);
+  }
+}
+
+function ensureCardBodyRendered(art) {
+  const bodyEl = art && art.querySelector('.poll-body');
+  if (!bodyEl || bodyEl.dataset.bodyRendered === '1') return;
+  const d = DATA_BY_SLUG.get(art.dataset.slug);
+  if (!d) return;
+  bodyEl.innerHTML = renderPollBody(d);
+  bodyEl.dataset.bodyRendered = '1';
+}
+
+function resetLazyBodyObserver() {
+  if (lazyBodyObserver) {
+    lazyBodyObserver.disconnect();
+    lazyBodyObserver = null;
+  }
+}
+
+function getLazyBodyObserver() {
+  if (typeof IntersectionObserver !== 'function') return null;
+  if (!lazyBodyObserver) {
+    lazyBodyObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting && !entry.target.classList.contains('is-collapsed')) {
+          ensureCardBodyRendered(entry.target);
+          lazyBodyObserver.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: '900px 0px' });
+  }
+  return lazyBodyObserver;
+}
+
+function observeExpandedLazyBodies(containerEl) {
+  if (!containerEl) return;
+  const rows = [...containerEl.querySelectorAll('.poll-row:not(.is-collapsed)')].filter(art => {
+    const bodyEl = art.querySelector('.poll-body');
+    return bodyEl && bodyEl.dataset.bodyRendered !== '1';
+  });
+  if (!rows.length) return;
+  const obs = getLazyBodyObserver();
+  if (!obs) {
+    rows.forEach(art => ensureCardBodyRendered(art));
+    return;
+  }
+  const vh = (typeof window !== 'undefined' && window.innerHeight) ? window.innerHeight : 900;
+  const toHydrateNow = [];
+  const toObserve = [];
+  const hasRect = typeof rows[0].getBoundingClientRect === 'function';
+  if (hasRect) {
+    rows.forEach(art => {
+      const r = art.getBoundingClientRect();
+      if (r.bottom >= -900 && r.top <= vh + 900) toHydrateNow.push(art);
+      else toObserve.push(art);
+    });
+  } else {
+    rows.forEach((art, idx) => {
+      if (idx < 25) toHydrateNow.push(art);
+      else toObserve.push(art);
+    });
+  }
+  toHydrateNow.forEach(art => ensureCardBodyRendered(art));
+  toObserve.forEach(art => obs.observe(art));
+}
 
 function isCardCollapsed(d, highlightSlug, matchCount) {
   if (highlightSlug && d._slug === highlightSlug) return false;
@@ -3745,194 +3824,241 @@ function isDefaultUnfiltered() {
     && consensusFilter === 'all' && sortMode === 'newest' && !quotesOnly && ARCHIVE_META;
 }
 
+function renderPollBody(d) {
+  return d.questions.map((q, qIdx) => {
+    const cohort = getCohort(q, d);
+    if (q.type === 'meta' && q.meta) {
+      const m = q.meta;
+      const vCls = VERDICT_CLASS[m.tone === 'strong-agree' ? 'Strong Agree' : m.tone === 'agree' ? 'Agree' : m.tone === 'disagree' ? 'Disagree' : 'Mixed'] || 'verdict-categorical';
+      return `<div class="question-item">
+        <div class="q-head">
+          <span class="q-label">${escapeHtml(q.label || 'Meta-analysis')}</span>
+          <span class="verdict ${vCls}">${escapeHtml(m.verdict || 'Meta-Analysis')}</span>
+        </div>
+        <div class="q-statement">${escapeHtml(q.text || '')}</div>
+        ${renderMeta(q, cohort, d)}
+        ${renderQuotes(q, `${d._slug}-${qIdx}`, true)}
+      </div>`;
+    }
+    if (q.type === 'evidence' && q.evidence) {
+      const ev = q.evidence;
+      const vCls = VERDICT_CLASS[ev.tone === 'strong-agree' ? 'Strong Agree' : ev.tone === 'agree' ? 'Agree' : ev.tone === 'disagree' ? 'Disagree' : 'Mixed'] || 'verdict-categorical';
+      return `<div class="question-item">
+        <div class="q-head">
+          <span class="q-label">${escapeHtml(q.label || 'Empirical evaluation')}</span>
+          <span class="verdict ${vCls}">${escapeHtml(ev.verdict || (ev.metric + ': ' + ev.scoreText))}</span>
+        </div>
+        <div class="q-statement">${escapeHtml(q.text || '')}</div>
+        ${renderEvidence(q, cohort, d)}
+        ${renderQuotes(q, `${d._slug}-${qIdx}`, true)}
+      </div>`;
+    }
+    if (q.type === 'proviso' && q.proviso) {
+      const verdict = computeProvisoMaj(q.proviso);
+      const vCls = VERDICT_CLASS[verdict] || 'verdict-mixed';
+      return `<div class="question-item">
+        <div class="q-head">
+          <span class="q-label">${escapeHtml(q.label || 'Proposition')}</span>
+          <span class="verdict ${vCls}">${escapeHtml(verdict)}</span>
+        </div>
+        <div class="q-statement">${escapeHtml(q.text || 'Question text unavailable')}</div>
+        ${renderProviso(q, cohort)}
+        ${renderPlainExplainer(q, d, cohort)}
+        ${renderQuotes(q, `${d._slug}-${qIdx}`, false)}
+      </div>`;
+    }
+    if (q.type === 'rating' && q.rating) {
+      const rMax = q.rating.max != null ? q.rating.max : 5;
+      const rMeta = classifyRating(q.rating);
+      const scoreDisp = rMeta.isPct
+        ? `${fmtScore(q.rating.mean, rMax)}%`
+        : `${fmtScore(q.rating.mean, rMax)}/${fmtScore(rMax, rMax)}`;
+      const verdict = (q.rating.badgeLabel || q.rating.rankScale)
+        ? (q.rating.badgeLabel || `Mean ${scoreDisp}`)
+        : rMeta.kind === 'bipolar-agree'
+        ? `${q.rating.maj || 'Mixed'} (${scoreDisp})`
+        : rMeta.kind === 'bipolar-falseness'
+        ? `${q.rating.maj || 'Disagree'} (${scoreDisp} false)`
+        : `Mean ${scoreDisp}`;
+      const vCls = (q.rating.badgeLabel || q.rating.rankScale)
+        ? 'verdict-categorical'
+        : (rMeta.kind === 'bipolar-agree' || rMeta.kind === 'bipolar-falseness')
+        ? (VERDICT_CLASS[q.rating.maj] || 'verdict-mixed')
+        : 'verdict-categorical';
+      return `<div class="question-item">
+        <div class="q-head">
+          <span class="q-label">${escapeHtml(q.label || 'Proposition')}</span>
+          <span class="verdict ${vCls}">${escapeHtml(verdict)}</span>
+        </div>
+        <div class="q-statement">${escapeHtml(q.text || 'Question text unavailable')}</div>
+        ${renderRating(q, cohort)}
+        ${renderPlainExplainer(q, d, cohort)}
+        ${renderQuotes(q, `${d._slug}-${qIdx}`, true)}
+      </div>`;
+    }
+    const isCat = q.type === 'categorical' || (q.options && q.options.length > 0);
+    const isOpen = q.type === 'open' && !isCat && !q.consensus;
+    if (isCat) {
+      const pair = getSharePair(q);
+      let verdictText;
+      let vCls = 'verdict-categorical';
+      if (pair) {
+        const verb = /^support/i.test(pair.pos.label) ? 'supportive' : 'agree';
+        verdictText = `${pair.pos.pct}% ${verb}`;
+        vCls = pair.pos.pct >= 70 ? 'verdict-strong-agree' : (pair.pos.pct >= 50 ? 'verdict-agree' : 'verdict-na');
+      } else {
+        const opts = q.options || [];
+        const maxPct = opts.length ? Math.max(...opts.map(o => Number(o.pct) || 0)) : 0;
+        const tiedCount = opts.filter(o => (Number(o.pct) || 0) === maxPct).length;
+        const topLbl = opts[0] ? opts[0].label : 'Multi-choice';
+        const shortTop = topLbl.length > 42 ? topLbl.slice(0, 42) + '...' : topLbl;
+        if (q.batteryLabel) {
+          verdictText = (tiedCount >= 2 && maxPct > 0)
+            ? `${q.batteryLabel} · ${tiedCount} tied at ${maxPct}%`
+            : `${q.batteryLabel} · Top: ${maxPct}%`;
+        } else if (q.multiSelect && tiedCount >= 2 && maxPct > 0) {
+          verdictText = `Multi-select · ${tiedCount} tied at ${maxPct}%`;
+        } else {
+          verdictText = q.multiSelect ? `Multi-select · Top: ${shortTop}` : `Top choice: ${shortTop}`;
+        }
+      }
+      return `<div class="question-item">
+        <div class="q-head">
+          <span class="q-label">${escapeHtml(q.label || 'Policy choice')}</span>
+          <span class="verdict ${vCls}">${escapeHtml(verdictText)}</span>
+        </div>
+        <div class="q-statement">${escapeHtml(q.text || 'Question text unavailable')}</div>
+        ${renderCategorical(q, cohort)}
+        ${renderPlainExplainer(q, d, cohort)}
+        ${renderQuotes(q, `${d._slug}-${qIdx}`, true)}
+      </div>`;
+    }
+    if (isOpen) {
+      return `<div class="question-item">
+        <div class="q-head">
+          <span class="q-label">${escapeHtml(q.label || 'Open-ended panel entry')}</span>
+          <span class="verdict verdict-open">${formatCohortFooter(q.total || getQuoteCount(q), cohort)}</span>
+        </div>
+        <div class="q-statement">${escapeHtml(q.text || 'Question text unavailable')}</div>
+        ${renderPlainExplainer(q, d, cohort)}
+        ${renderQuotes(q, `${d._slug}-${qIdx}`, true)}
+      </div>`;
+    }
+    const stats = q.consensus;
+    const verdict = stats ? stats.maj : 'N/A';
+    const vCls = VERDICT_CLASS[verdict] || 'verdict-mixed';
+    return `<div class="question-item">
+      <div class="q-head">
+        <span class="q-label">${escapeHtml(q.label || 'Statement')}</span>
+        <span class="verdict ${vCls}">${escapeHtml(verdict)}</span>
+      </div>
+      <div class="q-statement">${escapeHtml(q.text || 'Question text unavailable')}</div>
+      ${renderBar(stats, stats ? stats.total : 0, cohort)}
+      ${renderPlainExplainer(q, d, cohort)}
+      ${renderQuotes(q, `${d._slug}-${qIdx}`, false)}
+    </div>`;
+  }).join('');
+}
+
+function renderPollCard(d, highlightSlug, matchCount, eagerBody = true) {
+  const wa = 'https://web.archive.org/web/' + encodeURIComponent(d.url);
+  const disc = d.discipline || 'Economics';
+  const topicsStr = (d.topics && d.topics.length) ? ' · ' + d.topics.slice(0, 2).join(', ') : '';
+  const st = d.sourceType || PANEL_SOURCE_TYPES[d.panel] || 'academic';
+  const stLabel = SOURCE_TYPE_LABELS[st] || 'Academic panel';
+  const qCount = d.questions.length;
+  const collapsed = isCardCollapsed(d, highlightSlug, matchCount);
+  const shouldRenderBody = !collapsed && eagerBody;
+  return `<article class="poll-row${highlightSlug === d._slug ? ' highlighted' : ''}${collapsed ? ' is-collapsed' : ''}" id="${d._slug}" data-slug="${d._slug}" data-qcount="${qCount}">
+    <div class="poll-header is-clickable">
+      <div class="poll-header-main">
+        <h2 class="poll-title"><a href="${d.url}" target="_blank" rel="noopener">${escapeHtml(d.title)}</a></h2>
+        <div class="poll-meta"><span class="panel-name">${escapeHtml(d.panel)}</span> · ${escapeHtml(disc)} · ${escapeHtml(d.date || 'Date unavailable')}${escapeHtml(topicsStr)}</div>
+      </div>
+      <button type="button" class="card-toggle-btn" data-toggle-card="${d._slug}" aria-expanded="${!collapsed}" aria-controls="body-${d._slug}">
+        <span class="card-toggle-text">${collapsed ? 'Expand' : 'Collapse'} (${qCount}q)</span>
+        <span class="card-chevron" aria-hidden="true">▾</span>
+      </button>
+    </div>
+    <div class="poll-links">
+      <a href="${d.url}" target="_blank" rel="noopener">Source (${escapeHtml(d.source || 'Panel')})</a>
+      <a href="${wa}" target="_blank" rel="noopener">Web Archive</a>
+      <button type="button" class="copy-link-btn" data-slug="${d._slug}">Copy link</button>
+      <span class="source-pill ${st}">${escapeHtml(stLabel)}</span>
+      ${d.consensusShift ? '<span class="source-pill shift">Consensus shift</span>' : ''}
+    </div>
+    <div class="poll-body" id="body-${d._slug}"${shouldRenderBody ? ' data-body-rendered="1"' : ''}>${shouldRenderBody ? renderPollBody(d) : ''}</div>
+  </article>`;
+}
+
 function renderPolls(highlightSlug = '') {
   if (!dataLoaded) return;
+  const myGen = ++renderGen;
+  resetLazyBodyObserver();
   const items = getFiltered();
   if (highlightSlug) {
     const idx = items.findIndex(d => d._slug === highlightSlug);
     if (idx >= showCount) showCount = idx + 1;
   }
   const showing = items.slice(0, showCount);
+  showing.forEach(d => { if (d && d._slug) DATA_BY_SLUG.set(d._slug, d); });
   const totalCount = isDefaultUnfiltered() ? ARCHIVE_META.totalSurveys : items.length;
   const quotesCount = isDefaultUnfiltered()
     ? ARCHIVE_META.quotesSurveyCount
     : items.filter(d => d.questions.some(q => getQuoteCount(q) > 0)).length;
-  document.getElementById('result-count').textContent =
-    `Showing ${showing.length} of ${totalCount.toLocaleString()} matching entries (${quotesCount} with expert quotes)`;
+  if (!fullDataLoaded && perPage >= 9999) {
+    document.getElementById('result-count').textContent =
+      `Loading all ${totalCount.toLocaleString()} matching entries…`;
+  } else {
+    document.getElementById('result-count').textContent =
+      `Showing ${showing.length.toLocaleString()} of ${totalCount.toLocaleString()} matching entries (${quotesCount.toLocaleString()} with expert quotes)`;
+  }
 
   const grid = document.getElementById('grid');
   if (!showing.length) {
     grid.innerHTML = '<div class="empty-state">No entries match the current filters. Try clearing your search or discipline/panel filter.</div>';
     document.getElementById('load-more').style.display = 'none';
+    syncToggleAllBtn();
     return;
   }
 
-  grid.innerHTML = showing.map(d => {
-    const wa = 'https://web.archive.org/web/' + encodeURIComponent(d.url);
-    const disc = d.discipline || 'Economics';
-    const topicsStr = (d.topics && d.topics.length) ? ' · ' + d.topics.slice(0, 2).join(', ') : '';
-    const st = d.sourceType || PANEL_SOURCE_TYPES[d.panel] || 'academic';
-    const stLabel = SOURCE_TYPE_LABELS[st] || 'Academic panel';
-    const qsHtml = d.questions.map((q, qIdx) => {
-      const cohort = getCohort(q, d);
-      if (q.type === 'meta' && q.meta) {
-        const m = q.meta;
-        const vCls = VERDICT_CLASS[m.tone === 'strong-agree' ? 'Strong Agree' : m.tone === 'agree' ? 'Agree' : m.tone === 'disagree' ? 'Disagree' : 'Mixed'] || 'verdict-categorical';
-        return `<div class="question-item">
-          <div class="q-head">
-            <span class="q-label">${escapeHtml(q.label || 'Meta-analysis')}</span>
-            <span class="verdict ${vCls}">${escapeHtml(m.verdict || 'Meta-Analysis')}</span>
-          </div>
-          <div class="q-statement">${escapeHtml(q.text || '')}</div>
-          ${renderMeta(q, cohort, d)}
-          ${renderQuotes(q, `${d._slug}-${qIdx}`, true)}
-        </div>`;
-      }
-      if (q.type === 'evidence' && q.evidence) {
-        const ev = q.evidence;
-        const vCls = VERDICT_CLASS[ev.tone === 'strong-agree' ? 'Strong Agree' : ev.tone === 'agree' ? 'Agree' : ev.tone === 'disagree' ? 'Disagree' : 'Mixed'] || 'verdict-categorical';
-        return `<div class="question-item">
-          <div class="q-head">
-            <span class="q-label">${escapeHtml(q.label || 'Empirical evaluation')}</span>
-            <span class="verdict ${vCls}">${escapeHtml(ev.verdict || (ev.metric + ': ' + ev.scoreText))}</span>
-          </div>
-          <div class="q-statement">${escapeHtml(q.text || '')}</div>
-          ${renderEvidence(q, cohort, d)}
-          ${renderQuotes(q, `${d._slug}-${qIdx}`, true)}
-        </div>`;
-      }
-      if (q.type === 'proviso' && q.proviso) {
-        const verdict = computeProvisoMaj(q.proviso);
-        const vCls = VERDICT_CLASS[verdict] || 'verdict-mixed';
-        return `<div class="question-item">
-          <div class="q-head">
-            <span class="q-label">${escapeHtml(q.label || 'Proposition')}</span>
-            <span class="verdict ${vCls}">${escapeHtml(verdict)}</span>
-          </div>
-          <div class="q-statement">${escapeHtml(q.text || 'Question text unavailable')}</div>
-          ${renderProviso(q, cohort)}
-          ${renderPlainExplainer(q, d, cohort)}
-          ${renderQuotes(q, `${d._slug}-${qIdx}`, false)}
-        </div>`;
-      }
-      if (q.type === 'rating' && q.rating) {
-        const rMax = q.rating.max != null ? q.rating.max : 5;
-        const rMeta = classifyRating(q.rating);
-        const scoreDisp = rMeta.isPct
-          ? `${fmtScore(q.rating.mean, rMax)}%`
-          : `${fmtScore(q.rating.mean, rMax)}/${fmtScore(rMax, rMax)}`;
-        const verdict = (q.rating.badgeLabel || q.rating.rankScale)
-          ? (q.rating.badgeLabel || `Mean ${scoreDisp}`)
-          : rMeta.kind === 'bipolar-agree'
-          ? `${q.rating.maj || 'Mixed'} (${scoreDisp})`
-          : rMeta.kind === 'bipolar-falseness'
-          ? `${q.rating.maj || 'Disagree'} (${scoreDisp} false)`
-          : `Mean ${scoreDisp}`;
-        const vCls = (q.rating.badgeLabel || q.rating.rankScale)
-          ? 'verdict-categorical'
-          : (rMeta.kind === 'bipolar-agree' || rMeta.kind === 'bipolar-falseness')
-          ? (VERDICT_CLASS[q.rating.maj] || 'verdict-mixed')
-          : 'verdict-categorical';
-        return `<div class="question-item">
-          <div class="q-head">
-            <span class="q-label">${escapeHtml(q.label || 'Proposition')}</span>
-            <span class="verdict ${vCls}">${escapeHtml(verdict)}</span>
-          </div>
-          <div class="q-statement">${escapeHtml(q.text || 'Question text unavailable')}</div>
-          ${renderRating(q, cohort)}
-          ${renderPlainExplainer(q, d, cohort)}
-          ${renderQuotes(q, `${d._slug}-${qIdx}`, true)}
-        </div>`;
-      }
-      const isCat = q.type === 'categorical' || (q.options && q.options.length > 0);
-      const isOpen = q.type === 'open' && !isCat && !q.consensus;
-      if (isCat) {
-        const pair = getSharePair(q);
-        let verdictText;
-        let vCls = 'verdict-categorical';
-        if (pair) {
-          const verb = /^support/i.test(pair.pos.label) ? 'supportive' : 'agree';
-          verdictText = `${pair.pos.pct}% ${verb}`;
-          vCls = pair.pos.pct >= 70 ? 'verdict-strong-agree' : (pair.pos.pct >= 50 ? 'verdict-agree' : 'verdict-na');
-        } else {
-          const opts = q.options || [];
-          const maxPct = opts.length ? Math.max(...opts.map(o => Number(o.pct) || 0)) : 0;
-          const tiedCount = opts.filter(o => (Number(o.pct) || 0) === maxPct).length;
-          const topLbl = opts[0] ? opts[0].label : 'Multi-choice';
-          const shortTop = topLbl.length > 42 ? topLbl.slice(0, 42) + '...' : topLbl;
-          if (q.batteryLabel) {
-            verdictText = (tiedCount >= 2 && maxPct > 0)
-              ? `${q.batteryLabel} · ${tiedCount} tied at ${maxPct}%`
-              : `${q.batteryLabel} · Top: ${maxPct}%`;
-          } else if (q.multiSelect && tiedCount >= 2 && maxPct > 0) {
-            verdictText = `Multi-select · ${tiedCount} tied at ${maxPct}%`;
-          } else {
-            verdictText = q.multiSelect ? `Multi-select · Top: ${shortTop}` : `Top choice: ${shortTop}`;
-          }
-        }
-        return `<div class="question-item">
-          <div class="q-head">
-            <span class="q-label">${escapeHtml(q.label || 'Policy choice')}</span>
-            <span class="verdict ${vCls}">${escapeHtml(verdictText)}</span>
-          </div>
-          <div class="q-statement">${escapeHtml(q.text || 'Question text unavailable')}</div>
-          ${renderCategorical(q, cohort)}
-          ${renderPlainExplainer(q, d, cohort)}
-          ${renderQuotes(q, `${d._slug}-${qIdx}`, true)}
-        </div>`;
-      }
-      if (isOpen) {
-        return `<div class="question-item">
-          <div class="q-head">
-            <span class="q-label">${escapeHtml(q.label || 'Open-ended panel entry')}</span>
-            <span class="verdict verdict-open">${formatCohortFooter(q.total || getQuoteCount(q), cohort)}</span>
-          </div>
-          <div class="q-statement">${escapeHtml(q.text || 'Question text unavailable')}</div>
-          ${renderPlainExplainer(q, d, cohort)}
-          ${renderQuotes(q, `${d._slug}-${qIdx}`, true)}
-        </div>`;
-      }
-      const stats = q.consensus;
-      const verdict = stats ? stats.maj : 'N/A';
-      const vCls = VERDICT_CLASS[verdict] || 'verdict-mixed';
-      return `<div class="question-item">
-        <div class="q-head">
-          <span class="q-label">${escapeHtml(q.label || 'Statement')}</span>
-          <span class="verdict ${vCls}">${escapeHtml(verdict)}</span>
-        </div>
-        <div class="q-statement">${escapeHtml(q.text || 'Question text unavailable')}</div>
-        ${renderBar(stats, stats ? stats.total : 0, cohort)}
-        ${renderPlainExplainer(q, d, cohort)}
-        ${renderQuotes(q, `${d._slug}-${qIdx}`, false)}
-      </div>`;
-    }).join('');
+  document.getElementById('load-more').style.display = (perPage >= 9999 || showCount >= totalCount) ? 'none' : 'block';
 
-    const qCount = d.questions.length;
-    const collapsed = isCardCollapsed(d, highlightSlug, items.length);
-    return `<article class="poll-row${highlightSlug === d._slug ? ' highlighted' : ''}${collapsed ? ' is-collapsed' : ''}" id="${d._slug}" data-slug="${d._slug}">
-      <div class="poll-header is-clickable">
-        <div class="poll-header-main">
-          <h2 class="poll-title"><a href="${d.url}" target="_blank" rel="noopener">${escapeHtml(d.title)}</a></h2>
-          <div class="poll-meta"><span class="panel-name">${escapeHtml(d.panel)}</span> · ${escapeHtml(disc)} · ${escapeHtml(d.date || 'Date unavailable')}${escapeHtml(topicsStr)}</div>
-        </div>
-        <button type="button" class="card-toggle-btn" data-toggle-card="${d._slug}" aria-expanded="${!collapsed}" aria-controls="body-${d._slug}">
-          <span class="card-toggle-text">${collapsed ? 'Expand' : 'Collapse'} (${qCount}q)</span>
-          <span class="card-chevron" aria-hidden="true">▾</span>
-        </button>
-      </div>
-      <div class="poll-links">
-        <a href="${d.url}" target="_blank" rel="noopener">Source (${escapeHtml(d.source || 'Panel')})</a>
-        <a href="${wa}" target="_blank" rel="noopener">Web Archive</a>
-        <button type="button" class="copy-link-btn" data-slug="${d._slug}">Copy link</button>
-        <span class="source-pill ${st}">${escapeHtml(stLabel)}</span>
-        ${d.consensusShift ? '<span class="source-pill shift">Consensus shift</span>' : ''}
-      </div>
-      <div class="poll-body" id="body-${d._slug}">${qsHtml}</div>
-    </article>`;
-  }).join('');
+  if (showing.length <= 60 || typeof requestAnimationFrame !== 'function') {
+    grid.innerHTML = showing.map(d => renderPollCard(d, highlightSlug, items.length, true)).join('');
+    syncToggleAllBtn();
+    return;
+  }
 
-  document.getElementById('load-more').style.display = showCount < totalCount ? 'block' : 'none';
+  const FIRST_BATCH = 60;
+  const CHUNK_SIZE = 120;
+  const eagerInitial = globalCollapseMode !== 'collapsed';
+  grid.innerHTML = showing.slice(0, FIRST_BATCH).map((d, idx) =>
+    renderPollCard(d, highlightSlug, items.length, (eagerInitial && idx < 25) || (highlightSlug && d._slug === highlightSlug))
+  ).join('');
   syncToggleAllBtn();
+  if (eagerInitial) observeExpandedLazyBodies(grid);
+
+  let offset = FIRST_BATCH;
+  function appendChunk() {
+    if (myGen !== renderGen) return;
+    const batch = showing.slice(offset, offset + CHUNK_SIZE);
+    if (!batch.length) {
+      syncToggleAllBtn();
+      return;
+    }
+    grid.insertAdjacentHTML('beforeend', batch.map(d =>
+      renderPollCard(d, highlightSlug, items.length, Boolean(highlightSlug && d._slug === highlightSlug))
+    ).join(''));
+    if (globalCollapseMode !== 'collapsed') observeExpandedLazyBodies(grid);
+    offset += CHUNK_SIZE;
+    if (offset < showing.length) {
+      requestAnimationFrame(appendChunk);
+    } else {
+      syncToggleAllBtn();
+    }
+  }
+  requestAnimationFrame(appendChunk);
 }
 
 // Navigation
@@ -3989,12 +4115,14 @@ document.getElementById('grid').addEventListener('click', e => {
     const art = (cardToggle || headerClick).closest('.poll-row');
     if (art && art.dataset.slug) {
       const nextCollapsed = !art.classList.contains('is-collapsed');
+      if (!nextCollapsed) ensureCardBodyRendered(art);
       art.classList.toggle('is-collapsed', nextCollapsed);
       cardCollapseOverrides.set(art.dataset.slug, nextCollapsed);
       const tBtn = art.querySelector('.card-toggle-btn');
       if (tBtn) {
         tBtn.setAttribute('aria-expanded', String(!nextCollapsed));
-        const qLen = art.querySelectorAll('.poll-body > .question-item').length;
+        const dRef = DATA_BY_SLUG.get(art.dataset.slug);
+        const qLen = parseInt(art.dataset.qcount || '0', 10) || (dRef ? dRef.questions.length : 0);
         const txtEl = tBtn.querySelector('.card-toggle-text');
         if (txtEl) txtEl.textContent = `${nextCollapsed ? 'Expand' : 'Collapse'} (${qLen}q)`;
       }
@@ -4047,7 +4175,10 @@ document.getElementById('grid').addEventListener('click', e => {
 
 document.getElementById('search').addEventListener('input', e => {
   userInteracted = true;
-  searchTerm = e.target.value; showCount = perPage; renderPolls();
+  searchTerm = e.target.value;
+  showCount = perPage;
+  clearTimeout(searchDebounceTimer);
+  searchDebounceTimer = setTimeout(() => { renderPolls(); }, 120);
 });
 document.getElementById('discipline-select').addEventListener('change', e => {
   userInteracted = true;
@@ -4070,7 +4201,21 @@ document.getElementById('sort-select').addEventListener('change', e => {
 });
 document.getElementById('per-page').addEventListener('change', e => {
   userInteracted = true;
-  perPage = parseInt(e.target.value, 10); showCount = perPage; renderPolls();
+  const prevPerPage = perPage;
+  perPage = parseInt(e.target.value, 10);
+  showCount = perPage;
+  if (perPage >= 9999 && prevPerPage < 9999) {
+    if (globalCollapseMode !== 'collapsed') {
+      autoCollapsedForAll = true;
+      globalCollapseMode = 'collapsed';
+      cardCollapseOverrides.clear();
+    }
+  } else if (perPage < 9999 && prevPerPage >= 9999 && autoCollapsedForAll) {
+    autoCollapsedForAll = false;
+    globalCollapseMode = 'expanded';
+    cardCollapseOverrides.clear();
+  }
+  renderPolls();
 });
 document.getElementById('quotes-only').addEventListener('change', e => {
   userInteracted = true;
@@ -4087,18 +4232,28 @@ document.getElementById('toggle-all-cards').addEventListener('click', () => {
   const rows = document.querySelectorAll('#grid .poll-row');
   const allCollapsed = rows.length > 0 && [...rows].every(r => r.classList.contains('is-collapsed'));
   const nextCollapsed = !allCollapsed;
+  autoCollapsedForAll = false;
   globalCollapseMode = nextCollapsed ? 'collapsed' : 'expanded';
   cardCollapseOverrides.clear();
+  if (nextCollapsed) resetLazyBodyObserver();
   rows.forEach(art => {
     art.classList.toggle('is-collapsed', nextCollapsed);
     const tBtn = art.querySelector('.card-toggle-btn');
     if (tBtn) {
       tBtn.setAttribute('aria-expanded', String(!nextCollapsed));
-      const qLen = art.querySelectorAll('.poll-body > .question-item').length;
+      const dRef = DATA_BY_SLUG.get(art.dataset.slug);
+      const qLen = parseInt(art.dataset.qcount || '0', 10) || (dRef ? dRef.questions.length : 0);
       const txtEl = tBtn.querySelector('.card-toggle-text');
       if (txtEl) txtEl.textContent = `${nextCollapsed ? 'Expand' : 'Collapse'} (${qLen}q)`;
     }
   });
+  if (!nextCollapsed) {
+    if (rows.length <= 60 || typeof IntersectionObserver !== 'function') {
+      rows.forEach(art => ensureCardBodyRendered(art));
+    } else {
+      observeExpandedLazyBodies(document.getElementById('grid'));
+    }
+  }
   syncToggleAllBtn();
 });
 document.getElementById('load-more').addEventListener('click', () => {
@@ -4312,6 +4467,7 @@ document.getElementById('insights-panel').addEventListener('change', e => {
 const initialSlug = location.hash ? location.hash.slice(1) : '';
 if (dataLoaded && ARCHIVE_META) {
   displayOrder = [...Array(DATA.length).keys()];
+  rebuildDataIndex();
   document.getElementById('masthead-meta').textContent =
     `${ARCHIVE_META.totalSurveys.toLocaleString()} entries · ${ARCHIVE_META.totalQuestions.toLocaleString()} questions · ${ARCHIVE_META.distinctPanels} panels · ${ARCHIVE_META.distinctDisciplines} disciplines`;
   disciplineFilter = populateDisciplineSelect(document.getElementById('discipline-select'), disciplineFilter, ARCHIVE_META.disciplineCounts, ARCHIVE_META.totalSurveys);
@@ -4343,6 +4499,7 @@ fetch('polls.json' + ASSET_V)
     });
 
     displayOrder = [...Array(DATA.length).keys()];
+    rebuildDataIndex();
     if (sortMode !== 'newest') applySort();
     dataLoaded = true;
     fullDataLoaded = true;

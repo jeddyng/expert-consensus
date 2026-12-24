@@ -164638,5 +164638,1612 @@
         }
       }
     ]
+  },
+  {
+    "title": "Gender Similarities and Differences Across Psychology: Metasynthesis of 106 Meta-Analyses",
+    "panel": "Psychiatry & Behavioral Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "date": "January 1, 2015",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25581005/",
+    "source": "Zell, Krizan & Teeter (2015, American Psychologist, PMID 25581005)",
+    "cohort": "106 meta-analyses (386 meta-analytic effects)",
+    "sourceType": "meta",
+    "topics": [
+      "Gender Differences",
+      "Metasynthesis"
+    ],
+    "questions": [
+      {
+        "label": "Overall Absolute Gender Difference Across Domains",
+        "text": "Across 106 psychological meta-analyses and 386 effects, how large is the average difference between males and females?",
+        "plainQ": "Across psychology as a whole, how big is the average difference between men and women?",
+        "type": "meta",
+        "total": 106,
+        "quotes": [],
+        "meta": {
+          "verdict": "Small Average Gap (|d| = 0.21)",
+          "tone": "agree",
+          "metric": "Absolute |d|",
+          "noPlus": true,
+          "min": 0,
+          "max": 0.6,
+          "nullVal": 0,
+          "leftLabel": "No Difference",
+          "rightLabel": "Larger Gender Gap",
+          "studies": "106 meta-analyses · 386 effects",
+          "design": "Second-order metasynthesis",
+          "plainSummary": "Across 106 meta-analyses and 386 effects, the average absolute difference between males and females is small (|d| = 0.21, SD = 0.14). 85% of all effects are either very small (39%) or small (46%), and average gap size stays steady across ages, cultures, and generations.",
+          "rows": [
+            {
+              "label": "Overall average absolute gender difference",
+              "est": 0.21,
+              "dir": "neutral",
+              "valText": "|d| = 0.21 (SD 0.14)"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Men and Things, Women and People: Sex Differences in Vocational Interests",
+    "panel": "Psychiatry & Behavioral Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "date": "November 1, 2009",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19883140/",
+    "source": "Su, Rounds & Armstrong (2009, Psychological Bulletin, PMID 19883140)",
+    "cohort": "47 interest inventories (N = 503,188 people)",
+    "sourceType": "meta",
+    "topics": [
+      "Gender Differences",
+      "Vocational Interests"
+    ],
+    "questions": [
+      {
+        "label": "Holland Interests, Things–People Dimension & STEM",
+        "text": "How strongly do men and women differ in vocational interests across 47 technical-manual inventories (N = 503,188)?",
+        "plainQ": "How much do men and women differ in the types of work and topics they prefer?",
+        "type": "meta",
+        "total": 47,
+        "quotes": [],
+        "meta": {
+          "verdict": "Large Things–People Gap (d = 0.93)",
+          "tone": "strong-agree",
+          "metric": "Cohen's d (+ = Male Higher)",
+          "min": -1,
+          "max": 1.3,
+          "nullVal": 0,
+          "leftLabel": "Higher in Women",
+          "rightLabel": "Higher in Men",
+          "studies": "47 inventories · N = 503,188",
+          "design": "Meta-analysis of technical manuals",
+          "plainSummary": "Across 47 interest inventories and 503,188 people, men prefer working with things and women prefer working with people (d = +0.93). The largest male-favoring gaps appear in engineering (d = +1.11) and Realistic work (+0.84), while women score much higher in Social interests (d = -0.68).",
+          "rows": [
+            {
+              "label": "Engineering interests",
+              "est": 1.11,
+              "dir": "neutral"
+            },
+            {
+              "label": "Things vs. People dimension",
+              "est": 0.93,
+              "dir": "neutral"
+            },
+            {
+              "label": "Realistic interests",
+              "est": 0.84,
+              "dir": "neutral"
+            },
+            {
+              "label": "Science interests",
+              "est": 0.36,
+              "dir": "neutral"
+            },
+            {
+              "label": "Mathematics interests",
+              "est": 0.34,
+              "dir": "neutral"
+            },
+            {
+              "label": "Investigative interests",
+              "est": 0.26,
+              "dir": "neutral"
+            },
+            {
+              "label": "Conventional interests",
+              "est": -0.33,
+              "dir": "neutral"
+            },
+            {
+              "label": "Artistic interests",
+              "est": -0.35,
+              "dir": "neutral"
+            },
+            {
+              "label": "Social interests",
+              "est": -0.68,
+              "dir": "neutral"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Gender Differences in School Grades Across Subjects: Multilevel Meta-Analysis",
+    "panel": "Education & Learning Meta-Analyses",
+    "discipline": "Higher Education & Media",
+    "date": "July 1, 2014",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24773502/",
+    "source": "Voyer & Voyer (2014, Psychological Bulletin, PMID 24773502)",
+    "cohort": "369 samples (502 effect sizes)",
+    "sourceType": "meta",
+    "topics": [
+      "Gender Differences",
+      "School Grades"
+    ],
+    "questions": [
+      {
+        "label": "Teacher-Assigned School Marks (Elementary to University)",
+        "text": "Do girls and women earn higher teacher-assigned school grades than boys and men across school subjects and decades?",
+        "plainQ": "Do girls and women get higher school and university grades than boys and men?",
+        "type": "meta",
+        "total": 369,
+        "quotes": [],
+        "meta": {
+          "verdict": "Stable Female Grade Advantage (d = 0.225)",
+          "tone": "agree",
+          "metric": "Cohen's d (+ = Female Higher)",
+          "min": -0.1,
+          "max": 0.5,
+          "nullVal": 0,
+          "leftLabel": "Higher in Males",
+          "rightLabel": "Higher in Females",
+          "studies": "369 samples · 502 effects",
+          "design": "Multilevel meta-analysis",
+          "plainSummary": "Girls and women earn slightly higher teacher-assigned grades than boys and men across elementary school through university (d = +0.225). The female advantage is largest in language classes (d = +0.374), smallest but still positive in math (+0.069), and stayed flat over decades—contradicting claims of a recent 'boy crisis'.",
+          "rows": [
+            {
+              "label": "Language courses",
+              "est": 0.374,
+              "lo": 0.316,
+              "hi": 0.432,
+              "dir": "good"
+            },
+            {
+              "label": "All school subjects overall",
+              "est": 0.225,
+              "lo": 0.201,
+              "hi": 0.249,
+              "dir": "good"
+            },
+            {
+              "label": "Mathematics courses",
+              "est": 0.069,
+              "lo": 0.014,
+              "hi": 0.124,
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Gender Differences in Mathematics Performance: Meta-Analysis of 3.18 Million Test-Takers",
+    "panel": "Education & Learning Meta-Analyses",
+    "discipline": "Higher Education & Media",
+    "date": "March 1, 1990",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/2138794/",
+    "source": "Hyde, Fennema & Lamon (1990, Psychological Bulletin, PMID 2138794)",
+    "cohort": "100 studies (254 effects, N = 3,175,188)",
+    "sourceType": "meta",
+    "topics": [
+      "Gender Differences",
+      "Mathematics"
+    ],
+    "questions": [
+      {
+        "label": "Math Test Scores by Skill Type, Age & Publication Era",
+        "text": "Across 100 studies and 3.18 million test-takers, do males and females differ on standardized mathematics performance?",
+        "plainQ": "Do boys and girls score differently on math tests, and has that gap changed over time?",
+        "type": "meta",
+        "total": 100,
+        "quotes": [],
+        "meta": {
+          "verdict": "Negligible General Gap (d = -0.05)",
+          "tone": "mixed",
+          "metric": "Cohen's d (+ = Male Higher)",
+          "min": -0.3,
+          "max": 0.45,
+          "nullVal": 0,
+          "leftLabel": "Female Advantage",
+          "rightLabel": "Male Advantage",
+          "studies": "100 studies · N = 3,175,188",
+          "design": "Meta-analysis",
+          "plainSummary": "Across 3.18 million test-takers in general-population samples, females slightly outperformed males by a negligible margin (d = -0.05). Girls led slightly in computation (-0.14), while male advantages appeared mainly in high school (+0.29), college (+0.32), and selective samples, and shrank by half after 1973 (0.31 to 0.14).",
+          "rows": [
+            {
+              "label": "College problem solving",
+              "est": 0.32,
+              "dir": "neutral"
+            },
+            {
+              "label": "Studies published 1973 or earlier",
+              "est": 0.31,
+              "dir": "neutral"
+            },
+            {
+              "label": "High school problem solving",
+              "est": 0.29,
+              "dir": "neutral"
+            },
+            {
+              "label": "Studies published 1974 or later",
+              "est": 0.14,
+              "dir": "neutral"
+            },
+            {
+              "label": "Complex problem solving overall",
+              "est": 0.08,
+              "dir": "neutral"
+            },
+            {
+              "label": "Understanding math concepts",
+              "est": -0.03,
+              "dir": "null"
+            },
+            {
+              "label": "General population overall",
+              "est": -0.05,
+              "dir": "null"
+            },
+            {
+              "label": "Math computation",
+              "est": -0.14,
+              "dir": "neutral"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Gender Differences in Depression Diagnoses and Symptoms Across 90+ Nations",
+    "panel": "Psychiatry & Behavioral Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "date": "August 1, 2017",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28447828/",
+    "source": "Salk, Hyde & Abramson (2017, Psychological Bulletin, PMID 28447828)",
+    "cohort": "160 national datasets (>1.7M diagnoses; >1.9M symptoms; 90+ nations)",
+    "sourceType": "meta",
+    "topics": [
+      "Gender Differences",
+      "Depression"
+    ],
+    "questions": [
+      {
+        "label": "Major Depression Diagnoses (Odds Ratio)",
+        "text": "Across nationally representative samples in over 90 nations, how much higher are female odds of a major depression diagnosis?",
+        "plainQ": "Worldwide, how much more likely are women than men to be diagnosed with major depression?",
+        "type": "meta",
+        "total": 65,
+        "quotes": [],
+        "meta": {
+          "verdict": "Nearly 2× Higher Odds in Females (OR = 1.95)",
+          "tone": "strong-agree",
+          "metric": "Odds Ratio (Female vs. Male)",
+          "logScale": true,
+          "noPlus": true,
+          "min": 0.8,
+          "max": 3.6,
+          "nullVal": 1,
+          "leftLabel": "Higher in Males",
+          "rightLabel": "Higher in Females",
+          "studies": "65 articles · N = 1,716,195 · 90+ nations",
+          "design": "Representative national-sample meta-analysis",
+          "plainSummary": "Across 1.72 million people in 90+ countries, females have nearly double the odds of a major depression diagnosis (OR = 1.95). The gap appears by age 12 (OR = 2.37), peaks at ages 13–15 (OR = 3.02), and then narrows to a steady adult level.",
+          "rows": [
+            {
+              "label": "Ages 13–15 peak",
+              "est": 3.02,
+              "dir": "bad"
+            },
+            {
+              "label": "Age 12 emergence",
+              "est": 2.37,
+              "dir": "bad"
+            },
+            {
+              "label": "Overall major depression diagnosis",
+              "est": 1.95,
+              "lo": 1.88,
+              "hi": 2.03,
+              "dir": "bad"
+            }
+          ]
+        }
+      },
+      {
+        "label": "Depressive Symptom Severity (Cohen's d)",
+        "text": "Across 95 representative national datasets, how large is the gender gap in continuous depression symptom scores?",
+        "plainQ": "On depression symptom questionnaires, how much higher do women score than men?",
+        "type": "meta",
+        "total": 95,
+        "quotes": [],
+        "meta": {
+          "verdict": "Small-to-Moderate Gap (d = 0.27)",
+          "tone": "agree",
+          "metric": "Cohen's d (+ = Female Higher)",
+          "min": -0.1,
+          "max": 0.6,
+          "nullVal": 0,
+          "leftLabel": "Higher in Males",
+          "rightLabel": "Higher in Females",
+          "studies": "95 articles · N = 1,922,064 · 90+ nations",
+          "design": "Representative national-sample meta-analysis",
+          "plainSummary": "For continuous depression symptom scores across 1.92 million people, females score higher overall (d = +0.27), peaking at age 16 (d = +0.47). Diagnosis gaps—but not symptom gaps—were larger in countries with higher gender equity.",
+          "rows": [
+            {
+              "label": "Age 16 symptom peak",
+              "est": 0.47,
+              "dir": "bad"
+            },
+            {
+              "label": "Overall depression symptoms",
+              "est": 0.27,
+              "lo": 0.26,
+              "hi": 0.29,
+              "dir": "bad"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Gender Differences in Narcissism and Its Facets: Meta-Analysis of 470,846 People",
+    "panel": "Psychiatry & Behavioral Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "date": "March 1, 2015",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25546498/",
+    "source": "Grijalva et al. (2015, Psychological Bulletin, PMID 25546498)",
+    "cohort": "355 studies (N = 470,846 participants)",
+    "sourceType": "meta",
+    "topics": [
+      "Gender Differences",
+      "Narcissism"
+    ],
+    "questions": [
+      {
+        "label": "Overall, Facet-Level & Vulnerable Narcissism",
+        "text": "Are men more narcissistic than women, and which specific facets drive the difference?",
+        "plainQ": "Do men score higher on narcissism than women, and which traits cause the gap?",
+        "type": "meta",
+        "total": 355,
+        "quotes": [],
+        "meta": {
+          "verdict": "Small Male Tilt Driven by Entitlement (d = 0.26)",
+          "tone": "agree",
+          "metric": "Cohen's d (+ = Male Higher)",
+          "min": -0.2,
+          "max": 0.45,
+          "nullVal": 0,
+          "leftLabel": "Higher in Women",
+          "rightLabel": "Higher in Men",
+          "studies": "355 studies · N = 470,846",
+          "design": "Meta-analysis + IRT bias check",
+          "plainSummary": "Men score modestly higher than women in overall narcissism (d = +0.26), and this gap stayed steady from 1990 to 2013. The difference comes from entitlement (+0.29) and leadership/authority (+0.20), whereas vanity/exhibitionism (+0.04) and vulnerable narcissism (-0.04) show almost no gender gap.",
+          "rows": [
+            {
+              "label": "Exploitative / Entitlement facet",
+              "est": 0.29,
+              "dir": "neutral"
+            },
+            {
+              "label": "Overall grandiose narcissism",
+              "est": 0.26,
+              "dir": "neutral"
+            },
+            {
+              "label": "Leadership / Authority facet",
+              "est": 0.2,
+              "dir": "neutral"
+            },
+            {
+              "label": "Grandiose / Exhibitionism facet",
+              "est": 0.04,
+              "dir": "null"
+            },
+            {
+              "label": "Vulnerable narcissism",
+              "est": -0.04,
+              "dir": "null"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Sex Differences in Impulsivity, Sensation Seeking, and Punishment Sensitivity",
+    "panel": "Psychiatry & Behavioral Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "date": "January 1, 2011",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21219058/",
+    "source": "Cross, Copping & Campbell (2011, Psychological Bulletin, PMID 21219058)",
+    "cohort": "277 studies (741 effect sizes)",
+    "sourceType": "meta",
+    "topics": [
+      "Gender Differences",
+      "Impulsivity"
+    ],
+    "questions": [
+      {
+        "label": "Reward Sensitivity, Punishment Sensitivity & Sensation Seeking",
+        "text": "Across 277 studies, which aspects of impulsivity and risk-taking actually show sex differences?",
+        "plainQ": "In what ways are men and women different on impulsivity, thrill-seeking, and fear of punishment?",
+        "type": "meta",
+        "total": 277,
+        "quotes": [],
+        "meta": {
+          "verdict": "Sensation Seeking & Punishment Sensitivity Split",
+          "tone": "agree",
+          "metric": "Cohen's d (+ = Male Higher)",
+          "min": -0.5,
+          "max": 0.55,
+          "nullVal": 0,
+          "leftLabel": "Higher in Women",
+          "rightLabel": "Higher in Men",
+          "studies": "277 studies · 741 effects",
+          "design": "Psychometric & behavioral meta-analysis",
+          "plainSummary": "Men score higher in sensation seeking (d = +0.41) and behavioral risk taking (+0.36), while women show stronger sensitivity to punishment (d = -0.33). The sexes show virtually no difference in reward sensitivity (+0.01), delay discounting, or executive function.",
+          "rows": [
+            {
+              "label": "Sensation seeking (questionnaires)",
+              "est": 0.41,
+              "dir": "neutral"
+            },
+            {
+              "label": "Behavioral risk-taking tasks",
+              "est": 0.36,
+              "dir": "neutral"
+            },
+            {
+              "label": "Effortful control deficits",
+              "est": 0.08,
+              "dir": "neutral"
+            },
+            {
+              "label": "Reward sensitivity",
+              "est": 0.01,
+              "dir": "null"
+            },
+            {
+              "label": "Punishment sensitivity",
+              "est": -0.33,
+              "dir": "neutral"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Gender Differences in Guilt, Shame, Pride, and Embarrassment",
+    "panel": "Psychiatry & Behavioral Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "date": "September 1, 2012",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22468881/",
+    "source": "Else-Quest et al. (2012, Psychological Bulletin, PMID 22468881)",
+    "cohort": "382 studies (697 effects, N = 236,304)",
+    "sourceType": "meta",
+    "topics": [
+      "Gender Differences",
+      "Emotions"
+    ],
+    "questions": [
+      {
+        "label": "Self-Conscious Moral Emotions",
+        "text": "Do women experience more guilt, shame, and embarrassment, and do men experience more pride?",
+        "plainQ": "Do women feel more guilt and shame than men, and do men feel more pride?",
+        "type": "meta",
+        "total": 382,
+        "quotes": [],
+        "meta": {
+          "verdict": "Small Guilt & Shame Gaps; Equal Pride",
+          "tone": "mixed",
+          "metric": "Cohen's d (+ = Male Higher)",
+          "min": -0.45,
+          "max": 0.25,
+          "nullVal": 0,
+          "leftLabel": "Higher in Women",
+          "rightLabel": "Higher in Men",
+          "studies": "382 studies · N = 236,304",
+          "design": "Meta-analysis",
+          "plainSummary": "Across 236,304 ratings, women report slightly more shame (d = -0.29) and guilt (d = -0.27) than men—effects limited mainly to White samples—while men and women are nearly identical in embarrassment (-0.08), authentic pride (-0.01), and hubristic pride (+0.09).",
+          "rows": [
+            {
+              "label": "Hubristic pride",
+              "est": 0.09,
+              "dir": "neutral"
+            },
+            {
+              "label": "Authentic pride",
+              "est": -0.01,
+              "dir": "null"
+            },
+            {
+              "label": "Embarrassment",
+              "est": -0.08,
+              "dir": "null"
+            },
+            {
+              "label": "Guilt",
+              "est": -0.27,
+              "dir": "neutral"
+            },
+            {
+              "label": "Shame",
+              "est": -0.29,
+              "dir": "neutral"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Gender Differences in Childhood Temperament (Ages 3 Months to 13 Years)",
+    "panel": "Parenting & Child Development Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "date": "January 1, 2006",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16435957/",
+    "source": "Else-Quest et al. (2006, Psychological Bulletin, PMID 16435957)",
+    "cohort": "35 temperament dimensions (children ages 3 mo to 13 yrs)",
+    "sourceType": "meta",
+    "topics": [
+      "Gender Differences",
+      "Child Temperament"
+    ],
+    "questions": [
+      {
+        "label": "Effortful Control vs. Surgency Dimensions",
+        "text": "How much do boys and girls differ in early-childhood self-control, activity level, and thrill-seeking?",
+        "plainQ": "Do boys and girls show different temperament traits like self-control and activity level?",
+        "type": "meta",
+        "total": 35,
+        "quotes": [],
+        "meta": {
+          "verdict": "Girls Higher in Control; Boys Higher in Activity",
+          "tone": "agree",
+          "metric": "Cohen's d (+ = Boys Higher)",
+          "min": -0.55,
+          "max": 0.5,
+          "nullVal": 0,
+          "leftLabel": "Higher in Girls",
+          "rightLabel": "Higher in Boys",
+          "studies": "35 dimensions · 3 core factors",
+          "design": "Developmental meta-analysis",
+          "plainSummary": "From infancy through age 13, girls score higher on effortful control—especially inhibitory control (d = -0.41) and perceptual sensitivity (-0.38)—while boys score higher on surgency traits like activity level (+0.33) and high-intensity pleasure (+0.30). Negative emotionality shows almost no gender gap.",
+          "rows": [
+            {
+              "label": "Activity level",
+              "est": 0.33,
+              "dir": "neutral"
+            },
+            {
+              "label": "High-intensity pleasure",
+              "est": 0.3,
+              "dir": "neutral"
+            },
+            {
+              "label": "Perceptual sensitivity",
+              "est": -0.38,
+              "dir": "neutral"
+            },
+            {
+              "label": "Inhibitory control",
+              "est": -0.41,
+              "dir": "neutral"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Gender Differences in Emotion Expression From Infancy Through Adolescence",
+    "panel": "Parenting & Child Development Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "date": "July 1, 2013",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23231534/",
+    "source": "Chaplin & Aldao (2013, Psychological Bulletin, PMID 23231534)",
+    "cohort": "166 studies (555 effects, N = 21,709 children)",
+    "sourceType": "meta",
+    "topics": [
+      "Gender Differences",
+      "Child Emotions"
+    ],
+    "questions": [
+      {
+        "label": "Positive, Internalizing & Externalizing Emotions by Age",
+        "text": "How much do boys and girls differ in expressing happiness, sadness, and anger from infancy through adolescence?",
+        "plainQ": "Do boys and girls express different emotions as they grow from babies to teenagers?",
+        "type": "meta",
+        "total": 166,
+        "quotes": [],
+        "meta": {
+          "verdict": "Tiny Overall Gaps (|g| ≤ 0.10) That Shift With Age",
+          "tone": "mixed",
+          "metric": "Hedges' g (+ = Boys Higher)",
+          "min": -0.4,
+          "max": 0.3,
+          "nullVal": 0,
+          "leftLabel": "Higher in Girls",
+          "rightLabel": "Higher in Boys",
+          "studies": "166 studies · 555 effects · N = 21,709",
+          "design": "Developmental meta-analysis",
+          "plainSummary": "Overall gender differences in children's emotion expression are tiny (|g| = 0.08 to 0.10), but shift with age and social setting. Boys express slightly more anger in early and middle childhood (+0.13 to +0.17), yet adolescent girls express more positive (-0.28) and externalizing (-0.27) emotions.",
+          "rows": [
+            {
+              "label": "Externalizing emotions — toddler/preschool",
+              "est": 0.17,
+              "dir": "neutral"
+            },
+            {
+              "label": "Externalizing emotions — middle childhood",
+              "est": 0.13,
+              "dir": "neutral"
+            },
+            {
+              "label": "Externalizing emotions — overall",
+              "est": 0.09,
+              "dir": "neutral"
+            },
+            {
+              "label": "Positive emotions — overall",
+              "est": -0.08,
+              "dir": "neutral"
+            },
+            {
+              "label": "Internalizing emotions (sadness/anxiety) — overall",
+              "est": -0.1,
+              "dir": "neutral"
+            },
+            {
+              "label": "Positive emotions — middle childhood",
+              "est": -0.2,
+              "dir": "neutral"
+            },
+            {
+              "label": "Externalizing emotions — adolescence",
+              "est": -0.27,
+              "dir": "neutral"
+            },
+            {
+              "label": "Positive emotions — adolescence",
+              "est": -0.28,
+              "dir": "neutral"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Gender Differences in Global Self-Esteem: Meta-Analysis & National Datasets",
+    "panel": "Psychiatry & Behavioral Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "date": "July 1, 1999",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10414226/",
+    "source": "Kling et al. (1999, Psychological Bulletin, PMID 10414226)",
+    "cohort": "216 effect sizes (N = 97,121) + 3 NCES datasets (N ≈ 48,000)",
+    "sourceType": "meta",
+    "topics": [
+      "Gender Differences",
+      "Self-Esteem"
+    ],
+    "questions": [
+      {
+        "label": "Global Self-Esteem Gap Overall & Peak Age",
+        "text": "Do males score higher than females on global self-esteem, and when is the difference largest?",
+        "plainQ": "Do men report higher self-esteem than women, and at what age is the gap biggest?",
+        "type": "meta",
+        "total": 216,
+        "quotes": [],
+        "meta": {
+          "verdict": "Small Male Advantage (d = 0.21)",
+          "tone": "agree",
+          "metric": "Cohen's d (+ = Male Higher)",
+          "min": -0.1,
+          "max": 0.45,
+          "nullVal": 0,
+          "leftLabel": "Higher in Females",
+          "rightLabel": "Higher in Males",
+          "studies": "216 effects · N = 97,121 (+48,000 NCES)",
+          "design": "Meta-analysis + national survey replication",
+          "plainSummary": "Across 97,121 participants, males score slightly higher than females on global self-esteem (d = +0.21). The gap peaks in late adolescence (d = +0.33) and replicates across three U.S. national NCES datasets (d = +0.04 to +0.24).",
+          "rows": [
+            {
+              "label": "Late adolescence peak",
+              "est": 0.33,
+              "dir": "neutral"
+            },
+            {
+              "label": "Overall meta-analysis (216 effects)",
+              "est": 0.21,
+              "dir": "neutral"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Sex Differences in Visual-Spatial Working Memory Across the Lifespan",
+    "panel": "Psychiatry & Behavioral Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "date": "April 1, 2017",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27357955/",
+    "source": "Voyer, Voyer & Saint-Aubin (2017, Psychonomic Bulletin & Review, PMID 27357955)",
+    "cohort": "98 samples (180 effect sizes, ages 3–86)",
+    "sourceType": "meta",
+    "topics": [
+      "Gender Differences",
+      "Spatial Working Memory"
+    ],
+    "questions": [
+      {
+        "label": "Overall Visual-Spatial Working Memory",
+        "text": "Is there a sex difference in visual-spatial working memory across ages 3 to 86, and when does it emerge?",
+        "plainQ": "Do men and women differ in short-term memory for shapes and locations?",
+        "type": "meta",
+        "total": 98,
+        "quotes": [],
+        "meta": {
+          "verdict": "Small Male Advantage (d = 0.155)",
+          "tone": "agree",
+          "metric": "Cohen's d (+ = Male Higher)",
+          "min": -0.1,
+          "max": 0.35,
+          "nullVal": 0,
+          "leftLabel": "Higher in Females",
+          "rightLabel": "Higher in Males",
+          "studies": "98 samples · 180 effects · ages 3–86",
+          "design": "Multilevel meta-analysis",
+          "plainSummary": "Males hold a small overall edge on visual-spatial working memory tests (d = +0.155), which first appears in the 13–17 age group. Memory-for-location tasks are the key exception, where females outperform males.",
+          "rows": [
+            {
+              "label": "Overall visual-spatial working memory",
+              "est": 0.155,
+              "lo": 0.087,
+              "hi": 0.223,
+              "dir": "neutral"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Heritability of Personality Traits: Twin vs. Family & Adoption Studies",
+    "panel": "Psychiatry & Behavioral Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "date": "July 1, 2015",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25961374/",
+    "source": "Vukasović & Bratko (2015, Psychological Bulletin, PMID 25961374)",
+    "cohort": "62 independent samples (N > 100,000 participants)",
+    "sourceType": "meta",
+    "topics": [
+      "Personality",
+      "Heritability"
+    ],
+    "questions": [
+      {
+        "label": "Share of Personality Variance Due to Genetics",
+        "text": "How much of individual personality differences comes from genetics versus environment, and does study design shift the estimate?",
+        "plainQ": "How much of your personality comes from genes versus life experience?",
+        "type": "meta",
+        "total": 62,
+        "quotes": [],
+        "meta": {
+          "verdict": "40% Genetic, 60% Environmental",
+          "tone": "strong-agree",
+          "metric": "Genetic Share of Variance",
+          "fmt": "pct",
+          "noPlus": true,
+          "min": 0,
+          "max": 65,
+          "nullVal": 0,
+          "nullLabel": "0% (All Env.)",
+          "leftLabel": "0% Genetic",
+          "rightLabel": "65% Genetic",
+          "studies": "62 independent effects · N > 100,000",
+          "design": "Random-effects behavior-genetic meta-analysis",
+          "pubBias": "Unaltered after correction",
+          "plainSummary": "Across more than 100,000 people, genetics accounts for 40% of individual differences in personality and environment accounts for 60%. Study design matters: twin studies estimate 47% heritability while family and adoption studies estimate 22%, with no difference by gender or personality model.",
+          "rows": [
+            {
+              "label": "Twin studies",
+              "est": 47,
+              "dir": "neutral"
+            },
+            {
+              "label": "Overall personality heritability",
+              "est": 40,
+              "dir": "neutral"
+            },
+            {
+              "label": "Family and adoption studies",
+              "est": 22,
+              "dir": "neutral"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Rank-Order Stability of Personality Traits From Childhood to Age 70",
+    "panel": "Psychiatry & Behavioral Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "date": "January 1, 2000",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10668348/",
+    "source": "Roberts & DelVecchio (2000, Psychological Bulletin, PMID 10668348)",
+    "cohort": "152 longitudinal studies (3,217 test-retest correlations)",
+    "sourceType": "meta",
+    "topics": [
+      "Personality",
+      "Lifespan Stability"
+    ],
+    "questions": [
+      {
+        "label": "Test-Retest Stability Across Standardized 6.7-Year Windows",
+        "text": "How stable is a person’s ranking on personality traits from childhood to old age across 152 longitudinal studies?",
+        "plainQ": "At what age does your personality settle down and become stable?",
+        "type": "meta",
+        "total": 152,
+        "quotes": [],
+        "meta": {
+          "verdict": "Rises From 0.31 to 0.74 Plateau",
+          "tone": "strong-agree",
+          "metric": "Test-Retest r (6.7-Yr Interval)",
+          "noPlus": true,
+          "min": 0,
+          "max": 0.9,
+          "nullVal": 0,
+          "nullLabel": "0 (No Stability)",
+          "leftLabel": "Low Stability",
+          "rightLabel": "High Stability",
+          "studies": "152 longitudinal studies · 3,217 correlations",
+          "design": "Longitudinal meta-analysis",
+          "plainSummary": "Personality rank-order stability climbs steadily with age across a standardized 6.7-year window: from r = 0.31 in childhood to 0.54 in college, 0.64 at age 30, and peaking around 0.74 between ages 50 and 70. Even in midlife, personality never fully locks in at 1.0.",
+          "rows": [
+            {
+              "label": "Ages 50–70 plateau",
+              "est": 0.74,
+              "dir": "good"
+            },
+            {
+              "label": "Age 30",
+              "est": 0.64,
+              "dir": "good"
+            },
+            {
+              "label": "College years",
+              "est": 0.54,
+              "dir": "good"
+            },
+            {
+              "label": "Childhood",
+              "est": 0.31,
+              "dir": "neutral"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Can Therapy Change Personality Traits? Meta-Analysis of 207 Intervention Studies",
+    "panel": "Psychiatry & Behavioral Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "date": "February 1, 2017",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28054797/",
+    "source": "Roberts et al. (2017, Psychological Bulletin, PMID 28054797)",
+    "cohort": "207 intervention studies (mean 24 weeks)",
+    "sourceType": "meta",
+    "consensusShift": true,
+    "topics": [
+      "Personality",
+      "Psychotherapy"
+    ],
+    "questions": [
+      {
+        "label": "Mean Personality Trait Change After Intervention",
+        "text": "Do clinical and nonclinical interventions produce measurable, lasting changes in personality traits?",
+        "plainQ": "Can therapy actually change a person’s basic personality traits?",
+        "type": "meta",
+        "total": 207,
+        "quotes": [],
+        "meta": {
+          "verdict": "Lasting Trait Shift (d = 0.37)",
+          "tone": "strong-agree",
+          "metric": "Cohen's d Change",
+          "min": -0.1,
+          "max": 0.6,
+          "nullVal": 0,
+          "leftLabel": "No Change",
+          "rightLabel": "Positive Trait Shift",
+          "studies": "207 studies · mean 24 weeks",
+          "design": "Clinical & experimental meta-analysis",
+          "plainSummary": "Contrary to the old view that adult personality cannot be changed deliberately, clinical and nonclinical interventions shift personality traits by d = +0.37 over an average of 24 weeks and persist in follow-ups. Emotional stability changes most, followed by extraversion, regardless of therapy school.",
+          "rows": [
+            {
+              "label": "Overall personality trait change after intervention (~24 weeks)",
+              "est": 0.37,
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Big Personality Traits Linked to Anxiety, Depressive, and Substance Use Disorders",
+    "panel": "Psychiatry & Behavioral Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "date": "September 1, 2010",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20804236/",
+    "source": "Kotov et al. (2010, Psychological Bulletin, PMID 20804236)",
+    "cohort": "175 studies (851 effects; 66 meta-analyses)",
+    "sourceType": "meta",
+    "topics": [
+      "Personality",
+      "Mental Disorders"
+    ],
+    "questions": [
+      {
+        "label": "Trait Differences Between Clinical Disorders and Controls",
+        "text": "Across 175 studies, how strongly do major personality traits separate adults with anxiety, depression, and substance use disorders from controls?",
+        "plainQ": "Which personality traits are most strongly linked to depression, anxiety, and addiction?",
+        "type": "meta",
+        "total": 175,
+        "quotes": [],
+        "meta": {
+          "verdict": "Massive Neuroticism Link (d = +1.65)",
+          "tone": "strong-agree",
+          "metric": "Cohen's d (Patients vs. Controls)",
+          "min": -1.8,
+          "max": 2,
+          "nullVal": 0,
+          "leftLabel": "Lower in Disorders",
+          "rightLabel": "Higher in Disorders",
+          "studies": "175 studies · 851 effects · 66 meta-analyses",
+          "design": "Meta-analysis",
+          "plainSummary": "Common mental disorders share huge personality links: patients average d = +1.65 higher in neuroticism and d = -1.01 lower in conscientiousness. Low extraversion strongly marks dysthymia (-1.47) and social phobia (-1.31), while substance disorders show high disinhibition (+0.72).",
+          "rows": [
+            {
+              "label": "Neuroticism across all disorders",
+              "est": 1.65,
+              "dir": "bad"
+            },
+            {
+              "label": "Disinhibition in substance use disorders",
+              "est": 0.72,
+              "dir": "bad"
+            },
+            {
+              "label": "Conscientiousness across all disorders",
+              "est": -1.01,
+              "dir": "bad"
+            },
+            {
+              "label": "Extraversion in social phobia",
+              "est": -1.31,
+              "dir": "bad"
+            },
+            {
+              "label": "Extraversion in dysthymic disorder",
+              "est": -1.47,
+              "dir": "bad"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Big Five Personality Traits and All-Cause Mortality: Individual-Participant Meta-Analysis",
+    "panel": "Clinical & Medical Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "date": "September 1, 2013",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23911610/",
+    "source": "Jokela et al. (2013, American Journal of Epidemiology, PMID 23911610)",
+    "cohort": "7 cohorts (76,150 adults; 3,947 deaths; 444,770 person-years)",
+    "sourceType": "meta",
+    "topics": [
+      "Personality",
+      "Mortality"
+    ],
+    "questions": [
+      {
+        "label": "All-Cause Mortality Hazard Ratio (Low Conscientiousness)",
+        "text": "Across 7 national cohorts (76,150 adults; 3,947 deaths), which Big Five personality trait predicts death from all causes?",
+        "plainQ": "Out of the Big Five personality traits, which one predicts a higher risk of dying early?",
+        "type": "meta",
+        "total": 7,
+        "quotes": [],
+        "meta": {
+          "verdict": "Only Low Conscientiousness Predicts Death (HR = 1.37)",
+          "tone": "agree",
+          "metric": "Hazard Ratio (95% CI)",
+          "logScale": true,
+          "noPlus": true,
+          "min": 0.7,
+          "max": 1.9,
+          "nullVal": 1,
+          "leftLabel": "Lower Mortality",
+          "rightLabel": "Higher Mortality",
+          "studies": "7 cohorts · N = 76,150 · 3,947 deaths",
+          "design": "Individual-participant meta-analysis",
+          "plainSummary": "Pooling 76,150 adults across seven national cohorts (3,947 deaths), low conscientiousness was the ONLY Big Five trait linked to all-cause death risk: people in the lowest third had 37% higher mortality (HR = 1.37), even after adjusting for health behaviors, marriage, and education.",
+          "rows": [
+            {
+              "label": "Lowest vs. top 2 tertiles of Conscientiousness",
+              "est": 1.37,
+              "lo": 1.18,
+              "hi": 1.58,
+              "dir": "bad"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Do Conscientious Individuals Live Longer? Meta-Analysis of 20 Samples",
+    "panel": "Clinical & Medical Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "date": "September 1, 2008",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18823176/",
+    "source": "Kern & Friedman (2008, Health Psychology, PMID 18823176)",
+    "cohort": "20 independent samples",
+    "sourceType": "meta",
+    "topics": [
+      "Personality",
+      "Longevity"
+    ],
+    "questions": [
+      {
+        "label": "Conscientiousness Correlation With Longevity",
+        "text": "Across 20 independent samples, how strongly does conscientiousness correlate with living longer?",
+        "plainQ": "Do more organized and self-disciplined people live longer?",
+        "type": "meta",
+        "total": 20,
+        "quotes": [],
+        "meta": {
+          "verdict": "Significant Longevity Link (r = +0.11)",
+          "tone": "agree",
+          "metric": "Correlation r (95% CI)",
+          "min": -0.05,
+          "max": 0.25,
+          "nullVal": 0,
+          "leftLabel": "Shorter Life",
+          "rightLabel": "Longer Life",
+          "studies": "20 independent samples",
+          "design": "Random-effects meta-analysis",
+          "plainSummary": "Across 20 independent samples, higher conscientiousness reliably predicts longer survival (r = +0.11, 95% CI [0.05, 0.17]). The strongest longevity links come from the achievement (persistent, industrious) and order (organized, disciplined) facets.",
+          "rows": [
+            {
+              "label": "Conscientiousness and longevity / survival",
+              "est": 0.11,
+              "lo": 0.05,
+              "hi": 0.17,
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Big Five Personality Traits and Incident Dementia Risk: Meta-Analysis",
+    "panel": "Clinical & Medical Meta-Analyses",
+    "discipline": "Medicine, Health & Nutrition",
+    "date": "May 1, 2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33561581/",
+    "source": "Aschwanden et al. (2021, Ageing Research Reviews, PMID 33561581)",
+    "cohort": "8–12 prospective cohorts (N = 30,036–33,054)",
+    "sourceType": "meta",
+    "topics": [
+      "Personality",
+      "Dementia Risk"
+    ],
+    "questions": [
+      {
+        "label": "Prospective Dementia Hazard Ratios by Big Five Trait",
+        "text": "Across 8 to 12 prospective cohorts (over 30,000 adults), which personality traits predict future dementia risk?",
+        "plainQ": "Are any Big Five personality traits linked to a higher or lower risk of dementia later in life?",
+        "type": "meta",
+        "total": 12,
+        "quotes": [],
+        "meta": {
+          "verdict": "Neuroticism Raises (1.24) & Conscientiousness Cuts (0.77) Risk",
+          "tone": "strong-agree",
+          "metric": "Hazard Ratio (95% CI)",
+          "logScale": true,
+          "noPlus": true,
+          "min": 0.65,
+          "max": 1.45,
+          "nullVal": 1,
+          "leftLabel": "Lower Dementia Risk",
+          "rightLabel": "Higher Dementia Risk",
+          "studies": "8–12 cohorts · N = 30,036–33,054",
+          "design": "Prospective cohort meta-analysis",
+          "pubBias": "None detected",
+          "plainSummary": "Across more than 30,000 tracked adults, higher neuroticism predicts 24% higher dementia risk (HR = 1.24) and higher conscientiousness predicts 23% lower risk (HR = 0.77), even after controlling for depression. Smaller links for extraversion, openness, and agreeableness vanish in fully adjusted models.",
+          "rows": [
+            {
+              "label": "Higher Neuroticism",
+              "est": 1.24,
+              "lo": 1.17,
+              "hi": 1.31,
+              "dir": "bad"
+            },
+            {
+              "label": "Higher Extraversion",
+              "est": 0.92,
+              "lo": 0.86,
+              "hi": 0.97,
+              "dir": "neutral"
+            },
+            {
+              "label": "Higher Openness",
+              "est": 0.91,
+              "lo": 0.86,
+              "hi": 0.96,
+              "dir": "neutral"
+            },
+            {
+              "label": "Higher Agreeableness",
+              "est": 0.9,
+              "lo": 0.83,
+              "hi": 0.98,
+              "dir": "neutral"
+            },
+            {
+              "label": "Higher Conscientiousness",
+              "est": 0.77,
+              "lo": 0.73,
+              "hi": 0.81,
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "The Link Between Narcissism, Provocation, Aggression, and Violence",
+    "panel": "Psychiatry & Behavioral Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "date": "May 1, 2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34292012/",
+    "source": "Kjærvik & Bushman (2021, Psychological Bulletin, PMID 34292012)",
+    "cohort": "437 independent studies (N = 123,043 participants)",
+    "sourceType": "meta",
+    "topics": [
+      "Personality",
+      "Narcissism & Aggression"
+    ],
+    "questions": [
+      {
+        "label": "Narcissism Correlations With Aggression & Violence",
+        "text": "Across 437 studies (N = 123,043), how strongly is narcissism tied to aggression and violence—with and without provocation?",
+        "plainQ": "Are narcissistic people more aggressive, especially when someone provokes them?",
+        "type": "meta",
+        "total": 437,
+        "quotes": [],
+        "meta": {
+          "verdict": "Consistent Link (r = 0.26), Stronger Under Provocation",
+          "tone": "strong-agree",
+          "metric": "Correlation r (95% CI)",
+          "min": -0.05,
+          "max": 0.45,
+          "nullVal": 0,
+          "leftLabel": "Less Aggression",
+          "rightLabel": "More Aggression",
+          "studies": "437 studies · N = 123,043",
+          "design": "Meta-analysis",
+          "pubBias": "Robust to publication bias",
+          "plainSummary": "Across 437 studies and 123,043 people, narcissism correlates reliably with aggression (r = +0.26) and violence (r = +0.23) across genders, ages, and cultures. Provocation more than doubles the correlation (r = +0.29 vs. +0.12 unprovoked), confirming 'thin-skinned' reactivity.",
+          "rows": [
+            {
+              "label": "Aggression under provocation",
+              "est": 0.29,
+              "lo": 0.23,
+              "hi": 0.36,
+              "dir": "bad"
+            },
+            {
+              "label": "Overall aggression",
+              "est": 0.26,
+              "lo": 0.24,
+              "hi": 0.28,
+              "dir": "bad"
+            },
+            {
+              "label": "Violence",
+              "est": 0.23,
+              "lo": 0.18,
+              "hi": 0.27,
+              "dir": "bad"
+            },
+            {
+              "label": "Aggression without provocation",
+              "est": 0.12,
+              "lo": 0.05,
+              "hi": 0.18,
+              "dir": "bad"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Big Five Personality Traits and Leadership Emergence & Effectiveness",
+    "panel": "Management, Work & Finance Meta-Analyses",
+    "discipline": "Business, Finance & Accounting",
+    "date": "August 1, 2002",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12184579/",
+    "source": "Judge et al. (2002, Journal of Applied Psychology, PMID 12184579)",
+    "cohort": "73 samples (222 correlations)",
+    "sourceType": "meta",
+    "topics": [
+      "Personality",
+      "Leadership"
+    ],
+    "questions": [
+      {
+        "label": "Big Five Correlations With Leadership",
+        "text": "Across 73 independent samples, which Big Five personality traits most strongly predict who becomes a leader and who leads effectively?",
+        "plainQ": "Which personality traits predict becoming an effective leader?",
+        "type": "meta",
+        "total": 73,
+        "quotes": [],
+        "meta": {
+          "verdict": "Extraversion #1 (0.31); Big Five R = 0.48",
+          "tone": "strong-agree",
+          "metric": "Correlation (ρ / R)",
+          "min": -0.35,
+          "max": 0.55,
+          "nullVal": 0,
+          "leftLabel": "Negative Link",
+          "rightLabel": "Positive Link",
+          "studies": "73 samples · 222 correlations",
+          "design": "Meta-analysis",
+          "plainSummary": "Together, the Big Five traits correlate strongly with leadership (multiple R = 0.48). Extraversion is the single strongest and most consistent predictor (+0.31), followed by conscientiousness (+0.28), openness (+0.24), and low neuroticism (-0.24), while agreeableness has only a tiny link (+0.08).",
+          "rows": [
+            {
+              "label": "Big Five combined multiple R",
+              "est": 0.48,
+              "dir": "good",
+              "valText": "R = 0.48"
+            },
+            {
+              "label": "Extraversion",
+              "est": 0.31,
+              "dir": "good"
+            },
+            {
+              "label": "Conscientiousness",
+              "est": 0.28,
+              "dir": "good"
+            },
+            {
+              "label": "Openness to Experience",
+              "est": 0.24,
+              "dir": "good"
+            },
+            {
+              "label": "Agreeableness",
+              "est": 0.08,
+              "dir": "neutral"
+            },
+            {
+              "label": "Neuroticism",
+              "est": -0.24,
+              "dir": "bad"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Five-Factor Model of Personality and Overall Job Satisfaction",
+    "panel": "Management, Work & Finance Meta-Analyses",
+    "discipline": "Business, Finance & Accounting",
+    "date": "June 1, 2002",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12090610/",
+    "source": "Judge, Heller & Mount (2002, Journal of Applied Psychology, PMID 12090610)",
+    "cohort": "163 independent samples (334 correlations)",
+    "sourceType": "meta",
+    "topics": [
+      "Personality",
+      "Job Satisfaction"
+    ],
+    "questions": [
+      {
+        "label": "True-Score Correlations With Job Satisfaction",
+        "text": "Across 163 independent samples, how strongly do Big Five personality traits predict overall job satisfaction?",
+        "plainQ": "Which personality traits are linked to being happier at work?",
+        "type": "meta",
+        "total": 163,
+        "quotes": [],
+        "meta": {
+          "verdict": "Big Five Multiple R = 0.41",
+          "tone": "strong-agree",
+          "metric": "True-Score Correlation (ρ / R)",
+          "min": -0.4,
+          "max": 0.5,
+          "nullVal": 0,
+          "leftLabel": "Lower Satisfaction",
+          "rightLabel": "Higher Satisfaction",
+          "studies": "163 samples · 334 correlations",
+          "design": "Psychometric meta-analysis",
+          "plainSummary": "Personality explains a substantial share of job satisfaction across 163 samples (multiple R = 0.41). Low neuroticism (-0.29), high conscientiousness (+0.26), and high extraversion (+0.25) are the main drivers, while openness to experience shows near-zero effect (+0.02).",
+          "rows": [
+            {
+              "label": "Big Five combined multiple R",
+              "est": 0.41,
+              "dir": "good",
+              "valText": "R = 0.41"
+            },
+            {
+              "label": "Conscientiousness",
+              "est": 0.26,
+              "dir": "good"
+            },
+            {
+              "label": "Extraversion",
+              "est": 0.25,
+              "dir": "good"
+            },
+            {
+              "label": "Agreeableness",
+              "est": 0.17,
+              "dir": "good"
+            },
+            {
+              "label": "Openness to Experience",
+              "est": 0.02,
+              "dir": "null"
+            },
+            {
+              "label": "Neuroticism",
+              "est": -0.29,
+              "dir": "bad"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Development of Self-Esteem From Age 4 to 94: Longitudinal Meta-Analysis",
+    "panel": "Psychiatry & Behavioral Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "date": "October 1, 2018",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30010349/",
+    "source": "Orth, Erol & Luciano (2018, Psychological Bulletin, PMID 30010349)",
+    "cohort": "331 longitudinal samples (N = 164,868 participants)",
+    "sourceType": "meta",
+    "topics": [
+      "Personality",
+      "Self-Esteem Trajectory"
+    ],
+    "questions": [
+      {
+        "label": "Cumulative Self-Esteem Change Relative to Age 4",
+        "text": "How does average self-esteem rise and fall across the human lifespan from age 4 to age 94?",
+        "plainQ": "How does self-esteem change across your entire life, from childhood to old age?",
+        "type": "meta",
+        "total": 331,
+        "quotes": [],
+        "meta": {
+          "verdict": "Peaks at Ages 60–70 (d = +1.30)",
+          "tone": "strong-agree",
+          "metric": "Cumulative Change (d vs. Age 4)",
+          "min": 0,
+          "max": 1.5,
+          "nullVal": 0,
+          "nullLabel": "Age 4 Baseline",
+          "leftLabel": "Age 4 Baseline",
+          "rightLabel": "Higher Self-Esteem",
+          "studies": "331 longitudinal samples · N = 164,868",
+          "design": "Longitudinal meta-analysis",
+          "plainSummary": "Across 164,868 tracked people, average self-esteem climbs from age 4 to 11 (+0.34), pauses during ages 11–15, jumps sharply to age 30 (+1.05), peaks at ages 60–70 (+1.30), and declines slightly by age 90 (+1.15) and more steeply by age 94 (+0.76). This arc holds across gender, country, and birth cohort.",
+          "rows": [
+            {
+              "label": "Age 60–70 peak",
+              "est": 1.3,
+              "dir": "good"
+            },
+            {
+              "label": "Age 90",
+              "est": 1.15,
+              "dir": "good"
+            },
+            {
+              "label": "Age 30",
+              "est": 1.05,
+              "dir": "good"
+            },
+            {
+              "label": "Age 94",
+              "est": 0.76,
+              "dir": "neutral"
+            },
+            {
+              "label": "Age 11 (flat 11–15)",
+              "est": 0.34,
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Extraversion Advantages at Work: Second-Order Synthesis of 97 Meta-Analyses",
+    "panel": "Management, Work & Finance Meta-Analyses",
+    "discipline": "Business, Finance & Accounting",
+    "date": "December 1, 2019",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31120263/",
+    "source": "Wilmot et al. (2019, Journal of Applied Psychology, PMID 31120263)",
+    "cohort": "97 meta-analyses (165 work variables)",
+    "sourceType": "meta",
+    "topics": [
+      "Personality",
+      "Extraversion at Work"
+    ],
+    "questions": [
+      {
+        "label": "Grand Mean Effect Across 165 Work Outcomes",
+        "text": "Across 97 published meta-analyses, how consistently does extraversion confer an advantage across career and workplace outcomes?",
+        "plainQ": "Do extroverts have an overall advantage at work and in their careers?",
+        "type": "meta",
+        "total": 97,
+        "quotes": [],
+        "meta": {
+          "verdict": "Small Persistent Edge (ρ̄ = +0.14; 90% Positive)",
+          "tone": "agree",
+          "metric": "Grand Mean True Correlation (ρ̄)",
+          "min": -0.05,
+          "max": 0.35,
+          "nullVal": 0,
+          "leftLabel": "Disadvantage",
+          "rightLabel": "Work Advantage",
+          "studies": "97 meta-analyses · 165 work outcomes",
+          "design": "Second-order meta-analysis",
+          "plainSummary": "Across 97 meta-analyses covering 165 career and job outcomes, extraversion points in a desirable direction 90% of the time with a small persistent average effect (ρ̄ = +0.14). Positive emotion drives most benefits, sociability adds little on its own, and sensation seeking is mostly unhelpful.",
+          "rows": [
+            {
+              "label": "Grand mean across 165 work variables",
+              "est": 0.14,
+              "dir": "good",
+              "valText": "ρ̄ = +0.14 (90% desirable)"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "How Replicable Are Personality–Life Outcome Links? The LOOPR Project",
+    "panel": "Replicability & Metascience Audits",
+    "discipline": "Psychology & Behavioral Science",
+    "date": "May 1, 2019",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30950321/",
+    "source": "Soto (2019, Psychological Science — LOOPR Project, PMID 30950321)",
+    "cohort": "78 preregistered replications (median N = 1,504 each)",
+    "sourceType": "meta",
+    "topics": [
+      "Personality",
+      "Replicability"
+    ],
+    "questions": [
+      {
+        "label": "Replication Rate & Relative Effect Size",
+        "text": "When 78 published Big Five personality–life outcome associations are independently replicated with high statistical power, how many replicate?",
+        "plainQ": "When researchers re-test famous personality findings with large samples, how many hold up?",
+        "type": "meta",
+        "total": 78,
+        "quotes": [],
+        "meta": {
+          "verdict": "87% Replicated (77% of Original Effect Size)",
+          "tone": "strong-agree",
+          "metric": "Replication Rate / Strength",
+          "fmt": "pct",
+          "noPlus": true,
+          "min": 0,
+          "max": 100,
+          "nullVal": 50,
+          "nullLabel": "50%",
+          "leftLabel": "0%",
+          "rightLabel": "100%",
+          "studies": "78 preregistered replications · median N = 1,504",
+          "design": "Preregistered high-powered replication project",
+          "plainSummary": "In 78 preregistered high-powered replications (median N = 1,504), 87% of published Big Five personality–life outcome links replicated in the expected direction. Replicated effects averaged 77% as strong as the original published estimates—far more reliable than many social-psychology findings.",
+          "rows": [
+            {
+              "label": "Significant replications in expected direction",
+              "est": 87,
+              "dir": "good"
+            },
+            {
+              "label": "Typical replication effect size vs. original",
+              "est": 77,
+              "dir": "good"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Egos Inflating Over Time: Cross-Temporal Meta-Analysis of College Narcissism (1979–2006)",
+    "panel": "Psychiatry & Behavioral Meta-Analyses",
+    "discipline": "Psychology & Behavioral Science",
+    "date": "July 1, 2008",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18507710/",
+    "source": "Twenge et al. (2008, Journal of Personality, PMID 18507710)",
+    "cohort": "85 U.S. college samples (1979–2006, N = 16,475)",
+    "sourceType": "meta",
+    "topics": [
+      "Personality",
+      "Generational Narcissism"
+    ],
+    "questions": [
+      {
+        "label": "Generational Shift in Narcissistic Personality Inventory Scores",
+        "text": "Did average narcissism scores among American college students increase between 1979 and 2006?",
+        "plainQ": "Did U.S. college students become more narcissistic between 1979 and 2006?",
+        "type": "meta",
+        "total": 85,
+        "quotes": [],
+        "meta": {
+          "verdict": "Rose +0.33 SD Since 1982 (β = 0.53)",
+          "tone": "agree",
+          "metric": "Generational Shift (d / β)",
+          "min": -0.1,
+          "max": 0.7,
+          "nullVal": 0,
+          "leftLabel": "Decline",
+          "rightLabel": "Increase Over Time",
+          "studies": "85 samples · N = 16,475 · 1979–2006",
+          "design": "Cross-temporal meta-analysis",
+          "plainSummary": "Across 85 samples of 16,475 American college students tested between 1979 and 2006, Narcissistic Personality Inventory scores rose by 0.33 standard deviations (β = +0.53). By 2006, nearly two-thirds of students scored above the 1979–1985 average—a 30% increase.",
+          "rows": [
+            {
+              "label": "Year-to-narcissism correlation (weighted)",
+              "est": 0.53,
+              "dir": "neutral",
+              "valText": "β = +0.53 (p < .001)"
+            },
+            {
+              "label": "Mean NPI increase from 1982 to 2006",
+              "est": 0.33,
+              "dir": "neutral",
+              "valText": "d = +0.33 SD (+30% above mean)"
+            }
+          ]
+        }
+      }
+    ]
   }
 ]
