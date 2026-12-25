@@ -295,6 +295,12 @@ PANEL_COHORTS = {
     'Federal Judges (FJC Civil Trials & Rule 11)': 'active & senior U.S. district judges (FJC, N = 278–303)',
     'State Sentencing Judges (Virginia NVRA)': 'Virginia Circuit Court felony sentencing judges (Monahan, Metz & Garrett 2018, N = 85)',
     'Quality of Government (QoG) Expert Survey': 'country bureaucracy & public-administration experts across 115+ nations (QoG Wave III, N = 822 / 996)',
+    'Ice-Sheet & Sea-Level Experts (Bamber SEJ)': 'Greenland & Antarctic ice-sheet experts (Cooke structured expert judgment, N = 22)',
+    'Coral Reef & Marine Scientists (Eddy et al.)': 'coral reef scientists (N = 133), marine students, managers & divers (N = 195)',
+    'Evolutionary Medicine Experts (Grunspan Delphi)': 'evolutionary biology & medicine scholars (4-round Delphi, N = 46)',
+    'Disorders of Consciousness Clinical Audits (Laureys et al.)': 'clinical consensus vs. repeated CRS-R bedside audits (N = 137 brain-injured patients)',
+    'WHO Foodborne Disease Experts (FERG)': 'WHO global foodborne-disease & source-attribution experts across 14 subregions (N = 72)',
+    'International Cancer Microbiome Consortium (ICMC)': 'international oncology & microbiome specialists (ICMC roundtable, N = 18 / 16 voters)',
 }
 
 PANEL_SOURCE_TYPES = {
@@ -504,6 +510,12 @@ PANEL_SOURCE_TYPES = {
     'Federal Judges (FJC Civil Trials & Rule 11)': 'practitioner',
     'State Sentencing Judges (Virginia NVRA)': 'practitioner',
     'Quality of Government (QoG) Expert Survey': 'academic',
+    'Ice-Sheet & Sea-Level Experts (Bamber SEJ)': 'academic',
+    'Coral Reef & Marine Scientists (Eddy et al.)': 'academic',
+    'Evolutionary Medicine Experts (Grunspan Delphi)': 'academic',
+    'Disorders of Consciousness Clinical Audits (Laureys et al.)': 'clearinghouse',
+    'WHO Foodborne Disease Experts (FERG)': 'academic',
+    'International Cancer Microbiome Consortium (ICMC)': 'academic',
 }
 
 
@@ -2679,6 +2691,12 @@ const PANEL_LABELS = {
   'Federal Judges (FJC Civil Trials & Rule 11)': 'Federal Judges (FJC Civil Trials & Rule 11)',
   'State Sentencing Judges (Virginia NVRA)': 'State Sentencing Judges (Virginia NVRA 2018)',
   'Quality of Government (QoG) Expert Survey': 'Quality of Government (QoG) Expert Survey 2020',
+  'Ice-Sheet & Sea-Level Experts (Bamber SEJ)': 'Ice-Sheet & Sea-Level Experts (Bamber 2019 SEJ)',
+  'Coral Reef & Marine Scientists (Eddy et al.)': 'Coral Reef & Marine Scientists (Eddy 2018)',
+  'Evolutionary Medicine Experts (Grunspan Delphi)': 'Evolutionary Medicine Experts (Grunspan Delphi)',
+  'Disorders of Consciousness Clinical Audits (Laureys et al.)': 'Disorders of Consciousness Audits (Wang/Laureys)',
+  'WHO Foodborne Disease Experts (FERG)': 'WHO Foodborne Disease Experts (FERG 2016)',
+  'International Cancer Microbiome Consortium (ICMC)': 'International Cancer Microbiome Consortium (ICMC)',
 };
 
 const PANEL_COHORTS = __PANEL_COHORTS_JSON__;

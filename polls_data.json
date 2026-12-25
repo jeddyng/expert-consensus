@@ -168246,5 +168246,793 @@
         }
       }
     ]
+  },
+  {
+    "title": "Ice-Sheet Contributions & Global Sea-Level Rise (2050–2300): Structured Expert Judgment (N = 22)",
+    "url": "https://europepmc.org/article/PMC/PMC6561295",
+    "date": "May 20, 2019",
+    "panel": "Ice-Sheet & Sea-Level Experts (Bamber SEJ)",
+    "discipline": "Physics & Natural Sciences",
+    "source": "Bamber, Oppenheimer, Kopp, Aspinall & Cooke (2019, PNAS; Cooke Classical Model, N = 22 Ice-Sheet Experts)",
+    "sourceType": "academic",
+    "cohort": "Greenland & Antarctic ice-sheet experts (Cooke structured expert judgment, N = 22)",
+    "topics": [
+      "Climate Science",
+      "Sea-Level Rise",
+      "Earth Science"
+    ],
+    "questions": [
+      {
+        "label": "Table 2 · Total Global-Mean Sea-Level Rise Above 2000 CE (Median cm & 5–95% Bounds)",
+        "text": "Performance-weighted structured expert judgment (Cooke's Classical Model) of 22 Greenland and Antarctic ice-sheet experts combined with thermal expansion and glaciers under Low (+2°C by 2100) vs. High (+5°C by 2100) warming. Under High warming, 2100 sea-level rise reaches a 111 cm median and 238 cm 95th percentile—more than double IPCC AR5's upper bound.",
+        "plainQ": "How much global sea-level rise do calibrated ice-sheet experts project by 2050 and 2100 under +2°C vs. +5°C warming?",
+        "plainSummary": "Calibrated ice-sheet experts project a median total sea-level rise of 69 cm (5–95% range: 36–126 cm) by 2100 under +2°C warming, rising to 111 cm (62–238 cm) under +5°C warming—putting >2 meters of sea-level rise inside the 90% uncertainty interval.",
+        "type": "rating",
+        "total": 22,
+        "rating": {
+          "min": 0,
+          "max": 250,
+          "mean": 61.0,
+          "unit": " cm",
+          "unipolar": true,
+          "compactGroups": true,
+          "minLabel": "0 cm",
+          "maxLabel": "250 cm",
+          "badgeLabel": "2100 High: 111 cm Median (62–238 cm 90% CI)",
+          "footerLabel": "Total global-mean sea-level rise medians & 95th-percentile upper tails above 2000 CE (Bamber et al. 2019, Table 2)",
+          "groups": [
+            {
+              "label": "2100 High (+5°C) — 95th percentile upper tail",
+              "mean": 238
+            },
+            {
+              "label": "2100 Low (+2°C) — 95th percentile upper tail",
+              "mean": 126
+            },
+            {
+              "label": "2100 High (+5°C) — Median (17–83%: 79–174 cm)",
+              "mean": 111
+            },
+            {
+              "label": "2100 Low (+2°C) — Median (17–83%: 49–98 cm)",
+              "mean": 69
+            },
+            {
+              "label": "2050 High (+5°C) — 95th percentile upper tail",
+              "mean": 61
+            },
+            {
+              "label": "2050 Low (+2°C) — 95th percentile upper tail",
+              "mean": 49
+            },
+            {
+              "label": "2050 High (+5°C) — Median (17–83%: 26–47 cm)",
+              "mean": 34
+            },
+            {
+              "label": "2050 Low (+2°C) — Median (17–83%: 22–40 cm)",
+              "mean": 30
+            }
+          ]
+        }
+      },
+      {
+        "label": "Table 1 · Ice-Sheet Contributions Alone by 2100, 2200 & 2300 (Median cm & 5–95% Bounds)",
+        "text": "How much sea-level rise do Greenland (GrIS), West Antarctica (WAIS), and East Antarctica (EAIS) each contribute by 2100–2300 under Low (+2°C) vs. High (+5°C) warming?",
+        "plainQ": "Which polar ice sheets drive the largest projected sea-level contributions from 2100 through 2300?",
+        "plainSummary": "By 2100 under +5°C warming, Greenland (23 cm median; 2–99 cm) and West Antarctica (18 cm; −5–93 cm) dominate combined ice-sheet melt (51 cm median; 7–178 cm). By 2300 under +5°C, combined ice sheets reach a 225 cm median (5–95%: 14–988 cm).",
+        "type": "rating",
+        "total": 22,
+        "rating": {
+          "min": 0,
+          "max": 250,
+          "mean": 83.2,
+          "unit": " cm",
+          "unipolar": true,
+          "compactGroups": true,
+          "minLabel": "0 cm",
+          "maxLabel": "250 cm",
+          "badgeLabel": "2300 High Ice Sheets: 225 cm Median (Up to 988 cm)",
+          "footerLabel": "Median ice-sheet sea-level contributions (cm above 2000 CE; Bamber et al. 2019, Table 1)",
+          "groups": [
+            {
+              "label": "2300 Combined Ice Sheets (+5°C; 5–95%: 14–988 cm)",
+              "mean": 225
+            },
+            {
+              "label": "2200 Combined Ice Sheets (+5°C; 5–95%: 5–750 cm)",
+              "mean": 130
+            },
+            {
+              "label": "2300 Combined Ice Sheets (+2°C; 5–95%: 0–426 cm)",
+              "mean": 120
+            },
+            {
+              "label": "2300 Greenland Ice Sheet (+5°C; 5–95%: 7–349 cm)",
+              "mean": 98
+            },
+            {
+              "label": "2300 West Antarctic Ice Sheet (+5°C; 5–95%: −36–384 cm)",
+              "mean": 83
+            },
+            {
+              "label": "2200 Combined Ice Sheets (+2°C; 5–95%: 5–231 cm)",
+              "mean": 72
+            },
+            {
+              "label": "2100 Combined Ice Sheets (+5°C; 5–95%: 7–178 cm)",
+              "mean": 51
+            },
+            {
+              "label": "2100 Combined Ice Sheets (+2°C; 5–95%: 3–81 cm)",
+              "mean": 26
+            },
+            {
+              "label": "2100 Greenland Ice Sheet (+5°C; 5–95%: 2–99 cm)",
+              "mean": 23
+            },
+            {
+              "label": "2100 West Antarctic Ice Sheet (+5°C; 5–95%: −5–93 cm)",
+              "mean": 18
+            },
+            {
+              "label": "2300 East Antarctic Ice Sheet (+5°C; 5–95%: −53–498 cm)",
+              "mean": 10
+            },
+            {
+              "label": "2100 East Antarctic Ice Sheet (+5°C; 5–95%: −11–46 cm)",
+              "mean": 2
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Historical Baselines of Tropical Coral Reef Cover & Shifting-Baseline Test (N = 195 Experts)",
+    "url": "https://europepmc.org/article/PMC/PMC5786882",
+    "date": "January 24, 2018",
+    "panel": "Coral Reef & Marine Scientists (Eddy et al.)",
+    "discipline": "Physics & Natural Sciences",
+    "source": "Eddy, Cheung & Bruno (2018, PeerJ; N = 195: 133 Coral Scientists, 45 Students, 12 Managers, 5 Divers)",
+    "sourceType": "academic",
+    "cohort": "coral reef scientists (N = 133), marine students, managers & divers (N = 195)",
+    "topics": [
+      "Oceanography",
+      "Marine Science",
+      "Historical Ecology"
+    ],
+    "questions": [
+      {
+        "label": "Estimated Pre-Human Historical Baseline Coral Cover by Ocean Region (%)",
+        "text": "Survey of 195 coral reef experts and ocean users (133 professional coral scientists) estimating average live coral cover on shallow (1–15 m) fore reefs in the absence of human impacts. Contrary to shifting-baseline syndrome, younger scientists did not report lower historical baselines—yet expert baselines (58–59%) exceeded every earliest quantitative survey on record (28%–50%).",
+        "plainQ": "How much live coral covered tropical reefs before human impacts, and do younger scientists suffer from shifting-baseline amnesia?",
+        "plainSummary": "Experts estimate pre-human shallow fore-reef coral cover averaged 59% globally (58% among professional scientists), peaking in the Red Sea (77%) and lowest in the Atlantic (48%). Crucially, no shifting-baseline decline appeared among newer observers—even though every earliest quantitative survey (1977–1985) was already lower (28%–50%).",
+        "type": "rating",
+        "total": 195,
+        "rating": {
+          "min": 0,
+          "max": 100,
+          "mean": 59.0,
+          "unit": "%",
+          "unipolar": true,
+          "compactGroups": true,
+          "minLabel": "0% Cover",
+          "maxLabel": "100% Coral Cover",
+          "badgeLabel": "Global Baseline: 59% (Scientists 58%) · No Shifting Baseline",
+          "footerLabel": "Mean estimated pre-human coral cover (%) vs. earliest quantitative reef surveys (Eddy et al. 2018, N = 195)",
+          "groups": [
+            {
+              "label": "Red Sea (n = 8)",
+              "mean": 77
+            },
+            {
+              "label": "Indian Ocean (n = 13)",
+              "mean": 62
+            },
+            {
+              "label": "Pacific Ocean (n = 109)",
+              "mean": 61
+            },
+            {
+              "label": "Global Mean — All Experts (N = 195, ±19% SD)",
+              "mean": 59
+            },
+            {
+              "label": "Global Mean — Professional Scientists Only (n = 133, ±18% SD)",
+              "mean": 58
+            },
+            {
+              "label": "Caribbean Sea (n = 54)",
+              "mean": 53
+            },
+            {
+              "label": "Persian Gulf (n = 4)",
+              "mean": 50
+            },
+            {
+              "label": "Earliest Quantitative Survey: Caribbean (1977)",
+              "mean": 50
+            },
+            {
+              "label": "Atlantic Ocean (n = 5)",
+              "mean": 48
+            },
+            {
+              "label": "Earliest Quantitative Survey: Great Barrier Reef (1985)",
+              "mean": 28
+            }
+          ]
+        }
+      },
+      {
+        "label": "Highest Live Coral Cover Ever Personally Observed by Reef Experts (1962–2017)",
+        "text": "While theoretical historical baseline estimates did not decline among younger observers, the highest live coral cover experts personally witnessed on any reef declined significantly over time—reflecting real-world reef degradation across ocean basins.",
+        "plainQ": "What is the highest live coral cover marine scientists have personally seen across different ocean basins?",
+        "plainSummary": "Professional coral scientists reported an average peak observed reef cover of 82% (79% across all 195 respondents), led by the Pacific (87%), Indian Ocean (79%), and Red Sea (76%), vs. 63% in the Caribbean and 45% in the Atlantic.",
+        "type": "rating",
+        "total": 195,
+        "rating": {
+          "min": 0,
+          "max": 100,
+          "mean": 79.0,
+          "unit": "%",
+          "unipolar": true,
+          "compactGroups": true,
+          "minLabel": "0% Cover",
+          "maxLabel": "100% Peak Cover",
+          "badgeLabel": "Scientists Peak Observed: 82% (Pacific 87% vs. Atlantic 45%)",
+          "footerLabel": "Mean highest personally observed coral cover (%) by ocean basin (Eddy et al. 2018)",
+          "groups": [
+            {
+              "label": "Pacific Ocean (n = 109)",
+              "mean": 87
+            },
+            {
+              "label": "Professional Scientists Mean (n = 133, ±18% SD)",
+              "mean": 82
+            },
+            {
+              "label": "All Respondents Mean (N = 195, ±21% SD)",
+              "mean": 79
+            },
+            {
+              "label": "Indian Ocean (n = 13)",
+              "mean": 79
+            },
+            {
+              "label": "Red Sea (n = 8)",
+              "mean": 76
+            },
+            {
+              "label": "Persian Gulf (n = 4)",
+              "mean": 75
+            },
+            {
+              "label": "Caribbean Sea (n = 54)",
+              "mean": 63
+            },
+            {
+              "label": "Atlantic Ocean (n = 5)",
+              "mean": 45
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Core Principles of Evolutionary Medicine: 4-Round International Expert Delphi (N = 46)",
+    "url": "https://europepmc.org/article/PMC/PMC5822696",
+    "date": "December 26, 2017",
+    "panel": "Evolutionary Medicine Experts (Grunspan Delphi)",
+    "discipline": "Biology, Neuroscience & Bioethics",
+    "source": "Grunspan, Nesse, Barnes & Brownell (2018, Evolution, Medicine & Public Health; 4-Round Delphi, N = 46 / 56)",
+    "sourceType": "academic",
+    "cohort": "evolutionary biology & medicine scholars (4-round Delphi, N = 46)",
+    "topics": [
+      "Evolutionary Biology",
+      "Medicine",
+      "Bioethics"
+    ],
+    "questions": [
+      {
+        "label": "Table 2 · 14 Endorsed Core Principles of Evolutionary Medicine (% Round-4 Agreement)",
+        "text": "Four-round Delphi survey of 46 evolutionary biology and medicine experts (out of 56 invited; R1=30, R2=37, R3=30, R4=28) establishing which evolutionary principles are foundational to understanding human vulnerability to disease (consensus threshold ≥80%).",
+        "plainQ": "Which evolutionary biology principles do experts agree are essential to understanding human disease?",
+        "plainSummary": "Experts reached 100% consensus on four pillars—combining proximate and ultimate explanations, all evolutionary processes (including drift and mutation), life history theory, and cultural co-evolution—and 93–96.6% agreement on reproductive fitness over longevity, trade-offs, coevolution, plasticity, evolved defenses, and environmental mismatch.",
+        "type": "rating",
+        "total": 46,
+        "rating": {
+          "min": 0,
+          "max": 100,
+          "mean": 94.0,
+          "unit": "%",
+          "unipolar": true,
+          "compactGroups": true,
+          "minLabel": "0%",
+          "maxLabel": "100% Agreement",
+          "badgeLabel": "14 Principles ≥80% (Four at 100%)",
+          "footerLabel": "Round-4 final approval percentages across all 14 core principles (Grunspan et al. 2018)",
+          "groups": [
+            {
+              "label": "Proximate + ultimate explanations both needed",
+              "mean": 100.0
+            },
+            {
+              "label": "All evolutionary processes (selection, drift, mutation, migration)",
+              "mean": 100.0
+            },
+            {
+              "label": "Life history theory (reproduction, lifespan, senescence)",
+              "mean": 100.0
+            },
+            {
+              "label": "Cultural practices shape human & pathogen evolution",
+              "mean": 100.0
+            },
+            {
+              "label": "Selection maximizes reproductive success over health/longevity",
+              "mean": 96.6
+            },
+            {
+              "label": "Evolutionary trade-offs link fitness gains to disease risks",
+              "mean": 96.5
+            },
+            {
+              "label": "Coevolution (arms races & mutualistic microbiomes)",
+              "mean": 96.5
+            },
+            {
+              "label": "Developmental plasticity shaped by evolved mechanisms",
+              "mean": 96.5
+            },
+            {
+              "label": "Disease symptoms (e.g., fever) as useful evolved defenses",
+              "mean": 93.0
+            },
+            {
+              "label": "Evolutionary mismatch with modern environments",
+              "mean": 93.0
+            },
+            {
+              "label": "Constraints prevent selection from reaching optimal health",
+              "mean": 90.0
+            },
+            {
+              "label": "Phylogenetic trees illuminate traits & pathogens",
+              "mean": 88.5
+            },
+            {
+              "label": "Multiple levels of selection create vulnerabilities",
+              "mean": 86.0
+            },
+            {
+              "label": "Sexual selection drives sex differences in health risks",
+              "mean": 80.0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Table 3 · 12 Contested / Rejected Candidate Principles Failing 80% Consensus (% Agreement)",
+        "text": "Which widely discussed evolutionary concepts—including group/cultural group selection, the Old Friends hypothesis, somatic cancer selection, kin selection, hologenome theory, and DOHaD—failed to achieve 80% consensus as standalone core principles?",
+        "plainQ": "Which prominent evolutionary medicine ideas—like group selection or the Old Friends hypothesis—failed to reach expert consensus?",
+        "plainSummary": "Group and cultural group selection ranked dead last at just 27% agreement, while the Old Friends hypothesis (45.9%), somatic selection (48.7%), kin selection (51.4%), hologenome theory (51.4%), and DOHaD (67.6%) all fell short of the 80% consensus threshold.",
+        "type": "rating",
+        "total": 37,
+        "rating": {
+          "min": 0,
+          "max": 100,
+          "mean": 55.0,
+          "unit": "%",
+          "unipolar": true,
+          "compactGroups": true,
+          "minLabel": "0%",
+          "maxLabel": "100% Agreement",
+          "badgeLabel": "Lowest: Group Selection (27%) · Old Friends (45.9%)",
+          "footerLabel": "Panelist agreement (%) for nominated principles excluded below 80% threshold (Grunspan et al. 2018, Table 3)",
+          "groups": [
+            {
+              "label": "Ethics & historical misappropriations",
+              "mean": 70.3
+            },
+            {
+              "label": "Intrinsic biological & cultural variation",
+              "mean": 67.8
+            },
+            {
+              "label": "Developmental Origins of Adult Health & Disease (DOHaD)",
+              "mean": 67.6
+            },
+            {
+              "label": "Coding vs. non-coding genomics",
+              "mean": 62.2
+            },
+            {
+              "label": "Smoke detector principle (false-alarm defenses)",
+              "mean": 59.5
+            },
+            {
+              "label": "Epidemiological transition",
+              "mean": 56.8
+            },
+            {
+              "label": "Genomic conflict",
+              "mean": 54.1
+            },
+            {
+              "label": "Hologenome theory of evolution",
+              "mean": 51.4
+            },
+            {
+              "label": "Kin selection",
+              "mean": 51.4
+            },
+            {
+              "label": "Somatic selection (cancer clonal selection)",
+              "mean": 48.7
+            },
+            {
+              "label": "Old Friends hypothesis (symbiotic microbes)",
+              "mean": 45.9
+            },
+            {
+              "label": "Group / cultural group selection",
+              "mean": 27.0
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Bedside Clinical-Consensus Misdiagnosis of Vegetative vs. Minimally Conscious Patients (N = 137)",
+    "url": "https://europepmc.org/article/PMC/PMC7488705",
+    "date": "September 12, 2020",
+    "panel": "Disorders of Consciousness Clinical Audits (Laureys et al.)",
+    "discipline": "Biology, Neuroscience & Bioethics",
+    "source": "Wang, Hu, Hu, Sun, Laureys & Di (2020, BMC Neurology; Clinical Consensus vs. ≥5× CRS-R, N = 137)",
+    "sourceType": "clearinghouse",
+    "cohort": "clinical consensus vs. repeated CRS-R bedside audits (N = 137 brain-injured patients)",
+    "topics": [
+      "Neuroscience",
+      "Consciousness",
+      "Clinical Bioethics"
+    ],
+    "questions": [
+      {
+        "label": "Table 2 · Clinical-Consensus Misdiagnosis Rates Detected by Single vs. Repeated CRS-R (%)",
+        "text": "Prospective audit of 137 patients with prolonged disorders of consciousness (89 diagnosed by hospital clinical consensus as vegetative/unresponsive wakefulness syndrome [UWS], 48 as minimally conscious [MCS]) re-evaluated with ≥5 standardized Coma Recovery Scale-Revised (CRS-R) exams within one week.",
+        "plainQ": "How often do hospital clinical teams misdiagnose conscious brain-injured patients as being in a vegetative state?",
+        "plainSummary": "A single standardized CRS-R exam caught 24.7% (22/89) of clinically 'vegetative' patients showing signs of consciousness—and repeating CRS-R ≥5 times raised the misdiagnosis rate to 38.2% (34/89, plus 1.1% fully emerged), including 33.3% among 'permanent' chronic patients.",
+        "type": "rating",
+        "total": 137,
+        "rating": {
+          "min": 0,
+          "max": 100,
+          "mean": 28.6,
+          "unit": "%",
+          "unipolar": true,
+          "compactGroups": true,
+          "minLabel": "0%",
+          "maxLabel": "100% Misdiagnosed",
+          "badgeLabel": "38.2% of Clinical 'Vegetative' Patients Were Conscious",
+          "footerLabel": "Clinical-consensus misdiagnosis rates vs. standardized CRS-R exams (Wang, Laureys & Di 2020, Table 2)",
+          "groups": [
+            {
+              "label": "Repeated CRS-R: Stroke (CVA) UWS actually MCS (n=38)",
+              "mean": 43.6
+            },
+            {
+              "label": "Repeated CRS-R: Ages 45–59 UWS actually MCS (n=37)",
+              "mean": 43.2
+            },
+            {
+              "label": "Repeated CRS-R: TBI UWS actually MCS (n=44)",
+              "mean": 38.6
+            },
+            {
+              "label": "Repeated CRS-R: ALL clinical UWS actually MCS (34/89)",
+              "mean": 38.2
+            },
+            {
+              "label": "Repeated CRS-R: 'Permanent' chronic UWS actually MCS (9/27)",
+              "mean": 33.3
+            },
+            {
+              "label": "Single CRS-R: ALL clinical UWS actually MCS (22/89)",
+              "mean": 24.7
+            },
+            {
+              "label": "Repeated CRS-R: Clinical MCS actually emerged/EMCS (8/48)",
+              "mean": 16.7
+            },
+            {
+              "label": "Single CRS-R: Clinical MCS actually emerged/EMCS (7/48)",
+              "mean": 14.6
+            },
+            {
+              "label": "Repeated CRS-R: Clinical UWS actually emerged/EMCS (1/89)",
+              "mean": 1.1
+            }
+          ]
+        }
+      },
+      {
+        "label": "Figure 1 · Final Consciousness Classification After Repeated CRS-R vs. Clinical Consensus",
+        "text": "Initial bedside clinical consensus classified 65.0% (89/137) as unresponsive/vegetative (UWS), 35.0% (48/137) as minimally conscious (MCS), and 0% as emerged (EMCS). What was the true distribution after ≥5 standardized CRS-R assessments?",
+        "plainQ": "After repeated standardized bedside testing, what share of brain-injured patients were actually conscious vs. vegetative?",
+        "plainSummary": "Repeated CRS-R assessments flipped the majority from vegetative to conscious: UWS fell from 65.0% (89) to 40.1% (55), while conscious states rose from 35.0% (48) to 59.9% (73 MCS + 9 fully emerged EMCS).",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 137,
+        "options": [
+          {
+            "label": "Minimally conscious state — MCS (up from 48 by clinical consensus)",
+            "count": 73,
+            "pct": 53.3
+          },
+          {
+            "label": "Unresponsive wakefulness / vegetative — UWS (down from 89)",
+            "count": 55,
+            "pct": 40.1
+          },
+          {
+            "label": "Emerged from MCS — EMCS (up from 0 by clinical consensus)",
+            "count": 9,
+            "pct": 6.6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "WHO Global Structured Expert Elicitation: Share of Major Infectious & Lead Illnesses Acquired via Food (N = 72)",
+    "url": "https://europepmc.org/article/PMC/PMC4718673",
+    "date": "January 19, 2016",
+    "panel": "WHO Foodborne Disease Experts (FERG)",
+    "discipline": "Medicine, Health & Nutrition",
+    "source": "WHO FERG Source Attribution Task Force (Hald, Aspinall, Cooke et al. 2016, PLOS ONE; N = 72 Experts)",
+    "sourceType": "academic",
+    "cohort": "WHO global foodborne-disease & source-attribution experts across 14 subregions (N = 72)",
+    "topics": [
+      "Public Health",
+      "Epidemiology",
+      "Food Safety"
+    ],
+    "questions": [
+      {
+        "label": "Table 10 · Share of Illness Acquired via Food Across 13 Major Pathogens (North America AMR A, Median %)",
+        "text": "WHO Foodborne Disease Burden Epidemiology Reference Group (FERG) performance-weighted structured expert elicitation (Cooke's Classical Model, 72 experts returning calibrated answers across 14 WHO subregions). Shows median % (and 95% uncertainty interval) of illness attributable to food in North America (AMR A), contrasting zoonotic foodborne bacteria with human-to-human/waterborne pathogens.",
+        "plainQ": "What percentage of infections from Salmonella, Campylobacter, Norovirus, and other major pathogens actually come from food?",
+        "plainSummary": "WHO experts attribute 59–75% of Brucella (75%), Campylobacter (73%), non-typhoidal Salmonella (73%), Toxoplasma (60%), and STEC E. coli (59%) cases in North America to food—whereas Norovirus (23%), Cryptosporidium (16%), Shigella (12%), and Giardia (11%) spread predominantly via person-to-person contact or water.",
+        "type": "rating",
+        "total": 72,
+        "rating": {
+          "min": 0,
+          "max": 100,
+          "mean": 41.2,
+          "unit": "%",
+          "unipolar": true,
+          "compactGroups": true,
+          "minLabel": "0% Foodborne",
+          "maxLabel": "100% Foodborne",
+          "badgeLabel": "Food Dominates Zoonotic Bacteria (59–75%) · Norovirus 23%",
+          "footerLabel": "Median % of illness acquired via food in North America (AMR A) with 95% UI (WHO FERG 2016, Table 10)",
+          "groups": [
+            {
+              "label": "Brucella spp. (95% UI: 28–93%)",
+              "mean": 75
+            },
+            {
+              "label": "Campylobacter spp. (95% UI: 38–91%)",
+              "mean": 73
+            },
+            {
+              "label": "Non-typhoidal Salmonella spp. (95% UI: 38–91%)",
+              "mean": 73
+            },
+            {
+              "label": "Toxoplasma gondii (95% UI: 30–81%)",
+              "mean": 60
+            },
+            {
+              "label": "Shiga toxin-producing E. coli / STEC (95% UI: 19–84%)",
+              "mean": 59
+            },
+            {
+              "label": "Hepatitis A virus (95% UI: 6–77%)",
+              "mean": 42
+            },
+            {
+              "label": "Enterotoxigenic E. coli / ETEC (95% UI: 12–63%)",
+              "mean": 36
+            },
+            {
+              "label": "Vibrio cholerae (95% UI: 1–95%)",
+              "mean": 30
+            },
+            {
+              "label": "Salmonella Typhi (95% UI: 0–64%)",
+              "mean": 26
+            },
+            {
+              "label": "Norovirus (95% UI: 4–50%)",
+              "mean": 23
+            },
+            {
+              "label": "Cryptosporidium spp. (95% UI: 1–44%)",
+              "mean": 16
+            },
+            {
+              "label": "Shigella spp. (95% UI: 0–46%)",
+              "mean": 12
+            },
+            {
+              "label": "Giardia spp. (95% UI: 0–39%)",
+              "mean": 11
+            }
+          ]
+        }
+      },
+      {
+        "label": "Table 9 · Lead Exposure Attribution by Pathway: North America vs. Western Europe (Median %)",
+        "text": "What share of lead-attributable illness comes from water, food, air, soil, paint, cookware, and toys in high-income North America (AMR A) vs. Western Europe (EUR A)?",
+        "plainQ": "Where do WHO toxicology experts estimate most human lead exposure comes from in North America and Europe?",
+        "plainSummary": "In North America, WHO experts attribute the largest median share of lead illness to water (30%) and food (24%), ahead of air (12%), soil (9%), cookware (5%), toys (5%), and paint (4%). In Western Europe, food leads (23%), followed by water (19%), air (16%), and paint (14%).",
+        "type": "rating",
+        "total": 72,
+        "rating": {
+          "min": 0,
+          "max": 50,
+          "mean": 14.3,
+          "unit": "%",
+          "unipolar": true,
+          "compactGroups": true,
+          "minLabel": "0%",
+          "maxLabel": "50% of Lead Burden",
+          "badgeLabel": "North America: Water 30%, Food 24% · Europe: Food 23%",
+          "footerLabel": "Median % of lead illness by exposure pathway (WHO FERG 2016, Table 9)",
+          "groups": [
+            {
+              "label": "Water — North America AMR A (95% UI: 5–61%)",
+              "mean": 30
+            },
+            {
+              "label": "Food — North America AMR A (95% UI: 1–49%)",
+              "mean": 24
+            },
+            {
+              "label": "Food — Western Europe EUR A (95% UI: 0–46%)",
+              "mean": 23
+            },
+            {
+              "label": "Water — Western Europe EUR A (95% UI: 5–47%)",
+              "mean": 19
+            },
+            {
+              "label": "Air — Western Europe EUR A (95% UI: 0–37%)",
+              "mean": 16
+            },
+            {
+              "label": "Paint — Western Europe EUR A (95% UI: 4–48%)",
+              "mean": 14
+            },
+            {
+              "label": "Air — North America AMR A (95% UI: 0–50%)",
+              "mean": 12
+            },
+            {
+              "label": "Soil — Western Europe EUR A (95% UI: 0–24%)",
+              "mean": 10
+            },
+            {
+              "label": "Soil — North America AMR A (95% UI: 0–27%)",
+              "mean": 9
+            },
+            {
+              "label": "Cookware / pottery — North America AMR A (0–22%)",
+              "mean": 5
+            },
+            {
+              "label": "Toys — North America AMR A (0–19%)",
+              "mean": 5
+            },
+            {
+              "label": "Paint — North America AMR A (0–35%)",
+              "mean": 4
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Does the Human Microbiome Cause Cancer? International Cancer Microbiome Consortium Consensus (N = 16 Voters)",
+    "url": "https://europepmc.org/article/PMC/PMC6709773",
+    "date": "May 15, 2019",
+    "panel": "International Cancer Microbiome Consortium (ICMC)",
+    "discipline": "Medicine, Health & Nutrition",
+    "source": "International Cancer Microbiome Consortium (Scott, Marchesi, Kinross et al. 2019, Gut; 18 Panelists / 16 Voters)",
+    "sourceType": "academic",
+    "cohort": "international oncology & microbiome specialists (ICMC roundtable, N = 18 / 16 voters)",
+    "topics": [
+      "Oncology",
+      "Microbiome",
+      "Causal Inference"
+    ],
+    "questions": [
+      {
+        "label": "ICMC Consensus Votes · Causation, Mechanisms & Evidence Strength (Modal Vote Share of 16 Experts)",
+        "text": "Pseudo-Delphi consensus of 18 international oncology and microbiome experts (16 voting on final Likert statements). The panel concluded that while single-organism carcinogens (e.g., H. pylori, HPV) are well established, there is currently NO direct longitudinal human evidence proving the commensal microbiome is a key causal determinant of cancer—yet most consider it one apex of a tripartite interactome alongside host genetics and environment. Bars show exact modal-category vote share out of 16 voters.",
+        "plainQ": "Do cancer and microbiome experts think there is direct proof that the gut microbiome causes human cancer?",
+        "plainSummary": "Experts distinguish clear single-microbe causation (Strong human evidence, 10/16) from broader microbiome causation, where human evidence remains weak (8/16)—even as panelists endorse plausible mechanisms (metabolism 13/16, genotoxicity 9/16, immunity 9/16) and call overwhelmingly for prospective longitudinal cohorts (14/16 strongly agree).",
+        "type": "rating",
+        "total": 16,
+        "rating": {
+          "min": 0,
+          "max": 100,
+          "mean": 63.8,
+          "unit": "%",
+          "unipolar": true,
+          "compactGroups": true,
+          "minLabel": "0%",
+          "maxLabel": "100% Modal Vote (n/16)",
+          "badgeLabel": "Prospective Cohorts 87.5% · Human Proof Still Weak",
+          "footerLabel": "Modal-category vote share (% of 16 voting ICMC experts; Scott et al. 2019, Gut)",
+          "groups": [
+            {
+              "label": "Priority: Prospective longitudinal sampling — Strongly agree (14/16)",
+              "mean": 87.5
+            },
+            {
+              "label": "Mechanism: Metabolism — Agree (13/16; strong human evidence 7/16)",
+              "mean": 81.3
+            },
+            {
+              "label": "Priority: Integrate microbiome into oncology trials — Strongly agree (12/16)",
+              "mean": 75.0
+            },
+            {
+              "label": "Causal link exists for some cancers — Agree (10/16; weak human evidence 8/16)",
+              "mean": 62.5
+            },
+            {
+              "label": "Plausible microbiome cancer mechanisms — Strongly agree (10/16; animal evid 8/16)",
+              "mean": 62.5
+            },
+            {
+              "label": "Single-organism causation established — Strong human evidence (10/16)",
+              "mean": 62.5
+            },
+            {
+              "label": "Tripartite interactome model — Strongly agree (9/16; weak human evidence 7/16)",
+              "mean": 56.3
+            },
+            {
+              "label": "Mechanism: Genotoxicity — Agree (9/16; animal evidence 6/16)",
+              "mean": 56.3
+            },
+            {
+              "label": "Mechanism: Immunity — Agree (9/16; animal/weak human evidence 6/16)",
+              "mean": 56.3
+            },
+            {
+              "label": "No accepted quantitative definition of 'normal' microbiome — Agree (8/16)",
+              "mean": 50.0
+            },
+            {
+              "label": "Mechanism: Genomic integration — Agree (8/16; strong human evidence 9/16)",
+              "mean": 50.0
+            },
+            {
+              "label": "Mechanism: Inflammation — Agree (8/16; strong human evidence 7/16)",
+              "mean": 50.0
+            }
+          ]
+        }
+      }
+    ]
   }
 ]
