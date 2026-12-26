@@ -169034,5 +169034,1445 @@
         }
       }
     ]
+  },
+  {
+    "title": "Voter Confidence, Democracy Ratings & Democratic Reforms After the 2026 Midterms (Wave 31)",
+    "url": "https://brightlinewatch.org/voter-confidence-and-election-evaluations-after-the-2026-midterms/",
+    "date": "December 15, 2026",
+    "discipline": "Political Science & IR",
+    "panel": "Bright Line Watch",
+    "cohort": "US political scientists (N = 386) paired with US adults (YouGov, N = 2,750)",
+    "source": "Bright Line Watch Wave 31 (Nov–Dec 2026, N = 386 US Political Scientists & N = 2,750 US Adults)",
+    "sourceType": "academic",
+    "consensusShift": true,
+    "topics": [
+      "Election Integrity",
+      "US Democracy",
+      "Democratic Reforms",
+      "Partisan Polarization",
+      "2026 Midterms"
+    ],
+    "questions": [
+      {
+        "label": "Overall U.S. Democracy Ratings & Future Projections (0–100 Scale, Oct → Nov 2026)",
+        "text": "Mean 0–100 ratings of U.S. democratic performance in Bright Line Watch Wave 31 (Nov 16–30, 2026) vs. October 2026 pre-election baseline. Expert ratings jumped 61 to 69—the largest single-wave rise since 2017—while public ratings rose 51 to 55 (Democrats 47 to 56, Republicans 59 to 58), shrinking the partisan gap from 12 points to 2 points.",
+        "type": "rating",
+        "total": 386,
+        "cohort": "US political scientists (N = 386) vs. US adults (N = 2,750)",
+        "rating": {
+          "scale": "0–100 U.S. Democracy Performance Scale",
+          "min": 0,
+          "max": 100,
+          "minLabel": "0 Autocracy",
+          "maxLabel": "100 Full Democracy",
+          "midLabel": "50 Mid",
+          "mean": 69,
+          "unipolar": true,
+          "compactGroups": true,
+          "metricLabel": "Experts 61→69 (2027: 71, 2032: 73) · Public 51→55",
+          "groups": [
+            {
+              "label": "Political Scientists — Projected 2032 (up from 65)",
+              "mean": 73,
+              "n": 386
+            },
+            {
+              "label": "Political Scientists — Projected 2027 (up from 61)",
+              "mean": 71,
+              "n": 386
+            },
+            {
+              "label": "Political Scientists — Current Nov 2026 (up from 61)",
+              "mean": 69,
+              "n": 386
+            },
+            {
+              "label": "Political Scientists — Pre-Election Oct 2026 Baseline",
+              "mean": 61,
+              "n": 386
+            },
+            {
+              "label": "US Republicans — Current Nov 2026 (Oct baseline: 59)",
+              "mean": 58,
+              "n": 2750
+            },
+            {
+              "label": "US Democrats — Current Nov 2026 (up from 47 in Oct)",
+              "mean": 56,
+              "n": 2750
+            },
+            {
+              "label": "US Public Overall — Current Nov 2026 (up from 51)",
+              "mean": 55,
+              "n": 2750
+            }
+          ]
+        },
+        "quotes": [],
+        "plainQ": "How did political scientists and U.S. voters rate the health of American democracy on a 0–100 scale right after the 2026 midterm elections compared with before the vote?"
+      },
+      {
+        "label": "Classification of the U.S. Political System (July → Nov 2026 Consensus Shift)",
+        "text": "Share of U.S. political scientists classifying the U.S. political system after the 2026 midterms. Those selecting free and fair elections with strong or moderate checks jumped from 59% in July 2026 to 78% combined in November (public combined share rose from 52% to 59%; Democrats rose 52% to 67%, while Republicans were unchanged).",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 386,
+        "cohort": "US political scientists (N = 386; vs. N = 2,750 US adults)",
+        "options": [
+          {
+            "label": "Free & fair elections with moderate checks (up from 55% in July; public 41%)",
+            "pct": 70
+          },
+          {
+            "label": "Unfair, tilted elections with weak checks (down from 41% in July; public 30%)",
+            "pct": 22
+          },
+          {
+            "label": "Free & fair elections with strong checks (up from 3% in July; public 18%)",
+            "pct": 7
+          }
+        ],
+        "quotes": [],
+        "plainQ": "After the 2026 midterms, did political scientists classify the United States as having free elections with real checks on power or unfair elections with weak checks?"
+      },
+      {
+        "label": "2026 Midterm Election Integrity: Experts vs. US Public (% Agree / Confident)",
+        "text": "Post-election integrity assessments (Nov 2026) compared with October pre-election doubts. Expert confidence in the national vote count jumped from 85% to 99.7%, and 98% called the election free and fair (up from 75% Oct median probability). Only 2% of experts (vs. 12% of Democrats and 63% of Republicans) said any candidate won solely due to fraud.",
+        "type": "rating",
+        "total": 386,
+        "cohort": "US political scientists (N = 386) vs. US adults (N = 2,750)",
+        "rating": {
+          "scale": "0–100% Agreeing / Expressing Confidence",
+          "min": 0,
+          "max": 100,
+          "minLabel": "0%",
+          "maxLabel": "100%",
+          "midLabel": "50%",
+          "mean": 95.2,
+          "unipolar": true,
+          "compactGroups": true,
+          "metricLabel": "Experts: 99.7% vote count · 98% free & fair · 2% fraud-decided",
+          "groups": [
+            {
+              "label": "Experts: National vote counted accurately (Oct: 85%)",
+              "mean": 99.7,
+              "n": 386
+            },
+            {
+              "label": "Experts: Election administrators acted fairly (Oct: 90%)",
+              "mean": 99.0,
+              "n": 386
+            },
+            {
+              "label": "Experts: 2026 midterms were free & fair (Oct prob: 75%)",
+              "mean": 98.0,
+              "n": 386
+            },
+            {
+              "label": "Democrats: 2026 midterms free & fair / count accurate",
+              "mean": 95.0,
+              "n": 2750
+            },
+            {
+              "label": "Experts: Eligible voters could cast ballots (Oct: 68%)",
+              "mean": 84.0,
+              "n": 386
+            },
+            {
+              "label": "US Public: Eligible voters could cast ballots (Oct: 74%)",
+              "mean": 81.0,
+              "n": 2750
+            },
+            {
+              "label": "US Public: Election administrators fair (Oct: 69%)",
+              "mean": 74.0,
+              "n": 2750
+            },
+            {
+              "label": "US Public: National vote counted accurately (Oct: 64%)",
+              "mean": 72.0,
+              "n": 2750
+            },
+            {
+              "label": "Republicans: Candidate won ONLY due to fraud (Experts: 2%)",
+              "mean": 63.0,
+              "n": 2750
+            },
+            {
+              "label": "Republicans: 2026 midterms were free & fair",
+              "mean": 62.0,
+              "n": 2750
+            },
+            {
+              "label": "Republicans: National vote counted accurately (Oct: 67%)",
+              "mean": 56.0,
+              "n": 2750
+            },
+            {
+              "label": "Experts: Candidate won ONLY due to fraud",
+              "mean": 2.0,
+              "n": 386
+            }
+          ]
+        },
+        "quotes": [],
+        "plainQ": "Did political scientists and voters agree that the 2026 midterm elections were free, fair, and counted accurately, and how many thought fraud decided a race?"
+      },
+      {
+        "label": "Democratic Reform Proposals: Expert Support (% Beneficial, 2021 → 2026 Shift)",
+        "text": "Share of U.S. political scientists rating each reform as beneficial to American democracy, with median estimated probability of enactment by 2030 in parentheses. Compared with 2021, expert support rose for independent citizen redistricting commissions (87% to 93%) and fell sharply for eliminating the Senate filibuster (73% to 55%). Among the public, only the National Popular Vote compact reached majority support (58%).",
+        "type": "rating",
+        "total": 386,
+        "cohort": "US political scientists (N = 386; 2021 vs. 2026 waves)",
+        "rating": {
+          "scale": "0–100% Rating Reform Beneficial to Democracy",
+          "min": 0,
+          "max": 100,
+          "minLabel": "0%",
+          "maxLabel": "100%",
+          "midLabel": "50%",
+          "mean": 72.6,
+          "unipolar": true,
+          "compactGroups": true,
+          "metricLabel": "Redistricting 93% (↑87%) · Filibuster end 55% (↓73%)",
+          "groups": [
+            {
+              "label": "Independent citizen redistricting commissions (2021: 87%; 2030 prob: 30%)",
+              "mean": 93,
+              "n": 386
+            },
+            {
+              "label": "National Popular Vote interstate compact (public: 58%; 2030 prob: 30%)",
+              "mean": 77,
+              "n": 386
+            },
+            {
+              "label": "Multi-member U.S. House districts (2030 prob: 10%)",
+              "mean": 71,
+              "n": 386
+            },
+            {
+              "label": "Ranked-choice voting in federal elections (2030 prob: 25%)",
+              "mean": 67,
+              "n": 386
+            },
+            {
+              "label": "Eliminate U.S. Senate filibuster (down from 73% in 2021; 2030 prob: 40%)",
+              "mean": 55,
+              "n": 386
+            }
+          ]
+        },
+        "quotes": [],
+        "plainQ": "Which voting and constitutional reforms—such as independent redistricting, ranked-choice voting, or ending the Senate filibuster—do political scientists think would help U.S. democracy, and how did their views shift since 2021?"
+      },
+      {
+        "label": "Why Democrats Won the 2026 Midterms (Pairwise Selection %, Experts vs. Public)",
+        "text": "Average frequency each explanation was chosen in head-to-head random pairings of eight reasons for Democrats' 2026 midterm victory. Cost of living ranked #1 across experts (92%), Democrats (83%), and Republicans (79%), while election-fraud claims split sharply by party (43% Republicans vs. 3% Democrats).",
+        "type": "rating",
+        "total": 386,
+        "cohort": "US political scientists (N = 386) vs. US adults (N = 2,750)",
+        "rating": {
+          "scale": "0–100% Pairwise Win Rate Across 8 Explanations",
+          "min": 0,
+          "max": 100,
+          "minLabel": "0%",
+          "maxLabel": "100%",
+          "midLabel": "50%",
+          "mean": 75.7,
+          "unipolar": true,
+          "compactGroups": true,
+          "metricLabel": "Cost of living 92% experts / 81% public · Iran war 67% / 66%",
+          "groups": [
+            {
+              "label": "Cost of living dissatisfaction — Experts",
+              "mean": 92,
+              "n": 386
+            },
+            {
+              "label": "Cost of living dissatisfaction — US Public (83% D / 79% R)",
+              "mean": 81,
+              "n": 2750
+            },
+            {
+              "label": "Corruption & abuse of power — Experts",
+              "mean": 68,
+              "n": 386
+            },
+            {
+              "label": "Unhappiness with war with Iran — Experts",
+              "mean": 67,
+              "n": 386
+            },
+            {
+              "label": "Unhappiness with war with Iran — US Public (68% R)",
+              "mean": 66,
+              "n": 2750
+            },
+            {
+              "label": "Corruption & abuse of power — US Public (81% D / 45% R)",
+              "mean": 64,
+              "n": 2750
+            },
+            {
+              "label": "Voter/election fraud claims — Republicans (vs. 3% Democrats)",
+              "mean": 43,
+              "n": 2750
+            }
+          ]
+        },
+        "quotes": [],
+        "plainQ": "When comparing possible reasons side by side, what do political scientists and voters say best explains why Democrats won the 2026 midterms?"
+      }
+    ]
+  },
+  {
+    "title": "Iran War Risks, Gaza, Two-State Viability, Post-Assad Syria & Regional Instability (Wave 9)",
+    "url": "https://sadat.umd.edu/sites/sadat.umd.edu/files/Questionnaire_MESB2026.pdf",
+    "date": "March 11, 2026",
+    "discipline": "Political Science & IR",
+    "panel": "Middle East Scholar Barometer",
+    "cohort": "Middle East scholars (APSA MENA, MESA, AHA & POMEPS, N = 641)",
+    "source": "UMD Critical Issues Poll & GWU POMEPS — Middle East Scholar Barometer #9 (Feb 19 – Mar 11, 2026, N = 641)",
+    "sourceType": "academic",
+    "topics": [
+      "Middle East Politics",
+      "Iran & Nuclear Policy",
+      "Israel-Palestine",
+      "Post-Assad Syria",
+      "US Foreign Policy"
+    ],
+    "questions": [
+      {
+        "label": "Q28 · Likelihood of U.S. War with Iran Under the Trump Administration",
+        "text": "What is your assessment about the likelihood of a U.S. war with Iran under President Trump's new administration? (96% combined say increased: 75% substantially, 21% somewhat; U.S. scholars 95%, outside U.S. 94%; N = 641).",
+        "consensus": {
+          "sa": 481,
+          "a": 135,
+          "u": 19,
+          "d": 6,
+          "sd": 0,
+          "no": 6,
+          "dna": 0,
+          "total": 641,
+          "p_sa": 75,
+          "p_a": 21,
+          "p_u": 3,
+          "p_d": 1,
+          "p_sd": 0,
+          "p_no": 1,
+          "maj": "Strong Agree"
+        },
+        "quotes": [],
+        "plainQ": "Do Middle East scholars think the chance of a U.S. war with Iran has gone up or down under the Trump administration?"
+      },
+      {
+        "label": "Q29 & Q31 · Expected Outcome of a U.S. Military Strike on Iran & Support for Campaign",
+        "text": "Do you think a U.S. military strike against Iran at the current moment is likely to achieve regime change? Separately (Q31), 91% oppose a U.S. military campaign against Iran (92% U.S. / 89% non-U.S.), 5% support it, and 4% don't know.",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 641,
+        "cohort": "Middle East scholars (N = 641; 91% oppose U.S. military campaign)",
+        "options": [
+          {
+            "label": "No, the regime will survive in its current form",
+            "pct": 51
+          },
+          {
+            "label": "Yes, to a failed state and long-term civil war",
+            "pct": 21
+          },
+          {
+            "label": "Yes, to a different autocratic but anti-U.S. regime",
+            "pct": 18
+          },
+          {
+            "label": "Yes, to a different autocratic but pro-U.S. regime",
+            "pct": 9
+          },
+          {
+            "label": "Yes, to a democratic and pro-U.S. regime",
+            "pct": 1
+          }
+        ],
+        "quotes": [],
+        "plainQ": "If the United States launches a military strike against Iran, do Middle East scholars think it would topple the regime, trigger civil war, or leave the regime in power?"
+      },
+      {
+        "label": "Q30 · Would a U.S. Military Strike Prevent Iran From Acquiring Nuclear Weapons?",
+        "text": "Do you think a U.S. military strike against Iran at the current moment is likely to prevent Iran from acquiring nuclear weapons? (Only 7% say long-term prevention; 39% say short-term only; 43% say no impact or acceleration).",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 641,
+        "cohort": "Middle East scholars (N = 641)",
+        "options": [
+          {
+            "label": "Yes, for a relatively short period of time",
+            "pct": 39
+          },
+          {
+            "label": "No, it will have no impact on Iran's nuclear decisions",
+            "pct": 22
+          },
+          {
+            "label": "No, it will accelerate Iran's acquisition of a nuclear weapon",
+            "pct": 21
+          },
+          {
+            "label": "I don't know",
+            "pct": 11
+          },
+          {
+            "label": "Yes, for the long term",
+            "pct": 7
+          }
+        ],
+        "quotes": [],
+        "plainQ": "Do Middle East scholars think a U.S. strike on Iran would stop Iran from getting nuclear weapons, delay it only briefly, or speed it up?"
+      },
+      {
+        "label": "Q17 · How Middle East Scholars Define Israel's Military Campaign in Gaza",
+        "text": "How would you define Israel's military campaign in Gaza? (86% combined select genocide or major war crimes akin to genocide: 54% genocide, 32% major war crimes akin to genocide; consistent inside U.S. [85%] and outside U.S. [88%]).",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 641,
+        "cohort": "Middle East scholars (N = 641)",
+        "options": [
+          {
+            "label": "Genocide (55% US / 52% non-US)",
+            "pct": 54
+          },
+          {
+            "label": "Major war crimes akin to genocide (30% US / 36% non-US)",
+            "pct": 32
+          },
+          {
+            "label": "Major war crimes but not akin to genocide",
+            "pct": 8
+          },
+          {
+            "label": "Unjustified actions but not major war crimes",
+            "pct": 3
+          },
+          {
+            "label": "Justified actions under the right to self-defense",
+            "pct": 3
+          },
+          {
+            "label": "I don't know",
+            "pct": 1
+          }
+        ],
+        "quotes": [],
+        "plainQ": "How do Middle East scholars classify Israel's military campaign in Gaza—from justified self-defense to war crimes or genocide?"
+      },
+      {
+        "label": "Q21, Q23 & Q25 · Current Reality in Israel/West Bank/Gaza & Two-State Viability",
+        "text": "Which description comes closest to the current reality in Israel, the West Bank, and Gaza? Separately, 58% say a two-state solution is no longer possible (38% possible but improbable in 10 years, 2% probable; Q21) and 84% say full democracy for Israeli citizens is incompatible with military rule over occupied territories (11% yes, 5% DK; Q25).",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 641,
+        "cohort": "Middle East scholars (N = 641; up from 62% 'akin to apartheid' in Feb 2025)",
+        "options": [
+          {
+            "label": "A one-state reality akin to apartheid (up from 62% in Wave 8)",
+            "pct": 68
+          },
+          {
+            "label": "State of Israel with semi-permanent occupation of West Bank & Gaza",
+            "pct": 25
+          },
+          {
+            "label": "State of Israel with temporary occupation",
+            "pct": 2
+          },
+          {
+            "label": "Two unequal states",
+            "pct": 2
+          },
+          {
+            "label": "A one-state reality with inequality, not akin to apartheid",
+            "pct": 2
+          },
+          {
+            "label": "I don't know",
+            "pct": 2
+          }
+        ],
+        "quotes": [],
+        "plainQ": "Which description best matches Israel, the West Bank, and Gaza today according to Middle East scholars, and do they still view a two-state solution as possible?"
+      },
+      {
+        "label": "Q36, Q38 & Q39 · 5-Year Regime-Threatening Instability Risk, Syria & U.S. Power",
+        "text": "Share of Middle East scholars rating regime-threatening instability within 5 years as 'very likely' or 'somewhat likely' across 7 countries (Q39). Separately, 51% expect post-Assad Syria to become a stable autocratic non-Islamist regime (17% Islamist, 10% state failure/civil war, 5% partition, 3% democratic; Q36), and 70% expect U.S. Middle East power to be weaker in 10 years (23% same, 6% stronger; Q38).",
+        "type": "rating",
+        "total": 641,
+        "cohort": "Middle East scholars (N = 641)",
+        "rating": {
+          "scale": "0–100% Rating Regime-Threatening Instability Very/Somewhat Likely in 5 Years",
+          "min": 0,
+          "max": 100,
+          "minLabel": "0%",
+          "maxLabel": "100%",
+          "midLabel": "50%",
+          "mean": 39.4,
+          "unipolar": true,
+          "compactGroups": true,
+          "metricLabel": "Iran 84% · Syria 74% · Iraq 45% · Saudi Arabia 8%",
+          "groups": [
+            {
+              "label": "Iran (48% very likely + 36% somewhat likely)",
+              "mean": 84,
+              "n": 641
+            },
+            {
+              "label": "Syria (23% very likely + 51% somewhat likely)",
+              "mean": 74,
+              "n": 641
+            },
+            {
+              "label": "Iraq (9% very likely + 36% somewhat likely)",
+              "mean": 45,
+              "n": 641
+            },
+            {
+              "label": "Egypt (4% very likely + 23% somewhat likely)",
+              "mean": 27,
+              "n": 641
+            },
+            {
+              "label": "Jordan (4% very likely + 18% somewhat likely)",
+              "mean": 22,
+              "n": 641
+            },
+            {
+              "label": "Türkiye (2% very likely + 14% somewhat likely)",
+              "mean": 16,
+              "n": 641
+            },
+            {
+              "label": "Saudi Arabia (1% very likely + 7% somewhat likely)",
+              "mean": 8,
+              "n": 641
+            }
+          ]
+        },
+        "quotes": [],
+        "plainQ": "Which Middle Eastern governments do regional scholars view as most at risk of major regime-threatening instability over the next five years?"
+      }
+    ]
+  },
+  {
+    "title": "Academic Self-Censorship, IHRA Definition, Social Media & AI in Higher Education (MESB Wave 9)",
+    "url": "https://sadat.umd.edu/sites/sadat.umd.edu/files/Questionnaire_MESB2026.pdf#academic-freedom-ai",
+    "date": "March 11, 2026",
+    "discipline": "Higher Education & Media",
+    "panel": "Middle East Scholar Barometer",
+    "cohort": "Middle East scholars (APSA MENA, MESA, AHA & POMEPS, N = 641)",
+    "source": "UMD Critical Issues Poll & GWU POMEPS — Middle East Scholar Barometer #9 (Feb 19 – Mar 11, 2026, N = 641)",
+    "sourceType": "academic",
+    "topics": [
+      "Academic Freedom",
+      "Self-Censorship",
+      "AI in Higher Education",
+      "Social Media",
+      "Campus Policy"
+    ],
+    "questions": [
+      {
+        "label": "Q1, Q1A, Q4 & Q7 · Academic Self-Censorship on Israel-Palestine & Primary Drivers (Q3)",
+        "text": "73% of Middle East scholars (77% inside U.S., 65% outside U.S.) report feeling the need to self-censor when speaking professionally on Israel-Palestine—and among them, 81% mainly censor criticism of Israel vs. 11% criticism of Palestinians (Q1A). 74% report more self-censorship since Oct 7, 2023 (Q4) and 52% report more one year into the Trump administration (59% U.S. vs. 37% non-U.S.; Q7). Bars show primary drivers (Q3, select all that apply).",
+        "type": "rating",
+        "total": 641,
+        "cohort": "Middle East scholars (N = 641; 73% report self-censorship)",
+        "rating": {
+          "scale": "0–100% Reporting Self-Censorship Driver / Incidence",
+          "min": 0,
+          "max": 100,
+          "minLabel": "0%",
+          "maxLabel": "100%",
+          "midLabel": "50%",
+          "mean": 46.8,
+          "unipolar": true,
+          "compactGroups": true,
+          "metricLabel": "73% self-censor · Top driver: External advocacy pressure (55%)",
+          "groups": [
+            {
+              "label": "More self-censorship since Oct 7, 2023 (Q4; US 79%)",
+              "mean": 74,
+              "n": 641
+            },
+            {
+              "label": "Feel need to self-censor on Israel-Palestine (Q1; US 77%)",
+              "mean": 73,
+              "n": 641
+            },
+            {
+              "label": "Driver: Pressure from external advocacy groups (Q3; US 58%)",
+              "mean": 55,
+              "n": 641
+            },
+            {
+              "label": "More self-censorship 1 yr into Trump admin (Q7; US 59%)",
+              "mean": 52,
+              "n": 641
+            },
+            {
+              "label": "Driver: Campus culture or offending students (Q3; US 46%)",
+              "mean": 43,
+              "n": 641
+            },
+            {
+              "label": "Driver: Discipline from university administrators (Q3; US 38%)",
+              "mean": 34,
+              "n": 641
+            },
+            {
+              "label": "Driver: Government legal restrictions on speech (Q3; US 37%)",
+              "mean": 32,
+              "n": 641
+            },
+            {
+              "label": "Driver: Affecting institutional fundraising (Q3)",
+              "mean": 14,
+              "n": 641
+            }
+          ]
+        },
+        "quotes": [],
+        "plainQ": "How many Middle East scholars say they self-censor when teaching or writing about Israel-Palestine, and which pressures—outside advocacy groups, campus culture, administrators, or government rules—drive it most?"
+      },
+      {
+        "label": "Q15 · Personal Agreement with the IHRA Definition of Antisemitism",
+        "text": "Do you personally agree with the IHRA working definition of antisemitism? (84% No [85% U.S. / 81% non-U.S.], 6% Yes, 10% Don't know; N = 641).",
+        "consensus": {
+          "sa": 0,
+          "a": 38,
+          "u": 0,
+          "d": 538,
+          "sd": 0,
+          "no": 64,
+          "dna": 0,
+          "total": 641,
+          "p_sa": 0,
+          "p_a": 6,
+          "p_u": 0,
+          "p_d": 84,
+          "p_sd": 0,
+          "p_no": 10,
+          "maj": "Strong Disagree"
+        },
+        "quotes": [],
+        "plainQ": "Do Middle East scholars personally agree with the International Holocaust Remembrance Alliance (IHRA) working definition of antisemitism?"
+      },
+      {
+        "label": "Q16B · Should Universities Require Mandatory Antisemitism / Islamophobia Training to Register?",
+        "text": "Do you believe your institution should require students to complete an online training about Islamophobia and/or antisemitism in order to register for classes? (Results shown for Islamophobia; antisemitism split was virtually identical: 53% no training, 32% broader DEI/antiracism, 6% yes specific training, 10% DK).",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 641,
+        "cohort": "Middle East scholars (N = 641)",
+        "options": [
+          {
+            "label": "No, there should be no training requirement",
+            "pct": 53
+          },
+          {
+            "label": "No, require comprehensive DEI & antiracism training instead",
+            "pct": 31
+          },
+          {
+            "label": "I don't know",
+            "pct": 10
+          },
+          {
+            "label": "Yes, require specific antisemitism / Islamophobia training",
+            "pct": 6
+          }
+        ],
+        "quotes": [],
+        "plainQ": "Do university Middle East scholars think colleges should make students take a mandatory online antisemitism or Islamophobia training before registering for classes?"
+      },
+      {
+        "label": "Q40 · How Social Media (X, TikTok) Affected Domestic Public Opinion on Israel-Palestine",
+        "text": "In your opinion, how has social media like X and TikTok affected public opinion in your country toward Israel-Palestine? (64% say more in favor of Palestine vs. 6% more in favor of Israel, 7% little effect, 23% don't know).",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 641,
+        "cohort": "Middle East scholars (N = 641)",
+        "options": [
+          {
+            "label": "More in favor of Palestine (65% US / 62% non-US)",
+            "pct": 64
+          },
+          {
+            "label": "I don't know",
+            "pct": 23
+          },
+          {
+            "label": "It has not affected opinion much",
+            "pct": 7
+          },
+          {
+            "label": "More in favor of Israel (4% US / 11% non-US)",
+            "pct": 6
+          }
+        ],
+        "quotes": [],
+        "plainQ": "Do Middle East scholars think platforms like X and TikTok shifted public opinion in their country more toward Palestinians, more toward Israel, or barely at all?"
+      },
+      {
+        "label": "Q45 & Q49 · Faculty Concern Over AI-Generated Scholarship & Classroom Student AI Policy",
+        "text": "How do you approach the use of AI by students in your classes? (Q49). Separately (Q45), 93% of scholars are concerned about AI-generated scholarship creating fake citations or inaccurate data (64% very concerned, 29% somewhat concerned, 3% neither, 2% not at all, 2% DK).",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 641,
+        "cohort": "Middle East scholars (N = 641; 93% concerned about AI fake citations)",
+        "options": [
+          {
+            "label": "Allow for research purposes only, not for writing (30% US / 47% non-US)",
+            "pct": 35
+          },
+          {
+            "label": "Do not allow it and punish if detected (29% US / 16% non-US)",
+            "pct": 25
+          },
+          {
+            "label": "Do not allow it, but make no effort to detect it (21% US / 12% non-US)",
+            "pct": 18
+          },
+          {
+            "label": "Allow as part of a teaching module on how to use AI",
+            "pct": 15
+          },
+          {
+            "label": "Allow it without restrictions",
+            "pct": 7
+          }
+        ],
+        "quotes": [],
+        "plainQ": "How do university Middle East scholars handle student use of AI in their courses—banning and punishing it, allowing it only for research, or teaching with it?"
+      }
+    ]
+  },
+  {
+    "title": "Combating Disinformation & Malign Influence: 20 Strategies & 21 Barriers (Modified Delphi)",
+    "url": "https://misinforeview.hks.harvard.edu/article/structured-expert-elicitation-on-disinformation-misinformation-and-malign-influence-barriers-strategies-and-opportunities/",
+    "date": "December 19, 2024",
+    "discipline": "Higher Education & Media",
+    "panel": "HKS Misinformation Experts",
+    "cohort": "Disinformation, misinformation & malign-influence academics & practitioners across 20 countries (N = 42 Delphi panelists)",
+    "source": "Kruger, Saletta, Ahmad & Howe (Dec 19, 2024, HKS Misinformation Review, 3-Stage Modified Delphi, N = 42)",
+    "sourceType": "academic",
+    "topics": [
+      "Disinformation",
+      "Media Literacy",
+      "Platform Regulation",
+      "Prebunking & Fact-Checking",
+      "Information Deficit Model"
+    ],
+    "questions": [
+      {
+        "label": "Appendix C (Figure C1) · Agreement on 20 Effective Strategies to Combat Disinformation (N = 42)",
+        "text": "Combined % of experts agreeing (Somewhat + Strongly Agree) that each strategy effectively combats or builds resilience to disinformation, misinformation, and malign influence (DMMI). Although research investment topped effectiveness agreement (92.9%), establishing a dedicated social-media regulatory framework (90.5%) was selected most often as the #1 five-year implementation priority.",
+        "type": "rating",
+        "total": 42,
+        "cohort": "DMMI academics & practitioners (N = 42, 3-stage modified Delphi)",
+        "rating": {
+          "scale": "0–100% Expert Panel Agreement (Somewhat + Strongly Agree)",
+          "min": 0,
+          "max": 100,
+          "minLabel": "0%",
+          "maxLabel": "100%",
+          "midLabel": "50%",
+          "mean": 79.3,
+          "unipolar": true,
+          "compactGroups": true,
+          "metricLabel": "Research 92.9% · Literacy/Schools/Regulation 90.5% · Fact-check/Prebunk 71.4%",
+          "groups": [
+            {
+              "label": "Invest in DMMI research & intervention evaluation (71.4% SA)",
+              "mean": 92.9,
+              "n": 42
+            },
+            {
+              "label": "Improve population media & information literacy (57.1% SA)",
+              "mean": 90.5,
+              "n": 42
+            },
+            {
+              "label": "Educate & raise awareness about DMMI in schools (57.1% SA)",
+              "mean": 90.5,
+              "n": 42
+            },
+            {
+              "label": "Robust social-media regulatory framework (#1 top 5-yr priority)",
+              "mean": 90.5,
+              "n": 42
+            },
+            {
+              "label": "Cross-sector collaboration (academia/civil society/gov/private)",
+              "mean": 85.7,
+              "n": 42
+            },
+            {
+              "label": "Publicly expose funding, affiliations & origins of prolific sources",
+              "mean": 85.7,
+              "n": 42
+            },
+            {
+              "label": "Support & outreach to communities most affected by DMMI",
+              "mean": 85.7,
+              "n": 42
+            },
+            {
+              "label": "Curtail financial rewards for spreading DMMI",
+              "mean": 83.3,
+              "n": 42
+            },
+            {
+              "label": "Popular media interventions (films, TV, podcasts)",
+              "mean": 81.0,
+              "n": 42
+            },
+            {
+              "label": "International / inter-state collaboration",
+              "mean": 78.6,
+              "n": 42
+            },
+            {
+              "label": "Legislation penalizing deliberate spread of disinformation",
+              "mean": 78.6,
+              "n": 42
+            },
+            {
+              "label": "Nutrition-style content accuracy warning labels for news",
+              "mean": 78.6,
+              "n": 42
+            },
+            {
+              "label": "Interventions on social & group dynamics",
+              "mean": 76.2,
+              "n": 42
+            },
+            {
+              "label": "Journalism standards for podcasts & citizen journalism",
+              "mean": 73.8,
+              "n": 42
+            },
+            {
+              "label": "Prebunking / psychological inoculation (47.6% SA)",
+              "mean": 71.4,
+              "n": 42
+            },
+            {
+              "label": "Improving journalist training (45.2% SA)",
+              "mean": 71.4,
+              "n": 42
+            },
+            {
+              "label": "Engaging, transparent fact-checking campaigns (19.1% disagree)",
+              "mean": 71.4,
+              "n": 42
+            },
+            {
+              "label": "RESIST counter-disinformation model",
+              "mean": 70.0,
+              "n": 42
+            },
+            {
+              "label": "Automated / AI approaches & enhanced cybersecurity",
+              "mean": 64.3,
+              "n": 42
+            },
+            {
+              "label": "DISARM framework model",
+              "mean": 60.0,
+              "n": 42
+            }
+          ]
+        },
+        "quotes": [],
+        "plainQ": "Which of 20 strategies—from social-media regulation and media literacy to prebunking, fact-checking, and AI tools—do disinformation experts agree actually work best?"
+      },
+      {
+        "label": "Appendix D (Figure D1) · Agreement on 21 Major Barriers to Combating Disinformation (N = 42)",
+        "text": "Combined % of experts agreeing (Somewhat + Strongly Agree) that each factor is a significant barrier to combating or building resilience to DMMI. State-actor operations (98%), institutional/media distrust (95%), politicians trafficking in disinformation (93%), cognitive biases (90%), and financial incentives (90%) topped the panel's list.",
+        "type": "rating",
+        "total": 42,
+        "cohort": "DMMI academics & practitioners (N = 42, 3-stage modified Delphi)",
+        "rating": {
+          "scale": "0–100% Expert Panel Agreement (Somewhat + Strongly Agree)",
+          "min": 0,
+          "max": 100,
+          "minLabel": "0%",
+          "maxLabel": "100%",
+          "midLabel": "50%",
+          "mean": 79.4,
+          "unipolar": true,
+          "compactGroups": true,
+          "metricLabel": "State actors 98% · Distrust 95% · Politicians 93% · AI 81%",
+          "groups": [
+            {
+              "label": "Malicious (state) actors increasing DMMI use (71% SA)",
+              "mean": 98,
+              "n": 42
+            },
+            {
+              "label": "Distrust in institutions and media (76% SA)",
+              "mean": 95,
+              "n": 42
+            },
+            {
+              "label": "Inadequate understanding of DMMI causes & effects (45% SA)",
+              "mean": 95,
+              "n": 42
+            },
+            {
+              "label": "Politicians able to fix DMMI often traffic in it (52% SA)",
+              "mean": 93,
+              "n": 42
+            },
+            {
+              "label": "Cognitive or emotional biases & vulnerabilities (71% SA)",
+              "mean": 90,
+              "n": 42
+            },
+            {
+              "label": "Financial & other incentives for creating/sharing DMMI (57% SA)",
+              "mean": 90,
+              "n": 42
+            },
+            {
+              "label": "Worsening political & ideological divide in society (69% SA)",
+              "mean": 88,
+              "n": 42
+            },
+            {
+              "label": "Relative inattention to non-English DMMI (57% SA)",
+              "mean": 86,
+              "n": 42
+            },
+            {
+              "label": "Growing gap between DMMI tech and regulation/prevention (50% SA)",
+              "mean": 86,
+              "n": 42
+            },
+            {
+              "label": "Lack of engaging media literacy & critical thinking education",
+              "mean": 81,
+              "n": 42
+            },
+            {
+              "label": "Improvements in and growing use of artificial intelligence",
+              "mean": 81,
+              "n": 42
+            },
+            {
+              "label": "Lack of appreciation of the scope and scale of DMMI",
+              "mean": 81,
+              "n": 42
+            },
+            {
+              "label": "Access to timely, factual information",
+              "mean": 81,
+              "n": 42
+            },
+            {
+              "label": "Lack of political will to support prevention efforts",
+              "mean": 79,
+              "n": 42
+            },
+            {
+              "label": "Insufficient technical understanding of DMMI in politics",
+              "mean": 76,
+              "n": 42
+            },
+            {
+              "label": "Lack of engaging, tailored community support",
+              "mean": 74,
+              "n": 42
+            },
+            {
+              "label": "Lagging scientific understanding of DMMI",
+              "mean": 74,
+              "n": 42
+            },
+            {
+              "label": "Relative shortage of quality journalism",
+              "mean": 71,
+              "n": 42
+            },
+            {
+              "label": "Lack of enforcement and penalties for creating/spreading DMMI",
+              "mean": 69,
+              "n": 42
+            },
+            {
+              "label": "Info Deficit Model still aids understanding (43% neither)",
+              "mean": 50,
+              "n": 42
+            },
+            {
+              "label": "Reliance on Info Deficit Model is a major barrier (43% neither)",
+              "mean": 48,
+              "n": 42
+            }
+          ]
+        },
+        "quotes": [],
+        "plainQ": "What are the biggest obstacles stopping societies from fighting disinformation effectively—from state propaganda and distrust in media to politicians spreading falsehoods and AI?"
+      },
+      {
+        "label": "The Information Deficit Model Split: Is Over-Reliance a Barrier to Combating Disinformation?",
+        "text": "Expert panel vote on whether reliance on the 'Information Deficit' model (assuming people believe falsehoods mainly because they lack facts) significantly impedes combating DMMI (Appendix D, Figure D1, N = 42). Panelists split almost evenly with high neutrality (48% agree, 43% neither, 9% disagree), mirroring the 50% who agreed the deficit model still contributes useful understanding.",
+        "consensus": {
+          "sa": 4,
+          "a": 16,
+          "u": 18,
+          "d": 3,
+          "sd": 1,
+          "no": 0,
+          "dna": 0,
+          "total": 42,
+          "p_sa": 10,
+          "p_a": 38,
+          "p_u": 43,
+          "p_d": 7,
+          "p_sd": 2,
+          "p_no": 0,
+          "maj": "Divided"
+        },
+        "quotes": [],
+        "plainQ": "Do disinformation experts agree that treating misinformation mainly as a lack of facts (the 'information deficit model') holds back real solutions?"
+      }
+    ]
+  },
+  {
+    "title": "Managerial Miscalibration: CFO Stock-Market Overprecision, Own-Firm IRR & Corporate Debt",
+    "url": "https://people.duke.edu/~charvey/Research/Published_Papers/P110_Managerial_miscalibration.pdf",
+    "date": "November 1, 2013",
+    "discipline": "Business, Finance & Accounting",
+    "panel": "Corporate Financial Executives (Graham et al.)",
+    "cohort": "US CFOs across 40 quarterly Duke CFO surveys (2001–2011; 13,346 1-yr & 13,058 10-yr forecasts)",
+    "source": "Ben-David, Graham & Harvey (2013, Quarterly Journal of Economics 128(4):1547–1584, N = 13,346 CFO Forecasts)",
+    "sourceType": "practitioner",
+    "topics": [
+      "Behavioral Corporate Finance",
+      "Overconfidence & Miscalibration",
+      "Stock Market Forecasts",
+      "Capital Structure",
+      "Corporate Investment"
+    ],
+    "questions": [
+      {
+        "label": "Table II Panel A · Calibration of CFOs' 80% Confidence Intervals for 1-Year S&P 500 Returns",
+        "text": "Across 40 quarterly Duke CFO surveys (2001Q2–2011Q1, 13,346 probability distributions; avg. 334 CFOs/quarter), realized 1-year S&P 500 returns landed inside CFOs' 80% confidence intervals only 36.3% of the time (36.6% survey-mean, SE 7.8%, vs. 80% benchmark, p < 0.01)—falling below the 10th percentile 30.5% of the time and above the 90th percentile 33.2% of the time.",
+        "type": "categorical",
+        "multiSelect": false,
+        "total": 13346,
+        "cohort": "US CFOs across 40 quarterly surveys (13,346 1-yr S&P 500 forecasts)",
+        "options": [
+          {
+            "label": "Inside CFOs' 80% confidence interval (vs. 80% if well-calibrated)",
+            "pct": 36.3
+          },
+          {
+            "label": "Above CFOs' 90th percentile upper bound (vs. 10% expected)",
+            "pct": 33.2
+          },
+          {
+            "label": "Below CFOs' 10th percentile lower bound (vs. 10% expected)",
+            "pct": 30.5
+          }
+        ],
+        "quotes": [],
+        "plainQ": "When corporate CFOs give an 80% confidence range for next year's S&P 500 stock return, how often does the actual return actually land inside their range?"
+      },
+      {
+        "label": "Table II Panel A · CFO 80% Confidence-Interval Hit Rate Across Market Volatility Regimes",
+        "text": "Share of realized 1-year S&P 500 returns falling inside CFOs' 80% confidence bounds by volatility regime. Although CFOs widen their lower bounds when VIX spikes (+2.2 pp width per 1 SD VIX), ex-post calibration collapses to just 23.0% during above-median VIX stress quarters (40.8% below 10th percentile, 36.2% above 90th).",
+        "type": "rating",
+        "total": 13346,
+        "cohort": "US CFOs across 40 quarterly surveys (13,346 forecasts)",
+        "rating": {
+          "scale": "0–100% Realized S&P 500 Returns Inside CFOs' 80% Confidence Interval",
+          "min": 0,
+          "max": 100,
+          "minLabel": "0%",
+          "maxLabel": "100%",
+          "midLabel": "50%",
+          "mean": 36.3,
+          "unipolar": true,
+          "compactGroups": true,
+          "metricLabel": "Well-calibrated = 80% · Actual = 36.3% · High-VIX = 23.0%",
+          "groups": [
+            {
+              "label": "Theoretical Benchmark if CFOs Were Well-Calibrated",
+              "mean": 80.0,
+              "n": 13346
+            },
+            {
+              "label": "Low-Volatility Boom Period (Jun 2003 – Nov 2006)",
+              "mean": 59.1,
+              "n": 13346
+            },
+            {
+              "label": "Quarters with Below-Median VIX",
+              "mean": 51.0,
+              "n": 13346
+            },
+            {
+              "label": "All 40 Quarterly Surveys Combined (2001–2011)",
+              "mean": 36.3,
+              "n": 13346
+            },
+            {
+              "label": "Quarters with Above-Median VIX (High Market Stress)",
+              "mean": 23.0,
+              "n": 13346
+            }
+          ]
+        },
+        "quotes": [],
+        "plainQ": "Are CFOs better calibrated when stock markets are calm, and what happens to their 80% forecast ranges during high-volatility stress periods?"
+      },
+      {
+        "label": "Table II Panel B · CFO Imputed Volatility & 80% Range Width vs. Historical S&P 500 (1950–2011)",
+        "text": "Comparison of CFOs' implied 1-year and 10-year S&P 500 uncertainty against realized S&P 500 history (1950–2011). CFOs' average 1-year 80% interval spans only 14.5 percentage points (−2.7% to +11.8%) vs. 42.2 points historically (−13.4% to +28.8%). Fully 58% of CFOs report imputed 1-year volatility below 5.1%—lower than the calmest single year in 60 years of S&P 500 history.",
+        "type": "rating",
+        "total": 13346,
+        "cohort": "US CFOs (13,346 1-yr & 13,058 10-yr forecasts) vs. S&P 500 (1950–2011)",
+        "rating": {
+          "scale": "0–50 Percentage Points (Interval Width / Annualized Volatility)",
+          "min": 0,
+          "max": 50,
+          "minLabel": "0%",
+          "maxLabel": "50%",
+          "midLabel": "25%",
+          "mean": 14.5,
+          "unipolar": true,
+          "compactGroups": true,
+          "metricLabel": "1-yr width: 14.5% CFO vs. 42.2% actual · Volatility: 5.5% vs. 13.9%",
+          "groups": [
+            {
+              "label": "S&P 500 Historical 1-Yr 80% Range Width (1950–2011)",
+              "mean": 42.2,
+              "n": 13346
+            },
+            {
+              "label": "CFOs' Forecasted 1-Yr 80% Range Width (avg −2.7% to +11.8%)",
+              "mean": 14.5,
+              "n": 13346
+            },
+            {
+              "label": "S&P 500 Historical 10-Yr Annualized Volatility (1950–2011)",
+              "mean": 14.3,
+              "n": 13058
+            },
+            {
+              "label": "S&P 500 Historical 1-Yr Volatility (1950–2011)",
+              "mean": 13.9,
+              "n": 13346
+            },
+            {
+              "label": "S&P 500 Historical 10-Yr Annualized 80% Range Width",
+              "mean": 12.4,
+              "n": 13058
+            },
+            {
+              "label": "CFOs' Imputed 10-Yr Annualized Volatility",
+              "mean": 11.2,
+              "n": 13058
+            },
+            {
+              "label": "CFOs' Forecasted 10-Yr Annualized 80% Range Width",
+              "mean": 9.4,
+              "n": 13058
+            },
+            {
+              "label": "CFOs' Imputed 1-Yr Individual Volatility (58% < 5.1% min)",
+              "mean": 5.5,
+              "n": 13346
+            }
+          ]
+        },
+        "quotes": [],
+        "plainQ": "How narrow are CFOs' stock-market uncertainty ranges compared with actual S&P 500 swings from 1950 to 2011 over 1-year and 10-year horizons?"
+      },
+      {
+        "label": "Tables VI & VII · Own-Firm IRR Spillover & Corporate Debt / Investment Effects",
+        "text": "In the 2007Q2 survey (N = 331; 214 investment decision-makers), CFOs who are overprecise about S&P 500 returns are also strongly overprecise about their own firm's project IRR (β = 0.418 all, 0.445 investment-involved, p < 0.001; optimism insignificant). In Compustat-matched firms (N = 2,511–2,601), +1 SD in short-term miscalibration predicts +1.32 pp higher book leverage (p < 0.01 vs. 22.5% mean), and +1 SD in long-term miscalibration predicts +0.60 pp higher investment intensity (p < 0.05; +0.7 pp around new CFO hiring, t = 2.0 vs. 8.7% mean).",
+        "type": "evidence",
+        "total": 2601,
+        "cohort": "Compustat-matched US CFO firms (N = 2,511–2,601) & 2007Q2 IRR survey (N = 331)",
+        "evidence": {
+          "display": "verdict",
+          "metric": "Miscalibration → Corporate Policy",
+          "scoreText": "IRR β = 0.445*** · Debt +1.32 pp*** · Invest +0.60 pp**",
+          "verdict": "Strong Behavioral Link",
+          "tone": "blue",
+          "summary": "Market overprecision spills into own-firm project IRR bounds (β=0.445, p<0.001) and predicts higher debt (+1.32 pp/SD) and investment (+0.60 pp/SD)."
+        },
+        "quotes": [],
+        "plainQ": "Does a CFO's overconfidence about stock-market uncertainty carry over into their own company's project forecasts, borrowing, and capital spending?"
+      }
+    ]
+  },
+  {
+    "title": "Managerial Attitudes and Corporate Actions: CEO vs. CFO & Lay-Public Psychometrics",
+    "url": "https://people.duke.edu/~charvey/Research/Published_Papers/P109_Managerial_attitudes_and.pdf",
+    "date": "July 1, 2013",
+    "discipline": "Business, Finance & Accounting",
+    "panel": "Corporate Financial Executives (Graham et al.)",
+    "cohort": "US & international CEOs (N = 1,180) and CFOs (N = 1,276) benchmarked against lay-population norms",
+    "source": "Graham, Harvey & Puri (2013, Journal of Financial Economics 109(1):103–121, N = 2,456 CEOs & CFOs)",
+    "sourceType": "practitioner",
+    "topics": [
+      "CEO Psychology",
+      "Risk Aversion & Optimism",
+      "Executive Compensation",
+      "M&A & Leverage",
+      "Behavioral Corporate Finance"
+    ],
+    "questions": [
+      {
+        "label": "Tables 2 & 3 · High Risk Aversion (RRA > 3.76): CEOs & CFOs vs. General Lay Population",
+        "text": "Share of executives classified as highly risk-averse (rejecting a 50/50 lifetime-income gamble of 2× vs. 4/5× current income, RRA > 3.76) compared with Barsky et al. (1997) Health and Retirement Survey lay adults of nearly identical mean age (55.6 vs. 54.1 for CEOs). Only 9.8% of U.S. CEOs and 8.4% of U.S. CFOs are highly risk-averse, compared with >64% of the lay population and significantly more non-U.S. executives.",
+        "type": "rating",
+        "total": 2456,
+        "cohort": "US CEOs (N = 1,008), Non-US CEOs (N = 162), US CFOs (N = 534), Non-US CFOs (N = 707) vs. HRS lay public",
+        "rating": {
+          "scale": "0–100% Classified as Highly Risk-Averse (RRA > 3.76)",
+          "min": 0,
+          "max": 100,
+          "minLabel": "0% Risk-Tolerant",
+          "maxLabel": "100% Highly Risk-Averse",
+          "midLabel": "50%",
+          "mean": 9.8,
+          "unipolar": true,
+          "compactGroups": true,
+          "metricLabel": "Lay Public >64% vs. US CEOs 9.8% · US CFOs 8.4%",
+          "groups": [
+            {
+              "label": "Same-Age General Lay Population (Barsky et al. HRS, >64%)",
+              "mean": 64.0,
+              "n": 11000
+            },
+            {
+              "label": "Non-U.S. CEOs (p < 0.01 vs. U.S. CEOs)",
+              "mean": 16.7,
+              "n": 162
+            },
+            {
+              "label": "Non-U.S. CFOs (p < 0.01 vs. U.S. CFOs)",
+              "mean": 13.9,
+              "n": 707
+            },
+            {
+              "label": "U.S. CEOs (mean age 54.1)",
+              "mean": 9.8,
+              "n": 1008
+            },
+            {
+              "label": "U.S. CFOs (mean age 48.6)",
+              "mean": 8.4,
+              "n": 534
+            }
+          ]
+        },
+        "quotes": [],
+        "plainQ": "How much more risk-tolerant are U.S. and foreign CEOs and CFOs than everyday adults of the same age on a standard lifetime-income gamble?"
+      },
+      {
+        "label": "Tables 2 & 3 · Psychometric Optimism, Impatience & Sure-Loss Aversion Across C-Suite Groups",
+        "text": "Share of executives scoring as very optimistic (LOT-R ≥ 3.0; U.S. CEOs mean 20.34 vs. psychology lay norm 14.33–15.15), impatient (>30% annual discount rate), or averse to sure losses (sunk-cost escalation). U.S. CEOs are far more optimistic than U.S. CFOs (80.2% vs. 65.3%, p < 0.01) and non-U.S. CEOs (54.1%, p < 0.01); in a March 2007 follow-up (N = 453 CFOs), only 5.1% of CFOs said they were more optimistic than their own CEO.",
+        "type": "rating",
+        "total": 2456,
+        "cohort": "US & Non-US CEOs (N = 1,180) and CFOs (N = 1,276)",
+        "rating": {
+          "scale": "0–100% Displaying Psychometric Trait",
+          "min": 0,
+          "max": 100,
+          "minLabel": "0%",
+          "maxLabel": "100%",
+          "midLabel": "50%",
+          "mean": 80.2,
+          "unipolar": true,
+          "compactGroups": true,
+          "metricLabel": "Very Optimistic: US CEOs 80.2% · US CFOs 65.3% · Non-US CEOs 54.1%",
+          "groups": [
+            {
+              "label": "Very Optimistic (LOT-R) — U.S. CEOs",
+              "mean": 80.2,
+              "n": 992
+            },
+            {
+              "label": "Very Optimistic (LOT-R) — U.S. CFOs (p < 0.01 vs. CEOs)",
+              "mean": 65.3,
+              "n": 534
+            },
+            {
+              "label": "Very Optimistic (LOT-R) — Non-U.S. CEOs (p < 0.01)",
+              "mean": 54.1,
+              "n": 162
+            },
+            {
+              "label": "Very Optimistic (LOT-R) — Non-U.S. CFOs (p < 0.01)",
+              "mean": 47.9,
+              "n": 707
+            },
+            {
+              "label": "Impatient (>30% discount rate) — Non-U.S. CEOs",
+              "mean": 41.4,
+              "n": 162
+            },
+            {
+              "label": "Impatient (>30% discount rate) — U.S. CEOs (vs. 26.4% US CFOs)",
+              "mean": 32.8,
+              "n": 996
+            },
+            {
+              "label": "Averse to Sure Losses — Non-U.S. CEOs (vs. 8.5% US CEOs)",
+              "mean": 19.7,
+              "n": 162
+            },
+            {
+              "label": "Averse to Sure Losses — U.S. CFOs (vs. 8.5% US CEOs)",
+              "mean": 13.2,
+              "n": 534
+            }
+          ]
+        },
+        "quotes": [],
+        "plainQ": "How do U.S. CEOs compare with U.S. CFOs and overseas executives on dispositional optimism, impatience, and reluctance to accept a sure loss?"
+      },
+      {
+        "label": "Table 5 · CEO Traits & Corporate Financial Policies (Debt, Short-Term Debt & Acquisitions)",
+        "text": "Univariate share of U.S. CEOs leading firms with high debt ratios, high short-term debt, or ≥1 acquisition in the past two years (Table 5 Panel A, N = 792–870). In multivariate regressions with firm & industry controls (Panel B, N = 504), highly risk-averse CEOs are 24.6 percentage points less likely to make acquisitions (p < 0.05), while optimistic CEOs and male CEOs rely significantly more on short-term debt.",
+        "type": "rating",
+        "total": 869,
+        "cohort": "US CEOs (N = 792–870 across Table 5 Panel A comparisons)",
+        "rating": {
+          "scale": "0–100% of U.S. CEOs Executing Corporate Policy",
+          "min": 0,
+          "max": 100,
+          "minLabel": "0%",
+          "maxLabel": "100%",
+          "midLabel": "50%",
+          "mean": 36.1,
+          "unipolar": true,
+          "compactGroups": true,
+          "metricLabel": "Fin/Acc CEO high debt 52% vs 37% · Optimist ST debt 35% vs 24%",
+          "groups": [
+            {
+              "label": "High Total Debt — Finance/Accounting CEOs (vs. 37% non-fin, p<0.01)",
+              "mean": 52,
+              "n": 796
+            },
+            {
+              "label": "High Total Debt — Non-Finance CEOs",
+              "mean": 37,
+              "n": 796
+            },
+            {
+              "label": "High Short-Term Debt — Very Optimistic CEOs (p<0.01)",
+              "mean": 35,
+              "n": 792
+            },
+            {
+              "label": "High Short-Term Debt — Less Optimistic CEOs",
+              "mean": 24,
+              "n": 792
+            },
+            {
+              "label": "Made ≥1 Acquisition (2 yrs) — Risk-Tolerant CEOs (logit −24.6 pp*)",
+              "mean": 35,
+              "n": 869
+            },
+            {
+              "label": "Made ≥1 Acquisition (2 yrs) — Highly Risk-Averse CEOs",
+              "mean": 26,
+              "n": 869
+            },
+            {
+              "label": "High Short-Term Debt — Male CEOs (vs. 17% female CEOs, p<0.01)",
+              "mean": 34,
+              "n": 804
+            },
+            {
+              "label": "High Short-Term Debt — Female CEOs",
+              "mean": 17,
+              "n": 804
+            }
+          ]
+        },
+        "quotes": [],
+        "plainQ": "Do a CEO's personality traits and career background predict whether their company carries more total debt, uses more short-term debt, or makes acquisitions?"
+      },
+      {
+        "label": "Table 6 · Risk Aversion, Impatience & CEO Pay Structure (Direct Agency-Theory Test)",
+        "text": "Share of U.S. CEOs with high fixed salary vs. high performance-sensitive pay (stock, options, bonuses) and high expected firm growth (>6%/yr) by risk aversion and impatience (N = 793–1,008). Confirming agency theory, multivariate logits show highly risk-averse CEOs are +28.7 pp more likely to receive high fixed salary (p < 0.01) and −22.3 pp less likely to receive high equity/bonus pay (p < 0.05).",
+        "type": "rating",
+        "total": 1008,
+        "cohort": "US CEOs (N = 793–1,008 across Table 6 Panel A)",
+        "rating": {
+          "scale": "0–100% of U.S. CEOs in High-Growth / Pay Category",
+          "min": 0,
+          "max": 100,
+          "minLabel": "0%",
+          "maxLabel": "100%",
+          "midLabel": "50%",
+          "mean": 57.6,
+          "unipolar": true,
+          "compactGroups": true,
+          "metricLabel": "Risk-averse CEOs: 69% high salary (+28.7 pp***) vs. 35% high equity",
+          "groups": [
+            {
+              "label": "High Expected Firm Growth — Risk-Tolerant CEOs (p<0.01)",
+              "mean": 81,
+              "n": 949
+            },
+            {
+              "label": "High Expected Firm Growth — Highly Risk-Averse CEOs",
+              "mean": 62,
+              "n": 949
+            },
+            {
+              "label": "High Fixed Salary Share — Highly Risk-Averse CEOs (logit +28.7 pp***)",
+              "mean": 69,
+              "n": 793
+            },
+            {
+              "label": "High Fixed Salary Share — Risk-Tolerant CEOs",
+              "mean": 51,
+              "n": 793
+            },
+            {
+              "label": "High Stock/Options/Bonus — Risk-Tolerant CEOs (p<0.01)",
+              "mean": 53,
+              "n": 1008
+            },
+            {
+              "label": "High Stock/Options/Bonus — Highly Risk-Averse CEOs (logit −22.3 pp**)",
+              "mean": 35,
+              "n": 1008
+            },
+            {
+              "label": "High Stock/Options/Bonus — Patient CEOs (p<0.01)",
+              "mean": 56,
+              "n": 996
+            },
+            {
+              "label": "High Stock/Options/Bonus — Impatient CEOs",
+              "mean": 42,
+              "n": 996
+            }
+          ]
+        },
+        "quotes": [],
+        "plainQ": "Are more risk-averse or impatient CEOs paid more in fixed salary and less in stock, options, and bonuses, as economic agency theory predicts?"
+      }
+    ]
   }
 ]
