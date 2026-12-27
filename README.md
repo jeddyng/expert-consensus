@@ -14,7 +14,7 @@ A lot of the best expert consensus surveys and empirical policy clearinghouses a
 
 ## Archive Coverage
 
-Currently consolidates **1,631 entries** (**369 entries in the `Meta-analyses` filter**), **4,702 propositions, effect sizes & causal policy evaluations**, and **3,754 expert quotes** across **14 disciplines** and **288 unique panels** (experts, practitioners, elected officials, landmark meta-analyses, and empirical audits only; short-term calendar forecasts and standalone lay/public samples excluded—general public data appears only when contrasted directly with experts or elected officials):
+Currently consolidates **1,630 entries** (**369 entries in the `Meta-analyses` filter**), **4,698 propositions, effect sizes & causal policy evaluations**, and **3,754 expert quotes** across **14 disciplines** and **287 unique panels** (experts, practitioners, elected officials, landmark meta-analyses, and empirical audits only; short-term calendar forecasts and standalone lay/public samples excluded—general public data appears only when contrasted directly with experts or elected officials):
 
 ### 1. Economics (41 Panels)
 - **US, Europe, and Finance** — [Kent A. Clark Center Forum (IGM)](https://kentclarkcenter.org/) *(timeless policy & causal claims; short-term calendar forecasts excluded)*
@@ -158,8 +158,7 @@ Currently consolidates **1,631 entries** (**369 entries in the `Meta-analyses` f
 - **IUSSP Global Demographers** — [Van Dalen & Henkens (2012, N=950)](https://www.demographic-research.org/volumes/vol26/16/)
 - **NIJ CrimeSolutions (Empirical Clearinghouse)** — National Institute of Justice evidence evaluations across criminal justice & deterrence programs
 
-### 9. Psychology & Behavioral Science (22 Panels)
-- **Psychotherapy Expert Delphi (Norcross et al.)** — [Norcross, Pfund & Cook (2022, *Professional Psychology*, `PMC10485922`, N=56)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10485922/) *(decennial e-Delphi across 47 methods, 12 provider groups, 6 delivery platforms & 30 clinical scenarios)*
+### 9. Psychology & Behavioral Science (21 Panels)
 - **Cognitive Performance Experts (RDoC Delphi)** — [Albertella, Kirkham, Gross et al. (2022/2023, *Frontiers in Psychology*, `PMC9901503`, N=68 across 4 panels)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9901503/) *(performance neuroscience, defense, first-responder & elite-sport consensus on 10 cognitive drivers under pressure)*
 - **Psychiatry & Behavioral Meta-Analyses (`Meta-Analysis`)** — [Goyal et al. (2014, *JAMA Intern. Med.*, `PMC4142584`, 47 active-controlled meditation RCTs)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4142584/) & [Gershoff & Grogan-Kaylor (2016, *JFP*, `PMC7992110`, 111 spanking effect sizes, N=160,927)](https://pmc.ncbi.nlm.nih.gov/articles/PMC7992110/)
 - **Linguistics & Language Science (Grambank / CATALISE)** — [Verkerk et al. (2025, *Nature Human Behaviour*, 191 linguistic universals)](https://www.nature.com/articles/s41562-025-02325-z) & [Bishop et al. (2017, CATALISE, `PMC5638113`, N=59/57 — SLI → DLD shift)](https://pmc.ncbi.nlm.nih.gov/articles/PMC5638113/)
