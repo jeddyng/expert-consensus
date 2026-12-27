@@ -169990,5 +169990,1057 @@
         "plainQ": "Are more risk-averse or impatient CEOs paid more in fixed salary and less in stock, options, and bonuses, as economic agency theory predicts?"
       }
     ]
+  },
+  {
+    "title": "Philosophers vs. Economists on Intergenerational Social Discounting & UN Climate Paths",
+    "url": "https://doi.org/10.1038/s41558-023-01681-w",
+    "date": "June 1, 2023",
+    "discipline": "Economics",
+    "panel": "Social Discounting Survey",
+    "cohort": "Social-discounting philosophers (N = 29; 63% response rate) vs. discounting economists (N = 197; total N = 224)",
+    "source": "Nesje, Drupp, Freeman & Groom (2023, Nature Climate Change 13(6):515–522, N = 29 Philosophers & N = 197 Economists)",
+    "sourceType": "academic",
+    "topics": [
+      "Social Discount Rate",
+      "Climate Economics",
+      "Intergenerational Ethics",
+      "Social Cost of Carbon",
+      "Ramsey Rule"
+    ],
+    "questions": [
+      {
+        "label": "Table SI1 · Philosophers vs. Economists: Median Long-Term Social Discount Rate & Ramsey Parameters",
+        "text": "Comparison of median recommended parameters for >100-year public projects across philosophers specializing in discounting (n = 10–14 quantitative) and economists (n = 173–183). Mean recommended real SDR is identical at 2.27% (2.3% rounded; Wilcoxon p = 0.817), while philosophers recommend significantly lower pure time preference δ (median 0.0% vs. 0.5%, p = 0.043) offset by higher inequality aversion η (median 1.3 vs. 1.0, p = 0.539).",
+        "type": "rating",
+        "total": 224,
+        "cohort": "Discounting philosophers (N = 29; n = 10–14 quant) vs. economists (N = 197; n = 173–183 quant)",
+        "rating": {
+          "scale": "0–4.0 (% Annual Rate or Dimensionless Elasticity η)",
+          "min": 0,
+          "max": 4,
+          "minLabel": "0.0",
+          "maxLabel": "4.0",
+          "midLabel": "2.0",
+          "mean": 2.0,
+          "unipolar": true,
+          "compactGroups": true,
+          "metricLabel": "Mean SDR identical (2.3%) · Median δ: 0.0% Phil vs. 0.5% Econ*",
+          "groups": [
+            {
+              "label": "Risk-Free Real Interest Rate (r, %) — Philosophers median (mean 2.1%)",
+              "mean": 2.5,
+              "n": 10
+            },
+            {
+              "label": "Social Discount Rate (SDR, %) — Philosophers median (mean 2.3%)",
+              "mean": 2.4,
+              "n": 11
+            },
+            {
+              "label": "Social Discount Rate (SDR, %) — Economists median (mean 2.3%)",
+              "mean": 2.0,
+              "n": 181
+            },
+            {
+              "label": "Risk-Free Real Interest Rate (r, %) — Economists median (mean 2.4%)",
+              "mean": 2.0,
+              "n": 176
+            },
+            {
+              "label": "Per-Capita Consumption Growth (g, %) — Economists median (mean 1.7%)",
+              "mean": 1.6,
+              "n": 181
+            },
+            {
+              "label": "Per-Capita Consumption Growth (g, %) — Philosophers median (mean 1.6%)",
+              "mean": 1.5,
+              "n": 10
+            },
+            {
+              "label": "Elasticity of Marginal Utility (η) — Philosophers median (mean 1.4)",
+              "mean": 1.3,
+              "n": 10
+            },
+            {
+              "label": "Elasticity of Marginal Utility (η) — Economists median (mean 1.4)",
+              "mean": 1.0,
+              "n": 173
+            },
+            {
+              "label": "Pure Time Preference (δ, %) — Economists median (mean 1.1%)",
+              "mean": 0.5,
+              "n": 180
+            },
+            {
+              "label": "Pure Time Preference (δ, %) — Philosophers median (mean 0.9%, p=0.043)",
+              "mean": 0.0,
+              "n": 14
+            }
+          ]
+        },
+        "quotes": [],
+        "plainQ": "Do moral philosophers and economists recommend different long-term social discount rates for climate policy, or do they converge on the same rate for different ethical reasons?"
+      },
+      {
+        "label": "Table SI1 & Text · Normative Weight, Zero Time Preference, 2% SDR Consensus & Quantification Gap",
+        "text": "Key structural contrasts between discounting philosophers (N = 29) and economists (N = 197). A 2% real SDR lies inside the acceptable range of 91% of philosophers (10 of 11) and 77% of economists. Philosophers put significantly more weight on normative intergenerational justice (78.5% mean vs. 61.5%, p = 0.040), far more often endorse δ = 0% (64% vs. 25%), and are far less willing to reduce ethics to numerical parameters (52% vs. 94%).",
+        "type": "rating",
+        "total": 224,
+        "cohort": "Discounting philosophers (N = 29) vs. economists (N = 197)",
+        "rating": {
+          "scale": "0–100% Share / Recommended Weight",
+          "min": 0,
+          "max": 100,
+          "minLabel": "0%",
+          "maxLabel": "100%",
+          "midLabel": "50%",
+          "mean": 70.0,
+          "unipolar": true,
+          "compactGroups": true,
+          "metricLabel": "2% SDR acceptable: 91% Phil / 77% Econ · δ=0%: 64% vs. 25%",
+          "groups": [
+            {
+              "label": "Provided Qualitative Ethical Critique — Philosophers (28/29)",
+              "mean": 96.6,
+              "n": 29
+            },
+            {
+              "label": "Provided Quantitative SDR Numbers — Economists (185/197)",
+              "mean": 93.9,
+              "n": 197
+            },
+            {
+              "label": "Acceptable SDR Range Includes 2% — Philosophers (10/11)",
+              "mean": 90.9,
+              "n": 11
+            },
+            {
+              "label": "Mean Normative (vs. Positive) Weight — Philosophers (median 80%)",
+              "mean": 78.5,
+              "n": 13
+            },
+            {
+              "label": "Acceptable SDR Range Includes 2% — Economists",
+              "mean": 77.0,
+              "n": 182
+            },
+            {
+              "label": "Endorse Zero Pure Time Preference (δ = 0%) — Philosophers",
+              "mean": 64.0,
+              "n": 14
+            },
+            {
+              "label": "Mean Normative (vs. Positive) Weight — Economists (median 70%, p=0.040)",
+              "mean": 61.5,
+              "n": 182
+            },
+            {
+              "label": "Provided Quantitative SDR Numbers — Philosophers (15/29)",
+              "mean": 51.7,
+              "n": 29
+            },
+            {
+              "label": "Provided Qualitative Comments — Economists (100/197)",
+              "mean": 50.8,
+              "n": 197
+            },
+            {
+              "label": "Endorse Zero Pure Time Preference (δ = 0%) — Economists",
+              "mean": 25.0,
+              "n": 180
+            }
+          ]
+        },
+        "quotes": [],
+        "plainQ": "How differently do philosophers and economists weigh fairness versus market interest rates, zero pure time preference, and using formulas for climate ethics?"
+      },
+      {
+        "label": "Figure 2 · Implied Optimal Climate Path in Updated DICE Model (SCC & 2100 Warming)",
+        "text": "Plugging the median philosopher parameters (δ = 0.075%, η = 1.25 on complete pairs) and median economist parameters (δ = 0.5%, η = 1.0) into an updated DICE Integrated Assessment Model yields nearly indistinguishable optimal climate paths: a 2020 Social Cost of Carbon slightly above $200/tCO2 and ~1.4°C warming by 2100—supporting the UN Paris Agreement targets.",
+        "type": "evidence",
+        "total": 224,
+        "cohort": "Discounting philosophers (N = 29) & economists (N = 197) applied to DICE IAM",
+        "evidence": {
+          "display": "verdict",
+          "metric": "Multidisciplinary Climate Path",
+          "scoreText": "SDR ≈ 2% · SCC > $200/tCO2 · ~1.4°C by 2100",
+          "verdict": "Strong Convergence",
+          "tone": "green",
+          "summary": "Lower philosopher time preference (0.075% vs 0.5%) and higher inequality aversion (1.25 vs 1.0) cancel out in DICE, backing UN Paris targets."
+        },
+        "quotes": [],
+        "plainQ": "When you put philosophers' and economists' median discount values into a standard climate-economy model, what carbon price and warming path do they recommend?"
+      }
+    ]
+  },
+  {
+    "title": "Debt-Financed Infrastructure Special Fund: Additionality, Private Crowding-In & EU Fiscal Rules (53rd ifo Panel)",
+    "url": "https://www.ifo.de/en/facts/2025-10-14/special-fund-under-scrutiny-economists-express-doubts",
+    "date": "October 14, 2025",
+    "discipline": "Economics",
+    "panel": "Germany",
+    "cohort": "Economics professors at German universities (53rd ifo–F.A.Z. Economists Panel, N = 179)",
+    "source": "53rd ifo and Frankfurter Allgemeine Zeitung Economists Panel (Sep 30 – Oct 7, 2025, N = 179 German Economics Professors)",
+    "sourceType": "academic",
+    "topics": [
+      "Fiscal Policy",
+      "Public Investment",
+      "Crowding In vs. Out",
+      "Debt Brake",
+      "EU Fiscal Rules"
+    ],
+    "questions": [
+      {
+        "label": "Crowding-In vs. Crowding-Out: Effect of Public Infrastructure Investment on Private Investment",
+        "text": "How will additional public funding for infrastructure from Germany's €500 billion debt-financed special fund affect private investment? (62% expect a positive crowding-in effect—7% very positive, 55% positive—vs. 21% neutral, 15% negative, 1% very negative, 1% don't know; N = 179).",
+        "consensus": {
+          "sa": 13,
+          "a": 98,
+          "u": 38,
+          "d": 27,
+          "sd": 2,
+          "no": 2,
+          "dna": 0,
+          "total": 179,
+          "p_sa": 7,
+          "p_a": 55,
+          "p_u": 21,
+          "p_d": 15,
+          "p_sd": 1,
+          "p_no": 1,
+          "maj": "Agree"
+        },
+        "quotes": [],
+        "plainQ": "Do German economics professors expect debt-financed public infrastructure spending to crowd in more private investment or crowd it out via higher interest rates?"
+      },
+      {
+        "label": "Additionality & Sector Spending Priorities for the €500B Infrastructure Fund (N = 179)",
+        "text": "Economics professors estimate on average that only 47% of the €500 billion special fund will go to genuinely additional public investment (most answers 20%–60%, reflecting budget substitution into regular spending; 24 experts expect <20%, 38 expect >60%). Bars show share citing each priority sector (multiple selections allowed; N = 179).",
+        "type": "rating",
+        "total": 179,
+        "cohort": "German economics professors (N = 179; mean expected additionality = 47%)",
+        "rating": {
+          "scale": "0–100% of Professors Selecting Priority / Expected Additionality",
+          "min": 0,
+          "max": 100,
+          "minLabel": "0%",
+          "maxLabel": "100%",
+          "midLabel": "50%",
+          "mean": 47.0,
+          "unipolar": true,
+          "compactGroups": true,
+          "metricLabel": "Mean genuine additionality: 47% · Top sectors: Transport 84% & Energy 73%",
+          "groups": [
+            {
+              "label": "Priority Sector: Transport Infrastructure (151/179)",
+              "mean": 84.4,
+              "n": 179
+            },
+            {
+              "label": "Priority Sector: Energy Infrastructure (131/179)",
+              "mean": 73.2,
+              "n": 179
+            },
+            {
+              "label": "Expected Share Going to Genuinely Additional Investment (mean)",
+              "mean": 47.0,
+              "n": 179
+            },
+            {
+              "label": "Priority Sector: Civil Defense & Population Protection (61/179)",
+              "mean": 34.1,
+              "n": 179
+            },
+            {
+              "label": "Priority Sector: Hospital Infrastructure (37/179)",
+              "mean": 20.7,
+              "n": 179
+            },
+            {
+              "label": "Priority Sector: Cultural & Sports Facilities (12/179)",
+              "mean": 6.7,
+              "n": 179
+            }
+          ]
+        },
+        "quotes": [],
+        "plainQ": "How much of Germany's €500 billion infrastructure fund do economists think will fund truly new investment rather than replacing regular budgets, and which sectors should get priority?"
+      },
+      {
+        "label": "10-Year Outlook for Germany's Infrastructure Quality After the Special Fund",
+        "text": "How do German economics professors expect the condition of Germany's infrastructure to evolve over the next ten years? (51% expect improvement—5% significantly better, 46% somewhat better—vs. 25% unchanged, 12% somewhat worse, 11% significantly worse, 1% don't know; N = 179).",
+        "consensus": {
+          "sa": 9,
+          "a": 82,
+          "u": 45,
+          "d": 21,
+          "sd": 20,
+          "no": 2,
+          "dna": 0,
+          "total": 179,
+          "p_sa": 5,
+          "p_a": 46,
+          "p_u": 25,
+          "p_d": 12,
+          "p_sd": 11,
+          "p_no": 1,
+          "maj": "Lean Agree"
+        },
+        "quotes": [],
+        "plainQ": "Do German economists expect the nation's physical infrastructure to be in better or worse shape ten years from now despite the €500 billion special fund?"
+      },
+      {
+        "label": "Can Germany Still Comply with EU Stability and Growth Pact Fiscal Rules?",
+        "text": "Do German economics professors expect Germany to be able to comply with European Union fiscal rules after relaxing the domestic debt brake for defense and the €500 billion special fund? (58% No, 22% Yes, 20% Don't know; N = 179).",
+        "consensus": {
+          "sa": 0,
+          "a": 39,
+          "u": 0,
+          "d": 104,
+          "sd": 0,
+          "no": 36,
+          "dna": 0,
+          "total": 179,
+          "p_sa": 0,
+          "p_a": 22,
+          "p_u": 0,
+          "p_d": 58,
+          "p_sd": 0,
+          "p_no": 20,
+          "maj": "Disagree"
+        },
+        "quotes": [],
+        "plainQ": "Do German economics professors think Germany can stay within European Union debt and deficit rules after exempting defense and adding a €500 billion fund?"
+      }
+    ]
+  },
+  {
+    "title": "Expert Elicitations vs. Learning-Curve Models: Empirical Audit of Energy Technology Cost Forecasts",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8271727/",
+    "date": "July 6, 2021",
+    "discipline": "Engineering, Energy & Climate Policy",
+    "panel": "Energy & Decarbonization Expert Elicitations",
+    "cohort": "Empirical backtest of 25 energy-technology expert elicitation datasets (2007–2016) vs. Wright's & Moore's Law models against realized 2019 costs",
+    "source": "Meng, Way, Verdolini & Diaz Anadón (2021, PNAS 118(27):e1917165118, PMC8271727)",
+    "sourceType": "academic",
+    "topics": [
+      "Energy Forecasting",
+      "Wright's Law",
+      "Solar & Wind Costs",
+      "Nuclear Power",
+      "Expert Overconfidence"
+    ],
+    "questions": [
+      {
+        "label": "Figures 1–3 · Backtest Scorecard: Expert Elicitations vs. Learning-Curve Models (2019 Realized & 2030 Outlook)",
+        "text": "Systematic evaluation comparing harmonized energy-technology expert elicitations (25 datasets, 2007–2016) against probabilistic Wright's law (deployment) and Moore's law (time) models for 6 energy technologies with full 2019 cost data (nuclear, solar PV, onshore wind, offshore wind, alkaline & PEM electrolysis) and 10 technologies projected to 2030. Model-based 5th–95th percentile intervals captured observed 2019 costs for 6/6 technologies (5/6 even inside the 25th–75th IQR for Stochastic Shock W1/M1), whereas expert elicitations captured only 2/6 (onshore & offshore wind).",
+        "type": "rating",
+        "total": 25,
+        "cohort": "25 energy expert elicitation datasets audited across 6 technologies (2019) & 10 technologies (2030)",
+        "rating": {
+          "scale": "0–100% Share of Energy Technologies Passing Benchmark",
+          "min": 0,
+          "max": 100,
+          "minLabel": "0%",
+          "maxLabel": "100%",
+          "midLabel": "50%",
+          "mean": 72.8,
+          "unipolar": true,
+          "compactGroups": true,
+          "metricLabel": "2019 5–95% hit rate: Models 100% (6/6) vs. Experts 33% (2/6)",
+          "groups": [
+            {
+              "label": "Wright's/Moore's Law (W1/M1/W2) 5th–95th Range Hit 2019 Cost (6/6)",
+              "mean": 100.0,
+              "n": 6
+            },
+            {
+              "label": "2030 Model Medians Lower Than Expert Medians — All Except Nuclear (9/10)",
+              "mean": 90.0,
+              "n": 10
+            },
+            {
+              "label": "Model-Based Median Closer to Realized 2019 Cost Than Experts (5/6)",
+              "mean": 83.3,
+              "n": 6
+            },
+            {
+              "label": "Stochastic Shock Models (W1/M1) 25th–75th IQR Hit 2019 Cost (5/6)",
+              "mean": 83.3,
+              "n": 6
+            },
+            {
+              "label": "All Methods Underestimated Cost Drop — All Except Nuclear (5/6)",
+              "mean": 83.3,
+              "n": 6
+            },
+            {
+              "label": "Model Uncertainty Range Wider Than Expert Elicitation Range (4/6)",
+              "mean": 66.7,
+              "n": 6
+            },
+            {
+              "label": "Expert Elicitation 5th–95th Range Hit Realized 2019 Cost (2/6: Wind only)",
+              "mean": 33.3,
+              "n": 6
+            }
+          ]
+        },
+        "quotes": [],
+        "plainQ": "When tested against actual 2019 energy prices, did structured expert surveys or mathematical learning-curve models predict clean-energy costs more accurately?"
+      },
+      {
+        "label": "Modularity & Overconfidence Verdict: Why Experts Missed Solar & Electrolysis While Over-Optimizing Nuclear",
+        "text": "Even though every audited expert elicitation protocol included explicit anti-overconfidence procedures, experts produced narrower 5th–95th percentile intervals than historical models in 4 of 6 technologies (and for 2030 forecasts), causing 4 of 6 realized 2019 costs to fall outside their 90% bounds. Experts systematically underestimated cost drops for modular clean technologies (solar PV, wind, electrolyzers) while being more optimistic than historical trends on non-modular nuclear power.",
+        "type": "evidence",
+        "total": 25,
+        "cohort": "25 harmonized energy-technology expert elicitations vs. 25 observed cost series",
+        "evidence": {
+          "display": "verdict",
+          "metric": "Forecast Accuracy Audit",
+          "scoreText": "Models 6/6 hit vs. Experts 2/6 · 5/6 closer medians",
+          "verdict": "Models Beat Experts",
+          "tone": "blue",
+          "summary": "Wright's/Moore's law models beat expert elicitations on 2019 calibration (6/6 vs 2/6) and medians (5/6); experts underpredicted modular tech drops and overpredicted nuclear drops."
+        },
+        "quotes": [],
+        "plainQ": "Why did expert surveys miss actual clean-energy cost drops so often compared with simple historical learning-curve models?"
+      }
+    ]
+  },
+  {
+    "title": "Geologic CO2 Sequestration Well Timelines in the United States: Six-Stage Expert Elicitation",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10769833/",
+    "date": "January 2, 2024",
+    "discipline": "Engineering, Energy & Climate Policy",
+    "panel": "Energy & Decarbonization Expert Elicitations",
+    "cohort": "U.S. geologic sequestration, geology, permitting & legal specialists (3 elicited experts per clearance point across 6 stages)",
+    "source": "Moore, Karplus & Morgan (2024, PNAS 121(1):e2307984120, PMC10769833)",
+    "sourceType": "academic",
+    "topics": [
+      "Carbon Capture & Sequestration",
+      "EPA Class VI Permits",
+      "Energy Permitting",
+      "Decarbonization Timelines",
+      "Infrastructure Bottlenecks"
+    ],
+    "questions": [
+      {
+        "label": "Table 1 & SI Table S2 · Total Years Required to Establish an Operational U.S. CO2 Sequestration Well",
+        "text": "Stochastic simulation summing subjective probability distributions elicited from U.S. specialists across all six clearance points (site identification, characterization & pore-space access, EPA Class VI permitting, litigation, well construction, injection authorization; excluding CO2 pipelines). Using averaged expert judgments, mean completion time is 7.5 years (90% interval: 5.5–9.6 years, upper bound 12.0 years). Even under the most optimistic expert distributions, mean time is 4.1 years (5th–95th: 3.6–7.1 years).",
+        "type": "rating",
+        "total": 18,
+        "cohort": "U.S. CCS specialists (3 distributions elicited per stage across 6 clearance points)",
+        "rating": {
+          "scale": "0–16 Years From Site Identification to Operational CO2 Injection",
+          "min": 0,
+          "max": 16,
+          "minLabel": "0 yrs",
+          "maxLabel": "16 yrs",
+          "midLabel": "8 yrs",
+          "mean": 7.5,
+          "unipolar": true,
+          "compactGroups": true,
+          "metricLabel": "Averaged Mean: 7.5 yrs (90% CI: 5.5–9.6 yrs; max 12.0 yrs)",
+          "groups": [
+            {
+              "label": "Most Pessimistic Experts — 95th Percentile",
+              "mean": 15.0,
+              "n": 18
+            },
+            {
+              "label": "Averaged Experts — Upper Bound Maximum",
+              "mean": 12.0,
+              "n": 18
+            },
+            {
+              "label": "Most Pessimistic Experts — Mean Time",
+              "mean": 10.9,
+              "n": 18
+            },
+            {
+              "label": "Averaged Experts — 95th Percentile (5.5–9.6 yr 90% CI)",
+              "mean": 9.6,
+              "n": 18
+            },
+            {
+              "label": "Averaged Experts — Mean (18-mo pore space: 7.6; 6-mo: 7.4)",
+              "mean": 7.5,
+              "n": 18
+            },
+            {
+              "label": "Most Optimistic Experts — 95th Percentile",
+              "mean": 7.1,
+              "n": 18
+            },
+            {
+              "label": "Most Pessimistic Experts — 5th Percentile",
+              "mean": 6.9,
+              "n": 18
+            },
+            {
+              "label": "Averaged Experts — 5th Percentile",
+              "mean": 5.5,
+              "n": 18
+            },
+            {
+              "label": "Most Optimistic Experts — Mean Time",
+              "mean": 4.1,
+              "n": 18
+            },
+            {
+              "label": "Most Optimistic Experts — 5th Percentile",
+              "mean": 3.6,
+              "n": 18
+            }
+          ]
+        },
+        "quotes": [],
+        "plainQ": "How many years do carbon-storage experts expect it to take to find, permit, build, and open an underground CO2 disposal well in the United States?"
+      },
+      {
+        "label": "Bottleneck Verdict: Permitting, Pore Space & Pipeline Lower-Bound Reality",
+        "text": "Although EPA materials cite an 18–24 month Class VI permit target, experts identify four dominant bottlenecks—geologic characterization, private pore-space acquisition, EPA Class VI permit review, and litigation—pushing end-to-end timelines to 5.5–9.6 years even in well-characterized Appalachian shale states and before adding CO2 pipeline siting and construction.",
+        "type": "evidence",
+        "total": 18,
+        "cohort": "U.S. CCS geology, permitting & legal specialists (CMU PNAS elicitation)",
+        "evidence": {
+          "display": "verdict",
+          "metric": "U.S. CCS Deployment Bottleneck",
+          "scoreText": "7.5 yrs mean · 5.5–9.6 yrs (90% CI) · pipelines excluded",
+          "verdict": "Major Delay Risk",
+          "tone": "amber",
+          "summary": "Building a U.S. CO2 injection well takes 5.5–9.6 years (90% CI, 12-yr max) before pipeline siting, driven by Class VI permits, pore space, and litigation."
+        },
+        "quotes": [],
+        "plainQ": "Which approval steps slow down underground carbon storage in the United States, and why are these 5.5-to-9.6-year estimates still a lower bound?"
+      }
+    ]
+  },
+  {
+    "title": "The Predicted Future of Psychotherapy: Decennial e-Delphi Poll of 56 Experts",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10485922/",
+    "date": "April 1, 2022",
+    "discipline": "Psychology & Behavioral Science",
+    "panel": "Psychotherapy Expert Delphi (Norcross et al.)",
+    "cohort": "Psychotherapy researchers & clinical experts across U.S. orientations (2-round decennial e-Delphi, N = 56)",
+    "source": "Norcross, Pfund & Cook (2022, Professional Psychology: Research and Practice 53(2):109–115, PMC10485922, N = 56)",
+    "sourceType": "academic",
+    "topics": [
+      "Psychotherapy",
+      "Clinical Psychology",
+      "Cognitive-Behavioral Therapy",
+      "Psychoanalysis",
+      "Teletherapy"
+    ],
+    "questions": [
+      {
+        "label": "Table 1 · Rising vs. Declining Therapeutic Methods & Interventions Over the Next Decade (1–7 Scale)",
+        "text": "Round 2 mean ratings from 56 psychotherapy experts (1 = great decrease, 4 = remain the same, 7 = great increase; SDs narrowed on 121/141 [86%] items from Round 1 to Round 2). Digital/skill-building/acceptance methods topped expected growth (online self-help 5.75, VR 5.11, routine outcome monitoring 5.05, emotion regulation 5.04), while classic psychoanalytic and aversive methods faced steepest decline (free association 2.09, aversive conditioning 2.09, dream work 2.50, transference interpretation 2.70). Psychedelic drugs (3.96, SD 1.25) drew the highest disagreement.",
+        "type": "rating",
+        "total": 56,
+        "cohort": "Psychotherapy experts (N = 56, Round 2 Delphi means on 1–7 scale)",
+        "rating": {
+          "scale": "1 Great Decrease · 4 Stay Same · 7 Great Increase",
+          "min": 1,
+          "max": 7,
+          "minLabel": "1 Great Decrease",
+          "maxLabel": "7 Great Increase",
+          "midLabel": "4 Same",
+          "mean": 4.05,
+          "unipolar": true,
+          "compactGroups": true,
+          "metricLabel": "Top risers: Online self-help 5.75, VR 5.11 · Bottom: Free assoc. 2.09",
+          "groups": [
+            {
+              "label": "Online self-help (#1 riser; SD 0.84)",
+              "mean": 5.75,
+              "n": 56
+            },
+            {
+              "label": "Virtual reality methods (#2; SD 1.02)",
+              "mean": 5.11,
+              "n": 56
+            },
+            {
+              "label": "Routine outcome monitoring / ROM (#3; SD 1.02)",
+              "mean": 5.05,
+              "n": 56
+            },
+            {
+              "label": "Teaching emotional regulation (#4; SD 0.89)",
+              "mean": 5.04,
+              "n": 56
+            },
+            {
+              "label": "Fostering the therapeutic alliance (#5; SD 0.91)",
+              "mean": 4.98,
+              "n": 56
+            },
+            {
+              "label": "Acceptance methods (#6; SD 0.78)",
+              "mean": 4.96,
+              "n": 56
+            },
+            {
+              "label": "Positive psychology methods (#7; SD 0.91)",
+              "mean": 4.78,
+              "n": 56
+            },
+            {
+              "label": "Homework assignments (#8) & Relapse prevention (#9: 4.74)",
+              "mean": 4.75,
+              "n": 56
+            },
+            {
+              "label": "Meditation methods (#11; SD 0.84)",
+              "mean": 4.67,
+              "n": 56
+            },
+            {
+              "label": "Behavioral activation (#14) & Cognitive restructuring (#15: 4.59)",
+              "mean": 4.61,
+              "n": 56
+            },
+            {
+              "label": "Psychedelic drugs (#31; highest SD = 1.25)",
+              "mean": 3.96,
+              "n": 56
+            },
+            {
+              "label": "Hypnosis (#40; SD 0.93)",
+              "mean": 2.93,
+              "n": 56
+            },
+            {
+              "label": "Transference interpretation (#41; SD 0.87)",
+              "mean": 2.7,
+              "n": 56
+            },
+            {
+              "label": "Cathartic methods (#43; SD 0.81)",
+              "mean": 2.55,
+              "n": 56
+            },
+            {
+              "label": "Dream work (#44; SD 0.95)",
+              "mean": 2.5,
+              "n": 56
+            },
+            {
+              "label": "Encounter exercises (#45; SD 0.97)",
+              "mean": 2.38,
+              "n": 56
+            },
+            {
+              "label": "Aversive conditioning (#46; SD 0.79)",
+              "mean": 2.09,
+              "n": 56
+            },
+            {
+              "label": "Free association (#47 steepest decliner; SD 0.84)",
+              "mean": 2.09,
+              "n": 56
+            }
+          ]
+        },
+        "quotes": [],
+        "plainQ": "Which psychotherapy techniques do clinical experts expect to grow most over the next decade, and which older methods—like free association, dream work, or hypnosis—do they expect to fade?"
+      },
+      {
+        "label": "Table 2 · Expanding vs. Declining Psychotherapy Providers Over the Next Decade (All 12 Professions)",
+        "text": "Round 2 mean ratings across all 12 provider groups delivering psychotherapy (1 = great decrease, 4 = same, 7 = great increase; N = 56). Master-level counselors (5.42) and clinical social workers (5.05) topped projected growth, psychologists remained steady (4.38), and psychiatrists (2.74) were the sole profession predicted to decline in delivering psychotherapy.",
+        "type": "rating",
+        "total": 56,
+        "cohort": "Psychotherapy experts (N = 56, Round 2 Delphi means)",
+        "rating": {
+          "scale": "1 Great Decrease · 4 Stay Same · 7 Great Increase",
+          "min": 1,
+          "max": 7,
+          "minLabel": "1 Decrease",
+          "maxLabel": "7 Increase",
+          "midLabel": "4 Same",
+          "mean": 4.37,
+          "unipolar": true,
+          "compactGroups": true,
+          "metricLabel": "Master's counselors 5.42 · Psychologists 4.38 · Psychiatrists 2.74",
+          "groups": [
+            {
+              "label": "Master-level counselors (#1; SD 0.85)",
+              "mean": 5.42,
+              "n": 56
+            },
+            {
+              "label": "Clinical social workers (#2; SD 0.80)",
+              "mean": 5.05,
+              "n": 56
+            },
+            {
+              "label": "Psychiatric nurses (#3; SD 0.89)",
+              "mean": 4.81,
+              "n": 56
+            },
+            {
+              "label": "Personal coaches (#4; SD 0.85)",
+              "mean": 4.71,
+              "n": 56
+            },
+            {
+              "label": "Master-level family therapists (#5; SD 0.94)",
+              "mean": 4.71,
+              "n": 56
+            },
+            {
+              "label": "Self-help groups (#6; SD 0.94)",
+              "mean": 4.59,
+              "n": 56
+            },
+            {
+              "label": "Psychologists (#7 — expected stable; SD 0.87)",
+              "mean": 4.38,
+              "n": 56
+            },
+            {
+              "label": "Peer counselors (#8; SD 0.98)",
+              "mean": 4.33,
+              "n": 56
+            },
+            {
+              "label": "Paraprofessionals (#9; SD 1.01)",
+              "mean": 4.13,
+              "n": 56
+            },
+            {
+              "label": "Pastoral counselors (#10; SD 0.80)",
+              "mean": 3.8,
+              "n": 56
+            },
+            {
+              "label": "Baccalaureate-level therapists (#11; SD 0.97)",
+              "mean": 3.8,
+              "n": 56
+            },
+            {
+              "label": "Psychiatrists (#12 — sole declining group; SD 0.84)",
+              "mean": 2.74,
+              "n": 56
+            }
+          ]
+        },
+        "quotes": [],
+        "plainQ": "Which mental-health professions do experts expect to provide a larger share of psychotherapy in the coming decade, and which group is expected to provide less?"
+      },
+      {
+        "label": "Table 3 · Therapy Delivery Platforms Over the Next Decade (All 6 Platforms)",
+        "text": "Round 2 mean growth ratings across all six psychotherapy delivery channels (1 = great decrease, 4 = same, 7 = great increase; N = 56). Videoconferencing (5.93), hybrid/flexible platforms (5.76), and smartphone apps (5.07) were rated most likely to expand, while in-person face-to-face therapy (3.58) was projected to remain roughly stable rather than collapse.",
+        "type": "rating",
+        "total": 56,
+        "cohort": "Psychotherapy experts (N = 56, Round 2 Delphi means)",
+        "rating": {
+          "scale": "1 Great Decrease · 4 Stay Same · 7 Great Increase",
+          "min": 1,
+          "max": 7,
+          "minLabel": "1 Decrease",
+          "maxLabel": "7 Increase",
+          "midLabel": "4 Same",
+          "mean": 4.92,
+          "unipolar": true,
+          "compactGroups": true,
+          "metricLabel": "Videoconferencing 5.93 · Apps 5.07 · In-person 3.58 (stable)",
+          "groups": [
+            {
+              "label": "Therapy via videoconferencing (SD 0.60)",
+              "mean": 5.93,
+              "n": 56
+            },
+            {
+              "label": "Therapy via multiple or flexible hybrid platforms (SD 0.79)",
+              "mean": 5.76,
+              "n": 56
+            },
+            {
+              "label": "Therapy via smartphone apps (SD 0.57)",
+              "mean": 5.07,
+              "n": 56
+            },
+            {
+              "label": "Therapy via telephone (SD 0.92)",
+              "mean": 4.67,
+              "n": 56
+            },
+            {
+              "label": "Therapy via texting (SD 0.79)",
+              "mean": 4.52,
+              "n": 56
+            },
+            {
+              "label": "Therapy via in-person, face-to-face sessions (SD 0.76)",
+              "mean": 3.58,
+              "n": 56
+            }
+          ]
+        },
+        "quotes": [],
+        "plainQ": "Do psychotherapy experts expect video, hybrid, and app-based therapy to surge while in-person sessions stay roughly steady or shrink?"
+      },
+      {
+        "label": "Table 4 · Likelihood of 14 Key Clinical, AI, Neuroscience & Effectiveness Scenarios (1–7 Scale)",
+        "text": "Round 2 likelihood ratings (1 = very unlikely, 4 = uncertain, 7 = very likely; N = 56). Experts strongly expected personalization (5.35–5.69), insurance requiring evidence-based practice (5.24), primary-care integration (5.18), shorter treatment lengths (4.74), and harm-reduction addiction goals (4.71)—yet were skeptical that overall psychotherapy effectiveness will appreciably improve (4.04), that revolutionary techniques will replace traditional ones (3.15), or that experts can accurately predict the field's future (2.65).",
+        "type": "rating",
+        "total": 56,
+        "cohort": "Psychotherapy experts (N = 56, Round 2 Delphi means on 1–7 likelihood scale)",
+        "rating": {
+          "scale": "1 Very Unlikely · 4 Uncertain · 7 Very Likely",
+          "min": 1,
+          "max": 7,
+          "minLabel": "1 Very Unlikely",
+          "maxLabel": "7 Very Likely",
+          "midLabel": "4 Uncertain",
+          "mean": 4.57,
+          "unipolar": true,
+          "compactGroups": true,
+          "metricLabel": "EBP for insurance 5.24 · Overall efficacy gain 4.04 · Breakthroughs 3.15",
+          "groups": [
+            {
+              "label": "Personalize therapy to cultural identities (#1; SD 0.79)",
+              "mean": 5.69,
+              "n": 56
+            },
+            {
+              "label": "Personalize therapy to transdiagnostic traits (#2; SD 0.89)",
+              "mean": 5.35,
+              "n": 56
+            },
+            {
+              "label": "Routinely treat behavioral side of chronic illnesses (#3)",
+              "mean": 5.27,
+              "n": 56
+            },
+            {
+              "label": "Insurance requires evidence-based practices / EBP (#4)",
+              "mean": 5.24,
+              "n": 56
+            },
+            {
+              "label": "Psychotherapy integrates further into primary care (#5)",
+              "mean": 5.18,
+              "n": 56
+            },
+            {
+              "label": "More states let psychologists prescribe medications (#11)",
+              "mean": 4.82,
+              "n": 56
+            },
+            {
+              "label": "Overall length (sessions) of psychotherapy decreases (#12)",
+              "mean": 4.74,
+              "n": 56
+            },
+            {
+              "label": "More non-abstinence / harm-reduction addiction goals (#13)",
+              "mean": 4.71,
+              "n": 56
+            },
+            {
+              "label": "AI & ML improve treatment matching & effectiveness (#16)",
+              "mean": 4.49,
+              "n": 56
+            },
+            {
+              "label": "Pharmacotherapy expands at expense of psychotherapy (#18)",
+              "mean": 4.33,
+              "n": 56
+            },
+            {
+              "label": "Neuroscience advances increase psychotherapy efficacy (#21)",
+              "mean": 4.31,
+              "n": 56
+            },
+            {
+              "label": "Overall effectiveness of psychotherapy improves appreciably (#25)",
+              "mean": 4.04,
+              "n": 56
+            },
+            {
+              "label": "Revolutionary new techniques replace traditional therapy (#29)",
+              "mean": 3.15,
+              "n": 56
+            },
+            {
+              "label": "Experts can accurately predict the future of psychotherapy (#30)",
+              "mean": 2.65,
+              "n": 56
+            }
+          ]
+        },
+        "quotes": [],
+        "plainQ": "Do psychotherapy experts expect AI, neuroscience, or major breakthroughs to make therapy noticeably more effective over the next decade, or mostly expect incremental shifts in personalization and delivery?"
+      }
+    ]
+  },
+  {
+    "title": "Cognitive Drivers of Optimal Performance Under Pressure: Four-Panel International Delphi",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9901503/",
+    "date": "January 10, 2023",
+    "discipline": "Psychology & Behavioral Science",
+    "panel": "Cognitive Performance Experts (RDoC Delphi)",
+    "cohort": "Performance neuroscience, military/defense, civilian high-stakes & elite-sport experts across 3 rounds (N = 68; 94% retention)",
+    "source": "Albertella, Kirkham, Gross et al. (2022/2023, Frontiers in Psychology, PMC9901503, N = 68 Across 4 Panels)",
+    "sourceType": "academic",
+    "topics": [
+      "Cognitive Psychology",
+      "Performance Under Pressure",
+      "Attention & Working Memory",
+      "Cognitive Control",
+      "Arousal Regulation"
+    ],
+    "questions": [
+      {
+        "label": "Tables 3 & 4 · All 10 Transdisciplinary Cognitive Constructs Reaching ≥80% Consensus Across All 4 Panels",
+        "text": "Mean % endorsement across all four independent expert panels—Performance Neuroscience, Defense/Military, Civilian High-Stakes (first responders/aviation), and Competitive Sport (N = 68 Round 1, 94% retention across 3 rounds)—for the 10 RDoC/expert-suggested constructs that cleared the ≥80% consensus threshold in every single panel. Attention ranked #1 overall (98.5% mean across panels), followed by Performance Monitoring (#2, 95.5%) and Arousal Regulation (#3, 87.3%).",
+        "type": "rating",
+        "total": 68,
+        "cohort": "4 panels: Performance Neuroscience, Defense, Civilian High-Stakes & Competitive Sport (N = 68)",
+        "rating": {
+          "scale": "0–100% Mean Consensus Endorsement Across All 4 Panels",
+          "min": 0,
+          "max": 100,
+          "minLabel": "0%",
+          "maxLabel": "100%",
+          "midLabel": "50%",
+          "mean": 90.8,
+          "unipolar": true,
+          "compactGroups": true,
+          "metricLabel": "Top 3 ranked: Attention (98.5%) · Monitoring (95.5%) · Arousal (87.3%)",
+          "groups": [
+            {
+              "label": "#1 Rank · Attention (100% / 100% / 93.8% / 100%)",
+              "mean": 98.5,
+              "n": 68
+            },
+            {
+              "label": "#2 Rank · Cognitive Control: Performance Monitoring (92.9–100%)",
+              "mean": 95.5,
+              "n": 68
+            },
+            {
+              "label": "#8 Rank · Self-Knowledge (92.9% / 85% / 100% / 88.9%)",
+              "mean": 91.7,
+              "n": 68
+            },
+            {
+              "label": "#4 Rank · Cognitive Control: Goal Selection & Maintenance (83.3–100%)",
+              "mean": 91.5,
+              "n": 68
+            },
+            {
+              "label": "#6 Rank · Working Memory: Flexible Updating (81.3–100%)",
+              "mean": 91.3,
+              "n": 68
+            },
+            {
+              "label": "#5 Rank · Cognitive Control: Response Selection & Inhibition (83.3–95%)",
+              "mean": 89.7,
+              "n": 68
+            },
+            {
+              "label": "#10 Rank · Shifting / Task-Set Flexibility (83.3–95%)",
+              "mean": 89.2,
+              "n": 68
+            },
+            {
+              "label": "#3 Rank · Arousal Regulation (92.9% / 80% / 92.9% / 83.3%)",
+              "mean": 87.3,
+              "n": 68
+            },
+            {
+              "label": "#9 Rank · Working Memory: Interference Control (81.3–92.9%)",
+              "mean": 87.0,
+              "n": 68
+            },
+            {
+              "label": "#7 Rank · Working Memory: Active Maintenance (81.3–89.5%)",
+              "mean": 86.4,
+              "n": 68
+            }
+          ]
+        },
+        "quotes": [],
+        "plainQ": "Which mental abilities do neuroscientists, military leaders, first-responder experts, and sports psychologists all agree matter most for performing well under high pressure?"
+      },
+      {
+        "label": "Table 3 · Where Applied Experts & Neuroscientists Diverged — and Constructs Failing Consensus",
+        "text": "Contrast between applied practitioners (Defense, Civilian High-Stakes, Competitive Sport) and academic Performance Neuroscientists on key RDoC constructs (final-round % endorsement, Table 3). All three applied panels endorsed Processing Speed (87.5–90.0%) and Visual Perception (90.0–100%)—yet neuroscientists did not (78.6% and 42.9%). Conversely, Negative Valence constructs (Fear/Acute Threat 56.3–72.2%, Anxiety 57.1–73.7%), Reward/Delay Valuation (5–22.2%), and Innate Motor Patterns (7.1–35.7%) failed to reach cross-panel consensus.",
+        "type": "rating",
+        "total": 68,
+        "cohort": "Applied panels (Defense, Civilian High-Stakes, Sport) vs. Performance Neuroscience (N = 68)",
+        "rating": {
+          "scale": "0–100% Final-Round Endorsement Rate (80% = Consensus Cutoff)",
+          "min": 0,
+          "max": 100,
+          "minLabel": "0%",
+          "maxLabel": "100%",
+          "midLabel": "50%",
+          "mean": 59.5,
+          "unipolar": true,
+          "compactGroups": true,
+          "metricLabel": "Visual Perception: 95% applied vs. 43% neuro · Fear/Anxiety <74%",
+          "groups": [
+            {
+              "label": "Visual Perception — Applied Panels Avg (90% Def / 93.8% Civ / 100% Sport)",
+              "mean": 94.6,
+              "n": 54
+            },
+            {
+              "label": "Processing Speed — Applied Panels Avg (90% / 87.5% / 88.9%)",
+              "mean": 88.8,
+              "n": 54
+            },
+            {
+              "label": "Understanding Mental States — Applied Panels Avg (89.5% / 87.5% / 88.9%)",
+              "mean": 88.6,
+              "n": 54
+            },
+            {
+              "label": "Processing Speed — Academic Performance Neuroscientists (no consensus)",
+              "mean": 78.6,
+              "n": 14
+            },
+            {
+              "label": "Potential Threat / Anxiety — 4-Panel Mean (57.1–73.7%; no consensus)",
+              "mean": 68.6,
+              "n": 68
+            },
+            {
+              "label": "Acute Threat / Fear — 4-Panel Mean (56.3–72.2%; no consensus)",
+              "mean": 65.8,
+              "n": 68
+            },
+            {
+              "label": "Sleep & Wakefulness — 4-Panel Mean (50.0–73.7%; no consensus)",
+              "mean": 62.3,
+              "n": 68
+            },
+            {
+              "label": "Visual Perception — Academic Performance Neuroscientists (42.9%)",
+              "mean": 42.9,
+              "n": 14
+            },
+            {
+              "label": "Innate Motor Patterns — 4-Panel Mean (7.1–35.7%; rejected)",
+              "mean": 20.0,
+              "n": 68
+            },
+            {
+              "label": "Delay Valuation / Discounting — 4-Panel Mean (5.0–22.2%; rejected)",
+              "mean": 17.5,
+              "n": 68
+            }
+          ]
+        },
+        "quotes": [],
+        "plainQ": "Where do real-world military, aviation, and sports performance experts disagree with academic neuroscientists about what drives performance under pressure—and which popular factors failed to make the cut?"
+      }
+    ]
   }
 ]

@@ -301,6 +301,9 @@ PANEL_COHORTS = {
     'Disorders of Consciousness Clinical Audits (Laureys et al.)': 'clinical consensus vs. repeated CRS-R bedside audits (N = 137 brain-injured patients)',
     'WHO Foodborne Disease Experts (FERG)': 'WHO global foodborne-disease & source-attribution experts across 14 subregions (N = 72)',
     'International Cancer Microbiome Consortium (ICMC)': 'international oncology & microbiome specialists (ICMC roundtable, N = 18 / 16 voters)',
+    'Energy & Decarbonization Expert Elicitations': 'energy-technology & geologic CCS structured expert elicitation panels (PNAS)',
+    'Psychotherapy Expert Delphi (Norcross et al.)': 'psychotherapy researchers & clinical leaders (Norcross decennial e-Delphi, N = 56)',
+    'Cognitive Performance Experts (RDoC Delphi)': 'performance neuroscience, defense, civilian high-stakes & elite-sport experts (N = 68)',
 }
 
 PANEL_SOURCE_TYPES = {
@@ -516,6 +519,9 @@ PANEL_SOURCE_TYPES = {
     'Disorders of Consciousness Clinical Audits (Laureys et al.)': 'clearinghouse',
     'WHO Foodborne Disease Experts (FERG)': 'academic',
     'International Cancer Microbiome Consortium (ICMC)': 'academic',
+    'Energy & Decarbonization Expert Elicitations': 'academic',
+    'Psychotherapy Expert Delphi (Norcross et al.)': 'academic',
+    'Cognitive Performance Experts (RDoC Delphi)': 'academic',
 }
 
 
@@ -2697,6 +2703,9 @@ const PANEL_LABELS = {
   'Disorders of Consciousness Clinical Audits (Laureys et al.)': 'Disorders of Consciousness Audits (Wang/Laureys)',
   'WHO Foodborne Disease Experts (FERG)': 'WHO Foodborne Disease Experts (FERG 2016)',
   'International Cancer Microbiome Consortium (ICMC)': 'International Cancer Microbiome Consortium (ICMC)',
+  'Energy & Decarbonization Expert Elicitations': 'Energy & Decarbonization Elicitations (PNAS)',
+  'Psychotherapy Expert Delphi (Norcross et al.)': 'Psychotherapy Expert Delphi (Norcross 2022)',
+  'Cognitive Performance Experts (RDoC Delphi)': 'Cognitive Performance Experts (RDoC Delphi)',
 };
 
 const PANEL_COHORTS = __PANEL_COHORTS_JSON__;
