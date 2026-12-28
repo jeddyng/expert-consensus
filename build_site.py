@@ -303,6 +303,7 @@ PANEL_COHORTS = {
     'International Cancer Microbiome Consortium (ICMC)': 'international oncology & microbiome specialists (ICMC roundtable, N = 18 / 16 voters)',
     'Energy & Decarbonization Expert Elicitations': 'energy-technology & geologic CCS structured expert elicitation panels (PNAS)',
     'Cognitive Performance Experts (RDoC Delphi)': 'performance neuroscience, defense, civilian high-stakes & elite-sport experts (N = 68)',
+    'Adolescent & Lifespan Longitudinal Audits': 'longitudinal adolescent-to-adult developmental cohort studies (Child Development)',
 }
 
 PANEL_SOURCE_TYPES = {
@@ -520,6 +521,7 @@ PANEL_SOURCE_TYPES = {
     'International Cancer Microbiome Consortium (ICMC)': 'academic',
     'Energy & Decarbonization Expert Elicitations': 'academic',
     'Cognitive Performance Experts (RDoC Delphi)': 'academic',
+    'Adolescent & Lifespan Longitudinal Audits': 'clearinghouse',
 }
 
 
@@ -2703,6 +2705,7 @@ const PANEL_LABELS = {
   'International Cancer Microbiome Consortium (ICMC)': 'International Cancer Microbiome Consortium (ICMC)',
   'Energy & Decarbonization Expert Elicitations': 'Energy & Decarbonization Elicitations (PNAS)',
   'Cognitive Performance Experts (RDoC Delphi)': 'Cognitive Performance Experts (RDoC Delphi)',
+  'Adolescent & Lifespan Longitudinal Audits': 'Adolescent & Lifespan Longitudinal Audits',
 };
 
 const PANEL_COHORTS = __PANEL_COHORTS_JSON__;

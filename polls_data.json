@@ -170681,5 +170681,540 @@
         "plainQ": "Where do real-world military, aviation, and sports performance experts disagree with academic neuroscientists about what drives performance under pressure—and which popular factors failed to make the cut?"
       }
     ]
+  },
+  {
+    "title": "What Ever Happened to the 'Cool' Kids? Early Adolescent Pseudomature Behavior & Age 21–23 Outcomes",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4165811/",
+    "date": "September 1, 2014",
+    "discipline": "Psychology & Behavioral Science",
+    "panel": "Adolescent & Lifespan Longitudinal Audits",
+    "cohort": "Community sample of U.S. adolescents tracked 10 years from age 13 to 23 (Allen et al., 2014, N = 184)",
+    "source": "Allen, Schad, Oudekerk & Chango (2014, Child Development 85(5):1866–1880, PMC4165811, N = 184)",
+    "sourceType": "clearinghouse",
+    "topics": [
+      "Adolescent Popularity",
+      "Pseudomature Behavior",
+      "Substance Use",
+      "Criminal Behavior",
+      "Peer Relationships"
+    ],
+    "questions": [
+      {
+        "label": "Tables 3–6 · Early Adolescent Pseudomature Behavior (Age 13–15) Predicting Age 21–23 Adult Outcomes (β)",
+        "text": "Standardized regression coefficients (β) from hierarchical models predicting young-adult outcomes at ages 21–23 from early adolescent pseudomature behavior (minor deviance, choosing physically attractive peers, precocious romantic activity; α = 0.75), controlling for gender, family income, and baseline age-13–15 substance use, crime, or friendship competence (N = 184). Once pseudomature behavior entered the models, baseline teenage substance use (β = 0.02–0.06) and baseline crime (β = 0.08) dropped to non-significance.",
+        "type": "rating",
+        "total": 184,
+        "cohort": "Community adolescents tracked age 13 to 23 (N = 184; multi-reporter & peer ratings)",
+        "rating": {
+          "scale": "−0.50 to +0.50 Standardized Regression Coefficient (β)",
+          "min": -0.5,
+          "max": 0.5,
+          "mid": 0,
+          "bipolar": true,
+          "minLabel": "−0.50 Worse / Lower",
+          "maxLabel": "+0.50 Higher",
+          "midLabel": "0 Null",
+          "mean": 0.21,
+          "compactGroups": true,
+          "metricLabel": "Substance problems β=+0.45*** · Crime β=+0.22*** · Peer competence β=−0.24**",
+          "groups": [
+            {
+              "label": "Problems Related to Alcohol & Marijuana Use, Age 21–23 (ΔR²=0.129***)",
+              "mean": 0.45,
+              "n": 184
+            },
+            {
+              "label": "Alcohol & Marijuana Use Frequency, Age 21–23 (ΔR²=0.098***)",
+              "mean": 0.4,
+              "n": 184
+            },
+            {
+              "label": "Serious Criminal Behavior, Age 21–23 (ΔR²=0.036***)",
+              "mean": 0.22,
+              "n": 184
+            },
+            {
+              "label": "Perceived Partner Focus on Status in Breakups, Age 22–23 (ΔR²=0.035**)",
+              "mean": 0.2,
+              "n": 184
+            },
+            {
+              "label": "Peer-Rated Close Relationship Competence, Age 22 (ΔR²=0.054**)",
+              "mean": -0.24,
+              "n": 184
+            }
+          ]
+        },
+        "quotes": [],
+        "plainQ": "When 13-to-15-year-olds act 'cool' through minor rule-breaking, early dating, and chasing attractive peers, how does that predict their substance use, crime, and friendship skills a decade later?"
+      },
+      {
+        "label": "Tables 1 & 2 · Short-Term Popularity Boost at Age 13 vs. Rapid Fade-Out by Age 15",
+        "text": "Early valuing of peer approval at age 13 predicted all three pseudomature behaviors (attractive close peers β = 0.20**, precocious dating β = 0.16*, minor delinquency β = 0.15*). Pseudomature behavior correlated with sociometric popularity at age 13 (r = 0.28***; growth-curve intercept B = +0.45**) but declined steadily as peers matured (Time × Pseudomature B = −0.18*), fading to r = 0.18* at age 14 and non-significant r = 0.10 at age 15.",
+        "type": "rating",
+        "total": 184,
+        "cohort": "Community adolescents tracked annually from age 13 to 15 (N = 184)",
+        "rating": {
+          "scale": "−0.30 to +0.30 Correlation (r) / Standardized Effect (β / B)",
+          "min": -0.3,
+          "max": 0.3,
+          "mid": 0,
+          "bipolar": true,
+          "minLabel": "−0.30 Decline",
+          "maxLabel": "+0.30 Positive Link",
+          "midLabel": "0 Null",
+          "mean": 0.13,
+          "compactGroups": true,
+          "metricLabel": "Popularity fades: r=0.28*** (13) → 0.18* (14) → 0.10 ns (15)",
+          "groups": [
+            {
+              "label": "Pseudomature Behavior → Sociometric Popularity at Age 13 (r, p<0.001)",
+              "mean": 0.28,
+              "n": 184
+            },
+            {
+              "label": "Valuing Peer Approval (13) → Selecting Attractive Peers (β, p=0.004)",
+              "mean": 0.2,
+              "n": 184
+            },
+            {
+              "label": "Pseudomature Behavior → Sociometric Popularity at Age 14 (r, p<0.05)",
+              "mean": 0.18,
+              "n": 184
+            },
+            {
+              "label": "Valuing Peer Approval (13) → Precocious Romantic Activity (β, p=0.04)",
+              "mean": 0.16,
+              "n": 184
+            },
+            {
+              "label": "Valuing Peer Approval (13) → Minor Delinquency (β, p=0.01)",
+              "mean": 0.15,
+              "n": 184
+            },
+            {
+              "label": "Pseudomature Behavior → Sociometric Popularity at Age 15 (r, n.s.)",
+              "mean": 0.1,
+              "n": 184
+            },
+            {
+              "label": "Popularity Trajectory Slope, Age 13→15 (Time × Pseudomature B, p<0.05)",
+              "mean": -0.18,
+              "n": 184
+            }
+          ]
+        },
+        "quotes": [],
+        "plainQ": "Does acting 'cool' early in middle school actually keep teens popular through high school, or does that status boost fade once classmates mature?"
+      },
+      {
+        "label": "Longitudinal Verdict: Short-Term Status vs. Adult Adjustment Cost",
+        "text": "Following 184 community adolescents over 10 years with peer nominations, interviews, and multi-reporter assessments, Allen et al. (2014) found no moderation by gender or family income: early pseudomature 'coolness' buys only brief age-13 popularity while strongly predicting age 21–23 substance problems, crime, and weaker close friendships.",
+        "type": "evidence",
+        "total": 184,
+        "cohort": "Community sample tracked age 13 to 23 (Allen et al., 2014, N = 184)",
+        "evidence": {
+          "display": "verdict",
+          "metric": "10-Year Longitudinal Trajectory",
+          "scoreText": "Age-13 popularity fades by 15 · Subst. problems β=+0.45***",
+          "verdict": "Short-Term Gain, Long-Term Cost",
+          "tone": "red",
+          "summary": "Early 'cool' behavior fades in popularity by age 15 and predicts substance problems (β=0.45), crime (β=0.22), and weaker peer competence (β=−0.24) at 21–23."
+        },
+        "quotes": [],
+        "plainQ": "What is the overall 10-year takeaway on early-adolescent 'cool' behavior versus genuine peer competence?"
+      }
+    ]
+  },
+  {
+    "title": "Do High School Sports Build or Reveal Character? Causal Selection-Bounds Audit Across 3 U.S. Cohorts",
+    "url": "https://docs.iza.org/dp11110.pdf",
+    "date": "June 1, 2018",
+    "discipline": "Economics",
+    "panel": "Higher Education & Labor Economics Audits",
+    "cohort": "Three U.S. longitudinal cohorts: NLSY79 (N = 8,830), NELS:88 (N = 8,969) & Add Health (N = 11,153; total N = 28,952)",
+    "source": "Ransom & Ransom (2018, Economics of Education Review 64:75–89 / IZA DP 11110, N = 28,952)",
+    "sourceType": "clearinghouse",
+    "topics": [
+      "High School Sports",
+      "Causal Inference & Selection",
+      "Earnings & Wages",
+      "College Graduation",
+      "Adult Health"
+    ],
+    "questions": [
+      {
+        "label": "Tables 4–7 · Naive Raw OLS vs. Full-Controls Estimates of High School Sports on Wages & College Graduation",
+        "text": "Estimated log-wage (×100, approx. %) and college-graduation (percentage points) gaps for high school athletes across NLSY79, NELS:88, and Add Health (N = 28,952). Adding observable controls cuts naive wage premiums roughly in half (e.g., NLSY79 men +17.2% to +7.7%; NLSY79 women +11.5% to +1.7% n.s.), and applying Krauth/Altonji selection bounds (λ ∈ [0, 1]) yields 95% confidence intervals that include zero for wages and college graduation across all three cohorts.",
+        "type": "rating",
+        "total": 28952,
+        "cohort": "NLSY79 (N = 8,830), NELS:88 (N = 8,969) & Add Health (N = 11,153)",
+        "rating": {
+          "scale": "−20 to +20 (% Log Wages or Percentage-Point Graduation Gap)",
+          "min": -20,
+          "max": 20,
+          "mid": 0,
+          "bipolar": true,
+          "minLabel": "−20",
+          "maxLabel": "+20",
+          "midLabel": "0 Null",
+          "mean": 9.8,
+          "compactGroups": true,
+          "metricLabel": "Raw gaps +9–17% shrink sharply; λ∈[0,1] bounds all bracket zero",
+          "groups": [
+            {
+              "label": "Men Log Wages (NLSY79) — Raw OLS (+17.2%***) vs. Controls (+7.7%***)",
+              "mean": 17.2,
+              "n": 3296
+            },
+            {
+              "label": "Men Log Wages (NELS:88) — Full Controls (bounds [+3.3,+12.8], 95% CI includes 0)",
+              "mean": 12.8,
+              "n": 3864
+            },
+            {
+              "label": "Women Log Wages (NLSY79) — Raw OLS (+11.5%***) vs. Controls (+1.7% n.s.)",
+              "mean": 11.5,
+              "n": 2935
+            },
+            {
+              "label": "Men College Graduation (NELS:88) — Full Controls (bounds [−1.2,+9.5])",
+              "mean": 9.5,
+              "n": 4227
+            },
+            {
+              "label": "Women College Graduation (NELS:88) — Full Controls (bounds [−9.1,+8.6])",
+              "mean": 8.6,
+              "n": 4705
+            },
+            {
+              "label": "Women Log Wages (NELS:88) — Full Controls (bounds [−21.0,+8.3])",
+              "mean": 8.3,
+              "n": 4072
+            },
+            {
+              "label": "Men Log Wages (NLSY79) — Full Controls (bounds [−25.0,+7.7])",
+              "mean": 7.7,
+              "n": 3296
+            },
+            {
+              "label": "Men Log Wages (Add Health) — Full Controls (bounds [−88.6,+76.4])",
+              "mean": 7.2,
+              "n": 3128
+            },
+            {
+              "label": "Women Log Wages (Add Health) — Full Controls (n.s.; bounds [−23.3,+5.6])",
+              "mean": 5.6,
+              "n": 3977
+            },
+            {
+              "label": "Women Log Wages (NLSY79) — Full Controls (n.s.; bounds [−17.3,+1.7])",
+              "mean": 1.7,
+              "n": 2935
+            }
+          ]
+        },
+        "quotes": [],
+        "plainQ": "Once you account for family background, ability, and unmeasured selection bias, does playing high school sports actually raise adult wages or college graduation?"
+      },
+      {
+        "label": "Tables 8 & 9 · Adult Health & Risky Behavior Effects of High School Sports (Full Controls, Percentage Points)",
+        "text": "Full-control estimates (in percentage points) for adult regular exercise, obesity, and alcohol abuse across NLSY79, NELS:88, and Add Health. Regular adult exercise among men is the sole positive outcome that holds up across cohorts and under selection bounds (NELS:88 +17.5 pp, bounds [+17.5, +23.4 pp], 95% CI [+14.2, +35.0 pp]). Former athletes are not less likely to be obese (NLSY79 men +1.6 pp higher obesity, bounds [+1.6, +8.2 pp]) and show higher alcohol abuse in NELS:88 (+10.7 pp men, +4.3 pp women).",
+        "type": "rating",
+        "total": 19000,
+        "cohort": "NLSY79, NELS:88 & Add Health adult follow-ups (N = 4,213–5,965 per cell)",
+        "rating": {
+          "scale": "−20 to +20 Percentage-Point Adult Outcome Difference",
+          "min": -20,
+          "max": 20,
+          "mid": 0,
+          "bipolar": true,
+          "minLabel": "−20 pp",
+          "maxLabel": "+20 pp",
+          "midLabel": "0 Null",
+          "mean": 6.4,
+          "compactGroups": true,
+          "metricLabel": "Men regular exercise +17.5 pp (survives bounds) · No obesity drop",
+          "groups": [
+            {
+              "label": "Men: Regular Adult Exercise (NELS:88; bounds [+17.5,+23.4 pp]***)",
+              "mean": 17.5,
+              "n": 4224
+            },
+            {
+              "label": "Men: Adult Alcohol Abuse (NELS:88; bounds [+0.5,+10.7 pp])",
+              "mean": 10.7,
+              "n": 4213
+            },
+            {
+              "label": "Women: Regular Adult Exercise (NELS:88; bounds [−11.6,+9.3 pp])",
+              "mean": 9.3,
+              "n": 4740
+            },
+            {
+              "label": "Men: Regular Adult Exercise (Add Health; p<0.01)",
+              "mean": 9.1,
+              "n": 5040
+            },
+            {
+              "label": "Women: Adult Alcohol Abuse (NELS:88; bounds [−9.7,+4.3 pp])",
+              "mean": 4.3,
+              "n": 4731
+            },
+            {
+              "label": "Men: Adult Obesity (NLSY79; bounds [+1.6,+8.2 pp]** higher)",
+              "mean": 1.6,
+              "n": 4296
+            },
+            {
+              "label": "Women: Adult Obesity (NLSY79; bounds [−1.6,+4.6 pp])",
+              "mean": -1.6,
+              "n": 4534
+            },
+            {
+              "label": "Women: Adult Obesity (Add Health; bounds [−4.2,+41.4 pp])",
+              "mean": -4.2,
+              "n": 5838
+            }
+          ]
+        },
+        "quotes": [],
+        "plainQ": "Do high school athletes exercise more as adults, have lower obesity rates, or drink more alcohol once selection bias is tested?"
+      },
+      {
+        "label": "Causal Identification Verdict: Selection ('Reveals Character') vs. Human Capital ('Builds Character')",
+        "text": "Using selection-on-unobservables bounding across three nationally representative U.S. panels (NLSY79, NELS:88, Add Health), Ransom & Ransom (2018) find that modest unobserved selection eliminates nearly all educational and earnings returns to high school sports—supporting the view that high school sports largely reveal pre-existing traits and socioeconomic advantage rather than causally creating wage gains.",
+        "type": "evidence",
+        "total": 28952,
+        "cohort": "Three U.S. longitudinal cohorts (NLSY79, NELS:88, Add Health; N = 28,952)",
+        "evidence": {
+          "display": "verdict",
+          "metric": "Causal Selection-Bounds Audit",
+          "scoreText": "Wages & college bounds hit 0 · Men exercise +17.5 pp survives",
+          "verdict": "Mostly Selection Effects",
+          "tone": "amber",
+          "summary": "Across 3 U.S. cohorts, selection bounds eliminate consistent wage or college gains from high school sports; only men's adult exercise survives."
+        },
+        "quotes": [],
+        "plainQ": "According to Ransom & Ransom's causal bounds test, do high school sports build career-boosting character or mostly select already-advantaged students?"
+      }
+    ]
+  },
+  {
+    "title": "The Benefits of Scholastic Athletics: High School, College Varsity & Intramural Outcomes (NELS:88 & ELS:2002)",
+    "url": "https://bfi.uchicago.edu/wp-content/uploads/2025/07/BFI_WP_2025-94.pdf",
+    "date": "July 1, 2025",
+    "discipline": "Economics",
+    "panel": "Higher Education & Labor Economics Audits",
+    "cohort": "U.S. longitudinal cohorts tracked from high school into mid-20s: NELS:88 (N = 10,827) & ELS:2002 (N = 10,895; total N = 21,722)",
+    "source": "Heckman, Loughlin & Tian (July 2025, BFI WP 2025-94 / NBER WP 34046, N = 21,722)",
+    "sourceType": "clearinghouse",
+    "topics": [
+      "Scholastic Athletics",
+      "College Varsity & Intramurals",
+      "Social Mobility",
+      "Graduation & Wages",
+      "NCAA Division I"
+    ],
+    "questions": [
+      {
+        "label": "Table 17 · Propensity-Score Matching Effects of High School & College Varsity Athletics Across NELS:88 & ELS:2002",
+        "text": "Abadie-Imbens propensity score matching estimates controlling for family income, parents' education, single-parent household, race, cognitive ability (Z-score), and socioemotional traits (locus of control, self-concept, effort/persistence; NELS:88 N = 10,827, ELS:2002 N = 10,895). Values show percentage-point gains in graduation/attendance and log-wage gains (×100, approx. %) in mid-20s full-time work.",
+        "type": "rating",
+        "total": 21722,
+        "cohort": "NELS:88 (N = 10,827) & ELS:2002 (N = 10,895) propensity-score matched students",
+        "rating": {
+          "scale": "0–20 (Percentage-Point Attainment Lift or % Mid-20s Log Wage Lift)",
+          "min": 0,
+          "max": 20,
+          "minLabel": "0",
+          "maxLabel": "+20",
+          "midLabel": "+10",
+          "mean": 8.2,
+          "unipolar": true,
+          "compactGroups": true,
+          "metricLabel": "HS→4-yr college +9–12 pp*** · College varsity wages +4–18%",
+          "groups": [
+            {
+              "label": "College Varsity → Mid-20s Log Wages (ELS Female, p<0.01)",
+              "mean": 18.3,
+              "n": 10895
+            },
+            {
+              "label": "College Varsity → Bachelor's Degree (NELS Female, p<0.01)",
+              "mean": 14.7,
+              "n": 10827
+            },
+            {
+              "label": "HS Varsity → 4-Yr College Attendance (NELS Male, p<0.01)",
+              "mean": 12.4,
+              "n": 10827
+            },
+            {
+              "label": "College Varsity → Mid-20s Log Wages (NELS Female, p<0.05)",
+              "mean": 10.4,
+              "n": 10827
+            },
+            {
+              "label": "HS Varsity → 4-Yr College Attendance (ELS Female, p<0.01)",
+              "mean": 10.4,
+              "n": 10895
+            },
+            {
+              "label": "HS Varsity → 4-Yr College Attendance (NELS Female, p<0.01)",
+              "mean": 9.8,
+              "n": 10827
+            },
+            {
+              "label": "HS Varsity → 4-Yr College Attendance (ELS Male, p<0.01)",
+              "mean": 9.2,
+              "n": 10895
+            },
+            {
+              "label": "College Varsity → Mid-20s Log Wages (NELS Male, p<0.05)",
+              "mean": 9.2,
+              "n": 10827
+            },
+            {
+              "label": "College Varsity → Bachelor's Degree (NELS Male, p<0.01)",
+              "mean": 8.8,
+              "n": 10827
+            },
+            {
+              "label": "HS Varsity → High School Graduation (NELS Male, p<0.01)",
+              "mean": 7.1,
+              "n": 10827
+            },
+            {
+              "label": "College Varsity → Bachelor's Degree (ELS Male, p<0.10)",
+              "mean": 5.3,
+              "n": 10895
+            },
+            {
+              "label": "HS Varsity → High School Graduation (NELS Female & ELS Male, p<0.01)",
+              "mean": 4.8,
+              "n": 10895
+            },
+            {
+              "label": "College Varsity → Mid-20s Log Wages (ELS Male, n.s.)",
+              "mean": 4.2,
+              "n": 10895
+            },
+            {
+              "label": "HS Varsity → High School Graduation (ELS Female, p<0.10)",
+              "mean": 2.0,
+              "n": 10895
+            },
+            {
+              "label": "College Varsity → Bachelor's Degree (ELS Female, n.s.)",
+              "mean": 1.1,
+              "n": 10895
+            }
+          ]
+        },
+        "quotes": [],
+        "plainQ": "When matching student-athletes to non-athletes with similar grades, personality traits, and family income, how much higher are their graduation rates and starting wages?"
+      },
+      {
+        "label": "Tables 10, 13 & 16 · College Intramural Sports & Elite NCAA Division I / FBS Outcomes",
+        "text": "Matching estimates for college intramural-only athletes (Tables 10 & 13, excluding varsity athletes) and incremental OLS interaction effects for NCAA Division I and FBS varsity athletes (Table 16, controlling for cognitive/noncognitive traits and family background). Both college intramural participation (+5.7 to +18.8 pp graduation; +8.1% to +12.2% wages) and NCAA D1/FBS participation show positive or neutral outcomes, with zero statistically significant evidence of harm.",
+        "type": "rating",
+        "total": 21722,
+        "cohort": "NELS:88 (N = 10,827) & ELS:2002 (N = 10,895) 4-year college students",
+        "rating": {
+          "scale": "0–28 (Percentage-Point Graduation Lift or % Log Annual Income Lift)",
+          "min": 0,
+          "max": 28,
+          "minLabel": "0",
+          "maxLabel": "+28",
+          "midLabel": "+14",
+          "mean": 14.1,
+          "unipolar": true,
+          "compactGroups": true,
+          "metricLabel": "Intramurals +6–19 pp grad / +8–11% wages · D1 Male BB/FB +24%***",
+          "groups": [
+            {
+              "label": "NCAA Division I Male BB/FB → Log Annual Income (NELS:88, p<0.001)",
+              "mean": 24.3,
+              "n": 10827
+            },
+            {
+              "label": "NCAA FBS Male BB/FB → Log Annual Income (NELS:88, p<0.01)",
+              "mean": 21.5,
+              "n": 10827
+            },
+            {
+              "label": "NCAA Division I Male All Sports → Log Annual Income (NELS:88, p<0.01)",
+              "mean": 19.9,
+              "n": 10827
+            },
+            {
+              "label": "College Intramural (Male) → Bachelor's Degree (NELS:88, p<0.01)",
+              "mean": 18.8,
+              "n": 10827
+            },
+            {
+              "label": "College Intramural (Female) → Log Annual Income (NELS:88, p<0.01)",
+              "mean": 12.2,
+              "n": 10827
+            },
+            {
+              "label": "College Intramural (All) → Bachelor's Degree (NELS:88, p<0.01)",
+              "mean": 10.6,
+              "n": 10827
+            },
+            {
+              "label": "College Intramural (All) → Log Annual Income (ELS:2002, p<0.01)",
+              "mean": 10.6,
+              "n": 10895
+            },
+            {
+              "label": "College Intramural (Male) → Bachelor's Degree (ELS:2002, p<0.01)",
+              "mean": 10.5,
+              "n": 10895
+            },
+            {
+              "label": "College Intramural (Female) → Log Annual Income (ELS:2002, p<0.05)",
+              "mean": 10.3,
+              "n": 10895
+            },
+            {
+              "label": "College Intramural (Female) → Bachelor's Degree (NELS:88, p<0.01)",
+              "mean": 9.7,
+              "n": 10827
+            },
+            {
+              "label": "College Intramural (All) → Log Annual Income (NELS:88, p<0.05)",
+              "mean": 8.1,
+              "n": 10827
+            },
+            {
+              "label": "College Intramural (All) → Bachelor's Degree (ELS:2002, p<0.01)",
+              "mean": 5.7,
+              "n": 10895
+            }
+          ]
+        },
+        "quotes": [],
+        "plainQ": "Do non-varsity college intramural athletes and major NCAA Division I football/basketball players also see higher graduation rates and post-college earnings?"
+      },
+      {
+        "label": "Social Mobility Verdict & Methodological Contrast With Ransom & Ransom (2018)",
+        "text": "Controlling for observed cognitive, socioemotional, and family traits via propensity score matching, Heckman, Loughlin & Tian (2025) find substantial graduation and starting-wage gains—especially for below-poverty college athletes (+40% to +64% log wages in Table 12)—contrasting with Ransom & Ransom's (2018) warning that unobservable selection bounds bracket zero for high school sports alone.",
+        "type": "evidence",
+        "total": 21722,
+        "cohort": "NELS:88 (N = 10,827) & ELS:2002 (N = 10,895) restricted-use longitudinal panels",
+        "evidence": {
+          "display": "verdict",
+          "metric": "Propensity-Score Matching Audit",
+          "scoreText": "HS→college +9–12 pp · College varsity/intramural wages +6–18%",
+          "verdict": "Positive Mobility (Selection-Sensitive)",
+          "tone": "blue",
+          "summary": "Matching on cognitive & personality traits shows graduation and early-wage gains for varsity, intramural, and poor athletes, though selection remains contested."
+        },
+        "quotes": [],
+        "plainQ": "Why does Heckman et al. (2025) find strong benefits from scholastic sports while Ransom & Ransom (2018) warn those gains may reflect selection?"
+      }
+    ]
   }
 ]
